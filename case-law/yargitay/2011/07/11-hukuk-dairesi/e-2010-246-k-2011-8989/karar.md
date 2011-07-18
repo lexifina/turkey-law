@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/246 E. , 2011/8989 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Kocaeli 4. Asliye Hukuk Mahkemesi’nce verilen 21/04/2009 tarih ve 2007/56-2009/124 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ..... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkillerinin eşi ve annesinin, davalının zorunlu mali sorumluluk sigorta poliçesi tanzim ettiği halk otobüsünde yolcu olarak bulunduğu sırada, durağa yanaşan aracın kapısını açık bırakması sonucu düşerek vefat ettiğini, olay nedeniyle destekten yoksun kaldıklarını ileri sürerek, davacı eş Adem için 30.000, davacı çocuklar Bedri ve Selçuk için ayrı ayrı 2.500 TL maddi tazminat talep etmiş, sonradan ıslah dilekçesiyle davacı ... yönünden talebini 46.224,32 TL'na yükseltmiştir.
+Davalı vekili, kazaya neden olan aracın şehir içi taşımacılık yapan halk otobüsü olduğunu, Karayolu Taşıma Kanunu'na göre zorunlu karayolu taşımacılık mali sorumluluk sigortası yaptırması ve öncelikle talebin bu sigorta şirketinden tazmin edilmesi, bu sigortadan tazmin edilmemesi durumunda, zorunlu mali sorumluluk sigortasından talepte bulunulabileceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacıların murisinin yolcu olarak bulunduğu araçtan düşerek vefat ettiği, sürücünün % 100 kusurlu olduğu, zararın teminat kapsamında bulunduğu gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava, taşımadan kaynaklanan maddi tazminat istemine ilişkin olup, davalı taraf savunmasında, kazaya neden olan otobüsün Karayolu Taşıma Kanunu’na göre zorunlu karayolu mali sorumluluk sigortası yaptırması gerektiğini ve tazminatın öncelikle bu sigortadan tahsil edilmesi gerektiğini belirttiği halde, bu husus incelenmeden yazılı olduğu şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 18/07/2011 tarihinde oybirliğiyle karar verildi.
