@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/2942 E. , 2011/8358 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve dava konusu edilen taşınmazların yüzölçümü, cinsi, paydaş sayısı, pay oranları ve imar durumu itibariyle aynen bölünmelerine olanak bulunmadığından satışları suretiyle ortaklığın giderilmesine karar verilmesinde bir usulsüzlük olmamasına, taşınmazlarda yapılan iyileştirmeye yönelik imalat değerleri hakkında oran kurulamayacağına ve hak iddia eden tarafın sebepsiz zenginleşme hükümlerine göre ayrıca dava açabileceğine, taşınmazlara satış aşamasında yeniden değer takdir edilebileceğine göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 19.7.2011 tarihinde oybirliğiyle karar verildi.
