@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/408 E. , 2011/95 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun bırakmak suçundan sanık ...'nun bozma üzerine yapılan yargılaması sonucunda; atılı suçla ilgili olarak Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına dair Bakırköy 10. Ağır Ceza Mahkemesinden verilen 26.10.2010 gün ve 2010/253 Esas 2010/236 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun bırakmak suçundan dolayı gereğinin takdir ve ifası için Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına dair verilen kararın 5271 sayılı CMK'nun 223. maddesinde sayılıp hüküm kabul edilen kararlardan olmadığı ve bu haliyle anılan kararın temyiz kabiliyetinin bulunmadığı anlaşıldığından, sanık müdafiin temyiz isteğinin 5320 sayılı Yasanın 8/1 maddesi gözetilerek CMUK'nun 317. maddesi uyarınca REDDİNE, 19.07.2011 tarihinde oybirliğiyle karar verildi.
