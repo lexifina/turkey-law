@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/2314 E. , 2011/8439 K.
+
+"İçtihat Metni"MAHKEMESİ :Çatalca 2.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece isteminin kabulüne karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+Alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 3.8.2010 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K.269/1 maddesi göndermesi ile Borçlar Kanunu’nun 260.maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı tarafından icra mahkemesinden tahliye isteminde bulunulamaz. Alacaklı vekili tarafından 30 günlük ödeme süresi dolmadan 31.8.2010 tarihinde icra mahkemesinden tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi bozmayı gerektirmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.7.2011 tarihinde oybirliğiyle karar verildi.
