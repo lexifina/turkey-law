@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2011/4059 E. , 2011/4785 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Gayrimenkul Yatırım İnş. Taah. Mimarlık Akaryakıt Tur. San. ve Tic. Ltd. Şti. ile davalı-k.davacı ... Kooperatifi arasındaki davadan dolayı İzmir 3. Asliye Ticaret Mahkemesince verilen 03.12.2010 gün ve 2008/662-2010/681 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, ... sözleşmesinden kaynaklanan iş bedeli alacak, karşı dava eksik iş bedeli alacak istemine ilişkindir.
+Yerel mahkemede görülen davanın yapılan açık yargılaması sonucunda davanın kısmen kabulüne, karşı davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir. Davacı taraf vekili Av. ... 05.04.2011 tarihli dilekçesi ile, davalı karşı davacı vekili Av. ... tarihsiz dilekçesi ile davalarından feragat ettiklerini bildirmişlerdir. Ancak davalı karşı davacı vekilinin 18.10.2010 tarihli yetki belgesinde dayanak vekâletname olarak 18. Noter 07.07.1998 tarih 19741 yevmiye numarasının yazılı bulunduğu oysa dayanak vekâletname olarak gösterilen ve dosyaya sunulan vekâletnamenin İzmir 18. Noterliği'nce düzenlenen 07.07.1998 tarih 19744 numaralı olduğu, bu durumda yetki belgesine esas olan vekâletname ile yetki belgesi arasında noterin adının bulunmadığı gibi yevmiye numarasının da farklılık arzettiği görüldüğünden anılan bu eksikliğin giderilmesi, vekâletnameye uygun yetki belgesi düzenlendikten sonra dosyanın tekrar gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 19.07.2011 gününde oybirliğiyle karar verildi.
