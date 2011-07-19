@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/4897 E. , 2011/4577 K.
+
+"İçtihat Metni"
+Çocuk yaştaki ...'ı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 03/11/2010 gün ve 193/358 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Oluşa, dosya içeriğine ve tanık anlatımlarına göre, mağdur ...'in istememesi üzerine berber dükkanında işe başlayamayan sanığın, iş çıkışında mağdur ve yanındaki tanıklarla birlikte yolda yürüdüğü sırada, "benim ekmeğimle oynayanın anasını avradını sinkaf ederim" diyerek hakaret edip mağduru bıçakladığı anlaşılmakla; tahrik nedeniyle indirim yapılmak suretiyle eksik ceza tayini, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin suç vasfına, yasal savunmaya vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Tahrik nedeniyle TCK.nun 29.maddesi uyarınca indirim yapılırken indirim oranının gösterilmemesi ve temel cezanın "Ağırlaştırılmış Müebbet Hapis" yerine "Müebbet Hapis" olarak belirlenmesi, yasaya aykırıysa da bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak; Hüküm fıkrasının 2.bendinde "Müebbet" sözcüğünden önce gelmek üzere "Ağırlaştırılmış" ibaresi ile hüküm fıkrasının tahrik ile ilgili bölümde "12 Yıl Hapis" sözcüğünden önce gelmek üzere "1/4 oranında indirim yapılarak" ibaresinin eklenmesine, karar verilmek suretiyle
+DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 19/07/2011 gününde oybirliği ile karar verildi.
