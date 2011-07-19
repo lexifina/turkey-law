@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4887 E. , 2011/4570 K.
+
+"İçtihat Metni"
+Tehditten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARAMAN) Ağır Ceza Mahkemesinden verilen 09/11/2010 gün ve 210/192 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'nın mağdur-müdahil .....,'yi tehdit ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde takdiri indirime ilişkin uygulama madde numarasının gösterilmemiş olması bozmayı gerektirmekte ise de bu husus yeniden yargılamayı gerektirmediğinden, "5237 sayılı TCK.nun 62.maddesi uyarınca" ibaresinin hüküm fıkrasının ilgili bölümüne eklenmesine karar verilmesi suretiyle CMUK.nun 322.maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 19/07/2011 gününde oybirliği ile karar verildi.
