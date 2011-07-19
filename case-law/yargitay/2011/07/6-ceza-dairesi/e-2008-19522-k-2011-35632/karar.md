@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/19522 E. , 2011/35632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Hükümlüler ... ve ... yönünden temyiz edilmeksizin kesinleşen 11.09.2002 günlü hükmün, aynı dosyada sanık ... savunmanı tarafından temyiz edilip Dairemizin 03.02.2005 günlü ilamıyla bozulmasına karar verilmesi üzerine, sanık ... ile birlikte yargılanan hükümlülere savunman da atanmak suretiyle ancak temyiz yasa yoluna başvurunun hangi tarihte başlayacağı gösterilmeden karar verildiği ve anılan eksiklik giderilmeden sanık savunmanı Av. ...'a ve hükümlüler savunmanı Av....'ya kararın tebliğ edildiği, kararın hükümlüler savunmanı tarafından temyiz edildiğinin anlaşılması karşısında; hükümlüler ile sanık ... ve savunmanına “başvurabileceği yasa yolunun temyiz, merciinin ilgili Yargıtay Ceza Dairesi, sürenin ve başlangıcının kararın tebliğinden itibaren bir hafta, başvurunun kararı veren Mahkeme ya da dengi diğer bir Mahkemeye dilekçe ya da tutanak yazmanına sözlü olarak yapılabileceği” hususlarını gösterir biçimde açıklamalı olarak yöntemine göre tebligat yapılmış ise eklenmesi,yoksa, yöntemine göre tebligat yapılıp hükümlülere, atanan savunmanın temyizine onay vermeleri durumunda kararın temyiz incelemesine tabi tutulacağı, kabul etmediklerini belirtmeleri durumunda temyiz incelemesi yapılmadan dosyanın iade edileceği açıklanarak, bilgileri dışında atanan savunmanın temyizini kabul edip etmedikleri konusunda anlatımları kuşkuya yer bırakmayacak biçimde saptandıktan, tebligat belgesi ile sunarlarsa temyiz dilekçesi de eklenerek hükmün temyizi halinde, bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 19.07.2011 tarihinde oybirliğiyle karar verildi.
