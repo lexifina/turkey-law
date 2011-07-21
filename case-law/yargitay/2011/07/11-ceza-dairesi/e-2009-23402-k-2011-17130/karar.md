@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/23402 E. , 2011/17130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 350/1-son, 59/2 mad.uyarınca 11'er ay 20'şer gün hapis cezası ile cezalandırılmalarına, 5560 sayılı yasa ile değişik 5271 sayılı CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “pasaport ve hüviyet cüzdanı gibi belgelerde sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nın 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımının suçun en son işlendiği 13.01.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar ve müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nın 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 21 .07.2011 gününde oybirliğiyle karar verildi.
