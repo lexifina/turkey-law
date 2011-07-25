@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/9449 E. , 2011/8547 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair kararın Dairemizin 12.4.2011 gün ve 4466-4669 sayılı ilamı ile onanmasına karar verilmiş, bu defa Ardahan Sulh Hukuk Mahkemesi'nin 19.7.2011 gün ve 2010/80 Esas tarihli yazısı ile onama harcının hatalı hesaplandığı belirtilerek hesaplanan harcın düzeltilmesi isteminde bulunulmuş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemiz ilamının sonuç bölümünde temyiz harcı alınırken maddi hata yapılarak "binde 3.96" harç alınması gerekirken, " %09.9" harç alınmasına karar verilmiş ise de, bu defaki incelemede harç hatası fark edilip, Dairemizin 12.4.2011 tarih 466 E-4669 K. sayılı ilamının sonuç bölümünde "satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından" bölümünün çıkartılarak yerine " taksimine karar verilen gayrimenkulden payına isabet edenin kıymeti üzerinden %03.96 hesabı ile tahakkuk edecek onama harcından" ibaresinin eklenmek suretiyle düzeltilmesine ve esasın bu şekilde kapatılmasına 25.7.2011 tarihinde oybirliğiyle karar verildi.
