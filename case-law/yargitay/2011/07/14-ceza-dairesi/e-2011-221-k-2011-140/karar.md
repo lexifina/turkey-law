@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/221 E. , 2011/140 K.
+
+"İçtihat Metni"
+Nesebi yok etmek suçundan sanık ...'un bozma üzerine yapılan yargılaması sonunda; resmi belgede sahtecilik suçundan mahkûmiyetine dair Bor Asliye Ceza Mahkemesinden verilen 15.05.2007 gün ve 2006/343 Esas, 2007/252 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü :
+..., ..., ... ve ... hakkında verilen 10.04.2003 gün ve 2003/7 Esas, 2003/120 sayılı kararın ... ile ... müdafii tarafından temyiz edildiği, sanık ... hakkındaki hükmün ise temyiz edilmeksizin kesinleştiği gözetilmeden, bozma sonrası duruşma açılarak yargılamaya dahil edilen sanık ... hakkında yeniden kurulan hükmün yok hükmünde olması nedeniyle temyize hak kazandırmayacağından, sanık müdafiin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi gereğince REDDİNE, 28.07.2011 tarihinde oybirliğiyle karar verildi.
