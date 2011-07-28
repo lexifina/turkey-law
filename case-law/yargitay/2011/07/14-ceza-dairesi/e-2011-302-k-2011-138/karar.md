@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/302 E. , 2011/138 K.
+
+"İçtihat Metni"
+Zorla kaçırdığı reşit mağdureyi şehevi harekette bulunmaksızın kendiliğinden serbest bırakma ve müessir fiil suçlarından sanık ...'in; zorla kaçırdığı reşit mağdureyi şehevi harekette bulunmaksızın kendiliğinden serbest bırakma suçundan sanık ...'un yapılan yargılanmaları sonunda; atılı suçlardan mahkûmiyetlerine dair, Antalya 9. Asliye Ceza Mahkemesinden verilen 26.03.2009 gün ve 2005/907 Esas, 2009/291 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükümlerin tebliğname gibi ONANMASINA, 28.07.2011 tarihinde oybirliğiyle karar verildi.
