@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/2646 E. , 2011/4942 K.
+
+"İçtihat Metni"...'yı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 15.04.2010 gün ve 206/63 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: adli ara verme nedeniyle 5271 sayılı CMK.nun 331/3 maddesi gereğince acele ve tutuklu işleri görmeye yetkili Nöbetçi Ceza Kurulunca duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- “6136 sayılı Kanuna Muhalefet” suçu yönünden,
+5271 sayılı CMK’nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin hüküm, aynı Kanunun 231/12. maddesi uyarınca itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından, sözkonusu hüküm, itiraz merciince incelenmek üzere temyiz incelemesi dışında tutulmuştur.
+2- “Kasten öldürme” suçu yönünden,
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmediğinden, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede meşru savunmaya, tahrikin derecesine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, resen de temyize tabi hükmün, tebliğnamedeki düşünce gibi ONANMASINA, 16.08.2011 gününde oybirliği ile karar verildi.
+16.08.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 18.08.2011 gününde usulen ve açık olarak anlatıldı.
