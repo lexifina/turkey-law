@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2011/15348 E. , 2011/13092 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava, tahliye istemli olarak başlatılan takibe vaki itirazın iptali istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 6. Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 6. Hukuk Dairesine gönderilmesine, 06.09.2011 gününde oybirliğiyle karar verildi.
