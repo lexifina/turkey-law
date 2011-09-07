@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/11782 E. , 2011/151 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; beraatine dair Bursa 1. Asliye Ceza Mahkemesinden verilen 23.07.2009 gün ve 2005/613 Esas, 2006/883 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükme esas alınan imza incelemesine ilişkin 04.06.2009 tarihli raporu düzenleyen bilirkişinin kimliği tesbit edilip yemini yaptırılmadan CMK.nın 64. maddesi uyarınca İl Adli Yargı Komisyonları tarafından düzenlenen uzman bilirkişi listesinde bulunup bulunmadığına ilişkin belge de denetime imkan verecek şekilde dosya içerisinde bulundurulmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca tebliğname gibi BOZULMASINA, 07.09.2011 tarihinde oybirliğiyle karar verildi
