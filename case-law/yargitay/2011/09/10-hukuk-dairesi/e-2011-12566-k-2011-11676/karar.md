@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/12566 E. , 2011/11676 K.
+
+"İçtihat Metni"Mahkemes:İş Mahkemesi
+İnceleme konusu karar, hizmet tespiti ile işçilik alacakları isteğine ilişkin olup, dosyanın Yargıtay 21. Hukuk Dairesine GÖNDERİLMESİNE, 07.09.2011 gününde oybirliğiyle karar verildi.
