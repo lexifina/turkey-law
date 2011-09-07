@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13020 E. , 2011/156 K.
+
+"İçtihat Metni"Alenen cinsel ilişkide bulunma suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Of Sulh Ceza Mahkemesinden verilen 10.09.2009 gün ve 2009/39 Esas, 2009/237 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Bayşsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen Üst Cumhuriyet Savcısı ve sanığın temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA, 07.09.2011 tarihinde oybirliğiyle karar verildi.
