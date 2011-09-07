@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2008/8252 E. , 2011/5034 K.
+
+"İçtihat Metni"... ile ...'i kasten yaralamaktan sanık ..., ...'ı kasten yaralamaktan ve konut dokunulmazlığını bozmaktan sanıklar ... ile ..., ... ile ...'yu kasten yaralamaktan ve konut dokunulmazlığını bozmaktan sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 26/10/2007 gün ve 373/269 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Mağdur sanıklar ... ve ...'ın vekilllerinin, süre tutum dilekçelerinde hükümleri sanık sıfatıyla temyiz ettikleri anlaşılmakla, temyiz süresinin bitiminden sonra ayrıca müdahil sıfatıyla bulundukları temyiz istemlerinin reddine karar verilmiş, temyiz incelemesi sanık ...'nin mağdurlar ... ve ...'ı kasten yaralama, sanıklar ... ve ...'ın mağdur ...'yi kasten yaralama, konut dokunulmazlığını ihlal, sanık ...'in mağdurlar ... ve ...'i kasten yaralama ve konut dokunulmazlığını ihlal suçları yönünden kurulan hükümlerle sınırlı olarak yapılmıştır.
+2-Sanıklar ... ve ...'in mağdur ...'yi kasten yaralama suçu yönünden;
+Hükmolunan adli para cezasının miktarı itibariyle hüküm tarihinde yürürlükte bulunan 21/07/2004 tarihli 5219 sayılı Kanunla değişik CMUK.nun 305/1 maddesi uyarınca kesin nitelikte olup temyizi mümkün olmadığı gerekçesiyle, usul ve Kanuna uygun, Mahkemenin 15/11/2007 tarihli temyiz talebinin reddine ilişkin hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+3-Sanık ...'nin mağdurlar ... ve ...'ı kasten yaralama, sanık ...'ın konut dokunulmazlığını ihlal, sanık ...'ın mağdur Hululsi'yi kasten yaralama, konut dokunulmazlığını ihlal, sanık ...'in mağdur ...'i kasten yaralama ve konut dokunulmazlığını ihlal suçları yönünden,
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanun'un 562. maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında ceza miktarının üst sınırının 2 yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin tebliğnamedeki düşünce gibi BOZULMASINA, 07/09/2011 gününde oybirliği ile karar verildi.
