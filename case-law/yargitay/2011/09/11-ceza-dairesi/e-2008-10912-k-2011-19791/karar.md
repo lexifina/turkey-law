@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/10912 E. , 2011/19791 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka dolandırıcılığına kalkışma, bu suça katılma ve sahtecilik
+HÜKÜM : ...: 5237 sayılı TCK.nın 158/1-j, 35/2, 52, 53/1-2. maddeleri gereği 6 ay hapis ve 500 YTL adli para cezası ile hak yoksunluğu
+...: 765 sayılı TCK.nın 504/1, 61, 522. maddeleri ile 647 sayılı Yasanın 6. maddesi gereği 2 ay 20 gün hapis ve 38 YTL adli para cezası - ERTELEME
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen özel belgede sahtecilik ve dolandırıcılık suçlarının tabi olduğu suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan özel belgede sahtecilik suçu yönünden sanıkların sorgularının yapıldığı sanık ... bakımından 12.05.2004, sanık ... bakımından 09.09.2004, dolandırıcılık suçu yönünden ise, sanıkların mahkümiyetlerine karar verildiği 22.12.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafi ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı yasanın 102/4 ve CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 08.09.2011 gününde oybirliğiyle karar verildi.
