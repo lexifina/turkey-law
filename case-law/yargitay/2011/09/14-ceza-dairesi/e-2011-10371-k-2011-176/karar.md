@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/10371 E. , 2011/176 K.
+
+"İçtihat Metni"466 sayılı Kanun uyarınca tazminat talebinde bulunan ...'ın tazminat talebinin kısmen kabûlüne ve kısmen reddine dair, Tunceli Ağır Ceza Mahkemesinden verilen 18.03.2009 gün ve 2008/54 Esas, 2009/38 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Talebin niteliğine, hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2011 tarihinde oybirliğiyle karar verildi.
