@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/8839 E. , 2011/19885 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Aykırı Davranmak
+HÜKÜM : 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80, 59/2. maddeleri gereğince 17 Ay 15 Gün Hapis Cezası ile cezalandırılması
+
+Sanık müdafiinin 29.01.2008 tarihli dilekçesiyle süresinden sonra ve esasen hükmolunan cezanın süresine göre koşulları da bulunmadığından vaki duruşmalı inceleme isteminin 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi gereğince REDDİNE karar verilip incelenerek gereği görüşüldü.
+Gerekçeli karar başlığına, 17.08.2003-30.09.2003 tarihleri arası olarak yanlış yazılan suç tarihinin, mahallinde 01.04.2004 olarak düzeltilmesi mümkün görülmüştür.
+Ceza Genel Kurulunun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere; sanığın kastının yoğunluğu, fatura sayısı ve zararın ağırlığı dikkate alınarak temel cezanın alt sınırdan ayrılarak belirlenmesi gerektiği gözetilmeden yazılı şekilde eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkümiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.09.2011 gününde oybirliği ile karar verildi.
