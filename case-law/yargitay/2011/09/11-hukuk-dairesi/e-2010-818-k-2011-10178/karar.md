@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2010/818 E. , 2011/10178 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 10. Sulh Hukuk Mahkemesi’nce verilen 11/11/2009 tarih ve 2009/342-2009/789 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilince su baskını teminatı içerir işyeri sigorta poliçesiyle sigortalanan işyerinde meydana gelen su basması sonucu oluşan hasarın sigortalıya ödendiğini ve zararın oluşumuna davalıya ait arsa üzerine yapılan inşaatın neden olduğunu, 1.734,78 TL’nin tahsili için başlatılan icra takibine davalı itirazının haksız olduğunu ileri sürerek, itirazın iptaline ve % 40 inkâr tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin zarardan sorumlu olmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, sigortalı işyerinde hasar oluşumuna sebep veren inşaatın davalıya ait arsa üzerine yapıldığı ancak davalı ile dava dışı yüklenici arasında yapılan sözleşme uyarınca inşaatın neden olduğu tüm zararlardan yüklenici firmanın sorumlu olduğunun kararlaştırılmış olması nedeniyle davacının inşaatı gerçekleştiren dava dışı yükleniciye dava açmasının gerektiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, işyeri sigorta poliçesine dayalı rücuen alacak için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Yerleşik Yargıtay uygulamasına göre B.K'nun 58 nci madde hükmü uyarınca, bir bina veya imal olunan herhangi bir şeyin maliki, o şeyin fena yapılmasından yahut muhafazasındaki kusurdan dolayı sorumludur. Bu maddedeki sorumluluk, objektif özen yükümlülüğüne aykırılıktan doğan “ağırlaştırılmış” bir kusursuz sorumluluk halidir. Bu sorumluluk kusura dayanmadığı gibi, malikin kurtuluş beyyinesi getirmesi de mümkün değildir. Ancak illiyet bağını kesen, zarar görenin ağır kusuru, üçüncü kişinin ağır kusuru veya mücbir sebep var ise bunları kanıtlayarak sorumluluktan kurtulabilir.
+Somut olayda, mahkemece hükme esas alınan bilirkişi raporunda da, sigortalıya ait olan işyerinde hasar oluşmasının nedeninin davalı idarenin maliki bulunduğu arsa üzerine yapılmakta olan inşaat olduğunun belirtilmesi karşısında yukarıda açıklanan ilke doğrultusunda davalının sorumluluğunun belirlenmesi gerekirken, davalı ile dava dışı yüklenici arasındaki anlaşmanın kendi iç ilişkilerindeki sorumluluğu düzenlediği nazara alınmaksızın yazılı şekilde hüküm tesisi doğru olmamıştır.
+SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12.09.2011 tarihinde oybirliğiyle karar verildi.
