@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5543 E. , 2011/9586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, kadastro 13.2.2008 tarihli dava dilekçesi ile ... köyü tapulama çalışmaları ve orman sınırlarını tespit çalışmaları sırasında 103 ada 1, 102 ada 1 ve 101 ada 1 parsellerin sınırlarında orman sınırlarına uyulmadığını, bu yerlerin eski tarihli memleket haritası ve ... fotoğraflarında orman arazisi olduğunu, bu nedenle bu kısımlara ait tespitin iptali ile orman vasfı ile Hazine adına tescili istemiyle dava açmıştır. Kadastro mahkemesince 101 ada 1 parselle yönelik davanın tefrikine, diğer parseller yönünden mahkemenin görevsizliğine karar verilmiş; hüküm temyiz edilmeden kesinleşmiştir. Kadastro Mahkemesince 21.10.2008 tarihinde kesinleşen görevsizlik kararı gereğince dosya ve ekleri Asliye Hukuk Mahkemesine gönderilmiştir. Mahkemece dava dosyası kadastro mahkemesince resen gönderilmiş ise de kararın kesinleşmesini müteakip 10 günlük süre içinde dosyanın görevli mahkemeye gönderilmesi yönünde bir talep bulunmadığından davanın H.U.M.Y.’nın 409. maddesi gereğince açılmamış sayılmasına karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Görevsizlik kararı veren mahkeme dava dosyasının görevli mahkemeye gönderilmesine karar vermekle yetinir. Dava dosyasının kendiliğinden görevli mahkemeye göndermez. Dava dosyasının görevli mahkemeye gönderilmesi ve davaya görevli mahkemede devam edilebilmesi için görevsizlik kararının kesinleşmesinden itibaren 10 gün içinde davacının görevli mahkemeye başvurarak tebligat yaptırması gerekir. 10 günlük süre, hak düşürücü nitelikte olup mahkemece re’sen gözetileceğinden davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 12/09/2011 günü oybirliği ile karar verildi.
