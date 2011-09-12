@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/6498 E. , 2011/4963 K.
+
+"İçtihat Metni"
+Mahkemesi :Kadastro Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın KISMEN ONANMASINA, KISMEN BOZULMASINA ilişkin olarak daireden verilen 23.06.2010 gün ve 2010/1085-4019 E.K. sayılı ilamın katılan davacılar Abdullah Başarır ve arkadaşları, davalılar... mirasçıları ve arkadaşları, katılan davalı ..., davalılar ..... ve ...tarafından karar düzeltme yoluyla incelenmesi istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Hukuk Usulü Muhakemeleri Kanununun 3l56 sayılı Kanunla değişik 442/2. maddesi hükmünce karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyenler ...'a ilamın tebliğ edildiği 25.08.2010, ... 'a ilamın tebliğ edildiği 31.08.2010 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 06.12.2010 günü arasında yasada öngörülen l5 günlük süre geçmiştir. Bu itibarla tashihi karar isteyen davalılar.... ve ... in süre yönünden karar düzeltme istemlerinin REDDİNE, peşin alınan red harcının istek halinde ilgililerine iadesine,
+2-Katılan davacılar ....ve arkadaşları ile davalılar ... mirasçıları ve arkadaşları, katılan davalı ....'ın karar düzeltme istemlerine gelince:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan katılan davacılar .... ve arkadaşları ile davalılar .... mirasçıları ve arkadaşları ile katılan davalı Şeref Özkan'ın karar düzeltme isteklerinin REDDİNE, aynı kanunun 442.maddesi hükmünce 185,00'er TL para cezası ile peşin alınan red harcının mahsubu ile geriye kalan 2,70'er TL harcın katılan davacılar Abdullah Başarır ve arkadaşları ile davalılar Gülistan Üstün mirasçıları ve arkadaşlarından ayrı ayrı alınmasına, 12.09.2011 gününde oybirliği ile karar verildi.
