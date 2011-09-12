@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1196 E. , 2011/19907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/a-2, 62, 5237 sayılı TCK.nun 50, 52 md. 6.000 YTL apc
+
+Defter ve belgeleri gizlemek suçunun defter ve belgelerin ibraz edilmesine ilişkin yazının tebliğ tarihi olan 16.02.2004 tarihinden itibaren ibraz için verilen 15 günün sonunda oluşacağı, buna göre suç tarihinin 03.03.2004 olduğu anlaşılmakla gerekçeli karara yanlış yazılan bu tarihin mahallinde düzeltilmesi olanaklı görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “defter ve belgeleri gizlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03.03.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlamış, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri ile CMK.nun 223/8 maddesi uyarınca DÜŞÜRÜLMESİNE, 12.09.2011 gününde oybirliğiyle karar verildi.
