@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2010/1536 E. , 2011/10228 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bursa 6. Asliye Hukuk Mahkemesi’nce verilen 07.07.2009 tarih ve 2008/604 - 2009/349 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava dışı sigortalıya ait hidrolik giyotin makasın müvekkili tarafından nakliye rizikolarına karşı sigortalandığını, davalı ... tarafından kullanılan kamyonun kaza yapması sonucunda oluşan hasar bedelinin sigortalıya ödendiğini ileri sürerek, 27.600 TL’nın ödeme tarihi olan 05.05.2008 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında davalı ... hakkında açılan davadan vazgeçtiğini beyan etmiştir.
+Davalılar ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece, iddia, savunma, toplanan kanıtlar, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kaza tespit zaptı ve bilirkişi raporu uyarınca davalı ...’nin kazanın oluşumunda % 100 oranında kusurlu olduğu, K.T.K. ve TTK. hükümleri uyarınca taşıyıcı aracın işleten ve sürücünün meydana gelen zarardan sorumlu olduğu gerekçesiyle davalı ... hakkında açılan davanın vazgeçme nedeniyle reddine, davalı ... hakkında açılan davanın ise kabulü ile 27.600 TL’nın 05.05.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı ... temyiz etmiştir.
+1 – Dava emtia nakliyat sigorta poliçesinden kaynaklanan rücu istemine ilişkin olup, yapılan yargılama sonunda, davalı ...’nin, kazanın meydana gelmesinde tam kusurlu ve KTK ve TTK hükümleri uyarınca sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmişse de, dosya içinde mevcut bilirkişi raporunda, davalının sorumluluğu TTK’nun taşımaya ilişkin hükümleri gereğince incelenmediği gibi, değinilen husus karar yerinde de tartışılmamıştır. Bu durumda, mahkemece, öncelikle taşıma hukuku konusunda uzman bir bilirkişiden rapor alınarak, davalının sorumluluğunun belirlenmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+2 - Öte yandan, mahkemece, hasara uğrayan hidrolik giyotin makasta meydana gelen hasarın yanında vinç ücretine ilişkin talebin de kabulüne karar verilmiş olup, davalının sorumluluğunun TTK m. 785/2 uyarınca tartışılmaması dahi doğru görülmemiş, kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın mümeyyiz davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12.09.2011 tarihinde oybirliğiyle karar verildi.
