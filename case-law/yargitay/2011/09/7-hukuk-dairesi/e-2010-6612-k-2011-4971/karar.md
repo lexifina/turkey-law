@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6612 E. , 2011/4971 K.
+
+"İçtihat Metni"
+1-Davalı tarafın tutunduğu K.Sani 957 tarih ve 76 sayılı sicilden gelen 2.2.1959 tarih ve 153 sayılı tapu kaydının tesisinden itibaren tüm tedavülleri, dayanağı belgeler ve varsa haritasının Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2-Dava konusu 141 ada 7 ve 8 parsel sayılı taşınmazlara komşu 141 ada 9 parsel sayılı taşınmazın dayanağı 22.5.1968 tarih ve 596, 141 ada 11 parsel sayılı taşınmazın dayanağı 11.10.2002 tarih ve 1 ile 141 ada 12 parsel sayılı taşınmazın dayanağı 2.2.1959 tarih ve 586 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+3-Dava konusu 141 ada 7 parsel sayılı taşınmaza komşu 132 ada 18 parsel sayılı taşınmaza ait tutanak örneği ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.09.2011 gününde oybirliği ile karar verildi.
