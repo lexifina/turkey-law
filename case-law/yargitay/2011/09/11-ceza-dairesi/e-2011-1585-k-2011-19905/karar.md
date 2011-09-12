@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1585 E. , 2011/19905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : TCK 345, 237 SY TCK 62, 647/4 maddeleri gereğince; 3.300 YTL adli para cezası
+
+Güvenlik kuvvetleri tarafından, sanık ...'in yetkilisi olduğu şirkete ait akaryakıt istasyonunda yapılan kontrolde, depoda bulunan 10.000 litre mazotun faturasız olduğunun tespit edilmesi üzerine sanık ...’in bir süre sonra diğer sanık ...’ın yetkilisi olduğu Yılmazlar Petrol adlı işyerine ait A-18303 seri numaralı faturayı depodaki mazotun faturası olarak görevlilere ibraz ettiği, yapılan incelemede ibraz edilen bu faturanın sahte olduğunun tespit edildiği böylece sanıkların özel belge niteliğindeki sahte faturayı düzenleyip kullandıkları iddiasından ibaret olayda; birbirinden ayrı ve bağımsız suçları oluşturan sahte fatura düzenlemek ve kullanmak suçlarının, 213 Sayılı Vergi Usul Yasasının 359/b-1 maddesinde özel olarak düzenlendiği, anılan yasanın 367.maddesi gereğince dava şartı olan “mütalaa”nın temin edilebilmesi amacıyla dosyanın idareye (Defterdarlığa) gönderilerek sanıklara isnat olunan sahte fatura düzenlemek ve kullanmak suçlarından mütalaa verilip verilmeyeceğinin sorulmasından sonra sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, yargılamaya devam olunarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenemeyen hükmün bu sebepten dolayı, 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321.maddesi uyarınca BOZULMASINA, sonuç ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 12.09.2011 gününde oybirliğiyle karar verildi.
