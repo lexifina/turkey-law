@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2009/55123 E. , 2011/33356 K.
+
+"İçtihat Metni"
+Tebliğname No : 2 - 2008/251005
+MAHKEMESİ : Tekirdağ 1. Asliye Ceza Mahkemesi
+TARİHİ : 18/07/2008
+NUMARASI : 2007-150-2008/437
+SUÇ : Elektrik Enerjisi Hırsızlığı
+
+Dosya incelenerek gereği düşünüldü;
+Kararın gerekçesinde, sanığın katılan kurumun zararını karşılamadığından ve daha önce mahkumiyeti bulunduğundan 5271 Sayılı CMK.nun 231. maddesindeki şartların gerçekleşmediği belirtilerek sanık hakkında kurulan hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceği hususunun değerlendirildiği ve hükmün açıklanmasının geri bırakılmasına karar verilmediği anlaşıldığından tebliğnamedeki bu hususa değinen bozma görüşüne iştirak edilmemiş, sanığın adli sicil kaydında gösterilen Trabzon Ağır Ceza Mahkemesinin 24.11.1981 tarih ve 47-336 esas-karar sayılı ilamının kesinleşme ve infaz tarihlerini içeren onaylı sureti mahkemesinden getirtilerek tekerrüre esas teşkil edip etmediğinin araştırılmaması ise aleyhe temyiz olmadığından bozma nedeni yapılmamış ve dosya içeriğine göre, diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+01.09.2006 tarihli kaçak elektrik tespit tutanağında, sanığın işyerinde bulunan sayacın kancası(tansiyon köprüsü) düşürülerek kaçak elektrik kullandığının belirtilmesi ve sanığın savunmasında, suça konu marketi tutanak tarihinden iki ay önce çalıştırmaya başladığını, sayacın kancasını kendisinin düşürmediğini ve işyerinde iki sayaç olduğunu beyan ederek suçu kabul etmemesi karşısında, katılan kurumdan sorularak ve tutanak tanıkları dinlenerek işyerinde ikinci bir sayaç olup olmadığı, ikinci sayaç var ise tutanak tarihinde tüketimi kaydedip kaydetmediği tespit edilip, kaydediyor ise ikinci sayaca ilişkin tüketimleri gösteren föyler katılan kurumdan getirtilip, uzman bilirkişi ile suça konu yerde keşif yapılıp kurulu güç belirlenip, sanığın işyerini kiraladığı 01.07.2006 tarihi ile tutanak tarihi arasındaki tüketimler ile tutanak tarihinden sonraki tüketimler karşılaştırılıp, suç tarihinden sonra tüketimde bariz bir artma olup olmadığı tespit edilip, bariz bir artma var ise, bunun nedeni sanığa açıklattırılarak, ihtilaflı dönemdeki tüketiminin kurulu güce göre normal olup olmadığı belirlenerek ve tutanak düzenlendiği sırada kancası düşük olan sayaçtan elektrik kullanılıp kullanılmadığı tespit edilerek sonucuna göre, sanığın hukuki durumunun takdir ve tayini gerekirken bu hususlar araştırılmadan eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA 12.09.2011 tarihinde oybirliğiyle karar verildi.
