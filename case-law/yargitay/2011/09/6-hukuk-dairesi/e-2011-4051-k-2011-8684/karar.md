@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/4051 E. , 2011/8684 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :30.11.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmaz üzerindeki ortaklığının giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış sureti ile giderilmesine karar verilmiş, hüküm davalı ... ve davalı ... tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalı ...'ün temyiz itirazları yerinde değildir.
+2-Davalı ... vekilinin vekalet ücretine ilişkin temyiz itirazlarına gelince;
+Paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Olayımıza gelince; kendisini vekille temsil ettiren ... yararına Avukatlık Asgari Ücret Tarifesi hükümlerine göre maktu vekalet ücreti takdir edilmesi gerekirken, davalı lehine vekalet ücretine hükmedilmemesi doğru değil ise de bu nedenle hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hükmün 6 no'lu bendindeki "davacı vekili için takdir olunan 750,00 TL ücreti vekaletin davalılardan hisseleri oranında alınarak davacıya ödenmesine" ibaresinin çıkartılarak yerine "kendilerini vekil ile temsil ettiren davacı ve davalı ... yararına karar tarihindeki Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir olunan 750,00'şer TL maktu vekalet ücretinin paydaşlardan payları oranında alınarak davacı ve davalı ... Başkanlığına verilmesine" ibaresinin eklenmesine hükmün bu şekliyle HUMK.'nun 438/son maddesi gereğince değiştirilerek ve düzeltilerek ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 12.09.2011 tarihinde oybirliğiyle karar verildi.
