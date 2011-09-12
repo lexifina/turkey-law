@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5503 E. , 2011/9525 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... köyü 136 ada 6 parsel sayılı 410.60 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle su deposu ve arsası niteliği ile davalı köy tüzelkişiliği adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin orman vasfı ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından vekalet ücretinin Avukatlık Asgari Ücret Tarifesine göre az takdir edildiğine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmadığı gibi 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasanın 36. maddesine eklenen (a) fıkrası ile "kadastro işlemi ile oluşan tespit ve kayıtların iptali için devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz" ve 17. maddesi ile eklenen geçici 11. maddesine göre, bu kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekalet ücreti dahil yargılama giderleri için de uygulanır." hükmü gereğince davalı aleyhine yargılama giderleri ve vekalet ücretine hükmedilemeyeceğine göre, davacı ... Yönetiminin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 12/09/2011 günün oybirliği ile karar verildi.
