@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2010/1100 E. , 2011/10231 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 5.Sulh Hukuk Mahkemesi’nce verilen 15.12.2009 tarih ve 2008/2429 - 2009/2436 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında yapılan sözleşme ile davalının temizlik işlerini üstlendiğini, davalının ... isimli işçisini işten çıkarması sonucunda adı geçen işçinin açtığı işe iade davasının kabul kararı ile sonuçlanıp kesinleştiğini ve müvekkilinin işçiye 3.604,50 TL ödemek durumunda kaldığını, taraflar arasında yapılan sözleşme gereğince her türlü işçilik ücret ve tazminatlarından davalının sorumlu olduğunu ileri sürerek, 3.604,50 TL’nın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlar, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, işçinin iş sözleşmesinin davalı tarafından feshedildiği ve taraflar arasındaki sözleşme gereğince davacı tarafından ödenen tazminatın davalıdan istenebileceği gerekçesiyle davanın kabulü ile 3.604 TL’nın ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince; mahkemece davanın kabulüne karar verilip taraflar arasındaki uyuşmazlığın ticari iş mahiyetinde olduğu göz önüne alınmaksızın hüküm altına alınan alacağa yasal faiz uygulanmasına karar verilmiş ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapmayı gerektirmediğinden HUMK'nun 438/7. maddesine göre kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz Itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın hüküm fıkrasının 1.bendinin 3.satırındaki “işleyen” kelimesinden sonra gelmek üzere, “yasal” ibaresinin çıkartılarak yerine “avans” kelimesinin eklenmesine, kararın düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye 165,00 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, ödediği temyiz ilam harcının isteği halinde temyiz eden davacıya iadesine, 12.09.2011 tarihinde oybirliğiyle karar verildi.
