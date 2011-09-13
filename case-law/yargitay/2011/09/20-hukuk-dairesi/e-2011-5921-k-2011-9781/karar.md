@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5921 E. , 2011/9781 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... köyü 104 ada 1 parsel sayılı 304 hektar 5597,10 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tespit edilmiştir. Davacı, yaklaşık 100 yıldan beri zilyetliklerinde olan ve bağ olarak kullanılan 50 dönümlük arazilerinin orman parseli içinde bırakıldığını belirterek zilyetlik iddiasıyla dava açmıştır. Mahkemece, çekişmeli taşınmazın öncesinin orman olduğu gerekçesiyle davanın reddi ile dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi gereğince orman sınırlandırması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına göre, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, kendisini vekil ile temsil ettiren davalı ... Yönetimi yararına 3402 sayılı Yasanın 31/3. maddesi gereğince vekalet ücreti takdir edilmesi gerekirken, Avukatlık Asgari Ücret Tarifesine göre vekalet ücreti takdir edilmiş olması yanlış ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasındaki 6. Bendin hükümden çıkartılarak, yerine "Davalı ... Yönetimi vekilinin sarf ettiği emek ve mesaisine karşılık 3402 sayılı Yasanın 31/3 maddesi uyarınca 200.00.- TL. vekalet ücretinin davacıdan alınarak davalı ... Yönetimine verilmesine,”cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.nın 438/7. maddesi gereğince düzeltilmiş bu haliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/09/2011 tarihinde oybirliği ile karar verildi.
