@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2011/9186 E. , 2011/20746 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...’in yapılan yargılanması sonunda: atılı suçtan mahkümiyetine dair, Sultanbeyli 1. Asliye Ceza Mahkemesinden verilen 15.05.2008 gün ve 2007/48 Esas, 2008/424 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+5252 sayılı Yasanın 9/3 ve CMK.nun 34 ve 230. maddeleri uyarınca lehe olan hükmün önceki ve sonraki kanunların bütün hükümleri olaya uygulanarak ortaya çıkan sonuçlarının birbiriyle karşılaştırılması suretiyle belirlenmesi ve her iki kanunla ilgili uygulamanın denetime olanak verecek şekilde kararda gösterilmesi gerektiğinin gözetilmemesi,
+Hükümden önce 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.09.2011 tarihinde oybirliğiyle karar verildi.
