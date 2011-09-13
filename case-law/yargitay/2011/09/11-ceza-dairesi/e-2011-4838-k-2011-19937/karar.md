@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/4838 E. , 2011/19937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 2003 yılı için 213 sy 359/b-1, 765 sy TCK 80/1 (iki kez) TCK 71 mad (42 ay HC)
+
+I) "2004 takvim yılında sahte fatura düzenlemek" suçundan verilen "mahkumiyet" hükmüne yönelen sanığın temyiz itirazlarının incelenmesinde:
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın suçun unsurlarının oluşmadığına, hakkında CMK.nın 231.maddesinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II) "2003 takvim yılında sahte fatura düzenlemek" suçundan verilen "mahkumiyet" hükmüne yönelen sanığın temyiz itirazlarının incelenmesine gelince:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Kanunun 9.madde hükümleri karşısında; sanığa yüklenen "2003 takvim yılında sahte fatura düzenlemek" suçunun yasasında gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının en aleyhe kabulle 31.12.2003 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca istem gibi ORTADAN KALDIRILMASINA, 13.09.2011 gününde oybirliği ile karar verildi.
