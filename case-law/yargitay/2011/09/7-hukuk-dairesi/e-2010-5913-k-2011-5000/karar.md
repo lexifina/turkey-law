@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/5913 E. , 2011/5000 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ASKİ Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacının yerinde görülmeyen ve aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davacının kötüniyet tazminatı ile ilgili temyiz itirazlarına gelince; haksız fiilden kaynaklanan alacaklar likit ve muayyen olmayıp, gerçek miktarının yargılama sonunda belirleneceği, bu itibarla davacının açıkça kötüniyetinin belirlenemediği gözetildiğinde, davalı yararına kötüniyet tazminatına hükmedilmesi doğru görülmemiş ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hükmün düzelterek onanması gerekmiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle hüküm fıkrasının 2.bendinin çıkarılarak, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin ödenen harcın istek halinde davacıya iadesine, 13.09.2011 gününde oybirliği ile karar verildi.
