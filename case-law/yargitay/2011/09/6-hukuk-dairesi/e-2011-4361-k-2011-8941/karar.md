@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2011/4361 E. , 2011/8941 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :13.12.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazın satışı suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımızda; dava konusu taşınmaza ait getirtilen tapu kaydı incelenmesinden, paydaşlardan bir kısmının soyadı ve baba isimlerinin tapu kaydında yazılı olmadığı görülmüştür. Tapu kaydında baba ismi ve soyadı yazılı olmayan paydaşların kim oldukları, davanın tarafları veya onların miras bırakanları ile bir ilgisinin olup olmadığı dosyadaki bilgi ve belgelerden anlaşılamamaktadır. Tapu kayıt maliklerinin kim olduğu ve davanın tarafları ile ilişkisi tespit edilmeden karar verilemez. Bu şekilde taraf teşkili sağlandığından söz edilemez. Bu husus önceki bozma kararında açıklanmasına rağmen mahkemece gerekli inceleme ve araştırma yapılmamıştır. Bu durumda öncelikle davada yer alan kimseler veya onların miras bırakanı ile tapu paydaşlarının aynı kişiler olup olmadığı üzerinde durulmalı aynı kişiler olduğunu anlaşılması halinde tapuda isim tashihi davası açmak üzere ilgilisine süre ve imkan tanınarak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.09.2011 tarihinde oybirliğiyle karar verildi.
