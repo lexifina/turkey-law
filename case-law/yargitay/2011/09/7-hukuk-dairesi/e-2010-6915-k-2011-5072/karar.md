@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6915 E. , 2011/5072 K.
+
+"İçtihat Metni"
+Dava konusu 119 ada 9 parsel sayılı taşınmazın bulunduğu kadastro çalışma alanı içerisinde adına tescil kararı verilen davalılar ... ve paydaşları adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.09.2011 gününde oybirliği ile karar verildi.
