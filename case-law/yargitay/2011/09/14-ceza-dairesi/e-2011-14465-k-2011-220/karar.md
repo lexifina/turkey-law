@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14465 E. , 2011/220 K.
+
+"İçtihat Metni"6136 sayılı Kanuna muhalefet, hürriyeti tahdit ve ihkak-ı hak suçlarından hükümlüler ....hakkında 5237 sayılı TCK.nun uygulanıp uygulanamayacağı ile ilgili olarak Bakırköy 2. Ağır Ceza Mahkemesinden bozma üzerine verilen 30.01.2009 gün ve 2000/223 Esas, 2001/176 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi hükümlüler müdafii ve hükümlü ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan hükümlü ... ve hükümlüler müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.09.2011 tarihinde oybirliğiyle karar verildi.
