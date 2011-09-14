@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4886 E. , 2011/9922 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi katılan davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 06/05/1996 gün ve 1996/5056-5852 sayılı bozma kararında özetle: "Hükme dayanak alınan uzman orman bilirkişi raporu ekindeki krokide, çekişmeli taşınmazın konumunu göstermediğinden, rapor denetlenememektedir. Denetlemeyen rapor hükme dayanak alınamaz. Bu nedenle önceki bilirkişiler dışında seçilecek bilirkişi heyetiyle yapılacak keşifte, kesinleşmiş tahdit haritası ve tapulama paftası sağlıklı bir biçimde zemine uygulanıp, çekişmeli taşınmazın tahdit hattına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı ve oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra katılan davacı Hazinenin açtığı davanın reddine, davacı ... Yönetiminin açtığı davanın kabulüne ve dava konusu Kahramanmaraş ili, ... ilçesi ... köyü, Kilisedere Mevkiinde bulunan 3205,09 m² yüzölçümündeki 109 ada 1 sayılı parselin kadastro tespitinin iptali ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm katılan davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1989 yılında yapılıp 24.01.1991 tarihinde askı ilanı yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 14.09.2011 gününde oybirliği ile karar verildi.
