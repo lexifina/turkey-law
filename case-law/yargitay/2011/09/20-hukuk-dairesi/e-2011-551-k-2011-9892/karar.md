@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/551 E. , 2011/9892 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi birleşen dosya davacısı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... köyü 105 ada 282 parsel sayılı 5564,51 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı gerçek kişi adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman vasfında olduğu iddiasıyla, Hazine ise dava konusu taşınmazın devletin hüküm ve tasarrufu altında bulunan yerler ile kaçak ve yitik kişilerden kalma yerlerden olduğu iddiasıyla ayrı ayrı dava açmışlardır. Mahkemece, H.Y.U.Y.’nın 45. maddesi gereğince davalar birleştirilerek yapılan yargılama sonucunda, birleşen dosya davacısı Hazinenin açtığı davanın reddine, davacı ... Yönetiminin açtığı davanın kabulüne ve dava konusu Kahramanmaraş ili, ... ilçesi ... köyü, 105 ada 282 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm birleşen dosya davacısı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Yasaya göre yapılan orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 105 ada 282 parselin 6831 sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 14/09/2011 günü oybirliği ile karar verildi.
