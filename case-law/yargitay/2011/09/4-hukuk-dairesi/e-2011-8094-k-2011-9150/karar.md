@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/8094 E. , 2011/9150 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-EMANUİL FİTRİADİS VEKİLİ AVUKAT ATIF ...
+
+Davacı ... ve ... vekili Avukat ... ... tarafından, davalı Kadıköy Tapu Sicil Müdürlüğüne izafeten ... aleyhine 15/12/2009 gününde verilen dilekçe ile MK.'nun 1007. maddesinden kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumetten reddine dair verilen 09/12/2010 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tapu sicilinin tutulmasından dolayı uğranılan zararın, Devletin sorumluluğuna ilişkin Medeni Yasa'nın 1007. maddesi gereğince, ödetilmesi istemine ilişkindir. Yerel mahkemece, husumet yokluğu gerekçesiyle istem reddedilmiş; karar, davacılar vekili tarafından temyiz olunmuştur.
+Davacılar vekili, müvekkillerinin murisi ... eşi İstefan kızı ...'ın Kadıköy'de çok değerli arazileri bulunduğunu, bir kısım mirasçıların davacıları ve mirasbırakanı gizleyerek bu taşınmazların satılmasını sağladıklarını, öncelikle Kadıköydeki taşınmazların mahkemece tespit edilerek,bu taşınmazların sahte vekaletname veya ketmi verese yoluyla satışının yapılması nedeniyle Tapu Sicil Müdürlüğünün M.K. 1007 maddesi gereğince bu devirlerden sorumlu olduğunu belirterek tazminat talepli eldeki davayı açmıştır.
+Davalı vekili yazılı cevabında, dava konusu taşınmazın belirtilmediğini, Mahkemenin dava konusu taşınmazı resen belirlemek durumunda bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Yerel mahkemece husumet yokluğundan davanın reddine karar verilmiştir.Mahkemenin red gerekçesi yerinde olmakla birlikte ,bu gerekçe dava edilebilirlik ... yönünden geçerli olup davanın husumet yokluğundan reddedilmiş olması doğru değil isE de gerek davalı savunmasına ve gerekse dosya içeriğine göre davacının dava konusunu somutlaştırmaması itibariyle davanın reddi gerekmekte olduğundan ve bu durumda davacı dava konusunu somutlaştırdığında yeniden dava konusu edebilecek şekilde davanın reddedilerek sonuçlandırılmış olması doğrudur. O nedenle HUMK’nun 438/9. maddesi uyarınca gerekçe değiştirilerek karar onanmalıdır.
+SONUÇ: Açıklanan nedenlerle ve belirtilen gerekçeyle temyiz itirazlarının reddedilerek kararın ONANMASINA 15/09/2011 gününde oybirliğiyle karar verildi.
