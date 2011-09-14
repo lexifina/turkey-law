@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2011/10012 E. , 2011/418 K.
+
+"İçtihat Metni"
+
+Bankanın araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'nun 5237 sayılı Türk Ceza Kanunu'nun 158/1-f, 52/2.maddeleri uyarınca 3 yıl hapis ve 1000 Yeni Türk Lirası adli para cezası ile cezalandırılmasına dair ... Ağır Ceza Mahkemesinin 07/10/2008 tarihli ve 2008/28 esas, 2008/233 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 12/05/2010 gün ve 2010/5508/30400 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/06/2010 gün ve ... sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanığın, katılanın askerde bulunan oğlunun komutanı olduğunu söyleyip , parasını çaldırdığını zor durumda kaldığını gönderilecek paranın Yalova ... Bankası şubesinde bulunan kendi hesabına gönderilmesini sağladığı olayda, bankanın maddi bir varlığının kullanılmayıp ödeme vasıtası olması sebebiyle 5237 sayılı Kanun'un 157.maddesinde tanımlanan dolandırıcılık suçu gerçekleşmiş olup, 158.maddede yer alan nitelikli halin gerçekleşmediği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... Ağır Ceza Mahkemesinden verilen 07.10.2008 gün 2008/28 esas, 2008/233 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (c) bendi uyarınca aleyhe sonuç doğurmamak ve cezanın kişiselleştirilmesine yönelik diğer işlemlerin mahkemesi tarafından yapılmak üzere BOZULMASINA, dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 14.09.2011 gününde oybirliğiyle karar verildi.
