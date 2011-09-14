@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2011/8211 E. , 2011/13938 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Davaya konu teşkil eden fıstık bahçesi niteliğindeki taşınmaza gelir metoduna göre değer biçilmesinde ve irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Dosyada bulunan delil ve belgelere göre davalı idare vekilinin temyiz itirazları yerinde değildir.
+Davacı vekilinin temyizine gelince;
+Davanın mahiyeti gereği hükmedilen bedel üzerinden davacı lehine nisbi vekalet ücretine hükmedilmesi gerekirken maktu vekalet ücretine hükmedilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın, hüküm fıkrasının 4. bendinin çıkartılmasına, yerine (Davacı kendisini vekille temsil ettirmiş olduğundan Avukatlık Asgari Ücret Tarifesi gereğince takdiren 734,00-TL vekalet ücretinin davalı idareden alınarak davacıya verilmesine) şeklinde yeniden yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, aşağıda yazılı kalan onama harcının davalı idareden alınmasına, 14.09.2011 gününde oybirliğiyle karar verildi.
