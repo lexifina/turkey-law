@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1301 E. , 2011/10744 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketin müvekkili kurumun abonesi olduğunu, ödenmeyen su tüketim faturasının tahsili için başlatılan icra takibinin itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirketin ikametgahının ...’da bulunduğundan davanın yetkisiz mahkemede açıldığını, aboneliğe ait sayacın tüketim kaydetmediği gerekçesiyle değiştirildiğini, ancak daha önceki kullanıcı miktarına göre kıyasen geriye dönük haksız tahakkuk yapıldığını belirterek davanın usul ve esastan reddine ve % 40 tazminata karar verilmesini istemiştir.
+Mahkemece, davalı yanca icra dairesinin yetkisine itiraz edilmemiş ise de Sulh Hukuk Mahkemesi basit usul yargılamasına tabi olup, ilk itiraz olarak yetki itirazında bulunulduğu, HUMK.nun 9 ve B.K.nun 73.maddeleri gereğince ödemelerin .../...’ye yapıldığı gözetilerek yetkili icra dairesince yapılmış geçerli bir icra takibi olmadığı gerekçesiyle takibin yetkisiz icra dairesinde yapıldığından davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dava, su tüketim faturasının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Davalı, icra takibinde sadece borca itiraz etmiş, icra dairesinin yetkisine itiraz etmemiştir. İcra takibinde sadece borca itiraz edip, yetkiye itiraz etmeyen davalı icra dairesinin yetkisini kabul etmiş sayılır. Ne var ki, icra dairesinin yetkisine itiraz edilmemiş olması mahkemenin yetkisine itiraz edilmesine engel teşkil etmez. Bu durumda mahkemece genel hükümlere göre mahkemenin yetkisine yönelik itirazın incelenerek sonucuna göre bir karar verilmesi gerekirken icra dairesinin yetkisine itiraz bulunmadığı halde takibin yetkisiz icra dairesinde yapıldığı gerekçesiyle davanın reddi doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.09.2011 gününde oybirliğiyle karar verildi.
