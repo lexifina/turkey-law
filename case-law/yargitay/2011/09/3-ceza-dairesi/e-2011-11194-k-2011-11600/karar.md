@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/11194 E. , 2011/11600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün açıklanmasının geri bırakılıp bırakılmayacağı konusu; sanığın suç işleme hususundaki eğilimi ile birlikte; daha önce kasıtlı bir suçtan mahkum olmamış bulunması, suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi şartları ile birlikte değerlendirilip sonucuna göre karar verilmesi gerektiği düşünülmeden sanıkların olaydan pişmanlık duymadıkları denilmek suretiyle yeterli görülmeyen gerekçe ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu nedenlerle 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.09.2011 gününde oybirliğiyle karar verildi.
