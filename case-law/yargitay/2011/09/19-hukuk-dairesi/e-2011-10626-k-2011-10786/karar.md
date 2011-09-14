@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/10626 E. , 2011/10786 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin yetkisizliğine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı ile ileride yapacakları alışveriş için taşınmazların ipotek olarak verildiğini, müvekkili ile davalı arasında hiçbir ticari ilişki olmamasına rağmen ipoteklerin çözülmesi için icra takibi başlatıldığını belirterek müvekkilinin davalıya borçlu olmadığının tespitini, ipoteklerin fekkini takip dosyasının iptalini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin ...’da faaliyet gösteren ... Ltd.Şti. firmasına yüklü miktarda mal verdiğini, bu firmanın borcunu ödememesi üzerine başlatılan takip sırasında tarafların karşılıklı anlaşması sonucunda davaya konu ipoteklerin müvekkili lehine verildiğini savunarak davanın reddini istemiştir.
+Mahkemece, davanın mahiyeti itibariyle ...’da bulunan taşınmazlar üzerindeki ipoteğin kaldırılmasını da içerdiği, HUMK’nun 13/2.maddesi uyarınca bu konuda taşınmazın bulunduğu yer mahkemesinin yetkili olduğu, anılan yetki kuralının kamu düzenine ilişkin olup, yetki sözleşmesi ile başka yer mahkemesinin yetkili kılınamayacağı gerekçesiyle yetkisizlik kararı verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı, borçlu olmadığının tespiti ile ipoteğin fekkini talep etmiştir. İİK.nun 150. maddesine göre icra takibinden sonra ipoteğin iptali (fekki) davası açılması halinde İİK.nun 72. maddesi hükümleri kıyasen uygulanır. İcra takibinden sonra açılan menfi tespit davası icra takibinin yapıldığı yer mahkemesinde açılabileceğine (İİK md. 72) göre icra takibinin yapıldığı Adana Mahkemeleri yetkilidir. Bu durumda mahkemece işin esasına girilerek deliller değerlendirilip varılacak uygun sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.09.2011 gününde oybirliğiyle karar verildi.
