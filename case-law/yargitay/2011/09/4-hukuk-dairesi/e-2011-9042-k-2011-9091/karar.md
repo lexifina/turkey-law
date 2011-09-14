@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/9042 E. , 2011/9091 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... ... tarafından, davalı ... vd. aleyhine 14/08/2003 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 29/12/2009 günlü kararın Yargıtay’ca incelenmesi davalı ... ve ... vekili Avukat ... ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazına gelince; dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkin olup yerel mahkemece istemin bir bölümü kabul edilmiş, karar, davalılar tarafından temyiz edilmiştir.
+Davacılardan 1970 doğumlu ... ..., desteğin kızı olup olay tarihinde 33 yaşındadır. Yerel mahkemece benimsenen bilirkişi raporunda adı geçen davacının destek ile birlikte yaşadığı gerekçesiyle destek alacağı kabul edilip tazminat hesabı yapılmıştır. Dosya arasına konulan nüfus kayıt tablosuna göre, davacının desteğin ölüm gününde evli olduğu ve yaşına göre destek alabileceği yaş sınırını geçtiği anlaşıldığına göre, ölen babasından destek almadan yaşamını sürdürebileceğinin kabulü gerekir. Destek ile birlikte oturmak ... başına destekten yoksun kalma tazminatı isteme hakkı doğurmaz. Çalışmasını engelleyen bir özrü veya sağlık sorunu olduğu konusunda somut bir kanıt bulunmayan davacının destekten yoksun kaldığı kabul edilemez.
+Yerel mahkemece açıklanan olgular gözetilerek, davacılardan ... ...’nın destekten yoksun kalınan tazminat isteminin reddedilmesi gerekirken, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davalılar yararına BOZULMASINA; davalıların öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 14/09/2011 gününde oybirliğiyle karar verildi.
