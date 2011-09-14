@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/548 E. , 2011/9909 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü 126 ada 3 parsel sayılı 17781,02 m² yüzölçümündeki taşınmaz, senetsizden kazandırıcı zamanaşımı zilyetliğine dayanılarak tarla niteliğiyle davalı gerçek kişi adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altında olan yerlerden olduğu iddiası ile dava açmıştır. Katılan davacı ... Yönetimi ise 27/04/2010 tarihli dilekçe ile taşınmazın orman vasfında olduğu iddiasıyla davaya katılmıştır. Mahkemece, davacı Hazinenin açtığı davanın reddine, katılan davacı ... Yönetiminin açtığı davanın kabulüne ve dava konusu Kahramanmaraş ili, ... ilçesi ... köyü, 126 ada 3 parsel sayılı taşınmazın tespit tutanağının (kadastro tespitinin) iptali ile taşınmazın orman vasfıyla hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu belirlenerek hüküm kurulduğuna göre, mahkemece katılan davacı ... Yönetiminin davasının kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkemece “tespitin iptaline” karar verilmesi gerekirken “taşınmazın tespit tutanağının iptaline” denilmiş olması doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 3. bendinde yer alan “tespit tutanağının” kelimeleri kaldırılarak, bunun yerine “tespitinin” kelimesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 14/09/2011 günü oybirliği ile karar verildi.
