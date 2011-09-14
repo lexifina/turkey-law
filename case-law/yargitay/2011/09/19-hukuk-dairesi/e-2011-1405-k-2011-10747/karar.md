@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1405 E. , 2011/10747 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin davalıdan birer adet bilgisayar ve monitör satın aldığını, bedelinin nakden ödendiği halde müvekkili şirket aleyhine faturaya dayalı icra takibine girişildiğini, takibin kesinleştiğini, müvekkilinin davalıya borcunun bulunmadığını ileri sürerek takibe konu 1.534 TL bedelli faturadan dolayı müvekkilinin davalıya borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı hakkındaki takibin kesinleştiğini, fatura bedelinin ödenmediğini belirterek davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
+Mahkemece iddia, savunma, toplanan delilerle ve alınan bilirkişi raporu doğrultusunda takip ve davaya konu kapalı faturanın ödemeye ilişkin karine teşkil ettiği, fatura bedelinin davalı ticari defter ve kayıtlarında satış hasılatı olarak gözüktüğü, kapalı fatura bedelinin davacı yanca ödenmediğini iddia eden davalının bu iddiasını kanıtlayamadığı, davalı tarafından davacıya yemin teklifinde bulunulduğu, davacı yanca usulünce yeminin eda edildiği gerekçesiyle davanı kabulüne takibe konu 31.12.2006 tarih, 1.534 TL bedelli faturadan dolayı davacının davalıya borçlu olmadığının tespitine ve kötüniyet tazminatının reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.09.2011 gününde oybirliğiyle karar verildi.
