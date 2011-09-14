@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1085 E. , 2011/19981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanıkların yetkilisi olduğu şirketin 2004 ve 2005 takvim yıllarında sahte fatura ticareti yapmak amacıyla mükellefiyet tesis ettiren Nejat Atay’dan çok sayıda sahte fatura alarak kullandığı adı geçen kişinin aynı amaçla şebeke oluşturan Ahmet Dinç isimli şahsın yöneticiliğini yaptığı piyasaya sahte fatura satan organizasyon içerisinde bulunup bu şahıslarla birlikte hareket ettiğinin,anılan şahıslar hakkında vergi incelemeleri yapılıp soruşturma ve kovuşturmaların bulunduğunun,sahte fatura düzenleyen anılan kişi ve şahısların gerçek ticari faaliyetleri bulunmayıp bu sebeple düzenlenen faturaların da gerçeğe dayanmadığının iddia olunmasına,aynı hususların Nejat Atay hakkında düzenlenen 25.08.2006 tarihli basit rapor ile yine Ahmet Dinç ve Nejat Atay’ın kurdukları adi ortaklık şeklindeki yapılanma hakkında düzenlenen 17.09.2004 tarihli Vergi Tekniği rapor içeriğinden ve tüm dosya kapsamından anlaşılmasına göre;düzenleyen kişi ve firmaların faaliyetlerinin gerçek ticari faaliyete dayanmayıp piyasaya komisyon karşılığı sahte fatura sürmek amacıyla oluşturulması nedeniyle;kullanılan faturaların da sahte kabulü gerekeceği cihetle; yönetim kurulu üyesi olan sanıkların her yıl için fiilin oluşumundaki rolleri ve sorumlulukları da irdelenip mahkumiyetleri gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 14.09.2011 gününde oybirliği ile karar verildi.
