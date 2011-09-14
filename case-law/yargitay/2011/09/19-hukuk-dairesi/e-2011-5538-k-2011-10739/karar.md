@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/5538 E. , 2011/10739 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalılardan ... mirasçıları ... ve ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı ... ile vek. Av. ... ile davalı ... mirasçıları vek. Av. ... gelmiş, diğer davalılar tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan davacı asil ve avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalılardan ... mirasçıları ... ve ... vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalılardan ... mirasçıları ... ve ...'dan alınmasına, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 825,00.-TL. duruşma vekalet ücretinin davalılardan ... mirasçıları ... ve ...'dan alınarak davacıya ödenmesine, 14.09.2011 gününde oybirliğiyle karar verildi.
