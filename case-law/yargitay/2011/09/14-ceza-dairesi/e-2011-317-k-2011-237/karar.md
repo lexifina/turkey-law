@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/317 E. , 2011/237 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bafra Ağır Ceza Mahkemesinden verilen 23.11.2005 gün ve 2005/222 Esas, 2005/176 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece 5252 sayılı Kanunun 9/3. ve 5271 sayılı CMK.nun 34 ve 230. maddeleri uyarınca lehe olan hükmün önceki ve sonraki kanunların bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenmesi ve her iki kanunla ilgili uygulamanın denetime olanak verecek şekilde kararda gösterilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca tebliğname gibi BOZULMASINA, 15.09.2011 tarihinde oy birliği ile karar verildi.
