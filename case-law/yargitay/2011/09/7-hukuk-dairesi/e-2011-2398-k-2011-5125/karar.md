@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2398 E. , 2011/5125 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 07.10.2010 gün ve 2010/4988-5603 E.K sayılı ilamın tashihi karar yoluyla incelenmesi davacı ... ve arkadaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen ve onama nedenine ilişen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Sair karar düzeltme nedeni olarak ileri sürülen yönler ise davanın esasına ilişkin olup, bozma nedeni ile ilgisi bulunmamaktadır. Şu halde düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü muhakemeleri kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE aynı kanunun 442.maddesi hükmünce 185.00 TL para cezasının karar düzeltme isteğinde bulunan davacı ... ve arkadaşlarından alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 15.09.2011 gününde oybirliği ile karar verildi.
