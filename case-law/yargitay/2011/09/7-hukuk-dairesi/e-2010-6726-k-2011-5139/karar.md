@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6726 E. , 2011/5139 K.
+
+"İçtihat Metni"
+Dava ve temyize konu 101 ada 48 ve 84, 107 ada 79, 109 ada 38, 110 ada 72 ve 95, 102 ada 70 ve 117, 112 ada 81, 113 ada 121 ve 218 parsel sayılı taşınmazlara ait kadastro tespit tutanaklarının asılları ile ekleri, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.09.2011 gününde oybirliği ile karar verildi.
