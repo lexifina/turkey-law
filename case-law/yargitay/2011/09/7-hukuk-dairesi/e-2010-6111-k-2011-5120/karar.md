@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6111 E. , 2011/5120 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı-davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 102 ada 72 ve 73 parsel sayılı tarla niteliğinde sırasıyla 4561.44 m2 ve 15231.47 m2 yüzölçümündeki taşınmazlar 3402 sayılı Kadastro Kanununun 10/son fıkrası gereğince taşınmazlara uyan birden fazla tapu kaydı olduğu gerekçesiyle malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Mahkemece dava konusu taşınmazların davacı-davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı-davalı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere ve önceki tarihli, doğru temele dayanan ve hukuki değerini koruyan tapu kaydına değer verildiğine göre mahkemece yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı-davalı ...'un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.94 TL harcın hükmü temyiz edenden alınmasına 15.09.2011 gününde oybirliği ile karar verildi.
