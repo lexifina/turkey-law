@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4991 E. , 2011/8789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın bir kısım davalılar yönünden kabulüne karar verilmiş, hüküm davacı vekili ile bir kısım davalılar vekili tarafından temyiz edilmiştir. Y A R G I T A Y K A R A R I
+1-Bilirkişi raporunda değerlendirmeye alınan buğday ve samanı için 2004 yılına ilişkin kuru arazide dekar başına ortalama verim ve üretim giderleri ile kg başına ortalama satış fiyatlarını gösteren veri cetvelinin Armutlu İlçe Tarım Müdürlüğü'nden sorularak alınacak cevap yazısının dosya içerisine konulmasından,
+2-Tapu maliklerinden ...'ın mirasçılık belgesinin dosya içerisine konulmasından,
+3-Davalılardan ... ve ...'e mahkeme kararı ile temyiz dilekçesinin tebliği Tebligat Yasası'nın 21.maddesi ve Tüzüğün 28. maddesi hükümlerine uygun değildir. Bu nedenle adı geçen davalılara 7201 sayılı Tebligat Yasası ve Tüzükte öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek mahkeme kararı ile temyiz dilekçesinin tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+4-Davalılardan ... ... adına çıkarılan tebligatların adreste tanınmadığından bahisle iadesi üzerine tebligat parçasına "hakkındaki davanın husumet ehliyeti yokluğundan red edildiği bu nedenle karar ve temyiz dilekçesinin yeniden tebliğe çıkarılmadığı" yazılarak kararın ve temyiz dilekçesinin yeniden tebliğine ilişkin bir işlem yapılmadığı anlaşılmıştır. Mahkemece, adı geçen davalıya -hakkında hüküm kurulmuş olduğu da dikkate alınarak- 7201 sayılı Tebligat Yasasının 6099 sayılı Yasa ile değişik hükümleri ve ilgili yönetmelikler dikkate alınarak yönetmeliklere uygun olarak gerekçeli kararın ve temyiz dilekçesinin tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.09.2011 gününde oybirliğiyle karar verildi.
