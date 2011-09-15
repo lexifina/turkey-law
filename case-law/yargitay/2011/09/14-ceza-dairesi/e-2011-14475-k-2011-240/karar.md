@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14475 E. , 2011/240 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'nun bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Ereğli (Konya) Ağır Ceza Mahkemesinden verilen 21.09.2010 gün ve 2010/121 Esas, 2010/164 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı dosyayla ilgili olarak anılan mahkemece önceden kurulan 23.03.2006 tarihli hükme yönelik katılan ... vekilinin temyiz isteminde bulunmuş olması karşısında Yargıtay 8. Ceza Dairesinin bozma ilâmı sonrası sanıklar .... hakkında zamanaşımı süresi içerisinde mahkemesince bir karar verilmesi olanaklı görülmüştür.
+Delillerle iddia ve savunma tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 15.09.2011 tarihinde oybirliğiyle karar verildi.
