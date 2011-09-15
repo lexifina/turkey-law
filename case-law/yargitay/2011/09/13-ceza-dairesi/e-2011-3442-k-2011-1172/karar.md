@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/3442 E. , 2011/1172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın işyerinin kapısını kırdıktan sonra çekmecede bulunan kasanın anahtarını aldığı ve kasayı açtığı, işyerinde ve kasada birşey bulamadığı, akabinde herhangi bir şey almadan işyerinden ayrıldığı, sanığın eylemlerinin 765 sayılı TCY.nın 493/1-2-son, 61 ve 5237 sayılı TCK.nun 142/2-d, 35 maddelerine uyan suçları oluşturduğunun gözetilmemesi,
+2-5237 sayılı TCK.nun 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1-2. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eylemlerinin 142/2-d. maddesine uyan hırsızlığın yanında aynı yasanın 116/2-4 maddesinde tanımlanan geceleyin işyeri dokunulmazlığını bozma ve 151/1. maddesinde tanımlanan mala zarar verme suçlarını da oluşturduğunun düşünülmemesi,
+3-5237 sayılı TCK.nun 145.maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı yasaya özgü ayrı ve yeni bir kavram olduğu, yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği de gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği gözetilmeden yasal şartlar oluşmadığı halde cezadan indirim yapılması,
+4-5252 sayılı yasanın 9/3 maddesi uyarınca, sanık yararına olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, 765 sayılı TCK.na göre denetime olanak sağlayacak şekilde uygulanan yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenip uygulama yapılması gerekirken, yazılı şekilde eksik ve denetime olanak vermeyecek biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, sanığın ceza süresi yönünden kazanılmış hakkının gözetilmesine, 15.09.2011 tarihinde oybirliği ile karar verildi.
