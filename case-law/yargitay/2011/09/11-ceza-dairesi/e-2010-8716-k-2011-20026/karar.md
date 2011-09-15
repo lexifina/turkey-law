@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/8716 E. , 2011/20026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : Sanığın TCK.nun 240/1, 80. maddesi uyarınca 1 yıl 2 ay hapis ve 513 YTL adli p.c. ile cezalandırılmasına ve 1 yıl 2 ay memuriyetten yoksun kılınmasına dair.
+
+Pamukkale Üniversitesi Fen-Edebiyat Fakültesi Öğrenci İşleri bürosunda memur olan sanığın aynı fakültede öğrenci olan ...’nin 2003-2004 öğretim yılında çeşitli üniversitelerdeki yaz okullarına kayıt yaptırmadığı ve ders almadığı halde ders almış gibi sahte belgeler düzenlediği iddiasıyla açılan kamu davasında;aynı olay nedeniyle adı geçen ... hakkında Denizli 1. Asliye Ceza Mahkemesinin 04.10.2007 gün ve 2007/1 2007/448 karar sayılı dava dosyasında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün Dairemizin 03.05.2010 günlü kararıyla bozularak iade edildiği anlaşıldığından suç vasfının belirlenmesi bakımından dava dosyasının akıbeti araştırılıp olanak bulunması halinde anılan davaların birleştirilmesi aksi halde dosya celp ile özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı birer suretinin dosyaya intikali sağlanıp, toplanan tüm deliller birlikte değerlendirilip sanığın hukuki durumunun taktir ve tayini gerekirken eksik incelemeyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına 15.09.2011 gününde oybirliğiyle karar verildi.
