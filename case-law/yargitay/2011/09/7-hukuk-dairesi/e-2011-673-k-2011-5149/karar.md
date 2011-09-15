@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/673 E. , 2011/5149 K.
+
+"İçtihat Metni"
+Karar, davacı asil ... hüküm gününden sonra öldüğü belirtilerek Av.... tarafından temyiz edilmiştir.
+Davacı ...'ın ölüm gününü ve mirasçılarını gösterir mirasçılık belgesinin ve mirasçılardan alınmış vekaletname aslı veya onaylı örneklerinin hükmü temyiz eden Av. ...'dan istenilerek dosya içine konulması, ...'ın gerçekten ölüp ölmediğinin, mirasçılarının kimler olduğunun, mirasçıların hükmü temyiz eden avukata vekaletname verip vermediklerinin belgelendirilmesi, davacı ...'ın öldüğü belirlenmesine rağmen mirasçılarının adı geçen avukata vekaletname vermedikleri tespit edildiği takdirde mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca ... mirasçılarına yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.09.2011 gününde oybirliği ile karar verildi.
