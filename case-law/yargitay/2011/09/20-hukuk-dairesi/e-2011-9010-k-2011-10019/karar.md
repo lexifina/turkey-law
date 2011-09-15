@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/9010 E. , 2011/10019 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca incelenmesine gerek görülen;
+Dairenin 02.06.2009 tarihli geri çevirme kararında ... Köyüne ait en eski tarihli ve 1980'li yıllara ait memleket haritaları ile hava fotoğraflarının bulundukları yerlerden getirtilerek aplike yapılması istendiği halde orman ve fen bilirkişi tarafından ortak düzenlenen ek raporda; Harita Genel Komutanlığından getirtilen hava fotoğrafının tarihinin bilinmediği, ancak internet sitesinden 1992 yılına ait olduğunun anlaşıldığı, bu hava fotoğrafının küçük ölçekli olması ve yan bindirme olması sebebiyle aynalı stereoskop altında üç boyutlu görüntü elde edilmediğinden davalı yerin sağlıklı olarak tespit edilemediğini, Orman Kadastro Koordinatörlüğü arşivinde bulunan kesin tarihi tam bilinememekle birlikte 1960 ila 1980 yılları arasında çekilmiş olduğu söylenen hava fotoğrafının uygulandığı belirtilmiş olup geri çevirme kararımızın gerekleri yerine getirilmemiştir. Bu sebeple; ... köyüne ait en eski tarihli ve 1980'li yıllara ilişkin memleket haritaları ile hava fotoğrafları bulundukları yerlerden getirtildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek en eski tarihli ve 1980'li yıllara ait orijinal-renkli (renkli fotokopi) memleket haritaları ile hava fotoğraflarının - ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritaları ve hava fotoğraflarının ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, ayrıca hava fotoğrafları, kadastro paftası ile çakıştırılarak stereoskop aletiyle incelenerek, çekişmeli taşınmazın üzerinde neler gözüktüğünü belirtir şekilde müşterek imzalı rapor kendilerinden alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 15.09.2011 günü oybirliğiyle karar verildi.
