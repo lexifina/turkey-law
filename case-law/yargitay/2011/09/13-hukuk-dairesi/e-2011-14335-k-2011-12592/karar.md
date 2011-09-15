@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/14335 E. , 2011/12592 K.
+
+"İçtihat Metni"
+
+Temyiz istemi Yargıtay 4. Hukuk Dairesinin bozma kararı üzerine verilen hükme ilişkin olup, inceleme görevi anılan daireye aittir.
+SONUÇ:Dosyanın görevli Yargıtay Yüksek 4. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE,15.09.2011 gününde oybirliğiyle karar verildi.
