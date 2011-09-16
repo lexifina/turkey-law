@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/8675 E. , 2011/20066 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Uyarlama yargılaması sonunda; hükümlünün lehine olduğu değerlendirilen 765 sayılı TCK.nun 342/1, 80, 59.maddeleri ve CMUK 326.madde gereğince hükümlünün 1 yıl 8 ay hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca 765 ve 5237 sayılı TCK.nun hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasa belirlenip sonucuna göre hüküm kurulmuş, CMK'nın 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan hükümlü müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,ancak,
+Hükmün kesinleşmesinden sonra yürürlüğe giren yasa nedeniyle kesinleşmiş hükmün yeniden uyarlanması için yapılan yargılama giderinin hükümlüye yüklenemeyeceğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “hükümlünün sarfına neden olduğu 24,15 YTL. yargılama giderinin kendisinden alınmasına” ilişkin bölümün çıkartılarak, yerine “24,15 TL yargılama giderinin hazine üzerinde bırakılmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 16.09.2011 gününde oybirliğiyle karar verildi
