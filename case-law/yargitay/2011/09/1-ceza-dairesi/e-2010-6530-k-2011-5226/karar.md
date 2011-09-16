@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/6530 E. , 2011/5226 K.
+
+"İçtihat Metni"..., ..., ... ile ...'ı meşru savunma sınırlarını aşarak kasten öldürmekten sanık ...'nun bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AKSARAY) Ağır Ceza Mahkemesinden verilen 20/11/2009 gün ve 79/274 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın "meşru savunma sınırlarını aşarak maktuller ..., ..., ... ve ... 'u öldürme" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümlerde bir isabetsizlik görülmediğinden, sanıklar müdafiinin meşru savunmaya, hükmün açıklanmasının geriye bırakılması gerektiğine; müdahiller ... ve ... vekilinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 16/08/2011 gününde oybirliği ile karar verildi.
