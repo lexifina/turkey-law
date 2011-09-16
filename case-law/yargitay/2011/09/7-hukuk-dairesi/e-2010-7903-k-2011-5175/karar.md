@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7903 E. , 2011/5175 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 190 ada 3 ve 192 ada 1 parsel sayılı sırasıyla 9146.04 m2 ve 37849.44 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı Abdülmenaf Türköz adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş, hüküm; davacı ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazların ... Türköz’e ait olduğu, sağlığında taşınmazları davalı Abdülmenaf Türköz’e bağışlayarak zilyetliğini devrettiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hüküm yerinde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan ilam harcının mahsubu ile geriye kalan 6.85 TL. harcın hükmü temyiz eden davacıdan alınmasına 16.09.2011 gününde oybirliği ile karar verildi.
