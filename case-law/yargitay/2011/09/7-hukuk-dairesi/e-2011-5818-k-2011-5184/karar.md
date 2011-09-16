@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5818 E. , 2011/5184 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün kanun yararına bozulması Yargıtayca incelenmesi istenilmekle, dosya incelendi, gereği görüşüldü:
+110 ada 17 parsel sayılı taşınmaza ilişkin verilen hüküm kanun yararına bozulması talebi ile temyiz edilmiş 16.Hukuk Dairesinin 2010/7269-5714 E.K. sayılı ilamı ile dosya incelenmiş ilamda “mahkemenin 9.10.2008 tarihli tavzih şerhini içerir kararının taraflara tebliği ile temyiz süresinin beklenilmesi, temyiz edildiği takdirde Yargıtaya, kesinleşmesi halinde ise kanun yararına bozma istenildiği takdirde Dairemize gönderilmesi” gerektiği vurgulanmıştır. Az yukarıda değinilen Yargıtay Yüksek 16.Hukuk Dairesinin ilamı dikkate alındığında dosyanın Yargıtay 16.Hukuk Dairesine gönderilmesi gerekirken sehven dairemize gönderildiği anlaşılmakla dosyanın Yargıtay 16.Hukuk Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 16.09.2011 gününde oybirliği ile karar verildi.
