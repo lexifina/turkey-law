@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/15916 E. , 2011/20054 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Aykırı Davranmak
+HÜKÜM : Sanığın 2001 yılındaki eylemleri nedeniyle; 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80.maddeleri gereğince 21 ay hapis cezası ile cezalandırılması
+Sanığın 2002 yılındaki eylemleri nedeniyle; 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80.maddeleri gereğince 21 ay hapis cezası ile cezalandırılması
+Sanığın 2003 yılındaki eylemleri nedeniyle; 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80.maddeleri gereğince 21 ay hapis cezası ile cezalandırılması
+
+Sanık hakkında kamu davası açılan 2004 takvim yılında sahte fatura düzenlemek suçu ile ilgili olarak zamanaşımı içerisinde hüküm kurulması mümkün görülmüş olup, katılan idare vekilinin, Maliye Bakanlığı BAHUM’un 01.08.2008 gün ve 25989 sayılı “olur”una dayanarak, 04.08.2008 havale tarihli dilekçe ile temyizden vazgeçtiği anlaşılmakla, sanık müdafiin temyizine hasren yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “2001, 2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nın 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nın 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nın 102/4, 104/2 ve CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 16.09.2011 gününde oybirliğiyle karar verildi.
