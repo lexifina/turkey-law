@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/7363 E. , 2011/5214 K.
+
+"İçtihat Metni"...'ü kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (SİNCAN) İkinci Ağır Ceza Mahkemesinden verilen 24.02.2010 gün ve 17/28 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanığın, mağduru, hayati önemi bulunan vücut bölgelerini hedef seçerek, etkili mesafeden tabancayla ateş edip, üç isabet sonucu, safra kesesi, ince bağırsak, mide, karaciğer yaralanmasına ve hayati tehlike geçirmesine neden olacak şekilde yaralayarak öldürmeye teşebbüs etmesi sonucu, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zararın ağırlığı dikkate alınarak üst sınırdan bir ceza tayini yerine, yazılı şekilde 12 yıl hapis cezasına hükmolunarak eksik ceza tayini, aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın "öldürmeye teşebbüs" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 16.09.2011 gününde oybirliği ile karar verildi.
