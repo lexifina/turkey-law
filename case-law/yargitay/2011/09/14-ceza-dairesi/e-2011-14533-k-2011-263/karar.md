@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14533 E. , 2011/263 K.
+
+"İçtihat Metni"
+
+Silahla hürriyeti tahdit suçundan sanıklar ..., ..., ..., ..., ... ve ...’ın bozma üzerine yapılan yargılamaları sonunda; beraatlerine dair Erzincan Ağır Ceza Mahkemesinden verilen 25.04.2006 gün ve 2005/227 Esas, 2006/68 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa uygun kabule göre sanıkların eylemlerine uyan ihkâk-ı hak suçunun Kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi 30.07.2001 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8 maddeleri uyarınca sanıklar hakkında açılan davaların zamanaşımı nedeniyle DÜŞMESİNE, 19.09.2011 gününde oybirliğiyle karar verildi.
