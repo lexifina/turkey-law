@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3601 E. , 2011/4460 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ... hakkındaki davada İİK'nun 349/6.maddesi uyarınca şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ: Mahkemece yapılan yargılama sonucunda sanıklar hakkındaki davada, İİK'nun 349/6.maddesi uyarınca şikayet hakkının düşürülmesine karar verilmesine rağmen, kendisini vekil ile temsil ettiren sanıklar lehine vekalet ücretine hükmedilmemesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden, hüküm fıkrasına “Avukatlık asgari ücret tarifesine göre hesaplanan 175,00TL vekalet ücretinin müştekiden tahsiliyle sanıklara verilmesine” ifadesi eklenmek suretiyle 5320 sayılı Kanun’un 8.maddesi gereğince istem gibi hükmün düzeltilerek ONANMASINA, 19.09.2011 gününde oybirliği ile karar verildi.
