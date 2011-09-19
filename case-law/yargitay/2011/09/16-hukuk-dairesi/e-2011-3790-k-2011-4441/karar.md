@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3790 E. , 2011/4441 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçundan, sanık ...'nin beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179.ve TTK’nun 324.maddelerinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediği saptanmalıdır. Mahkemece borçlu şirkete ait ticari defter ve bilançolar getirtilip bu konuda bilirkişi marifetiyle inceleme yaptırılmadan, borçlunun taşınmazına haciz konmasına rağmen alacağın tahsili için işlem yapılmadığı ve suçun unsurlarının oluşmadığından bahisle eksik araştırma ve yanlış gerekçeyle sanığın beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 19.09.2011 gününde oybirliğiyle karar verildi.
