@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6551 E. , 2011/10060 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... beldesi ... mahallesi 322 ada 2, 21, 22, 23, 24 ve 25 parsel sayılı sırasıyla 129148,28 m2, 3747,44 m2, 2373,25 m2, 12349,54 m2, 4038,72 m2 ve 2827,43 m2 yüzölçümündeki taşınmazlardan 2, 24 ve 25 parseller ham toprak niteliğiyle Hazine, diğer parseller bağ niteliği ile belgesizden davalı kişiler adına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacı ... Yönetimi, taşınmazların orman olduğu iddiasıyla dava açmıştır. Mahkemece, 2 parsele yönelik davanın kısmen kabulüne, diğer parsellere yönelik davanın reddine ve dava konusu 21, 22, 23, 24 ve 25 parsellerin tespit gibi, 2 parselin ise (A)=120580,57 m2 kısmının tespit gibi, 2 parselin krokide (O1)=562,20 m2, (O2)1356,36 m2, (O3)=864,06 m2, (O4)=1811,85 m2 ve (O5)=3973,24 m2 kısımlarının orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 322 ada 2 parselin (A) bölümü ile diğer parsellerin tamamının orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19.09.2011 gününde oybirliği ile karar verildi.
