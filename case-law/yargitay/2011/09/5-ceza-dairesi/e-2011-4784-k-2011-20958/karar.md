@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/4784 E. , 2011/20958 K.
+
+"İçtihat Metni"
+
+Geceleyin kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık, geceleyin haksız yere elde bulundurulan anahtarla oto hırsızlığı, geceleyin konut dokunulmazlığını ihlal suçlarından sanık ...'in yargılanması sırasında; Gaziantep 9. Asliye Ceza Mahkemesiyle, İstanbul 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, davaların birlikte yürütülmesinde yarar görülmediğinden, Gaziantep 9. Asliye Ceza Mahkemesinin 2009/62 Esas sayılı dava dosyası ile İstanbul 2. Asliye Ceza Mahkemesinin 2009/533 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 2. Asliye Ceza Mahkemesinin 16.09.2010 gün ve 2009/533 E., 2010/668 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2011 tarihinde oybirliğiyle karar verildi.
