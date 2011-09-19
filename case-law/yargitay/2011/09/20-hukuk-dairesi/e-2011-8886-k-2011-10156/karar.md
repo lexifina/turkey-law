@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/8886 E. , 2011/10156 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+İzmit İlçesi ... Köyü 875 ada 29 parsel sayılı taşınmaz, 3402 sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde ... kızı ...'ın kullanımında olduğu belirtilerek hazine adına tespit edilmiştir. Davacı ..., dava konusu taşınmazın yüzölçümünün 117 m² eksik olduğundan yüzölçümünün düzeltilmesini talep etmiştir. Mahkemece, davacının aktif dava ehliyetinin bulunmadığı ve beyanlar hanesinde ismi geçen ...'ın davaya icazet vermemesi nedeniyle davanın AÇILMAMIŞ SAYILMASINA ve dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davalı Hazine tarafından vekalet ücretine yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ancak, davacının davası reddedildiğine göre, yasal hasım olan davalı hazinenin kendisini vekil ile temsil ettirmiş olması nedeniyle vekilin sarf ettiği emek ve mesai dikkate alınarak hazine lehine 3402 sayılı Yasanın 31. maddesi gereğince vekalet ücreti takdir edilmesi gerekirken vekalet ücretine hükmedilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 3. bendinden sonra gelmek üzere yeni bir dördüncü bend olarak "Davalı Hazine vekilinin sarf ettiği emek ve mesaisine karşılık 3402 sayılı Yasanın 31. maddesi uyarınca 150.-TL vekalet ücretinin davacılardan müteselsilen alınarak davalı Hazineye verilmesine,” cümlesinin yazılması suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19.09.2011 günü oybirliğiyle karar verildi.
