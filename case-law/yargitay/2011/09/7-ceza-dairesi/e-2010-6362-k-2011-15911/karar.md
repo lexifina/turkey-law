@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/6362 E. , 2011/15911 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraatlerine, dava konusu maddenin ve nakil aracının iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Her ne kadar sanıklar hakkında teşekkül halinde oluşturmak suretiyle kaçakçılık suçundan dava açılmış ise de, fiil tek olup sanıkların devamlılık arzetmeyen eylemleri nedeniyle toplu kaçakçılık uçunu işledikleri ve 4926 sayılı yasada toplu kaçakçılık için yalnızca tazmini nitelikte ağır para cezası öngörüldüğü cihetle zamanaşımını kesen en son işlem olan sanıkların savunmalarının alındığı 04.11.2004 ve 07.02.2005 tarihleri itibariyle, suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/4.maddesinde öngörülen 5 yıllık zamanaşımı süresinin temyiz inceleme gününde dolduğu anlaşılmakla müdahil idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, anılan madde uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, nakilde kullanılan dava konusu .... plakalı aracın sanığa İADESİNE, bu aracın ruhsat kaydındaki satılamaz, devredilemez şerhinin kaldırılmasına, suç tarihinde yürürlükte bulunan 4926 sayılı yasanın 3/e ve 4/e maddelerine aykırılık nedeniyle eşyanın müsaderesi öngörülmediğinden suça konu eşyanın gümrük mevzuatı çerçevesinde gerekli işlemler tamamlandıktan sonra sahibine İADESİNE, 19.09.2011 tarihinde oybirliğiyle karar verildi.
