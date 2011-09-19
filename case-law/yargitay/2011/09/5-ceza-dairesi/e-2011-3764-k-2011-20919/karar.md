@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2011/3764 E. , 2011/20919 K.
+
+"İçtihat Metni"
+
+İrtikap suçundan sanıklar ..., ... ve ...'ın yapılan yargılanmaları sonunda; eylemlerinin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetlerine dair, Sincan 1. Ağır Ceza Mahkemesinden verilen 19.10.2010 gün ve 2010/41 Esas, 2010/202 Karar sayılı hükümlerin Yargıtay'ca incelenmesi sanıklar müdafiileri, sanık ... ve C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Hükmolunan cezaların tutarı itibariyle sanıklar ... ve ... müdafiin duruşma isteminin CMUK.nun 318. maddesi uyarınca reddi ile incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCY.nın 257/1-2. madde-fıkralarında yer ... “kazanç” sözcüğünün “menfaat” olarak değiştirilmesi, bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi ve 3. fıkradaki suç için ayrı bir ceza ihdas edilmesi karşısında TCY.nın 7/2. madde-fıkrasındaki “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü gözetilerek, sanıkların hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar müdafiileri, sanık ... ve C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.09.2011 tarihinde oybirliğiyle karar verildi.
