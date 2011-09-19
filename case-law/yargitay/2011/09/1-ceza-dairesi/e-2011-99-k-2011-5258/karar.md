@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/99 E. , 2011/5258 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmeye teşebbüsten, yağmadan ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 29.04.2008 gün ve 128/155 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’nın nitelikli öldürmeye teşebbüs, nitelikli yağma ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ...’nın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 19.09.2011 gününde oybirliği ile karar verildi.
