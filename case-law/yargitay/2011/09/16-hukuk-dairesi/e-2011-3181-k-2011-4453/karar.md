@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3181 E. , 2011/4453 K.
+
+"İçtihat Metni"MAHKEMESİ :. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma düzeltilerek onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Ticareti terk hükümlerine muhalefet etmek suçuna yönelik olarak yapılan temyiz incelemesi sonunda;
+Ege Vergi Dairesi Müdürlüğünün 5.3.2010 tarih ve 6842 sayılı yazısı ile borçlu şirketin 31.12.2007 tarihi itibariyle ticareti re'sen terk işleminin yapıldığının bildirilmesi ve müşteki vekilinin, İİK'nun 347. maddesinde düzenlenen üç ay ve her halde bir yıllık süreler geçtikten sonra 15.10.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....beraatine" kısmı çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA,
+2- Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçuna yönelik olarak yapılan temyiz incelemesi sonunda;
+Müşteki vekili şikayet dilekçesinde sanığın İİK'nun 345/a maddesi uyarınca da cezalandırılmasını istediği halde bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle, hükmün istem gibi BOZULMASINA, 19.09.2011 gününde oybirliğiyle karar verildi.
