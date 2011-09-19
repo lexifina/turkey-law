@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/5378 E. , 2011/20895 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, kamu malına zarar verme suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; İzmir 2. Çocuk Ağır Ceza Mahkemesiyle, İzmir 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanıklar hakkında açılan kamu davası hakkında İzmir 10. Ağır Ceza Mahkemesince (CMK.nun 250. maddesiyle görevli) davaya bakmanın İzmir 2. Çocuk Ağır Ceza Mahkemesinin görevine girdiği gerekçesiyle görevsizlik kararı verildiği, İzmir 2. Çocuk Ağır Ceza Mahkemesince de davaya bakmanın İzmir Çocuk Mahkemesinin görevi olduğu gerekçesiyle görevsizlik kararı verilerek uyuşmazlığın çözümü için dosyanın Dairemize gönderildiği anlaşılmış ise de; İzmir Çocuk Mahkemesince bir karar verilmemiş olduğu, ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.09.2011 tarihinde oybirliğiyle karar verildi.
