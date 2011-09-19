@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7274 E. , 2011/5241 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davanın kapsamı, nitelik ve içeriği dikkate alındığında yerel mahkemece oluşturulan 21.09.2010 gün, 2010/40-248 E.K sayılı kısa kararla gerekçeli kararın çelişkili olduğu dosya kapsamı ile belirlenmiştir. Konuya ilişkin 10.4.1992 gün ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olması başlı başına bozma sebebi sayılacağı, öte yandan yerel mahkemenin bozmadan sonra önceki kararla bağlı olmaksızın, çelişikliği (tenakuzu) gidermek kaydı ile vicdani kanaatine göre hüküm oluşturacağı vurgulanmıştır. Bu olgular dikkate alındığında kısa kararla uyumlu olmak üzere (çelişiksiz) gerekçeli kararın oluşturulması zorunludur. Davacı Hazine'nin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin şimdilik incelenmesine yer olmadığına, 19.09.2011 gününde oybirliği ile karar verildi.
