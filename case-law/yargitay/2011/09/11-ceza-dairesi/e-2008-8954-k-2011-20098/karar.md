@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/8954 E. , 2011/20098 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM :Suçun özel belgede sahtecilik olduğunun kabulü ile; ZAMANAŞIMI NEDENİYLE ORTADAN KALDIRMA
+
+Suça konu senedin takibe konulduğu sırada unsurlarının tam olduğu ve resmi belge niteliğinde bulunduğunun kabulü ve zamanaşımı süresinin buna göre hesaplanması gerektiği gözetilmeden; yasal olmayan gerekçe ile belgenin özel belge sayılması gerektiğinden söz edilerek 765 sayılı TCK.nun 102/4,104/2 ve CMK.nun 223/8 maddeleri gereğince zamanaşımı nedeniyle davanın düşürülmesine karar verilmesi,
+Yasaya aykırı ve C.Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak 5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca, yüklenen resmi belgede sahtecilik suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan mahkumiyet hükmünün kurulduğu 04.02.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının 5237 sayılı TCK.nun 66/1-e maddesi uyarınca DÜŞÜRÜLMESİNE, 19.09.2011 gününde oybirliğiyle karar verildi.
