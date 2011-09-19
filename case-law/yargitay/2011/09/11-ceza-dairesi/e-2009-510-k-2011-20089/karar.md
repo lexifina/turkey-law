@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/510 E. , 2011/20089 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Nitelikli dlandırıcılık
+HÜKÜM : 765 Sayılı TCK 'nun 504/1, 80, 522, 59, .maddeleri gereğince 2 yıl 10 ay hapis ve 35.178.YTL Adli para cezası ile cezalandırılmalarına ilişkin
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 15.06.2006 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde beraat kararı verilmesi yasaya aykırı, katılan vekili ile sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı kanunun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve CMK.nun 223/8 maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.09.2011 gününde oybirliğiyle karar verildi.
