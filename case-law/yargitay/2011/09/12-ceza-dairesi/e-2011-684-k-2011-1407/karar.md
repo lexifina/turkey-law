@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/684 E. , 2011/1407 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ...’ün beraatine, 2-sanıklar ... ve ...’ın 765 sayılı TCK’nın 455/1-son, 59,72, 647 sayılı Kanunun 4. maddesi gereğince mahkümiyet.
+
+Taksirle öldürme suçundan sanık ...’ün beraatine, diğer sanıklar ... ve ...’ın mahkümiyetlerine ilişkin hükümler sanık ... müdafii ve Katılan Nuriye Küçük vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 455/1 maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4 maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 17.06.2003 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de, sanık ... hakkında 5271 sayılı CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, sanık ... müdafii ve Katılan Nuriye Küçük vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükümlerin gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davalarının DÜŞMESİNE, 19.09.2011 tarihinde yapılan müzakerede oybirliğiyle karar verildi.
