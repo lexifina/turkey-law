@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/4675 E. , 2011/9171 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :23.2.2011
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar Kayyum Temsilcisi Av. ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne, paydaşlığın satılarak giderilmesine karar verilmiş, hüküm davalılar kayyımı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına ve taşınmaza satış aşamasında yeniden değer takdir edilebileceğine göre temyiz eden davalılar kayyımı vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak mahkemece aynen bölünerek paylaşılamayacağı anlaşılan davalı taşınmazın satışına karar verilirken hüküm kısmında 492 sayılı Harçlar Yasası’nın 138. maddesinin sonuna eklenen fıkra gereğince yayımlanan Harçlar Yasası’nın Genel Tebliği 1 sayılı tarifesi uyarınca hüküm tarihi itibariyle satış bedeli üzerinden % 09,9 nispi karar harcı alınması gerekirken % 09 oranında harcın alınmasına karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında yarar görülmediğinden hüküm fıkrasından harçla ilgili “ ... binde 9...” ibaresinin kaldırılarak yerine “ ... % 09,9 ...” ibaresinin eklenmesi suretiyle hükmün HMUK’nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA ve taşınmazın (taşınmazların) satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına, 19.9.2011 tarihinde oybirliğiyle karar verildi.
