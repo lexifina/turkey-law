@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/91 E. , 2011/5289 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten, sanık ..., ...'ü kasten öldürmeye teşebbüsten ...'yi kasten yaralamaktan sanık ...'ün yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (GİRESUN) Ağır Ceza Mahkemesinden verilen 12/06/2008 gün ve 252/142 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii taraflarından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...’un yasal süreden sonra olan duruşmalı inceleme isteminin CMUK.nun 318.maddesi gereğince reddine karar verilmiştir.
+2- Katılan ... vekilinin isminin gerekçeli karar başlığında yazılmaması mahallinde ilavesi mümkün noksanlık olarak görülmüştür.
+3- Sanık ...’nın kasten insan öldürmeye teşebbüs, kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarından cezalandırılmasına ilişkin hükümler yönünden, yasal süresinde 13.06.2008 tarihinde sanık müdafii tarafından temyiz isteminde bulunulmuş ise de; sanığın cezaevinden gönderdiği 16.06.2008 tarihli dilekçe ile dosyasının onaylanmasına ilişkin istemi, Dairemizce de benimsenen Ceza Genel Kurulu’nun 5.2.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, temyiz isteminden vazgeçme niteliğinde kabul edildiğinden, sanık ... müdafinin temyiz itirazı ile sınırlı olarak yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...’un kasten insan öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta yönelen ve yerinde görülmeyen
+temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süreler gözönüne alındığında sanık ...’un ve ...’nın tahliye taleplerinin reddine, 19/ 09/ 2011 Gününde oybirliği ile karar verildi.
