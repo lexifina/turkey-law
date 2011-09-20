@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6652 E. , 2011/10259 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki zilyetlik şerhine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hazine adına orman sınırları dışına çıkarılan yerlerin 3402 sayılı Yasanın Ek 4. maddesi uyarınca yapılan kadastrosu sırasında, .... köyü 126 ada 5 ve 17 parsel sayılı sırasıyla 458,57 ve 215,83 m² yüzölçümündeki taşınmazlar 6831 sayılı Yasanın 2/B maddesi gereği orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden olması nedeniyle tarla niteliğiyle Hazine adına tespit edilmiş, tutanağın beyanlar hanesine 5 parsel üzerindeki tek katlı binanın ...'e ait olduğu ve taşınmazların 2009 yılından beri ...'in kullanımında olduğu yazılmıştır. Davacı ..., taşınmazların kendi kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece, 126 ada 5 parsel yönünden açılan davanın reddine, tesbit gibi tesciline, 126 ada 17 parsel sayılı taşınmaz yönünden açılan davanın kısmen kabulüne, kadastro tesbitinin iptaliyle, beyanlar hanesine “6831 saylı Yasanın 2/B maddesi gereğince orman sınırları dışarısına çıkarılan yerlerdendir. Taşınmazın 1/2'si ...'in ve 1/2'si ...'ın kullanımındadır.” ibarelerinin yazılmak suretiyle tarla niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... ile davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Hazine adına orman sınırları dışına çıkarılan yerlerin 5831 sayılı Yasa ile 3402 sayılı Yasaya eklenen ek 4. maddesi gereğince yapılan kadastro tespiti sırasında, tutanağın beyanlar hanesinde gösterilen zilyetlik şerhine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 20/09/2011 gününde oybirliği ile karar verildi.
