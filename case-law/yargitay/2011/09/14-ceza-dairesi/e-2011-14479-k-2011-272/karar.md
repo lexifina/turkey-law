@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/14479 E. , 2011/272 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılmaya teşebbüs, kasten yaralama, tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ... ile kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan sanıklar ..., ... ve ...’in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Salihli Ağır Ceza Mahkemesinden verilen 12.10.2010 gün ve 2010/192 Esas, 2010/274 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar Murat ve Mustafa müdafii ile sanıklar tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü;
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan hüküm kurulurken temel ceza üzerinden TCK.nun 109/3-a-b maddesi uyarınca artırım yapılması sırasında, artırım oranının 1 kat olarak uygulanması gerekirken 1/2 olarak tatbik edilip 6 yıl yerine 4 yıl 6 ay hapis cezasına hükmedilmek suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar Murat ve Mustafa müdafii ile sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.09.2011 tarihinde oybirliğiyle karar verildi.
