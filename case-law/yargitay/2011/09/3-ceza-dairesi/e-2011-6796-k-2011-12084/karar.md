@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/6796 E. , 2011/12084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nın 231/5. maddesinden sanıklar için hükmün açıklanmasınn geri bırakılması imkanı getirilmiştir. Objektif ve subjektif koşulları olan düzenlemeye göre cezaya ilişkin olanı, mahkemece belirlenen cezanın en çok 2 yıla kadar haips veya adli para cezası olmasıdır. Olayımzda bu koşulun gerçekleştiği anlaşılmıştır. Fail bakımndan aranın diğer koşullar ise; daha önceden kasıtlı bir suç işlememiş bulunması, yeniden suç işlemeyeceği konusunda kanaat gelmiş bulunmaı, kişilik özellikleri ile duruşmadaki tutum ve davranışları itibariyle bir cezaya hükmedilmesine gerek görülmemesi ve mağdurun veya kamunun uğradığ zararın tamamen giderilmesinden ibarettir. Yasa maddesinde belirtilen bu koşulların oluşup oluşmadığ ve bu hükmün uygulanıp uygulanmayacağı hakim tarafından her olayda değerlendirilip denetime imkan sağlayacak biçimde kararda gösterilmesi gerekmektedir.
+Somut olayımızda objektif koşulların oluştuğu, kararda ise 5271 sayıl CMK'nın 231. maddesinde faile ilişkin olarak öngörülen şartlardan hangisinin ya da hangilerinin oluşmadığna dair mahkemece denetime imkan verecek şekilde bir değerlendirme yapılp hükmün gerekçesinde gösterilmeden sadece "koşulları bulunmadığndan hükmün açıklanmasınn geri bırakılmasına yer olmadığına" şeklinde yetersiz gerekçeyle hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 20.09.2011 gününde oybirliğiyle karar verildi.
