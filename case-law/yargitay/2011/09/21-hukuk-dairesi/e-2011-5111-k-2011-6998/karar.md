@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2011/5111 E. , 2011/6998 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi(Müstemir Yetkili)
+
+Davacı, ... sigorta sicil numarasıyla geçen çalışmaların kendisine ait olmadığının tesbitiyle, bu çalışmaların iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının ... Sicil no ile 506 sayılı Yasa kapsamındaki çalışmalarının iptali ile bu çalışmanın davacıya ait olmadığının tespiti istemine ilişkindir.
+Mahkemece istemin kabulüne karar verilmiştir.
+Dava sonucu itibariyle davacının 506 sayılı Yasa kapsamında tesbit edilen hizmetlerinin iptaline yönelik olup, yasal dayanağı dava tarihinde yürürlükte olan 506 sayılı Yasa’nın 79/10. maddesi ile halen 5510 Sayılı yasanın 86. maddesi olan bu tür davalar için özel bir ispat yöntemi öngörmemiş ise de davanın niteliğinin kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olayda, davacının 10413451 SSK sicil no ile 01.04.1975 ile 13.12.1994 tarihleri arasında 14 farklı iş yerinden toplam 899 gün 506 sayılı Yasa kapsamında zorunlu sigortalı çalışmasının Kuruma bildirildiği ve bildirimlere uygun olarak primlerinin ödendiği, bu çalışmaların01.06.1986 ile 13.12.1994 tarihleri arasındaki 1986/2 dönemde 32 gün, 1986/3 dönem 9 gün, 1994/3 dönem 30 günlük kısmı ile aynı dönemde 01.01.1985 tarihinde başlayan ve 2008 yılına kadar kesintisiz devam eden 2926 sayılı Yasaya tabi Tarım ... sigortalılığı ile çakışması nedeni ile Tarım ... sigortalılığına geçerlilik kazandırmak amacıyla bu davayı açtığı görülmektedir. Davacının 506 sayılı Yasa kapsamında geçen ve Kuruma bildirilen çalışmaları ile ilgili kayıtların sahte olduğu veya hileli bir şekilde oluşturulduğuna yönelik bir iddia bulunmamaktadır. Ayrıca bu kayıtların aksi yine eşdeğer ./.
+-2-
+
+kayıtlarla kanıtlanması yönünde herhangi bir delil de ibraz edilmemiştir. Mahkemece yetersiz tanık beyanları ile sonuca gidildiği anlaşılmaktadır. Sigortalı olarak çalışmayan bir kişinin sigorta numarası da belirtilerek adına bildirimde bulunulması hayatın olağan akışına da aykırıdır. Bu nedenle mevcut deliller çalışmanın ve bildirimin iptali için yeterli olmadığından davanın reddi gerekirken kabulüne karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 20.09.2011 gününde oybirliğiyle karar verildi.
