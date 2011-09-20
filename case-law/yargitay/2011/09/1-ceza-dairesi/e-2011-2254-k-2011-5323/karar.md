@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2254 E. , 2011/5323 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten, ..., ... ile ...'ı silahla kasten yaralamaktan sanık ...'nün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) Onikinci Ağır Ceza Mahkemesinden verilen 22/04/2010 gün ve 235/169 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Hükmün başlığında, sanığın nüfusa kayıtlı olduğu mahallenin, "Kurtuluş" olarak ilavesi, mahallinde düzeltilmesi mümkün eksiklik olarak görülmüştür.
+2-Toplanan deliller karar yerinde incelenip, sanığın maktul ...'ı kasten öldürme, mağdurlar ..., ...ve ...'yi kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tüm suçlar bakımından takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, katılanlar ... ve ... vekilinin kasten öldürme suçunda haksız tahrik ve takdiri indirim hükümlerinin uygulanmaması gerektiğine, sanık müdafiinin tüm suçlar bakımından meşru savunma ve sınırının aşıldığına, haksız tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyiz incelemesine tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2011 gününde oybirliği ile karar verildi.
