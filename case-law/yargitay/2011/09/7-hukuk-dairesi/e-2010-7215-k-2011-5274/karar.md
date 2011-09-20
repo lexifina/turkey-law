@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7215 E. , 2011/5274 K.
+
+"İçtihat Metni"
+Davalılar ASAT Genel Müdürlüğü ile Optimum-Yenice İş Ortaklığı arasında imzalanan “Antalya Kanalizasyon Sistemi İnşaatı ve Su Şebekesi Rehabilitasyonu ve Projesi Bölge 3 İçme Suyu Şebekesi Yeni İnşaat Rehabilitasyonu ve Evsel Bağlantılar İnşaatı” işine (sözleşme W6-2/S24) ilişkin sözleşme ve eki teknik şartnamenin tam metninin aslı ya da onaylı örneklerinin davalı taraftan temini ile dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.09.2011 gününde oybirliği ile karar verildi.
