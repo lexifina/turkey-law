@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2011/5470 E. , 2011/10580 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 10.06.2004 gününde verilen dilekçe ile yüklenicinin temlikine ve muvazaa iddiasına dayalı tapu iptali ve tescil, ikinci kademede tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin davalılar ... İnş. Ltd. Şti., ..., ... ile ... yönünden kabulüne, diğer davalılar hakkındaki davanın reddine dair verilen 24.03.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 20.09.2011 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ile karşı taraftan davalılardan ... vekili Av.... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 825.00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...'ye verilmesine, 4077 sayılı Yasanın 23/II maddesi uyarınca davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.09.2011 tarihinde oybirliği ile karar verildi.
