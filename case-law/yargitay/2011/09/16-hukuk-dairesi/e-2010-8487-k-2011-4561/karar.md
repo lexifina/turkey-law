@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8487 E. , 2011/4561 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Komşu köyde ikamet eden yerel bilirkişiler, taraf tanıkları ve 3 kişilik ziraat mühendisi kurulu katılımı ile taşınmaz başında keşif yapılarak yerel bilirkişi ve tanıklardan taşınmazın öncesinin ne olduğu, kimin tarafından ne zamandan beri ve ne şekilde kullanıldığı, taşınmazın öncesinin mera olup olmadığı, bitişikteki mera parseli ile arasında ayırıcı unsurun bulunup bulunmadığı hususlarında beyanlarının alınması, tespite aykırı sonuca ulaşılması halinde tespit bilirkişileri tanık sıfatıyla dinlenerek aykırılığın giderilmesine çalışılması, ziraat bilirkişi kurulundan taşınmazın niteliğinin tarım arazisi mi yoksa mera mı olduğunu belirtir, fen bilirkişisinden de keşfi takibe imkan verir şekilde krokili rapor alınması, toplanan deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın reddine ve çekişme konusu 101 ada 17 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 21.09.2011 gününde oybirliği ile karar verildi.
