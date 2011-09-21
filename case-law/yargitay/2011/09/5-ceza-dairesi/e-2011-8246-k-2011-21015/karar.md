@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/8246 E. , 2011/21015 K.
+
+"İçtihat Metni"
+
+Mühür fekki suçundan sanık ...’nun yapılan yargılanması sonunda; atılı suçtan beraetine dair, İstanbul 15. Asliye Ceza Mahkemesinden verilen 16.11.2006 gün ve 2005/276 Esas, 2006/1187 Karar sayılı hükmün Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yargıtay 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanığın üzerine atılı suçun 765 sayılı TCK.nun 274/1. maddesinde öngörülen cezasının üst sınırı itibariyle aynı Yasanın 102/4 ve 104/2. maddelerinde belirlenen beş yıllık asli ve yedi yıl altı aylık ilave dava zamanaşımına tabi olduğu, 03.03.2004 olan suç tarihi ile inceleme günü arasında yedi yıl altı aylık ilave zamanaşımı süresinin gerçekleştiği gözetilerek, davanın zamanaşımı nedeniyle düşürülmesine karar verilmesi gerektiğinden ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Yasanın 8/1. maddeleri de gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca açılan kamu davasının zamanaşımı sebebiyle DÜŞÜRÜLMESİNE, 21.09.2011 tarihinde oybirliğiyle karar verildi.
