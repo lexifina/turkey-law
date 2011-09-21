@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2255 E. , 2011/11169 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılardan ... Tarım Ltd. Şti. vek. Av. ... gelmiş diğer davalı taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, ana bayisi ... Tarım Ltd. Şti. aracılığı ile davalı ... Tarım Ür. Ltd. Şti’ne karpuz fidesi satıp, bedelinin ödenmediğini belirterek, satış bedelinin tahsiline karar verilmesini talep etmiştir.
+Davalı .... Şti. vekili, müvekkilinin davacının bayisi olmadığını, hiçbir şirkete kefaleti bulunmadığını, diğer davalıyla bir ilgisinin de olmadığını belirterek davanın reddini savunmuştur.
+Davalı ... Tarım Ltd. Şti. vekili, müvekkilinin borcunun bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, 6 adet fatura karşılığında fidelerin ... Tarım Ltd. Şti’ne teslim edildiği, 14.2.2006 tarihli tahsilat makbuzundaki iki adet çekin ... Ltd. Şti’nin defterinde kendi ödemesi gibi kaydedildiği, çeklerin davacı tarafından tahsil edildiği, ancak davacının bu çekleri başka bir hukuki ilişki nedeniyle aldığını savunmuş ise de bu hususu kanıtlayamadığı, çeklerin teslim edilen fidelerin karşılığı olduğu belirtilerek davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı .... Şti. yararına takdir edilen 825,00.-TL. duruşma vekalet ücretinin davacıdan alınarak davalı .... Şti.'ne ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.09.2011 gününde oybirliğiyle karar verildi.
