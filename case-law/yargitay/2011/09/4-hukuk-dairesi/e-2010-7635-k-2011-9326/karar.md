@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/7635 E. , 2011/9326 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... aleyhine 04/01/2008 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 12/01/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince; dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davaya konu takip talebinde 50.000,00-TL asıl alacağın takip tarihinden itibaren yıllık % 38 faizi ile birlikte tahsili talep edilmiş; mahkemece takibin devamına karar verilmiştir. Takibe konu alacak haksız eylemden kaynaklanmakta olup, yasal faiz yürütülmesi gerekir. Mahkemece, bu yön göz önünde tutulmaksızın karar verilmesi doğru görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün 1 numaralı bendinin çıkarılarak yerine “ Davacının davasının KISMEN KABULÜ ile; Gelendost İcra Müdürlüğünün 2005/202 E. sayılı dosyasında asıl alacağa ilişkin takibe yapılan itirazın İPTALİNE, asıl alacak miktarına takip tarihinden itibaren yürütülecek yasal faiziyle birlikte DEVAMINA” cümlesinin yazılmasına; diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 21/09/2011 gününde oybirliğiyle karar verildi.
