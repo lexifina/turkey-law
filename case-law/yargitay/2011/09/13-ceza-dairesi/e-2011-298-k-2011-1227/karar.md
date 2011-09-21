@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/298 E. , 2011/1227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5252 sayılı yasanın 9/3 maddesi uyarınca hükümlü yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiğinin ve 5237 sayılı TCY’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 491/4 maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı yasanın 116/1-4 maddesine uyan geceleyin konut dokunulmazlığını bozma ve 151/1 maddesine uyan mala zarar verme suçlarını da oluşturduğunun gözetilmemesi her durumda 765 sayılı TCK’nun lehe olması nedeniyle sonuca etkili görülmemiştir.
+Suç tarihinde müştekinin balkon kapısının muhkem olmayan pencere camını anahtar hizasından kıran sanığın, bu yerden elini sokup balkon kapısının arkasında bulunan anahtarı kullanarak kapıyı açıp içeri girdiğinin anlaşılması karşısında, eylemin TCK 493/2 maddesine uyduğu gözetilmeden, aynı yasanın 491/4 maddesiyle uygulama yapılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5275 sayılı Yasanın 122.maddesi ile 647 sayılı Yasanın yürürlükten kaldırılmış olması karşısında; hükmolunan para cezasının süresinde ödenmemesi halinde gecikme zammı uygulamasına karar verilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, sanık hakkında hükmedilen gecikme zammına ilişkin kısmın hükümden çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,21.09.2011 gününde oybirliğiyle karar verildi.
