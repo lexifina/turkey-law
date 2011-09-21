@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/7225 E. , 2011/5381 K.
+
+"İçtihat Metni"Çocuk yaştaki ...'yu öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (İSTANBUL) Yirminci Ağır Ceza Mahkemesinden verilen 25/12/2009 gün ve 371/322 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1.a)Sanığın, bıçakla mağdurun göğüs bölgesine bir defa vurup kalpte sağ koroner arterin bir dalını kesilmesi, kalpte tamponed gelişmesi ve sağ ventrikülde yaralanma meydana getirdiği, katılanın hayati tehlike geçirdiği olayda, teşebbüs nedeni ile 13 ila 20 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen zararın ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayini yerine 13 yıl hapis cezasına hükmedilerek eksik ceza tayini;
+b)Mağdur ...'tan sanığa yönelik haksız eylem oluşturan bir söz ve davranış bulunmadığı halde sanık hakkında tahrik hükümlerinin uygulanması sureti ile eksik ceza tayini;
+Aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, teşebbüse, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta ve tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2011 gününde oybirliği ile karar verildi.
