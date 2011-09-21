@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7371 E. , 2011/5307 K.
+
+"İçtihat Metni"
+1- Davacılar vekili Av.... ün, ..., ...ve ...'den alınmış vekaletnameleri varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek hükmün davacılar ..., ve ...'ye 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi,
+2- Katılan davacı ...'nun vekili Av. ....'e aleyindeki mahkeme hükmünün tebliğine dair tebliğ belgesi dosya içerisinde bulunmamaktadır. Katılan davacı ... vekili Av. ....e mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması, edilmediğinin belirlenmesi halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.09.2011 gününde oybirliği ile karar verildi.
