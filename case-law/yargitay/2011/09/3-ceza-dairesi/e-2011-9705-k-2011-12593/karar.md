@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/9705 E. , 2011/12593 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Ceza Verilmesine Yer olmadığında dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık ...'in savunmasının alındığı 13.10.2004 tarihi ile inceleme tarihi arasında 765 Sayılı TCK'nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının dolduğu anlaşıldığından hükmün bu nedenle BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının CMUK'nun 322/1. ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 21.09.2011 gününde oybirliğiyle karar verildi.
