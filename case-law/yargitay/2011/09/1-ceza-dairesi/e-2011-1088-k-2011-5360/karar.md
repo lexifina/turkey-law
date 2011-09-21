@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1088 E. , 2011/5360 K.
+
+"İçtihat Metni"
+..., ..., ..., ...'u kasten öldürmekten, ... 'u öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 15.09.2008 gün ve 92/322 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık müdafi ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın maktuller ..., ..., ... ve ...’u kasten öldürme ve mağdur ... ’u kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin mağdur ...’e yönelik eylemde suç vasfına, maktuller ... ve ...’e yönelik eylemlerde tahrikin varlığına, maktuller ... ve ...’e yönelik eylemlerde olası kastın tartışılması gerektiğine, 62.maddenin uygulanması zorunluluğuna, lehe hükümlerin uygulanmadığına vesaireye ilişen, Cumhuriyet Savcısının maktuller ... ve ...’e yönelik eylemlerde tahrikin uygulanması gerektiğine, müdahiller vekilinin delillerin takdirinde hata yapıldığına, eksik soruşturma ile karar verildiğine, suçların vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2011 gününde oybirliği ile karar verildi.
