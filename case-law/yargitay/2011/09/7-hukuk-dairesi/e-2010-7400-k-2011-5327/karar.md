@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7400 E. , 2011/5327 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 131 ada 24 parsel sayılı 9670.23 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalılar ... ile ... adına tespit edilmiştir. Davacı Hazine ayrı tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 131 ada 24 parsel sayılı taşınmazın davacı Hazine'nin tutunduğu idari yolla oluşan 13.09.1984 tarih 5 ve 6 nolu tapu kayıtlarının kapsamında kalmadığı, davalıların tutunduğu ve tespite esas alınan Haziran 1331 tarih 2 sayılı sicilden gelen 09.09.1961 tarih 8 sayılı tapu kaydının kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.09.2011 gününde oybirliği ile karar verildi.
