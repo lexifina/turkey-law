@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2011/5422 E. , 2011/10788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.01.2006 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 19.01.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 20.09.2011 günü için yapılan tebligat üzerine temyiz eden davacı ... ile vekili Av.... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine, Dairemiz bozma ilamına uygun hüküm kurulmuş olmasına ve özellikle dava dışı Kooperatif Yönetim Kurulunun 01.10.1997 tarihli 140 sayılı kararının davacının kooperatif üyeliğinden ihracına, taşınmazı davalıya satan yine dava dışı ...’un üyeliğine kabulüne ilişkin bulunmasına, bu kararda münhasıran bayi olan ...’a davacıya önceden tahsisi yapılan bağımsız bölümün tahsis edildiği hususunun yazılı bulunmamasına göre davacının bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 22.09.2011 tarihinde oybirliği ile karar verildi.
