@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/3999 E. , 2011/5371 K.
+
+"İçtihat Metni"
+Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya Dairemize gönderilmiştir.
+1-Dava konusu 122 ada 143 ve 149 parsel sayılı taşınmazlara ait tutanak asılları bu dosyadan tefrikle oluşan 2001/10 ve 11 sayılı dava dosyalarında bulunmamaktadır. Bu dosyalar da karar verilmiş olması nazara alınarak tutanak asıllarının davalıdır şerhi verilerek Tapu Sicil Müdürlüğünden getirtilmesi,
+2-Davacı ... vekille temsil edilmediği halde usule aykırı şekilde karar tebliği vekile yapılmıştır. Bu nedenle davacı ...'e 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+3-Dava konusu taşınmazlara komşu olan 122 ada 135 parsel sayılı taşınmazın dayanağı Eylül 1317 tarih 16 ve 21.4.1987 tarih 21 sayılı 122 ada 150 parsel sayılı taşınmazın dayanağı olan Mayıs 1323 tarih 20 sayılı tapu kayıtlarının tedavülleri, varsa haritaları ile birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.09.2011 gününde oybirliği ile karar verildi.
