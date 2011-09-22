@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2011/9489 E. , 2011/14607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın Karayolları Genel Müdürlüğü yönünden husumetten reddine, birleşen davanın davalısı İstanbul Büyükşehir Belediye Başkanlığı yönünden kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalılardan İstanbul Büyükşehir Belediye Başkanlığı vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, verilen karar birleşen davanın davalısı İstanbul Büyükşehir Belediye Başkanlığı vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Dava konusu taşınmazların el atılarak yol yapılan bölümlerinin davalı Karayolları Genel Müdürlüğünce; diğer davalı İstanbul Büyükşehir Belediye Başkanlığı arasında yapılan 08.11.2004 tarihli "Karayolları Genel Müdürlüğü'nün ağından çıkarılarak İstanbul Büyükşehir Belediye Başkanlığına devredilecek yollar ve kavşaklar" hakkındaki devir protokolü gereğince 21.02.2005'de İstanbul Büyükşehir Belediye Başkanlığına devredilmiş yollardan olduğu anlaşılmakla, davalı Karayolları Genel Müdürlüğü aleyhine açılan davanın husumetten reddine, diğer davalı İstanbul Büyükşehir Belediye Başkanlığı yönünden kabulüne, tespit edilen bedelin bu davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı İstanbul Büyükşehir Belediye Başkanlığı vekilinin temyiz itirazı yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22.09.2011 gününde oybirliğiyle karar verildi.
