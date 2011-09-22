@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/4463 E. , 2011/21075 K.
+
+"İçtihat Metni"
+
+İhaleye fesat karıştırma, edimin ifasına fesat karıştırma, resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından sanıklar ... ... ... ve suç ortaklarının yargılanmaları sırasında; Karabük Ağır Ceza Mahkemesiyle, Ankara 11. Ağır Ceza Mahkemesi (CMK.nun 250. md. ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemede görülmekte olan davaların suç tarihleri, yeri ve sanıkları (... ... ... dışındaki) ile olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde fiili ve hukuki yarar bulunmamasına göre mevcut davaların BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Karabük Ağır Ceza Mahkemesinin 20/07/2010 gün ve 2009/147 E. 2010/162 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her iki mahkemenin kendi dosyaları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2011 tarihinde oybirliğiyle karar verildi.
