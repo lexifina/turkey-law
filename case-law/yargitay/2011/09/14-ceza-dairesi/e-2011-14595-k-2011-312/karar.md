@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14595 E. , 2011/312 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit ve şartlı tehdit suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan beraatine dair İncirliova Asliye Ceza Mahkemesinden verilen 01.02.2007 gün ve 2005/41 Esas, 2007/7 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat edilen hürriyeti tahdit ve şartlı tehdit suçlarının lehe kanun maddelerinde öngörülen cezaların üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tâbi olduğu ve atılı suçlardan dolayı açılan kamu davalarında beraat eden sanığın mahkemece ifadesinin alındığı 28.02.2006 tarihinden inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 22.09.2011 tarihinde oybirliğiyle karar verildi.
