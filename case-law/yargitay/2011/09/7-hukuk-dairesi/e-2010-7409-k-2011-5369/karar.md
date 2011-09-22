@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7409 E. , 2011/5369 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 333 parsel sayılı 2248 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak ... mirasçısı olan ... ve paydaşları adlarına tespit edilmiştir. Davacılar ... ve ... miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın komisyon kararı gibi tapuya tesciline karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+Dava konusu 333 parsel sayılı taşınmazın davacıların miras bırakanı ... ’in davalıların miras bırakanı ... ’a satarak zilyetliğini devrettiği, satış tarihinden itibaren taşınmaza ... mirasçıları olan davalıların zilyet olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hüküm yerinde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... ve ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL. harcın davacılardan alınmasına, 22.09.2011 gününde oybirliği ile karar verildi.
