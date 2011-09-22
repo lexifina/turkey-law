@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/4547 E. , 2011/20211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport ve ruhsatnamelerde sahtecilik
+HÜKÜM : 765 s.y.TCK'nın 350/3.mad.ge.2 kez 1'er sene hapis cezası ve neticede TCK'nın 71.mad.ge.2 sene hapis cezasına ilişkin.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “sahte pasaport ve nüfus cüzdanı kullanma” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 23.06.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında sahte pasaport ve nüfus cüzdanı kullanma suçlarından açılan kamu davasının 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 22.09.2011 gününde oybirliğiyle karar verildi.
