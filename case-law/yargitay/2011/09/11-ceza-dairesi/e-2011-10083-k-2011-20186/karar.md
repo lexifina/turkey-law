@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/10083 E. , 2011/20186 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 1- Sanık ..., Sanık ...: TCK 204/1, 43/1, 62, 53/1-2, 63 m. uyarınca 2 yıl 9 ay 10 gün hapis.
+
+I-Sanık ... ve ... haklarında kurulan mahkumiyet hükümlerine yönelik adı geçen sanıklar müdafileri ile katılan vekilinin temyiz itirazlarının incelenmesinde:
+Hükmolunan ceza miktarları nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında bozma üzerine toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan katılan vekilinin bir sebebe dayanmayan, sanıklar müdafiilerinin sübutun bulunmadığına, eksik inceleme yapıldığına, suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasa uygun bulunan hükmün ONANMASINA,
+II-Diğer sanıklar hakkında kurulan mahkumiyet hükümlerine yönelen katılan vekili ile sanıklar müdafiilerinin temyiz itirazlarına gelince;
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin sübutun bulunmadığına, suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeye sair temyiz itirazlarının reddine; ancak:
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK.nun 231 ve TCK. nun 7/2. maddeleri gereğince, sanıklar hakkında “hükmün açıklanmasının geri bırakılması” kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ile sanıkların müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 22.09.2011 gününde oybirliğiyle karar verildi.
