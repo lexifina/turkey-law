@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2011/5647 E. , 2011/10784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 30.01.2006 gününde verilen dilekçe ile meranın aidiyetinin tespiti istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; davanın kabulüne dair verilen 22.02.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 20.09.2011 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av.... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriği ile hükmüne uyulan Dairemiz bozma kararı doğrultusunda karar verilmesine, Dairemizce ortak kullanmanın varlığının sadece 14.09.1964 tarihli, 1961/38-1964/77 sayılı aynı yer asliye hukuk mahkemesi ilamı değil, diğer bütün deliller de değerlendirilerek hüküm kurulmuş olmasına göre davalının bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, 825,00 TL Yargıtay duruşma vekalet ücretinin temyiz eden davalıdan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 22.09.2011 tarihinde oybirliği ile karar verildi.
