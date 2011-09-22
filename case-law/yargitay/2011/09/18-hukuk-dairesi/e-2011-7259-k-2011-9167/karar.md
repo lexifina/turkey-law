@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/7259 E. , 2011/9167 K.
+
+"İçtihat Metni"Davacı DSİ Genel Müdürlüğü ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Altıntaş Asliye Hukuk Mahkemesinden verilen 28.05.2010 günlü ve 2010/41-57 sayılı hükmün davacı temyizi yönünden temyiz isteminin süreden reddi, davalı temyizi yönünden onanması hakkında Dairece verilen 11.04.2011 günlü ve 2011/3293-4871 sayılı ilama karşı, davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Yerel mahkemece verilen gerekçeli kararın davacı vekili tarafından temyizine ilişkin dilekçenin süresi içerisinde mahkemeye verilip havale ettirildiği, ancak mahkeme kaleminde uyap sisteminde temyiz defterine süre dolduktan sonra kaydedildiği dosyada mevcut tutanaktan anlaşıldığı ve böylece deftere geç kayıttan dolayı temyiz edene yüklenecek herhangi bir kusur bulunmadığı ve davacı vekilinin temyizinin süresinde olduğu bu kez yapılan incelemeden anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 11.04.2011 gün ve 2011/3293-4871 sayılı kararında davacı vekilinin temyiz isteminin reddine ilişkin kısmının kaldırılmasına karar verilip dosya içindeki tüm kağıtların yeniden incelenmesi sonucunda;
+Mahkemece yaptırılan bilirkişi incelemesi sonucunda düzenlenen rapor yasa hükümlerine uygundur.
+Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri esas alınarak bilimsel yöntemle değerinin belirlenmesinde ve buna göre adil ve hakkaniyete uygun bir kamulaştırma bedeli tespitinde isabetsizlik görülmemiştir.
+Bu itibarla temyiz itirazları yerinde görülmediğinden reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 22.09.2011 gününde oybirliğiyle karar verildi.
