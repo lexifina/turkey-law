@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/8241 E. , 2011/21105 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, İzmir 9. Asliye Ceza Mahkemesinden verilen 25.09.2006 gün ve 2003/976 Esas, 2006/564 Karar sayılı hükmün Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelendi;
+Katılan vekilinin yüzüne karşı verilen hükmü 1412 sayılı CMUK.nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra sanık ... yönünden 28.11.2006 havale tarihli dilekçe ile temyiz ettiği anlaşılmakla bu sanıkla ilgili vaki temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİYLE, incelemenin sanık ... hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığa isnat olunan suçun yasa maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sanığın 28.11.2005 olan sorgu tarihi ile inceleme günü arasında bu sürenin dolduğu anlaşıldığından, 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 22.09.2011 tarihinde oybirliğiyle karar verildi.
