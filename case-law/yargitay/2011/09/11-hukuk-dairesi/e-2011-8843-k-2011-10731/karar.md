@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/8843 E. , 2011/10731 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 11.Asliye Ticaret Mahkemesi’nce verilen 25.12.2008 gün ve 2006/641 - 2008/677 sayılı kararı onayan Daire’nin 15.03.2011 gün ve 2009/4273 - 2011/2718 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının 82.487 ABD Doları değerindeki 62 koli 806 kg. ağırlığındaki hard diskleri İstanbul'dan Hollanda'ya taşımayı üstlendiğini, yolda sürücünün dinlendiği otoparkta bu malların çalındığını belirterek, alıcısına teslim etmediğini, kusuru ile yükün çalınmasına neden olan davalı taşıyıcının davacının zarara uğramasına neden olduğunu ileri sürerek, malların değeri olan 82.487 ABD Doları'nın faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, hırsızlık olayında müvekkilinin kusuru bulunmadığını, taşınan malların arızalı olması nedeniyle iade edildiğini ve hiçbir ekonomik değerinin bulunmadığını, kaldı ki taşıyanın CMR sigortası bedeli ile sınırlı sorumlu olduğunu ve davacıya bu bedelin ödendiğini belirterek, davanın reddini savunmuştur.
+Mahkemenin davanın reddine dair verdiği kararının Dairemizce onanması üzerine, davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 22.09.2011 tarihinde oybirliğiyle karar verildi.
