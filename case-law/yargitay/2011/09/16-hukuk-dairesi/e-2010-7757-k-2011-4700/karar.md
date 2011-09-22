@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7757 E. , 2011/4700 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 141 ada 196 ve 197 parsel sayılı 7725,83 ve 7854,40 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece, yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazların kadastro tespitlerinin iptali ile 141 ada 196 sayılı parselin tamamı ve 197 parselin fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün 141 ada 22 sayılı parsele ilave edilmek sureti ile davacı adına tesciline, 141 ada 197 sayılı parselin kalan bölümünün davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava konusu 196 sayılı parselin tamamı ile dava konusu 197 sayılı parselin temyize konu edilen (A) bölümünün tarım arazisi olduğu ve bu taşınmazlar üzerinde davacı taraf yararına tespit günü itibari ile 3402 sayılı Yasa'nın 14. maddesinde de düzenlenen zilyetlikle edinme koşullarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen bilirkişi ve tanık beyanları, uzman bilirkişi raporu ile belirlendiğine göre oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 22.09.2011 gününde oybirliğiyle karar verildi.
