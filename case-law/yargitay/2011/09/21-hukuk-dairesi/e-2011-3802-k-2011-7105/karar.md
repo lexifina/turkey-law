@@ -1,0 +1,23 @@
+(Kapatılan)21. Hukuk Dairesi 2011/3802 E. , 2011/7105 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 1994 yılından itibaren 2926 sayılı Yasa kapsamında Tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının tüm davacının diğer temyiz itirazlarının reddi gerekir.
+2-Dava, davacının tarımsal faaliyeti nedeniyle sattığı ürün bedelinden ilk ... prim kesintisinin yapıldığı tarihi takip eden aybaşından tescil tarihi olan 01.02.2001 tarihleri arasında 2926 sayılı Yasa’ya tabi tarım ... sigortalısı olduğunun tespiti istemine ilişkindir.
+Mahkemece davacının 01.01.1997-28.02.1997, 01.06.1999-30.06.1999 tarihleri arasında tarım ... sigortalısı olduğunun tesbitine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 2926 sayılı Yasa’da 506 sayılı Yasa’nın 79.maddesine koşut geçmiş tarım ... hizmetlerinin tesbitine ilişkin bir düzenleme mevcut değildir. 2926 sayılı Yasa’nın 7. maddesi hükmüne göre, bu yasaya göre sigortalı sayılanlar, sigortalı sayıldıkları tarihten itibaren en geç üç ay içinde Kurum’a başvurarak kayıt ve tescillerini yaptırmak zorundadırlar. Anılan Yasa’nın 5. maddesi ile 7. madde de belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takip eden aybaşından itibaren başlayacağı hükmü getirilmiştir. 2926 sayılı Yasa’nın 2. ve 3. maddeleri kapsamında, kendi nam ve hesabına tarımsal faaliyette bulunanlardan yasanın uygulanma tarihinde 50 yaşını dolduran kadınlarla, 55 yaşını dolduran erkekler dışındakiler bakımından tarım ... sigortalılığı zorunlu sigortalılık niteliğinde bulunmaktadır.Başka bir ifade ile sigortalı olmak hak ve yükümlülüğünden vazgeçip kaçınmak mümkün değildir. Diğer yandan resen tescil başlığını taşıyan 9.maddeye göre bu yasa kapsamında sigortalı sayılanların sigortalılıklarının başladığı tarihten itibaren 3 ay içinde Kurum’a kayıt ve tescilini yaptırmayanların tescil işlemlerinin Kurum’ca re’sen yapılması gerekmektedir. 2926 sayılı Yasa’nın 36.maddesi kapsamında Kurum’un prim alacaklarını Bakanlar Kurulu Kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi mümkündür. Bu bağlamda 2.madde kapsamına girenlerin belirtilen şekilde prim borçlarının ürün bedellerinden tevkifat suretiyle kesilerek ...’a ödenmesi halinde kayıt ve tescil için kurum’a başvuru olmasa dahi bahse konu biçim de prim ödenmesi suretiyle kayıt ve tescil konusundaki iradelerini ortaya koydukları tartışmasızdır. ...’un iş bu prim ödenmesine rağmen, sigortalıyı re’sen kayıt ve tescil etmemesi yasanın kendisine yüklediği re’sen tescil mükellefiyetine aykırılık teşkil etmektedir.
+-/-
+2-
+2926 sayılı Yasa’nın 10.maddesine göre kayıt ve tescil işlemlerinde Valilik, Kaymakamlık, Özel İdare, Belediye, Muhtarlık ve Nüfus İdareleri kayıtları ile diğer kamu kurum ve kuruluşlarının, kanunla kurulu meslek kuruluşlarının, tarım satış kooperatifler kanununa göre kurulan ... ekicileri İstihsal Kooperatifleri ile Birliği, T.Şeker Fabrikaları Anonim Şirketi ve tarım kesimine yönelik faaliyette bulunan milli bankaların kayıtlarının esas alınacağı bildirilmiştir. Bu kayıtların tarımda kendi adına ve hesabına bağımsız çalışmanın yasal karinesi olduğu ortadadır.
+Dosyadaki kayıt ve belgelerden davacının ... Süt Ürünleri Firmasına sattığı süt bedelinden ilk ... prim kesintisinin 31.12.1996 tarihinde yapıldığı, ayrıca 30.01.1997, 28.02.1997, 20.05.1999 tarihlerinde de prim kesintisinin bulunduğu, Ziraat Odası kaydının 18.01.2001 tarihinden başladığı anlaşılmıştır.
+Zirai arazinin dinlendirilmesi için bir yıl süre ile nadasa bırakılabileceği gözetilerek 1998 ve 2000 yıllarında prim kesintisinin bulunmaması bu tarihlerde tarımsal faaliyette bulunulmadığı anlamına gelmeyeceğinden, Mahkemece davacının sattığı ürün bedelinden ilk ... prim kesintisinin yapıldığı 31.12.1996 tarihini takip eden aybaşı olan 01.01.1997 tarihinden Kuruma tescilinin yapıldığı 01.02.2001 tarihine kadar tarım ... sigortalısı olduğunun tesbitine karar verilmesi gerekirken gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 22.09.2011 gününde oybirliğiyle karar verildi.
+
+...
