@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/21779 E. , 2011/20157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Aykırı Davranmak
+HÜKÜM : ...: 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 59. maddeleri gereğince 15 Ay Hapis Cezası ile cezalandırılması, 647 sayılı Yasanın 6. maddesi uyarınca erteleme
+
+Suça konu faturaların gelir vergisinde kullanılması nedeniyle 193 sayılı Gelir Vergisi Kanununun 92. maddesi uyarınca gerekçeli karar başlığında suç tarihinin 01.04.2004 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1- Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenlendiği belirtilen Öztaş Ltd. şirketi hakkında karşıt inceleme yapılıp yapılmadığı, yapılmış ise hakkında düzenlenen vergi inceleme ve sair raporların onaylı suretleri getirtilerek incelenmesi, kamu davası açılıp açılmadığının araştırılması, açıldığının tespiti halinde dava dosyasının intikalinin sağlanarak ayrıntılı özetinin tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, suça konu faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren taşıma, sevk irsaliyeleri, teslim-tesellüm belgeleri, bedellerinin ödendiğine ve satıcı hesabına girdiğine dair ticari teamüle uygun kanıtlama yeteneğini haiz, banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup, olmadığı araştırılıp toplanan deliller birlikte değerlendirilerek varılacak sonuca göre sanığın hukuki durumun takdir ve tayini gerekirken, eksik soruşturmayla yazılı biçimde hüküm tesisi,
+2-Hükümden önce, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK. nun 231 ve TCK.nun 7/2 maddeleri gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılması” koşullarının bulunup bulunmadığı araştırılıp değerlendirilmeden sanığın cezasının tecil edilmiş olduğundan bahisle CMK’nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kabule göre:
+3-Bir takvim yılında birden fazla sahte fatura kullanılması nedeniyle teselsül hükmünün uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına 22.09.2011 gününde oybirliğiyle karar verildi.
