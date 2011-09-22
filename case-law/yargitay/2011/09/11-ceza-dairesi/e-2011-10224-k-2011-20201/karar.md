@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10224 E. , 2011/20201 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/1, 80, 59/2, 40. Maddeleri gereğince 1 yıl 11 ay 10 gün hapis cezası, hüküm kesinleşmeden önce gerçekleşen ve şahsi hürriyeti sınırlama sonucu doğuran bütün haller nedeniyle geçirilmiş sürelerin cezadan mahsubu
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “resmi evrakta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, inceleme tarihinde yürürlükte bulunan ve sanık lehine olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 22.09.2011 gününde oybirliği ile karar verildi.
