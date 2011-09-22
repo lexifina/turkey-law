@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/3365 E. , 2011/12324 K.
+
+"İçtihat Metni"... adına Av. ... ile ... arasındaki dava hakkında .... verilen 30.12.2009 günlü ve 148/938 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün davalı asile TK 21. maddeye göre tebliğ edildiği anlaşılmıştır. Hüküm tebliğine ilişkin tebligat evrakının dava dilekçesinin tebliği edildiği adresten farklı bir adrese çıkartıldığı görüldüğünden, davalıya dava dilekçesinin tebliğ edildiği adrese hüküm yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 22/09/2011 gününde oybirliğiyle karar verildi.
