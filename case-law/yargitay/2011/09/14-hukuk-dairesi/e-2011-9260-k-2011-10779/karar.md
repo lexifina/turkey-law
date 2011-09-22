@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2011/9260 E. , 2011/10779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 03.06.2010 gününde verilen dilekçe ile tapuda isim tashihi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.02.2011 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydına yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Davacı, dava konusu 744 ada 12 parsel sayılı taşınmazın kök murisi ... oğlu ... ...'ya ait olduğunu ancak, tapu kaydında “... (...) yazılı olduğunu belirterek, ... olan baba adı ile ... olan soyadının yazılarak düzeltilmesini talep etmiştir. Dava konusu parselin kadastro tutanağının incelenmesinde, taşınmaza Haziran 1303 yoklama tarihli 110 sıra numaralı tapu kaydının revizyon gördüğü ve ... (...) adına kayıtlı olduğu ancak ölü olmasına rağmen mirasçıları belirlenemediğinden ölü olduğu beyanlar hanesine yazılmak suretiyle tespit yapıldığı anlaşılmaktadır. Dosyaya getirtilen Tokat Asliye Hukuk Mahkemesinin 1958/108-711 esas ve karar sayılı ilamının incelenmesinde; muris Ayrancıoğullarından ... oğlu ...'in nüfus yazımlarından önce 1320 Yılında vefat ettiğinin yazılı olduğu görülmektedir. Soyadı Kanunu 25.06.1934 tarihinde yayınlanıp 6 ay sonra yürürlüğe girdiğine göre 1320 yılında vefat eden birinin soyadı alamayacağı açıktır. Kaldı ki, kimlik bilgileri ancak nüfus kaydına göre düzeltilebileceğinden o kişinin öncelikle nüfusa kayıtlı olması gerekir.
+Nüfusa kaydedilmeden ölmüş veya herhangi bir nedenle nüfusta kaydı bulunmayan kişilerin tapu kaydındaki kimlik bilgilerinin düzeltilmesi mümkün değil ise de bu gibi durumlarda tapu malikinin davacıların murisi ile aynı kişi olduğunun ispatlanması halinde “çoğun içerisinde az da vardır” kuralı gereğince bu yönde bir “tespit kararı” verilmelidir.
+Davaya konu olayda mevcut duruma göre artık nüfus siciline soyadının eklenmesi mümkün olmayan ve dolayısıyla tapu kaydındaki kimlik bilgileri de düzeltilemeyen murisin maliki olduğu tapu kayıtlarında intikal yaptırılabilmesi için mahkemece “dava konusu taşınmazların tapu kayıtlarında tapu maliki olarak görünen ... (...) ile davacının murisi ... oğlu ...'in aynı kişi olduğunun tespitine” şeklinde bir tespit hükmü kurulması gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru olmamış, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 22.09.2011 tarihinde oybirliği ile karar verildi.
