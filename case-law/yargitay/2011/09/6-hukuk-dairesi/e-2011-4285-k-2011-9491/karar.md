@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/4285 E. , 2011/9491 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :26.11.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalı vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak mahkemece Harçlar Kanunu 17. maddesinde tahliye davalarında bir yıllık kira bedeli üzerinden harç alınması gerektiği, 28. maddesinde ise alınması gereken harcın dörtte birinin peşin alınacağı ve kalanın ise kararın verilmesinden itibaren iki ay içerisinde ödenmesi gerektiği göz önünde tutulmaksızın hüküm kısmında “peşin harcın mahsubu ile 101,65 TL fazla harcın karar kesinleştiğinde davacıya iadesine” şeklinde karar verilmiş olması doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasından yukarıda belirtilen kısmın çıkarılarak yerine “bir yıllık kira bedeli olan 8.000 TL üzerinden hesaplanarak alınması gereken 475,20 TL harçtan peşin alınan 118,80 TL nin mahsubu ile bakiye 356,40 TL harcın davalıdan tahsili ile hazineye irad kaydına” ibaresinin eklenmek suretiyle hükmün HUMK.nun 438.maddesi gereğince düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 22.09.2011 tarihinde oybirliğiyle karar verildi.
