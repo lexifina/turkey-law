@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8317 E. , 2011/4740 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli ... ada 62, 68 ve 72 parsel sayılı taşınmazlara komşu olan ... ada 14, 16, 20 ve 64 parsel sayılı taşınmazların kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+2- Çekişmeli ... ada 62, 68 ve 72 parsel sayılı taşınmazların doğusunda ... Köyü kadastro çalışma alanı olarak belirtilen bölümdeki taşınmazları çekişmeli taşınmaz ile birlikte gösterir kadastro paftasının getirtilerek, belirlenecek çekişmeli taşınmaza komşu taşınmazların kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+3- Çekişmeli taşınmazlara komşu olan ... ada 15, 19, 73 ve 78 sayılı mera parsellerinin kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan özel sicil kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+4- Çekişmeli taşınmazlara ilişkin Toprak Tevzi komisyonunca düzenlenen belirtmelik tutanakları ile tablendikatif cetvelinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.09.2011 gününde oybirliğiyle karar verildi.
