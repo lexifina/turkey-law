@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8329 E. , 2011/4745 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli ... ada 46 parsel sayılı taşınmaza komşu olan ... ada 19 ve 37 parseller ile ... ada 2 ve 7 parsel sayılı taşınmazların kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+2- Çekişmeli taşınmaza komşu olan ... ada 36 sayılı mera parselinin kesinleşme durumunu da gösterir şekilde kadastro tutanağının onaylı örneği ile varsa tespitin dayanağı olan belgelerin, tespiti kesinleşmiş ise kadastro sonucu oluşan özel sicil kaydının, davalı ise düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmiş ise mahkeme ilamının onaylı örneğinin,
+3- Davacının dayanağı olan 10.06.1970 tarih ve ... sıra numaralı tapu kaydının ilk tesisinden itibaren iktisap sebeplerini de gösterir şekilde tüm tedavüllerinin, oluşum belgelerinin, varsa haritasının ve varsa revizyon gördüğü taşınmazların kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.09.2011 gününde oybirliği ile karar verildi.
