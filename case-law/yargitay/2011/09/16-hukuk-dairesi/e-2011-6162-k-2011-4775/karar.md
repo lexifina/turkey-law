@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6162 E. , 2011/4775 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar, 06.06.2001 tarihinde vefat eden tarafların ortak miras bırakanları ...'nın, sağlığında gelini olan ...'ya verdiği vekaletname ile adına kayıtlı olan 102 ada 11 parsel sayılı taşınmazı, murisin oğlu, vekil ...'nın ise eşi olan ... Kara'ya kayıtsız şartsız bağışladığını, murisin başkaca mal varlığı bulunmadığından bu işlem nedeniyle saklı paylarının zedelendiğini belirterek, davalıların miras bırakanına bağışlanan taşınmazın tapu kaydının saklı payları oranında iptali ile adlarına tescili, bu mümkün olmadığı takdirde tenkis bedelinin yasal faizi ile birlikte davalıdan tahsili istemi ile dava açmışlardır. Davalılar; saklı pay ihlal kastı bulunmadığından davanın reddi gerektiğini savunmuşlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.40 TL onama ilam harcının temyiz eden taraftan alınmasına, 26.09.2011 gününde oybirliği ile karar verildi.
