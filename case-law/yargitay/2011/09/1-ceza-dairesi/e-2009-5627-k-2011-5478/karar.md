@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/5627 E. , 2011/5478 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten, ...'i kasten yaralamaktan sanık ... 'nın yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ... ile ...'in beraatlerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 05/02/2009 gün ve 284/27 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'u öldürmeye teşebbüs ve mağdur ...'ı kasten silahla yaralama suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'ın mağdur ...'u öldürmeye teşebbüs suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı ve sanık ...'ın mağdur ...'ı kasten yaralama suçunda meşru savunma koşullarının oluştuğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış ve baraatine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan, Cumhuriyet Savcısının, sanıklar ... ve ... yönünden mahkumiyet kararı verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/09/2011 gününde oybirliği ile karar verildi.
