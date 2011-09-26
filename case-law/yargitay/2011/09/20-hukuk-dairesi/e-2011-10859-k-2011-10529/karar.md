@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2011/10859 E. , 2011/10529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi, davalı ... mirasçılarından ..., ..., ... ve davalılar ..., ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... köyü 412 parsel sayılı 55300 m² yüzölçümünde olup davalılar adına tapuda kayıtlı bulunan taşınmazın orman sayılan yerlerden olduğu iddiasıyla orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece, davanın kısmen kabulü ile ... bilirkişisi ... ...'ın 05.04.2010 havale tarihli raporunda (A) işaretli 40764,94 m² yüzölçümlü ve (B) işaretli 8340,22 m² yüzölçümlü bölümlerin orman niteliği ile hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi, davalı ... mirasçılarından ..., ..., ... ve davalılar ..., ... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre; dava, orman savına dayalı tapu iptal ve tescil davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece ... şekilde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, karar tarihinden sonra 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen "Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dâhil, yargılama giderine hükmolunmaz" şeklindeki 36/A maddesi ve 17. maddesi ile eklenen "bu kanunun 36/A maddesi hükmü henüz infaz edilmemiş yargı kararlarındaki vekalet ücreti dahil yargılama giderleri için de uygulanır" şeklindeki geçeci 11. maddesi hükümleri uyarınca davalı aleyhine vekalet ücreti dahil yargılama giderlerine hükmolunamayacağından, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükmün 3, 4 ve 5 numaralı bendlerinin hükümden çıkartılmasına ve bunun yerine 3 numaralı bend olarak ''3- 3402 sayılı Yasaya 6099 sayılı Yasa ile eklenen 36/A maddesi ile geçici 11. maddesine göre; davacı ... Yönetiminin yaptığı tüm yargılama giderlerinin üzerinde bırakılmasına ve aynı yasa hükmü gereğince davacı ... Yönetimi yararına vekalet ücreti takdirine yer olmadığına'' cümlelerinin yazılması suretiyle düzeltilmesine ve hükmün HYUY' nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA,
+tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince temyiz eden davalılardan onama harcı alınmasına yer olmadığına ve yatırdıkları peşin temyiz harcının istek halinde iadesine, aşağıda ... onama harcının Orman Yönetimine yükletilmesine 26/09/2011 günü oybirliği ile karar verildi.
+
+.
