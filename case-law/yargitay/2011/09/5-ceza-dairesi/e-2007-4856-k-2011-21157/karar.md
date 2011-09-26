@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/4856 E. , 2011/21157 K.
+
+"İçtihat Metni"
+
+Nitelikli zimmet suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 24.01.2007 gün ve 1996/488 Esas, 2007/19 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan ve 765 sayılı TCK.nun 202/2. maddesinde düzenlenen nitelikli zimmet suçuna öngörülen cezanın üst sınırı itibariyle aynı Yasanın 102/2 ve 104/2. maddelerinde belirlenen on beş yıllık asli ve yirmi iki yıl altı aylık ilave dava zamanaşımına tabi olduğu, suç tarihleri olan sanık ... yönünden 23.06.1988, 19.07.1988 ve sanık ... yönünden 13.09.1988, 14.09.1988, 20.09.1988'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddesi uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 26.09.2011 tarihinde oybirliğiyle karar verildi.
