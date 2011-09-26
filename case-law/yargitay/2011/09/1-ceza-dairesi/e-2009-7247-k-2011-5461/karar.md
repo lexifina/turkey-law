@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7247 E. , 2011/5461 K.
+
+"İçtihat Metni"Eşi ...'yu öldürmeye teşebbüsten sanık ...'nun yapılan yargılanması sonunda: hükümlülüğüne ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 10/02/2009 gün ve 65/41 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında kurulan 10.02.2009 tarihli hüküm, 13.02.2009 tarihli dilekçe ile sanık müdafii tarafından temyiz edilmiş ise de, sanıkça verilen ve hükmün onanmasını isteyen 11.04.2011 tarihli dilekçe, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edildiğinden, sanık müdafiinin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddiyle, katılan vekillerinin temyizi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın kasten eşini öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, katılan vekillerinin suç niteliğine, üst sınırdan ceza tayin edilmesi ve takdiri indirim hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26/09/2011 gününde oybirliği ile karar verildi.
