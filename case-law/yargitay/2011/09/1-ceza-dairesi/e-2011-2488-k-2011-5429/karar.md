@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/2488 E. , 2011/5429 K.
+
+"İçtihat Metni"Eşi ...'ı öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 08/07/2010 gün ve 123/217 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, insan öldürme suçu yönünden cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, 6136 sayılı Yasaya aykırılık suçu yönünden cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, tahrik nedeniyle alt sınırdan uzaklaşılarak ceza verildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/09/2011 gününde oybirliği ile karar verildi.
