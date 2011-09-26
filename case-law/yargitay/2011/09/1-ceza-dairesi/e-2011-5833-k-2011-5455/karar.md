@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/5833 E. , 2011/5455 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık ... hakkında verilen hükmün kesinleşmesi üzerine, hükümlü müdafiinin yargılanmanın yenilenmesi talebinin reddine dair (DOĞUBAYAZIT) Ağır Ceza Mahkemesinden verilen 17/06/2009 gün ve 20/79 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında kasten eşini öldürme suçundan 5237 sayılı TCK.nun 82/1-d maddesi uyarınca verilip, kesinleşen hükümden sonra hükümlü müdafiinin yargılamanın yenilenmesi isteminde bulunması üzerine dosya üzerinde yapılan inceleme sonunda; ileri sürülen iddiaların daha önce verilmiş olan hükme hiçbir etkisi olmadığından, yargılamanın yenilenmesi isteminin esassız olması nedeniyle reddine dair verilen 05.11.2011 tarihli ve 20/79 sayılı karar 5271 sayılı CMK’nun 323/3. maddesi uyarınca itiraz yasa yoluna tabi olup, yasa yolunun kararda itiraz yerine temyiz olarak gösterilmesi karara karşı başvurulacak yasa yolunu değiştirmeyeceğinden, CMK.nun 264/2. maddesi uyarınca dosyanın mahalli mahkemesince itiraz merciine gönderilmesi amacıyla incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2011 gününde oybirliği ile karar verildi.
