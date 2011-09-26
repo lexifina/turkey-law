@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/7041 E. , 2011/9292 K.
+
+"İçtihat Metni"
+Davacılar Alaattin Kırlanğıç, Mualla Kırlanğıç, Metin Kırlanğıç, Türkan Kırlanğıç, ... Kırlanğıç, Sakibe Kırlanğıç ile davalı ... Müdürlüğü arasındaki davada Amasya 1. Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 10.03.2010 günlü ve 2009/279 Esas, 2010/148 Karar sayılı kararın temyiz edilmemekle kesinleşmesi ve yürürlükteki kanuna aykırı olduğu iddiasıyla Cumhuriyet Başsavcılığının 25.05.2011 gün ve Hukuk-2011/169452 sayılı yazılarıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar ..., ... ..........'ın davalı ... Müdürlüğü aleyhine açtıkları davada, ".........." olan soyisimlerinin ".........." olarak değiştirilmesini istedikleri, Amasya 1. Asliye Hukuk Mahkemesinin anılan hükmü ile davanın kabulüne karar verildiği ve hükmün temyiz edilmeksizin kesinleştiği ancak, dosyada bulunan nüfus kayıt örneğinden de açıkça belli olduğu şekilde daha önce de Amasya 1. Asliye Hukuk Mahkemesinin 31.01.1983 tarih ve 1983/10 Esas 1983/18 Karar sayılı 18.03.1983 kesinleşme tarihli hükmü ile adı geçen kişilerin ".........." olan soyadlarının ".........." olarak düzeltildiği anlaşılmaktadır.
+29.04.2006 tarih ve 26153 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5490 sayılı Nüfus Hizmetleri Kanunu'nun "Nüfus Davaları" kenar başlığını taşıyan 36 ncı maddesinin birinci fıkrasının (b) bendinde: "Aynı konuya ilişkin olarak nüfus kaydının düzeltilmesi davası ancak bir kere açılabilir." hükmüne yer verilmiştir.
+5490 sayılı Kanunun anılan hükmü uyarınca bir kişinin soyadına ilişkin kaydın ancak bir kez düzeltilebileceği gözönünde bulundurularak, daha önce soyadı mahkeme kararı ile tashih edilmiş olan davacıların soyadlarının ikinci kez düzeltilmesine karar verilmesi usul ve yasaya aykırı bulunmuştur.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK.'nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 26.09.2011 gününde oybirliğiyle karar verildi.
