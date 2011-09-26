@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/12919 E. , 2011/20288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanığa yüklenen 2000, 2001, 2002 ve 2003 takvim yıllarında sahte fatura kullanmak suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, sanığın yetkilisi olduğu Esta Elektrik Elektronik San. ve Tic. Ltd. Şt.nin 2000, 2001, 2002 ve 2003 yılı hesaplarına ilişkin incelemelerin sadece katma değer vergisi yönünden yapılmış olması nedeniyle kullanılan sahte faturaların tarihlerine göre suç tarihleri olan 26.01.2001, 26.12.2001, 26.01.2003 ve 26.08.2003 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223/8 maddeleri uyarınca DÜŞÜRÜLMESİNE, 26.09.2011 gününde oybirliğiyle karar verildi
