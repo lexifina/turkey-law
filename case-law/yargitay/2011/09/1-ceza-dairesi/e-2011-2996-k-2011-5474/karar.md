@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/2996 E. , 2011/5474 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1,29/1,62/1 maddeleri gereğince hükümlülüğüne dair (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 25/05/2010 gün ve 81/129 sayılı kararın duruşmalı olarak Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: hükümlünün duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK.nun 448, 51/1, 59, 31, 33 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Yasası'nın 7/2 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde isabetsizlik görülmediğinden, hükümlü müdafiinin eksik incelemeye, suç vasfına, lehe yasa maddelerinin uygulanmadığına, hafifletici nedenlerin gözönüne alınmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26/09/2011 gününde oybirliği ile karar verildi.
