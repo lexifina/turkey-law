@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1766 E. , 2011/5460 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 25/02/2008 gün ve 273/54 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in kasten öldürme ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin TCK.nun 27/2.maddesi ile 6136 sayılı Kanuna aykırılık suçunda TCK.nun 50, 51. maddelerinin uygulanması gerektiğine, haksız tahrikte indirim oranına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklulukta geçirdiği süre dikkate alınarak sanığın tahliye talebinin reddine, 26/09/2011 gününde oybirliği ile karar verildi.
