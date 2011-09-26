@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5131 E. , 2011/4759 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülmekte olan tenkis davası sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Yargıtay bozma ilamında özetle; "dava konusu 1725 ada, 7 parselin miras bırakanın ilk eşi ... tarafından 10.08.1968 tarihinde 3.kişiden satın alınıp, taşınmaz bedelinin miras bırakan tarafından ödendiğinin kanıtlanamamış olması ayrıca ... mirasçılarının yaptığı kat karşılığı inşaat sözleşmesi sonucu miras bırakan kendine düşen daireleri davacı çocuklarına devretmiş ise de, muris muvaazası nedeniyle dairelerin tapuları mahkeme kararı ile iptal edilmiş olup, muris tarafından yapılan şirket hissesi devirlerinin de saklı payları zedeleme kastı ile yapıldığının kanıtlanamamış olması nedeniyle davanın reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davalılar vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, yasaya uygun gerektirici nedenlere, vekalet ücretinin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.40 TL onama ilam harcının temyiz eden taraftan alınmasına, 26.09.2011 gününde oybirliği ile karar verildi.
