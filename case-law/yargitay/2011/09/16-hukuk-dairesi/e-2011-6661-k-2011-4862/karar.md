@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6661 E. , 2011/4862 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 141 ada 44 ve 45 parsel sayılı 1489.25 ve 1216.99 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle sırası ile davalılar ... ve ... adlarına ayrı ayrı tespit edilmiştir. Davacı Hazine, taşınmazların ham toprak ve taşlık niteliğinde olması nedeniyle devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne,141 ada 45 sayılı parselin fen bilirkişisi raporunda (A) harfi ile gösterilen 350.91 metrekare yüzölçümündeki bölümünün Hazine adına, (B) harfi ile gösterilen 866.08 metrekare yüzölçümündeki bölümün davalı ... adına, 44 parsel sayılı taşınmazın ise tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.09.2011 gününde oybirliği ile karar verildi.
