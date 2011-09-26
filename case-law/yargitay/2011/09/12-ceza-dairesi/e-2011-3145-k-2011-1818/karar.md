@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/3145 E. , 2011/1818 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK’nın 455/1-son, 59/2, 72, 647 sayılı Kanunun 4. maddeleri gereğince mahkumiyet
+
+Sanığın taksirle öldürme suçundan mahkûmiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında tayin edilen adli para cezasının taksitlendirilmesi sırasında uygulanan kanun maddesinin gösterilmemesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3. bendinin 4. fıkrasına “647 SY'nın 5. maddesi uyarınca" şeklinde ekleme yapılarak düzeltilmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 26.09.2011 tarihinde oybirliği ile karar verildi.
