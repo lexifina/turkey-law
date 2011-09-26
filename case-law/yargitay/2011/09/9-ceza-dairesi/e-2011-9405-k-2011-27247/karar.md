@@ -1,0 +1,22 @@
+9. Ceza Dairesi 2011/9405 E. , 2011/27247 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Mala zarar verme, Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Silahlı terör örgütünün propagandasını yapma, görevi yaptırmamak için direnme
+Hüküm : 1- Mala zarar verme suçundan; Beraat,
+2- Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan; 3713 sayılı Kanunun 2/2. maddesi yollaması ile TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 53/1-2-3, 58/9, 63. maddeleri gereğince mahkumiyet,
+3- Silahlı terör örgütünün propagandasını yapma suçundan; 3713 sayılı Kanunun 7/2, TCK'nın 62, 53/1-2-3, 58/9, 63. maddeleri gereğince mahkumiyet,
+4- Görevi yaptırmamak için direnme suçundan; TCK'nın 265/1-3-4, 62, 3713 sayılı Kanunun 5/2, TCK'nın 53/1-2-3, 63, 58/9, 54. maddeleri gereğince mahkumiyet
+Temyiz edenler : Sanıklar müdafileri, Katılanlar vekilleri
+
+Dosya incelenerek gereği düşünüldü:
+
+1- Özel kişilere verilen zararlar yönünden suçtan doğrudan zarar görmeyen ve hakkında katılma kararı verilmeyen ... vekilinin basit mala zarar verme suçundan kurulan beraat hükmüne yönelik temyiz isteminin CMUK'nın 317. maddesi gereğince temyiz isteminin REDDİNE,
+2- Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma ve sanıklar ..., ..., ..., ..., ... haklarında mala zarar verme suçlarına ilişkin hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların örgüt adına suç işleme ve örgüt propagandası yapma suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar ..., ..., ..., ..., ... haklarında mala zarar verme suçunu işlediklerinin sabit olmadığı kabul edilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafileri ile katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle beraat ve mahkumiyete ilişkin hükümlerin ONANMASINA,
+3- Sanıklar hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyize gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+3713 sayılı Kanunun 5532 sayılı Kanunla değişik 5/2. maddesi hükmüne göre suçun örgütün faaliyeti çerçevesinde işlenmiş olması ve ilgili maddesinde cezanın bu nedenle arttırılmasının öngörülmesi halinde 3713 sayılı Kanunun 5/2. maddesi uyarınca cezada 2/3 oranında artırım yapılacağı, ancak; TCK’nın 265/4. maddesinde suçun örgütün faaliyeti çerçevesinde işlenmiş olması sebebiyle cezanın arttırılacağına ilişkin hüküm bulunmaması nedeniyle sanıklar hakkında TCK’nın 265. maddesinin 1 ve 3. fıkralarına göre tayin edilen cezaların 3713 sayılı Kanunun 5. maddesine göre 1/2 oranında arttırılması gerekirken 2/3 oranında arttırılması suretiyle fazla ceza tayini,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden duruşma yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanıkların TCK'nın 265/1. maddesi gereğince 6 ay hapis cezası ile cezalandırılmalarına, suçun birden fazla kişi tarafından işlenmesi nedeniyle cezalarının TCK'nın 265/3. maddesi gereğince 1/3 oranında artırılarak 8 ay hapis cezası ile cezalandırılmalarına, suçun terör örgütünün faaliyeti çerçevesinde işlendiği anlaşılmakla, 3713 sayılı Kanunun 5/1. maddesi gereğince cezalarının 1/2 oranında artırılarak 12 ay hapis cezası ile cezalandırılmalarına, cezalarından TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılarak sonuç cezasının 10 ay hapis olarak belirlenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+4- Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik yapılan incelemede;
+Sanık ...'ün emniyetteki panzere taş attığına dair savunması karşısında attığı taşın panzere değip değmediği belirlenerek suçun tamamlanıp tamamlanmadığı tespit edildikten sonra hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı gerekçe ile beraatına karar verilmesi,
+Kanuna aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı BOZULMASINA, 26.09.2011 tarihinde oybirliği ile karar verildi.
