@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2011/8344 E. , 2011/21161 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; mahkümiyetine dair, ... 7. Asliye Ceza Mahkemesinden verilen 19.10.2006 gün ve 2005/214 Esas, 2006/621 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+5252 sayılı Yasanın 9/3 ve CMK.nun 34 ve 230. maddeleri uyarınca lehe olan hükmün önceki ve sonraki kanunların bütün hükümleri olaya uygulanarak ortaya çıkan sonuçlarının birbiriyle karşılaştırılması suretiyle belirlenmesi ve her iki kanunla ilgili uygulamanın denetime olanak verecek şekilde kararda gösterilmesi gerektiğinin gözetilmemesi,
+Hükümden sonra 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14 maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Sanık hakkında 5237 sayılı Yasa lehe kabul edilerek ... cezalar belirlendiği halde, 5252 sayılı Kanunun 9/3. maddesine aykırı olarak 647 sayılı Yasanın 4. maddesi uygulanmak suretiyle karma uygulama yapılması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26/09/2011 tarihinde oybirliğiyle karar verildi.
