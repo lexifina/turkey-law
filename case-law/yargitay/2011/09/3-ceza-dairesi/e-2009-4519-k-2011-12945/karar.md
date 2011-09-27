@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2009/4519 E. , 2011/12945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetlerine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında hükmedilen ceza miktarına göre, sanık müdafiinin, duruşmalı inceleme talebinin CMUK.nun 318. maddesi gereğince reddine,
+1-Sanık ... hakkında basit yaralama suçundan kurulan hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası uyarınca, CMK.nın 231/5, 14. madde ve fıkralarında öngörülen, hükmün açıklanmasının geri bırakılmasında ceza sınırının 2 yıla çıkartılması ile soruşturma ve kovuşturması şikayete bağlı suç olma şartının kaldırılması kuraları gereğince bu hususların mahali mahkemece birlikte değerlendirilmesi lüzumu,
+2-Sanık ... hakkında nitelikli yaralama suçundan kurulan hükümde; Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 2002/4-238 esas ve 2002/367 sayılı kararında belirtildiği üzere, mağdur sanığın birbirleriyle çelişen anlatımları dışında ilk haksız saldırının hangisi tarafından yapılıp, kavgayı kimin başlattığının kesin bir biçimde saptanamadığı hallerde gerek Ceza Genel Kurulu'nun gerekse, Özel Dairelerin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı belirlenemediğinden şüpheli kalan bu halden sanığın yararlandırılması suretiyle etkili eylemi haksız tahrik altında gerçekleştiği kabul edilerek cezasından indirim yapılması gerekip gerekmediği tartışılmadan yazılı şekilde uygulama yapılması, Bozmayı gerektirmiş, sanık Haydır ... ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sanık ... hakkında sair hususlar incelenmeksizin hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.09.2011 gününde oybirliğiyle karar verildi.
