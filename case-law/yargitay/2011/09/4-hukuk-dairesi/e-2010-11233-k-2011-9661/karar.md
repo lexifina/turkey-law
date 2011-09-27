@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2010/11233 E. , 2011/9661 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-... VDL.
+
+Davacı ... vd vekili Avukat ... ... tarafından, davalı ... ve ... vdl aleyhine 18/11/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 25/05/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili, duruşmasız olarak incelenmesi de davalı ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 27/09/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat ... ... ile karşı taraftan davacılar vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı ...’nın temyiz itirazları reddedilmelidir.
+2-Davalı ...’nin temyiz itirazlarına gelince:
+Dava, bina kaloriferinin patlaması sonucu meydana gelen ölüm nedeni ile maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davalı ... yönünden de dava kısmen kabul edilmiş; hükmü, davalı ... temyiz etmiştir.
+Somut olayda davacılar, davalının yapı ve iskan ruhsatı verdiği binada yeterli denetim ve kontrol yapılmadığından meydana gelen kaza sonucu oluşan zararın tazminini istemektedirler. Davacıların bu isteği idari karar ve eylemlerden ... zararların ödetilmesi isteği niteliğinde bulunduğundan, 11.2.1959 günlü ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın II. bendi hükmünce tam yargı davasının konusunu oluşturmaktadır. İdarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmesi gerekirken, işin esasının çözümlenmesi; usul ve yasaya mutlak aykırılık oluşturup, bozmayı gerektirmiştir.
+Anılan yön gözetilmeden verilen karar usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle davalı ... yararına BOZULMASINA, davalı ...'nın temyiz itirazlarının (1) nolu bentte gösterilen nedenle reddine ve temyiz eden davalı ... yararına takdir olunan 825.00 TL duruşma avukatlık ücretinin davacılara yükletilmesine ve davalı belediyeden peşin alınan harcın istek halinde geri verilmesine 27/09/2011 gününde oybirliğiyle karar verildi.
