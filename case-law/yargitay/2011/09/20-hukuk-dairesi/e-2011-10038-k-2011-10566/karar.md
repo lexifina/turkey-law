@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/10038 E. , 2011/10566 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, davaya konu ... Köyü 116 ada 1 parsel sayılı taşınmaz 6831 sayılı Yasanın 2/B maddesi gereği Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu belirtilerek Hazine adına tespit edilmiştir. Davacı kadastro tespit tutanağının beyanlar hanesine taşınmazda hak sahibi olduğunun Şerh verilmesi isteğiyle dava açmıştır. Mahkemece dava konusu taşınmazın kadastro tutanağının beyanlar hanesinin "... ve ...'ın müşterek kullanımındadır" şeklinde düzeltilmesine karar verilmiş hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, toplanan kanıtlara ve kararın dayandığı gerekçeye göre mahkemece davanın kabulü yolunda hüküm kurulmasında bir isabetsizlik bulunmamaktadır. 3402 sayılı Yasa hükümleri uyarınca kadastro hakimleri infaza elverişli doğru sicil oluşturmakla görevli ve yetkili olduğundan, dava konusu parselin beyanlar hanesindeki şerhin dava edilmiş olması halinde, kadastro parselinin tamamı itirazlı olacağından ve kadastro tutanağı davalı olarak gönderildiğinden taşınmazın tesbitte olduğu gibi Hazine adına tapuya tesciline karar verilmesi gerekirken sicil oluşturulmaması doğru değil ise de bu husus hükmün bozulmasının ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeplerle hüküm fıkrasına "Dava konusu Hasanlı köyü 116 ada 1 parsel sayılı taşınmazın tespit gibi Hazine adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27.09.2011 günü oybirliği ile karar verildi.
