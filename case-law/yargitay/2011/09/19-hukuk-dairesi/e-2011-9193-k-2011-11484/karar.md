@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9193 E. , 2011/11484 K.
+
+"İçtihat Metni"Davacı ... A.Ş.(BDDK-TMSF) vek.Av. ... temlik alan ... Varlık Yönetim A.Ş.vek.Av. ... ile davalılar 1-... Gemicilik Müm.Tic.Ltd.Şti. 2-... vek.Av. 3-... mirasçıları ..., ..., ..., ... arasında görülen dava hakkında İskenderun 2. Asliye Hukuk Mahkemesinden verilen 11.12.2006 gün ve 176-322 sayılı hükmün bozulmasına ilişkin Dairemizin 13.07.2009 gün ve 11525-7000 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Karar düzeltme isteminde bulunan davacı vekiline Dairemiz ilamının tebliğine ilişkin dosyada herhangi bir belge veya kayda rastlanılamamıştır. Bu husus araştırılarak tebliğ edilmişse, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ tarihinin bildirilmesi, tebliğ edilmemişse bu hususun belirtilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE ve bu gibi hususlarda gerekli dikkat ve özenin gösterilerek gecikmelere neden olunmamasına, 27.09.2011 gününde oybirliğiyle karar verildi.
