@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2011/15165 E. , 2011/16552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, suç delillerini gizlemek
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Talep Yazısında "... Asliye Ceza Mahkemesinin 21-05-2008 tarih ve 2007/9 Esas ve 2008/21 karar sayılı kararının sanık ... müdafii ile sanık ... tarafından temyizi üzerine Yargıtay 4.Ceza Dairesinin 29-03-2011 tarih ve 2009/369 esas 2011/4069 sayılı kararıyla katılanlara yöntemine uygun olarak tebligat yapılması gereği nedeniyle geri gönderme kararı verilip ,incelenen kararın mahkemesi olarak ... Asliye Ceza Mahkemesi yerine ... l Asliye Ceza Mahkemesinin adının yazıldığı 5320 sayılı yasanın 8.maddesinin 1.fıkrasının ikinci cümlesi uyarınca, dairenizin 29.03.2011 tarih ve 2009/3692- 2011/4069 sayılı ilamındaki mahkeme adı ile ilgili yazıma ilişkin anılan maddi hatanın düzeltilmesi talep olunur” denilmektedir.
+5320 sayılı CYY. yürürlük ve uygulama şekli hakkında kanunun 8/1 .maddesine 5560 sayılı yasa ile eklenen son cümlede "Yargıtay Ceza Daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya ceza genel kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 30.01.2009 tarih ve 2008/253641 sayılı tebliğnamesiyle, Dairemize gönderilen ... Asliye Ceza Mahkemesinin 21-05-2008 tarih ve 2007/9 Esas ve 2008/21 karar sayılı kararının geri gönderilmesine karar verildiği, ancak anılan ilamının karar başlığında yerel mahkeme adının ... Asliye Ceza Mahkemesi yerine yanılgı sonucu ... 1. Asliye Ceza Mahkemesi olarak yazıldığı anlaşılmaktadır.
+Yargıtay Cumhuriyet Başsavcılığının talep yazısındaki düşünce yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Dairemizin 29-03-2011 tarih ve 2009/3692 -2011/4069 sayılı karar başlığında yer alan mahkeme adına ilişkin yazım yanılgısının, ... 1. Asliye Ceza Mahkemesi yerine "... Asliye Ceza Mahkemesi" olarak DÜZELTİLMESİNE, 27.09.2011 tarihinde oybirliğiyle karar verildi.
