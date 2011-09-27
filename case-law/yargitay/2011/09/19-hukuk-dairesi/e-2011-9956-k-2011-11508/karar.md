@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9956 E. , 2011/11508 K.
+
+"İçtihat Metni"Davacı ... vek.Av. ... ile davalı ... vek.Av. ... aralarındaki itirazın iptali itirazın iptali davası hakkında Bakırköy 6. Sulh Hukuk Mahkemesinden verilen 04.12.2008 gün ve 520/1562 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 05.04.2011 tarihli önceki geri çevirme kararında heyetçe incelenmesine gerek görülen ve davanın temelini oluşturan Bağcılar 2.İcra Müdürlüğü’nün 2005/4074 sayılı icra takip dosyasının dosyanın içine konulup gönderilmesi istenmiş olmasına rağmen mahkemece bu dosya ile ilgisi bulunmayan Bakırköy 2.İcra Müdürlüğü’nün 2005/4074 sayılı takip dosyası örneğinin gönderildiği anlaşıldığından bu yanlışlığın giderilerek asıl gönderilmesi istenilen Bağcılar 2.İcra Müdürlüğü’nün 2005/4074 sayılı takip dosyasının, dosyamız içine konularak yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27.09.2011 gününde oybirliğiyle karar verildi.
