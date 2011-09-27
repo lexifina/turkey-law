@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2011/11778 E. , 2011/16472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi. 4733 sayılı Yasanın geçici 1/d maddesi uyarınca Tütün ve Alkol Piyasası Düzenleme Kurumu'na verilen görevlerin, Yasanın yürürlüğe girdiği 09.01.2002 tarihinden itibaren üç ay süreyle Tütün, Tütün Mamulleri, Tuz ve Alkol İşletmeleri Genel Müdürlüğü'nce yerine getirileceği ve en geç üç ay içinde adı geçen yeni kurumun göreve başlamasıyla Genel Müdürlüğün yetkisinin sona ereceği, anılan Yasanın 3/k maddesine göre de Yasalarla Genel Müdürlüğe verilmiş olan görevlerin Kurul tarafından yürütüleceğine ilişkin düzenlemeler gözetilerek karar tarihi itibariyle davayı takibe ve hükmü temyize yetkisi bulunan Tütün ve Alkol Piyasası Düzenleme Kurumu'nun bu suçların mağduru ve suçtan zarar göreni olduğu, bu sıfatlarının gereği olarak CYY'nın 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmeleri ilgili kamu kurum ve kuruluşunun duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı yasanın 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasa dahi kanun yollarına başvurma hakkının bulunduğu gözetilerek hükmün tebliğ olunması gerektiği,
+Anlaşıldığından, O yer C.Savcısının ve katılan Tütün, Tütün Mamulleri Tuz ve Alkol İşletmeleri AŞ.Genel Müdürlüğü vekilinin tebliğnameye aykırı olarak, temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın yakınana tebliğ işlemi gerçekleştirildikten sonra Dairemize yollanılmak üzere karar mahkemesine GERİ GÖNDERİLMESİNE, 27.09.2011 tarihinde oybirliğiyle karar verildi.
