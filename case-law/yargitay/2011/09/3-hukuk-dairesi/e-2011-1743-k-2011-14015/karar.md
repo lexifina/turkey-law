@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/1743 E. , 2011/14015 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin iptali istenilmiştir. Mahkemece davanın kısmen kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması taraf vekillerince istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde Davacı ve Vek.Av.... geldi. Davalı ve vekili gelmedi. Davacı ile davacı vekilinin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1,25'er TL bakiye temyiz harcının temyiz eden davacı ve davalıya yükletilmesine, 27.09.2011 tarihinde oybirliğiyle karar verildi.
