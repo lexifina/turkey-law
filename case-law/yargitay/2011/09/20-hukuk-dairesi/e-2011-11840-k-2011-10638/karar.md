@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/11840 E. , 2011/10638 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 176 ada 1 parsel sayılı 5686,68 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak zeytinlik niteliğiyle davalı adına tesbit edilmiştir. Davacı ..., Hazinenin mülkiyetinde olan ve 80 dönümlük 88 tahrir sayılı vergi kaydı kapsamında kalan taşınmazın davalı adına tesbit gördüğünü belirterek, davalı adına olan tespitin iptali ile tarla vasfında Hazine adına kayıt ve tescili istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve Manisa ili, ... ilçesi, ... köyü, 176 ada 1 parselin kadastro tespitinin iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 06/12/2007 tarihinde askı ilanı yapılarak 07/06/2008 tarihinde kesinleşen Orman kadastrosu ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın dört tarafının 176 ada 2 parsel ile birlikte 285 ada 1 sayılı orman parseli ile çevrili olduğu, bu haliyle 6831 sayılı yasanın 17/2 kapsamındaki yerlerden olup, zilyetlik ile kazanılabilecek yerlerden olmadığı gibi, bu tür yerlerde ancak tapuya dayalı olarak özel mülk edinilebileceği, bu tür yerlerin 6831 sayılı yasanın 17/2 ve Orman Kadastro Uygulaması Hakkındaki Yönetmeliğin 26/a maddesi kapsamında orman olarak sınırlandırılacağı dikkate alınarak hüküm kurulmuş olduğuna göre, davacı ... davalı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazıılı onama harcının davalı gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 27/09/2006 günü oybirliği ile karar verildi.
