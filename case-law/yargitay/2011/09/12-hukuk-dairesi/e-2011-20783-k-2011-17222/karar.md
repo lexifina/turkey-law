@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2011/20783 E. , 2011/17222 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Burdur İcra Hukuk Mahkemesi
+TARİHİ : 08/06/2011
+NUMARASI : 2011/78-2011/161
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Burdur İcra Mahkemesinin 08.06.2011 tarih ve 2011/78 E.-2011/161 K. sayılı kararının davacılar tarafından temyiz edilmesinden sonra davacıların kimliği tesbit ve tasdik edilmiş dilekçesi ile temyiz isteminden feragat ettiği tesbit edilmekle istemin reddine karar vermek gerekmiştir.
+SONUÇ :Davacıların temyiz isteminin feragat nedeniyle (REDDİNE), 27/09/2011 gününde oybirliğiyle karar verildi.
