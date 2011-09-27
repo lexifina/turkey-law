@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6816 E. , 2011/9383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A RG I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davanın mahiyeti gereği davada kendisini vekille temsil ettiren davalı ... yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu tarife üzerinden vekalet ücretine hükmedilmesi gerekirken hükmedilmemiş olması doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının 6 numaralı bendinin sonuna “davalılardan ... kendisini vekille temsil ettirdiğinden 1.100 TL maktu vekalet ücretinin davacıdan tahsili ile bu davalıya verilmesine” ibaresinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 27.09.2011 gününde oybirliğiyle karar verildi.
