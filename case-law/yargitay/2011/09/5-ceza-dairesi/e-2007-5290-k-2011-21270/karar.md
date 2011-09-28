@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/5290 E. , 2011/21270 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’un bozma üzerine yapılan yargılanması sonunda; baraetine dair, ... Ağır Ceza Mahkemesinden verilen 12.12.2006 gün ve 2005/276 Esas, 2006/472 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddia ve dosya kapsamına göre sanıkla ilgili resmi görevlendirme söz konusu olmadığının anlaşılması karşısında fiilin sübutu halinde emniyeti suistimal suçunu oluşturabileceği, bu suçunda yasa maddesinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, 13.03.2001 olan suç tarihinden inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 28.09.2011 tarihinde oybirliği ile karar verildi.
