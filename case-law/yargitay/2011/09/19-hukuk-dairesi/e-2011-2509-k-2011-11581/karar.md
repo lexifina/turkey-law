@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2509 E. , 2011/11581 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkilinin davalıya peynir satıp teslim ettiğini, davalının bakiye 27.606,00 TL borcunu ödememesi üzerine yapılan takibe itiraz ettiğini belirterek itirazın iptalini %40 inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıdan 4.247,32 TL miktarlı fatura ile satın aldığı malın bedelini ödediğini, başkaca mal satın alınmadığını, müvekkilinin davacıya borcunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece; takip konusu 4.247,32 TL 'lik faturadaki malların davalıya teslim edildiğinin, her iki tarafın kabulünde olduğu, davacının bu faturadaki 247,32 TL 'lik kısmın ödenmediğini iddia ettiği, davalının bu bedeli ödediğine dair herhangi bir delil sunmadığı, takip konusu diğer iki faturadaki malların davalıya teslim edildiğine dair davacının yazılı delil sunmadığı, davalıya yemin teklif etmediği gerekçesiyle davanın kısmen kabulüne, 247,32 TL asıl alacak üzerinden davalının takibe itirazının iptaline, fazlaya ilişkin talebin reddine, kabul edilen asıl alacak üzerinden davalının, reddedilen asıl alacak üzerinden davacının % 40 icra inkar tazminatına mahkum edilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin aşağıdaki bendin dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2- İtirazın iptali davasında kötüniyet tazminatına hükmedilmesi için icra takibinin haksız olması yeterli olmayıp takibin kötüniyetle yapıldığının ispatı gerekir. Davacının icra takibinde kötüniyetli olduğu ispatlanamamasına rağmen mahkemece, reddedilen alacak miktarı üzerinden davalı lehine kötüniyet tazminatına hükmedilmesi yerinde görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 28.09.2011 gününde oybirliğiyle karar verildi.
