@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2011/1843 E. , 2011/5574 K.
+
+"İçtihat Metni"... ile ...'ı kasten öldürmekten, yağmadan ve izinsiz silah taşımaktan sanık ..., işbu suçlara yardımdan sanık ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine, ...'ın öldürmeden beraatine ilişkin (KADIKÖY) Birinci Ağır Ceza Mahkemesinden verilen 18/03/2009 gün ve 197/83 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip sanık ...’ın yağma, sanık ...’ın kasten insan öldürme, yağma ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, yağma ve 6136 sayılı Kanuna aykırılık suçlarında oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tüm suçlar bakımından takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış,savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, C.Savcısının vesaireye, sanık ... müdafiinin suç kastına, sanık ... müdafiinin suç kastına, vasfa yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A)Sanık ...’ın yağma, sanık ...’in 6136 sayılı Kanuna aykırılık ve yağma suçlarından kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,
+B)Sanıklar ... ve ...’in, kasten öldürme suçlarından kurulan hükümlerin incelenmesinde;
+Sanıkların, uyuşturucu madde satıcısı oldukları anlaşılan maktullerden, kokain maddesi yağmalamaya karar verdikleri, bunun için sanık ...’in suçta kullanılan ruhsatsız tabancayla sanık ...’la buluşup, tabancayı sanık ...’a verdiği, sonrasında olay yerine gidip, maktullerin de kiraladıkları araçla sanıkların yanına geldiklerinde,burada kokain maddesini bedelsiz vermeye karşı çıkan maktulleri,
+tanık ...’in tüm aşamalardaki anlatımlarına göre, sanık ...’ın yanında bulundurduğu tabancayla ateş ederek öldürdüğü olayda;
+Sanıkların, yağma suçunu işlemek amacıyla öldürme fiili üzerinde birlikte etkinlik kurdukları dosya içeriğinden anlaşılmakla, sanıkların fail olarak TCK.nun 37. Maddesi yollamasıyla, 15.01.1990 doğumlu olan, “çocuk” maktul ...’i öldürmekten 82/1-e-h, maktul ...’i öldürmekten ise 82/1-h maddeleri uyarınca ayrı ayrı cezalandırılmaları yerine, yazılı şekilde sanık ...’ın her iki öldürmeden beraatine, sanık ...’in ise TCK.nun 81.maddesi uyarınca iki kez cezalandırılmasına karar verilmesi;
+Bozmayı gerektirmiş olup, C.Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden hükümlerin tebliğnamedeki düşünce gibi BOZULMASINA, 28/09/2011 gününde oybirliğiyle karar verildi.
