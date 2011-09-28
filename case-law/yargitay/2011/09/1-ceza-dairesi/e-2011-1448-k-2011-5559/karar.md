@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1448 E. , 2011/5559 K.
+
+"İçtihat Metni"Çocuk yaştaki ...'u kasten öldürmekten, ...'yı kasten öldürmeye teşebbüsten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AKHİSAR) Ağır Ceza Mahkemesinden verilen 10/06/2010 gün ve 106/141 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1) Sanığın adli sicil kaydında mevcut Akhisar 1.Asliye Ceza Mahkemesinin 02/06/2008 gün ve 141-282 sayılı ilamının tekerrüre esas olduğu halde, sanık hakkında TCK.nun 58.maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'in çocuk sayılan maktule ...'yi kasten öldürmek ve katılan ...'ı kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin sübuta, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, kısmen re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28/09/2011 gününde oybirliği ile karar verildi.
