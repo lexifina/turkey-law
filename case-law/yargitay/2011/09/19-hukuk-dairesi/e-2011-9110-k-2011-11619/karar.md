@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9110 E. , 2011/11619 K.
+
+"İçtihat Metni"Davacı ... Mimarlık Müh. Müşavirlik ile Paz. İnş. San.ve Tic. Ldt. Şti. vek. Av. ... ile davalı .... Factoring Hizm. AŞ. vek. Av. ... aralarındaki menfi tespit davası hakkında Ankara 8. Asliye Ticaret Mahkemesinden verilen 22.12.2010 gün ve 587-682 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmü temyiz eden davalı vekilince 70 TL tutarındaki temyiz posta giderini ikmal etmesi için mahkemece çıkarılan muhtıra usulüne uygun şekilde 23.03.2011 tarihinde tebliğ edilmiş olup, davalı vekilince 31.03.2011'de eksik anılan meblağın yatırıldığı dosya arasındaki harç alındı belgesinden anlaşılmaktadır.
+Mahkemece 12.04.2011 tarihinde verilen ek karar ile, davalı vekilinin yedi günlük kesin süre içerisinde muhtıra gereğini yerine getirmediğinden bahisle (HUMK 434/son maddesi uyarınca) hükmü temyiz etmekten vazgeçmiş sayılmasına karar verilmiştir. Bu karar davalı vekiline 03.05.2011'de usulüne uygun tebliğ edilmiş olup, davalı vekilinin anılan kararı HUMK 434/son maddesi yollamasıyla aynı yasanın 432/son maddesinde öngörülen yedi günlük süre içerisinde temyiz etmediği anlaşıldığından süresinde yapılmayan temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin süre yönünden REDDİNE, peşin harcın istek halinde iadesine, 28.09.2011 gününde oybirliğiyle karar verildi.
