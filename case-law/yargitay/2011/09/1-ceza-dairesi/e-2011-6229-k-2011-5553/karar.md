@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/6229 E. , 2011/5553 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'yı öldürmekten ve yağmadan sanıklar ... ile ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 09.06.2008 gün ve 389/172 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Anayasa’nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK.nun 231, 234 ve 34/2. maddeleri uyarınca ilgililere yasa yolu ve süresi uygun gösterilmediğinden sanık müdafiinin temyizinin süresinde olduğu kabul edilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 28.09.2011 gününde oybirliği ile karar verildi.
