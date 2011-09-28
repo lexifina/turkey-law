@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1342 E. , 2011/11570 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketin müvekkili şirket aleyhine çeke dayalı icra takibine giriştiğini müvekkilinden 9.271.51 TL sının tahsil edildiğini, ancak Osmaniye İcra Hukuk Mahkemesi'nin 2009-151 E. sayılı dosyasında takibe konu çek üzerindeki imzanın müvekkili şirket temsilcisine ait olmadığından takibin durdurulmasına karar verildiğini, kararın kesinleştiğini ileri sürerek icra tehdidi altında ödenen 9.271.51 TL sının ödeme tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, İcra Hukuk Mahkemesi kararının genel mahkemeyi bağlamayacağını, davanın bir yıllık zamanaşımı süresi içerisinde açılmadığını, yetkisiz temsilci tarafından imzalanan çeklerin davacı tarafından benimsenerek ödeme yapıldığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece iddia, savunma ve toplanan deliler doğrultusunda, Osmaniye İcra Hukuk Mahkemesi'nin 2009/151-179 E.K sayılı kararı ile davacının takibe konu çekten dolayı borçlu olmadığının ortaya çıktığı, davacının icranın eski hale getirilmesi talebinin reddedildiği, davalının zamanaşımı itirazının yerinde olmadığı, davacının davayı açmakta haklı olduğu gerekçesiyle davanın kabulüne, 9.271.51 TL sının 02.06.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 28.09.2011 gününde oybirliğiyle karar verildi.
