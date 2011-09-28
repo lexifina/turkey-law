@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2007/8708 E. , 2011/40176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM :.Mahkumiyet
+
+Yerel Mahkemece verilen hüküm sanıklar ... ve ... savunmanı tarafından da duruşmalı olarak temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Hükmolunan cezanın süresine göre yasal olanak bulunmadığından sanıklar ... ve ... savunmanının duruşmalı inceleme isteminin 5320 Sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 318 (5271 sayılı CMK’nun 299/1.)maddesi uyarınca REDDİNE,
+
+5237 sayılı TCK.nun 7/2 ve 5252 sayılı Yasanın 9/3. maddeleri uyarınca sanıklar yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilmeyip, 765 sayılı yasaya göre verilmesi gereken ceza belirlenmeden denetime olanak vermeyecek şekilde hüküm kurulması, sonuca etkili görülmediğinden; yağma suçunun 5237 sayılı TCY.nın 149. maddesinin 1. fıkrasının (a)-(c)-(h) bentlerine aykırı biçimde, silahla, birden çok kişi tarafından, gece işlendiği ve aynı Yasanın 61. maddesi uyarınca, hükmün gerekçesinde, yazılan oluşa göre temel ceza belirlenirken alt sınırdan uzaklaşmak gerektiği halde, ihlal edilen bent sayısı ve yazılan gerekçe ile çelişkili bir şekilde, alt sınırdan uzaklaşmayı gerektirir bir sebebin bulunmadığından bahisle temel cezaların alt sınırdan belirlenmesi, ; 5237 sayılı Yasanın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, sanığın yakınanın üzerinde taşıdığı çantayı yağmalaması şeklinde gelişen somut olayda koşulları bulunmadığı halde, 150. maddenin 2. fıkrasına düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre sanıklar ..., ... ve ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle sanıklar hakkındaki usul ve kanuna uygun bulunan hükmün, eleştiriler dışında, tebliğname gibi ONANMASINA, 28.09.2011 tarihinde oybirliğiyle karar verildi.
