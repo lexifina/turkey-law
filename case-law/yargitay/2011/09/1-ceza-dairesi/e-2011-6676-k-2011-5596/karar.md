@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/6676 E. , 2011/5596 K.
+
+"İçtihat Metni"... ile ...'ı kasten öldürmeye teşebbüsten sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 10/02/2011 gün ve 24/39 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan, müdahiller ... ve ... vekilinin teşebbüs nedeniyle yapılan indirimin fazla olduğuna, haksız tahrik hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 29/09/2011 gününde oybirliği ile karar verildi.
