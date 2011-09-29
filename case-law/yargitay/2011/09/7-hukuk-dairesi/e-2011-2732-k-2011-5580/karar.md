@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2011/2732 E. , 2011/5580 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava mirasçılık belgesi verilmesi istemine ilişkindir.
+Davacı ... miras bırakanı Hatice Melahat Küsmez'e ait Hazineyi mirasçı gösteren Üsküdar 1. Sulh Hukuk Mahkemesi'nin 2008/56-2009/638 E-K sayılı mirasçılık belgesinin iptali ile yenisinin verilmesini istediği anlaşılmıştır. Mahkemece miras bırıkanın annesi ... ile davacının teyzesi görünen Zafire Debahar'ın aynı kişi olduğuna dair mahkeme tespiti olmadığı gerekçe gösterilerek hüküm kurulmuş ise de varılan sonuç dosya içeriğine uygun düşmemiştir.
+Miras ve mirasçılık her türlü delille ispat edilebilir. Nüfus kayıtlarının aksi yine kayıtla ispat edilebilir.
+Somut olayda, miras bırakanın annesi ...'in nüfus kaydında “evlenerek Fatih Kocamusafapaşa Sancaktar ... Paşa 112 haneden geldi” yazmakta olup, davacının teyzesi olan Zafire Debahar'ın nüfus kaydında “Kocamustafapaşa Mah. Sancaktar ... Mah. 112 haneye İslam olarak eşi hanesine kaydedildiği” belirtilmiştir. Davacı tarafından temyiz dilekçesi ekinde sunulan atik kayıtta ...'in din değiştirdiği ve ismi Zafire iken ... olduğu, ayrıca bu iki kişinin ana baba isimleri ile doğum tarihlerinin aynı olduğu anlaşılmıştır.
+O halde mahkemece ...'in nüfusa tescile dayanak belgeleri ile atik kayıtları ve dayanak belgeleri getirilerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ve araştırma ile yazılı şekilde davanın reddine karar verilmesi isabetsiz, davacı ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 29.09.2011 gününde oybirliği ile karar verildi.
