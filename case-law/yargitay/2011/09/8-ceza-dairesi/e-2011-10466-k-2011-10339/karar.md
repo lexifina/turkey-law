@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2011/10466 E. , 2011/10339 K.
+
+"İçtihat Metni"İhbarname No : KYB-2011/203613
+
+6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırı davranmak suçundan sanık ...'in, anılan Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 31/3. maddeleri gereğince 8 ay hapis ve 300,00 Türk lirası adlî para cezası ile cezalandırılmasına dair (GAZİANTEP) 2. Ağır Ceza Mahkemesinin 22.01.2009 tarihli ve 2008/496 esas, 2009/21 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, 15-18 yaş grubunda yer alan sanığın suç tarihinden önce hapis cezasına mahkum edilmediğinin anlaşılması karşısında hakkında tayin olunan kısa süreli hapis cezasının 5237 sayılı Kanun'un 50/3. maddesi uyarınca aynı maddenin 1. fıkrasındaki tedbirlerden birine çevrilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 12.05.2011 gün ve 26857 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 21.06.2011 gün ve KYB-2011/203613 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+"Suç tarihinden önce hapis cezasına mahkum edilmediği anlaşılan 18 yaşını doldurmamış bulunan sanık hakkında tayin olunan kısa süreli hapis cezasının 5237 sayılı Türk Ceza Kanunu’nun 50/3. maddesi uyarınca aynı maddenin 1. fikrasındaki tedbirlerden birine çevrilmesi gerektiğinin gözetilmemesi,” nedeniyle, Adalet Bakanlığının istemine atfen Yargıtay C.Başsavcılığınca düzenlenen ihbarname içeriği yerinde görülmekle Gaziantep 2. Ağır Ceza Mahkemesinin 22.01.2009 gün ve 2009/496-21 sayılı kararının CMK.nun 309. maddesi uyarınca kanun yararına (BOZULMASINA), sanık hakkında tayin olunun sonuç 8 ay hapis cezasının 5237 sayılı TCK.nun 50/3. madde ve fikrası uyarınca suçlunun kişiliği, sanığın şahsi ve ekonomik durumu gözetilerek “TCK.nun 50/1. maddesi uyarınca günlüğü 20 TL'den 3.600 TL adli para cezası ile cezalandırılmasına’, infazın bu şekilde yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine, 29.09.2011 gününde oybirliğiyle karar verildi.
