@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7964 E. , 2011/5513 K.
+
+"İçtihat Metni"
+Hükmü davalılar vekili olarak temyiz eden ve karar başlığında davalı ... vekili olarak gösterilen Av. ...'ın davalı ...'dan alınmış vekaletnamesi dosyada bulunmamaktadır. Av. ...'ın anılan davalıdan alınmış vekaletnamesi varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek düzenlenen tutanağın dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.09.2011 gününde oybirliği ile karar verildi.
