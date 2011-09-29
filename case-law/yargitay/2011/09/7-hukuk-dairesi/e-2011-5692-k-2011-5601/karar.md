@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5692 E. , 2011/5601 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava uzman bilirkişiler tarafından düzenlenen 03.11.2008 tarihli rapor ve haritada (A) harfi ile gösterilen ve kadastro paftasında yol boşluğu olarak gösterilen bölüme ilişkindir.
+Kural olarak tutanağı düzenlenmeyen taşınmazlar hakkında açılan davaların Kadastro Mahkemesinde görülmesi olanaksız genel mahkemede çözümlenmesi zorunludur. Görev kamu düzenine ilişkin olup istek olmasa bile yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerekir. Mahkemece bu olgular dikkate alınarak "dava dilekçesinin görev yönünden reddine" usulün 27. maddesi hükmü uyarınca dava dosyasının görevli hukuk mahkemesine gönderilmesine, dava konusu olmayan ve davacı adına tespit edilen 151 ada 13 parsel sayılı taşınmazın tutanak aslı ve eki belgelerin kadastro işlemlerinin tamamlanması için Kadastro Müdürlüğüne geri çevrilmesine karar verilmesi gerekirken, işin esası hakkında yazılı şekilde hüküm kurulması isabetsiz, davacı ...'un temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 29.09.2011 gününde oybirliği ile karar verildi.
