@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/9208 E. , 2011/12787 K.
+
+"İçtihat Metni".... 2-... aralarındaki dava hakkında .... verilen 09/04/2009 günlü ve 599/225 sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...'un yokluğunda verilen hükmün tebliğine ilişkin evrakın dosyada bulunmaması nedeniyle, davalıya hükmün tebliğ edilmesi için dosyanın geri çevrilmesi üzerine, mahkeme tarafından bu kez davalıya TK 21/2.maddeye göre tebligat yapıldığı, ancak, sözkonusu tebligat evrakında muhtar imzasının noksan olduğu gibi, bu adresin adres kayıt sistemindeki adresi olup olmadığının da, belli olmadığı anlaşıldığından,davalıya tebligat kanunu hükümlerine uygun olarak yöntemine uygun tebligat yapıldıktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29/09/2011 gününde oybirliğiyle karar verildi.
