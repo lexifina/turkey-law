@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7236 E. , 2011/5563 K.
+
+"İçtihat Metni"
+Davacı ...’e aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanununun 21.maddesi hükmü uyarınca yapılan tebligat geçersizdir. Davanın niteliği gereği davacı ... ile Köy Muhtarı arasında menfaat çatışması bulunduğundan, adı geçen davacıya aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde bizzat veya bulunamadığı taktirde aynı çatı altında bulunan aile efradına tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.09.2011 gününde oybirliği ile karar verildi.
