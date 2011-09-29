@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/8110 E. , 2011/11162 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesi’nce verilen 10/03/2009 gün ve 2007/669-2009/89 sayılı kararı onayan Daire’nin 25.04.2011 gün ve 2009/8949 - 2011/4974 sayılı kararı aleyhinde davalı E.A.J İç ve Dış Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin hissedarı ve müdürü iken diğer davalının şirketin mali durumuna ilişkin bilgi vermediğini, noterden gönderdiği ihtarnameye rağmen davalı ...'in bu tutumunu sürdürdüğünü, müvekkilinin 29.01.2007 tarihinde adresini değiştirdiğini, bu değişikliği de gönderdiği ihtarnamede belirttiğini, davalı ...'in 18.06.2007 tarihli ortaklar kurulu kararı ile sermaye artırımının gerçekleştirilmediği gerekçesiyle müvekkilini ortaklıktan çıkardığını, çıkarma kararının dayanağını oluşturan 09.04.2007 tarihli ihtarnamenin kendisine ulaşmadığını, 01.05.2007 tarihli ihtarnamenin ise usulüne uygun olarak tebliğ edilmediğini, ortaklıktan çıkarma kararının hukuka aykırı olduğunu ileri sürerek, 18.06.2007 tarih, 2007/1 nolu kararın iptaline, davalı şirkete kayyım atanmasına, malvarlığı üzerine tedbir konulmasına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece davanın kabulü ile davalı şirketin 18.06.2007 tarih, 2007/1 sayılı kararının iptaline karar verilmiş, davalılar vekilince temyiz edilen karar Dairemizin 25.04.2011 tarihli kararı ile onanmıştır.
+Davalı E.A.J. İç ve Dış Tic Ltd Şti vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı E.A.J İç ve Dış Tic. Ltd. Şti. vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı E.A.J İç ve Dış Tic. Ltd. Şti. vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29.09.2011 tarihinde oybirliğiyle karar verildi.
