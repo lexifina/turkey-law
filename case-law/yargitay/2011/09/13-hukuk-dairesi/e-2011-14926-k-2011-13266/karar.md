@@ -1,0 +1,18 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/14926 E. , 2011/13266 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan gelen olmadığından incelemenin evrak üzerinde yapılmasına karar verildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile imzaladıkları 4.6.2005 tarihli sözleşme uyarınca davalının ödemesi gereken borcunu ödememesi nedeni ile hakkında ... 6.İcra Müdürlüğünün 2006/13456 sayılı dosyası ile icra takibi yaptığını, davalının yapılan bu takibe borcu bulunmadığından bahisle itiraz ettiğini ileri sürerek, icra takibine vaki itirazın iptali ile % 40’tan az olmamak üzere icra-inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davalının itirazının kısmen iptali ile takibin 2.522 TL. üzerinden devamına, fazlaya dair talep ile icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2-İ.İ.K nun 67 inci maddesinin 2 nci fıkrası hükmünce, icra inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi üzerine alacaklının alacağını mahkemede dava ederek, haklı çıkması yasal koşullardandır. Burada borçlunun kötü niyetli itiraz etmiş bulunması da yasal koşullardan değildir. İcra inkar tazminatı, aleyhinde yapılan icra kovuşturmasına itiraz eden
+2011/14926-13266
+ve işin çabuk bitirilmesine engel olan borçluya karşı konulmuş bir yaptırımdır.
+Bunlardan ayrı; alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli sabit veya belirlenmek için bütün unsurlar bilinmekte veya bilinmesi gerekmekte böylece borçlu tarafından tahkik ve tayin edilmesi mümkün nitelikte olması yeterlidir.
+Borçlu yalnız başına ne kadar borçlu olduğunu tesbit edebilir durumda ise alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan alacağın muhakkak bir belgeye bağlı olması da şart değildir.
+Açıklanan yasal kuralların ışığında takip konusu alacak değerlendirildiğinde, belirlenen asıl alacak miktarı olan 2.522TL üzerinden icra inkar tazminatına hükmedilmesi gerekir. Mahkemece, yanlış değerlendirme sonucu bu istemin reddine karar verilmesi usule ve yasaya aykırı olup bozma nedenidir. Ne var ki, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK’nun 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, davacının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bent gereğince kararın “Hüküm” başlıklı bölümünün 1.bendinde bulunan “fazlaya dair talep ile icra inkar tazminatı talebinin reddine” sözlerinin metinden çıkarılarak yerine “fazlaya dair talebin reddine,hükmedilen asıl alacak miktarı olan 2.522TL üzerinden hesaplanacak %40 oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılmasına,hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin alınan 15.60 TL temyiz harcının iadesine, 29.9.2011 gününde oybirliğiyle karar verildi.
