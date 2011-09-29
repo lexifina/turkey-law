@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/17254 E. , 2011/20425 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 5237 Sayılı TCK.nun 209/1, 62 ve 647 S.Y.nın 4. mad.ce 450 YTL A.P.C.nın 647 S.Y.nın 6. mad.ce ertelenmesine
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “resmi belgede sahtecilik” suçunun vasfındaki vaki değişiklik nedeniyle “açığa imzanın kötüye kullanılması” suçunun yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği 03.09.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.09.2011 gününde oybirliği ile karar verildi.
