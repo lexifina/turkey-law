@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2011/9421 E. , 2011/27365 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Devletin egemenliği altında bulunan topraklardan bir kısmını devlet idaresinden ayırmaya çalışmak suçundan müebbet hapis cezasına hükümlü ...'in, Tekirdağ 1 Nolu F Tipi Yüksek Güvenlikli Kapalı Ceza infaz Kurumunda hükümlülük kararının infazı sırasında, hükümlü adına gelen kitapların ilgilisine verilmemesine ilişkin Tekirdağ 1 Nolu F Tipi Yüksek Güvenlikli Kapalı Ceza infaz Kurumu Müdürlüğünün işlemine yapılan itirazın kısmen kabulü ile kurul kararının iptaline, "Biz hayata akarken" isimli yayının ilgilisine verilmesine dair Tekirdağ İnfaz Hakimliğinin 08/10/2010 tarihli ve 2010/712 esas, 2010/731 sayılı kararına itirazın reddine ilişkin Tekirdağ 2. Ağır Ceza Mahkemesinin 19/10/2010 tarihli ve 2010/1223 değişik iş sayılı kararı ile ilgili olarak;
+
+Hükümlülerin süreli ve süresiz yayınlardan yararlanma hakkının 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 62. maddesinde düzenlendiği, üçüncü fıkrada kurum güvenliğini tehlikeye düşüren yayının hükümlüye verilmeyeceğinin belirtildiği, söz konusu "Biz hayata akarken" isimli yayının 26, 27, 28 ve 29. sayfalarında ölüm orucuna giden örgüt üyelerinin resimlerinin yer aldığı, kitabın ilgilisi hükümlü ...'in PKK terör örgütü mensubu olduğu, örgüt içerisinde aktif durumda olduğunun kurum tarafından bilindiği, bu durumun kurum güvenliği ile ilgili olduğu gözetilerek itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 22.07.2011 gün ve 39724 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 30.09.2011 gün ve 21375 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Tekirdağ 2. Ağır Ceza Mahkemesinin 19.10.2010 tarih ve 2010/1223 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.09.2011 tarihinde oybirliğiyle karar verildi.
