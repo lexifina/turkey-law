@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13104 E. , 2011/11634 K.
+
+"İçtihat Metni"Davacı ...vek.Av.... ile davalı ... erji Petrol Arama ...Serm.Hizm.A.Ş.vek.Av.... aralarındaki alacak davası hakkında Ankara 7. Asliye Ticaret Mahkemesinden verilen 15.07.2010 gün ve 747-407 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek.Av.... ile davalı vek.Av....'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargılamaya davacı vekili olarak katılan Av.... Hayta’nın dosyada mevcut vekaletnamesinin süreli olup, vekaletname süresinin 31.12.2009 tarihinde bittiği anlaşılmaktadır. Davacı şirket tarafından anılan avukata verilmiş geçerli bir vekaletname var ise bunun eklenerek yeniden Dairemize gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2011 gününde oybirliğiyle karar verildi.
