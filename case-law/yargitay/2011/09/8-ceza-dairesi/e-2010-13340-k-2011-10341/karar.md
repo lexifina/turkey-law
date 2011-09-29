@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2010/13340 E. , 2011/10341 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Halkı sosyal sınıf, ırk, din, mezhep, bölge ayrımı gözeterek kin ve düşmanlığa tahrik etmek
+HÜKÜM : Beraat ve açılan davanın CMK.nun 223/8. maddesi gereğince düşürülmesine
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında 765 sayılı TCK.nun 159/1 ve 5237 sayılı TCK.nun 301/1-2. maddeleri gereğince açılmış bir dava bulunmadığı cihetle bu suçtan verilen düşme kararı hukuki değerden yoksun bulunup temyize konu olamayacağından o yer Cumhuriyet Savcısının temyiz isteğinin CMUK.nun 317. maddesi uyarınca oybirliğiyle (REDDİNE),
+2- 765 sayılı Yasanın 312/2. madde ve fıkrası uyarınca yapılan yargılama sonucunda kurulan hükme yönelik temyize gelince; 5237 sayılı Türk Ceza Kanunu’nun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve C.Savcısının temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA) ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 29.09.2011 gününde oybirliğiyle karar verildi.
