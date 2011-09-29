@@ -1,0 +1,19 @@
+22. Hukuk Dairesi 2011/545 E. , 2011/1406 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bafra 1. Asliye Hukuk Mahkemesi
+TARİHİ : 09/10/2009
+NUMARASI : 2009/378-2009/534
+
+Davacı işçi, iş sözleşmesinin geçerli neden olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücretinin belirlenmesini istemiştir.
+Davalı işveren, davacının iş sözleşmesinin işletme, işyeri ve işin gereklerinden kaynaklanan nedenle feshedildiğini, feshin geçerli nedene dayandığını savunmuştur.
+Mahkemece feshin geçerli nedene dayandığı sonucuna varılarak davanın reddine karar verilmiştir.
+Karar davacı tarafından temyiz edilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli nedene dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı İş Kanunu’nun 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+İşletmenin, işyerinin veya işin gereklerinden kaynaklanan sebepler; sürüm ve satış olanaklarının azalması, talep ve sipariş azalması, enerji sıkıntısı, ülkede yaşanan ekonomik kriz, piyasada genel durgunluk, dış pazar kaybı, ham madde sıkıntısı gibi işin sürdürülmesini olanaksız hale getiren işyeri dışından kaynaklanan sebeplerle yeni çalışma yöntemlerinin uygulanması, işyerinin daraltılması, yeni teknolojinin uygulanması, işyerinin bazı bölümlerinin kapatılması ve bazı iş türlerinin kaldırılması gibi işyeri içi sebeplerdir.
+İşletmenin, işyerinin ve işin gereklerinden kaynaklanan sebeplerle sözleşmeyi feshetmek isteyen işverenin fesihten önce fazla çalışmaları kaldırmak, işçinin rızası ile çalışma süresini kısaltmak ve bunun için mümkün olduğu ölçüde esnek çalışma şekillerini geliştirmek, işi zamana yaymak, işçileri başka işlerde çalıştırmak, işçiyi yeniden eğiterek
+sorunu aşmak gibi varsa fesihten kaçınma olanaklarını kullanması, kısaca feshe son çare olarak bakması gerekir.
+4857 sayılı İş Kanunu’nun 20.maddesinin ikinci fıkrasına göre feshin geçerli nedene dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Dosya içeriğine göre, davalıya ait işyerinde çalışan davacının iş sözleşmesinin ekonomik nedenlerle feshedildiğinin bildirildiği anlaşılmaktadır. Mahkemece davalı işverenin dosyaya sunduğu faaliyet raporları, gelir-gider tabloları ve bilançolara göre davalı şirketin 2007 ve 2008 yıllarında zarar ettiği, fesihten sonra yeni işçi alınmadığı, feshin son çare olması ilkesinin göz önünde bulundurulduğu belirtilerek feshin geçerli nedene dayandığı sonucuna varılmıştır. Öncelikle salt işverenin zarar etmiş olması fesih için geçerli neden olamaz. Zararın işgücünü ne şekilde etkilediği, istihdam fazlalığı doğurup doğurmadığı somut olarak açıklığa kavuşturulmalıdır. Öte yandan, fesih tarihinde işyerinde yürürlükte bulunan toplu iş sözleşmesinin 27. maddesinde toplu işçi çıkarmada tenkisat kuralına yer verilmiştir. Anılan hükme göre toplu işçi çıkarmada işe en son girenler, performansı düşük olanlar ve emekliliği gelmiş olanlar öncelikle çıkarılacaktır. Davalı işverenin toplu iş sözleşmesinin sözü edilen düzenlemesine uygun hareket edip etmediği de tespit edilmemiştir. Bu nedenle, gerekirse işyerinde uzman bilirkişiler aracılığı ile keşif yapılarak belirtilen yönlerden araştırma ve inceleme yapılıp ortaya çıkacak sonuca göre bir karar verilmelidir. Eksik inceleme ile yazılı şekilde karar verilmiş olması hatalı olmuştur.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 29.09.2011 gününde oybirliği ile karar verildi.
