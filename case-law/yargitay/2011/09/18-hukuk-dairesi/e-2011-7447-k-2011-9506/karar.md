@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/7447 E. , 2011/9506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı dava dilekçesinde, 1966 olan doğum yılının 1965 olarak düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, nüfus kütüğünde yazılı 01.01.1966 olan doğum tarihinin 01.01.1965 olarak düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiştir. Giresun Devlet Hastanesinden alınan 03.03.2011 tarihli sağlık kurulu raporu düzeltilmek istenen doğum tarihini kesin olarak doğrulamamaktadır. Ayrıca, 25 yaşından sonra tıbben yaş tespiti mümkün olmadığı gibi kayden 25 yaşın üzerinde olan davacının yaşının düzeltilmesi için bu bilgi ve belgeler yeterli sayılamaz. İlgilinin doğum tarihi ile tanıkların dinlendiği tarih arasında uzunca bir zaman geçtiğinden beyanlarında yanılgı olasılığı da bulunmaktadır. Ayrıca, doğum tarihinin düzeltilmesine karar verilen ... ile aynı anneden doğduğu anlaşılan kardeşi 01.11.1964 doğumlu ... arasında düzeltilen doğum tarihine göre 2 aylık bir zaman farkı bulunmaktadır. Bir kadının bu süre içerisinde iki kez doğum yapmasının tıbben mümkün olmadığı açık olup, hakim, nüfus kayıtlarında düzeltme yaparken bu kayıtların diğerleri ile çelişik olmamasına özen göstermeli, böyle bir sonucu doğuracak kararlar vermemelidir. O halde, kanıtlanamayan davanın reddine karar verilmesi gerekirken, kamu düzeni ile ilgili olan resmi kaydın mücerret iddia esas alınarak değiştirilmesi yolunda hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 29.09.2011 gününde oybirliğiyle karar verildi.
