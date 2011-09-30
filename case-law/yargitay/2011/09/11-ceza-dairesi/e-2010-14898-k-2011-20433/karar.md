@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14898 E. , 2011/20433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında düzenlenen Vergi Suçu ve Vergi Tekniği raporlarına göre; 25.12.2002 tarihinde mükellefiyet tesis ettiren ancak 02.06.2004 tarihinde tasfiyeye girerek, 22.08.2005 tarihinde tasfiyesi sonuçlanan ... Madencilik Limited şirketinin, 2003 takvim yılında sahte fatura kullandığının tespit edildiği, tasfiye kararından önce bilinen iş adresinde yapılan yoklamada işyeri adresini terk ettiği, şirket çalışanının bulunmadığı, sermayesi ile cirosu arasında ticari icaplarla bağdaşmayacak fark bulunduğu, vermiş olduğu beyannamelerin gerçek durumu yansıtmadığı, işyerini terk tarihinden sonra da yüksek tutarlı fatura düzenlemeye devam ettiği, şirket ortaklarının ve yetkilisinin bildirdiği ikamet adresinde bulunmadığı, 2004 yılı Nisan döneminde KDV beyannamesinde sadece 816.467,90 TL matrah beyan edilmesine karşın aynı dönemde 1.861.439,59 TL tutarında fatura düzenlendiği, bu suretle yüksek cirosu olduğu halde düşük kazanç beyan ettiği, ancak düşük tutardaki ödenmesi gereken vergilerini de ödemediği, hususları dikkate alındığında anılan yılda sahte fatura düzenlemek suçunun sübuta erdiği ve suç tarihi itibariyle düzenlenen sahte faturaların kullanılmasının suçun unsuru niteliğinde bulunmadığı, sahte faturaların düzenlenmesi ile suçun oluşacağı gözetilmeden mahkumiyeti yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.09.2011 gününde oybirliği ile karar verildi.
