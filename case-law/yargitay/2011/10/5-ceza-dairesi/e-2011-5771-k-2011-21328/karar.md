@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5771 E. , 2011/21328 K.
+
+"İçtihat Metni"Kasten yaralama, görevli memura direnme ve 6136 sayılı Yasaya aykırılık suçlarından sanık ...'ın yapılan yargılanması sırasında; İzmir 15. Asliye Ceza Mahkemesiyle, İzmir 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 4. Ağır Ceza Mahkemesinin 02.07.2008 gün ve 2008/272 E. 2008/238 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
