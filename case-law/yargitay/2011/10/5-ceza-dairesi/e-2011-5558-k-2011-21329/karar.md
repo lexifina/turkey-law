@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5558 E. , 2011/21329 K.
+
+"İçtihat Metni"Mala zarar verme ve yaralama suçlarından sanık ... ve suç ortaklarının yargılanmaları sırasında; Gaziantep 10. Asliye Ceza Mahkemesiyle, Gaziantep 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 4. Ağır Ceza Mahkemesinin 20.01.2011 gün ve 2011/58 E. 2011/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
