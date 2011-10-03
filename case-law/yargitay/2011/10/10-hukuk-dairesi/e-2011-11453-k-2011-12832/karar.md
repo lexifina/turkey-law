@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/11453 E. , 2011/12832 K.
+
+"İçtihat Metni".... ile ile 1-.... 2-... adına .....arasındaki dava hakkında ..... 1. Asliye Hukuk İş Mahkemesi'nden verilen 22.03.2011 günlü ve 185/138 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+22.04.2011 temyiz etmemiş sayılma kararının davacı .... Başkanlığı avukatına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 03.10.2011 gününde oybirliğiyle karar verildi.
