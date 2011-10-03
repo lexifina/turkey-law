@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5404 E. , 2011/21388 K.
+
+"İçtihat Metni"Kasten Yaralama ve tehdit suçlarından sanık ...'in yargılanması sırasında; İzmir 12. Sulh Ceza Mahkemesi ile ... 2. Sulh Ceza arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 09.09.2008 gün ve 2008/471 E. 2008/982 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
