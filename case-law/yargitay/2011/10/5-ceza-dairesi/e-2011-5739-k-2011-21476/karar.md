@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5739 E. , 2011/21476 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; Konya 1. Ağır Ceza Mahkemesiyle, Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK.nun 225/1. maddesine ve Konya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 8. Asliye Ceza Mahkemesinin 26.10.2010 gün ve 2010/771 E. 2010/891 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
