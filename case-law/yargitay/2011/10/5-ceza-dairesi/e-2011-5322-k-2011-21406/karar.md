@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5322 E. , 2011/21406 K.
+
+"İçtihat Metni"Basit Yaralama suçundan sanık ...'nın yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesi ile Sarayköy Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarayköy Sulh Ceza Mahkemesinin 21.05.2009 gün ve 2008/262 E. 2009/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
