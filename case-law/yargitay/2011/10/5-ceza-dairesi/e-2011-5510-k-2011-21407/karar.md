@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5510 E. , 2011/21407 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 3167 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'nin yargılanmaları sırasında; Fethiye Ağır Ceza Mahkemesi ile Fethiye 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Fethiye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye 2. Asliye Ceza Mahkemesinin 29.04.2010 gün ve 2009/717 E. 2010/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
