@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11698 E. , 2011/21353 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'in yapılan yargılanması sonunda; mahkümiyetine dair, Gölbaşı (Ankara) Asliye Ceza Mahkemesinden verilen 13.12.2006 gün ve 2006/383 Esas, 2006/673 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C. Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Tekürrüre esas sabıka kaydı bulunan sanık hakkında TCK.nun 58. madddesinin uygulanmaması karşı temyiz bulunmadığından, hükümden sonra yürürlüğe giren CMK.nun 231. maddesinin değerlendirilmesi lüzumu ise kasıtlı suçtan mahkümiyeti olduğundan bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 03.10.2011 tarihinde oybirliğiyle karar verildi.
