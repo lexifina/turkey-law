@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5873 E. , 2011/21435 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yargılanması sırasında; ... 26. Asliye Ceza Mahkemesiyle, ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 26. Asliye Ceza Mahkemesinin 09.03.2010 gün ve 2009/568 E. 2010/136 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
