@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5711 E. , 2011/21324 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tatvan Asliye Ceza Mahkemesiyle, Bitlis Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bitlis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan Asliye Ceza Mahkemesinin 10.03.2010 gün ve 2009/108 E. 2010/77 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
