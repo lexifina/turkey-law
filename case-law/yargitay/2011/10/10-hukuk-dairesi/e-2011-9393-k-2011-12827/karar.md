@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/9393 E. , 2011/12827 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, davalılardan işverene ait olan işyerinde 26.11.1996 – 11.05.1999 tarihleri arasında kesintisiz olarak geçen ve Kuruma bildirilmeyen çalışma sürelerinin tespitine karar verilmesini istemiştir.
+Mahkeme, bozma ilamına uyarak davanın kabulüne karar vermiştir.
+Hükmün, davalıların avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilâmına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davalı işveren avukatının tüm, davalı SGK Başkanlığı avukatının sair temyiz itirazlarının reddine;
+20.05.2006 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36'ncı maddesi hükmüne göre; ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilâmların harçlardan müstesna olduğu göz önünde bulundurulmaksızın, mahkemece yanılgılı değerlendirme sonucu davalı SGK Başkanlığının harçtan sorumluluğu yönünde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç:Hükmün altıncı satırındaki "davalılardan" sözcüğü silinerek, yerine, "davalı ...'ndan" ibaresi yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'ndan alınmasına, 03.10.2011 gününde oybirliğiyle karar verildi.
