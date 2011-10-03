@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6916 E. , 2011/10843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... köyü 111 ada 53 parsel sayılı taşınmazın halen eylemli orman olup, eski tarihli belgelere göre de orman sayılan yerlerden olmasına rağmen mera tahsis komisyonu tarafından mera olarak tahsis edildiğini, mera tahsis komisyonu kararının iptali ile orman niteliğinde Hazine adına tapuya tescili ve davalıların el atmalarının önlenmesi iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, çekişmeli parselin mera tahsis komisyonu kararının ve özel sicildeki kaydının iptali ile orman niteliğinde Hazine adına tapuya tesciline ve davalıların el atmalarının önlenmesine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, mera tahsis komisyonu kararının iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1969 yılında seri bazda orman kadastrosu yapılmış, 01.06.1971 tarihinde ilan edilerek kesinleşmiştir. 2/B uygulaması ise, 2005 yılında yapılmış, ancak ilan edilmediğinden kesinleşmemiştir. Arazi kadastrosu 24.10.1993 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu gibi eylemli biçimde de orman olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03/10/2011 gününde oybirliği ile karar verildi.
