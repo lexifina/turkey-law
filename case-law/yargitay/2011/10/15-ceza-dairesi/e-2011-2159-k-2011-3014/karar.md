@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2011/2159 E. , 2011/3014 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+3167 Sayılı Kanun'un 4814 Sayılı Kanunla değişik 3.maddesinin 2.fıkrası ile 5.maddesinin 1 ve 2. fıkralarına, ayrıca Türkiye Cumhuriyet Merkez Bankası'nca hazırlanarak 09.04.2003 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 2003/1 sayılı tebliğin geçici 2.maddesine göre; 4814 Sayılı Kanun'un yürürlüğe girdiği 08.03.2003 tarihinden önce veya sözü edilen tebliğin yayımını izleyen üçüncü ayın sonu olan 31.07.2003 tarihine kadar düzenlenmiş çeklere vergi kimlik numarasının yazılmamış olmasının "çekin geçerliliğini etkilemeyeceği", 31.07.2003 tarihinden sonra düzenlenen çeklere vergi kimlik numarasının yazılmamış olması durumunda ise "çekin geçerli olmayacağı" kabul edilmediğinden; somut olayda sanığın 14.05.2007 tarihli celsede çekin on yıl öncesine ait olduğunu bildirmesi, bankadan gelen cevabi yazıda ise bu çekin 30.03.1998 tarihinde sanığa verildiğinin bildirilmesi karşısında, atılı suça konu çekin keşide edildiği tarihte vergi numarası zorunlu bir unsur olmadığından, çekte vergi numarasının bulunmaması nedeniyle sanık hakkında beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 03/10/2011 tarihinde oybirliğiyle karar verildi.
