@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5755 E. , 2011/21347 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle, Şişli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, İstanbul 7. Ağır Ceza Mahkemesinin davayı benimsemesine göre, Şişli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 25.01.2011 gün ve 2009/423 E. 2011/5 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
