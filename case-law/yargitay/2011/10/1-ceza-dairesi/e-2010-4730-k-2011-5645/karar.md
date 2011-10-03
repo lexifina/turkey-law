@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/4730 E. , 2011/5645 K.
+
+"İçtihat Metni"
+
+Kastın aşılması suretiyle ...'un ölümüne sebebiyet vermekten sanık ...'un bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin ... Birinci Ağır Ceza Mahkemesinden verilen 02/12/2009 gün ve 04/290 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kastı aşan adam öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eylemle sonuç arasında illiyet bağı bulunmadığına, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hüküm fıkrasından "SANIK ...'un daha önce ...AĞIR CEZA MAHKEMESİNİN 25/06/2000 tarih 2001/115 Esas-2002/95 Karar sayılı ilamı ile 765 sayılı TCK.nun 456/2,51/1,59/2 maddeleri gereğince verilen mahkumiyet kararının aynı suç nedeniyle sanığın iki kez cezalandırılamayacağı kanaatine varıldığından ORTADAN KALDIRILMASINA," ibarelerinin çıkarılmasına, yerine "mahkememizin 25/06/2000 tarih 2001/115 Esas-2002/95 Karar sayılı ilamı ile kasten yaralama suçundan verilen 1 yıl 3 ay hapis cezasına ilişkin tutuklu kaldığı ya da hükümlü olarak geçirdiği cezasının, kastın aşılması sureti ile adam öldürme suçundan verilen 5 yıl hapis cezasından mahsubuna" ibarelerinin eklenmesine karar verilmesi suretiyle CMUK.nun 322 maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN hükmün, tebliğnamedeki düşünce gibi (ONANMASINA), 03/10/2011 gününde oybirliği ile karar verildi.
