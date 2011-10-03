@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5748 E. , 2011/21323 K.
+
+"İçtihat Metni"6136 sayılı Kanuna muhalefet ve yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gebze 2. Asliye Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2.Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 10.01.2011 gün ve 2010/420 E. 2011/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
