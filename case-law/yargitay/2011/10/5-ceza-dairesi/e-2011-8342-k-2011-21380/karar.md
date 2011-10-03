@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8342 E. , 2011/21380 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...’ın yapılan yargılanması sonunda; beraetine dair, Samsun 3. Asliye Ceza Mahkemesinden verilen 25/04/2007 gün ve 2006/766 Esas, 2007/226 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi’nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+10.05.2004 günlü tutanak tanığı ...'ın açık kimliği tespit edilip tanık sıfatı ile mahkemece dinlenilmesi ve her iki tutanak tanığının beyanları arasında çelişki doğması halinde çelişkinin de giderilmesinden sonra sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken yazılı şekilde karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.10.2011 tarihinde oybirliğiyle karar verildi.
