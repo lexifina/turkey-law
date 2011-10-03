@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5410 E. , 2011/21396 K.
+
+"İçtihat Metni"Silahla tehdit, basit yaralama, hakaret, korku ve panik yaratacak şekilde silahla ateş etmek suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Elmalı Ağır Ceza Mahkemesi ile Finike Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Finike Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 18.08.2010 gün ve 2010/279 E. 2010/234 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
