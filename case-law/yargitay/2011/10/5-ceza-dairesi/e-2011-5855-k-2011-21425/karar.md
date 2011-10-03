@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5855 E. , 2011/21425 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale yoluyla haksız çıkar sağlamak suçundan sanık ...'ın yargılanması sırasında; Erzurum 2. Asliye Ceza Mahkemesiyle, Antalya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 2. Asliye Ceza Mahkemesinin 15.10.2010 gün ve 2010/435 E. 2010/700 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
