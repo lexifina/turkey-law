@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5560 E. , 2011/21481 K.
+
+"İçtihat Metni"İtiraz eden ... Güvenlik Hizmetleri ve Eğitim Kurumu Limited Şirketi ile kararına itiraz edilen ... arasındaki idari para cezasına itiraza ilişkin yargılama sırasında; Gebze 3. Sulh Ceza Mahkemesi ve Kocaeli 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, atılı suçun niteliğine, idari para cezası tutanağına ve Kocaeli 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Sulh Ceza Mahkemesinin 03.03.2010 gün ve 2009/127 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
