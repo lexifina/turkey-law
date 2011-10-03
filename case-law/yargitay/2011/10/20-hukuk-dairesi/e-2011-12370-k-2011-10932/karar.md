@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12370 E. , 2011/10932 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+... ilçesi, ... köyü 142 ada 51 parsel sayılı taşınmaz, 3402 sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde muris ... varislerinin kullanımında olduğu belirtilerek Hazine adına tespit edilmiştir. Davacı, dava konusu taşınmazın ... mirasçılarına ait olduğundan tespitin iptali ile mirasçılar adına tescilini talep etmiştir. Mahkemece, mülkiyete itiraz edilemeyeceği ve zilyetliğin muris adına yapıldığından davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 3116 sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu ile 1993 yılında 3302 sayılı Yasaya göre yapılıp 09.06.1993 tarihinde askı ilanı yapılarak 10.12.1993 tarihinde kesinleşen aplikasyon ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmaz yönünden sicil oluşturulacak şekilde karar verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 1. bendin yer alan “Davanın reddine” cümlesinden sonra gelmek üzere “ve 142 ada 51 sayılı parselin Hazine adına tespit gibi tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 03/10/2011 günü oybirliği ile karar verildi.
