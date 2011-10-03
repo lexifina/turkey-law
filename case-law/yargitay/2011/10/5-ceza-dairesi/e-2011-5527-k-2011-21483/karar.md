@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5527 E. , 2011/21483 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'nın yapılan yargılanması sırasında; İzmir 6. Ağır Ceza Mahkemesi ve İzmir 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 6. Ağır Ceza Mahkemesinin 24.12.2010 gün ve 2010/469 E. 2010/269 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
