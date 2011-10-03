@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5520 E. , 2011/21471 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ... ve suç ortaklarının yargılanmaları sırasında; Boyabat Ağır Ceza Mahkemesiyle, Boyabat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Boyabat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06.01.2011 gün ve 2010/272 Değişik İş sayılı kararın zımmi görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boyabat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Asliye Ceza Mahkemesinin 25.11.2010 gün ve 2010/111 E. 2010/313 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
