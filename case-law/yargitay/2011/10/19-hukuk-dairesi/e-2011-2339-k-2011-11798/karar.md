@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2339 E. , 2011/11798 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, davalı şirket ile müvekkili arasında 11.04.2007 tarihli temizlik ürünleri ve kimyasal alımı için sözleşme imzalandığını, davalının 2 yıl süreli akit boyunca 150.000 TL’lik alım taahhüdüne karşılık iki adet temizleme malzemesinin promosyon olarak verildiğini, ancak davalının alım taahhüdüne uymadığını, akit gereği iki adet makinayı iade etmesi gerekirken iadeye yanaşılmadığını iddia ederek, makina bedelinin tahsili için yapılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı vekili savunmasında, 11.04.2007 tarihli sözleşmedeki imzanın yetkili temsilciye ait olmadığını beyan ederek davanın reddini istemiştir.
+Mahkemece, 11.04.2007 tarihli sözleşmede imzası bulunan davalı çalışanı ... tarafından yapılan diğer işlemlere davalının uyduğu, davacı yanca iki adet makinanın davalıya teslim edildiği ve iade olunmadığının anlaşıldığı gerekçesiyle davanın benimsenen bilirkişi raporuna göre kısmen kabulüne karar verilmiş,hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, iki adet makinanın davalı yanca iade olunduğunun kanıtlanamamış olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 825.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.10.2011 gününde oybirliğiyle karar verildi.
