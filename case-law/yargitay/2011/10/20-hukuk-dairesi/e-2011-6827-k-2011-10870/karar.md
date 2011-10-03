@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6827 E. , 2011/10870 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... köyü 101 ada 361 parsel sayılı 15398,61 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği dayanılarak davalılar adına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altında olan yerlerden olduğunu ve Hazine adına tescil edilmesi gerektiği iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüyle 101 ada 361 parselin (C) ile gösterilen 382 m2'lik kısmının orman vasfıyla ve (B) ile gösterilen 8908,73 m2'lik kısmının da meşelik vasfı ile Hazine adına, (A) ile gösterilen 6107,88 m2'lik kısımının tespit gibi davalılar adına tapuya tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede tespit tarihinden önce 1990 yılında yapılan ve 14.12.1990 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalılar yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03/10/2011 gününde oybirliği ile karar verildi.
