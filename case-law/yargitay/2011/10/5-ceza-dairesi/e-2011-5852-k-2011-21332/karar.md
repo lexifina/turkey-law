@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5852 E. , 2011/21332 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; Niksar Asliye Ceza Mahkemesiyle, Tokat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niksar Asliye Ceza Mahkemesinin 20.10.2010 gün ve 2010/23 E. 2010/230 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
