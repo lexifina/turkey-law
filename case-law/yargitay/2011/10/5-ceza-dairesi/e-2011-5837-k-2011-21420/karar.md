@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5837 E. , 2011/21420 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle, İstanbul 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istyemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. Asliye Ceza Mahkemesinin 26/07/2010 gün ve 2008/89 E. 2010/685 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2011 tarihinde oybirliğiyle karar verildi.
