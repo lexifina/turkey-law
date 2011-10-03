@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1417 E. , 2011/5593 K.
+
+"İçtihat Metni"Davacı ... Telekomünikasyon A.Ş ile davalı ... arasındaki davadan dolayı İstanbul 13. Asliye Ticaret Mahkemesince verilen 14.04.2009 gün ve 2007/265-2009/239 sayılı hükmü onayan Dairemizin 11.11.2010 gün ve 2009/5607-20106237 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre taraf vekillerinin karar düzeltme taleplerinin reddine, HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacıya, 215,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 03.10.2011 gününde oybirliğiyle karar verildi.
