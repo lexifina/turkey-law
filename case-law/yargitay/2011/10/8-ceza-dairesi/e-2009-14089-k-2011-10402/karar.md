@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2009/14089 E. , 2011/10402 K.
+
+"İçtihat Metni"
+
+Ölen Ali Karabacak'a ait bulundurma ruhsatlı silahın mirasçılar tarafından devri sağlanmadığından silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle bozma üzerine yapılan inceleme sonunda; müsadereye dair (KARTAL) 5. Asliye Ceza Mahkemesinden verilen 14.09.2006 gün ve 2006/197 esas, 2006/844 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi mirasçıları tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 02.10.2009 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak:Dava konusu "adli emanetin 2003/1183 sırasında kayıtlı Belçika yapısı yarı otomatik tabanca, iki adet şarjör ve 7 adet merminin” meşru yoldan elde edilmesi nedeniyle Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmeliğin 17. maddesi uyarınca işlem yapılmak üzere yönetime teslimi yerine müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm kısmından 5237 sayılı TCK.nun 54/4. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine "Dava konusu adli emanetin 2003/1183 sırasında kayıtlı Belçika yapısı yarı otomatik tabanca, iki adet şarjör ve 7 adet merminin meşru yoldan elde edilmesi nedeniyle Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmeliğin 17. maddesi uyarınca işlem yapılmak üzere yönetime teslimine" denilmesi suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 03.10.2011 gününde oybirliğiyle karar verildi.
