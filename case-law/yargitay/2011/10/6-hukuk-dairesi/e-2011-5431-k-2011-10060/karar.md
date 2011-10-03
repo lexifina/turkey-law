@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/5431 E. , 2011/10060 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziosmanpaşa İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatılmış olan icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece istemin kabulüne karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+Alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 11/11/2010 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K.269/1 maddesi göndermesi ile Borçlar Kanunu’nun 260.maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı tarafından icra mahkemesinden tahliye isteminde bulunulamaz. İİK.nun 19/3. maddesi hükmüne göre de sürenin son günü resmi bir tatil gününe rastlarsa süre, tatili takip eden günde biter.
+Borçluya verilen 30 günlük ödeme süresinin son günü olan 11/12/2010 günü Cumartesi gününe denk gelip resmi tatil olduğundan ödeme süresi 13/12/2010 Pazartesi günü sona erecektir. Alacaklı vekili 30 günlük ödeme süresinin son günü olan 13/12/2010 tarihinde icra mahkemesinden tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi bozmayı gerektirmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 03/10/2011 tarihinde oybirliğiyle karar verildi.
