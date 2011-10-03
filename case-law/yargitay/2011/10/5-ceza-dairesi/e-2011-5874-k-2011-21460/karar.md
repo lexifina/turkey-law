@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5874 E. , 2011/21460 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yargılanması sırasında; ... 14. Ağır Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye veirlmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 2. Asliye Ceza Mahkemesinin 27/05/2010 gün ve 2010/671 E. 2010/848 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2011 tarihinde oybirliğiyle karar verildi.
