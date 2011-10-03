@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/3575 E. , 2011/12848 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, iş kazası sonucu ölen sigortalının haksahiplerine bağlanan gelirler ile yapılan ödemelerin ilk rücu davasından bakiye kalan kısmının davalılardan tazminine karar verilmesini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabul kısmen reddine karar verilmiştir.
+Hükmün, davacı Kurum ile davalılardan ... avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı Kurum vekilinin tüm, davalılardan ... vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan, 506 sayılı Yasanın 26. maddesinin birinci fıkrasında yer alan “...sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere...” ibaresi, Anayasa Mahkemesi’nin 23.11.2006 gün ve 2003/10 Esas ve 2006/106 sayılı kararıyla, Anayasa’ya aykırı bulunarak iptal edilmiş, iptal kararının Resmi Gazetede yayınlandığı 21.03.2007 tarihinden sonra dava açılmış olduğundan, davanın kısmen reddi nedeniyle hükmü temyiz eden davalı lehine vekalet ücretine hükmedilmesi gerekirken hükmedilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereği mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasına bir paragraf eklenerek “Davada vekil ile temsil edilen davalı ... lehine takdir edilen 1.070,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” ifadelerinin eklenmesine ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan ...'nden alınmasına, 03.10.2011 gününde oybirliğiyle karar verildi.
