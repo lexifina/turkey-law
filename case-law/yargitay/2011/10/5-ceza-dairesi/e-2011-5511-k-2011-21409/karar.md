@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5511 E. , 2011/21409 K.
+
+"İçtihat Metni"Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 22.11.2010 gün ve 2010/457 E. 2010/359 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
