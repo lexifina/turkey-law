@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/3900 E. , 2011/12939 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, davalı tarafından icra takibine yapılan itirazın iptali ile takibin devamına ve %40 icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece, davalı tarafından yersiz tahsil edilen aylıkların faizi ile davalıdan tahsiline karar verilmesi yerinde ise de; davalı tarafından 10.09.1998-26.10.2001 tarihleri arasında yersiz olarak tahsil edilen aylıkların miktarının, herhangi bir yargılamaya gerek olmaksızın, bilinebilecek nitelikte ve likit olması karşısında; davalının itirazında haksız çıkması nedeniyle, bu döneme ilişkin yersiz tahsil edilen aylıklar üzerinden, Kurum lehine İcra İflas Kanununun 67. maddesi gereğince icra inkar tazminatına hükmedilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Açıklanan nedenlerle hüküm fıkrasının 1. bendindeki “Dosya kapsamına göre icra inkar tazminatı uygulanmasına yer olmadığına” sözcüklerinin silinerek yerine, ”Asıl alacak üzerinden %40 icra inkar tazminatının davalıdan alınıp davacı Kuruma verilmesine” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 03.10.2011 gününde oybirliğiyle karar verildi.
