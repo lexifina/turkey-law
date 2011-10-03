@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5401 E. , 2011/21413 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama, hakaret ve konut dokunulmazlığını ihlal suçlarından sanıklar ... ve ...'nın yargılanmaları sırasında; İzmir 17. Asliye Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05.11.2008 gün ve 2008/108 E. 2008/821 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
