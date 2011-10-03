@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/2082 E. , 2011/11645 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Tekirdağ 1. Sulh Hukuk Mahkemesi’nce verilen 14/10/2009 tarih ve 2009/336-2009/718 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin Tekirdağ Garanti Bankası şubesinde minibank hesabının bulunduğunu, vefat eden babası ....’nın bankaya olan borçları nedeniyle bu hesapta bulunan tutarın banka tarafından kredi borçlarına aktarıldığını, müvekkilinin bu transfere izninin bulunmadığını ileri sürerek, hesapta bulunan tutarın tespiti ile, aktarılma tarihinden itibaren avans faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, banka adresinin İstanbul olduğunu ve sözleşmede İstanbul Mahkemelerinin yetkili kılındığını savunarak, davanın yetki yönünden reddini talep etmiştir.
+Mahkemece, taraflar arasındaki Bankacılık Hizmet Sözleşmesinin 14.9, Birikimli Mevduat hesabı Sözleşmesinin 7. maddeleri gereği ihtilaf halinde yetkili mahkemenin İstanbul mahkemeleri olacağı belirtildiği gerekçesiyle yetki itirazının kabulü ile yetkisizliğe, talep halinde dosyanın yetkili İstanbul Sulh Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Taraflar arasındaki uyuşmazlık davalı bankanın Tekirdağ şubesinde açılan banka hesabıyla ilgilidir. HMUK'nun 22. maddesi hükmü gereği taraflar kamu düzenine ilişkin olmadığı hallerde yetkisiz olan bir mahkemeyi yetki sözleşmesi ile yetkili kılabilirler. Bankacılık Hizmet Sözleşmesi ve Birikimli Mevduat sözleşmesinde yetkili mahkemenin İstanbul Mahkemeleri olduğu kararlaştırılmış ise de yetki sözleşmesi ile yasal olarak yetkili olan genel ve özel yetkili mahkemelerin yetkisi kaldırılamaz. HUMK’nun 17. maddesine göre şubenin muamelesinden dolayı o şubenin bulunduğu mahalde dava açılabilecektir. Dava da bankacılık işlemlerinin yapıldığı şubenin bulunduğu yer mahkemesinde açılmıştır. Bu durumda mahkemece işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde yetkisizlik kararı verilmesi doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 03.10.2011 tarihinde oybirliğiyle karar verildi.
