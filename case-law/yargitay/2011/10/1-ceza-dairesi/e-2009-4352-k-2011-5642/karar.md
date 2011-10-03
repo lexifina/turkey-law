@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/4352 E. , 2011/5642 K.
+
+"İçtihat Metni"...'u kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne, karşılıklı hakaretten 5237 sayılı TCK.nun 129/3 maddesi uyarınca ceza verilmesinden vazgeçilmesine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 24/10/2008 gün ve 406/519 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin temyiz dilekçesi kapsamına göre, sanığın mağdur ...'ı öldürmeye teşebbüs suçuna hasren yapılan incelemede;
+1.a)Sanık ... müdafiinin duruşma isteminin cezanın miktarı itibariyle CMUK.nun 318 maddesi uyarınca reddine karar verilmiştir.
+b)Sanığın mağduru, göğüs bölgesinden tek bıçak darbesiyle yaralayarak, hemopnömotoraksa ve hayati tehlike geçirmesine neden olduğu olayda, 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35. maddesi ile yapılan uygulama sırasında, zararın ağırlığına göre cezanın 12 yıl olarak belirlenmesinde bir isabetsizlik bulunmadığından, tebliğnamedeki cezanın üst sınıra yakın tayin edilmesi gerektiğine yönelen eleştiri düşüncesi benimsenmemiştir.
+2)Toplanan deliller karar yerinde incelenip, sanığın mağdur ...'ı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin TCK.nun 25 ve 27/2 maddelerinin uygulanması gerektiğine, yetersiz gerekçeye, suç vasfına, delillerin hatalı takdir edildiğine, haksız tahrikte indirim miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 03/10/2011 gününde oybirliği ile karar verildi.
