@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5693 E. , 2011/21482 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Osmaniye 1. Asliye Ceza Mahkemesiyle, ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 09.06.2010 gün ve 2010/118 E. 2010/658 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
