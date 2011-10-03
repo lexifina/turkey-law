@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5879 E. , 2011/21442 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Adana 9. Asliye Ceza Mahkemesiyle, Adana 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Asliye Ceza Mahkemesinin 18.12.2009 gün ve 2009/1269 E. 2009/2022 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
