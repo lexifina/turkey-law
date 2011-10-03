@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5590 E. , 2011/21334 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle, ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 24.09.2010 gün ve 2010/552 E. 2010/497 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
