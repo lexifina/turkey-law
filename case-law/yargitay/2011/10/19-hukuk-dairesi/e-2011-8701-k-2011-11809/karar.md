@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8701 E. , 2011/11809 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... vek. Av. ... ... arasında görülen dava hakkında Adana 2. Asliye Ticaret Mahkemesinden verilen gün 30/03/2010 ve 339-181 sayılı hükmün bozulmasına ilişkin Dairemizin 02/03/2011 gün ve 7322-2712 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 03.10.2011 gününde oybirliğiyle karar verildi.
