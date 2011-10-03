@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6827 E. , 2011/5124 K.
+
+"İçtihat Metni"MAHKEMESİ : 5. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ... hakkında ölüm sebebi ile davanın ortadan kaldırılmasına, sanığın mirasçıları hakkında ise 14.000.75 TL'nin dava tarihi olan 01.07.2003 tarihinden işleyecek yasal faizi ile birlikte mirasçılarından müştereken ve müteselsilen alınarak şikayetçiye verilmesine karar verilmiş, hüküm yasal süresi içerisinde davalılar vekili tarafından temyiz edilmiş, Dairemizin 2010/8164 esas, 1390 karar sayılı ilamıyla hükmün bozulmasına karar verilmesi üzerine, davalılar vekili 10.05.2011 ve 12.05.2011 tarihli dilekçesiyle tashihi karar talebinde bulunmuş, Yargıtay Cumhuriyet Başsavcılığı tarafından dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK'nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 185.00 TL para cezası ile 38.20 TL red harcının karar düzeltme talebinde bulunanlardan alınmasına, 03.10.2011 gününde oybirliğiyle karar verildi.
