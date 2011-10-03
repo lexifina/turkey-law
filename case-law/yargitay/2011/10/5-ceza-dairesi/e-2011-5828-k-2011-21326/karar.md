@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5828 E. , 2011/21326 K.
+
+"İçtihat Metni"Yaralama ve yağma suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Ankara 12. Sulh Ceza Mahkemesiyle, Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 01.02.2011 gün ve 2011/46 E. 2011/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
