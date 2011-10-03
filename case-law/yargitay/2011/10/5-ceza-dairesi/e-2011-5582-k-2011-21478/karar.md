@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5582 E. , 2011/21478 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yargılanmaları sırasında; Tarsus Ağır Ceza Mahkemesiyle, Tarsus 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tarsus Ağır Ceza mahkemesinin itiraz üzerine verdiği 05.01.2011 gün ve 2011/76 Değişik İş sayılı kararın zımmi görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK.nun 225. maddesine ve Tarsus Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 4. Asliye Ceza Mahkemesinin 20.12.2010 gün ve 2009/613 E. 2010/921 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
