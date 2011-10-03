@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5461 E. , 2011/21412 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Elazığ 1. Ağır Ceza Mahkemesi ile Elazığ 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 1. Ağır Ceza Mahkemesinin 26.11.2010 gün ve 2010/331 E. 2010/301 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2011 tarihinde oybirliğiyle karar verildi.
