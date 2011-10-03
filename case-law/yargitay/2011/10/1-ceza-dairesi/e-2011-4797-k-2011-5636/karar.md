@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/4797 E. , 2011/5636 K.
+
+"İçtihat Metni"Bir suçu gizlemek maksadıyla Anisava Monica Emen'i öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Yedinci Ağır Ceza Mahkemesinden verilen 02.12.2010 gün ve 393/415 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Yargılama giderinin gerekçeli kararda hüküm fıkrasında gösterilmesine rağmen, kısa kararda gösterilmemesi mahallinde tamamlanması mümkün eksiklik olarak değerlendirilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın nitelikli insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; 1412 sayılı CMUK.nun 326 maddesi yürürlükte bulunduğundan, sanığın cezada kazanılmış hakkı nedeniyle yapılan uygulamada "CMUK.nun 307. maddesi uyarınca" ibaresinin hüküm fıkrasından çıkarılarak yerine "CMUK.nun 326/son maddesi uyarınca" ibaresinin yazılmasına, karar verilmek suretiyle CMUK.nun 322 maddesi ile tanınan yetkiye istinaden DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine 03.10.2011 gününde oybirliği ile karar verildi.
