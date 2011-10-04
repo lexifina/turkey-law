@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5193 E. , 2011/5716 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda mahkemece verilen karar davacı vekilince duruşma istemli olarak temyiz edilmiş ise de; dosyanın duruşmaya alınabilmesi için gerekli olan tebligat pulu ya da masrafının dosyadan çıkmadığı 24.06.2011 tarihli 8.Hukuk Dairesi kalemince tutulan tutanaktan anlaşılmıştır. Temyiz dilekçesinin birinci sayfasının alt kısmında (Eki:40 TL pul) yazılmasına rağmen dosya içinde pul ve masrafa rastlanılmadığından 40 TL'lik tebligat pulunun dosyaya tam olarak eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.10.2011 gününde oybirliği ile karar verildi.
