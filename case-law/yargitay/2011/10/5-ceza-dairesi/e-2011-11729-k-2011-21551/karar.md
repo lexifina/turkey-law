@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11729 E. , 2011/21551 K.
+
+"İçtihat Metni"Mühür bozma suçlarından sanık ...’nin yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, 06.03.2009 günlü hükümlere karşı sanığın vaki temyiz talebinin reddine ilişkin Çorlu 2. Asliye Ceza Mahkemesinden verilen 02.03.2010 gün ve 2005/592 Esas, 2009/77 sayılı Ek Kararın süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle red kararının ONANMASINA, 04.10.2011 tarihinde oybirliğiyle karar verildi.
