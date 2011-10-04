@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5344 E. , 2011/21582 K.
+
+"İçtihat Metni"Kasten yangın çıkarma suçundan sanıklar ..., ... ve ...'ın yargılanmaları sırasında, İstanbul 14. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) ile ... 4. (İstanbul 18.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. (İstanbul 18.) Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 31.12.2010 gün ve 2010/268 E. 2010/299 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
