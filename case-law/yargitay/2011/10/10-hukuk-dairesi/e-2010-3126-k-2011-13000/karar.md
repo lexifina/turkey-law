@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/3126 E. , 2011/13000 K.
+
+"İçtihat Metni"... adına Av. ... ile 1....adına Av. ... 2-... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 27.10.2009 günlü ve 210/1094 sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı....yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 04/10/2011 gününde oybirliğiyle karar verildi.
