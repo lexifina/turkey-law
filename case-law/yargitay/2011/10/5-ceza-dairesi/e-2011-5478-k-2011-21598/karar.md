@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5478 E. , 2011/21598 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'nın yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesi ile ... 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 23. Asliye Ceza Mahkemesinin 25.12.2008 gün ve 2007/2572 E. 2008/906 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 04.10.2011 tarihinde oybirliğiyle karar verildi.
