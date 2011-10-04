@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5420 E. , 2011/21565 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 03.11.2010 gün ve 2010/817 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 27.07.2010 gün ve 2010/102 E. 2010/477 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
