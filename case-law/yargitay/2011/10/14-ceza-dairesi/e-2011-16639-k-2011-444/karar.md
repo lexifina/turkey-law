@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16639 E. , 2011/444 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...’ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Korkuteli Asliye Ceza Mahkemesinden verilen 21.12.2006 gün ve 2006/145 Esas, 2006/551 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığın yokluğunda verilen gerekçeli kararın, başka suç nedeniyle cezaevinde bulunduğu sırada, 7201 sayılı Tebligat Kanununun 19. maddesine aykırı olarak, sanığın evine tebliğ edilmesi ve bu durumun CMK.nun 40. maddesi uyarınca eski hale getirme nedenlerinden olduğunun anlaşılması karşısında, sanığın 15.01.2008 günlü temyiz isteminin süresinde olduğu kabul edilerek işin esasına yönelik inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihinde yayımlanarak yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış; dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan, 5237 sayılı TCK.nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun bu kapsamda yeniden değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle esası incelenmeyen hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.10.2011 tarihinde oybirliğiyle karar verildi.
