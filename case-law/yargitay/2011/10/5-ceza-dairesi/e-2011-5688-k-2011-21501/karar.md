@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5688 E. , 2011/21501 K.
+
+"İçtihat Metni"Karşılıksız çek düzenlemek suçundan sanık ...'ın yargılanması sırasında; İzmir 19. Sulh Ceza Mahkemesiyle, Kayseri 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 19. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Sulh Ceza Mahkemesinin 11.06.2010 gün ve 2010/1103 E. 2010/625 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
