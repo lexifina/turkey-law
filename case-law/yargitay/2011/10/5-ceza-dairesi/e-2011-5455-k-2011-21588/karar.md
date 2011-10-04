@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5455 E. , 2011/21588 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, kasten yaralama ve hakaret suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 19/08/2010 gün ve 2010/343 E. 2010/297 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
