@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8430 E. , 2011/5224 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 146 ada 22, 24, 26; 147 ada 2; 148 ada 4, 7; 149 ada 4 parsel sayılı 1622.21, 1622.21, 3330, 1428, 3257, 2280 ve 1103 metrekare yüzölçümündeki taşınmazlar, tapu kaydı nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde 5538 sayılı Yasa'nın 28. maddesi ile 178 sayılı Kanun Hükmünde Kararnameye eklenen ek 27 ve 28.maddeleri gereğince, Karayolları Genel Müdürlüğünün genel bütçe kapsamına alındığı, 5018 sayılı Yasa'nın 45.maddesi gereğince genel bütçe kapsamandaki kamu idarelerinin edindiği taşınmazların Hazine adına tescil olunacağı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 146 ada 22, 24, 26; 147 ada 2; 148 ada 4, 7; 149 ada 4 sayılı parsellerin davacı Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.10.2011 gününde oybirliği ile karar verildi.
