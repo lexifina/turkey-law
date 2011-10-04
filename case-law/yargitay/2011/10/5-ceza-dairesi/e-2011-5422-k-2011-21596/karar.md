@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5422 E. , 2011/21596 K.
+
+"İçtihat Metni"Silahla yağma, kişilerin huzur ve sükununu bozma, cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve ...’ın yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 14.12.2009 gün ve 2009/336 E. 2009/314 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 04.10.2011 tarihinde oybirliğiyle karar verildi.
