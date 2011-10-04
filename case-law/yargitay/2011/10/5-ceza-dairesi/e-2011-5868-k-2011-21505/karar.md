@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5868 E. , 2011/21505 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'nin itirazının incelenmesi sırasında; Ankara 2. Sulh Ceza Mahkemesiyle, İzmir 14. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Ankara 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 14. Sulh Ceza Mahkemesinin 21.06.2010 gün ve 2010/594 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
