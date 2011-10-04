@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5311 E. , 2011/21585 K.
+
+"İçtihat Metni"Hayvanlara zarar verecek şeklide çevreyi kasten kirletmek suçundan sanık ...'ın yapılan yargılanması sırasında; Antalya 1. Ağır Ceza Mahkemesi, Antalya 17. Asliye Ceza Mahkamesi ile Antalya 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 17. Asliye Ceza Mahkemesi ile Antalya 3. Sulh Ceza Mahkemesinin görevsizlik kararlarındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 03.12.2010 gün ve 2010/248 E. 2010/551 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 04.10.2011 tarihinde oybirliğiyle karar verildi.
