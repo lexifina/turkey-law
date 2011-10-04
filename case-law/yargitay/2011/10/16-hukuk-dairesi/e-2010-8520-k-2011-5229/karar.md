@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8520 E. , 2011/5229 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 115 ada 63 parsel sayılı 5918264.18 metrekare yüzölçümündeki taşınmaz, köy halkının mera olarak kullanması nedeniyle mera vasfıyla orta malı olarak sınırlandırılmıştır. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümünün tüm mirasçılar adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın teknik bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 15.806,51 metrekarelik bölümünün ... mirasçıları adına payları oranında tesciline, (B) harfi ile gösterilen 6811.18 metrekarelik bölümü ile (A) ve (B) bölümü dışında geriye kalan 5.895.646.49 metrekarelik bölümünün mera vasfıyla sınırlandırılmasına ve özel siciline kaydedilmesine karar verilmiş; hüküm davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.10.2011 gününde oybirliği ile karar verildi.
