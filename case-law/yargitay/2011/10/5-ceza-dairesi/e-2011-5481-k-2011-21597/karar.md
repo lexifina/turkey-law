@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5481 E. , 2011/21597 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nun yapılan yargılanması sırasında; Adana 5. Ağır Ceza Mahkemesi ile Adana 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Adana 10. Asliye Ceza Mahkemesinin 14.04.2010 gün ve 2009/134 E. 2010/281 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
