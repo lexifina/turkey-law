@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/9039 E. , 2011/10025 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 28/12/2001 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 25/03/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan Özel ... İlköğretim Okulu vekili; duruşmasız olarak incelenmesi de davalı ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 04/10/2011 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan davalı ...'un temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü
+1-Davalılardan Özel ... Sağlık ve Eğitim Vakfı vekili, 30/12/2010 havale tarihli dilekçesi ile temyiz talebinden feragat etmiş bulunmakla; feragat nedeniyle temyiz dilekçesinin reddine karar verilmek gerekmiştir.
+2-Davalılardan ...'un temyiz istemi yönünden; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekir.
+SONUÇ: Davalılardan Özel ... Sağlık ve Eğitim Vakfı'nın temyiz itirazlarının 1 nolu bentte gösterilen nedenle reddine, davalılardan ...'un temyiz itirazlarının 2 nolu bentte gösterilen nedenlerle reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalı ...'a yükletilmesine , davalı Özel ... Sağlık ve Eğitim Vakfı'ndan peşin alınan harcın istek halinde geri verilmesine 04/10/2011 gününde oybirliğiyle karar verildi.
