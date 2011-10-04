@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5464 E. , 2011/21564 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yargılanması sırasında; Denizli 1. Ağır Ceza Mahkemesiyle, Denizli 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 6. Asliye Ceza Mahkemesinin 28.10.2010 gün ve 2010/466 E. 2010/534 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
