@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5430 E. , 2011/21592 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Ordu Ağır Ceza Mahkemesi ile Ordu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu 1. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Ordu Ağır Ceza Mahkemesinin 22/10/2010 gün ve 2010/292 E. 2010/232 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
