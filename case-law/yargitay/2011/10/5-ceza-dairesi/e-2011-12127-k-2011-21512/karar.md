@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12127 E. , 2011/21512 K.
+
+"İçtihat Metni"Bir kimseyi fuhşa teşvik etmek veya yaptırmak veya aracılık etmek suçundan sanıklar ..., ... ve ...’in yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, Kuşadası 2. Asliye Ceza Mahkemesinden verilen 07.04.2009 gün ve 2007/214 Esas, 2009/233 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık ... müdafii ile sanıklar ... ve ... tarafından istenilmiş olduğundan bahisle dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 14. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
