@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5698 E. , 2011/21507 K.
+
+"İçtihat Metni" Karşılıksız çek düzenlemek suçundan sanık ...'nun yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, Şarköy Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şarköy Asliye Ceza Mahkemesinin 12.02.2010 gün ve 2009/20 E. 2010/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
