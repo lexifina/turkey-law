@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2011/2020 E. , 2011/3250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Ödemeden men talimatı verilmesinin karşılıksız çek keşide etmek suçundan dolayı ceza sorumluluğunu ortadan kaldırmayacağı, 3167 sayılı kanunun 16b/2 maddesinde belirtilen ödeme yasağı kavramının mahkemelerce verilen çek bedelinin bloke edildiği ödeme yasağı kararlarını ifade ettiği, keşidecinin TTK 711/3 maddesine dayanarak mahkemeden karar istemeksizin verdiği ödemeden men talimatının şikayet hakkının doğumuna ve tek başına suçun oluşumuna etki etmeyeceği, dava konusu çekin ödenmesi için katılan tarafından muhatap bankaya ibrazı üzerine bankaca “ ... bu çek hakkında keşidecinin 29/12/2006 tarihli ödemeden men talimatı bulunduğundan TTK 711/3 maddesine istinaden işlem yapılmamıştır.” yazılarak iade edilmiş olması karşısında; katılan aleyhine açılmış menfi tespit veya iptal davası bulunup bulunmadığı tespit edilerek, açılmış davanın bulunduğunun saptanması halinde sonucunun beklenmesi, dava açılmamış veya reddedilmiş ise yargılamaya devam edilerek sanığın hukuki durumunun belirlenmesi yerine, eksik araştırmayla yazılı biçimde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 04.10.2011 tarihinde oy birliğiyle karar verildi.
