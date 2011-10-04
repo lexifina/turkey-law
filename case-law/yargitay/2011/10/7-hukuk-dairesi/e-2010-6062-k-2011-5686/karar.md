@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/6062 E. , 2011/5686 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Telekomünikasyon A.Ş. ve davalı ... İnş.San.Turz.Tic.Ltd.Şti tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 6,85 TL harcın davacı taraftan alınmasına, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 287,40 TL harcın davalı taraftan alınmasına, 04.10.2011 gününde oybirliği ile karar verildi.
