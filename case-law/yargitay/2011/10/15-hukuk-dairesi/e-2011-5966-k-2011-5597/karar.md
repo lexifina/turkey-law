@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/5966 E. , 2011/5597 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı Tokat 1. Asliye Hukuk Hakimliğince verilen 11.02.2010 gün ve 2002/29-2010/17 sayılı hükmü onayan Dairemizin 17.05.2011 gün ve 2010/2761-2011/2971 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 10.435,00 TL.nin tahsili talep edilmiş, dava 1.348,96 TL üzerinden kısmen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2011 tarihinden itibaren miktar ve değeri 9.350,00 TL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalılara geri verilmesine, 04.10.2011 gününde oybirliğiyle karar verildi.
