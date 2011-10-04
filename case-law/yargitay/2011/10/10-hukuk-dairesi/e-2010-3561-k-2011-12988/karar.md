@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/3561 E. , 2011/12988 K.
+
+"İçtihat Metni".... adına Av. ... ile 1..... 2-... 3-... adlarına Av. ... aralarındaki dava hakkında .... 8. İş Mahkemesi'nden verilen 24.02.2010 günlü ve 429/80 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 297. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalılar vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 04.10.2011 gününde oybirliğiyle karar verildi.
