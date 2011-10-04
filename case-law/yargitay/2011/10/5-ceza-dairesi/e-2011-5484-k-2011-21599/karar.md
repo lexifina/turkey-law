@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5484 E. , 2011/21599 K.
+
+"İçtihat Metni"Banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...’in yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesi ile Konya 3. Ağır Ceza Mahkemesi arasındaki arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 30.11.2010 gün ve 2010/250 E. 2010/365 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 04.10.2011 tarihinde oybirliğiyle karar verildi.
