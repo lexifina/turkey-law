@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/4355 E. , 2011/7585 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere ve temyiz nedenlerine göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, iş kazası sonucu sürekli iş göremez duruma gelen sigortalının, uğramış olduğu maddi ve manevi zararın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile maddi zararın SGK'ca bağlanan gelirle karşılandığından maddi tazminat talebinin reddine % 47 oranında sürekli iş göremez duruma geldiğinin kabulü ile 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Somut olayda, iş kazası olduğu iddia olunan olayın, Sosyal Güvenlik Kurumu’na bildirildiği ve yapılan müfettiş tahkikatı ile iş kazası sayıldığı uyuşmazlık konusu değildir. Uyuşmazlık, davacı sigortalının sürekli iş göremezlik oranının belirlenmesi noktasında toplanmaktadır. Sosyal Güvenlik Kurumu Sağlık ve Maluliyet İşlemleri Dairesi Başkanlığı ile Sosyal Sigorta Yüksek Sağlık Kurulu tarafından davacı sigortalının sürekli işgöremezlik oranının % 62 ve bakıma muhtaç olarak belirlendiği, davalının anılan orana itirazı üzerine, Adli Tıp Kurumu 3. İhtisas Kurulu ile Adli Tıp Kurumu Genel Kurulunca davacı sigortalının sürekli iş göremezlik oranının % 47 olarak belirlendiği, Mahkemece, % 47 oranı esas alınarak davacı sigortalıya manevi tazminat takdir edildiği maddi zararın % 62 oranı esas alınarak hesaplandığı görülmektedir.
+Sürekli iş göremezlik oranının tesbiti ile ilgili ihtilaf Sosyal Güvenlik Kurumu’nun hak alanını doğrudan ilgilendirmekte olup, temyize konu tazminat davasında Sosyal Güvenlik Kurumu taraf değildir. Öte yandan mahkemece davalı vekiline Sosyal Güvenlik kurumu'na karşı davacının sürekli iş göremezlik oranının tespiti davası açmak üzere kesin süre verilmesine ve dava açmadığı takdirde % 62 oranı esas alınarak sonuca gidileceğinin ihtar edilmesine rağmen davalı tarafından bu davanın açılmadığı anlaşılmaktadır.
+Yapılacak iş, davalının Sosyal Güvenlik Kurumu'na karşı verilen kesin süreye rağmen dava açmadığı da gözetilerek Kurum tarafından belirlenen % 62 oranı ve bakıma muhtaç olduğu gözetilerek manevi tazminat takdir edilerek çıkacak sonuca göre bir karar vermektir.
+Öte yandan mahkemece % 62 oranına göre maddi zarar hesabı yaptırıldığı halde kararın gerekçesinde % 47 oranına göre zarar hesabının yaptırıldığından söz edilmiş olmasıda hatalıdır.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeden SGK Başkanlığının taraf olmadığı bu davada davacının sürekli iş göremezlik oranı belirlenerek maddi tazminat hesabını % 62 oranına göre yaptırıp manevi tazminatın % 47 oranı esas alınarak takdir edilmek usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacının manevi tazminatın miktarına yönelik temyiz itirazlarının incelenmesine yer olmadığına 04.10.2011 gününde oybirliği ile karar verildi.
