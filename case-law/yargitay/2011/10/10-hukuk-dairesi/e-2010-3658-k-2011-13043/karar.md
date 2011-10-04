@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/3658 E. , 2011/13043 K.
+
+"İçtihat Metni"... (devreden .....) adına Av. .......... ile 1-..., 2-...-, 3-... ... aralarındaki dava hakkında Tercan Asliye Hukuk Mahkemesinden İş Mahkemesi sıfatıyla verilen 14/05/2009 günlü ve 39/89 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı ile davalı ... ... avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalılar ... ile ...- ’ya tebliğinde yalnızca gazete ilanıyla yetinilmiş olup, ayrıca mahkeme ilan tahtasına asılması yoluyla da ilan edilmesi 7201 Sayılı Yasanın 29. maddesi gereğidir. Noksan kalan bu askı ilanının yapılması, bunu gösterir tutanak düzenlenmesi, Tebligat Nizamnamesinin 47 ve 49. maddelerinde öngörülen süreler geçtikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 04/10/2011 gününde oybirliğiyle karar verildi.
