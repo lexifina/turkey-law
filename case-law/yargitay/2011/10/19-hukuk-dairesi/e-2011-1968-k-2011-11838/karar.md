@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1968 E. , 2011/11838 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ...’nın vekili bulunduğu taşınmaz üzerinde müvekkili şirket lehihe 23.08.2005 tarihinden geçerli olmak üzere 10 yıl süreli intifa hakkı tesis edildiğini, intifa bedelinin tamamının müvekkil şirket tarafından peşin olarak ödendiğini, gayrimenkul üzerinde kurulu akaryakıt istasyonunun işleticiliği bayilik anlaşması gereğince, davalı şirkete tevdi edildiğini, müvekkili şirket tarafından yatırımlar yapıldığını, Rekabet Kurulunun 12.03.2008 tarihli genel bildirimi ile anlaşmaları 5 yılla sınırladığını, bayilik anlaşması ve protokollerin beş yılı aşan sürelerinin geçersiz kılındığını belirterek davalıdan ödenen ve gerçekleştirilen yatırımların geçersiz kılınan süreye tekabül eden kısmının güncelleştirilmiş miktarı 851.869,00 TL’nin faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, zamanaşımı itirazında bulunmuş, davacı tarafından müvekkillerine herhangi bir prim, yatırım bedeli vs. ödenmediğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, taraflar arasındaki bayilik sözleşmesi ve intifa sözleşmesinin dava açıldığı tarihte ve halen yürürlükte olduğu, Rekabet Kurulu Kararının taraflar arasındaki sözleşme ilişkisini sona erdirmeyeceği gerekçesiyle erken açılan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.10.2011 gününde oybirliğiyle karar verildi.
