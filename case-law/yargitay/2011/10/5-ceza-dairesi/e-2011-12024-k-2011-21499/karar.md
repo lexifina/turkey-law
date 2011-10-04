@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/12024 E. , 2011/21499 K.
+
+"İçtihat Metni"Silahla tehdit, genel güvenliğin kasten tehlikeye sokulması ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Ordu 1. Asliye Ceza Mahkemesiyle, Ordu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ordu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 15.04.2011 gün ve 2011/368 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ordu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu Ağır Ceza Mahkemesinin 15.04.2011 gün ve 2011/368 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
