@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4243 E. , 2011/5654 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten sanıklar ... ile ..., suç delillerini gizlemekten sanık ...'ün bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 25/05/2010 gün ve 161/208 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri ile müdahiller vekili taraflarından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir nedene dayanmayan, sanık ... müdafiinin sübuta vesaireye, sanık ... müdafiinin sübuta, teşdiden ceza tayininin yersizliğine vesaireye, katılanlar vekillerinin bir nedene dayanmayan vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 04/10/2011 gününde oybirliği ile karar verildi.
