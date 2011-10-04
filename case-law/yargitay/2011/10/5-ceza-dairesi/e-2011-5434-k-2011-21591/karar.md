@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5434 E. , 2011/21591 K.
+
+"İçtihat Metni"Kendiliğinden hak alma (İhkakı hak) suçundan sanık ...'ün yapılan yargılanması sırasında; Gebze Ağır Ceza Mahkemesi ile Gebze 1. Sulh Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Sulh Ceza Mahkemesinin 24.09.2007 gün ve 2005/406 E. 2007/399 K. sayılı sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
