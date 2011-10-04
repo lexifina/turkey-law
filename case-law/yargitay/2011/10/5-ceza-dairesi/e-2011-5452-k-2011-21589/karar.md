@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5452 E. , 2011/21589 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesi ile Didim (Yenihisar) 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Didim (Yenihisar) 1. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 05.10.2010 gün ve 2010/399 E. 2010/339 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
