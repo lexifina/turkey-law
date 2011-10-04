@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7008 E. , 2011/11042 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... köyü 102 ada 4 parsel sayılı taşınmaz, kesinleşen 2/B madde uygulaması nedeniyle tutanağın beyanlar hanesinde ... ve arkadaşlarının zilyetliğinde olduğu şerhi de verilerek tarla niteliği ile Hazine adına tesbit edilmiştir. Davacılar, taşınmazın ortak murislerinden kaldığını, kendilerinin de zilyet olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazın beyanlar hanesine, taşınmazın ..., ..., ..., ..., ..., ... ve ...’nın kullanımında olduğunun şerh verilmesine karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, 2/B madde uygulaması nedeniyle Hazine adına tesbiti yapılan taşınmazın beyanlar hanesindeki zilyetlik şerhine yönelik olarak açılmış kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, dava kadastro tespitine itiraz olduğu halde mahkemece sicil oluşturulmaması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasına 1.bentten sonra gelmek üzere; “Davalı 102 ada 4 sayılı parselin bu şekilde Hazine adına tapuya tesciline”cümlesinin yazılması suretiyle düzeltilmesine ve 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle HYUY' nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 04/10/2011 günü oybirliği ile karar verildi.
