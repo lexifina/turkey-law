@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12208 E. , 2011/21531 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve silahla tehdit suçlarından sanık ...’ın yapılan yargılanması sonunda; atılı suçlar ile mala zarar verme suçundan mahkümiyetine silahla tehdit ve mala zarar verme suçlarından kurulan hükümlerin açıklanmasının geri bırakılmasına dair, Mersin 3. Asliye Ceza Mahkemesinden verilen 17.02.2009 gün ve 2007/641 Esas, 2009/100 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 14. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
