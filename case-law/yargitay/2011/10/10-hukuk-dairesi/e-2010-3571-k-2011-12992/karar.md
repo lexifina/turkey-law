@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/3571 E. , 2011/12992 K.
+
+"İçtihat Metni"....adına .... 2-... arasındaki dava hakkında ... 9. İş Mahkemesi'nden verilen 29.12.2009 günlü ve 1026/802 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabî hükmün, aleyhine hüküm kurulan davalılardan ...'e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.10.2011 gününde oybirliğiyle karar verildi.
