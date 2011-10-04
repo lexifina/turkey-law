@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2010/6431 E. , 2011/5676 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, 17.12.2008 tarihli sözleşmeden kaynaklanmıştır. Davacı, sözleşme uyarınca vade farkı alacağının ödenmesi istemiyle takibe geçmiş, davalı da sözleşmenin yetkili temsilcilerince imzalanmadığını belirterek davanın reddini savunmuştur. Mahkemece, sözleşmedeki imzanın davalı şirket yetkililerine ait olup olmadığı incelemeden, istemin aynen kabulüne karar verilmiştir. Oysa sözleşmenin yetkili temsilci tarafından imzalanmadığı anlaşılırsa istemin dayanağı kalmaz. O halde öncelikle yapılması gereken iş, davalı şirket adına sözleşmeyi imzalayan İmran Hanım'ın davalı yetkilisi olup olmadığı, yetkilisi değilse de yaptığı işlemlere icazet verilip verilmediği konusunda davalının defter ve kayıtları BK'nın 32 ve devamı maddeleri uyarınca incelenmek, ... 'ın yetkili veya işlemlerine onay verildiği anlaşıldığında sözleşmedeki imza konusunda kendisini isticvap etmek, imza inkâr edilirse sözleşmenin aslı ibraz ettirilmek sureti ile imzayı bilirkişiye inceletmek, inceleme sonucuna göre dava hakkında hüküm kurmaktan ibarettir. Bu hususlar üzerinden durulmadan eksik inceleme ile davanın aynen kabulü usul ve yasaya aykırı olmuş, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 04.10.2011 gününde oybirliğiyle karar verildi.
