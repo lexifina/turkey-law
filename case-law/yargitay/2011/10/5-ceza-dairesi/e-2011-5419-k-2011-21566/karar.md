@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5419 E. , 2011/21566 K.
+
+"İçtihat Metni"Dolandırıcılık ve 3568 sayılı Yasaya aykırılık suçlarından sanık ...'in yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle, Pendik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 2. Asliye Ceza Mahkemesinin 03.06.2010 gün ve 2010/146 E. 2010/543 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
