@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5505 E. , 2011/21601 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve kredi kartının kötüye kullanılması suçlarından sanıklar ..., ... ve ...'ün yapılan yargılanmaları sırasında; Mardin 1. Asliye Ceza Mahkemesi ile Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Mardin 1. Asliye Ceza Mahkemesinin 12/03/2009 gün ve 2006/506 E. 2009/77 K. sayılı görevsizlik kararının itirazen Mardin 2. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Mardin’de birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
