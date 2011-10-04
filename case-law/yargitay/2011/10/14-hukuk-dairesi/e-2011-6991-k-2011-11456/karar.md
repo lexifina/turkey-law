@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/6991 E. , 2011/11456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 19.10.2004 gününde verilen dilekçe ile müdahalenin men'i, kal ve ecrimisil istenmesi üzerine yapılan muhakeme sonunda; müdahalenin men'i ve kal talebinin kabulüne, ecrimisil talebinin reddine dair verilen 21.09.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı O ve ... Turizm Ltd. Şti. vekili ve duruşmasız olarak davacı vekili tarafından istenilmekle, tayin olunan 04.10.2011 günü için yapılan tebligat üzerine temyiz eden davalı O ve ... Turizm Ltd. Şti. vekili Av.... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 825.00 TL Yargıtay duruşma vekalet ücretinin davalı O ve ... Turizm Ltd. Şti.'den alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz eden taraflara yükletilmesine, 04.10.2011 tarihinde oybirliği ile karar verildi.
