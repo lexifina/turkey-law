@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/837 E. , 2011/5213 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 142 ada 17, 370 ada 3, 372 ada 20, 21 ve 22 parsel sayılı 722.44, 1577.22, 2017.94, 1815.92 ve 1604.17 metrekare yüzölçümündeki taşınmazlar, zilyetlikle iktisap şartlarının gerçekleşmemesi nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine; davacı ... ise çekişmeli taşınmazların yayla olduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davacı gerçek şahsın davasının reddine, davacı ... Kişiliğinin davasının kabulüne ve çekişmeli 142 ada 17, 370 ada 3, 372 ada 20, 21 ve 22 parsel sayılı taşınmazların yaylak olarak sınırlandırılmasına ve özel sicil defterine kaydına karar verilmiş; hüküm, davalı Hazine vekili ile ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazların öncesinin kamu orta malı niteliğinde yayla olduğu, mahallinde yapılan keşif ve uygulama ile belirlendiğine, 3402 sayılı Kadastro Kanunu’nun 18/2. maddesi uyarınca, bu nitelikteki taşınmazların zilyetlikle kazanılması mümkün bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.10.2011 gününde oybirliği ile karar verildi.
