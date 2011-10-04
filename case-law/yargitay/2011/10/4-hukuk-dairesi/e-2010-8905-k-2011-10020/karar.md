@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/8905 E. , 2011/10020 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... San. Böl. Müdürlüğü aleyhine 20/10/2008 gününde verilen dilekçe ile menfi tespit istenmesi üzerine yapılan yargılama sonunda; Mahkemece asıl davanın reddine, birleşen davanın ise kabulüne dair verilen 26/05/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 04/10/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı-karşı davalı vekili Avukat ... ile karşı taraftan davalı-karşı davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı-karşı davacı yararına takdir olunan 825,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 04/10/2011 gününde oybirliğiyle karar verildi.
