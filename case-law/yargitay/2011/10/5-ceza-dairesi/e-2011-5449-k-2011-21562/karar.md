@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5449 E. , 2011/21562 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle, Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 12.10.2010 gün ve 2010/312 E. 2010/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
