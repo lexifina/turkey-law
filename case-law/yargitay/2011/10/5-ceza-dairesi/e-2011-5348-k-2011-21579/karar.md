@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5348 E. , 2011/21579 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...’ın yargılanması sırasında; İstanbul 1. Çocuk Ağır Ceza Mahkemesi ile ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Çocuk Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 26.09.2003 gün ve 2003/548 E. 2003/205 K. sayılı GÖREVSİZLİK, kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2011 tarihinde oybirliğiyle karar verildi.
