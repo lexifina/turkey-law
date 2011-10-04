@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6780 E. , 2011/5706 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ile katılan M.... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 133 ada 2 parsel sayılı 5087,93 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı ... tapu kaydına dayanarak dava konusu taşınmazın tapusunun iptali ile adına tescili talebiyle dava açmıştır. Yargılama sırasında miras yoluyla gelen hakka, satın almaya dayanarak M.... davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... ile katılan M.... tarafından temyiz edilmiştir.
+Dava konusu 133 ada 2 parsel sayılı taşınmazın davacı tarafın tutunduğu Hazine'den ihale yolu ile satın alınan 07.12.1993 tarih, 10 sayılı tapu kaydı kapsamında kaldığı anlaşılmakla, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı ... ile katılan M....’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan ilam harcının mahsubu ile fazla alınan 97,90 TL harcın ilgililerine iadesine, 04.10.2011 gününde oybirliği ile karar verildi.
