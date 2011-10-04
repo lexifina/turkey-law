@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/5574 E. , 2011/10182 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkeme aynen taksim suretiyle ortaklığın giderilmesine karar vermiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya kapsamına ve hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak 492 Sayılı Harçlar Yasasının mükerrer 138.maddesinin sonuna eklenen fıkra gereğince 31.12.2009 günlü Resmi gazetede yayımlanan Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesinin karar ve ilam harcı bölümündeki açıklığa ve artırma oranına göre, taksimine karar verilen taşınmazın bedeli üzerinden (binde 3.96) nisbi karar harcı alınması gerekeceği gözönünde tutulmaksızın (binde 9.9) harç alınması doğru değilse de bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasındaki harç kısmının çıkartılarak yerine (binde 3.96) harcın payları oranında paydaşlara aidiyetine ibaresinin eklenerek HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taksimine karar verilen gayrimenkulden payına isabet edenin kıymeti üzerinden %o3.96 hesabı ile tahakkuk edecek onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 04/10/2011 tarihinde oybirliğiyle karar verildi.
