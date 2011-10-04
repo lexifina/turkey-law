@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2011/3842 E. , 2011/14543 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde fazlaya ilişkin hak saklı tutularak 7500 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Karşı davada ise; fazlaya ilişkin hak saklı tutularak 10.000 TL alacağın yasal faizi ile tahsili istenilmiştir. Mahkemece davanın ve ıslah talebinin kabulü ile 10.680,00 TL'nin tahsiline; karşı davanın ise reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir. Hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı-k.davacı vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde Davacı Vek.Av.... geldi. Davalı Vek.Av.... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı-k.davalı vekilinin bütün, davalı-k.davacı vekilinin sair temyiz itirazları yerinde değildir.
+Ancak, ecrimisil davalarında; hükmedilen ecrimisile dönem sonu (tahakkuk tarihi) itibariyle faiz yürütülmesi gerekmektedir. Mahkemece, temerrüt tarihinden itibaren kademeli yasal faiz yürütülmesine şeklinde hüküm kurulmuş olması doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, bu yöne ilişen temyiz itirazlarının kabulü ile hükmün ikinci maddesindeki “Temerrüd tarihinden itibaren kademeli yasal faiz yürütülmesine” ifadesinin çıkartılarak yerine “Dönem sonu (tahakkuk tarihi) itibariyle yasal faiz yürütülmesine” ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 475,40 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 04.10.2011 tarihinde oybirliği ile karar verildi.
