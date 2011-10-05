@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5847 E. , 2011/21629 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... Televizyon Reklamcılık ve Filimcilik San. Tic ve A.Ş.'nin itirazının incelenmesi sırasında; Ankara 12. Sulh Ceza Mahkemesiyle, İstanbul 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Ankara 12. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Sulh Ceza Mahkemesinin 08.11.2010 gün ve 2010/350 Değişik İş E. 2010/3188 Değişik İş Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
