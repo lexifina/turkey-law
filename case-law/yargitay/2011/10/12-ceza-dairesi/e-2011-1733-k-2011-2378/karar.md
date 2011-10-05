@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/1733 E. , 2011/2378 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1-son, 72; 647 sayılı Kanunun 4, 5. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin tek raporla yetinildiği ve eksik soruşturma yapıldığı yönündeki yerinde görülmeyen sair itirazlarının reddine, ancak;
+Sanık hakkında hüküm kurulurken TCK’nın 455/son maddesinin uygulanması sırasında 3/8 oranında indirim yapılırken hesap hatası sonucu 2 yıl 6 ay hapis yerine 3 yıl 6 ay hapis cezasına hükmolunması ve müteakip uygulamaların buna göre yapılarak sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, mahkemenin takdiri de gözetilerek sanığın 765 sayılı TCK’nın 455/1. maddesi uyarınca 4 yıl hapis 440 TL adli para, kusur nedeniyle aynı maddenin son fıkrası uyarınca 3/8 oranında indirim yapılarak 2 yıl 6 ay hapis 275 TL adli para, 647 sayılı Kanunun 4. maddesi uyarınca hapis cezasının günlüğü 11 TL’den olmak üzere 10.010 TL adli para cezasıyla cezalandırılmasına, TCK 72 madde gereğince aynı neviden adli para cezaları toplanarak sanığın neticeten 10.285 TL adli para cezası ile cezalandırılmasına, ilk hükümde olduğu gibi cezanın 647 sayılı Kanunun 5. maddesi uyarınca aylık 5 eşit taksitte ödenmek üzere taksitlendirilmesine, hükümdeki sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.10.2011 tarihinde isteme aykırı olarak oybirliği karar verildi.
