@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4800 E. , 2011/21635 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sonunda; beraetine dair, Ankara 4. Ağır Ceza Mahkemesinden verilen 24.04.2008 gün ve 2006/306 Esas, 2008/88 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, zimmet suçundan kurulan hükmün CMK.nun 231/5. maddesi gereğince açıklanmasının geri bırakılıp itirazın merciince karar bağlanmış olmasına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
