@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2007/4825 E. , 2011/21606 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...’ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Kahramanmaraş Ağır Ceza Mahkemesinden verilen 24.01.2006 gün ve 2005/727 Esas, 2006/28 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçun 5237 sayılı TCK.nun 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen sanık hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak gereği yerine getirilmek, delilleri takdir ve gerekçeleri gösterilmek suretiyle kurulan hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.10.2011 tarihinde oybirliğiyle karar verildi.
