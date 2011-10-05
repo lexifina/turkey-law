@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6902 E. , 2011/5281 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 128 ada 35 parsel sayılı 761,50 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ..., 128 ada 40 parsel sayılı 251,77 metrekare yüzölçümündeki taşınmaz ise aynı nedenlerle davalı ... adına tespit edilmiştir. İtirazı kadastro komisyonunca reddedilen davacı ..., yasal süresi içinde, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda 128 ada 40 parsel sayılı taşınmaz hakkındaki davanın feragat nedeni ile reddine, çekişmeli taşınmazın tespit gibi tesciline, 128 ada 35 parsel sayılı taşınmaz hakkındaki davanın kısmen kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile fen bilirkişi krokisinde (B) harfi ile gösterilen 217,34 metrekare yüzölçümündeki bölümünün davacı ... adına, (A) harfi ile gösterilen 544,16 metrekare yüzölçümündeki bölümünün ise tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.10.2011 gününde oybirliği ile karar verildi.
