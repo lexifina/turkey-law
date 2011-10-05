@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/13963 E. , 2011/468 K.
+
+"İçtihat Metni"
+
+Fikir ve Sanat Eserleri Kanununa muhalefet ve müstehcen içerikli CD satmak suçlarından sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bursa 3. Asliye Ceza Mahkemesinden verilen 08.10.2009 gün ve 2009/832 Esas, 2009/1399 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın oluşa uygun olarak işlediği kabul edilen suçlarının tâbi oldukları kanun maddelerinde öngörülen cezaların üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımının, suç tarihi olan 22.03.2004’den inceleme tarihine kadar gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5230 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
