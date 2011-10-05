@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5652 E. , 2011/21616 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden Türkiye ... Bankası vekilinin itirazının incelenmesi sırasında; İstanbul 3. Sulh Ceza Mahkemesiyle, Adana 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, itiraza konu olayın niteliğine ve İstanbul 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Sulh Ceza Mahkemesinin 23.09.2010 gün ve 2010/650 D.İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
