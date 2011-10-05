@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/644 E. , 2011/5759 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 13/05/2010 gün ve 150/176 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'un öldürmeye teşebbüs ve 6136 sayılı yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun niteliğine, 5237 sayılı TCK.nun 36,25,27 maddelerinin uygulanması gerektiğine, 6136 sayılı Yasaya aykırılık suçunda seçenek yaptrımların uygulanması, cezanın ertelenmesi ve hükmün açıklanmasının geri bırakılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), verilen ceza miktarı ile sanığın tutuklu kaldığı süre dikkate alınarak tahliye talebinin REDDİNE, 05/10/2011 gününde oybirliği ile karar verildi.
