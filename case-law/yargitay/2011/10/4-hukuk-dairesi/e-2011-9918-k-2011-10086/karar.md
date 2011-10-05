@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2011/9918 E. , 2011/10086 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 01/09/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; dava dilekçesinin yetki yönünden reddine dair verilen 06/10/2010 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı, kişilik haklarına saldırı nedeniyle uğradığı manevi zararın tazminini istemiştir.
+Davalı, süresinde bulunduğu yetki itirazı ile haksız eylem yeri ya da davalının ikametgahı mahkemesi olan Tunceli Asliye Hukuk Mahkemesinin yetkili olduğunu ileri sürerek yetki yönünden istemin reddine karar verilmesini savunmuştur.
+Yerel mahkemece, Hukuk Usulü Muhakemeleri Yasası'nın 9. maddesi gereğince davalının yerleşim yeri ya da Hukuk Usulü Muhakemeleri Yasası'nın 21. maddesi gereğince haksız eylem yeri olan Tunceli Asliye Hukuk Hakimliği'nin yetkili olduğu gerekçesiyle, mahkemenin yetkisizliği nedeniyle dava dilekçesinin reddine karar verilmiştir.
+Hukuk Usulü Muhakemeleri Yasası'nın 9. maddesi gereğince her dava, yasada aksine bir düzenleme bulunmadıkça, davanın açıldığı günde davalının Medeni Yasa gereğince yerleşim yeri sayılan yer mahkemesinde görülür. Daha özel bir düzenleme içeren aynı Yasa'nın 21. maddesi gereğince de haksız eylemden kaynaklanan davalar, haksız eylemin gerçekleştiği yer mahkemesinde açılabilir. Ayrıca, 4721 sayılı Medeni Yasa'nın 25/son maddesi gereğince davacı, kişilik haklarının korunması için kendi yerleşim yeri veya davalının yerleşim yeri mahkemesinde dava açabilir. Böyle bir durumda davayı hangi mahkemede açacağı konusunda seçimlik hakkı bulunan davacı, davasını dilerse davalının yerleşim yerinin bulunduğu yer mahkemesinde, dilerse haksız eylemin gerçekleştiği yer mahkemesinde veya kendi yerleşim yeri mahkemesinde açabilir.
+Dava,kişilik haklarının zedelenmesi nedeniyle manevi tazminat istemine ilişkin olduğuna ve davacının yerleşim yeri Çanakkale/Eceabat ilçesinde Eceabat Asliye Hukuk Hakimliği'nde dava açtığına göre davacının, seçimlik hakkını bu yönde kullandığı anlaşılmaktadır.
+Yerel mahkemece açıklanan yönler gözetilerek, davalının yetki itirazının reddiyle işin esası incelenip varılacak sonuca uygun bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle, yetkisizlik kararı verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/10/2011 gününde oybirliğiyle karar verildi.
