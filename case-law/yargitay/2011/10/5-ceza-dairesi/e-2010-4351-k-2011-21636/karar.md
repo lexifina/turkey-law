@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4351 E. , 2011/21636 K.
+
+"İçtihat Metni"İrtikap suçundan sanık ...’ın yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair, Muğla 1. Ağır Ceza Mahkemesinden verilen 30.10.2006 gün ve 2005/29 Esas, 2006/386 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi müştekiler vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ...'ın 20.06.2005 günlü oturumda şikayetten vazgeçmesi nedeniyle katılma kararının kaldırıldığı, suçtan zarar görmeyen müştekiler ... ve ...'ın katılma taleplerinin reddine karar verildiği, bu itibarla temyiz haklarının bulunmadığı anlaşıldığından müştekiler vekillerinin temyiz istemlerinin CMUK.nun 317. maddesi uyarınca REDDİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
