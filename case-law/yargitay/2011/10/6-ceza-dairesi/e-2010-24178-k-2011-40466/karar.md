@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2010/24178 E. , 2011/40466 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ...'ın, 765 sayılı Türk Ceza Kanunu'nun 493/1, 59/2 ve 81/2. maddeleri gereğince 2 yıl 11 ay hapis cezası ile cezalandırılmasına dair, KARADENİZ ... Asliye Ceza Mahkemesinin 12/12/2002 gün ve 2002/364-1207 sayılı kararının infazı sırasında, 01/06/2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun lehe hükümlerinin uygulanması talebi üzerine, 5237 sayılı Kanun'un daha lehe olduğunun değerlendirilerek mevcut ilâmın 647 sayılı Kanun hükümlerine göre aynen infazına dair, aynı Mahkemenin 05/08/2005 gün ve 2002/364-1207 sayılı ek kararı ile 765 sayılı Kanun'un 493/1 ve 59/2. maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılmasına dair, anılan Mahkemenin 30/10/2006 tarihli ve 2002/364-1207 sayılı kararına karşı Adalet Bakanlığının 25/12/2007 gün ve 65383 sayılı kanun yararına bozma istemine dayalı Yargıtay C.Başsavcılığının 22/01/2008 gün ve 2008/2636 sayılı ihbar yazısı ile 04/02/2008 tarihinde Dairemize gönderilmiş olup, Dairemizin 24/03/2009 gün ve 2008/1823-2009/5637 sayılı ilamı ile Karadeniz ... Asliye Ceza Mahkemesinin 12.12.2002 gün ve 2002/364-1207 sayılı hükmünün, sanık ...'a usulünce tebliğ edildikten sonra dosyanın incelenmek üzere gönderilmesine ilişkin kararına karşı, Adalet Bakanlığının 14/07/2010 gün ve 2007/8663-46754 sayılı yazısı ve 26/07/2010 günlü kenar yazısı ile infaz dosyası 06/10/2010 tarihinde yeniden Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+Sanık ... hakkındaki Karadeniz ... Asliye Ceza Mahkemesinin 30/10/2006 tarihli ve 2002/364-1207 sayılı ek kararı ile ilgili olarak Yargıtay 6.Ceza Dairesinin 24/03/2009 gün ve 2008/1823 esas - 2009/5637 karar sayılı ilamında belirtilen, Karadeniz ... Asliye Ceza Mahkemesinin 12.12.2002 gün ve 2002/364-1207 sayılı kararının sanık vasisine tebliğine ilişkin belgenin eklenerek gönderildiğine dair ... Cumhuriyet Başsavcılığının 10/06/2010 gün ve B.M.2010/1452 sayılı yazısı ile dosyanın yeniden Dairemize gönderildiği anlaşılmıştır.
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı ve incelenen dosya içeriğine göre;
+Yargıtay Cumhuriyet Başsavcılığının, 22.01.2008 günlü benzer nitelikteki kanun yararına bozma istemi üzerine, Dairemizin 24.03.2009 gün ve 2008/1823-2009/5637 sayılı kararı ile Karadeniz ... Asliye Ceza Mahkemesinin 12.12.2002 gün ve 2002/364-1207 sayılı hükmünün, sanık ...'a usulünce tebliğ edildikten sonra dosyanın incelenmek üzere gönderilmesinin istenmesine karşın, anılan eksiklik giderilmeden dosyanın yeniden incelenmek üzere derkenar bir yazıyla Dairemize gönderildiğinin anlaşılması karşısında, öncelikle Dairemizin 24.03.2009 günlü kararının gerekleri yerine getirilip, ondan sonra incelenmek üzere gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05.10.2011 tarihinde oybirliği ile karar verildi.
