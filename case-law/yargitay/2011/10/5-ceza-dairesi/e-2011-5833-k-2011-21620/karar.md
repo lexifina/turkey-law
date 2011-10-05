@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5833 E. , 2011/21620 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... Ulus Nak. İth. İhr. ve Turz. Tic. A.Ş.'nin itirazın incelenmesi sırasında; İzmir 12. Sulh Ceza Mahkemesiyle, İpsala Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, itiraza konu olayın niteliğine ve İpsala Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 12. Sulh Ceza Mahkemesinin 08.11.2010 gün ve 2010/746 Değişik İş E. 2010/216 Değişik İş K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2011 tarihinde oybirliğiyle karar verildi.
