@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5616 E. , 2011/21660 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İzmir 11. Sulh Ceza Mahkemesiyle, İzmir 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 11. Sulh Ceza Mahkemesinin 18.05.2009 gün ve 2009/878 E. 2009/425 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
