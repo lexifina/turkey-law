@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7311 E. , 2011/5756 K.
+
+"İçtihat Metni"
+Dava konusu 133 ada 1 parsel sayılı taşınmazın sınırında bulunan ark ve yoldan sonra gelen taşınmazlarla birlikte gösterecek şekilde birleşik haritanın Kadastro Müdürlüğünden getirtilmesi, daha sonra söz konusu taşınmazların ada parsel numaraları belirlenerek tutanak örneği ve dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2011 gününde oybirliği ile karar verildi.
