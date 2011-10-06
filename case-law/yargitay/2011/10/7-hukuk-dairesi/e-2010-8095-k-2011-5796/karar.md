@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/8095 E. , 2011/5796 K.
+
+"İçtihat Metni"
+1-Davalı ... Tüzel Kişiliğine aleyhindeki mahkeme hükmünün muhtar ve azaların adreste bulunmama sebepleri yazılmadan köy bekçisine yapıldığı anlaşıldığından yapılan tebligat geçersizdir. Bu nedenle davalı ... Tüzel Kişiliği’ne aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde tebliği, temyiz süresinin beklenilmesi,
+2-Dava ve temyize konu 101 ada 370 ve 132 ada 143 parsel sayılı taşınmazlara komşu 101 ada 25 ve 35, 132 ada 38, 39, 40, 69, 80, 81, 119, 125 ve 128 parsel sayılı taşınmazların tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2011 gününde oybirliği ile karar verildi.
