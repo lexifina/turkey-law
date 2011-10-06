@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12349 E. , 2011/11164 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm katılan Hazine, birleşen dosya davacısı Orman Yönetimi ve davacı gerçek kişiler tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dosya eksikliklerin giderilmesi için gönderildiği halde mahkemece iade gereklerinin tam olarak yerine getirilmediği anlaşılmakla, davanın uzamasına ve dosyanın sürüncemede bırakılmasına neden olunmadan mahkemece, 1958 basımlı memleket haritasının elde edildiği hava fotoğrafı ile 1970 tarihli hava fotoğrafından uyarlanan memleket haritası getirtildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) 1958 tarihli memleket haritası, elde edildiği hava fotoğrafı, 1970 tarihli hava fotoğrafı ve bundan uyarlanan memleket haritasının (1/5000, 1/25000 ölçekli olarak ayrı ayrı) ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de 1958 tarihli memleket haritası, elde edildiği hava fotoğrafı, 1970 tarihli hava fotoğrafı ve bundan uyarlanan memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazları çevre parsellerle birlikte orman kadastro haritası üzerinde hepsini bir arada gösterecekleri müşterek imzalı açıklamalı ek raporun alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 06/10/2011 gününde oybirliği ile karar verildi.
