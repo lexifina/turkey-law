@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/5893 E. , 2011/21710 K.
+
+"İçtihat Metni" İrtikap suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... 4. Ağır Ceza Mahkemesinden verilen 10.12.2007 gün ve 1999/237 Esas, 2007/371 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Tayin olunan ceza miktarına göre sanık müdafiin duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 318. maddesi uyarınca reddiyle incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Farklı şahıslardan değişik zamanlarda para temin edilmesinin ayrı ayrı suç oluşturacağı gözetilmeden zincirleme biçimde gerçekleşen tek suç kabul edilerek yazılı şekilde hüküm kurulması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 06.10.2011 tarihinde oybirliğiyle karar verildi.
