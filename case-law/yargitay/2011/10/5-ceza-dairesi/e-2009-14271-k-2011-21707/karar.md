@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/14271 E. , 2011/21707 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'nin bozma üzerine yapılan yargılanması sonunda; eyleminin görevi ihmal vasfında kabul edilerek kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair, İzmir 5. Ağır Ceza Mahkemesinden verilen 23.06.2008 gün ve 2007/279 Esas, 2008/195 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen kamu davasının ortadan kaldırılmasına dair hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.10.2011 tarihinde oybirliğiyle karar verildi.
