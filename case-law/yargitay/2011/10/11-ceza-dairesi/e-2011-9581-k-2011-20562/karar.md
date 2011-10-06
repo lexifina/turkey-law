@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/9581 E. , 2011/20562 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı Kanunun 204/1, 62, 53/1. mad. uyarınca 2 yıl 1 ay hp, hak yoksunluğu.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ''memur olmayan kimsenin resmi belgede sahteciliği'' suçunun sonradan yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezanın miktarına göre tabi olduğu aynı kanunun 66/1-e ve 67. maddelerinde öngörülen dava zamanaşımın, karşılıksız çek suçlarından şikayetlerin yapıldığı 23.03.1999 ve 08.04.1999 tarihleri öncesinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67 ve 5271 sayılı CMK'nun 223/8 maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.10.2011 gününde oybirliği ile karar verildi.
