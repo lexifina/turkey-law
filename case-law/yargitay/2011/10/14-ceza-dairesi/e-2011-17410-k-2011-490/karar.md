@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/17410 E. , 2011/490 K.
+
+"İçtihat Metni"
+
+Reşit mağdureyi zorla kaçırıp alıkoyma ve mesken masuniyetini ihlal suçlarından sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair, Ödemiş Ağır Ceza Mahkemesinden verilen 15.10.2009 gün ve 2009/201 Esas, 2009/197 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenen mesken masuniyetini ihlal suçunun kanunda öngörülen cezasının üst sınırı itibariyle, 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 15.7.2002 tarihinden inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle mesken masuniyetini ihlal suçundan kurulan hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE,
+Sanık hakkında zorla kaçırıp alıkoyma suçundan kurulan hükmün temyiz incelemesine gelince;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve olayda da katılanın dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilmeden, katılanın zararının giderilmemesi nedeniyle, yeterli ve yasal gerekçe gösterilmeden 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.10.2011 tarihinde oybirliğiyle karar verildi.
