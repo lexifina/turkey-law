@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5813 E. , 2011/21669 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve görevi kötüye kullanmak suçlarından sanıklar ... ile suç ortaklarının yargılanmaları sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle, Trabzon 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 10.12.2010 gün ve 2010/198 E. 2010/226 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
