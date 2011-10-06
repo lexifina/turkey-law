@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/11673 E. , 2011/11123 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... köyü, 101 ada 36, 110 ada 11 - 26 - 50, 116 ada 16 - 24 - 29 - 41 - 44 - 47 - 62 - 73 - 81 ve 102 ada 51 parsel sayılı sırasıyla 447,70 m², 520,49 m², 1515,31 m², 1382,86 m², 352,17 m², 1923,79 m², 411,90 m², 1768,51 m², 684,14 m², 768,32 m², 1041,76 m², 1530,09 m², 4156,77 m² ve 2964,01 m² yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle çayır ve tarla niteliğiyle davalılar adına tespit edilmişlerdir. Davacı Hazine, taşınmazların Devletin hüküm ve tasarrufu altında sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 110 ada 11 nolu parselin tespitinin iptali ile orman niteliğiyle Hazine adına tapuya tesciline, 101 ada 36, 110 ada 26 ve 50, 116 ada 16 - 24 - 29 - 41 - 44 - 47 - 62 - 73 - 81 ve 102 ada 51 nolu parsellere yönelik davanın reddine ve tespit gibi davalılar adlarına payları oranında tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından reddedilen taşınmazlar yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu parsellerin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 06/10/2011 gününde oybirliği ile karar verildi.
