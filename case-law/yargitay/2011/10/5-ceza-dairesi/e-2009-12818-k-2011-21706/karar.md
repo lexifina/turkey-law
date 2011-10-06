@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2009/12818 E. , 2011/21706 K.
+
+"İçtihat Metni"Zimmet ve hizmet nedeniyle emniyeti suistimal suçlarından sanık ...'ın yapılan yargılanması sonunda; eylemleri bütünüyle zimmet vasfında kabul edilerek bu suçtan mahkümiyetine dair, Çanakkale Ağır Ceza Mahkemesinden verilen 06.03.2008 gün ve 2004/163 Esas, 2008/80 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+12.05.2004'e kadar olan suç tarihinin karar başlığında "2000-2003" olarak yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık müdafiin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suçtan sağlanan el konulmuş menfaatlerin meşru malikinin belli olduğu hallerde 5237 sayılı TCK.nun 55/2. maddesi uyarınca müsadere kararı verilmeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak CMUK.nun 322. maddesindeki yetkiye nazaran bu hususun yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan, hüküm fırkasında yer alan "5237 sayılı TCK.nun 55/2.md gereğince sanığın zimmetinde görülen 16.077.84 YTL karşılığını oluşturan değerlerin müsaderesine" ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06.10.2011 tarihinde oybirliğiyle karar verildi.
