@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3838 E. , 2011/8841 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil, olmadığında tazminata ilişkin davada Antalya 8.Asliye Hukuk ve Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü: - K A R A R -
+Dava, tapu iptali ve tescil olmadığında taşınmaz bedelinin tahsiline ilişkindir.
+Asliye Hukuk Mahkemesince, dava konusu uyuşmazlığın Tüketicinin Korunması Hakkında Kanun kapsamına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+Tüketici Mahkemesi ise, davacının TTK 18/1 maddesi kapsamında ticaret şirketi ve tacir vasfında olup hukuki işlemlerinin ticari mahiyette olduğundan ve tüketici sıfatı bulunmadığından uyuşmazlığın genel mahkemelerde görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Dosya kapsamından, davalı Gen Yapı Tasarım Proje ve Uygulama Ltd.Şti.tarafından iki adet Villanın satışının vaad edildiği ve konut alımı söz konusu ise de, davacı tarafın 4077 sayılı Yasanın belirttiği şekilde tüketici sıfatı olmadığı gibi dava dilekçesinde evlerin yatırım amaçlı alındığının beyan edilmesi nedeniyle satış işleminin ticari amaçlı olduğu ve Tüketici Kanunu kapsamında değerlendirilemeyeceği anlaşılmaktadır.
+Bu durumda Tüketicinin Korunması Hakkında Kanun kapsamında bulunmayan uyuşmazlığın Antalya 8. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince Antalya 8. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 07.10.2011 gününde oybirliğiyle karar verildi.
