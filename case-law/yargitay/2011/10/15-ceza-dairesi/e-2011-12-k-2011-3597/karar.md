@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2011/12 E. , 2011/3597 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı Türk Ceza Kanunun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. Maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımını kesici son işlem olan sanık hakkında 06.04.2006 tarihinde verilen mahkumiyet kararından sonra, inceleme tarihine kadar zamanaşımını kesen başkaca bir işlemin yapılmadığı ve 5 yıllık dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ve 1412 sayılı CMUK.nın 322. maddelerinin verdiği dayanılarak, 5271 sayılı CMK'nın 223/8. maddesi gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
