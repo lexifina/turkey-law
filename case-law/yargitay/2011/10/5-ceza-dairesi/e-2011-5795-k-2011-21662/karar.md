@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5795 E. , 2011/21662 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcık suçlarından sanık ...'ın yargılanması sırasında; Ankara 24. Asliye Ceza Mahkemesiyle, Ankara 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 24. Asliye Ceza Mahkemesinin 04.01.2011 gün ve 2010/1389 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
