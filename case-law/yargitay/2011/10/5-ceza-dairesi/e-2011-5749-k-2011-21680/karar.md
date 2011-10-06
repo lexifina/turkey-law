@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5749 E. , 2011/21680 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yargılanması sırasında; Çeşme Asliye Ceza Mahkemesiyle, İzmir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Çeşme Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen İzmir 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak görevsizlik kararının kaldırılmasına karar verdiği, İzmir ilinde birden fazla ağır ceza mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
