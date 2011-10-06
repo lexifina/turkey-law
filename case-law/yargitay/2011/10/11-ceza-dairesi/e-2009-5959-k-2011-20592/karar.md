@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/5959 E. , 2011/20592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma
+HÜKÜM : TCK 206/1 maddeleri gereğince; 3 ay hapis cezası.
+
+Sanığın işlediği bir hırsızlık suçundan yakalandığında kendisini Reyhan Alaçam olarak tanıtarak memura kimliği hakkında yalan beyanda bulunduğunun iddia olunması 20.05.2005 tarihli oturumda tutuklanmaktan korktuğu için komşusunun kimlik bilgilerini kullandığını beyan etmesi, yalan beyan üzerine düzenlenen belgelerin dosya içerisinde bulunmaması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından sanık hakkında hırsızlık suçundan yürütülen iddia konusu soruşturma dosyasının aslı veya onaylı örneği dosya arasına getirtilip incelenerek ve kullanılan kimlik bilgilerinin gerçek bir kişiye ait olup olmadığı araştırılarak, gerçek bir kişinin kimlik bilgilerinin kullanılması durumunda lehe kanun karşılaştırmasının suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK'nun 268/1. maddesi delaletiyle 267/1. maddesinde düzenlenen ''iftira'' suçu ile yapılması gerektiği gözetilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik soruşturma sonucu ve karşılaştırmanın uygulanma yeri bulunmayan 206/1. maddesi ile yapılması suretiyle yazılı şekilde hüküm kurulması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibari ile kazanılmış hakkın saklı tutulmasına, 06.10.2011 gününde oybirliği ile karar verildi.
