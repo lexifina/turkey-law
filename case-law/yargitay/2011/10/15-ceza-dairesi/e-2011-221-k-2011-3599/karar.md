@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/221 E. , 2011/3599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+A-Sanık ... Gıda ve İht. Mad. Teks. İnş. Tur. Paz. San. Ve Tic. Ltd. Şti. Hakkındaki hükmün incelenmesinde;
+20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış ve adına karşılıksız çek düzenlenen tüzel kişiler hakkında sadece güvenlik tedbiri olarak “çek düzenleme ve çek hesabı açma yasağı” öngörülmüş ise de; 20.12.2009 tarihinden önce işlenen karşılıksız çek keşide etme fiilinden dolayı TCK’nın 5 ve 20/2. maddeleri ile 5560 sayılı Kanunla değişik 5252 sayılı Kanunun geçici 1. maddesi uyarınca tüzel kişiler hakkında yaptırım uygulanmasına olanak kalmaması nedeniyle, katılan vekilinin temyiz itirazlarının reddiyel sonuç bakımından doğru olan hükmün ONANMASINA,
+B-Sanık Zekeriya Bostancı hakkındaki hükmün incelenmesinde;
+Sanık savunmasında çekteki keşideci imzasının kendisine ait olmadığını söylemesi ve bilirkişi incelemesi ile de bu durumun tespit edilmesi karşısında, 30.05.1997 tarih ve 12922 numaralı ... 4.Noterliğince düzenlenmiş imza sirkülerine göre ... Gıda ve İhtiyaç Maddeleri Tekstil İnşaat Turizm Pazarlama Sanayi ve Ticaret Limited Şirketine şirket müdürü olarak seçilen ... tek başına yetkili olduğu dikkate alınarak Yargıtay Ceza Genel Kurulu'nun 02.03.1992 gün ve 7/351-55 sayılı kararında açıklandığı üzere; suça konu olayda şikayet bulunduğu nazara alınarak fail hakkında ek iddianame ile dava açılması sağlanıp deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayini gerekirken eksik incelemeyle yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA,06.10.2011tarihinde oybirliğiyle karar verildi.
