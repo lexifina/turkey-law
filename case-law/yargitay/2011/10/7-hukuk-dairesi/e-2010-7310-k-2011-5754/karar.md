@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7310 E. , 2011/5754 K.
+
+"İçtihat Metni"
+1-Dava konusu 102 ada 92 parsel sayılı taşınmaza komşu 102 ada 7 parsel sayılı taşınmaz ile dava konusu 102 ada 76 parsel sayılı taşınmaza komşu 102 ada 75 ve 82 parsel sayılı taşınmazlara ait tespit tutanakları ve dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden,
+2-Komşu 102 ada 77 ve 109 parsel sayılı taşınmazlar dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek, kesinleşmiş ise kadastro tutanağı ve kararın tasdikli bir sureti ile dayanak kayıtlarının yukarıda belirtildiği üzere ilgili yerlerden getirtilerek dosyaya konulması,
+3-Mahkemece adına tescil kararı verilen davalı ... adına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmazların Tapu Sicil Müdürlüğünden, Kadastro Müdürlüğünden ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulması, alınacak cevapların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2011 gününde oybirliği ile karar verildi.
