@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2008/3509 E. , 2011/16914 K.
+
+"İçtihat Metni"
+Bakaya kalmak suçundan sanık ...`in 1632 sayılı Askeri Ceza Kanunu`nun 63/1-a, 5237 sayılı Türk Ceza Kanunu`nun 62/1, 50/1a, 52.maddeleri uyarınca 900,00 Yeni Türk lirası adli para cezası ile cezalandırılmasına, anılan Kanun`un 51.maddesi gereğince cezasının ertelenmesine dair, Eskişehir 3.Sulh Ceza Mahkemesinin 20/11/2007 tarihli ve 2007/634-702 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 07.02.2008 gün ve 7717 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.03.2008 gün ve KYB. 2008/035128 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+01/06/2005 tarihinde yürürlüğe giren 5237 sayılı Kanun`un 51.maddesinde hapis cezalarının ertelenmesine dair hükümler bulunup, anılan Kanun`da para cezalarının ertelenmesine ilişkin bir düzenlemeye ise yer verilmemiş olması karşısında, sanık hakkında hükmolunan para cezasının ertelenmesine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Eskişehir 3.Sulh Ceza Mahkemesinin 20.11.2007 gün ve 2007/634 esas 2007/702 karar sayılı kararının 5271 sayılı CMK.nun 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 06.10.2011 günü oybirliğiyle karar verildi.
