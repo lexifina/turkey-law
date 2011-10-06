@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17231 E. , 2011/506 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etme suçlarından sanık ...’ın bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bakırköy 11. Asliye Ceza Mahkemesinden verilen 29.12.2010 gün ve 2010/439 Esas, 2010/984 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ile müdafii taraflarından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın eylemlerine uyan karşılıksız çek keşide etme suçunun kanun maddesinde öngörülen cezanın üst sınırı itibarıyla 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihleri olan 28.01.2004 ve 28.02.2004’den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
