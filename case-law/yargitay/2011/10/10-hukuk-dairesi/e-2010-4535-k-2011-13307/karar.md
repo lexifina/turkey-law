@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/4535 E. , 2011/13307 K.
+
+"İçtihat Metni"....adına Av. ... ile ... adına Av. ... arasındaki dava hakkında .... 1. İş Mahkemesi'nden verilen 30.12.2009 günlü ve 578/826 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün davalı vekiline tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra ve hükme esas alınan ..... 5. İş Mahkemesinin 2001/1488 Esas ve 2005/721 Karar sayılı tazminat dosyası celbolunarak gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06/10/2011 gününde oybirliğiyle karar verildi.
