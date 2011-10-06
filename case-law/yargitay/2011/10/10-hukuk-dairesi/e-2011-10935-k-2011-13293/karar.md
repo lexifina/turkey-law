@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/10935 E. , 2011/13293 K.
+
+"İçtihat Metni"....adına .....1-..... 2-.... aralarındaki dava hakkında ..... 2. İş Mahkemesince verilen 28/04/2009 günlü ve 2006/596 Esas ve 2009/245 Karar sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Birleşen dosyanın davalısı......vekilinin yokluğunda verilen hükmün yöntemine uygun olarak tebliği için dosya mahalline geri çevrilmiş olup, geri çevirme sonrası davalı vekiline çıkarılan tebligat üzerine ise, vekilin noterlik mesleğine geçmesi nedeniyle, tebligatın asile yapılması için dilekçe verdiği anlaşıldığından, hükmün davalı asile yöntemine uygun olarak tebliği sağlandıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06/10/2011 gününde oybirliğiyle karar verildi.
