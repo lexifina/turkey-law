@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5804 E. , 2011/21676 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama ve özel belgede sahtecilik suçlarından sanık ...'in yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 8. Asliye Ceza Mahkemesinin 25.05.2010 gün ve 2009/897 E. 2010/569 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
