@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/6096 E. , 2011/5760 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Sigorta A.Ş., 2-..., 3-... Bilgi Müh. San. Tic. Ltd. Şti. arasındaki davadan dolayı Ankara 16. Asliye Hukuk Hakimliğince verilen 12.02.2008 gün ve 2007/94-2008/18 sayılı hükmü onayan Dairemizin 29.03.2011 gün ve 2010/2166-2011/1904 sayılı ilâmı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 8.000,00 TL'nin tahsili talep edilmiş, 6.000,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2011 tarihinden itibaren miktar ve değeri 9.350,00 'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı ...'e geri verilmesine, 06.10.2011 gününde oybirliğiyle karar verildi.
