@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10016 E. , 2011/20574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1, 62/1, 51, 53 maddelerine göre 15 ay hapis cezasının ertelenmesine, hak yoksunluğuna
+
+1- 5237 sayılı Yasanın 7/3. maddesi nazara alınarak, 647 sayılı Yasanın 6 ve 5237 sayılı Yasanın 51. maddelerine göre tecilin olanaklı hale geldiği gözetilip, 5237 sayılı Yasanın lehe kabulü halinde anılan yasanın 53. maddesinde öngörülen hak yoksunluğuna da karar verilmesi gerekeceği ayrıca aynı Yasanın 51/8 maddesi uyarınca denetim süresi yükümlülüklere uygun veya iyi halli geçirildikten sonra cezanın infaz edilmiş sayılacağı, 647 sayılı Yasanın 6. maddesine göre tecil halinde ise denetim süresinin yeni bir suç işlenmeden geçirilmesi halinde 765 sayılı TCK'nun 95/2. maddesi uyarınca “tecil edilmiş olan mahkumiyetin esasen vaki olmamış sayılacağı” dikkate alındığında 5237 sayılı Yasanın aleyhe sonuç doğurduğu gözetilmeden yazılı şekilde hüküm tesisi,
+2- Sanığın adli sicil özetlerinde gözüken eski hükümlülüklerinin silinme koşullarının oluşması ile, cezanın sanık üzerindeki olası olumlu etkileri gözetilerek hakkında takdiri indirim uygulanıp ilerde suç işlemekten çekineceği kanaatine varılarak hükmolunan cezasının ertelenmesi birlikte gözetildiğinde, karar tarihinde yürürlükte bulunan 5728 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 06.10.2011 gününde oybirliği ile karar verildi.
