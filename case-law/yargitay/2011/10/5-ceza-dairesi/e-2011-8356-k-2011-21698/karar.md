@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8356 E. , 2011/21698 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan beraetine dair, Adana 6. Asliye Ceza Mahkemesinden verilen 29.12.2006 gün ve 2006/447 Esas, 2006/892 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Hazır bulunan sanık ve müdafiin katılma talebi hususunda görüşü alınmaksızın 14.11.2006 tarihli celsede müşteki kurum vekilinin kamu davasına katılma talebinin kabulüne karar verilmesi suretiyle CMK.nun 238/3 madde ve fıkrasına muhalefet edilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.10.2011 tarihinde oybirliğiyle karar verildi.
