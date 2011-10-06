@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1648 E. , 2011/12074 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalı ...Ş oranında diğer davalının kefaletiyle Genel Kredi Sözleşmesi imzalandığını, kredi borcunun ödenmemesi üzerine başlatılan icra takibinin davalıların haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacının takipte yabancı para alacağının %22,5 oranında temerrüt faizi ile aynen tahsilini istediğini, yabancı para alacağının aynen tahsilini talep etmenin İİK. ve BK. 'nun hükümlerine aykırı olduğunu, yabancı para alacağıyla ilgili %22,5 oranında temerrüt faizi talep etmenin 3095 sayılı yasa hükümlerine aykırı olduğunu belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece, davacı vekilinin duruşmada yabancı para alacağının aynen tahsilini talep ettiklerini beyan ettiği, BK'nun 83/2 maddesi gereğince alacaklının yabancı para borcunun veya fiili ödeme günündeki rayice göre Türk parası ile ödenmesini isteyebileceği, İİK'nun 58. maddesinin 3. bendi uyarınca takip talebinde alacak ve teminat yabancı para ise alacağın hangi tarihteki kur üzerinden talep edildiğinin belirlenmesi gerektiği, anılan yasa hükümlerinin emredici nitelikte olduğu, takip talebinde emredici yasa hükümlerine uyulmadığı, bu itibarla takibin usulüne uygun olmadığı, kaldı ki davacının alacağının aynen ifa edileceğine dair davacı yanca bir sözleşme ibraz edilmediği gibi taraflarca imzalanmış olan Genel Kredi Sözleşmesine de atıf yapılmadığı gerekçeleriyle davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle İİK'nun 58.maddesinin 3. bendi gözetilerek yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmamasına göre,davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 6.10.2011 gününde oybirliğiyle karar verildi.
