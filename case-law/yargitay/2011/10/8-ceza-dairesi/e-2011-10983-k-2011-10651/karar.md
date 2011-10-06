@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2011/10983 E. , 2011/10651 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık ve silahla tehdit suçlarından sanık ... in yapılan yargılaması sonunda; hükümlülük, erteleme ve müsadereye dair (GAZİOSMANPAŞA) 1. Asliye Ceza Mahkemesinden verilen 03.04.2007 gün ve 2005/204 esas, 2007/286 sayılı kararın temyiz incelemesi sonunda; Dairemizce verilen 04.04.2011 gün ve 2009/3623 esas 2011/2687 sayılı kararda maddi hata yapıldığından bahisle iş bu hatanın düzeltilmesine yönelik Yargıtay C.Başsavcılığının 07.07.2011 gün ve MHD.2011/217284 sayılı talebi üzerine dosya yeniden incelendi:
+Gereği görüşülüp düşünüldü:Dairemizin özgün kararının yazımında yapılan maddi hata sonucu, kararı veren mahkeme adının yanlış yazıldığı anlaşılmakla, yerinde görülen talebin kabulü ile Dairemizin 04.04.2011 gün ve 2009/3623 esas, 2011/2687 sayılı ilamının karar başlığı kısmında yer alan "GAZİANTEP 1. Asliye Ceza Mahkemesi" ibaresinin çıkarılarak, yeri- ne "GAZİOSMANPAŞA 1. Asliye Ceza Mahkemesi" denilmek suretiyle, 5320 sayılı Ka- nunun 5560 sayılı kanunla değişik 8/1. madde ve fıkrası uyarınca maddi hatanın (DÜ- ZELTİLMESİNE), ilamdaki sair hususların aynen korunmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 06.10.2011 gününde oybirliğiyle karar verildi.
