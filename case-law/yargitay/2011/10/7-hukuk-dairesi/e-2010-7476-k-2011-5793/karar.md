@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7476 E. , 2011/5793 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve paydaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre davanın reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Yargılama sırasında dayanılmayan tapu kaydına temyiz aşamasında dayanılamaz. Kuşkusuz davacı tarafın tapu kaydına dayanarak 10 yıllık hak düşürücü süre içerisinde genel mahkemede tapu iptal ve tescil davası açma hakları mahfuz bulunmaktadır.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ... ve paydaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın temyiz eden davacı taraftan alınmasına 06.10.2011 gününde oybirliği ile karar verildi.
