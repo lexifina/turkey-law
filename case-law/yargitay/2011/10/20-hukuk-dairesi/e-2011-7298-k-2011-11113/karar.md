@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7298 E. , 2011/11113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü, 152 parsel sayılı 2600,00 m² yüzölçümündeki taşınmazın, tapuda davalılar adına kayıtlı olduğunu, yörede 2005 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını ve fiilen orman olduğunu belirterek davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin 05.01.2009 günlü teknik bilirkişinin krokisinde (A) ile gösterilen 1000,99 m² ve (B2) ile gösterilen 163,81 m²’lik bölümünün tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya tesciline, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından reddedilen bölüm yönünden temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan ve fiilen orman olan taşınmazın tapu kaydının iptali ve tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 2007 yılında 6831 sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda, dava konusu taşınmaz kısmen orman sınırları içinde bırakılmış, daha önce 1969 yılında yapılan arazi kadastrosunda ise kişiler adlarına özel mülk olarak tespit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/10/2011 gününde oybirliği ile karar verildi.
