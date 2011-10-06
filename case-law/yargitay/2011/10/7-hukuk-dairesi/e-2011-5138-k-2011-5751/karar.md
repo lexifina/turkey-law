@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5138 E. , 2011/5751 K.
+
+"İçtihat Metni"
+Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya dairemize gönderilmiştir.
+1-Dava konusu 192 ada 11 parsel sayılı taşınmaza ait tutanak aslı istenmiş, Tapu Sicil Müdürlüğünden ise suretinin gönderildiği, üzerinde 2007/121 Esas sayılı dava dosyasında davalı olduğunun belirtildiği, dosya arasında bulunan 2007/121 esas sayılı dosyaya ait belgelerde ise adı geçen taşınmazın tefrikine karar verilerek 2008/2 Esas sayılı dosyaya kaydolunduğu anlaşılmaktadır. O halde 192 ada 11 parsel sayılı taşınmazın dava konusu edildiği Kadastro Mahkemesinin 2008/2 Esas sayılı dava dosyasının getirtilerek dosyaya konulması,
+2-Dava konusu edilen ... Köyü 166 ada 5,6 ve 7 parsel sayılı taşınmazlara ait tutanak asıllarının davalıdır şerhi verilerek Tapu Sicil Müdürlüğünden getirtilmesi, başka dosya ya da dosyalarda dava konusu iseler söz konusu dava dosyalarının bulunduğu yerden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2011 gününde oybirliği ile karar verildi.
