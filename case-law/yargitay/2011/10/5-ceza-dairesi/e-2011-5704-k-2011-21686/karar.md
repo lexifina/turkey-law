@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5704 E. , 2011/21686 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, görevi kötüye kullanma ve nitelikli dolandırıcılık suçlarından sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Kayseri 2. Ağır Ceza Mahkemesiyle, Kayseri 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 2. Ağır Ceza Mahkemesinin 14.02.2011 gün ve 2011/57 E. 2011/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2011 tarihinde oybirliğiyle karar verildi.
