@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2011/574 E. , 2011/3714 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Hükümden önce 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun'un 3/B maddesi ile değişik 1412 sayılı CMUK'un 305. maddesinin 2.bendi gereğince yukarı sınırı 10.000 TL'yi geçmeyen para cezasını gerektiren suçlardan dolayı verilen beraat hükümleri kesin olduğundan, 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317.maddesi uyarınca Cumhuriyet Savcısının temyiz isteğinin REDDİNE, 07.10.2011 tarihinde oybirliğiyle karar verildi.
