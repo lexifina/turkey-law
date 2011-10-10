@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5610 E. , 2011/21803 K.
+
+"İçtihat Metni"Pasaport Kanununa Muhalefet suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 8. Sulh Ceza Mahkemesiyle, ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddanamede olayın anlatılış biçimine ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 8. Sulh Ceza Mahkemesinin 22.04.2009 gün ve 2008/1470 E. 2009/948 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybiriğiyle karar verildi.
