@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5742 E. , 2011/21819 K.
+
+"İçtihat Metni"Şantaj ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Gebze 3. Asliye Ceza Mahkemesiyle, Kadıköy 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 7. Asliye Ceza Mahkemesinin 24.11.2010 gün ve 2010/503 E. 2010/709 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
