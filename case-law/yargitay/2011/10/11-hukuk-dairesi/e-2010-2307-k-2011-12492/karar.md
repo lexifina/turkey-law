@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/2307 E. , 2011/12492 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 3.Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 23.10.2009 tarih ve 2006/274 - 2009/232 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin Türkiye'de temizlik ürünleri alanında faaliyet gösteren büyük bir firma olduğunu, müvekkilinin ürettiği ürünlerden biri olan "CALGON" ibaresinin de kelime ve ambalaj deseni olarak müvekkili adına tescilli olduğunu, davalının müvekkili markasını değiştirmek suretiyle iltibas yaratacak ve tüketicileri yanıltacak şekilde "LEXGON" ismiyle bir ürünü piyasaya sunduğunu ileri sürerek markaya tecavüzün tespitini ve önlenmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin üretimini yaptığı ürünlerin kendi adına tescilli olduğunu, ürünlerin ambalaj ve desenlerinin birbirinden farklı olduğunu, tüketicilerin karıştırma ihtimallerinin bulunmadığını ve bu nedenlerle iltibasın söz konusu olamayacağını savunarak davanın reddini istemiştir.
+Mahkemece, davalının Lexgon ibareli markasının tescilli olmadığı ve tescilsiz olarak kullanıldığı, davalının söz konusu ürünleri tüketenlerin karıştırmalarına ve dolayısıyla iltibasa sebep olacak fonetik benzerliği olan Lexgon ibareli markayı ürettiği, aynı tür ürünler için hazırladığı ambalaja yazmak suretiyle davacının tescilli Calgon markasına tecavüzde bulunduğu gerekçesiyle davanın kabulüne, 556 Sayılı KHK.nun 9/1-b ve 61/a maddesi gereğince davalının markaya tecavüzünün tespiti ile men'ine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 02,80 TL temyiz ilam harcının temyiz edenden alınmasına, 10.10.2011 tarihinde oybirliğiyle karar verildi.
