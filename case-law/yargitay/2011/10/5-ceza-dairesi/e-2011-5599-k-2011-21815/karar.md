@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5599 E. , 2011/21815 K.
+
+"İçtihat Metni"Örgüt adına suç işlemek ve mala zarar vermek suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesi. Diyarbakır 6. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, ... Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi ve Diyarbakır 6. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Mahkemesinin 26.11.2010 gün ve 2010/453 E. 2010/294 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
