@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/7194 E. , 2011/9811 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalı ... vd. aralarındaki kat malikleri kurulu kararına aykırı yapılan tadilatların eski hale getirilmesi davasına dair Marmaris Sulh Hukuk Mahkemesinden verilen 25.11.2008 günlü ve 2007/334-2008/855 sayılı hükmün bozulması hakkında Dairece verilen 12.04.2011 günlü ve 2011/1334-4887 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davalılar vekilinin karar düzeltme istemine ilişkin dilekçesi ile tüm dosyanın yeniden incelenmesi sonucunda, davanın niteliği gereği harç ve vekalet ücretlerinin maktu olarak hesaplanması gerekirken, nispi tarifeye göre harç ve vekalet ücreti hesaplanmış olduğundan davalılar vekilinin karar düzeltme isteminin bu yönden kabulüne, Dairemizin 12.04.2011 gün ve 2011/1334-4887 sayılı bozma kararındaki "Ancak" sözcüğünden sonraki paragrafa (1) numara yazılıp paragraf sonundaki "doğru görülmemiştir" ibaresinin metinden çıkartılmasına; (2) nolu bozma maddesi olarak "2-Davanın niteliği gereği maktu harç ve vekalet ücreti verilmesi gerekirken nispi tarifelere göre hesaplanan harç ve vekalet ücretine hükmedilmesi doğru görülmemiştir." sözcükleri yazılması suretiyle Yargıtay ilamının düzeltilmesine, bozma ilamındaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 10.10.2011 gününde oybirliğiyle karar verildi.
