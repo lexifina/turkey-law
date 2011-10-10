@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5780 E. , 2011/21870 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Tarsus 1. Asliye Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 1. Asliye Ceza Mahkemesinin 11.11.2010 gün ve 2010/651 E. 2010/777 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
