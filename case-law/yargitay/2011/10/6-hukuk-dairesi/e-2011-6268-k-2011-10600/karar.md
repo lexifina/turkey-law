@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/6268 E. , 2011/10600 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, üç adet taşınmazda elbirliği ile mülkiyetin paylı mülkiyete çevrilmesi istemidir. Mahkemece davanın kabulüne karar verilmiş hüküm bir kısım davalılar tarafından temyiz edilmiştir.
+Davaya konu taşınmazlar 1111 parsel ..., ..., ... adına; 963 Parsel ..., ... , ... adına, 915 Parsel ise ..., ..., ... adlarına elbirliği ile mülkiyet'e göre kayıtlı olup, tedavüllü tapu kaydına göre tarafların mülkiyeti, rızai taksim neticesinde yapılan miras pay devirlerine göre oluşmuştur.
+El birliği ile mülkiyetin paylı mülkiyete dönüştürülmesi davalarında; taşınmazın tapu kaydında, veraseten intikal hükümlerince mirasçılar adına kayıtlı olması durumunda, mahkemece öncelikle yapılması gereken, mirasçıların, murisinin tespit edilerek, buna göre mirasçıların miras hisselerini belirlenmesi, mirasçılardan miras payını devreden var ise, miras payının hangi mirasçıya devredildiğinin tespit edilmesi ve neticesinde tapu kaydındaki hissedarlarının miras paylarının tespit edilmesidir. Bu şekilde miras payları tespit edildikten sonra, paylı mülkiyetteki payları belirlenmelidir.
+Olayımıza gelince; Davaya konu parseller veraseten intikal hükümlerine göre 3 mirasçı adına kayıtlı olup, Mahkemece hissedarların miras payları araştırılmaksızın, 3 mirasçının da miras payı eşit kabul edilerek, hissedar ...'ın da vefat etmesi nedeni ile sadece ...'a ait mirasçılık belgesi nazara alınarak paylı mülkiyet hisseleri belirlenmiştir. Mahkemece yukarıda belirtildiği üzere, tapu kaydında veraseten intikal hükümlerince malik olan hissedarların, miras paylarını belirlemeden, payları eşit kabul ederek, paylı mülkiyet paylarını belirlemesi hatalıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 10.10.2011 tarihinde oybirliğiyle karar verildi.
