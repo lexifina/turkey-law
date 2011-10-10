@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5554 E. , 2011/21875 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanıklar ..., ..., ... ve ...'nun yargılanmaları sırasında; Kadıköy 8. Asliye Ceza Mahkemesiyle, Adana 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 12. Asliye Ceza Mahkemesinin 27.05.2010 gün ve 2010/2 E. 2010/448 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
