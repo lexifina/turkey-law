@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/4804 E. , 2011/21749 K.
+
+"İçtihat Metni"Alkollü araç kullanılması nedeniyle ehliyetinin geçici olarak geri alınması suçundan sanık ...'nun yapılan yargılanması sırasında; ... 3. Sulh Ceza Mahkemesiyle, İstanbul 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 3. Sulh Ceza Mahkemesiyle İstanbul 3. Sulh Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
