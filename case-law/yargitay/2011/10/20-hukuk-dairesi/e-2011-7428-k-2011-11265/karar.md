@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7428 E. , 2011/11265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, ... köyü 1051 parsel sayılı 6100 m2 yüzölçümlü taşınmazın, kesinleşen orman sınırları içinde kaldığı iddiasıyla davalılar adına kayıtlı tapunun iptalini ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulü ile dava konusu taşınmazın harita mühendisi ...'in 22.12.2008 tarihli krokili raporunda belirtilen (A) işaretli 1279,55 m² ve (B) işaretli 199,45 m²lik bölümlere ilişkin tapu kaydının iptali ile bu bölümlerin orman niteliği ile Hazine adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından bilirkişi raporlarında (B1) ile işaretli olarak gösterilen bölüme ilişkin olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman sınırı içinde kalan tapu kaydının iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden sonra 11.02.2007 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 1969 yılında yapılıp, 17.04.1970 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu (B1) ile işaretli bölümünün orman sınırları dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/10/2011 günü oybirliği ile karar verildi.
