@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2011/4268 E. , 2011/43700 K.
+
+"İçtihat Metni"
+Hırsızlığa teşebbüs, konut dokunulmazlığını bozma, mala zarar verme ve kasten yaralama suçlarından sanıklar ... ve ... haklarında yapılan duruşma sonunda; mahkumiyetlerine ilişkin ELAZIĞ 1. Ağır Ceza Mahkemesinden verilen 15.12.2009 tarihli hükmün sanıklar savunmanları ve sanık ...'nın temyizi üzerine Dairemizin 13.12.2010 gün ve 2010/23266 esas 2010/20428 sayılı ilamı ile kısmen onama, kısmen bozma yolundaki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 02.02.2011 gün ve 2010/116735 sayılı yazısı ile mala zarar verme suçu yönünden inceleme yapılmadığı nedeni ile maddi hata yapıldığından bahisle kararın düzeltilmesi isteminde bulunulması üzerine dosya 11.05.2011 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanıklar ... ve ... hakkında hırsızlığa teşebbüs, konut dokunulmazlığını bozmak, mala zarar verme ve kasten yaralama suçlarından verilen hükmün, temyiz üzerine dairemizin 13.12.2010 tarih ve 2010/23266 Esas, 2010/20428 sayılı kararı ile ; hırsızlığa teşebbüs, konut dokunulmazlığını bozmak suçlarından onama, kasten yaralama suçundan ise bozma kararı ile incelenerek hükmün verildiği ancak mala zarar verme suçunun incelemesiz kaldığının anlaşılması karşısında; Yargıtay Cumhuriyet Başsavcılığının 02.02.2011 tarih 6-2010/116735 sayılı ek karar verilmesi hakkındaki talebi kabul edilerek sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... ve savunmanı ile sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 10.10.2011 tarihinde oybirliğiyle karar verildi.
