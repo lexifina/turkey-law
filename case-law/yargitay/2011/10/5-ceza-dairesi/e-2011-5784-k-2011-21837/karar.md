@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5784 E. , 2011/21837 K.
+
+"İçtihat Metni"İnfaz kurumuna yasak eşya sokmak suçundan sanık ... ve ...'in yapılan yargılanmaları sırasında; Sincan 1. Ağır Ceza Mahkemesiyle, Sincan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225/1. maddesine ve Sincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 1. Asliye Ceza Mahkemesinin 23.12.2009 gün ve 2009/405 E. 2009/934 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
