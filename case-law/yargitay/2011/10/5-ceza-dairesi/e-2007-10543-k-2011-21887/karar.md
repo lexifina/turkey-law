@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/10543 E. , 2011/21887 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Fethiye Ağır Ceza Mahkemesinden verilen 28.12.2005 gün ve 2005/280 Esas, 2005/306 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Sanık ... müdafiin sanık ... hakkında verilen beraet kararına yönelik temyizi bulunmadığından, incelemenin sanık ... hakkında verilen hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+CMK.nun 232/4. maddesinin amir hükmüne aykırı olarak esaslı işlemlerin yapıldığı, sanık ile müdafiin savunmaları, C.Savcısının esas hakkındaki mütalaası ve hükmün esasını oluşturan kısa kararın da yer aldığı 28.12.2005 günlü oturuma ait duruşma tutanaklarının birinci ve ikinci sayfaları ile gerekçeli kararda hükmün bulunduğu sayfaların üye hakimler tarafından imzalanmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.10.2011 tarihinde oybirliğiyle karar verildi.
