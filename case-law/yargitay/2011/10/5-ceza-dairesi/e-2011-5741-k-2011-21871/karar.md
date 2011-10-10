@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5741 E. , 2011/21871 K.
+
+"İçtihat Metni"Bilişim sistemlerinin, banka veya kredi kurumlarının, araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Tarsus Ağır Ceza Mahkemesiyle, Tarsus 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 2. Asliye Ceza Mahkemesinin 23.07.2010 gün ve 2010/446 E. 2010/655 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
