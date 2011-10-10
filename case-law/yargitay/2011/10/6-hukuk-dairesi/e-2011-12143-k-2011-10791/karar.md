@@ -1,0 +1,5 @@
+6. Hukuk Dairesi 2011/12143 E. , 2011/10791 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Uyuşmazlık, Antalya 2. Noterliğince tanzim edilmiş 23.10.1996 tarihli "Düzenleme Şeklinde Yap İşlet Devret Şekli ile İnşaat Sözleşmesinden" kaynaklanmış olup, taraflar arasındaki bu istisna sözleşmesine dayanılarak açılan davada kısmi kira alacağının kabulüne dair verilen hüküm davalının temyizi üzerine Yargıtay 15. Hukuk Dairesinin 13.07.2009 tarih 2008/3765 Esas - 2009/4315 Karar sayılı ilamı ile onanmış, aynı dairece 21.04.2010 tarih 2009/6063 Esas - 2010/2332 Karar sayısı ile karar düzeltme talebinin reddine karar verilerek hüküm kesinleşmiştir. Bu kez bakiye kira alacağının tahsili için açılan ek davada verilen kararın temyiz incelemesi Dairemizin görevi dışında olup Yargıtay 15. Hukuk Dairesinin görevi dahilinde kalmaktadır. Ne var ki, Yargıtay 15. Hukuk Dairesi tarafından da 23.09.2011 tarih 2011/5568 Esas - 2011/5335 Karar sayısı ile görevsizlik kararı verilip dosya Dairemize gönderildiğinden görev uyuşmazlığının çözümü için dosyanın Başkanlar Kurulu'na gönderilmesine 10.10.2011 tarihinde oybirliğiyle karar verildi.
