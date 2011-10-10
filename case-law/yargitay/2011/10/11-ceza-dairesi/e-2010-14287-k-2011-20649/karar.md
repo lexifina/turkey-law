@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14287 E. , 2011/20649 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : 765 s. TCK'nun 525/b-2 maddesine gereğince 3 yıl hapis ve 440 YTL adli para cezası
+
+Kararın gerekçe bölümünde 5252 sayılı Yasanın 9/3 maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK'nun olaya ilişkin tüm hükümleri ayrı ayrı uygulanıp, cezaların kişiselleştirilmesinden sonra elde edilecek sonuçların denetime imkan verecek şekilde karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmemiş ise de; katılanın internet bankacılığı şifresini kırarak hesapta bulunan paraları sahte kimlikle açtırdığı hesaba aktarmaktan ibaret eylemin 5237 sayılı TCK'nun 142/2-e maddesindeki “bilişim sisteminin kullanılması suretiyle hırsızlık” suçunu oluşturacağı ve bu maddedeki cezanın sanık aleyhine olduğu açıkça anlaşılmakla bozma sebebi sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “bilişim” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanığın, ekonomik sıkıntıda olduğu için bu suçu işlediğini, pişman oluşu dikkate alınarak verilen cezanın paraya çevrilmesine karar verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.10.2011 günü oybirliğiyle karar verildi.
