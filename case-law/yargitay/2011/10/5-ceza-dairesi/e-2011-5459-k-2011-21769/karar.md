@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5459 E. , 2011/21769 K.
+
+"İçtihat Metni"Uyuşturucu ticareti yapmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığına tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 17.03.2009 gün ve 2009/59 E. 2009/119 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
