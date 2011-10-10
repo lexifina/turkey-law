@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5453 E. , 2011/21765 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapmak suçundan sanık ... ve suç ortaklarının yargılanmaları sırasında; Adana 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığına gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesinin 11.10.2010 gün ve 2009/15 E. 2010/208 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
