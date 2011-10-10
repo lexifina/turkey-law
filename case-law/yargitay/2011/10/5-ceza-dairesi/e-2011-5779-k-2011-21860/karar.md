@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5779 E. , 2011/21860 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Sarıkamış Asliye Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıkamış Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 28.04.2010 gün ve 2010/68 E. 2010/162 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
