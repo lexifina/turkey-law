@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5480 E. , 2011/21835 K.
+
+"İçtihat Metni"Halkı suç işlemeye teşvik ve tahrik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, Antalya 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 13. Asliye Ceza Mahkemesinin 14.09.2010 gün ve 2009/1676 E. 2010/566 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
