@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5697 E. , 2011/21817 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 12. Asliye Ceza Mahkemesiyle, İzmir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 3. Ağır Ceza Mahkemesinin 03.01.2011 gün ve 2010/494 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
