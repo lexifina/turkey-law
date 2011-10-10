@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5894 E. , 2011/21721 K.
+
+"İçtihat Metni"Silahla tehdit, kasten yaralama ve hakaret suçlarından sanık ...'nın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 25.10.2010 gün ve 2010/382 E. 2010/421 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
