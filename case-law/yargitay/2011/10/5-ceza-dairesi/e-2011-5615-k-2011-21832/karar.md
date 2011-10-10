@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5615 E. , 2011/21832 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kütahya Ağır Ceza Mahkemesiyle, Kütahya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Asliye Ceza Mahkemesinin 14.12.2010 gün ve 2010/160 E. 2010/956 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
