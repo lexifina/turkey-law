@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5309 E. , 2011/21758 K.
+
+"İçtihat Metni"2313 sayılı Kanuna aykırılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Mardin 1. Ağır Ceza Mahkemesiyle, Mazıdağı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mazıdağı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 09.11.2010 gün ve 2010/133 E. 2010/197 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
