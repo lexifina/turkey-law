@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5405 E. , 2011/21756 K.
+
+"İçtihat Metni"2313 sayılı Kanuna muhalefet, 6136 sayılı Kanuna muhalefet ve kullanmak için uyuşturucu bulundurmak suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Afşin Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09.06.2009 gün ve 2009/100 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Afşin Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 09.06.2009 gün ve 2009/100 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
