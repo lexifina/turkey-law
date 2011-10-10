@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5882 E. , 2011/21809 K.
+
+"İçtihat Metni"Pasaport Kanununa muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; Van 1. Sulh Ceza Mahkemesiyle, ... 13. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Sulh Ceza Mahkemesinin 24.08.2010 gün ve 2010/1583 E. 2010/17 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
