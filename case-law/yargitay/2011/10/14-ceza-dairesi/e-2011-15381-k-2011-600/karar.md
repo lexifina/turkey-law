@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15381 E. , 2011/600 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Trabzon 1. Asliye Ceza Mahkemesinden verilen 18.06.2009 gün ve 2007/319 Esas, 2009/186 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükümlerde başvurulacak kanun yolu, süresi, başvuru yapılacak mercii ile şeklinin açıkça belirtilmesinin zorunlu olduğu ve bunlardan birinin veya bir kaçının kararda gösterilmemiş olması ya da yanlış gösterilmesinin Anayasa'nın 40/2 ve CMK.nun 34/2, 231/2 ve 232/6. maddelerine aykırılık teşkil edeceği, 18.06.2009 günlü kararda ise bu hususlar eksik gösterildiği için, aynı Kanunun 40 ve devamı maddelerine göre temyiz süresinin geçirilmesinde sanığın bir kusurunun bulunmadığı ve eski hale getirme nedeninin oluştuğu, buna göre sanık müdafiin 24.05.2010 günlü temyiz isteminin süresinde olduğu kabul edilerek gereği düşünüldü:
+Sanığın eyleminde TCK.nun 109/3. maddesindeki birden fazla hal birlikte gerçekleştiğinden, eylemin ağırlığı nazara alınıp temel cezanın alt sınırın üzerinde belirlenmesi gereğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.10.2011 tarihinde oybirliğiyle karar verildi.
