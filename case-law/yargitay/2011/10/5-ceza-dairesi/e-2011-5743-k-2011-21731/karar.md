@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5743 E. , 2011/21731 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nın yargılanması sırasında; Tarsus Ağır Ceza Mahkemesiyle, Tarsus 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 24.02.2011 gün ve 2010/388 E. 2011/24 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
