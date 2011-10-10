@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6880 E. , 2011/5374 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülmekte olan tenkis davası sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ
+Davacılar ... ve ... vekili müvekkillerinin miras bırakanı 1.2.2007 tarihinde vefat eden anneleri ... ’in 115 ada 13, 124 ada 15, 128 ada 17, 129 ada 12, 156 ada 11 ve 914 parsel sayılı taşınmazları davalı çocukları ... ve ...’ya 11.4.2006 tarihinde hibe ettiğini ancak miras bırakanın tasarruf nisabını aştığını, mahfuz hisselerinin ihlal edildiğini belirterek fazlaya ilişkin haklarını saklı tutarak 7000 TL'nin davalılardan alınarak davacılara verilmesini istemiştir. Davalılar açılan davanın reddedilmesini istemişlerdir. Mahkemece yapılan yargılama sonunda davanın kabulüne, 1106.26 TL'nin davalı ...’dan alınarak davacı ... ’e verilmesine, 1291.56 TL'nin davalı ...’den alınarak davacı ... ’e verilmesine, 1106.26 TL'nin davalı ...’dan alınarak davacı ...’a verilmesine, 1291.56 TL'nin davalı ...’den alınarak davacı ...’a verilmesine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Hüküm tarihi itibariyle karara bağlanan tenkis alacağının miktarı temyiz inceleme sınırı olan 1510.00 TL'nin altında kaldığından 1086 sayılı HUMK'nun 427/2. fıkrası uyarınca temyiz inceleme talebinin REDDİNE, 10.10.2011 gününde oybirliği ile karar verildi.
