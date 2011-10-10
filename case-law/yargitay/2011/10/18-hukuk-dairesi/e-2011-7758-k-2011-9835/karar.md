@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/7758 E. , 2011/9835 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki el atmanın önlenmesi ve eski hale getirme davasına dair Kartal 4. Sulh Hukuk Mahkemesinden verilen 08.07.2009 günlü ve 2008/1086-2009/821 sayılı hükmün bozulması hakkında Dairece verilen 12.10.2010 günlü ve 2010/168-2010/12932 sayılı ilama karşı davalı tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davalının karar düzeltme dilekçesi ile eklerinin ve davacı dosyasının yeniden incelenmesi sonucunda; karar düzeltme dilekçesine ekli olarak dosyaya sunulan 02.07.2010 tarihli kat malikleri kurulu kararı ile 634 sayılı Kat Mülkiyeti Yasası'nın 5711 sayılı Yasayla değişik 19. maddesinin ikinci fıkrası hükmüne uygun olarak kat maliklerinin beşte dördünün dükkanlara kepenk yapılması konusunda onay verdikleri, saptanan bu durum karşısında yasanın öngördüğü koşulun gerçekleştiği anlaşıldığından davanın reddine ilişkin yerel mahkeme kararının onanması gerekirken bozulduğu bu kez yapılan incelemeden anlaşıldığından davalının karar düzeltme isteminin kabulüne; Dairemizin 12.10.2010 gün ve 2010/168-12932 sayılı bozma kararının kaldırılmasına karar verildikten sonra dosyadaki tüm bilgi ve belgelerin incelenmesi sonucu;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz onama harcının temyiz eden davacıya yükletilmesine, karar düzeltme harcının ise istek halinde düzeltme isteyen davalıya iadesine, 10.10.2011 gününde oybirliğiyle karar verildi.
