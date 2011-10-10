@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/7506 E. , 2011/5816 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, izinsiz silah taşımaktan CMK.nun 223/2-e maddesi gereğince beraatine ilişkin (GAZİANTEP) Birinci Ağır Ceza Mahkemesinden verilen 20/02/2009 gün ve 330/62 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... müdafiinin, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan verilen beraat kararına ilişkin gerekçeye yönelik olmayan temyizinde hukuki bir yararı bulunmadığından bu suçtan kurulan beraat kararına yönelik temyiz isteminin reddine karar verilmiştir.
+2) Sanığın, Gaziantep 2.Sulh Ceza Mahkemesinin 01/03/2005 tarih ve 632/204 sayılı ilamı ile 765 sayılı TCK.nun 456/4, 457/1, 647 sayılı Kanunun 4 ve 6.maddeleri uyarınca hapis cezasından çevrilme 435 adli para cezasına mahkum olduğu, mahkumiyet kararının 13/05/2005 tarihinde kesinleştiği, suç tarihine kadar erteli cezayla ilgili deneme süresinin dolmadığı ve tekerrür şartlarının oluştuğu anlaşıldığından, uygulamada isabetsizlik görülmemiş, tebliğnamedeki TCK.nun 58.maddesinin hükümden çıkartılmasına ilişkin düzeltme düşüncesi benimsenmemiştir.
+3) Sanık hakkında mağdur ...'i kasten öldürmeye teşebbüs suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin suç vasfına, yasal savunma şartlarının varlığına yönelen ve yerindegörülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine, 10/10/2011 gününde oybirliği ile karar verildi.
