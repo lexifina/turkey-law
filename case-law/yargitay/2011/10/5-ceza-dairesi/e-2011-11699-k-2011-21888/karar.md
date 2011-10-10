@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11699 E. , 2011/21888 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; beraetine dair, Uzunköprü Asliye Ceza Mahkemesinden verilen 28.11.2006 gün ve 2006/239 Esas, 2006/425 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanığın, bayilik lisansı olmadığından yöntemince mühürlenerek kapatılan işyerlerindeki mühürleri bozduğunun 18.04.2006 tarihli mühür bozma tutanakları ve tutanağı düzenleyen tanıkların anlatımlarından anlaşılması ve suç tarihinden önce bayilik lisansı alınmasının oluşan suçu ortadan kaldırmayacağı nazara alınıp, yükletilen suçun oluştuğu gözetilmeden; bayilik izni alındığı bu sebeple de suç kastının bulunmadığı gerekçesiyle beraet hükmü kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerine görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.10.2011 tarihinde oybirliğiyle karar verildi.
