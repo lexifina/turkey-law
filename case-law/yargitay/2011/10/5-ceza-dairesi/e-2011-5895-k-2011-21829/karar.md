@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5895 E. , 2011/21829 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... ve diğerlerinin itirazının incelenmesi sırasında; ... 3. Sulh Ceza Mahkemesiyle, ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve ... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 08.01.2010 gün ve 2009/41 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
