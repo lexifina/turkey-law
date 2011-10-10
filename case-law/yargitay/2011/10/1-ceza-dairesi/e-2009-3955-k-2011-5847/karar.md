@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/3955 E. , 2011/5847 K.
+
+"İçtihat Metni"...'u kasten öldürmeye teşebbüsten sanık ...'nin yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (MANİSA) Ağır Ceza Mahkemesinden verilen 30/10/2008 gün ve 446/441 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanığın, bıçakla mağdurun batın bölgesine herbiri ayrı ayrı nafiz olacak şekilde üç kez vurması sonucu ince bağırsaklarda üç adet perforasyon nedeniyle her birinin müstakilen ve müştereken mağdurun yaşamını tehlikeye sokan bir duruma neden olduğu olayda; teşebbüs nedeniyle 9-15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35.maddesinin uygulanması sırasında, meydana zarar ve tehlikenin ağırlığına göre, üst sınıra yakın bir ceza yerine, 10 yıl hapis cezasına hükmedilerek yazılı şekilde eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrike ve takdire ilişkin indirim oranlarına, C.Savcısının eylemin yaralama suçunu oluşturduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 10/10/2011 gününde oybirliği ile karar verildi.
