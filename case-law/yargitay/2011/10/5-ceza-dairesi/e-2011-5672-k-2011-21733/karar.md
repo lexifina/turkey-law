@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5672 E. , 2011/21733 K.
+
+"İçtihat Metni"Dernekler Kanununa muhalefet, görevi kötüye kullanmak, özel belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; İzmir 11. Ağır Ceza Mahkemesiyle, İzmir 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 17. Asliye Ceza Mahkemesinin 26.11.2010 gün ve 2010/737 E. 2010/855 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
