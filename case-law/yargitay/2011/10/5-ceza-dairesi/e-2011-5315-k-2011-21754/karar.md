@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5315 E. , 2011/21754 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...'ın yapılan yargılanması sırasında; Van 3. Asliye Ceza Mahkemesiyle, Gaziantep 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Asliye Ceza Mahkemesinin 03.11.2010 gün ve 2010/306 E. 2010/885 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
