@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8865 E. , 2011/5384 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi ve bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyanını vermemesinin gerekmesi karşısında, Antalya Ticaret Sicil Memurluğunun 12/10/2009 tarih ve 27383 sayılı yazısı ile gerçek kişi tacir olarak ticaret siciline kayıtlı olan sanığın, ticareti gerçekten terk edip etmediği yönünde zabıta araştırması yapılarak ve kayıtlı bulunduğu Vergi Dairesi Müdürlüğünden mükellefliğinin devam edip etmediği sorularak sonucuna göre sanığın hukuki durumunun takdir edilmesi gerekirken eksik inceleme ile sanığın gerçek kişi tacir olduğu da gözetilmeden beraatine karar verilmesi isabetsiz, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 10.10.2011 gününde oybirliğiyle karar verildi.
