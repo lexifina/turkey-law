@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5662 E. , 2011/21725 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 14. Asliye Ceza Mahkemesiyle, Mersin 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 07.10.2010 gün ve 2010/540 E. 2010/914 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
