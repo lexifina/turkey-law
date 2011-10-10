@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/12871 E. , 2011/21879 K.
+
+"İçtihat Metni"Sahtecilik ve hırsızlık suçlarından sanıklar ... ve ...'in bozma üzerine yapılan yargılanmaları sonunda; eylemlerinin nitelikli zimmet suçunu oluşturduğunun kabulü ile mahkümiyetlerine dair, İnebolu Ağır Ceza Mahkemesinden verilen 20.02.2007 gün ve 2006/12 Esas, 2007/9 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, Yüksek 6. Ceza Dairesinin bozma ilamı ile davanın benimsenmiş olmasına, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
