@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5622 E. , 2011/21722 K.
+
+"İçtihat Metni"Birden fazla kişi ile tehdit, hukuki alacağın tahsili amacıyla yağma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elmalı Ağır Ceza Mahkemesiyle, Elmalı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 20.01.2011 gün ve 2011/5 E. 2011/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
