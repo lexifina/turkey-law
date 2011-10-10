@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5728 E. , 2011/21820 K.
+
+"İçtihat Metni"Hakaret, tehdit ve kasten yaralama suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ödemiş Sulh Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş Ağır Ceza Mahkemesinin 14.12.2010 gün ve 2010/331 E. 2010/305 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
