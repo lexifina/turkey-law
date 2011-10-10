@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5727 E. , 2011/21732 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret, görevi yaptırmamak için direnmek suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Ödemiş 2. Asliye Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz zımmi görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş Ağır Ceza Mahkemesinin 03.02.2011 gün ve 2011/136 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
