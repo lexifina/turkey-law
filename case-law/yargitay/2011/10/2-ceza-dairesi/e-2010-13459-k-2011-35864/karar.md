@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2010/13459 E. , 2011/35864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik Enerjisi Hırsızlığı
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önce kasıtlı suçtan mahkum olduğu anlaşıldığından,hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan,5271 sayılı CYY’nın 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle,sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceğinden tebliğnamadeki bozma düşüncesine katılınmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 10/10/2011 tarihinde oybirliğiyle karar verildi.
