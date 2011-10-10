@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5731 E. , 2011/21836 K.
+
+"İçtihat Metni"1163 sayılı Kanuna aykırılık suçundan sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Sincan 3. Sulh Ceza Mahkemesiyle, Ankara 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre şikayetçiler vekilinin 11.02.2011 havale tarihli dilekçesiyle Ankara 5. Sulh Ceza Mahkemesinin yetkisizlik kararına itiraz etmiş olduğu bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
