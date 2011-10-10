@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5796 E. , 2011/21791 K.
+
+"İçtihat Metni"Terör örgütüne üye olmak, terör örgütünün propagandasını yapmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 2. Çocuk Mahkemesiyle, Diyarbakır Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Çocuk Mahkemesinin 05.01.2011 gün ve 2011/35 E. 2011/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
