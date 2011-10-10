@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5904 E. , 2011/21841 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Kocaeli 1. Ağır Ceza Mahkemesiyle, Körfez 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225/1. maddesine ve Kocaeli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Körfez 1. Asliye Ceza Mahkemesinin 12.10.2010 gün ve 2009/380 E. 2010/416 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
