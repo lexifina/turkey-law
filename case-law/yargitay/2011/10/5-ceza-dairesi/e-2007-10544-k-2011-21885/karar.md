@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2007/10544 E. , 2011/21885 K.
+
+"İçtihat Metni"Zimmet ve görevi ihmal suçlarından sanık ...'in yapılan yargılanması sonunda; teselsülen zimmet suçundan mahkümiyetine dair, Ankara 5. Ağır Ceza Mahkemesinden verilen 20.04.2006 gün ve 2000/288 Esas, 2006/158 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 232/4. maddesinin amir hükmüne aykırı olarak esaslı işlemlerin yapıldığı, sanık ile müdafiin esas hakkında savunmaları, C.Savcısının esas hakkındaki mütalaası ve hükmün esasını oluşturan kısa kararın da yer aldığı 20.04.2006 günlü oturuma ait duruşma tutanaklarının birinci ve ikinci sayfaları ve hükmün yeraldığı gerekçeli kararın altıncı sayfalarının üye hakimler tarafından imzalanmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerine görülmüş olduğundan, esası incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.10.2011 tarihinde oybirliğiyle karar verildi.
