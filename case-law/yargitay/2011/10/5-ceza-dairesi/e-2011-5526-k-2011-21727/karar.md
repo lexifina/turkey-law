@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5526 E. , 2011/21727 K.
+
+"İçtihat Metni"Hükümlü ...'ın mahsup talebine ilişkin yapılan yargılama sırasında Ereğli 2. Asliye Ceza Mahkemesiyle, Konya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev/yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli 2. Asliye Ceza Mahkemesinin 25.11.2010 gün ve 2006/222 E. 2007/113 K. sayılı GÖREVSİZLİK/YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
