@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/11625 E. , 2011/15829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, dava sırasında el atmaya son verilerek taşınmaz eski hale getirildiğinden davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dava sırasında mevcut yol ve kaldırım sökülerek fiili el atmaya tamamen son verilmişse de, fen bilirkişisi raporuna göre taşınmaz mevcut imar planında park ve sağlık tesisi alanında kalmaktadır.
+Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek, imar planında park ve sağlık alanı olarak ayrılan taşınmaza fiilen el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde davalı belediyece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedeli ödenmelidir.
+Bu itibarla, taşınmazın, mevcut imar planında park ve yol olan bölümleri fen bilirkişisi raporu ile belirlenerek, taşınmazın 1/1000'lik imar planında sağlık alanı olarak ayrılması sırasında Sağlık Bakanlığının görüşü alınarak ihtiyaç talebinde bulunup bulunmadığı, dava konusu taşınmazı ile ilgili olarak Sağlık Bakanlığına kamulaştırma kararı alınıp alınmadığı ve halen taşınmazın bulunduğu alana Sağlık Bakanlığının ihtiyacı olup olmadığı, ihtiyacı yok ise bu hususun ilgili Belediye Başkanlığına bildirilip bildirilmediği Sağlık Bakanlığı ile ilgili Belediye Başkanlığından sorularak, sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10.10.2011 gününde oybirliğiyle karar verildi.
