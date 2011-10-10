@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5312 E. , 2011/21771 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığına tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Konya 8. Asliye Ceza Mahkemesinin görevsizlik kararına itirazı inceleyen Konya 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak görevsizlik kararının kaldırılmasına karar verdiği, Konya ilinde birden fazla ağır ceza mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 10.10.2011 tarihinde oybirliğiyle karar verildi.
