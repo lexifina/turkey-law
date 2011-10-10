@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/7664 E. , 2011/10512 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemece verilen paydaşlığın giderilmesine ilişkin yukarda tarih ve numarası yazılı karar Dairemizin 3.3.2011 gün ve 2010/13146- 2011/2426 sayılı ilamı ile temyiz isteminin reddine karar verilmiş idi.Bu kararın davalı vekili tarafından maddi hata nedeniyle düzeltilmesi isteminde bulunması üzerine dosya içindeki tüm kağıtlar okundu, Gereği düşünüldü.
+Hükmü temyiz eden davalı kayyım vekiline hükmün 21.5.2010 tarihinde tebliğ edildiği, davalı kayyım vekilinin 27.5.2010 havale tarihli temyiz dilekçesi ile hükmü temyiz ettiği, aynı tarihte temyiz defterine kayıt edilip temyiz posta masrafının da tahsil edildiği,bu durumda temyiz isteminin süresinde olduğu bu defaki incelemeden anlaşılmakla davalı kayyım vekilinin maddi hatanın düzeltilmesine ilişkin isteminin kabulü ile Dairemizin 3.3.2011 gün ve 2010/13146- 2011/2426 sayılı ilamı ile temyiz isteminin reddine ilişkin kararının kaldırılmasına,
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmazın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına, 10.10.2011 tarihinde oybirliğiyle karar verildi.
