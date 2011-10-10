@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2010/5569 E. , 2011/5776 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, iş bedelinin ödenmeyen kısmının tahsili için başlatılan icra takibinin davalı iş sahibinin itirazı üzerine durması nedeniyle itirazın iptâli icra takibinin devamı, icra inkâr tazminatının tahsili istemleri ile açılmış, mahkemece davanın kısmen kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı vekili 19.11.2008 havale tarihli dilekçesinde davalı iş sahibinin yaptığı ödeme miktarını 37.192,88 TL olarak kabul etmiştir. İcra takibinde de bu miktarda ödeme yapıldığı kabul edilerek 21.000,00 TL asıl alacak üzerinden icra takibi başlatılmıştır. Mahkemece 8.500,00 TL eksik iş olduğu kabul edilerek, bu miktar düşülmek suretiyle hüküm oluşturulmuş, karar bu yönden davacı yüklenici tarafından temyiz edilmemiştir. Bu durumda ödenmeyen iş bedeli 21.000,00 TL'den eksik bırakılan iş bedeli 8.500,00 TL düşülmek suretiyle 12.500,00 TL yönünden davanın kabul edilmesi gerekirken, davacı yüklenici vekilinin kabul ettiği ödeme miktarı dikkate alınmaksızın, davalının ödeme miktarı olarak 30.000,00 TL kabul edilerek, yazılı şekilde hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı iş sahibinin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davalı iş sahibi yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 10.10.2011 gününde oybirliğiyle karar verildi.
