@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5789 E. , 2011/21855 K.
+
+"İçtihat Metni"Dolandırıcılık ve görevi kötüye kullanmak suçlarından sanık ...'in yargılanması sırasında; Çorlu Ağır Ceza Mahkemesi ile Çorlu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 2. Asliye Ceza Mahkemesinin 23.03.2010 gün ve 2010/162 E. 2010/199 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
