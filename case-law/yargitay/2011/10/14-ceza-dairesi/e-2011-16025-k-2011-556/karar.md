@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/16025 E. , 2011/556 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Mudanya Asliye Ceza Mahkemesinden verilen 21.05.2009 gün ve 2009/1 Esas, 2009/294 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığının bozma isteyen tebliğnamesi ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.05.2009 tarihinde sanığın yokluğunda verilen hüküm, sanığın geçici olarak ikametini terketmesi nedeniyle 7201 sayılı Tebligat Kanununun 21. maddesine göre işlem yapılarak 03.06.2009 tarihinde tebliğ edildiği, sanık müdafiin 1412 sayılı CMUK.nun 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra, 11.06.2009 tarihli hakim havalesi bulunan aynı günlü dilekçe ile temyiz ettiği, karar sanığın gıyabında verilip kendisine tebliğ edildiğinden yanılgıya neden olunma bulunmadığı anlaşılmakla, tebliğnamedeki temyiz isteğinin öğrenme üzerine ve süresinde yapılmış olduğunun kabulüne ilişkin görüşüne iştirak edilmeyerek temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca REDDİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
