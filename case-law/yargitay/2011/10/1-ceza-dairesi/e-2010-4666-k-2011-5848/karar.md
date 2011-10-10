@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/4666 E. , 2011/5848 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 30/12/2009 gün ve 391/492 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-a) Olay yerinde bulunan yedi adet kovanın tek bir ateşli silahtan atıldığının tespit edilmesi karşısında sanıklardan sadece birinin ateş ettiğinin anlaşıldığı, dolayısıyla her iki sanığın asli faili belli olmayacak şekilde birbirlerine yardım eden olarak kabul edilmesi gerektiği düşünülmeden, yazılı şekilde 765 sayılı TCK.nun 463.maddesinin uygulanması ceza miktarı bakımından sonuca etkili olmadığından,
+b) Olay tarihinden önce, ... 3.Ağır Ceza Mahkemesinin 1999/240 esas, 2000/108 karar sayılı kararına konu olan mağdurun akrabasının içinde bulunduğu yaralama olayındaki yaralananlara yönelik mağdurun bir sorumluluğu bulunmadığı halde sanıklar hakkında tahrik hükmünü içeren TCK.nun 51.maddesi uygulanarak eksik ceza tayini aleyhe temyiz bulunmadığından,
+Bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 10/10/2011 gününde oybirliği ile karar verildi.
