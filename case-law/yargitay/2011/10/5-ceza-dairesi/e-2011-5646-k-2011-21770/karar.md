@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5646 E. , 2011/21770 K.
+
+"İçtihat Metni"Örgüt adına suç işlemek, 2911 sayılı Yasaya muhalefet, Terör örgütünün propagandasını yapmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 5. Ağır Ceza Mahkemesi, ... Çocuk Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine Diyarbakır 5. Ağır Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre yerinde görülmeyen ... Çocuk Mahkemesinin 23.11.2010 gün ve 2010/537 E. 2010/274 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
