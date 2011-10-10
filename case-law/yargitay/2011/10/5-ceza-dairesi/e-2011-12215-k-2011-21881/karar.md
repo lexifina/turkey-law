@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12215 E. , 2011/21881 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ...'in yapılan yargılanması sonunda; beraetine dair, Erfelek Sulh Ceza Mahkemesinden verilen 10.06.2008 gün ve 2008/30 Esas, 2008/77 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi O Yer C.Savcısı ve Üst C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
