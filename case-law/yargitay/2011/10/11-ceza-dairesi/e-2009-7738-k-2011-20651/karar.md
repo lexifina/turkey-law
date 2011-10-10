@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/7738 E. , 2011/20651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+27.07.2006 gün ve 125-77 sayılı iddianame ile sanığın, tapu sicil memuru tarafından içeriği itibariyle gerçeğe aykırı olarak düzenlenmiş olan belgeyi sahte yeşil kart almak amacıyla İlçe İdare Kurulu'na vermek suretiyle kullandığı iddiasından ibaret olayda; tapu sicil memurları hakkındaki soruşturma evrakının akıbeti araştırılarak, dava açıldığının tespiti halinde bu dava ile birleştirilmesi, mümkün olmadığı takdirde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, suça konu belgeye sanığın adına 12 dönüm taşınmazın kayıtlı olduğunun yazılması yerine, gerçekte var olan 17 dönüm taşınmazının olduğu yazılmış olsaydı yeşil kart verilip verilmeyeceğinin, buna bağlı olarak yeşil kartın kimlere verildiğinin, ilçe idare kurulunun yeşil kart verme kriterlerinin neler olduğunun araştırılmasından sonra haksız yere alınan yeşil kartın, suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 355.maddesinde sayılan belgelerden olduğu da gözetilerek, tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan idare temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlüğü devam eden 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.10.2011 gününde oybirliğiyle karar verildi.
