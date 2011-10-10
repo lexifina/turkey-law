@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5695 E. , 2011/21763 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak suçundan hükümlüler ... ve ...'in yapılan yargılanmaları sırasında; İzmir 1. Çocuk Ağır Ceza Mahkemesiyle, İzmir 10. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, infaz evrakı ve eklerine ve İzmir 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesinin 31.01.2011 gün ve 2011/22 E. 2011/18 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
