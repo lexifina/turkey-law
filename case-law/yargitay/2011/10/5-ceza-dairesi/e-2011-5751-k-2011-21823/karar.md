@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5751 E. , 2011/21823 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 10. Asliye Ceza Mahkemesiyle, İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Ağır Ceza Mahkemesinin 27.12.2010 gün ve 2010/469 E. 2010/541 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
