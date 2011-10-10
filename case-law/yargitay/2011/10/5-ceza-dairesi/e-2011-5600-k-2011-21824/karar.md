@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5600 E. , 2011/21824 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kadıköy 7. Asliye Ceza Mahkemesiyle, Kadıköy 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 1. Ağır Ceza Mahkemesinin 10.02.2011 gün ve 2010/319 E. 2011/34 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
