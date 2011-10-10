@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16020 E. , 2011/587 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ümraniye 1. Asliye Ceza Mahkemesinden verilen 05.02.2009 gün ve 2008/451 Esas, 2009/102 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığının bozma isteyen tebliğnamesi ile Daireye gönderilmekle incelendi;
+Mahkemenin 05.02.2009 gün ve 2008/451 Esas ve 2009/102 Karar sayılı kararında, Anayasa’nın 40/2, 5271 sayılı CMK'nın 34/2, 231/2 ve 232/6. maddeleri uyarınca, kanun yolu, başvuru süresinin başlangıcı ile merciinin açıkça belirtilmemesi karşısında, sanık müdafiin 01.06.2009 havale tarihli temyiz isteğinin süresinde olduğunun kabulüyle, yerel mahkemenin sanık müdafiin temyiz isteğinin reddine ilişkin 24.06.2009 tarihli Ek Kararı kaldırılarak gereği düşünüldü:
+20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu ile 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı TCK.nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuksal durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.10.2011 tarihinde oybirliği ile karar verildi.
