@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5906 E. , 2011/21830 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasından itiraz eden ... Cam Sanayi ve Ticaret Limited Şirketi'nin itirazının incelenmesi sırasında İzmir 11. Sulh Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve İzmir 11. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 24.12.2010 gün ve 2010/743 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.10.2011 tarihinde oybirliğiyle karar verildi.
