@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7228 E. , 2011/11337 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 2010/10265-11142 sayılı bozma kararında özetle; “incelenen dosya kapsamına, yapılan keşif ve alınan bilirkişi raporuna göre mahkemenin değerlendirmesi yerinde değildir.
+Şöyle ki; hükme esas alınan raporlarda çekişmeli taşınmazın öncesinde orman örtüsü içermeyen bir dere yatağı iken üzerinde emekle çam, kavak ve ... ağaçlarının dikilmesi sureti ile şimdiki fiili durumunu aldığı, 1982 tarihli memleket haritasında yapraklı ağaçlarla kaplı alanda görüldüğü, toprağının humusça zengin eylemli orman olduğu, dava konusu taşınmazın 6831 sayılı Yasanın 05/11/2003 gün ve 4999 sayılı Yasa ile değişik 7. maddesi gereğince "herhangi bir nedenle orman sınırı dışında bırakılan orman" olması nedeniyle yeniden orman sınırları içine alınabileceği, bu tür yerlerin herhangi bir şekilde komisyonlarca sınırlama dışı bırakılmış veya orman sayılmamış olmasının bu yerlerin orman olma vasfını ortadan kaldırmayacağı düşünülerek Orman Yönetiminin davasının kabulü ile dava konusu taşınmazın orman niteliği ile Hazine adına tesciline karar verilmesi” gereğine değinilmiştir. Mahkemece, bozmaya uyulduktan sonra davanın kabulü ile dava konusu 101 ada 6 sayılı parselin kadastro tespitinin iptaliyle orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 10/10/2011 gününde oybirliği ile karar verildi.
