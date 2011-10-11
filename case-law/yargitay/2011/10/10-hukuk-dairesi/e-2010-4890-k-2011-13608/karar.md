@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/4890 E. , 2011/13608 K.
+
+"İçtihat Metni"
+.......... Başkanlığı (devredilen ..........) adına Av. .......... ile 1-... İml. Taah. Tic. ve San. Tic. Ltd. Şti. adına Av......, 2-... vasi ....., 3-... aralarındaki dava hakkında Adana 1. İş Mahkemesi tarafından verilen 17/03/2008 günlü ve 1595/214 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+17.03.2008 tarihli müddetname içeriğinden davalı ...’ın 28.11.2008 tarihinde şartla tahliye edileceğinin anlaşılması karşısında, 10.02.2009 tarihinde vasisine yapılan gıyabi karar tebliğine ilişkin işlemin yerinde olmadığı görülmekle, gıyabi hükmün, aleyhine hüküm kurulan davalı ...’a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 11/10/2011 gününde oybirliğiyle karar verildi.
