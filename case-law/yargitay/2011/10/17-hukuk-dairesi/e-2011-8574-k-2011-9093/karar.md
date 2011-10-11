@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2011/8574 E. , 2011/9093 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı için 46.240,79 TL destek, 2000 TL araç hasarı, 1.000 TL kendi yaralanması nedeni ile iş göremezlik zararı ve 5.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacının araç zararı ve iş gücü kaybı tazminatı isteminin reddine, davacı için 5.000 TL manevi tazminatın davalı ...'den tahsiline, davalı ... yönünden manevi tazminat isteminin reddine, davacı için 46.240,79 TL destekten yoksun kalma tazminatının davalılardan müştereken ve müteselsilen tahsiline (davalı ... poliçe limiti ile sorumlu olarak) karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+Davalı ... aracın zorunlu mali sorumluluk sigortacısı olup sigorta genel şartlarının B.2 maddesi 5.fıkrası uyarınca, hükmolunan tazminat sigorta bedelini ge-
+çerse, sigortacı yargılama giderleri ile avukatlık ücretini sigorta bedelinin tazminata oranı dahilinde ödemekle yükümlüdür. Davalı ... sadece maddi tazminattan sorumlu tutulmuş olmasına rağmen, hükmedilen maddi ve manevi tazminatlar için belirlenen yargılama gideri ve harç miktarlarının tamamından diğer davalı ile birlikte sorumluluğuna karar verilmesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün HUMK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 6.7. ve 8. bentlerinin sonuna gelmek üzere, “(davalı ... şirketinin sigorta bedelinin, hükmedilen toplam maddi tazminata oranı dahilinde sorumlu tutulmasına)” ibaresinin eklenmesine, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda dökümü yazılı 2.282,00 TL kalan harcın temyiz eden davalı İsviçre Sigorta AŞ'den alınmasına 11.10.2011 gününde oybirliğiyle karar verildi.
