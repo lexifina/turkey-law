@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2011/3583 E. , 2011/4255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış ve adına karşılıksız çek düzenlenen tüzel kişiler hakkında sadece güvenlik tedbiri olarak "çek düzenleme ve çek hesabı açma yasağı" öngörülmüş ise de; 20.12.2009 tarihinden önce işlenen karşılıksız çek keşide etme fiilinden dolayı TCK'nın 5 ve 20/2. maddeleri ile 5560 sayılı Kanunla değişik 5252 sayılı Kanunun geçici 1.maddesi uyarınca tüzel kişiler hakkında yaptırım uygulanmasına olanak kalmaması nedeniyle, sanık şirketin beraatine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirdiğinden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, aynı kanunun 322.maddesi uyarınca, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki "Sanık ... Gıda Dağıtım Hizmetleri Sanayi ve Ticaret Limited Şirketi hakkında karşılıksız çek keşide etme eyleminden dolayı kamu davası açılmış ise de 5237 sayılı TCY'nin 20/2 ve CMK/234/4-b maddesi uyarınca ceza verilmesine yer olmadığına" ibaresinin çıkarılarak yerine "Sanık ... Gıda Dağıtım Hizmetleri Sanayi ve Ticaret Limited Şirketi'nin beraatine" denilmesi suretiyle DÜZELTİLEREK ONANMASINA, 11.10.2011 tarihinde oybirliğiyle karar verildi.
