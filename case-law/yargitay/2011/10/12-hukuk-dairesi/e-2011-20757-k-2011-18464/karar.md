@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2011/20757 E. , 2011/18464 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Uşak İcra Hukuk Mahkemesi
+TARİHİ : 29/09/2010
+NUMARASI : 2009/1049-2010/591
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 11.10.2011 gününde oybirliğiyle karar verildi.
