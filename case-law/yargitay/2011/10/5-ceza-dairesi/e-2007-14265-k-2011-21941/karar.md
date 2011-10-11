@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/14265 E. , 2011/21941 K.
+
+"İçtihat Metni"Zimmet suçundan sanıklar ..., ... ve ...’ın yapılan yargılanmaları sonunda; eylemlerinin nitelikli zimmet suçunu oluşturduğunun kabulüyle lehe olduğu değerlendirilen 5237 sayılı Yasa hükümleri uyarınca mahkümiyetlerine dair, İzmir 2. Ağır Ceza Mahkemesinden verilen 22.11.2006 gün ve 1997/88 Esas, 2006/411 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükme esas alınan bilirkişi kurulu ..., ... ve ... tarafından düzenlenen 23.06.1999 tarihli bilirkişi raporunun dosyada bulunmadığı anlaşılmakla anılan raporun aslının ya da onaylı örneğinin temini ile eklenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.10.2011 tarihinde oybirliğiyle karar verildi.
