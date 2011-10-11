@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2010/745 E. , 2011/10749 K.
+
+"İçtihat Metni"
+
+Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümle- rinden yararlanması konusundaki vaki talep ile bozma üzerine yapılan yargılaması sonunda; hükümlülüğüne dair (DENİZLİ) 3. Asliye Ceza Mahkemesinden verilen 29.11.2007 gün ve 2007/250 esas, 2007/592 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 20.01.2010 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükümlünün adli sicil kaydında yer alan kullanmak amacıyla uyuşturucu madde bulundurma suçundan mahkumiyeti ile ilgili olarak 5237 sayılı TCK.nun 191. maddesi uyarınca verilmiş uyarlama kararı olup olmadığı ve varsa sonucu araştırılmak suretiyle hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesi ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle gözetilerek, hükmün açıklanmasının geri bırakılması yönünde mahkemesince değerlendirme yapılması zorunluluğu,Bozmayı gerektirmiş,hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi (BOZULMASINA), 11.10.2011 gününde oybirliğiyle ka- rar verildi.
