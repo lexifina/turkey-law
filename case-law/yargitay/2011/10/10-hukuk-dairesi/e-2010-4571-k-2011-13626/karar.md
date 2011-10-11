@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/4571 E. , 2011/13626 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-....i. adına Av. ... 3-... adına Av. ... arasındaki dava hakkında .... 4. İş Mahkemesi'nden verilen 31.12.2009 günlü ve 581/1189 sayılı hükmün, davalılardan .... Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhimi yetersiz olup; gerekçeli kararın, davalılardan işveren şirket vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 11.10.2011 gününde oybirliğiyle karar verildi.
