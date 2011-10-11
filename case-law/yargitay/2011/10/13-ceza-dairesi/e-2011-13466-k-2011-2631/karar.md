@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2011/13466 E. , 2011/2631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- İddianamede kaydına uygun olarak yazılmayan sanığın nüfusa kayıtlı olduğu köyün düzeltilmesi sağlanmadan yargılamaya devam edilmesi ve gerekçeli karar başlığında nüfusa kayıtlı olduğu ilçenin kaydına uygun olarak yazılmaması,
+2- Sanığın başka suçtan aynı yargı çevresindeki ... cezaevinde 28.03.2005 tarihinde itibaren hükümlü bulunduğunun anlaşılması karşısında, sanığın duruşmaya getirilerek sorgusu yapıldıktan sonra, 5271 sayılı CMK'nın 193/1 ve 196/5. maddelerine aykırı olarak, diğer oturumlarda hazır bulundurulmadan yokluğunda yargılamaya devam edilip hükümlülüğüne karar verilmesi suretiyle savunma hakkının kısıtlanması,
+3- 5237 sayılı TCK.nun 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK.nın 493/1, 61, 522/son, 81/2-3. maddelerinde yer alan suçun öğelerinin farklı olduğu; sanığın suç tarihinde belirlenemeyen bir zaman diliminde yakınana ait dairenin kapı kilidini kırarak içerden bir şey almadan çıkması şeklindeki eyleminin, 5237 sayılı TCK.nun 142/1-b, maddesine uyan hırsızlığın yanı sıra, aynı Yasanın 116/1, 53/1, ve 151/1, 53/1. maddelerine uyan konut dokunulmazlığını bozma ve mala zarar verme suçlarını da oluşturduğu ve bu suçlar yönünden yakınanın şikayetinden vazgeçtiği de değerlendirilip sonucuna göre, 765 sayılı TCK ile 5237 sayılı TCK'nın ilgili maddeleri uyarınca Yargıtay denetimine olanak verecek şekilde ayrı ayrı uygulamalar yapılıp, cezalar belirlenip, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe olan Yasanın belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 11.10.2011 gününde oybirliğiyle karar verildi.
