@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5669 E. , 2011/21898 K.
+
+"İçtihat Metni"Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 14.01.2011 gün ve 2011/30 E. 2011/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.10.2011 tarihinde oybirliğiyle karar verildi.
