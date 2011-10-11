@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2009/18025 E. , 2011/27857 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Mala zarar verme
+Hüküm : 5237 sayılı TCK’nın 151/1, 62/1, 53/1. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Tüm dosya kapsamına göre sanığın üzerine atılı mala zarar verme suçunu işlediğine dair her türlü kuşkudan uzak, kesin, inandırıcı ve yeterli delil elde edilemediği gözetilmeden, atılı suçtan beraati yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı BOZULMASINA, 11.10.2011 tarihinde oybirliği ile karar verildi.
