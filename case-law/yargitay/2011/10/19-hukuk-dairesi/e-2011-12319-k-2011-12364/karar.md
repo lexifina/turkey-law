@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12319 E. , 2011/12364 K.
+
+"İçtihat Metni"Davacı ... Nak. İnş. Mah. Orm. Ürn. Yapı. Malz. San. ve Tic. Ltd. Şti. vek. Av. ...ile davalılar 1- ... Otom. San. ve Tic. Ltd. Şti. vek. Av.... 2- ... San. Tic. A.Ş vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 28/04/2010 gün ve 472-215 sayılı hükmün onanmasına ilişkin Dairemizin 07/04/2011 gün ve 11011-4638 sayılı ilamına karşı davalı vekili tarafından karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Heyetçe yapılan incelemede, davalı ... Otom. San. ve Tic. Ltd. Şti. vekiline Dairemiz ilamının tebliğine ilişkin ilk çıkartılan tebligatın iade edildiği, yeniden çıkartılan tebligatın tebliğine dair “PTT’den tebligat sorgulamaya” ilişkin Uyap’tan alınan belgenin dosya içerisine konularak, dosya gönderme formuna da tebliğ tarihinin 20.07.2011 olarak yazıldığı anlaşılmaktadır.
+Anılan davalı vekiline Dairemiz ilamının tebliğine ilişkin tebliğ belgesinin eklenmesi veya kayıtlara (PTT’den sorularak) dayanılarak tebliğ tarihinin bildirilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.10.2011 gününde oybirliğiyle karar verildi.
