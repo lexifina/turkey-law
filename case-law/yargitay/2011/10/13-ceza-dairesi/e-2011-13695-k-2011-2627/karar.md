@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2011/13695 E. , 2011/2627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanık ... hakkında kurulan 05.08.2003 gün ve 907-600 sayılı önceki hükmünün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Hükümlü hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ...’a ilişkin hükmün, adı geçen sanık tarafından temyiz edilmesi ve Yargıtay 10. Ceza Dairesi Başkanlığınca 5328 sayılı Yasanın geçici 1. maddesi gereğince 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nın 7. maddesi ile 5252 sayılı Yasanın 9. maddesi uyarınca, sanığın hukuki durumunun yeniden değerlendirilip belirlenmesinde zorunluluk bulunması nedeniyle bozulması üzerine, hakkında hüküm kesinleşmiş olan ...’nun tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle, ... hakkında yeniden kurulan 2. hükme yönelik, ... müdafiinin konusu bulunmayan temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, 5252 sayılı Kanun’un 9/3. maddesine göre, gereğinin taktiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+B-Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince;
+5237 sayılı TCY’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eylemlerinin 142/1-b. maddesinde düzenlenen hırsızlık suçunun yanında yakınma bulunduğu için aynı Yasanın 151/1. maddesine uygun mala zarar vermek suçunu da oluşturduğunun gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 11.10.2011 tarihinde oybirliğiyle karar verildi.
