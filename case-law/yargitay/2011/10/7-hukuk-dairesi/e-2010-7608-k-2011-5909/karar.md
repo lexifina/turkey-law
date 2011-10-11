@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7608 E. , 2011/5909 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... mirasçısı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanunun 3156 Sayılı Kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden davacı ... mirasçısı ...’e hükmün tebliğ edildiği 08.01.2001 günü ile temyiz dilekçesinin mahkemeye verildiği 28.09.2010 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Her ne kadar temyiz eden ...’e 21.09.2010 tarihinde karar yeniden tebliğ edilmişse de karar daha önce 08.01.2001 tarihinde usulüne uygun olarak tebliğ edilmiş ve süresinde temyiz edilmemiş bulunduğundan, yeniden kararın tebliğ edilmiş olması temyiz edene temyiz ... vermeyeceğinden, davacı ... mirasçısı ...’ün süre yönünden temyiz isteminin REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 11.10.2011 gününde oybirliği ile karar verildi.
