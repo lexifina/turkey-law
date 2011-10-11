@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/8562 E. , 2011/12538 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 16/12/2008 gün ve 2005/515-2008/664 sayılı kararı bozan Daire’nin 01.03.2011 gün ve 2009/9291 - 2011/2051 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında Elektronik İşlem Hizmetleri Sözleşmesi imzalandığını, müvekkilinin davalının verdiği şifre ve parolayı kullanarak evindeki bilgisayardan işlemlerini yaptığını, 10.06.2005 tarihinde davalı çalışanları tarafından telefonla aranarak internet şifresinin kırılması sonucu 135.000 TL ve 39.000 TL'nın Yapı Kredi ve İş Bankası şubelerine havale edildiğini öğrendiğini, havale işleminin müvekkilinin bilgisayarından yapılmadığı gibi, müvekkilinin sorumlu olmadığnı, davalının yeterli güvenlik önlemini almadığı için davalı nezdindeki paranın üst üste yapılan havalelerle başka hesaplara gönderildiğini, davalının havaleden önce telefonla bilgi vermediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000 TL tazminatın ödeme tarihinden itibaren yasl faizi ile tahsiline karar verilmesini istemiş, 17.03.2008 tarihli ıslah dilekçesi müddeabihi 39.420,58 TL'ye yükseltmiştir.
+Davalı vekili, müvekkilinin kusurunun bulunmadığını, davacının bilgisayarında virüs programı kurulu olmadığını, modemi üzerinde de herhangi bir güvenlik duvarının bulunmadığını, müvekkilinin şifre sisteminin yeterli olduğunu, davacının bilgisayarından şifrelere erişildiğini, olayı gerçekleştiren şahsın yargılanıp ceza aldığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 11.10.2011 tarihinde oybirliğiyle karar verildi.
