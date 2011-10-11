@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/9334 E. , 2011/10328 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... aleyhine 27/08/2004 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 02/03/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 11/10/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili ... geldi, karşı taraftan davacılar adlarına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı taafından temyiz olunmuştur.
+Kural olarak, gerçek zarar hüküm altına alınmalıdır.(BK m.42). Bu da, zararlandırıcı eylemden önceki durum ile sonrası arasındaki farktan ibarettir.
+Dosya kapsamından, yanan binanın yapılış tarihinin eski olduğu ve bir bölümünün enkazının da mevcut olduğu anlaşılmaktadır. Şu durumda, binanın Bayındırlık Birim Fiyatları'na göre saptanan değerinden yıpranma nedeniyle uygun bir indirim yapılmalı ve bina enkazının da maddi bir değeri olup olmadığı belirlenerek, gerçek zarar miktarı hüküm altına alınmalıdır. Karar, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; öteki temyiz itiralarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve temyiz eden davalı yararına takdir olunan 825,00 TL duruşma avukatlık ücretinin davacılara yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 11/10/2011 gününde oybirliğiyle karar verildi.
