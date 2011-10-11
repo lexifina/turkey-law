@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7268 E. , 2011/21924 K.
+
+"İçtihat Metni"Atatürk'ü temsil eden heykel, büst ve abideleri veya kabrini kırma veya bozma veya kirletme suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, İscehisar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İscehisar Asliye Ceza Mahkemesinin 10.06.2010 gün ve 2008/46 E. 2010/117 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.10.2011 tarihinde oybirliğiyle karar verildi.
