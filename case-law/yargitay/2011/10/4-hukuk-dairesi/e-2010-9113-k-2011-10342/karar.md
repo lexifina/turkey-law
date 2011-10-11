@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/9113 E. , 2011/10342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd vekili Avukat ... tarafından, davalı ... Tem. İtr. Ürn. Paz. Dağ. Tic. Ltd. Şti ve ... aleyhine 31/12/2003 gününde verilen dilekçe ile trafik kazasından kaynaklanan tazminatın istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/03/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar ..., ..., ... ve ... vekili, duruşmasız olarak incelenmesi de davalı ... Tem. İtr. Ürn. Paz. Dağ. Tic. Ltd. Şti. vekili taraflarından istenilmekle, daha önceden belirlenen 11/10/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi, karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki belgelerin incelenmesinden davacılar vekili avukat ...’ın davacılardan ...’dan aldığı vekaletnameye rastlanılamamıştır. Bu nedenle, adı geçen davacılar vekiline davacı ...’dan aldığı vekaletnamesini sunması için süre verilmesi, verilen sürede gereği yerine getirilmezse karar örneğinin davacı ...’a tebliğ edilmesi ve temyiz süresi beklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine çevrilmesine 11/10/2011 gününde oybirliğiyle karar verildi.
