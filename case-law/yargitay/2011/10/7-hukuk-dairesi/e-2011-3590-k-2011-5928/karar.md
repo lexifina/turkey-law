@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3590 E. , 2011/5928 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 27.09.2011 günü belirlenen saatte temyiz eden ... vekili Av.... geldi, gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 11.10.2011 gününde oybirliği ile karar verildi.
