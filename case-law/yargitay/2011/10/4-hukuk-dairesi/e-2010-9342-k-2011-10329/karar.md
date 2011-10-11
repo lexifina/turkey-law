@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/9342 E. , 2011/10329 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 20/02/2004 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 17/12/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ..., duruşmasız olarak incelenmesi de davacılar vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 11/10/2011 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların tüm, davalılardan ...'nın ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalı ...'nın diğer temyiz itirazlarına gelince:
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar ile davalılardan ... tarafından temyiz olunmuştur.
+Davacıların desteği, davalılardan ... yönetimindeki motosiklet ile taşınmakta iken zararlı sonuç meydana gelmiştir. Motorlu araç niteliğinde olmayan motosiklete binilmesi ve davalı ...'ın sürücü belgesinin bulunmaması karşısında; desteğin, bölüşük kusuru söz konusudur. Mahkemece, bu nedenlerle ve BK'nun 44. maddesi uyarınca maddi ve manevi tazminat miktarlarından uygun bir indirim yapılması gerekir. Karar, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle davalılardan ... yararına BOZULMASINA; davacıların tüm, davalılardan ...'nın öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve temyiz eden davalılardan ...'dan peşin alınan harcın istek halinde geri verilmesine 11/10/2011 gününde oybirliğiyle karar verildi.
