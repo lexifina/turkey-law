@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/5125 E. , 2011/5900 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARŞIYAKA) Birinci Ağır Ceza Mahkemesinden verilen 22/12/2008 gün ve 401/634 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Mahkemece olaydan hemen önce mağdurun sanığa küfür etmesi, sanık lehine haksız tahrik hükümlerinin uygulanmasına gerekçe olarak gösterilmişse de tarafların ortak arkadaşları olan ve olay yerinde bulunan tanıkların aşamalardaki ifadelerinden, olay günü mağdur ve sanığın barıştırılmak üzere bir araya getirildiği, bu sırada mağdurdan sanığa yönelik herhangi bir haksız davranışın söz konusu olmadığı anlaşılmıştır.
+Ancak; sanık ile mağdur arasındaki kırgınlığı oluşturan ve olaydan önceki günlerde mağdurun, sanığa küfretmeden ibaret olan ve haksız tahriki oluşturan eyleminden gerekçede bahsedilmiş olması karşısında, sanık hakkında haksız tahrik nedeniyle asgari düzeyde indirim yapılmış olmasında isabetsizlik görülmemiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın "öldürmeye teşebbüs" ve "6136 sayılı Kanuna muhalefet" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin, meşru savunmaya, haksız tahrikin derecesine; müdahil vekilinin yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 11/10/2011 gününde oybirliği ile karar verildi.
