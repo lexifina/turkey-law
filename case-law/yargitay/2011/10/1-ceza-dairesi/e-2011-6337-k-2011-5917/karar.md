@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6337 E. , 2011/5917 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ... ile ...'ın beraatlerine ilişkin (İSTANBUL) İkinci Ağır Ceza Mahkemesinden verilen 13/12/2010 gün ve 157/478 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-) Sanık ... müdafiinin yasal süresindeki temyiz isteminden sonra, sanık ...'in cezaevinden gönderdiği 14.03.2011 ve 06.05.2011 havale tarihli dilekçeleri ile dosyasının onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Ceza Genel Kurulu’nun 5.2.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, cezanın onaylanması isteği temyiz isteminden feragat niteliği taşıdığından, hükmolunan ceza miktarı bakımından da hüküm re'sen de temyize tabi olmadığından, aleyhe temyiz de bulunmadığından, bu sanık yönünden dosyanın incelenmeksizin mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE karar verilmiştir.
+2-) Cumhuriyet Savcısının temyiz talebi üzerine, sanıklar ... ve ... haklarında maktül ...'i öldürme suçundan kurulan hükümler yönünden yapılan incelemede;
+Elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet Savcısının sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 12.10.2011 gününde oybirliği ile karar verildi.
