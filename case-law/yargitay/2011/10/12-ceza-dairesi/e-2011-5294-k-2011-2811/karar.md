@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/5294 E. , 2011/2811 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK' nın 179/2, 3, 62, 50/1-a, 52, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında kurulan mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkemece toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sübuta ilişkin yerinde görülmeyen temyiz itirazlarının REDDİNE ancak ;
+5237 sayılı TCK'nın 50/5. maddesinde; "uygulamada asıl mahkumiyet, bu madde hükümlerine göre çevrilen para cezası veya tedbirdir" denilmektedir. TCK' nın 58. maddesinde ise tekerrür hükmünün uygulanması koşulları açıklanmıştır. Anılan 58. maddenin düzenleniş biçiminde hapis ve adli para cezası ayrımı yapılmamış olmakla birlikte, 6. fıkra uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin hükmün infaz biçimini düzenleyen 5275 sayılı Kanunun 108. maddesinde, bu infaz şeklinin yalnızca hapis cezalarına ilişkin bulunduğunun anlaşılması karşısında sanığa hükmolunan adli para cezası nedeniyle mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması ve denetim süresinin (1) yıl olarak belirlenmesi yasaya aykırı olup, sanık müdafinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. ve 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA; ancak, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; "Hüküm fıkrasında 10. paragrafta yer alan tekerrüre ilişkin hüküm fıkrasının" çıkarılması suretiyle sair yönleri usul kanuna uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 12/10/2011 tarihinde oybirliğiyle karar verildi.
