@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1297 E. , 2011/5861 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Sitesi Konut Yapı Kooperatifi ile davalı-k.davacı Tasfiye Halinde ... Beton Sit. Konut Yapı Kooperatifi adına tasfiye memurları 1-... 2-... arasındaki davadan dolayı İstanbul 3. Asliye Ticaret Mahkemesince verilen 16.02.2009 gün ve 2005/186-2009/44 sayılı hükmü bozan Dairemizin 21.10.2010 gün ve 2009/3948-2010/5570 sayılı ilamı aleyhinde davalı-k.davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davalı-k.davacı Tasfiye Halinde ... Beton Sit. Konut Yapı Kooperatifi'ne yükletilmesine, 12.10.2011 gününde oybirliğiyle karar verildi.
