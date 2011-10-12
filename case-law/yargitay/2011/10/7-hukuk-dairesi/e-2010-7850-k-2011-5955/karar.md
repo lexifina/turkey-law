@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7850 E. , 2011/5955 K.
+
+"İçtihat Metni"
+Temyiz eden davacı ... vekilleri Av. ..., Av. Levent Babacan ve Av. ...'nın davacı ...'dan alınmış vekaletnameleri dosyada bulunmamaktadır. Av. ..., Av. ... ve Av. ...'nın davacıdan alınmış vekaletnameleri varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek hükmün davacı ...'ya 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.10.2011 gününde oybirliği ile karar verildi.
