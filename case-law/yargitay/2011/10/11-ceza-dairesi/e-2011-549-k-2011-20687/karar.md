@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/549 E. , 2011/20687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43/1, 58/6, 53, 63, 54 maddeleri gereğince 2 yıl 13 ay 15 gün hapis cezası, mükerrirlere özgü infaz rejimine göre çektirilmesi, cezanın infazından sonra denetimli serbestlik uygulaması, belirtilen sürelerde belirtilen hakjlardan yoksunluk, tutuklu kalınan sürenin cezadan mahsubu, suça konu belgelerin müsaderesine ve karra kesinleştiğinde dosyada delil olarak muhafaza edilmesi
+
+Sanığın aşamalarda suça konu sürücü belgesi ve hüviyet cüzdanını komşusu olan ...’in kimlik bilgilerini alarak yakalanmadan önceki tarihte İstanbul’a giderek ..... isimli şahsa 400 TL vererek yaptırdığını, oto kiralamak için sürücü belgesi gerektiğinden sahte sürücü belgesi düzenlettiğini savunmasına, İzmir İl Emniyet Müdürlüğü’nün 17.12.2007 günlü fezleke ve ekindeki 10.12.2007 günlü oto kiralama sözleşmesinin 709492 belge numaralı ......adına düzenlenen sahte sürücü belgesi ile akdedilmiş olmasına göre suça konu belgelerin farklı zamanlarda düzenletilip değişik yer ve zamanlarda kullanıldığı anlaşılmakla tebliğnamedeki 1. nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın fazla ceza verildiğine, lehe hükümlerin ve CMK.nun 231. maddesinin uygulanmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine ancak:
+Suça konu sahte nüfus cüzdanı ve sürücü belgesinin dosyada delil olarak saklanması yerine yazılı şekilde 5237 sayılı TCK.nun 54. maddesi gereğince zoralımına karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarında yer alan
+“TCK.nun 54.maddesi gereğince müsaderesine” ibaresi çıkartılıp yerine “dosyada delil olarak saklanmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.10.2011 gününde oybirliğiyle karar verildi.
