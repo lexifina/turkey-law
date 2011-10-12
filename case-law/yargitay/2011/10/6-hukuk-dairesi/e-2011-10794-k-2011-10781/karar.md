@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/10794 E. , 2011/10781 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet bağımsız bölümün ortaklığının giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hükmü davalılar ... ve ... ayrı ayrı temyiz etmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı ...’in tüm, davalı ...’ün ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir
+2-01.01.2002 tarihinde yürürlüğe giren 4721 Sayılı Türk Medeni Kanunu’nun 700. maddesi “bir paydaşın kendi payı üzerinde intifa hakkı kurması halinde, diğer paydaşlardan biri intifa hakkının kurulduğunun kendisine tebliğinden başlayarak üç ay içinde paylaşma isteminde bulunursa; satış yoluyla paylaşmada intifa hakkı buna ilişkin paya düşecek bedel üzerinde devam eder” hükmünü taşımaktadır. Yürürlükten kaldırılan Türk Kanunu Medenisinde bulunmayan bu yeni düzenleme ile pay üzerinde intifa hakkı bulunmaksızın satışın yapılması ve intifa hakkının sözkonusu paya düşen bedel üzerinden devam etmesi esası getirilmiştir.
+Somut olayda, tapu kaydı incelendiğinde; davalı ...’ün payı üzerine ... lehine intifa hakkı tesis edildiği görülmüştür. İntifa hakkı 29.07.2009 tarihinde konulmuş olup tebliğine ilişkin bir belgeye rastlanmamıştır. Bu duruma göre mahkemece, pay üzerinde intifa hakkı bulunmaksızın satış yoluyla ortaklığın giderilmesine ve intifa hakkının söz konusu paya düşecek bedel üzerinden devam etmesine karar verilmesi gerekirken TMK’nun 700. maddesinin uygulanmasında yanılgıya düşülerek satışın intifa hakkı ile yükümlü olarak yapılmasına karar verilmesi doğru görülmemiştir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12.10.2011 tarihinde oybirliğiyle karar verildi.
