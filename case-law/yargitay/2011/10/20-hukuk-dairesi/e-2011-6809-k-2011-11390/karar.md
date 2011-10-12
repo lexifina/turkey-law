@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6809 E. , 2011/11390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 7. Hukuk Dairesinin 30.10.2007 gün ve 3243-3740 sayılı bozma kararında özetle: "... köyü 155 ada 23 parselin Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu, ancak tutanak düzenlenmediği, bu durumda davanın kadastro mahkemesinde görülemeyeceği, genel mahkemeye devredilmesi gerektiği" açıklanmıştır. Bozma kararına uyulduktan sonra ... Kadastro Mahkemesince davanın görev yönünden reddine karar verilmiş ve dosya asliye hukuk mahkemesine aktarılmıştır. Asliye Hukuk Mahkemesince davanın kısmen kabulüne ve dava konusu parselin (B)=1093 m2 bölümünün tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1948 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1975 yılında yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/10/2011 gününde oybirliği ile karar verildi.
