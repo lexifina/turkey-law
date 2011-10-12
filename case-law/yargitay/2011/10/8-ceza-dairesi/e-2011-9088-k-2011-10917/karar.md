@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2011/9088 E. , 2011/10917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde ateş etme ve suç delillerini yok etme
+
+Gereği görüşülüp düşünüldü:
+Temyizin kapsamına göre, sanıklar ... ve ... haklarında kurulan hükümlere yönelik yapılan incelemede:
+1- Sanık ... hakkında verilen hükmün açıklanmasının geri bıra- kılmasına ilişkin karar 5271 sayılı CMK.nun 231/12. maddesi uyarınca itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından sanık müdafiinin temyiz is- teminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince istem gibi oybirliğiyle (REDDİNE),
+2- Sanık ... hakkında kurulan hükümlere ilişkin temyiz itirazlarına gelince:5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçlarının yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nede- niyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜ- RÜLMESİNE), 12.10.2011 gününde oybirliğiyle karar verildi.
