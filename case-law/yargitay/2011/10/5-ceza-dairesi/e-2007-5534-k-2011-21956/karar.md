@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/5534 E. , 2011/21956 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suça 765 sayılı TCK.nun 102/3 ve 104/2. maddesinde öngörülen dava zamanaşımı suresinin dolması nedeniyle kamu davasının ortadan kaldırılmasına dair, İstanbul 5. Ağır Ceza Mahkemesinden verilen 27.12.2006 gün ve 2002/264 Esas, 2006/382 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılanlar vekilleri tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen kamu davasının dava zamanaşımı nedeniyle ortadan kaldırılmasına dair hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.10.2011 tarihinde oybirliğiyle karar verildi.
