@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1878 E. , 2011/5855 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Boyalı Sac Yapı El.İm.San.Tic.Ltd.Şti. ile davalı-k.davacı ... Yapı El.Tic.San.Ltd.Şti. arasındaki davadan dolayı İstanbul 7. Asliye Ticaret Mahkemesince verilen 23.10.2007 gün ve 2001/1756-2007/666 sayılı hükmü onayan Dairemizin 16.12.2010 gün ve 2009/5806-2010/6994 sayılı ilamı aleyhinde davacı-k.davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacı-k.davalı ... Boyalı Sac Yapı El.İm.San.Tic.Ltd.Şti.'ye yükletilmesine, 12.10.2011 gününde oybirliğiyle karar verildi.
