@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/8085 E. , 2011/5958 K.
+
+"İçtihat Metni" Dava konusu 366 ada 13 parsel sayılı taşınmaza ait tutanak aslı dosyada bulunmamaktadır.
+1-Kadastro Müdürlüğünden dava konusu taşınmazın tutanak aslının düzenlendikten sonra hangi mahkemeye gönderildiğinin sorulması,
+2-Tapu Sicil Müdürlüğünden gönderilen 24.06.2003 tarihli yazı cevabında taşınmazın tespiti sırasında beyanlar hanesine "beyannamesi Savcılıktadır" ibaresinin yazılı olduğu belirtildiğine göre ilgili müdürlükten tutanağın hangi dosyaya gönderildiğinin sorulması,
+3-Komşu taşınmazların tutanakları incelendiğinde 11.05.1965–12.07.1965 tarihleri arasında askı ilanına çıkarıldığı anlaşıldığına göre mahkeme esas defterlerinde sıkı bir araştırma yapılarak askı ilan süresi içerisinde ve öncesinde söz konusu taşınmaz hakkında bir dava olup olmadığının belirlenmesi ve durumu tespit eden bir tutanak düzenlenerek dosya arasına konulması,
+4-Araştırmalar sonucunda dava konusu 366 ada 13 parsel sayılı taşınmazın tutanağı, varsa hakkında görülen dava dosyası bulunduğu taktirde ilgili yerden getirtilerek dosya arasına konulması,
+5-Tutanak aslı tüm bu araştırmalar sonucunda bulunamadığı taktirde, Kadastro Müdürlüğünden yeniden 366 ada 13 parsel sayılı taşınmaz hakkında kadastro tespit tutanağının oluşturulmasının istenilerek bu şekilde yeniden oluşturulacak tutanak aslının dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılması üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.10.2011 gününde oybirliği ile karar verildi.
