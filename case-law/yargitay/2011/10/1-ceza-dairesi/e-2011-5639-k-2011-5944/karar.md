@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/5639 E. , 2011/5944 K.
+
+"İçtihat Metni"...'yı kasten öldürmekten sanıklar ..., ... (... oğlu), ... (...oğlu) ile ...'nin yapılan yargılanmaları sonunda: 765 sayılı TCK.nun 102/2 maddesi uyarınca sanıklar hakkında açılan kamu davasının ortadan kaldırılmasına ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 21/12/2010 gün ve 80/503 sayılı hükmün Yargıtay’ca incelenmesi müdahil ... vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin edilmiş olup, suç tarihi olan 05/08/1994 tarihi dikkate alındığında 765 sayılı TCK.nun 102/2 maddesine göre belirlenen ve on beş yıl olan genel dava zamanaşımı süresinin, 104/2 maddesinde belirtilen zamanaşımını kesen işlemlerden herhangi biri gerçekleşmeden, hükümlerden önce 05/08/2009 tarihinde dolduğu anlaşıldığından, katılan ... vekilinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/2 maddesi uyarınca ortadan kaldırılmasına karar veren mahkemenin hükümlerinde bir isabetsizlik bulunmadığından, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12/10/2011 gününde oybirliği ile karar verildi.
