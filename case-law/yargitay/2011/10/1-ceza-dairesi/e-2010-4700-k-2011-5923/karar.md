@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/4700 E. , 2011/5923 K.
+
+"İçtihat Metni"...'ü kasten öldürmeye teşebbüsten sanık ... ın yapılan yargılanması sonunda: Hükümlülüğüne, ... hakkındaki davanın düşürülmesine ilişkin (BAKIRKÖY) Üçüncü Ağır Ceza Mahkemesinden verilen 04/11/2009 gün ve 38/326 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’ in suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, suç vasfına,yasal savunmaya,tahrikin derecesine vesaireye, Cumhuriyet Savcısının sanık ...’in suçunun sübutuna yönelen ve yerinde görülmeyen itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), Hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 12/10/2011 gününde oybirliği ile karar verildi.
