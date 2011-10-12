@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/1433 E. , 2011/21957 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 14.02.2006 gün ve 2005/324 Esas, 2006/44 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra dosyaya gönderilen ... Ağır Ceza Mahkemesinin 11.06.2008 günlü yazısı ekindeki ... Sulh Hukuk Mahkemesinin 13.02.2008 gün ve 2008/166 Esas, 2008/138 Karar sayılı, karar örneğinden sanığın 04.02.2008 tarihinde öldüğü anlaşıldığından, sanığın onaylı nüfus kayıt örneği getirtilip, bu husus açıkça saptandıktan sonra TCK.nun 64. maddesi uyarınca gerekli kararın yerel mahkemece verilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12.10.2011 tarihinde oybirliğiyle karar verildi.
