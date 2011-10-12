@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/757 E. , 2011/12450 K.
+
+"İçtihat Metni"Davacı ... Tuğ. Nak. Ür. Mad. Yağ. San. ve Tic. Ltd. Şti. vek.Av.... ile davalılar 1-... vek.Av.... 2-... Nak. Tur. Ür. San. ve Tic. Ltd. Şti. Davalı şirket temsilcisi: ... aralarındaki menfi tespit davası hakkında Bandırma 1.Asliye Hukuk Mahkemesinden verilen 05.10.2010 gün ve 82/185 sayılı hükmün davalı ... Müdl. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dava dilekçesi davalılardan .. Nakliyat Tarım Ürünleri San. Ve Tic. Ltd. Şirketinin ... Ticaret Odası tarafından bildirilen ve Ticaret Sicil Gazetesinde de şirket adresi olarak gösterilen “600 ... Mahallesi, ... Caddesi No: 85-1 .../...” adresine Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş, gerekçeli karar ise aynı adrese normal yolla tebliğe çıkartılmış, tebligatın bila tebliğ dönmesi üzerine bu sefer gerekçeli karar davalı şirketin temsilcisi olan ...'in “Yeşiloba Köyü Mustafakemalpaşa/...” adresine Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiştir. Mahkeme ilamı, davalı şirketin yukarıda belirtilen adresine tebliğe çıkartılıp adreste tanınmaması nedeni ile 30.11.2010 tarihinde tebliğ olunmadan iade edildiğine göre bu durumda mahkemece 7201 Sayılı Tebligat Kanunu'nun 35. maddesi ve Tebligat Tüzüğü uyarınca davalı şirkete mahkeme ilamı tebliğ edilerek (15) günlük yasal temyiz süresi beklenildikten sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.10.2011 gününde oybirliğiyle karar verildi.
