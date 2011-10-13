@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2010/17838 E. , 2011/36419 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2008/217378
+MAHKEMESİ : Aydın 1. Asliye Ceza Mahkemesi
+TARİHİ : 31/03/2008
+NUMARASI : 2008/386
+SUÇ : Mühür bozmak
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 03.06.2008 tarih, 2008/2-149 esas, 2008/163 karar sayılı ilamında da belirtildiği üzere koşullu bir düşme nedenini oluşturan hükmün açıklanmasının geri bırakılması kurumunun, objektif koşulların varlığı halinde, diğer kişiselleştirme hükümlerinden önce değerlendirilmesi gerektiği, ayrıca 5271 Sayılı CMK.nun 231.maddesinin 5.fıkrasının son cümlesi gereğince hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukuki sonuç doğurmamasını ifade edeceğinden, 647 Sayılı Yasanın 4.maddesi gereğince hükmolunan hapis cezasının adli para cezasına veya diğer tedbirlere çevrilmesine ve aynı yasanın 6.maddesine göre ertelenmesine ilişkin düzenlemelere göre daha lehe olduğu gözetilmeden, 5271 Sayılı CMK’nun 231.maddesinin 7.fıkrasına yanlış anlam verilerek ve hükmün açıklanmasının geri bırakılmasına karar verilmesinde mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, olayda katılanın tazminat talebi olmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde tüketimin sayaçtan geçmesi nedeniyle sanığa yüklenen mühür bozmak suçundan doğan herhangi bir maddi zararının da bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında 5271 Sayılı CMK’nun 231.maddesinin 6.fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, “şartları oluşmadığından ve cezası ertelendiğinden ” biçimindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının ertelenmesine yer olmadığına karar verilmesi
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 13.10.2011 gününde oybirliğiyle karar verildi.
