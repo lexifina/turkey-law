@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/9340 E. , 2011/20769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 Syl. TCK.Md.350/1-3 gereğince 1 yıl hapis cezası.
+
+Sonradan yürürlüğe giren yasa nedeniyle yapılan uyarlama yargılamasında her iki yasa hükümleri bir bütün halinde değerlendirilip ortaya çıkan sonuca göre 765 sayılı TCK'nun hükümlerinin lehe olduğunun saptanması durumunda, "uyarlama isteminin reddine ve yeniden hüküm kurulmasına yer olmadığına, 765 sayılı Yasa uyarınca kurulan hükmün aynen infazına" karar verilmesiyle yetinilmesi gerekirken yazılı şekilde uygulama yapılması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece bozma üzerine duruşma açılarak, önce hükmolunan ceza ile olaya uygulanması gereken 5237 sayılı Yasa hükümlerinin denetime olanak verecek şekilde uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe hükmün belirlenip sonucuna göre karar verilmiş, incelenen dosyaya göre verilen kararda bir isabetsizlik görülmemiş olduğundan hükümlü müdafiinin, esas hakkında savunmalarını yapmaları için süre verilmediğine ve suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 13.10.2011 gününde oybirliğiyle karar verildi.
