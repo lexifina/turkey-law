@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9248 E. , 2011/5643 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 524, 781 ve 991 parsel sayılı 19.750, 5.500 ve 13.125 metrekare yüzölçümlerindeki taşınmazlar, meradan açılmaları nedeniyle mera niteliği ile tespit edilmişlerdir. Davalılar murisi ...'nun itirazı Kadastro Komisyonunca kabul edilerek taşınmazların ... adına tesciline karar verilmiştir. Davacı ..., çekişmeli taşınmazların mera olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 524, 781 ve 991 parsel sayılı taşınmazların davalılar adına payları oranında tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parsellerin tahsisli veya kadim mera niteliğinde bulunmadığı mahallinde yapılan keşif, uygulama, uzman bilirkişinin açıklamalı ve ayrıntılı raporu, komşu köylerden seçilen tarafsız yerel bilirkişi ve tanık anlatımları ile saptandığına, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.10.2011 gününde oybirliği ile karar verildi.
