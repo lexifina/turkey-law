@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7873 E. , 2011/6025 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 27.09.2011 günü belirlenen saatte temyiz eden ... varisi ... vekili Av.... ile aleyhine temyiz istenilen ... ve arkadaşları vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi.Gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalılardan ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davalı ... ...'den alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir ve tespit olunan 825,00 TL vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine, 13.10.2011 gününde oybirliği ile karar verildi.
