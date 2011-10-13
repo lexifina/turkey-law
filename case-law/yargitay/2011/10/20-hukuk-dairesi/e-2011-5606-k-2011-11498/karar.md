@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5606 E. , 2011/11498 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Yargıtayca incelenmesine gerek görülen;
+1- Çekişmeli taşınmazın bulunduğu yörede 1979 yılında yapılan orman tahdidi dışında tahdit bulunup bulunmadığı, var ise ilk orman kadastrosu, aplikasyon ve 2/B madde uygulamalarına ilişkin işe başlama, işi bitirme, çalışma ve sonuçları ilan tutanakları ile ilk orman tahdidi, aplikasyon ve orman rejimi dışına çıkarma haritalarının orijinalinden çekilmiş renkli suretleri Orman Yönetiminden sorulup istenerek,
+2- Hükmün ve temyiz dilekçesinin tebliğine ilişkin belgeler üzerinde yapılan incelemeler sonucunda, dahili davalılardan ...’ın tebligat parçasında yazılı adresine daha önce usulüne uygun tebligat yapılmadığı halde karar ve temyiz dilekçesinin Tebligat Yasasının 35. maddesine göre tebliğ edildiği görülmüştür. Bilindiği üzere 35. maddeye göre tebligat kişinin adres bırakmadan adresinden ayrıldığının tespiti halinde başvurulacak tebligat yöntemlerindendir. 7201 sayılı Tebligat Yasasının 35. maddesinde; aynen, " kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır " denilmiştir. Bu sebeple ...’ın tebligata yarar açık adresi tespit edildikten sonra hüküm ve temyiz dilekçesi 7201 Sayılı Tebligat Yasasına uygun şekilde tebliğ edilip, temyiz için gerekli süre beklenmeli,
+3- ... Asliye Hukuk Mahkemesinin 1986/221 - 1989/525, aynı mahkemenin 1986/223 - 1989/527 ve yine aynı mahkemenin 1986/165 - 1989/596 sayılı dava dosyaları bulundukları yerlerden getirtilerek,
+bu dosya içine konulması, ayrıca; dava dosyasının da 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 13.10.2011 gününde oybirliği ile karar verildi.
