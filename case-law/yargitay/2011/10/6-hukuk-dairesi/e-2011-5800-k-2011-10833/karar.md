@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/5800 E. , 2011/10833 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet taşınmazda ortaklığın giderilmesi istemine ilişkin olup,mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... Kayyımı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazların taksiminin mümkün bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılamada kendisini vekille temsil eden davalı ... kayyımı yararına da vekâlet ücreti takdiri gerekirken takdir edilmemiş olması doğru değil ise de, bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasına “kendini vekille temsil eden davalı ... kayyımı lehine 750,00 TL vekalet ücreti takdiri ile payları oranında tüm paydaşlardan alınarak bu davalıya verilmesine” ibarelerinin eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmazın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına, 13.10.2011 tarihinde oybirliğiyle karar verildi.
