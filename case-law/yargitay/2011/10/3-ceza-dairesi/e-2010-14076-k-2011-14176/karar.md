@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2010/14076 E. , 2011/14176 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Keşif sonrası düzenlenen fenni bilirkişilerin raporunda dava konusu yerin orman parseli içinde kaldığının belirtilmesi ve dosyaya ... Köy Çem ve Köyüstü mevkiilerine ait ... adına kayıtlı 19 ve 75 parsel nolu tapu kayıtları ve krokilerinin sunulmuş olmasına göre, öncelikle İlçe Tapu Kadastro Müdürlüğüne müzekkere yazılarak ... köyde arazi kadastro çalışmalarının hangi kanuna göre yapıldığı ve kesinleşip kesinleşmediğinin, kesinleşmiş ise tarihinin sorulması ile bilahare sanıktan ilgili yere ait tapu kaydının sunulan tapulardan hangisi olduğunun açıklattırılması ve daha sonra orman mühendisinin raporunda fenni bilirkişi raporlarının aksine suç yerinin memleket harita ve hava fotoğrafı ve amenejman planı uygulandığında orman sayılmayan yerlerde kaldığını belirtmesi karşısında mahallinde yeniden orman mühendisleri ve başka kadastro fen elemanından oluşacak üç kişilik bilirkişi heyeti ile keşif yapılarak ve varsa bu yere ilişkin tapu kaydı da uygulanarak suça konu yerin öncelikle tapu kaydı kapsamında kalıp kalmadığının, tapulama dışı bırakılmış ise ne vasfı ile bırakıldığının ve memleket haritası, hava fotoğrafı ve amenejman planına göre evveliyatında orman olup olmadığının araştırılarak sonucuna göre hukuki durumunun tayin ve takdiri gerekirken bu yönlerden eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.10.2011 gününde oybirliğiyle karar verildi.
