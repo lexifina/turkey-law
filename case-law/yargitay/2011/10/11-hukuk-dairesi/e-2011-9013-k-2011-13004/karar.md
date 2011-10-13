@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/9013 E. , 2011/13004 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Rize 1. Asliye Hukuk Mahkemesi’nce verilen 09/03/2009 gün ve 2006/436-2009/158 sayılı kararı bozan Daire’nin 03/02/2010 gün ve 2009/7115-2011/1156 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin üreticiden aldığı yaş çayı işleyip çeşitli isimler altında piyasaya sürdüğünü, çay poşetlerinin renk, dizayn, şekil olarak dava dışı TPE nezdinde tescilli olduğunu, davalı şirketin müvekkilinin yıllardır üretip piyasaya sunduğu maruf ve meşhur hale getirdiği çay paketlerinin benzerini yapıp çay üreten firmalara satmak suretiyle dava dışı firmaların haksız rekabet eylemlerine iştirak ettiğini ileri sürerek, davalının haksız rekabetinin men'ine, davacının marka hakkına tecavüz fiillerinin giderilmesine, şimdilik 2.000,00 TL maddi ve 1.000,00 TL manevi tazminatın temerrüt faizi ile tahsiline, tecavüz teşkil edecek şekilde çay poşetlerini üretmeye yarayan araç, gereç, cihaz ve makine gibi vasıtalara el konularak imhasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacının ürünleriyle iltibasa meydan verecek baskı işini, davacının 05.09.1989 tarihli ihtarı sonrasında yapmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 13.10.2011 tarihinde oybirliğiyle karar verildi.
