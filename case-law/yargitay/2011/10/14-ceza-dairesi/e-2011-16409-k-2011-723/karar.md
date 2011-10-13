@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16409 E. , 2011/723 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manisa 4. Asliye Ceza Mahkemesinden verilen 03.06.2009 gün ve 2008/609 Esas, 2009/403 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığının bozma isteyen tebliğnamesi ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+06.07.2009 tarihli tebligat belgesinde, tebligat memuru tarafından sanığın Bergama yolu üzeri Karakılınçlı köyü adresine yapılan tebligatın sanığın işyerinde çalışan işçisi olduğu belirtilen Hasan Basri Tekin'e tebliğ edildiği belirtilmiş ise de, sanık savunması ve yapılan araştırmada sonucu tutulan 20.07.2009 tarihli tutanakta da belirtildiği üzere sanığın bu isimde bir çalışanının olmadığı tespit edilmesine karşısında, sanığın temyiz isteminin öğrenme üzerine süresinde kabul edilerek yapılan incelemede;
+20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı TCK.nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun buna göre tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.10.2011 tarihinde oybirliğiyle karar verildi.
