@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2011/10864 E. , 2011/4633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında dolandırıcılık suçlarından verilen mahkumiyet hükümlerinin temyiz incelemesinde;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK’nun 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Sanığa kasten işlemiş olduğu suçtan dolayı verilen hapis cezasının kanuni sonucu olarak 5237 Sayılı Yasanın 53. maddesi 1. fıkrasının c bendinde yer alan hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm kurulması bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümde 5237 Sayılı Yasanın 53. maddesinin uygulamasıyla ilgili paragrafa 5237 Sayılı Yasanın 53. maddesi 1. fıkrasının a.b.d bendinde yer alan haklardan hapis cezasının infazı tamamlanıncaya kadar, 5237 Sayılı Yasanın 53. maddesi 1. fıkrasının c bendinde yer alan haklardan koşullu salıvermeye kadar yoksun bırakılmasına cümlesi eklenmek suretiyle diğer yönleri usül ve yasaya uygun hükümlerin DÜZELTİLEREK ONANMASINA, 13.10.2011 gününde oy birliğiyle karar verildi.
