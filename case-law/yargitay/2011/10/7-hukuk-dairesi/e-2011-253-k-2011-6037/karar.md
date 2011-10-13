@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/253 E. , 2011/6037 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 111 ada 11 parsel sayılı 7042,97 m2 yüzölçümündeki taşınmaz satış yolu ile geçen kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... taşınmaz üzerinde davalının iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığını öne sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi davalı adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 111 ada 11 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davalı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.10.2011 gününde oybirliği ile karar verildi.
