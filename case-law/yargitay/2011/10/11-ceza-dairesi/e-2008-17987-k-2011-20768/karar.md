@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/17987 E. , 2011/20768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 s. Y. 359/b-1, TCK 80 maddeleri gereğince; 1 yıl 9 ay hapis cezası.
+
+Sanığın 213 sayılı Kanunun 359/b-1 , 765 sayılı Kanunun 80. maddeleri uyarınca sonuç olarak 1 yıl 9 ay hapis cezası ile mahkümiyetine ilişkin hükmün, 213 sayılı Kanunun 359. maddesinin 5728 sayılı Kanunun 276. maddesi ile değiştikten sonraki hali ve 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Kanunun 43. maddesi uyarınca kurulacak hükme göre açıkça lehe olduğu anlaşıldığından, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9/3. maddesi gereğince somut karşılaştırma yapılmadan hüküm kurulması sonuca etkili görülmediğinden bozma sebebi sayılmamış, karar başlığında katılan idare isminin "Ankara Defterdarlığı" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin karar başlığında katılanın sıfatının yanlış yazıldığına, eksik incelemeye, savunma hakkının kısıtlandığına, lehe hükümlerin uygulanmadığına, teselsül koşullarının oluşmadığına, mahkumiyete yeter delilin bulunmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5728 sayılı Kanunun 276. maddesi ile değişmeden önceki haline göre 213 sayılı Kanunun 359/b-1 maddesinde belirlenen hürriyeti bağlayıcı ceza "18 aydan üç yıla kadar hapis " olduğu halde yazılı şekilde sanık aleyhine fazla cezaya hükmolunması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından “1 yıl 6 ay'' ibaresinin çıkartılıp yerine ''18 ay''; ''1 yıl 9 ay'' ibaresinin çıkartılıp yerine ''21 ay'' denilmek suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.10.2011 gününde oybirliğiyle karar verildi.
