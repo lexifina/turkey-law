@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2011/16437 E. , 2011/18826 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gümüşhane İcra Hukuk Mahkemesi
+TARİHİ : 17/06/2010
+NUMARASI : 2009/34-2010/34
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 12.04.2011 tarih, 2010/25412 Esas, 2011/6363 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davalı Sosyal Güvenlik İl Müdürlüğü tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 190,00 TL para cezası karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, harç alınmasına yer olmadığına, 13/10/2011 gününde oybirliğiyle karar verildi.
