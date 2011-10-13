@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2009/9704 E. , 2011/11015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Adana Kriminal Polis Laboratuvarının 21.04.2006 günlü raporuna göre "fişek yatağının üst kısmından kısmen parçalanmış ve şişmiş vaziyette" olarak nitelendirilen dava konusu ruhsatsız silahın bir silah ustasının esaslı aletli müdahalesi ile arızasının giderilmesiyle çalışır duruma gelmesi halinde 6136 sayılı Yasaya göre silah vasfını kazanabileceğinin belirtilmesi, bunun yanında sanıktan elde edilen dört adet "9" milimetre çaplı mermiden iki adedinin patlatılıp mermilerin sağlam ve 6136 sayılı Yasa kapsamında olduğunun anlaşılması karşısında; sanığın "4" adet "9" milimetre çaplı mermiyi taşıma eyleminden dolayı 6136 sayılı Yasanın 13/4. madde ve fıkrasına aykırılıktan mahkumiyeti ve arızalı olması sebebiyle de davaya konu silahın 5095 sayılı Yasa ile onaylanan ve Bakanlar Kurulunun 30 Mart 2004 gün ve 709 sayılı kararı ile 26.04.2004 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren "Sınıraşan Örgütlü Suçlara Karşı Birleşmiş Milletler Sözleşmesine Ek Ateşli Silahlar, Parçaları ve Aksamları ile Mühimmatının Yasadışı Üretimine ve Kaçakçılığına Karşı Protokol'ün 6. ve 9. maddeleri karşısında, müsaderesi yerine 6136 sayılı Yasanın 13/1. madde ve fıkrasına aykırılıktan yazılı biçimde hüküm kurulması,Yasaya aykırı sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulan- ması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 13.10.2011 gününde oybirliğiyle karar verildi.
