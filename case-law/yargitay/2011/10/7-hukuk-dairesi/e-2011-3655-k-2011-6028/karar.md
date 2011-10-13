@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3655 E. , 2011/6028 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 27.09.2011 günü belirlenen saatte temyiz eden ... vekili Av.... ve aleyhine temyiz istenilen ... (...) vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Beyoğlu 1.Aile Mahkemesi'nin 2004/175-379 E.-K. sayılı dava dosyasının aslının veya onaylı bir suretinin getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.10.2011 gününde oybirliği ile karar verildi.
