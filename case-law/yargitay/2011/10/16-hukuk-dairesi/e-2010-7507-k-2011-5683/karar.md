@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7507 E. , 2011/5683 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 107 ada 1 parsel sayılı 828,98 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., süresinde, taşınmazın kendisine ait olduğunu ileri sürerek dava açmıştır. Yargılama sırasında Hazine, taraflar yararına zilyetlik yolu ile edinme koşullarının gerçekleşmediğini ileri sürerek davaya katılmıştır. Mahkemece yapılan yargılama sonunda katılan Hazinenin davasının reddine, davacının davasının kısmen kabulüne, davalı adına yapılan tespitin iptali ile fen bilirkişisi rapor ve krokisinde (A) harfi ile gösterilen 33,38 metrekare ile (B) harfi ile gösterilen 15,38 metrekare olmak üzere toplam 48,76 metrekare miktarındaki bölümün çekişmeli taşınmazdan ifrazı ile davacı adına, aynı rapor ve krokide (C) harfi ile gösterilen 780,22 metrekarelik bölümün ise davalı adına tesciline karar verilmiş; hüküm, davalı ile müdahil Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.10.2011 gününde oybirliği ile karar verildi.
