@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2011/9253 E. , 2011/27961 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mala zarar verme suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 151/1 ve 62. maddeleri uyarınca 375 Türk lirası adlî para cezası ile cezalandırılmasına dair Bakırköy 11. Asliye Ceza Mahkemesinin 12/11/2007 tarihli ve 2006/711 esas, 2007/602 sayılı kararı ile ilgili olarak;
+Suç tarihi olan 14/09/2006 tarihinde yürürlükte bulunan ve sanık hakkında kurulan mahkumiyet hakkında esas alınan 5237 sayılı Türk Ceza Kanun'un 151/1 maddesinde hürriyeti bağlayıcı ceza ile adli para cezasının seçimlik olarak öngörüldüğü, para cezasının seçimi halinde anılan Kanun'un 52. maddesinin 1 ve 2. fıkralarında öngörülen şekilde adlî gün para cezasının hesaplanması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 13.06.2011 gün ve 7585/33498 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 28.06.2011 gün ve 233642 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Bakırköy 11. Asliye Ceza Mahkemesi’nin 12.11.2007 tarih ve 2006/711 Esas, 2007/602 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.10.2011 tarihinde oybirliği ile karar verildi.
