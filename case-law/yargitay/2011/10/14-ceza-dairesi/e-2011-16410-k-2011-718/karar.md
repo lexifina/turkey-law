@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16410 E. , 2011/718 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 14. Asliye Ceza Mahkemesinden verilen 11.02.2008 gün ve 2007/923 Esas, 2008/84 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+5271 sayılı CMK. nun 41/1. maddesi uyarınca eski hale getirme talebinin incelenmesi yetkisi Dairemize ait olup, yerel mahkemece verilen 17.12.2008 tarihli karar geçersiz bulunmakla, sanığın yokluğunda verilen karar sanığın yargılama aşamasında talimat mahkemesinde usulüne uygun şekilde yapılan adresi yerine, başka bir adrese usulsüz şekilde 7201 sayılı Tebligat Kanununun 35. maddesine göre tebliğ yapılarak kararın kesinleştirildiği anlaşıldığından sanığın temyiz isteminin öğrenme üzerine süresinde kabul edilerek gereği düşünüldü:
+20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun buna göre tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.10.2011 tarihinde oybirliğiyle karar verildi.
