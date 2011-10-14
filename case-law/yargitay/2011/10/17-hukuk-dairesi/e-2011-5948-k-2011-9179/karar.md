@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2011/5948 E. , 2011/9179 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+-K A R A R-
+Dairemize ait, 06.05.2010 gün, 7073–4372 sayılı geri iade kararının gereğinin kısmen yerine getirildiği anlaşıldığından, bu kez gerekli özen ve dikkat gösterilerek yeni bir geri çevirme kararına mahal vermeksizin, öncelikle davalı alacaklı vekilinin 08.04.2009 günlü temyiz başvurusu ile ilgili temyiz harcının yatırıldığını gösterir makbuz aslının ya da Mahkemece onaylı örneğinin dosya içerisine konulması, bundan sonra incelenmesi gerekli görülen;
+1. Ankara 10. İcra Müdürlüğü’nün 2006/69 Talimat sayılı dosyasında yapılan 07.03.2006 günlü hacze ilişkin istihkak iddiasında bulunan ... İnş. Ltd. Şti.nin takibin devamı kararından sonra istihkak davası açıp açmadığının tevzi bürosu ve ilgili tam birimlerden sorulup araştırılarak, açılmışsa dava dosyasının kesinleşme şerhini içeren onaylı karar örneği de eklenerek tüm belgeleri ile,
+2. ...’ın 20.03.2006 tarihli yediemin değişikliği talebi üzerine yapılan işlemlerin neler olduğu, yeni yediemin atanıp atanmadığı, ilk hacze konu mahcuzların en son olarak kime yediemin olarak teslim edildiği, buradan muhafaza altına alınması için haciz talimatı yazılıp yazılmadığı, yazılmışsa sonucunun ne olduğunu gösterir şekilde ve istenen tüm hususları bent bent karşılamaya elverişli biçimde alınacak yazı cevabı ve buna ekli ilgili müzekkereler ile tutanakların onaylı örneklerinin temin edilip eklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 14.10.2011 tarihinde oybirliğiyle karar verildi.
