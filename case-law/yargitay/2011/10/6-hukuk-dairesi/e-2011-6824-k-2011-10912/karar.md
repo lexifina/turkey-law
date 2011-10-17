@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/6824 E. , 2011/10912 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı ... Tamgüç tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir.Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı ile müştereken malik oldukları 6034 ada 12 nolu parsel de ortaklığın satış suretiyle giderilmesini talep etmiştir.Davalıya dava dilekçesi ilanen tebliğ edildiği halde duruşmalara katılmamıştır
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya bir kaçı diğer paydaşlara karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince:Davalının adresinin tespit edilememesi nedeniyle dava dilekçesi ilanen tebliğ edilmiş ise de dava dilekçesinin ilanen tebliğine ilişkin mahkeme divanhanesinde bir ay süre ile ilan yapıldığına dair askı ilan tutanağına dosya içinde rastlanılamamıştır Bu durumda Tebligat Kanunu’nun 29 ve Tebligat Tüzüğü’nün 47. maddeleri gereği usulüne uygun şekilde ilanen tebligat yapıldığından söz edilemez. Mahkemece dava dilekçesinin hükmün tebliğ edildiği adrese usulüne uygun şekilde tebligat yapılarak taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken usulüne uygun taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Hükmün yukarıda açıklanan nedenle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.10.2011 tarihinde oybirliğiyle karar verildi.
