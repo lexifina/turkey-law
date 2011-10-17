@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16452 E. , 2011/858 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçlarından sanık ...'ın yargılaması sonunda; atılı suçlardan düşme ve mahkûmiyetine dair Antalya 15. Asliye Ceza Mahkemesinden verilen 13.03.2009 gün ve 2008/127 Esas, 2009/223 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bank Asya Kepez Şubesi çek hesabından verilme 19.750.00 TL'lık 05.03.2008 tarih ve 3659506 nolu çekle ile ilgili, şikayetten vazgeçme nedeniyle verilen düşme kararı için yapılan yargılama masraflarının 3167 sayılı Kanunun 16/b-fıkra son bendine göre müdahilden tahsili yerine sanıktan tahsiline karar verilmesi,
+Halkbank Antalya Toptancılar Hali Şubesi hesabından verilme 14.750.00 TL'lık 20.04.2008 tarihli 0529444 nolu çekle ilgili verilen mahkûmiyet kararına gelince;
+20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun buna göre tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin ve O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17.10.2011 tarihinde oybirliğiyle karar verildi.
