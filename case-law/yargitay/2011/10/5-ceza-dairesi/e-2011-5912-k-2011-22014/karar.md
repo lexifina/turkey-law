@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5912 E. , 2011/22014 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İstanbul 8. Asliye Ceza Mahkemesi ile İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 8. Asliye Ceza Mahkemesinin 24.11.2010 gün ve 2010/409 E. 2010/679 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
