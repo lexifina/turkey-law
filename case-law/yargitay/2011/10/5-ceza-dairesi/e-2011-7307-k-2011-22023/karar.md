@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7307 E. , 2011/22023 K.
+
+"İçtihat Metni"Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanıklar ..., ..., ..., ..., ... ve ...'nun yapılan yargılanmaları sırasında; İstanbul 14. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi ile Bursa 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 14. Ağır Ceza (CMK.nun 250.maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 14. Asliye Ceza Mahkemesinin 27.10.2010 gün ve 2007/667 E. 2010/1440 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
