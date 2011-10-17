@@ -1,0 +1,23 @@
+8. Daire 2011/4664 E. , 2011/4853 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No: 2011/4664
+Karar No: 2011/4853
+
+Temyiz İsteminde Bulunan : …
+Karşı Taraf : ... Valiliği
+İstemin Özeti : Davacının üçüncü kez alkollü araç kullandığının tespitine ilişkin 28.9.2010 tarih ve … sayılı trafik suç tutanağının iptali istemiyle açılan davayı; davacının teknik cihazla yapılan ölçüm sonucunda 1,91 promil alkollü olduğunun tespit edildiği ve yapılan ölçüme itiraz ettiği yönünde dosyada somut bilgi ve belge bulunmadığı gerekçesiyle reddeden ...İdare Mahkemesinin … gün ve E:…, K:… sayılı kararının; yapılan ölçüme itiraz edildiği halde trafik ekiplerince adli tıp kurumuna sevkinin yapılmadığı öne sürülerek, 2577 sayılı Yasanın 49. maddesi uyarınca temyizen incelenerek bozulması istemidir.
+Savunmanın Özeti : İstemin reddi gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi … Düşüncesi : Dava konusu işlemin idari davaya konu olabilecek nitelikte bir işlem olmadığı gerekçesiyle kararın bozulması gerektiği düşünülmektedir.
+Danıştay Savcısı … Düşüncesi : İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince işin gereği görüşüldü:
+Uyuşmazlık; davacının üçüncü kez alkollü araç kullandığının tespitine ilişkin 28.9.2010 tarih ve … sayılı trafik suç tutanağının iptali isteminden doğmuştur.
+2577 sayılı İdari Yargılama Usulü Yasasının 2. maddesinin 1/a bendinde; iptal davaları, idari işlemler hakkında yetki, şekil, sebep ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlal edilenler tarafından açılan davalar olarak tanımlanmış, aynı Yasanın 15. maddenin ilk fıkrasının (b) bendinde ise idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olmaması halinde davanın reddine karar verileceği hükme bağlanmıştır.
+Öte yandan, Karayolları Trafik Kanununun 48.maddesinin 6.fıkrasında; ''Yönetmelik ile belirtilen miktarların üzerinde alkollü araç kullandığı tespit edilen sürücülerin, suçun işlendiği tarihten itibaren geriye doğru beş yıl içinde; ... Üç veya üçten fazlasında ise, sürücü belgeleri beş yıl süreyle geri alınır ve altı aydan aşağı olmamak üzere hafif hapis cezası ile birlikte 532 600 000 lira hafif para cezası uygulanır." kuralı, 112.maddesinin 1.fıkrasında ;''Sürücü belgelerinin geçici olarak geri alınması hariç olmak üzere bu Kanundaki; hafif para cezasını veya bununla birlikte hafif hapis cezasını, belgelerin geri alınması ve iptali veya işyerlerinin kapatılması cezasını gerektiren suçlarla ilgili davalara trafik mahkemelerinde, bunların bulunmadığı yerlerde yetki verilen sulh ceza mahkemelerinde bakılır.'' düzenlemesi , ''Suç ve Ceza Tutanakları'' başlıklı 114.maddesinde ise;'' Bu Kanunda yazılı trafik suçlarını işleyenler hakkında yetki sınırları içinde Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı personeli ile Ulaştırma Bakanlığının ve Karayolları Genel Müdürlüğünün ilgili birimlerinin il ve ilçe kuruluşlarında görevli ve yetkili kılınmış personelince tutanak düzenlenir. Birkaç trafik suçunun bir arada işlenmesi halinde her suç için ayrı ceza uygulanır. Yargı yetkisine giren suçlarla ilgili tutanağın bir sureti ilgili mahkemeye 7 iş günü içinde gönderilir.'' hükmü yer almıştır.
+Dosyanın incelenmesinden, Trafik Denetleme Şube Müdürlüğü ekiplerince davacının üçüncü kez alkollü araç kullandığının tespiti üzerine Karayolları Trafik Kanununun 48/5 maddesine aykırı hareketinden dolayı cezalandırılması için bir örneğinin Ankara Trafik Mahkemesine gönderilmek üzere dava konusu 28.9.2010 tarih ve … sayılı trafik suç tutanağının düzenlendiği anlaşılmaktadır.
+Bu durumda, uyuşmazlık konusu edilen trafik suç tutanağının Ankara Cumhuriyet Başsavcılığınca Trafik Mahkemesinde açılacak ve davacının sürücü belgesinin beş yıl süre ile geri alınmasına ilişkin davaya hazırlayıcı işlem niteliği taşıdığı anlaşıldığından iptali istenilen işlemin bu haliyle idari davaya konu olabilecek kesin ve yürütülmesi gereken bir işlem niteliğinde olmadığı gerekçesiyle davanın incelenmeksizin reddi gerekirken, işin esası hakkında karar veren idare mahkemesi kararında hukuki isabet görülmemiştir.
+Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına, yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine, … gününde oybirliği ile karar verildi.
