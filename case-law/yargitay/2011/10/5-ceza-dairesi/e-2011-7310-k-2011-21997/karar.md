@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7310 E. , 2011/21997 K.
+
+"İçtihat Metni"4389 sayılı Kanuna muhalefet suçundan sanıklar ..., ..., ... ve ...'ın yargılanmaları sırasında; Adana 2. Ağır Ceza Mahkemesiyle, İstanbul 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Ağır Ceza Mahkemesinin 07.03.2011 gün ve 2011/108 E. 2011/53 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
