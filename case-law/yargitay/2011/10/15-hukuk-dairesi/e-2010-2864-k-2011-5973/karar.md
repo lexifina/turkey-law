@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2010/2864 E. , 2011/5973 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, muarazanın giderilmesi istemiyle açılmış, mahkemece davanın kabulüne karar kesinleştiğinde teminat mektubunun davacıya iadesine karar verilmiş, karar davalı iş sahibi vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Yargılama sırasında yapılan keşifler nedeniyle yatırılan mahkeme yolluklarının 81,26 TL’si ile bilirkişi ücretlerinin 2.500,00 TL’si davalı iş sahibi şirket tarafından yatırılmıştır. Mahkemece bu husus dikkate alınmadan mahkeme heyeti yolluklarının ve bilirkişi ücretlerinin tamamının davacı tarafından yatırıldığı kabul edilerek hüküm kurulması doğru olmamıştır.
+Kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davada iş sahibi şirketin sair temyiz itirazlarının reddine, 2. bent gereğince kararın hüküm fıkrası 5 numaralı bendinin üçüncü satırında yer alan “255,15” “5.350,00” “7.707,41” rakamlarının karardan çıkarılarak, yerine sırasıyla “173,89” “2.850,00” “5.126,15” rakamlarının yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 825,00 TL vekalet ücretinin davacı yüklenici şirketten alınarak, Yargıtay’daki duruşmada vekille temsil olunan davalı iş sahibi şirkete verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 17.10.2011 gününde oybirliğiyle karar verildi.
