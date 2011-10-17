@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5709 E. , 2011/22032 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'ın yapılan yargılanması sırasında; Bozüyük Asliye Ceza Mahkemesi ile İnegöl 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bozüyük Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnegöl 3. Asliye Ceza Mahkemesinin 15.04.2010 gün ve 2009/650 E. 2010/99 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
