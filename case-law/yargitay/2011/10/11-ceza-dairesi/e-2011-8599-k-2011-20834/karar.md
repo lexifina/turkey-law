@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2011/8599 E. , 2011/20834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet (sahte fatura kullanmak)
+HÜKÜM : 2001 yılında işlenen suç nedeniyle: 213 sayılı Vergi Usul Kanununun 359/b-1 maddesi, TCK.nun 80, 62 maddeleri gereğince 17 ay 15 gün hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+2002 yılında işlenen suç nedeniyle: 213 sayılı Vergi Usul Kanununun 359/b-1 maddesi, TCK.nun 80, 62 maddeleri gereğince 17 ay 15 gün hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+I- Sanık müdafiinin “2002 takvim yılında sahte fatura kullanmak” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+II- Sanık müdafiinin “2001 takvim yılında sahte fatura kullanmak” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+İzmir Cumhuriyet Başsavcılığının 11.11.2004 tarihli 2004/2126 sayılı iddianamesi ile, sanık hakkında suça konu 28.02.2002, 12.04.2002, 19.04.2002, 30.04.2002, 03.05.2002,24.05.2002, 12.07.2002, 19.07.2002, 02.08.2002 ve 15.08.2002 tarihli -10-adet
+
+sahte faturayı kayıtlarına intikal ettirerek kullanmaktan kamu davası açıldığı ve iddianamede tavsifi yapılan bu suçla bağlı kalınarak yargılamaya devamla karar verilmesi gerektiği, sevk ve tavsife göre, “2001 takvim yılında sahte fatura kullanmak” suçundan açılmış dava bulunmadığı gözetilmeden, yazılı şekilde “2001 takvim yılında sahte fatura kullanmak ” suçundan da mahkûmiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA,17.10.2011 gününde oybirliğiyle karar verildi..
