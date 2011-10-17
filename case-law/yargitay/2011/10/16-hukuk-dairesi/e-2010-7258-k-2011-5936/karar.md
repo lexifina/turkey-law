@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7258 E. , 2011/5936 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememesi ve ticareti terk hükülerine muhalefet etmek suçlarından sanık ...'ün beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1 - Ticareti terk hükümlerine muhalefet etmek suçuna yönelik olarak yapılan temyiz incelemesi sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2 - Sermaya şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememeleri suçuna yönelik olarak yapılan temyiz incelemesi sonunda;
+
+1 - Anayasa'nın 141, CMK'nun 34, 230 ve 289/1-g. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay'ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ve suçun ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak hüküm kurulması,
+2- Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK'nun 179. Ve TTK'nun 324.maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediği saptanmalıdır. Mahkeme borçlu şirkete ait ticari defterler, kayıtlar ve banka hesapları üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun tayini gerekirken, eksik araştırma ile sanığın beraatine karar verilmesi, isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 17.10.2011 gününde oybirliğiyle karar verildi
