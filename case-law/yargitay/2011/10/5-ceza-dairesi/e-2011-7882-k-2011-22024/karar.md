@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7882 E. , 2011/22024 K.
+
+"İçtihat Metni"Sıvı veya gaz halindeki enerji hakkında hırsızlığa teşebbüs, kamu malına zarar verme ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Adana 7. Ağır (CMK. 250. maddesi ile görevli) Ceza Mahkemesi ile Erzin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Erzin Asliye Ceza Mahkemesinin 30.06.2009 gün ve 2009/106 E. 2009/169 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
