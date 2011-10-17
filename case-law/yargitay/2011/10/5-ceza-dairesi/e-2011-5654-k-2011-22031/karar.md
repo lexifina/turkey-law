@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5654 E. , 2011/22031 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'ın yapılan yargılanması sırasında; Urla Asliye Ceza Mahkemesiyle, Tutak Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tutak Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Urla Asliye Ceza Mahkemesinin 28.09.2010 gün ve 2010/601 E. 2010/482 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
