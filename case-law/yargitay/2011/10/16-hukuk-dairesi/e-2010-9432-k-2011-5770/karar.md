@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9432 E. , 2011/5770 K.
+
+"İçtihat Metni"MHKEMESİ : 3. İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayete dayanak yapılan Antalya 3. İcra Müdürlüğünün 2008/16818 esas sayılı dosyasında gerçek kişi sanık hakkında takip yapılmasına ve 13/11/2008 havale tarihli şikayet dilekçesinde de gerçek kişi tacir olduğu belirtilerek adı geçen sanık hakkında şikayette bulunulduğu dikkate alınmadan ve atılı suçun oluşması için ticaret sicili memurluğuna kayıtlı olması ve ticareti terk ettiğini 15 gün içerisinde kayıtlı olduğu ticaret sicili memurluğuna bildirmemesi ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesini vermemesinin gerekmesi karşısında, zabıta araştırması yaptırılmadan ve ticaret sicili memurluğunda kayıtlı olup olmadığı sorulmadan eksik inceleme ile yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün isteme uygun olarak BOZULMASINA, 17.10.2011 gününde oybirliğiyle karar verildi.
