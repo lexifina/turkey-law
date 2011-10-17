@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7970 E. , 2011/6090 K.
+
+"İçtihat Metni"
+Davalı ...’nun tutunduğu Teşrini Sani 1341 tarih ve 17 sayılı tapu kaydının revizyon gördüğü 1026, 1027, 1028, 1029, 1030 ve 1051 parsel sayılı taşınmazlara ait tutanak örnekleri, komşu 1018, 1024, 1023, 1022, 1024, 1025, 1031, 1033, 1034, 1035, 1039, 1041, 1042, 1045, 1050, 1052 ve 1057 parsel sayılı taşınmazlara ait tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.10.2011 gününde oybirliği ile karar verildi.
