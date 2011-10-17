@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7787 E. , 2011/22020 K.
+
+"İçtihat Metni"2911 sayılı Kanuna muhalefet suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'un yapılan yargılanmaları sırasında; Şanlıurfa 4. Asliye Ceza Mahkemesiyle, Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Asliye Ceza Mahkemesinin 15.03.2011 gün ve 2011/32 E. 2011/240 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
