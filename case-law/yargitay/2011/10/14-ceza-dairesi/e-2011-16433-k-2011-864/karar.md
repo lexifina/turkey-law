@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/16433 E. , 2011/864 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 10. Asliye Ceza Mahkemesinden verilen 03.02.2009 gün ve 2008/428 Esas, 2009/102 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığının bozma isteyen tebliğnamesi ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hüküm fıkrasında, Anayasa’nın 40/2, 5271 sayılı CMK.nun 34/2, 231/2 ve 232/6. maddeleri uyarınca, kanun yolu, başvuru süresinin başlangıcı ile merciinin açıkça belirtilmemesi karşısında, sanığın temyiz isteminin öğrenme üzerine süresinde kabul edilerek yapılan incelemede;
+20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun buna göre tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17.10.2011 tarihinde oybirliğiyle karar verildi.
