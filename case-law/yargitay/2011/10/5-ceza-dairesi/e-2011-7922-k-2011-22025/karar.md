@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7922 E. , 2011/22025 K.
+
+"İçtihat Metni"Hırsızlık, uyuşturucu veya uyarıcı madde ticareti yapma suçlarından hükümlü ...'ın yapılan yargılaması sırasında; İzmir 8. Ağır (CMK. 250. maddesi ile görevli) Ceza Mahkemesi, Erdemli 1. Asliye Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5275 sayılı Kanunun 107/15. maddesine, İzmir 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi ve ... 1. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Erdemli 1. Asliye Ceza Mahkemesinin 13.01.2011 gün ve 2011/44 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
