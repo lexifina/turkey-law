@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2745 E. , 2011/5788 K.
+
+"İçtihat Metni"MAHKEMESİ : 4. İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanıklar ... ve ...'ın İİK'nun 337/a maddesi uyarınca üç ay hapis cezasıyla cezalandırılmalarına karar verilmiş, hüküm yasal süresi içerisinde sanık ...'ın vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Mahkemenin 29.04.2009 tarihli gerekçeli kararının Anayasa'nın 40/2, 5271 sayılı Ceza Muhakemesi Kanununun 34/2, 231/2, 232/6.maddelerine aykırı olarak kanun yolu mercii ve süresinin belirtilmediği, başvuru şekli ve süresinin başlangıcı konusunda, tebliğ ve tefhimden hangisinin esas alınacağı ve kanun yollarına başvurulmadığı takdirde hükmün kesinleşeceği hususlarının gösterilmediği, çıkarılan tebligatın bu hususları içermediği gibi, kararın sanık ...'e usulüne aykırı olarak Tebligat Kanununun 35. maddesine göre tebliğ edildiği anlaşılmakla, adı geçen sanığa gerekçeli kararın usulüne uygun olarak tebliği ile temyiz için gerekli sürenin beklenmesini müteakip temyiz incelemesi için Dairemize gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine, 17.10.2011 gününde oybirliğiyle karar verildi.
