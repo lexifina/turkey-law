@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7742 E. , 2011/22019 K.
+
+"İçtihat Metni"Terör örgütüne üye olmak suçundan sanıklar ..., ...'un yapılan yargılanmaları sırasında; Çatak Asliye Ceza Mahkemesi ile Diyarbakır Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatak Asliye Ceza Mahkemesinin 03.12.2010 gün ve 2010/43 Esas 2010/6 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
