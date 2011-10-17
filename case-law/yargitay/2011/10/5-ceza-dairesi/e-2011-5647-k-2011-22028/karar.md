@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5647 E. , 2011/22028 K.
+
+"İçtihat Metni"5490 sayılı Kanuna muhalefet, görevi kötüye kullanmak, resmi belgede sahtecilik suçlarından sanıklar ..., ..., ..., ... ve ...'nın yapılan yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesi ile Viranşehir Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Viranşehir Asliye Ceza Mahkemesinin 08.10.2010 gün ve 2010/32 E. 2010/490 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
