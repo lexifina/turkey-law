@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7740 E. , 2011/22030 K.
+
+"İçtihat Metni"4389 sayılı Bankacılık Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesi ile İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 21.01.2011 gün ve 2010/169 E. 2011/7 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
