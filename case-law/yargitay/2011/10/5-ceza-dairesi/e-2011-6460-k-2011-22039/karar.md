@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6460 E. , 2011/22039 K.
+
+"İçtihat Metni"Zimmet ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sonunda; eylemlerinin nitelikli dolandırıcılık suçunu oluşturduğunun kabulü ile mahkümiyetine dair hükümlere karşı sanık müdafiin vaki temyiz talebinin reddine ilişkin, İzmir 7. Ağır Ceza Mahkemesinden verilen 26.08.2009 gün ve 2004/439 Esas, 2009/176 sayılı ek kararın süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen temyiz itirazlarının reddiyle ONANMASINA, 17.10.2011 tarihinde oybirliğiyle karar verildi.
