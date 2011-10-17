@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5913 E. , 2011/22015 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bursa 4. Ağır Ceza Mahkemesi ile Mustafakemalpaşa Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mustafakemalpaşa Asliye Ceza Mahkemesinin 23.09.2010 gün ve 2010/209 E. 2010/567 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.10.2011 tarihinde oybirliğiyle karar verildi.
