@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/1557 E. , 2011/3131 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1-son, 40; 2918 sayılı Kanunun 119/2. maddeleri uyarınca mahkumiyet, sürücü belgesinin 1 yıl süre ile geri alınmasına ve CMK'nın 231. maddesinin uygulanmasına ilişkin karar.
+
+Taksirle öldürme suçundan hükümlü ... hakkında kurulan ek karara, hükümlü müdafii tarafından itiraz edilmekle, dosya incelenerek gereği düşünüldü;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 17.05.2011 gün ve 3-66/96 sayılı kararında belirtildiği üzere, 1 Haziran 2005 tarihinden sonra gerçekleştirilen kanun değişikliklerine dayalı uyarlama yargılaması 5275 sayılı Kanunun 98 ila 101. maddeleri ve 5728 sayılı Kanunun geçici 1. madde hükümleri uyarınca itiraz kanun yoluna tabi olup, sanığın taksirle öldürme suçundan 765 sayılı TCK'nın 455/1-son, 40, 2918 sayılı Kanunun119/2 maddeleri uyarınca 1 yıl hapis, 220 TL adli para cezası ve sürücü belgesinin 1 yıl süre ile geri alınmasına ilişkin Ankara 8. Asliye Ceza Mahkemesinin 24/10/2005 gün ve 2004/870 E. 2005/670 K.sayılı hükmünün 5728 sayılı Kanunla değişik 5271 sayılı CMK’nın 231. maddesinin uygulanması istemiyle yapılan yargılaması sonucunda talebin reddine ilişkin Ankara 8. Asliye Ceza Mahkemesince verilen 20/02/2008 tarihli ek kararın itiraz kanun yoluna tabi bulunduğu, Ankara 7. Ağır Ceza Mahkemesince verilen “karar verilmesine yer olmadığına” ilişkin karar hukuki değerden yoksun olduğundan CMK’nın 264. maddesi hükmü nazara alınarak hükümlü müdafinin itiraz istemi konusunda itiraz merciince karar verilmek üzere dosyanın incelenmeksizin mahalline iadesine 17/10/2011 tarihinde oybirliğiyle karar verildi.
