@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7656 E. , 2011/11626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi vekili ve davalılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dosyada bulunan ve 49 nolu Orman Kadastro Komisyon Başkanlığının mahkemeye sunduğu 20.03.2001 tarihli yazı ekindeki çalışma tutanaklarına eklenen tahdit haritası ve krokide çekişmeli taşınmazlar bölümüne isabet eden 130 - 129 - 128 nolu OS hattı kırık çizgi ile gösterildiği halde, hükme dayanak alınan fen ve orman uzmanı bilirkişinin birlikte düzenledikleri 25.08.2010 tarihli raporun ekindeki Orman İşletme Şefi ... imzalı orman kadastro haritasında 130 - 129 - 128 nolu OS hattı düz çizgi ile gösterilmiştir.
+Bu nedenle; öncelikle Orman Yönetiminden her iki harita arasındaki farklılığın nereden kaynaklandığı sorularak, buna ilişkin orjinal tahdit haritası ve 2/B uygulama haritalarının orjinal ve okunaklı renkli örnekleri dosyaya getirtilip konulmalı, bundan sonra; kadastro paftası ile tahdit haritaları 1/5000 ve 1/2000 ölçeklerinde karşılıklı denkleştirilerek birbirine çakıştırılmak üzere uygulamayı göstermek ve açıklama yapılmak üzere
+Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının da 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi için dava dosyasının mahkemesine gönderilmesi gerekmiştir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 17.10.2011 günü oybirliği ile karar verildi.
