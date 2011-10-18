@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/2327 E. , 2011/14123 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Kırıkkale 1. Asliye Hukuk Mahkemesi’nce verilen 03/11/2009 tarih ve 2009/64-2009/225 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin, davalı şirketin %50 oranındaki hissesinin sahibi olduğunu, müvekkili ile şirketin diğer ortağı ve aynı zamanda şirket müdürü olan Mehmet Güloğlu arasında şirketin faaliyete geçmesinden kısa bir süre sonra anlaşmazlıklar çıktığını, şirketin 3 yılı aşkın süredir faaliyette bulunmasına rağmen şirket müdürü tarafından müvekkiline bilgi verilmediğini, ortaklar kurulu toplantısının yapılmadığını, müvekkiline kar payının ödenmediğini, şirketin ortağı ve müdürü olan Mehmet Güloğlu'nun kardeşi Muhsin'in ortağı olduğu şirketin, davalı şirketin faaliyet gösterdiği binaya taşındığını, davalı şirket adına müvekkilinden habersiz kredi alındığını, kamu kurumlarına ödenmemiş borç bulunduğunu, davalı şirketin faaliyetine son verdiğini ve çalışanlarını işten çıkardığını ileri sürerek, davalı şirketin fesih ve tasfiyesine karar verilmesini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, iddia, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, şirket kar payının dağıtılmadığı, davalı şirketin faaliyetini yürüttüğü binanın bir kısmını, şirket müdürünün kardeşinin ortağı olduğu başka bir şirketin kullandığı, bu konuda alınmış bir ortaklar kurulu kararı olmadığı, davalı şirketin faaliyette bulunmadığı, çalışanının kalmadığı, davalı şirket çalışanlarının bir kısmının aynı yerde faaliyette bulunan diğer şirkete geçirildikleri, davalı şirketin ödenmemiş kredi borcunun olduğu, davalı şirket müdürünün eylemlerinin TTK'nun ilgili hükümlerine ve şirket anasözleşmesine aykırı bulunduğu, şirketin feshi için haklı nedenin gerçekleştiği gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1,25 TL temyiz ilam harcının temyiz edenden alınmasına, 18/10/2011 tarihinde oybirliğiyle karar verildi.
