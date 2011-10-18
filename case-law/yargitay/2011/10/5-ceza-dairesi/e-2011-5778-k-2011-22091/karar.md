@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5778 E. , 2011/22091 K.
+
+"İçtihat Metni"Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satın almak ve taşımak suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 5. Asliye Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 5. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 19.04.2010 gün ve 2010/108 E. 2010/186 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
