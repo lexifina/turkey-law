@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5921 E. , 2011/22105 K.
+
+"İçtihat Metni"Tehdit, hakaret, 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle, Şanlıurfa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 24.01.2011 gün ve 2011/23 E. 2011/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
