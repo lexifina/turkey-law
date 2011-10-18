@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8020 E. , 2011/22102 K.
+
+"İçtihat Metni"Suç işlemek için teşekkül oluşturmak ve elektrik enerjisi hakkında hırsızlık suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle, Adana 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225 ve 6. maddeleri ve Adana 5. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Ağır Ceza Mahkemesinin 04.02.2011 gün ve 2008/338 E. 2011/45 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
