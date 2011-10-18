@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6556 E. , 2011/22161 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden sanık ...'ın itirazının incelenmesi sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle, Ankara 8. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğin ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 8. Sulh Ceza Mahkemesinin 09.11.2010 gün ve 2010/11805 D. İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
