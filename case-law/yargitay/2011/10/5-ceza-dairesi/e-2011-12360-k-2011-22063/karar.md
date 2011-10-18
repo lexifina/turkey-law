@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12360 E. , 2011/22063 K.
+
+"İçtihat Metni"Davacı ... vekilinin koruma tedbirleri nedeniyle ikame ettiği manevi tazminat davası sonucunda; talebinin kısmen kabulüne kısmen reddine dair, Midyat Ağır Ceza Mahkemesinden verilen 08/02/2010 gün ve 2009/167 Esas, 2010/20 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi davalı Hazine vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2011 tarihinde oybirliğiyle karar verildi.
