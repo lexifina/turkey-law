@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2011/4112 E. , 2011/8278 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, meslek hastalığı sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, maddi tazminat talebinin feragat nedeniyle reddine, 25.000.00TL manevi tazminatın yasal faiziyle birlikte davalılardan ... Müdürlüğünden alınarak davacı mirasçısı...’ya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi ... Müdürlüğü vekilince istenilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18.10.2011 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Müdürlüğü vekili Avukat ..., ....Genel Müdürlüğü vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Davalılardan ... Kömür ve Mad.A.Ş. adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporladosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalılardan .... Genel Müdürlüğü vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,davacı yararına takdir edilen 825.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine,aşağıda yazılı temyiz harcının temyiz edenlerden davalı T.T.K Genel Müdürlüğü'ne yükletilmesine ,18.10.2011 gününde oybirliğiyle karar verildi.
