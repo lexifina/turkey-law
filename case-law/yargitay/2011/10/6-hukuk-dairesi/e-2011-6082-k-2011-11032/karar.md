@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/6082 E. , 2011/11032 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davaya konu edilen ve satışına karar verilen taşınmazda, .... kızı ... ....'in dosyada mevcut tapu kaydına göre 40/160 payı olduğu görülmektedir. Dosyaya ibraz olunan 27.11.2008 günlü mirasçılık belgesinde ise, ....ve ....'dan olma 1886 doğumlu ...'in mirasçıları tespit edilmiş ve dosyada taraf teşkili bu belge esas alınarak tamamlanmıştır. Dosyadaki belgelerden tapu paydaşı ... ile mirasçılık belgesi sunulan miras bırakan ...'nın aynı kişi olup olmadığı anlaşılamamaktadır. Tapu kaydının nüfus kayıtlarına uygun olarak düzenlenmesi asıl olduğundan, taraf teşkiline esas teşkil edecek olan paydaş... Kızı ... ... ise nüfus kayıt örneklerinin ilgili nüfus müdürlüğünden, değil ise mirasçılarını gösterir mirasçılık belgesinin taraflardan temin olunarak evraka eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
