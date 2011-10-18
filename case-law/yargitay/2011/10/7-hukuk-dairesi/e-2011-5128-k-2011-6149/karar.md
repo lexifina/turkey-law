@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5128 E. , 2011/6149 K.
+
+"İçtihat Metni"
+Önceki günlü eksik iade kararının (2) numaralı bendi altında açıklanan eksiklik yerine getirilmemiş, dava konusu 125 parsel sayılı taşınmazın son tedavül kaydı gönderilmekle yetinilmiştir.
+Dava konusu muhdesatın üzerinde yer aldığı ... Köyü 125 parsel sayılı taşınmazın ilk tesisinden itibaren tüm tedavüllerini (davalılardan ... tarafından yapılan pay satışının tarihini de) gösterir şekilde tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilerek evraka eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakim ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.10.2011 gününde oybirliği ile karar verildi.
