@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8019 E. , 2011/22076 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ..., ..., ..., ..., ...'in yapılan yargılanmaları sırasında; Gediz Asliye Ceza Mahkemesiyle, Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kütahya 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 18.03.2011 gün ve 2011/465 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Gediz Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 18.03.2011 gün ve 2011/465 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
