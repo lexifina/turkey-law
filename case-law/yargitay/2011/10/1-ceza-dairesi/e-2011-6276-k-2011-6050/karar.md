@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/6276 E. , 2011/6050 K.
+
+"İçtihat Metni"...'u kasten öldürmekten sanık ..., işbu suça azmettirmekten sanık ..., izinsiz silah taşımaktan adıgeçen sanıklar ... ile ...'ün bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 01.12.2010 gün ve 186/609 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ün adam öldürme ve 6136 sayılı Yasaya aykırılık, ...'ün adam öldürmeye azmettirme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç vasfına, tahrikin bulunduğuna, TCK.nun 38/3 maddesinin uygulanması gerektiğine vesaireye ilişen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18.10.2011 gününde oybirliği ile karar verildi.
