@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7983 E. , 2011/22100 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlamak suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Balıkesir 1. Ağır Ceza Mahkemesiyle, Dursunbey Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225 ve 6. maddeleri ve Dursunbey Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Ağır Ceza Mahkemesinin 12.01.2011 gün ve 2007/363 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
