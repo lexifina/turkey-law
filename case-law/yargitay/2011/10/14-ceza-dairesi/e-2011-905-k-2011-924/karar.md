@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/905 E. , 2011/924 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Acıpayam Sulh Ceza Mahkemesinden verilen 28.12.2005 gün ve 2005/136 Esas, 2005/493 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat edilen sarkıntılık suçunun kanun maddesinde öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli dava zamanaşımına tâbi olduğu ve mahkemece sanığın sorgusunun yapıldığı 13.07.2005'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
