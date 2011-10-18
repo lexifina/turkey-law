@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6688 E. , 2011/22136 K.
+
+"İçtihat Metni"Sahte oluşturulan banka kartını kullanarak yarar sağlama suçundan sanık ...'ün yapılan yargılanması sırasında; İstanbul 1. Çocuk Mahkemesiyle, Şişli 10. (İstanbul 33. Asliye Ceza) Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Şişli 10. Asliye Ceza Mahkemesiyle İstanbul 1. Çocuk Mahkemesi arasında meydana gelen olumsuz BİRLEŞTİRME uyuşmazlığının çözüm yerinin müşterek görevli Ağır Ceza Mahkemesi olduğundan dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
