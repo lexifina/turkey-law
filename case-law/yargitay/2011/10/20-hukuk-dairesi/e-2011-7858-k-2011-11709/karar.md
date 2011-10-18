@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7858 E. , 2011/11709 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 12/05/2009 gün ve 2009/4432 – 8080 sayılı bozma kararında özetle (Orman Yönetiminin dava dilekçesine eklediği 1957 baskı tarihli memleket haritasında dava edilen yer kırmızı renk kalemle taralı olarak işaretlenmiş olup, bu harita incelendiğinde 384 parsel sayılı taşınmazın batısında bulunan yolun dava edildiği anlaşılmaktadır. Bu durum karşında davanın esasına girilmesi gerekirken aksi düşünce ile yazılı şekilde karar verilmesi doğru olmadığı) gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve krokide A ile gösterilen 581,76 m²’lik taşınmazın orman sınırları içine alınmasına, tescil talebi yönünde ise mahkemenin görevsizliğine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 Sayılı Yasanın 11. maddesi uyarınca 6 ay içinde açılan orman kadastrosuna itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 21.04.2008 tarihinde ilan edilerek kesinleşmeyen orman kadastrosu ve 3302 sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18/10/2011 gününde oybirliği ile karar verildi.
