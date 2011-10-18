@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/8017 E. , 2011/12241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili tarafından, davalı-davacı ... vd. aleyhine 23.06.2008 gününde verilen dilekçe ile tapuda yüzölçümü düzeltilmesi, birleşen davada ise davacı ... tarafından 14.10.2009 tarihli dilekçe ile davalı ... aleyhine elatmanın önlenmesi ve ecrimisil istenmesi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, birleşen davanın kısmen kabulüne dair verilen 31.12.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-davacı ... tarafından istenilmekle, tayin olunan 18.10.2011 günü için yapılan tebligat üzerine temyiz eden davalı-davacı ... vekili Av. ...ile karşı taraf davacı idare vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 825.00 TL Yargıtay duruşma vekalet ücretinin davalı ...'dan alınarak davacı idareye verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 18.10.2011 tarihinde oybirliği ile karar verildi.
