@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6750 E. , 2011/22157 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 5. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, Diyarbakır 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Çocuk Mahkemesinin 10.02.2011 gün ve 2011/88 E. 2011/ 72. K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
