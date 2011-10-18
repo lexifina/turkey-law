@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5518 E. , 2011/22086 K.
+
+"İçtihat Metni"Kendiliğinden hak alma (İhkakı hak) suçundan sanıklar ..., ..., ..., ...'in yapılan yargılanmaları sırasında; Muğla 1. Ağır Ceza Mahkemesiyle, Ortaca Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ortaca Sulh Ceza Mahkemesinin 28.07.2010 gün ve 2004/560 E. 2010/474 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
