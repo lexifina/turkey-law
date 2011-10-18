@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6634 E. , 2011/22124 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve sahte banka veya kredi kartı kullanarak yarar sağlama suçlarından sanık ...'nın yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle, İstanbul 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Asliye Ceza Mahkemesinin 14.12.2010 gün ve 2010/489 E. 2010/755 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
