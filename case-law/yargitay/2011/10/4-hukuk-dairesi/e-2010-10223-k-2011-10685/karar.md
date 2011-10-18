@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/10223 E. , 2011/10685 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... ve ... aleyhine 19/01/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/06/2010 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılardan ..., duruşmasız olarak incelenmesi de davacılar ve diğer davalı vekilleri taraflarından süresi içinde istenilmekle, daha önceden belirlenen 18/10/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat ... geldi, karşı taraftan davacılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 18.40 TL'sinin davacılara, 1.474.00 TL'sinin de temyiz eden davalı ...'ye yükletilmesine, peşin alınan harçların bundan mahsubuna 18/10/2011 gününde oybirliğiyle karar verildi.
