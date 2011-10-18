@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6600 E. , 2011/22143 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve bankayı aracı kılarak dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Didim (Yenihisar) 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Didim (Yenihisar) 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 16.12.2010 gün ve 2010/485 E. 2010/405 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
