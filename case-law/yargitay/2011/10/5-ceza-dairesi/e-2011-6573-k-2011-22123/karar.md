@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6573 E. , 2011/22123 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Edremit 3. Asliye Ceza Mahkemesiyle, Kadıköy 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 4. Asliye Ceza Mahkemesinin 19.01.2011 gün ve 2010/566 E. 2011/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
