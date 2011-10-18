@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6666 E. , 2011/22174 K.
+
+"İçtihat Metni"Örgüt adına suç işlemek suçundan sanık ...'nın yapılan yargılanması sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle, ... Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Mahkemesinin 24/01/2011 gün ve 2011/52 E. 2011/29 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
