@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5521 E. , 2011/22087 K.
+
+"İçtihat Metni"Seçim listesini veya seçmen kütüğünü sahte olarak tanzim etme, bozma, değiştirme suçundan sanık ...'un yapılan yargılanması sırasında; Almus Sulh Ceza Mahkemesi, Almus Asliye Ceza Mahkemesi ve Tokat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Almus Asliye Ceza Mahkemesi ile Almus Sulh Ceza Mahkemesinin görevsizlik kararlarındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 06.07.2010 gün ve 2010/204 E. 2010/232 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
