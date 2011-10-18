@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6587 E. , 2011/22122 K.
+
+"İçtihat Metni"Mühürde sahtecilik, dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Konya 1. Ağır Ceza Mahkemesiyle, Konya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 9. Asliye Ceza Mahkemesinin 14.11.2007 gün ve 2006/431 E. 2007/862 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
