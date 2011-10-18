@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6629 E. , 2011/22153 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında ... Reklam ve Filmcilik San. ve Tic. A.Ş.'nin itirazının incelenmesi sırasında; Şişli 4. Sulh Ceza Mahkemesiyle, Ankara 11. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Şişli 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Sulh Ceza Mahkemesinin 30.07.2010 gün ve 2009/521 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
