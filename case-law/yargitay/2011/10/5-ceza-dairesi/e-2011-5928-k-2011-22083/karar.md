@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5928 E. , 2011/22083 K.
+
+"İçtihat Metni"Basit yaralama, şantaj ve konut dokunulmazlığını ihlal etmek suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle, Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çorlu Ağır Ceza Mahkemesinin 24.12.2010 gün ve 2010/1404 Değişik İş sayılı kararı zımni görevsizlik olarak kabul edilmekle;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 24.12.2010 gün ve 2010/1404 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
