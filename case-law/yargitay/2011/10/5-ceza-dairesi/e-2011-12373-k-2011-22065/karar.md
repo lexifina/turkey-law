@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12373 E. , 2011/22065 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmak suçundan sanık ...’ın yapılan yargılanması sonunda; kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair, Antalya 1. Ağır Ceza Mahkemesinden verilen 23.10.2009 gün ve 2009/229 Esas, 2009/407 Karar sayılı hükme karşı sanığın temyiz talebinin, süresinde olmadığından bahisle reddine ilişkin aynı Mahkemece verilen 03.12.2009 gün ve 2009/229 Esas, 2009/407 sayılı Ek Kararın süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2011 tarihinde oybirliğiyle karar verildi.
