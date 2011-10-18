@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5918 E. , 2011/22104 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'un yapılan yargılanması sırasında; Erciş Ağır Ceza Mahkemesiyle, Erciş Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erciş Ağır Ceza Mahkemesinin 28.12.2010 gün ve 2010/256 E. 2010/316 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
