@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5343 E. , 2011/6141 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda mahkemece verilen karar davalı-davacı vekilince duruşma istemli olarak temyiz edilmiş ise de; dosyanın duruşmaya alınabilmesi için gerekli olan tebligat pulu ya da masrafının dosyadan çıkmadığı 10.08.2011 tarihli 16.Hukuk Dairesi kalemince tutulan tutanaktan anlaşılmıştır. Dosya içerisinde 100 TL temyiz posta masrafı alındığına dair Gölbaşı (Ankara) Mahkemeler veznesinden alınan 01.07.2011 tarih MSR2011-762 Seri-Sıra Nolu makbuz görülmekle dosya içinde pul ve masrafa rastlanılmadığından 12 TL'lik duruşma pulunun dosyaya tam olarak eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere dosyanın yerel mahkemesine İADESİNE, 18.10.2011 gününde oybirliği ile karar verildi.
