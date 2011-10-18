@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8014 E. , 2011/22106 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ...'nin yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesi ve ... Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 03.03.2011 gün ve 2010/523 E. 2011/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
