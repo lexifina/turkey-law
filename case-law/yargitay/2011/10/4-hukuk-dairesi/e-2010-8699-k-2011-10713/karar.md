@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/8699 E. , 2011/10713 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/09/2009 gününde verilen dilekçe ile yangın nedeniyle zararın tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/02/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, davalı kuruma ait elektrik hatlarından kıvılcım sıçraması nedeniyle, çıkan yangın sonucu oluşan maddi zararın tazmini istemine ilişkindir.
+Davacı, 26/06/2009 tarihinde meydana gelen yangın nedeniyle buğday ekmek suretiyle kullandığı taşınmazlardaki yanan ürünün tazminini talep etmiş, mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne dair verilen karar, davalı kurum tarafından temyiz edilmiştir.
+Bu tür davalarda benzer olayların genellikle hasat mevsimi olan yaz aylarının en sıcak günlerinde, şiddetli rüzgarın da etkili olduğu olağanüstü hava koşullarında meydana geldiği anlaşılmaktadır. Elektrik hatlarının bakım ve onarımının düzenli olarak yapılmaması yanında kaçak elektrik kullanımının sürekli artması nedeniyle elektrik hatlarının fazla yüklenmesi, ürün sahibi kişilerin de olası yangın olaylarına karşı gerekli önlemleri almamaları sonucu yaz aylarında bu şekilde çıkan çok sayıda yangına engel olunamadığı, davalının da kamu hizmeti gören bir kurum olduğu gözetilerek, Borçlar Yasası’nın 43/1. maddesi gereğince belirlenen 55.079,25 TL zarardan hal ve mevkiin icabına ve hatanın ağırlığına göre uygun bir tutarda indirim yapılmamış olması usul ve yasaya uygun düşmemiştir.
+SONUÇ:Temyiz olunan kararın (2) sayılı bentte gösterilen nedenle BOZULMASINA,diğer temyiz itirazlarının (1)sayılı bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 18/10/2011 gününde oybirliğiyle karar verildi.
