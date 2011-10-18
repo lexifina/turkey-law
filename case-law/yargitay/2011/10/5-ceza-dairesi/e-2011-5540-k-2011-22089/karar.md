@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5540 E. , 2011/22089 K.
+
+"İçtihat Metni"Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma ve silahlı tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Kadıköy 1. Ağır Ceza Mahkemesiyle, Kadıköy 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 7. Asliye Ceza Mahkemesinin 28.12.2010 gün ve 2010/257 E. 2010/850 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
