@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2011/3440 E. , 2011/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Katkı Payı Alacağı
+
+...ile ... aralarındaki katkı payı alacağı davasının kısmen kabulüne ve kısmen reddine dair .... Aile Mahkemesinden verilen 31.01.2011 gün ve 297/56 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18.10.2011 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı vekili Avukat ... geldi. Başka kimse gelmedi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek dosya incelendi gereği düşünüldü:
+KARAR
+1- Dava konusu 2041 ada 2 parsel sayılı taşınmaza ait kadastro tutanağının tüm sayfalarını gösterir onaylı ve okunaklı fotokopisi ile tedavüllü tapu kaydının, ayrıca bu parselin ifrazı ile ilgili tüm dayanak bilgi ve belgelerin, ifraz sonunda oluşan tapu kayıtlarının,
+2- Dava konusu 2041 ada 2 parsel üzerinde yapıldığı anlaşılan binanın 4 ve 5. katlarının ruhsata uyulmadan kaçak inşa edilmiş olmaları sebebiyle belediye tarafından 09.11.1994 tarihinde inşaatın mühürlendiği ve 14.12.1994 tarihinde yıkım kararı alındığı anlaşılmakta olduğundan bu yıkım kararına göre işlem yapılıp yapılmadığı, bu katların yıkılıp yıkılmadığı veya bu katlarla ilgili ruhsata bağlanması ile ilgili herhangi bir işlem yapılıp yapılmadığının ilgili belediyeden sorularak alınacak cevap ile bu işlemlere esas tüm belgelerin,
+3- Dava konusu Görükle 154 ada 1 parsel üzerindeki apartmanın 16 numaralı meskeni ile ilgili Türkiye Emlak Bankası ile davalı ... arasında 17.06.1994 tarihli borçlanma sözleşmesi düzenlenmiş olup bu borçlanma sözleşmesi ile sözleşmeye göre yapılacak ödeme planları ve yapılan ödemeleri gösteren tüm bilgi ve belgeler ile ödeme makbuzları ve planlarının bulundukları yerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
