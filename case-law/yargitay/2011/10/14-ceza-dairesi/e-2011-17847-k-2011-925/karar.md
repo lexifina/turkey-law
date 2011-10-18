@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17847 E. , 2011/925 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ... ile ...'in yapılan yargılamaları sonunda; şikâyetten vazgeçme nedeniyle TCK.nun 73/4, 234/3. maddeleri ile CMK.nun 223/8. maddesi gereğince kamu davasının düşmesine dair Denizli Çocuk Mahkemesinden verilen 13.03.2009 gün ve 2008/561 Esas, 2009/135 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Takibat yapılabilmesi şikâyete bağlı suçlarda vazgeçme ve kabul halinde TCK.nun 73/4. ve CMK.nun 223/8. maddeleri uyarınca kamu davasının düşürülmesine karar verilmesi zorunlu olup, 13.03.2009 tarihli duruşmada vazgeçmeyi kabule yetkili sanıklar müdafiin vazgeçmeyi açıkça kabul etmesine nazaran, buna dayanılarak verilen düşme kararını temyizde hukuki menfaati bulunmadığından sanıklar müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 317. maddesi gereğince REDDİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
