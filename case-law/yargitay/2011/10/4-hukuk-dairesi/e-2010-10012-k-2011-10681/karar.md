@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/10012 E. , 2011/10681 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 28/05/2009 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 18/02/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 18/10/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat Rezzan Aydınoğlu ile karşı taraf davalılardan ... vekili Avukat ... ve davalılar ... ve ... vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davalılardan ... yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 18/10/2011 gününde oybirliğiyle karar verildi.
