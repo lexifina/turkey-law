@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8021 E. , 2011/22114 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçlarından sanıklar ..., ... ve ...'ün yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle, Adana 7. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesinin 25.08.2010 gün ve 2009/96 E. 2010/187 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
