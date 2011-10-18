@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6562 E. , 2011/22146 K.
+
+"İçtihat Metni"Sahte banka kredi kartını kullanarak yarar sağlamak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Körfez 2. Asliye Ceza Mahkemesiyle, Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Körfez 2. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Kocaeli 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak görevsizlik kararının kaldırılmasına karar verdiği, Kocaeli ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken bir görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
