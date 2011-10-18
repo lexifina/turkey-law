@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12358 E. , 2011/22061 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmak suçundan sanıklar ..., ..., ..., ..., ... ve ...’in yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 11/02/2010 gün ve 2009/25 Esas, 2010/24 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2011 tarihinde oybirliğiyle karar verildi.
