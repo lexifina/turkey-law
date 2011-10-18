@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6746 E. , 2011/22119 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, bilişim sistemleri ve kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ...'nın yapılan yargılanması sırasında; Bursa 1. Ağır Ceza Mahkemesiyle, Afyon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesinin 2010/236 Esas sayılı dava dosyasının gönderilen dosyada mevcut olmadığı anlaşıldığından bahsi geçen dosyanın temini ile dosyaya eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
