@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7618 E. , 2011/6120 K.
+
+"İçtihat Metni"
+Dava konusu 103 ada 15 parsel sayılı taşınmaza komşu 103 ada 14 ve 5 parsel sayılı taşınmazların tutanak örneklerinden davalı oldukları anlaşılmaktadır. Kadastro Mahkemesinin ilgili dava dosyalarının tespit edilerek dava dosyalarının, karara çıkmış ise kesinleşme şerhini içeren onaylı suretlerinin,
+3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörüldüğü şekilde davalı yararına kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başka taşınmaz mal tespit ya da tescil edilip edilmediğinin, Kadastro, Tapu Sicil ve Hukuk Mahkemeleri Yazı işleri Müdürlüklerinden ayrı ayrı sorulup saptanarak, tespit edilen taşınmazlar varsa sözü edilen taşınmazların tespit tutanakları ve varsa dayanakları kayıtların, davalı iseler dava dosyalarının getirtilerek dosya içerisine alınması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.10.2011 tarihinde oybirliği ile karar verildi.
