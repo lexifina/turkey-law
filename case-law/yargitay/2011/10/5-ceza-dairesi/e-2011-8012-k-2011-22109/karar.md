@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8012 E. , 2011/22109 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapmak suçundan sanık ...'nin yapılan yargılanması sırasında; Sakarya 4. Sulh Ceza Mahkemesiyle, İstanbul 10. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve İstanbul 10. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre yerinde görülmeyen Sakarya 4. Sulh Ceza Mahkemesinin 09.03.2011 gün ve 2011/211 E. 2011/235 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
