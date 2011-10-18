@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5911 E. , 2011/22092 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; İstanbul 8. Asliye Ceza Mahkemesiyle, ... 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 8. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 33. Asliye Ceza Mahkemesinin 03.05.2010 gün ve 2009/1162 E. 2010/314 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
