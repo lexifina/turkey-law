@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2011/5239 E. , 2011/3172 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3, 62, 50/a, 52/4, 53/6. maddeleri uyarınca mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle,
+Sanık hakkında, güvenlik tedbiri niteliğindeki sürücü belgesinin süreli olarak geri alınmasına karar verilmiş olması karşısında, hükmün temyiz edilebilir olduğu belirlenerek, dosya üzerinde yapılan inceleme sonucu gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın aldığı alkol miktarının yüksek olmadığına ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1-Sanığa yüklenen trafik güvenliğini tehlikeye sokma suçunun cezasının üst haddi iki yıla kadar hapis cezası olup, 04.08.2006 tarihinde işlenen atılı suçtan dolayı sanığın 23.08.2006 tarihinde askere sevk edildiği ve yargılama aşamasında asker olduğu anlaşılmakla; 353 Sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanununun 5530 sayılı Kanunun 7. maddesi ile değişik 20/1. maddesinde yer alan "Er ve erbaşlar ile yedek subayların askere girmeden veya silâh altına çağrılmadan önce işledikleri yukarı haddi iki yıla kadar hapis cezasını gerektiren suçlara ait davalarda soruşturma ve kovuşturma işlemleri askerliklerini bitirmelerine kadar geri bırakılır." hükmü uyarınca sanık hakkındaki kovuşturma işlemlerinin askerliğinin bitimine kadar geri bırakılması gerektiği gözetilmeden, savunma hakkı kısıtlanarak, yargılamaya devamla yazılı şekilde mahkumiyet kararı verilmesi,
+2- 5237 Sayılı TCK'nın 53/6. maddesi uyarınca, sürücü belgesinin geri alınmasına ancak taksirle işlenen suçlarda karar verilebileceği gözetilmeden, 5237 sayılı TCK'nın 179/3. maddesinde yazılı kasıtlı suçtan verilen hükümlülük kararı gereğince, sanığın sürücü belgesinin 3 ay süre ile geçici olarak geri alınmasına karar verilmesi kanuna aykırı,
+3- Hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik CMK'nın 231. maddesindeki "hükmün açıklanmasının geri bırakılması"na ilişkin düzenleme karşısında suçun niteliği, hükmolunan cezanın türü ve miktarı gözetilip dosyada bulunan adli sicil kaydı da değerlendirilerek sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18.10.2011 tarihinde oybirliğiyle karar verildi.
