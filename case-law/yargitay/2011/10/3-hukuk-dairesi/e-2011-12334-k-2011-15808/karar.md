@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2011/12334 E. , 2011/15808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlık, fuzuli işgal nedeniyle tahliye istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 1.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 1.Hukuk Dairesine gönderilmesine, 18.10.2011 gününde oybirliğiyle karar verildi.
