@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7784 E. , 2011/22096 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve kamu kurumu aleyhine dolandırıcılık suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Van 1. Ağır Ceza Mahkemesiyle Gürpınar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Gürpınar Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Van 1. Ağır Ceza Mahkemesinin 18.02.2011 gün ve 2011/51 E. 2011/98 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
