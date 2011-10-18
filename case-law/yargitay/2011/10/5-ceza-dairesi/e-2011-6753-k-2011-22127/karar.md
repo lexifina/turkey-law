@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6753 E. , 2011/22127 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Yalova 2. Asliye Ceza Mahkemesiyle, ... 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 2. Asliye Ceza Mahkemesinin 23.12.2010 gün ve 2010/1101 E. 2010/806 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
