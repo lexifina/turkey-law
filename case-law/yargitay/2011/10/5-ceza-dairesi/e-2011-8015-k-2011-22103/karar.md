@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8015 E. , 2011/22103 K.
+
+"İçtihat Metni"Hiyerarşik yapıya dahil olmamakla birlikte bilerek ve isteyerek örgüte yardım etmek suçundan sanıklar ..., ..., ..., ...'nun yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Mahkemesinin 06.10.2010 gün ve 2010/469 E. 2010/207 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2011 tarihinde oybirliğiyle karar verildi.
