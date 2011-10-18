@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/13562 E. , 2011/2926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklara yüklenen ve 765 sayılı TCK'nın 492/1 ve 6136 sayılı yasaya muhalefet gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 102/4.maddesinde öngörülen 5 yıllık zamanaşımının, sanıklar hakkında hükümlülük kararının verildiği 12/10/2006 ile inceleme tarihleri arasında geçmiş bulunması ve bu süre içerisinde zamanaşımını kesen herhangi bir işlem yapılmamışo lması,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanının temyiz itirazı ve tebliğnamedeki düşünce yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davasının 5271 sayılı CMK'nun 223/8.maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 18.10.2011 gününde oybirliğiyle karar verildi.
