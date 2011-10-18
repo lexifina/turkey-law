@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/8000 E. , 2011/6122 K.
+
+"İçtihat Metni"
+Davacı ...’ün öldüğü belirtilerek mirasçılarına karar tebliğ edilmiş ise de; dosya içerisinde ...’e ait veraset ilamı ya da nüfus kaydına rastlanılmamıştır. Davacı ...’e ait nüfusa aile kayıt tablosu ya da veraset ilamı getirtilerek tebliğ edilenler dışında varsa diğer mirasçılarına aleyhlerindeki mahkeme hükmünün 7201 Sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde tebliği, dava konusu taşınmaza komşu 104 ada 8 ve 10 parsel sayılı taşınmazlarla ilgili Kadastro Mahkemesinin 2007/995 ve 2007/284 E. sayılı dava dosyalarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.10.2011 gününde oybirliği ile karar verildi.
