@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/15588 E. , 2011/14165 K.
+
+"İçtihat Metni"... adına Av. ... ile .....adına Av. ... 2.... arasındaki dava hakkında ..... 2. İş Mahkemesi'nden verilen 04.06.2010 günlü ve 412/250 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... Kollektif Şirketi hükmün tefhiminin yetersiz olduğu ve tebliği gerektiği belirtilen Dairemizin geri çevirmeye ilişkin önceki kararı gereği yerine getirilmemiştir.
+Mahkemece, yeniden geri çevirmeye mahal bırakılmaksızın, gerekçeli kararın, Davalı ... .... Şirketine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten (Hukuk Muhakemeleri Kanununa 6217 sayılı Kanunun 30.maddesi ile eklenen Geçici 3. maddesi uyarınca, 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanması gerektiğine ilişkin hüküm gereğince)sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.10.2011 gününde oybirliğiyle karar verildi.
