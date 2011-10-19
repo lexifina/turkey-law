@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5937 E. , 2011/22236 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ...'ın yargılanması sırasında; Ankara 18. Asliye Ceza Mahkemesiyle Adana 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 13.Asliye Ceza Mahkemesinin 24/09/2010 gün ve 2010/5 E, 2010/910 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
