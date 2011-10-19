@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7437 E. , 2011/11797 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... köyü 142 ada 168 ve 169 parsel sayılı sırasıyla 995,16 ve 1954,53 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle fındık bahçesi niteliğiyle davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parsellerin kadastro tesbitlerinin iptaliyle 168 parsel içerisinde kalan ve fen bilirkişi rapor ve krokisinde (A) harfiyle işaretli 636,61 m2’lik bölümün orman niteliğiyle Hazine, (B) harfiyle işaretli 35865m2’lik bölümün tespit gibi davalı, 169 parsel içinde kalan ve fen bilirkişi rapor ve krokisinde (A) harfiyle işaretli 644,52 m2’lik bölümün orman niteliğiyle Hazine, (B) harfiyle işaretli 1310,01 m2’lik bölümün tespit davalı adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından taşınmazların (B) bölümlerine yönelik temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların temyize konu (B) bölümlerinin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/10/2011 gününde oybirliği ile karar verildi.
