@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/6271 E. , 2011/6121 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne, diğer sanıklar ... ile ... hakkında açılan kamu davasının TCK 73/4 maddesi uyarınca düşürülmesine, sanık ...'un üzerine atılı suçtan beraatine ilişkin (BAKIRKÖY) Beşinci Ağır Ceza Mahkemesinden verilen 10/12/2010 gün ve 39/379 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’ın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş,sanıklar ... ve ... hakkında şikayet yokluğu nedeniyle düşme kararı verilmiş,sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, eksik incelemeye, suç vasfına vesaireye, katılan vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 19/10/2011 gününde oybirliği ile karar verildi.
