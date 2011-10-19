@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/5524 E. , 2011/20905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Şişli 4. ASCM)
+HÜKÜMLÜ : ...
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : Mehkemenin 2002/1470 Esas 2008/545 Karar sayılı, sanığın 765 sayılı TCK.nun 350/1-3, 80 maddeleri gereğince verilen 1 yıl 9 ay hapis cezası hükmüne karşı yapılan temyiz talebinin reddine
+
+20.05.2008 günü sanığın yüzüne karşı tefhim olunan hüküm, yasal süresinden sonra 31.07.2008 tarihinde temyiz edildiğinden bahisle vaki temyiz isteminin reddine dair Mahkemenin 22.10.2008 gün 2008/232 Değişik İş sayılı kararının 13.01.2009 tarihinde usulüne uygun olarak tebliği üzerine, sanığın aynı tarihli dilekçe ile hükmü veren mahkemeden gözlem altında kaldığı sürenin infaz savcılığına bildirilmesini ve dosyasının bu nedenle akibeti hakkında kendisine verilecek bilginin cezaevine gönderilmesini talep ettiği ve dilekçesinin temyiz niteliğinde olmadığı anlaşıldığından Dairemizin 30.09.2009 gün 11224/11014 sayılı kararı ile dosyanın bu nedenle incelenmeksizin mahalline iadesine karar verilerek, anılan temyiz isteminin reddine dair kararın kesinleştiği ve temyiz istemi bulunmadığından dosyanın incelenmeksizin mahalline iadesine ilişkin Dairemizin söz konusu kararından sonra sanığın, 18.12.2009 tarihli dilekçesiyle kanun yararına bozma yoluna gidilmesi için Adalet Bakanlığı Ceza İşleri Genel Müdürlüğüne başvurduğu ve bu dilekçesinin de temyiz niteliğinde olmadığı anlaşıldığından dosyanın incelenmeksizin gereği mahallinde yapılmak üzere iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 gününde oybirliğiyle karar verildi.
