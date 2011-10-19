@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6732 E. , 2011/22200 K.
+
+"İçtihat Metni"Sahtecilik ve başkasına ait banka kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ...'ün yargılanması sırasında; Ankara 6. Asliye Ceza Mahkemesiyle, Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Asliye Ceza Mahkemesinin 21.01.2011 gün ve 2011/48 E. 2011/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
