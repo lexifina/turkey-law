@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6687 E. , 2011/22205 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle, Gaziantep 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 4. Ağır Ceza Mahkemesinin 15.02.2011 gün ve 2011/168 E. 2011/25 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
