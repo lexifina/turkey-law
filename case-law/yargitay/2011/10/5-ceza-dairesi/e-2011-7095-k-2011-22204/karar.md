@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7095 E. , 2011/22204 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yargılanması sırasında; Mardin 1. Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mardin'de birden fazla Ağır Ceza Mahkemesi bulunmakla, ... Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Mardin 1. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup, ortada çözümü gereken bir uyuşmazlık doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
