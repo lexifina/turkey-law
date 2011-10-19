@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7071 E. , 2011/22197 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 13.12.2010 gün ve 2010/195 E. 2010/207 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
