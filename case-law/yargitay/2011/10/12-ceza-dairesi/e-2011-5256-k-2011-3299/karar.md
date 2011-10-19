@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/5256 E. , 2011/3299 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm Mahalli ve Üst Cumhuriyet savcıları tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK’nın 179/3. maddesinde düzenlenen; alkol ve uyuşturucu madde etkisiyle veya başka bir nedenle “emniyetli bir şekilde” ... kullanamayacak kişinin, bu halde ... kullanması suçu kasıtla işlenebilecek bir suçtur. Alkol ve uyuşturucu maddenin sırf kullanılmış olması bu suçun oluşması için yeterli olmamakla birlikte Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, ancak bu durumun tehlike arz edecek düzeyde olup olmadığı, dolayısıyla sürücünün tesiri altında bulunduğu alkol seviyesinde ... kullanması halinde, güvenli sürüş yeteneğini kaybedip etmediği, bireyin o andaki sürüş ehliyetini belirleyebilecek dikkat, algı, denge, refleks, psikomotor ve nöromotor koordinasyon gibi nörolojik, nistagmus, akomadasyon, görme gibi oftalmolojik ve genel durumunun tespitine yönelik detaylı dahili muayenesine yönelik tıbbi verilerin değerlendirilmesi ile mümkün olabileceği;
+Aşırı alkollü olup, alkolün etkisiyle koorporasyon ve oryantasyonu tam olmayan, sürücü belgesiz sanığın bölünmüş yolda ... geçişi için kullanılmaması gereken orta refüj üzerinden karşıya geçmeye çalışırken orta refüje düşmesi şeklinde gelişen olayda sanığın üzerine atılı suçun oluştuğu nazara alınmaksızın yasal ve yeterli olmayan gerekçe ile beraate karar verilmesi,
+İsabetsiz olup, Üst ve Mahalli Cumhuriyet Savcılarının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün isteme uygun olarak BOZULMASINA, 19.10.2011 tarihinde oybirliğiyle karar verildi.
