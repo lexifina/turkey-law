@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16013 E. , 2011/20897 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık-Sahtecilik
+HÜKÜM : Sanıkların a-765 sayılı TCK 504/3 , 61/1,522, 59, maddeleri gereğince, 2 ay 7 gün hapis ve 31.YTL adli para cezası
+b-765 sayılı TCK 342/3, 59, maddeleri gereğince,1 yıl 3 ay hapis, içtima ile neticeten 1 yıl 5 ay 7'şer gün hapis ve 31'er .YTL adli para cezası ile mahkumiyetlerine
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanıklara yüklenen “aslın vücudunu farz ederek resmi belgenin suretinde sahtecilik” ile "dolandırıcılık” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımlarının, kesici son usuli işlem olan sanıkların mahkumiyetlerine karar verildiği 26.01.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. ve CMK.nun 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 19.10.2011 gününde oybirliği ile karar verildi.
