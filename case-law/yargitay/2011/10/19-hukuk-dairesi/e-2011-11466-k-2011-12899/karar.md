@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11466 E. , 2011/12899 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili , müvekkilince davalıdan satın alınacak mala karşılık her biri 5.625'er TL tutarlı dört adet çekin keşide edilerek teslim edildiğini, sonrasında 4.511 TL fatura kapsamında mal teslim edilerek ilk çekin tahsil edilmesine rağmen bakiye mal tesliminin gerçekleştirilmediğini, buna rağmen davalının kalan üç çekten iki tanesini müvekkili aleyhine iki ayrı takibe konu yaptığını ve müvekkilini zor durumda bıraktığını belirterek, bedelsiz kalan çeklerden dolayı müvekkilinin, davalıya borçlu olmadığının tespitine, çeklerin iptaline ve %40 oranında tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında alım satım ilişkisi bulunmadığını davacı yanın borçlarına karşılık çekleri verdiğini bildirerek, davanın reddi gerektiğini savunmuştur.
+Mahkemece; davalı şirket yetkilisi ...'in hazırlık soruşturması sırasında Cumhuriyet Savcılığında verdiği beyanında yanlar arasındaki satım ilişkisini doğruladığı ve davaya konu çekler karşılığında mal tesliminin gerçekleşmediğinin anlaşıldığından bahisle davanın kabulüne, iki ayrı takibe konu iki adet çekten dolayı davacının davalıya borçlu bulunmadığının tespitine, davalının kötüniyetli olduğu kanıtlanamadığından davacının tazminat isteminin ise reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerince yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 19.10.2011 gününde oybirliğiyle karar verildi.
