@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2008/17648 E. , 2011/17778 K.
+
+"İçtihat Metni"
+2918 sayılı Karayolları Trafik Kanununun 65/b. maddesine aykırılıktan ...'na ait 34 ... plakalı aracın 2.253,00 yeni Türk lirası idari para cezası ile cezalandırılmasına dair Gebze Trafik Denetleme Şube Müdürlüğünce düzenlenen 23.11.2007 tarihli ve 666084 sayılı trafik ceza tutanağına yönelik başvurunun kabulü ile idari yaptırım kararının kaldırılmasına ilişkin Gebze 1. Sulh Ceza Mahkemesinin 11.01.2008 tarihli ve 2007/154-154 müteferrik sayılı kararına vaki itirazın kabulüne dair Gebze Ağır Ceza Mahkemesinin 12.02.2008 tarihli ve 2008/109 müteferrik sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 04.11.2008 gün ve 55082 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 26.11.2008 gün ve KYB. 2008-238252 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+1) Gebze 1. Sulh Ceza Mahkemesinin 11.01.2008 tarihli ve 2007/154-154 müteferrik sayılı kararı ile ilgili olarak;
+2918 sayılı Karayolları Trafik Kanununun 65.maddesindeki "Araçların yüklenmesinde yönetmelikte belirtilen ölçü ve esaslara aykırı olarak ...
+b) Taşıma sınırı üstünde yük alınması veya taşıma sınırı aşılsın veya aşılmasın dingil ağırlıklarını aşacak şekilde yüklenmesi yasaktır.
+Birinci fıkranın (a) bendi hükümlerine uymayanlar 50 Türk Lirası, (c), (g), (h), (i) ve (J) bentleri hükümlerine uymayanlar 100 Türk Lirası, (d) ve (e) bentlerindeki hükümlere uymayanlar 200 Türk Lirası, (b) ve (f) bentlerine uymayan işletenler 1.000 Türk Lirası, (b) ve (f) bentlerine aykırı yük gönderenler 2.000 Türk Lirası idari para cezası ile cezalandırılırlar." hükmüne göre, söz konusu sınır üstü aşırı yük taşımanın cezalandırılacağı öngörülmüş olup,
+Bu cezaların kimin tarafından verileceği, Karayolları Trafik Yönetmeliğinin 161.maddesinde"
+Karayolları Trafik Kanununda yazılı trafik suçlarını işleyenler hakkında;
+a) Emniyet Genel Müdürlüğünün;
+1) Trafik zabıtası personeli,
+2) Bu Yönetmeliğin 7 nci maddesindeki esaslara uygun olarak diğer birimlerdeki emniyet hizmetleri sınıfı personeli,
+b) Jandarma Genel Komutanlığının bu Yönetmeliğin 8 inci maddesi esaslarına göre yetkili kıldığı personeli, tarafından suç veya ceza tutanağı düzenlenir." şeklinde düzenlenmiş olup Gebze İlçe Emniyet Müdürlüğü Trafik Tescil ve Denetleme Büro Amirliğinin bu konuda ceza verme yetkisi olduğu gözetilmeden yazılı şekildeki gerekçeyle idari yaptırım kararının kaldırılmasına karar verilmesinde,
+2) Gebze Ağır Ceza Mahkemesinin 12.02.2008 tarihli ve 2008/109 müteferrik sayılı kararı ile ilgili olarak;
+5326 sayılı Kabahatler Kanununun 28. maddesinin 10. fıkrasındaki "İkibin Türk Lirası dahil idari para cezalarına karşı başvuru üzerine verilen kararlar kesindir." hükmüne rağmen Gebze İlçe Emniyet Müdürlüğü Trafik Tescil ve Denetleme Büro Amirliğince verilen idari para cezasının 1.078,00 yeni Türk lirası olduğu ve 2.000,00 yeni Türk lirasının altında bulunduğu, sulh ceza mahkemesince verilen kararın ise kesin olduğu gözetilmeden bu konuda karar verilmesine yer olmadığına karar verilmesi yerine yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+İdari para cezasının miktarına göre itiraz üzerine Sulh Ceza Mahkemesince verilen kararın kesin olduğu, İlçe Emniyet Müdürlüğünün karara itiraz hakkının da bulunmadığı gözetilerek yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Gebze 1. Sulh Ceza Mahkemesinin 11.01.2008 gün 2007/154 E. Müt, 2007/154 K. Müt ve Gebze Ağır Ceza Mahkemesinin 12.02.2008 gün 2008/109 Müt. sayılı kararlarının 5271 sayılı CMK.nın 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 19.10.2011 günü oybirliğiyle kara verildi.
