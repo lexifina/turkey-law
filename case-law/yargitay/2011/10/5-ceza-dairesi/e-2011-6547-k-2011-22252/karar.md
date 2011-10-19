@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6547 E. , 2011/22252 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Gaziantep 4. Ağır Ceza Mahkemesi ve Gaziantep 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 12. Asliye Ceza Mahkemesinin 15/12/2010 gün ve 2010/227 E, 2010/1097 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
