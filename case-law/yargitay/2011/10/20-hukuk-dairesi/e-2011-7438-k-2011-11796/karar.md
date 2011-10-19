@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7438 E. , 2011/11796 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... ilçesi ... köyü 161 ada 6 parsel sayılı 546,99 m2 yüzölçümündeki taşınmaz fındık bahçesi niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalı adına tespit edilmiştir. Davacı ... Yönetimi taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne çekişmeli taşınmazın 25/08/2010 havale tarihli teknik bilirkişi rapor ve krokisinde (A) harfi ile işaretli 260,36 m2'lik kısmının kadastro tesbitinin iptaliyle orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, aynı raporda (B) harfi ile işaretli 286,63 m2'lik kısmının davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından (B) harfiyle işaretli bölümüne yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (B) ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/10/2011 gününde oybirliği ile karar verildi.
