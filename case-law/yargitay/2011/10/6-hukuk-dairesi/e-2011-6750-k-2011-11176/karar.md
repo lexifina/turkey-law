@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/6750 E. , 2011/11176 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, tek parça taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece satış yoluyla ortaklığın giderilmesine karar verilmiş hükmü davalılardan ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip Ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu edilen ve satışına karar verilen taşınmazın 1/10 payı tapuda ... kızı... Koşmadur adına kayıtlıdır. Tapu paydaşlarından ... kızı...'nin dosyaya sunulan mirasçılık belgelesinde soyadının Koşdurma olarak yazıldığı görülmektedir. Bu durumda mahkemece tapu paydaşı ... kızı... Koşmadur ile mirasçılık belgesinde adı geçen ...'nın aynı kişi olup olmadığı üzerinde durularak bu çelişkinin giderilmesinden sonra işin esası hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.10.2011 tarihinde oybirliğiyle karar verildi.
