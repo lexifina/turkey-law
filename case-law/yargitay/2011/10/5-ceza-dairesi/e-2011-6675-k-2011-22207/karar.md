@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6675 E. , 2011/22207 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ...'ün yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle, Kumluca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kumluca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 04.02.2011 gün ve 2011/19 E. 2011/13 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
