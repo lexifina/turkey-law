@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6676 E. , 2011/22219 K.
+
+"İçtihat Metni"Taksirle ölüme ve yaralamaya neden olmak suçundan sanık ...'in yapılan yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle, Kumluca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kumluca Asliye Ceza Mahkemesinin 27.05.2010 gün ve 2009/39 E. 2010/319 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
