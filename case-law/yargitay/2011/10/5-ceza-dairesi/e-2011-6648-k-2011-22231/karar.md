@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6648 E. , 2011/22231 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlamak suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesi ve Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 2. Asliye Ceza Mahkemesinin 16/04/2010 gün ve 2008/1073 E, 2010/621 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
