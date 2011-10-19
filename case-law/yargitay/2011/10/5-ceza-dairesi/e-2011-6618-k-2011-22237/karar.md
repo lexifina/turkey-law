@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6618 E. , 2011/22237 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Adana 2. Ağır Ceza Mahkemesiyle Adana 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Ağır Ceza Mahkemesinin 02/02/2011 gün ve 2011/72 E, 2011/25 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
