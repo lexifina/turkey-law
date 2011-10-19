@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7109 E. , 2011/22195 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'un itirazının incelenmesi sırasında; Kocaeli 5. Sulh Ceza Mahkemesiyle, Sakarya 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Kocaeli 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 2. Ağır Ceza (Sakarya 3. Sulh Ceza Mahkemesi yerine verilen yetkisizlik kararına ilişkin olmak üzere) Mahkemesinin 28.12.2010 gün ve 2010/1329 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
