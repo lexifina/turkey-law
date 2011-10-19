@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11895 E. , 2011/12901 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında akdedilen yemek hizmeti sözleşmesi kapsamında müvekkilinin yemek almayarak sözleşmeyi haksız şekilde feshettiğinden bahisle bir adet yemek bedeli faturası ve cezai şart alacağının tahsili için davalı yanca müvekkili aleyhine takip başlatılmış ise de bu iddiaların doğru olmadığını, zira davalı tarafın yemek teslim etmeyerek akdi ihlal ettiğini ve bu eylemiyle kendisinin sözleşmeyi feshettiğini ayrıca müvekkilinin ödenmemiş fatura borcu da bulunmadığını bildirerek, müvekkilinin davalıya borçlu olmadığının tesbitine ve %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının sözleşme hükümlerine aykırı davranarak akdi haksız şekilde feshettiğini ve bir adet fatura borcunu da ödemediğini bildirerek davanın reddi gerektiğini savunmuş ve %40 oranındaki tazminatın davacıdan tahsilini istemiştir.
+Mahkemece; benimsenen bilirkişi raporu doğrultusunda davacının bir adet yemek bedeli faturasını ödemediğinin ve akdi haksız şekilde feshi sonucu davalı tarafın cezai şart alacağının oluştuğunun da kanıtlandığı gerekçesiyle davanın reddine, takibe konu fatura alacağı ve cezai şart alacağının toplamına dair tutarın %40'ı oranındaki 2140 TL tazminatın davacıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava dosyasında ihtiyati tedbir kararı alınmış ise de, infaz edilmediği görülmektedir. Bu durumda tedbir kararı nedeniyle alacaklının alacağına kavuşmasının geciktirilmesi halinden söz edilemeyeceğinden, somut olayda davacı alacaklı yararına tazminata hükmedilmemesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine,(2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 19.10.2011 gününde oybirliğiyle karar verildi.
