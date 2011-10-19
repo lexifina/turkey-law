@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7088 E. , 2011/22193 K.
+
+"İçtihat Metni"Güveni kötüye kullanmak suçundan sanık ...'in yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle, İzmir 13. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 13. Sulh Ceza Mahkemesinin 10.11.2010 gün ve 2010/1932 E. 2010/1346 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
