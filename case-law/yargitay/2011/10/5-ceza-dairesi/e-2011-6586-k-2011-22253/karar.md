@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6586 E. , 2011/22253 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ile ...'un yargılanmaları sırasında; Salihli 2. Asliye Ceza Mahkemesi ve Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 10/01/2011 gün ve 2011/15 E, 2011/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
