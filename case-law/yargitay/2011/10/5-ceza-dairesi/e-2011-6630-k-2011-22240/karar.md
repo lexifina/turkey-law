@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6630 E. , 2011/22240 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 29. Asliye Ceza Mahkemesinin 27/12/2010 gün ve 2009/1154 E, 2010/461 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
