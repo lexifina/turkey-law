@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2480 E. , 2011/12864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tanıma ve tenfiz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasında ... alım satımına ilişkin 22.7.2008 ve 14.10.2008 tarihli sözleşmelerin akdedildiğini, müvekkilinin sözleşmeler gereğince yükümlülüklerini yerine getirmesine rağmen davalının edimlerini yerine getirmediğini, sözleşmede yer alan tahkim şartına istinaden müvekkilinin uluslararası ... Birliği Hakem Mahkemesine başvurduğunu, tahkim heyeti tarafından verilen kararın kesinleştiğini belirterek 17.8.2009 tarihli Hakem Kararının tanınmasını ve tenfizini talep ve dava etmiştir.
+Davalı vekili; tahkim yargılamasıyla ilgili işlemlerin müvekkiline tebliğ edilmediğini müvekkilinin savunma hakkının ihlal edildiğini savunarak davanın reddini istemiştir.
+Mahkemece; taraflar arasında imzalanan alım-satım sözleşmelerinde sözleşmelerle ilgili uyuşmazlıkların İnternational ... limited yönetmeliğinde yazılı hükümler uyarınca tahkim yolu ile çözülmesinin kabul edildiği, tahkim kurulu tarafından davalı adına hareket etmek üzere hakem belirlendiği, davalının tahkim kurulundaki davacıya cevap gönderdiği, nihai kararın davalıya internet yoluyla tebliğ edildiği, ayrıca 24.8.2009 tarihli tutanakla tahkim kurulu kararının davalıya elden teslim edildiği, davalının itiraz hakkını kullanmadığı, taraflar açısından nihailiği ve bağlayıcılığı kesinlik kazanan İngiliz hakem mahkemesi kararının İngiliz Tahkim Hukuku ve Türk Hukuku açısından tenfiz edilebilme niteliğini kazandığı gerekçesiyle davanın kabulüne, Uluslararası ... Birliği Hakem Mahkemesince verilmiş ve kesinleşmiş olan 17.08.2009 tarihli hakem kararının tenfizine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.10.2011 gününde oybirliğiyle karar verildi.
