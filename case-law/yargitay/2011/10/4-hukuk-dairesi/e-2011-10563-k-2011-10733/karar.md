@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/10563 E. , 2011/10733 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... ... tarafından, davalı ... ve ... aleyhine 20/09/2004 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/07/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılar vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince:
+Dava, haksız eylem nedeniyle uğranılan zararın rücuen ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davacı ve davalılar tarafından temyiz olunmuştur.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiş, kabul ve ret oranına göre hesaplanan yargılama giderleri eksik hesaplanarak hüküm altına alınmıştır. Yargılama giderlerinden hangi tarafın hangi miktardan ve hangi oranda sorumlu olacağı tereddüde yer vermeyecek biçimde hüküm kısmında eksiksiz olarak belirtilmelidir. Açıklanan nedenlerle davacı tarafça yapılan yargılama giderinin eksik hesaplanarak hüküm altına alınmış olması doğru değildir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hükmün yargılama giderine ilişkin 5. bendindeki; “…ücretinden oluşan toplam 360 TL…” söz dizisinin silinerek yerine “… ile bozma öncesi yapılan 207 TL yargılama giderinden oluşan toplam 567 TL…” söz dizisinin eklenmesine, “…216 TL..” rakamının silinerek yerine “..340 TL…”, “…144 TL…” rakamının silinerek yerine “…227 TL…” rakamının yazılmasına, davalıların tüm, davacının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 19/10/2011 gününde oybirliğiyle karar verildi.
