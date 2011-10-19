@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6551 E. , 2011/22243 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ün yargılanması sırasında; Diyarbakır 2. Ağır Ceza Mahkemesi ve Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Ağır Ceza Mahkemesinin 15/02/2010 gün ve 2009/467 E, 2010/71 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
