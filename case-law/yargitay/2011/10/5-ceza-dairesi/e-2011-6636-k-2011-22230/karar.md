@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6636 E. , 2011/22230 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yargılanması sırasında; Samsun 5. Asliye Ceza Mahkemesi ve Van 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 3. Asliye Ceza Mahkemesinin 11/11/2010 gün ve 2010/691 E, 2010/306 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
