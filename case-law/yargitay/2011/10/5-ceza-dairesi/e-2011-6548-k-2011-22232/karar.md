@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6548 E. , 2011/22232 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ile ...'ın yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesi ve Şanlıurfa 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 20/01/2011 gün ve 2010/285 E. 2011/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2011 tarihinde oybirliğiyle karar verildi.
