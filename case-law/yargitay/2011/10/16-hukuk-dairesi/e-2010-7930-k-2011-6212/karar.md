@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7930 E. , 2011/6212 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 37 parsel sayılı 18062,90 metrekare yüzölçümündeki taşınmaz, aynı kuvvette iki tapu kaydının bulunması nedeni ile malikinin belirlenmesi için Kadastro Kanunu'nun 10. maddesi gereğince Kadastro Komisyonu tarafından Kadastro Mahkemesine devredilmiştir. Mahkemece yapılan yargılama sonunda, fen bilirkişisinin rapor ve krokisinde çekişmeli taşınmazın sarıya boyalı olarak gösterilen 7200 metrekare yüzölçümündeki bölümünün payları da gösterilmek suretiyle Hikmet Şeref mirasçıları adına aynı rapor ve krokide (A) harfi ile gösterilen geriye kalan 10862,90 metrekare yüzölçümündeki bölümünün Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı-davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu taşınmazın temyize konu edilen 7200 m2'lik bölümünün, davalı tarafın dayandığı, Hazinenin temliki ile oluşan tapu kaydı kapsamında kaldığının anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.10.2011 gününde oybirliği ile karar verildi.
