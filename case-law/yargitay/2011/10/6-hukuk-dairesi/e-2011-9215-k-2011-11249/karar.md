@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/9215 E. , 2011/11249 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan.... tarafından temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Temyiz isteminde bulunan davalı ..... 16.2.2007 tarihli temyiz dilekçesi ile hükümden 9.2.2007 tarihinde haberdar olduğundan bahisle temyiz isteminde bulunmuş ise de, davalıya hükmün 27.3.1996 tarihinde ilanen tebliğ edilmiş olduğu, ayrıca adı geçen davalının dosya arasında bulunan kendi imzasını taşıyan belgelerde 24.3.2006 tarihinde "yargılamanın iadesi" talebinde bulunduğunu açıkca ifade etmesi karşısında temyiz dilekçesinin tebliğ (öğrenme) tarihlerinden itibaren sekiz günlük yasal süre geçtikten sonra 16.2.2007 tarihinde verilmiş olduğu anlaşıldığından 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 432/4.maddesi ve 1.6.1990 gün 1989/3,1990/4 sayılı İçtihadı Birleştirme Kararı gereğince temyiz isteminin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.10.2011 tarihinde oybirliğiyle karar verildi.
