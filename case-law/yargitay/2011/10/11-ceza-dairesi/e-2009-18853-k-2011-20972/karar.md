@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18853 E. , 2011/20972 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/1, 59.maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına dair
+
+Sanığın tanık Ali Eriste’nin yeminli beyanından suça konu 15.11.1999 keşide tarihli çeki keşide tarihinden 1 ay önce düzenleyip verdiğinin anlaşılması karşısında gerekçeli karar başlığında yanlış gösterilen suç tarihinin 15.10.1999 nüfusa kayıtlı olduğu köyün adının da nüfus kaydına göre “Akkise” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, inceleme tarihinde yürürlükte bulunan ve sanık lehine olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 15.10.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.10.2011 gününde oybirliğiyle karar verildi.
