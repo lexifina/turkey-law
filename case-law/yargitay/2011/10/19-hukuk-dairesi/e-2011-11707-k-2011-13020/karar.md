@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11707 E. , 2011/13020 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, 10.03.2007 tarihli 3.000 TL. bedelli çekin müvekkiline keşide edildiğini, çekin yasal hamili ... tarafından kaybedilmesi üzerine zayi nedeniyle iptal davası açıldığını, yargılama sonunda çekin iptaline karar verildiğini, daha sonraki bir tarihte davalının müvekkili aleyhine bahse konu çeke dayalı takip başlattığını, çekin davalı eline nasıl geçtiğinin müvekkilince bilinmediğini, taraflar arasında alacak borç ilişkisi bulunmadığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının 13.10.2006 tarihinde bankaya TTK’nun 711/3. maddesi uyarınca çekin elinden rızası hilafına çıktığını belirterek ödemeden men talimatı verdiğini, 09.02.2007 tarihinde ise dava dışı ... tarafından çek iptal davası açıldığını davacının amacının çeki ödememek olduğunu, davacının akdi ilişki çerçevesinde çeki müvekkiline verdiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, yapılan yargılamaya ve toplanan delillere göre, davacının çekte keşideci olduğu, imzasını inkar etmediği, borçlu olmadığı yönündeki iddiasını usulüne uygun delillerle kanıtlayamadığı, taraflar arasında hukuki ilişki bulunması sebebiyle iptal kararının tarafları bağlamayacağı ve davacının kötü niyetli olduğu gerekçeleriyle davanın reddine ve %40 oranındaki tazminatın davacıdan alınarak davalıya ödenmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 20.10.2011 gününde oybirliğiyle karar verildi.
