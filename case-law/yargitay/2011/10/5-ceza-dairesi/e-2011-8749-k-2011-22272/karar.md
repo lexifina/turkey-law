@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8749 E. , 2011/22272 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Görele Asliye Ceza Mahkemesinden verilen 23/10/2007 gün ve 2004/99 Esas, 2007/154 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+765 sayılı TCK.nun 274/1. maddesinde hapis cezası ile birlikte adli para cezası da öngörülmesine rağmen yalnız hapis cezasına hükmedilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 20/10/2011 tarihinde oybirliğiyle karar verildi.
