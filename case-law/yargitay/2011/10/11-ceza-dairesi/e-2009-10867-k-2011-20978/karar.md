@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/10867 E. , 2011/20978 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1 mad göre 2 yıl hpc
+
+Daha önce kasıtlı suçtan kesinleşmiş mahkûmiyetlerinin bulunması nedeniyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK.nun 342/1 maddesinde 2 yıldan 8 yıla kadar ağır hapis, 5237 sayılı TCK.nun 204/1 maddesinde ise 2 yıldan 5 yıla kadar hapis olarak öngörülmesine karşın, temel cezanın alt sınırdan tayini halinde kararda gösterilmemiş olsa bile 5237 sayılı TCK.nun 53.maddesinde düzenlenen ve kasıtlı suçtan hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı TCK.nunda bulunmadığı ve 5252 sayılı Yasanın 6. maddesi uyarınca kanunlarda öngörülen “ağır hapis” cezalarının “hapis” cezasına dönüştürüldüğü gözetildiğinde 5237 sayılı TCK.nun aleyhe sonuç doğurduğu gözetilmeden, cezanın üst sınır itibariyle 5237 sayılı Yasa hükümlerinin lehe olduğundan bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “5237 sayılı TCK 204/1. maddesi” ibaresi çıkartılarak yerine “765 sayılı TCK.nun 342/1. maddesi” ibaresi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.10.2011 gününde oybirliğiyle karar verildi.
