@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/3435 E. , 2011/20950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Dolandırıcılık suçundan beraatlerine.
+Sahtecilik suçundan TCK 204/1, 204/3, 43/1, 62, 53. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezası, hak yoksunluğu
+
+Suça konu gümrük çıkış beyannamelerinin sahteliği ispat edilinceye kadar geçerli resmi belgelerden olmadıkları cihetle: 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık” suçu yönünden suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçların işlendiği 1997 ve 1998 tarihlerinden, “resmi belgede sahtecilik” suçu yönünden, hüküm tarihinden önce yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 204/1 maddesindeki cezasının miktarına göre tabi olduğu, aynı kanunun 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, 1997 ve 1998 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafileri ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle dolandırıcılık suçu yönünden 765 sayılı TCK.nun 102/4, CMK’nın 223/8, resmi belgede
+sahtecilik suçu yönünden 5237 sayılı TCK’nın 66/1-e, 67/4 ve CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.10.2011 gününde oybirliğiyle karar verildi.
