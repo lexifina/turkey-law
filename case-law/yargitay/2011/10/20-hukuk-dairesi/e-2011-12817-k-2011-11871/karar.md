@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12817 E. , 2011/11871 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+1997 yılında yapılan ek kadastro sırasında ... beldesi ... mahallesi 153 ada 7 parsel sayılı 57.631,84 m2 yüzölçümündeki taşınmaz tahdit içinde iken Hazine adına orman rejimi dışına çıkarıldığından söz edilerek beyanlar hanesine, “Taşınmazın 6831 sayılı Yasanın 2/B madde uygulamasıyla orman sınırları dışına çıkarıldığı, taşınmazın ..., ..., ... ve ...'un zilyetliklerinde olduğu ” açıklaması yazılarak bahçe niteliği ile Hazine adına tespit edilmiş, itiraz edilmeksizin 14.09.1998 tarihinde kesinleşmiştir. Davacı ..., çekişmeli taşınmazın zilyetlerinden ¼ pay sahibi ...'ın payını 01.09.2000 tarihinde zilyetliğin devri sözleşmesiyle satın aldığı ve o tarihten bu yana taşınmazı kullandığının tesbitine karar verilmesi istemiyle dava açmıştır. Mahkemece, davacının devir sözleşmesine tutunarak zilyetliğin devrinin gerçekleştiğinin tesbitine yönelik olduğundan dava konusunun değeri itibariyle davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava, zilyetliğin devri sözleşmesiyle zilyet olunduğunun tesbiti istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1942-1943 yılları arasında yapılıp kesinleşen orman kadastrosu, 26.12.1980 tarihinde ilan edilerek kesinleşen aplikasyon ve 1744 sayılı Yasanın 2. madde uygulaması, 1996 yılında yapılıp kesinleşen 3302 sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 20/10/2011 gününde oybirliği ile karar verildi.
