@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/91 E. , 2011/6239 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 123 ada 99 parsel sayılı taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın 1/2 payının davalı ..., 1/4'er payının ... ve davacı ... adlarına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava konusu 123 ada 99 parsel sayılı taşınmazın ortak miras bırakan ... ... terekesine ait taşınmaz ve taşınırların satışından elde edilen gelirle 10.4.1963 tarihinde ... terekesi adına davalı ... tarafından satın alındığı, dava konusu taşınmazın ... ... mirasçıları tarafından müştereken tespit tarihine kadar birlikte zilyet edildiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hüküm yerinde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı ...'in yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davalıdan alınmasına, 20.10.2011 gününde oybirliği ile karar verildi.
