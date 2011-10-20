@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7270 E. , 2011/6250 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece bozma kararına uyulmuştur. Kural olarak bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına kazanılmış hak aynı doğrultuda işlem yapılması yolunda yerel mahkeme için zorunluluk doğar. Öte yandan bozma dışında kalan yönler ise kesinleşir. Mahkemece bozma kararına uyulduğu halde gerekleri tam olarak yerine getirilmemiştir.
+O halde hükmüne uyulan bozma kararı çerçevesinde araştırma, soruşturma ve uygulama yapılmalı, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir. Mahkemece bozma kararına uyulduğu halde gerekleri tümü ile yerine getirilmeden ve aktarılan davanın kapsamı da yöntemine uygun şekilde belirlenmeden yazılı şekilde hüküm kurulması isabetsiz, davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 20.10.2011 gününde oybirliği ile karar verildi.
