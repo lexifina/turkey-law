@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1565 E. , 2011/6093 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm taraf vekillerince temyiz edilmiş, davacı-k.davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Avukat ... ile davalı -k.davacı vekili ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre taraf vekillerinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 825,00’er TL duruşma vekillik ücretinin taraflardan karşılıklı olarak alınarak Yargıtay’daki duruşmada vekille temsil olunan diğer tarafa verilmesine, aşağıda yazılı bakiye 3.225,20 TL temyiz ilam harcının temyiz eden davacı-k.davalı ... İnş.San.Tic.Ltd.Şti.'den, bakiye 575,60 TL temyiz ilam harcının temyiz eden davalı-k.davacı ... Konut Yapı Kooperatifi'nden alınmasına, 20.10.2011 gününde oybirliğiyle karar verildi.
