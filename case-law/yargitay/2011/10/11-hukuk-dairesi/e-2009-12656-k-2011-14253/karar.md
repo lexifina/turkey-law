@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2009/12656 E. , 2011/14253 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 17/03/2009 tarih ve 2007/150-2009/76 sayılı kararın Yargıtayca incelenmesi duruşmalı olarak davacı vekili tarafından istenmiş olmakla, duruşma için belirlenen 11/10/2011 gününde davacı avukatı.... ile davalı Banvit Bandırma Vitaminli Yem Sanayi A.Ş. avukatı ..... geldiler, davetiye tebliğine rağmen davalı TPE vekili duruşmaya gelmediğinden, temyiz dilekçesinin süresinde verildiği anlaşıldıktan ve duruşmada hazır bulunan taraf avukatları dinlenildikten sonra, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakılmıştı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının “körpe kokteyl + şekil” ibareli marka başvurusuna müvekkiline ait “pınar+şekil”, “pınar kokteyl köfte + şekil” ve “kokteyl” ibareli markaları ile iltibasa neden olacak şekilde benzer olduğu gerekçesiyle davalı TPE Başkanlığına itiraz edildiğini, ancak itirazın Yeniden İnceleme ve Değerlendirme Kurulu tarafından reddedildiğini, oysa davalının başvurusunu yaptığı markanın müvekkiline ait markalar ile iltibasa neden olacak şekilde benzer olduğunu ileri sürerek, TPE Yeniden İnceleme ve Değerlendirme Kurulu’nun 2007-M–1145 sayılı kararının iptalini ve davalı adına tescil edilen markanın hükümsüzlüğünü talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacıya ait markalar ile davalının başvurusunu yaptığı markanın iltibasa neden olacak şekilde benzer olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir edilen 825.00 TL duruşma vekalet ücretinin davacıdan tahsili ile davalı Banvit Bandırma Vitaminli Yem Sanayi A.Ş' ne ödenmesine, aşağıda yazılı bakiye 02,80 TL temyiz ilam harcının temyiz edenden alınmasına, 20/10/2011 tarihinde oybirliğiyle karar verildi.
