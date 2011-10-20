@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9546 E. , 2011/6171 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 8 parsel sayılı 9.450 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar ... ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan meni müdahale davası ile davacı ... ve arkadaşları tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davasının birleştirilerek yapılan yargılaması sırasında davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle dosya Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davacı ...'ün davasının kabulüne, davacılar ... ve arkadaşları davasının reddine, çekişmeli 114 ada 8 parsel sayılı taşınmazın ... adına tesciline karar verilmiş; hüküm, davalı-davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.10.2011 gününde oybirliği ile karar verildi.
