@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2011/2394 E. , 2011/9532 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+...
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Sigorta AŞ vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı taraf aracının, müvekkiline ait araca çarparak hasarlanmasına sebebiyet verdiğini, davalı sürücünün kazada %100 kusurlu olduğunu belirterek 3.250 TL hasar bedelinin kaza tarihinden işleyecek reeskont faizi ile davalılardan tahsilini talep etmiştir.
+Davalı ... anlaşmalı maddi hasarlı trafik kazası tutanağının ve içeriğinin doğru olduğunu, davacı aracına arkadan çarptığını, kaza süsü verilmediğini belirterek zararın davalı ... şirketince karşılanması gerektiğini savunmuştur.
+Davalı ... Sigorta AŞ vekili, müvekkiline trafik sigortalı aracın kaza tarihinden, 5 gün önce 27.5.2009 tarihinde poliçesinin yaptırıldığını ve tramer kayıtlarına göre uzun süre poliçe yaptırılmadığının tesbit edildiğini, ayrıca sigortalı aracın mağdur araç olarak 28.5.2009 tarihinde, dava konusu olaydan 4 gün önce karıştığı kaza neticesinde dava dışı ... Sigorta AŞ'de hasar dosyası açtırdığını, davaya konu kaza ile zikredilen kazada sigortalı araçta oluşan hasarın birebir aynı olduğunu, dava konusu trafik kazasının gerçekte olmadığını, kaza süsü verildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile 3.000 TL tazminatın davalı ...'den kaza tarihinden davalı ... Sigorta AŞ'den 15.6.2009 temerrüt tarihinden işleyecek yasal faizi ile davalılardan tahsiline karar verilmiş; hüküm, davalı ... Sigorta AŞ vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir
+usulsüzlük bulunmamasına, davalı aracının dava dışı .. plakalı araçla 28.5.2009 tarihinde çarpıştığı iddiası ile ilgili olayın ... Sigorta AŞ'ne ihbar tarihinin 1.6.2009 saat 13,15'te; bir başka ifadeyle dava konusu trafik kazasının meydana geldiği 1.6.2009 saat 12,30'dan sonraki bir saatte yapılmış olmasına, davaya konu trafik kazası ile davacı aracında oluşan hasarların birbiriyle uygun bulunmasına göre davalı ... Sigorta AŞ vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 178,20 TL peşin harcına onama harcına mahsubuna 20.10.2011 gününde oybirliğiyle karar verildi.
