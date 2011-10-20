@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2043 E. , 2011/6087 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Hazinesi ile davalı-k.davacı ... İnş. San. Tic. A.Ş. arasındaki davadan dolayı İstanbul 11. Asliye Ticaret Mahkemesince verilen 26.05.2009 gün ve 2005/535-2009/260 sayılı hükmü bozan Dairemizin 29.12.2010 gün ve 2009/6159-2010/7328 sayılı ilamı aleyhinde davacı-k.davalı ... Hazinesi vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacı-k.davalı ... Hazinesi'ne yükletilmesine, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanunu'nun 13. maddesine eklenen (J) bendi gereğince davacı-k.davalı ...'den harç alınmasına yer olmadığına, 20.10.2011 gününde oybirliğiyle karar verildi.
