@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2011/7908 E. , 2011/16023 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 15.000,00 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili; Çankaya İlçesi, ... Mahallesi 25 parselde kayıtlı, 18 numaralı bağımsız bölümün 22/06/1999 tarihinde muvazaalı olarak dava dışı ... tarafından davalıya satıldığını, ... 1. Asliye Hukuk Mahkemesinin 1999/594 esas sayılı tapu iptali ve tescili davasının sonunda tapu kaydının iptaline ve davacı adına tesciline karar verildiğini , davalının bu süre içindeki kullanımı iyi niyetli olmadığından, dava tarihinden geriye doğru 25/10/2005 'den 27/10/2010 tarihine kadar 5 yıllık mahrumiyet karşılığı 15.000 TL ecrimisilin tahsilini talep ve dava etmiştir.
+Davalı vekili, 1. Asliye Hukuk Mahkemesinin 6.727,62 TL 'nın ödenmesi şartıyla tapu iptali ve tescile hükmettiğini, davalının fuzuli şagil olmadığının hapis hakkı bulunduğunu savunmuş davanın reddini istemiştir.
+Mahkemece, davalının fuzuli şagil olmadığı, alacak hakkına dayanarak taşınmazda oturma hakkı bulunduğu, davadan iki gün önce bedel ödendiği halde geriye doğru 5 yıllık ecrimisil istendiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Haksız işgal tazminatı (ecrimisil), taşınmaz üzerinde zilyetliği bulunmayan malik tarafından, taşınmaza bir hakka, diğer bir deyişle malike karşı ileri sürülebilir bir hakka dayanmadan iyiniyet olmaksızın, zilyet olan kimseye karşı yöneltilebilen bir talep ve dava türüdür (HGK.1.11.2000,2000/3-1341-1584).
+TMK.nun 995. maddesi uyarınca: “İyiniyetli olmayan zilyet, geri vermekle yükümlü olduğu şeyi haksız alıkoymuş olması yüzünden hak sahibine verdiği zararlar ve elde ettiği veya elde etmeyi ihmal eylediği ürünler karşılığında tazminat ödemek zorundadır.
+Somut olayda, davacının davalı alacağına karşılık ipotek verdiği davaya konu taşınmazı borçlu ile anlaşan davalının muvazaalı satış işlemi ile satın aldığı sabit olmuş, bu nedenle davacının açtığı tapu iptal ve tescil davası kabul edilmiştir. O nedenle davalının, davacıya ait taşınmazı geçersiz satış ile kullanan kötüniyetli kişi olduğu gibi, bu kullanım geçerli tapu kaydına ve mülkiyet hakkına da dayanmamaktadır.
+Ayrıca davacı, davalının alacağı olarak hesap edilen 7.727,62 TL’yi tapu iptal tescil davasının açıldığı 6.12.2001 tarihinden başlatılan 14.730,00 TL işlemiş faizi ile birlikte ödediğine göre, “para faizsiz yer (ev) kirasız olur" ilkesi burada uygulanamayacağından davacının ecrimisil talebinin bu esaslar gözetilerek bilirkişi raporu alınmak suretiyle belirlenen kısım için davanın kabulü gerekirken, yanılgılı gerekçe ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 20.10.2011 tarihinde oybirliğiyle karar verildi.
