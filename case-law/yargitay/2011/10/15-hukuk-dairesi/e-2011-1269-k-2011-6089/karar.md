@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1269 E. , 2011/6089 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Tur. Gıda San. ve Tic. Şti. ile davalılar 1-... İnş. Mak. Müh. Taah. ve Gıda Mad. San. Tic. Ltd. Şti., 2-... Konut Yapı Kooperatifi arasındaki davadan dolayı İstanbul 4. Asliye Ticaret Mahkemesince verilen 27.11.2008 gün ve 2005/397-2008/631 sayılı hükmü onayan Dairemizin 26.10.2010 gün ve 2010/4451-2010/5731 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 20.10.2011 gününde oybirliğiyle karar verildi.
