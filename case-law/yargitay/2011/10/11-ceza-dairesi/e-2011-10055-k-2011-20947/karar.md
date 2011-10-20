@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10055 E. , 2011/20947 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 102/4 ve 104/2 mad göre zamanaşımı nedeniyle ortadan kaldırılmasına dair
+
+1995 yılında S.S Balkan Birlik Yapı Kooperatifinin yönetim kurulu üyeleri olan sanıkların 17.02.1995 tarihli yönetim kurulu kararına daha sonradan ekleme yaparak ekleme yapıldığı tarihte ölmüş olan Niyazi Çağlar’ın imzasını sahte olarak atmak suretiyle gerçeğe aykırı yönetim kurulu kararı oluşturdukları iddiası ile resmi belgede sahtecilik suçundan kamu davası açılmış ve mahkemenin kabulünde olduğu gibi yönetim kurulu kararı özel belge niteliğinde ise de; 17.02.1995 tarihli yönetim kurulu kararına yapılan eklemenin hangi tarihte yapıldığı belirlenip sanıkların bu tarihte yönetim kurulu üyesi olup olmadıkları araştırılarak sahteciliğin yapıldığı tarihte yönetim kurulu üyesi olduklarının tespiti halinde eylemlerinin 1163 sayılı Kooperatifler Kanunun 62/ son maddesi uyarınca 765 sayılı TCK’nın 339.(5237 sayılı TCK’nın 204/2) maddesindeki suç kapsamında değerlendirileceği ve anılan suça ilişkin zamanaşımının 765 sayılı TCK’nın 102/3 ve 104/2 maddelerine tabi olacağı gözetilmeden eksik inceleme sonucu kamu davasının 765 sayılı TCK’nın 102/4 ve 104/2. maddeleri uyarınca ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 20.10.2011 gününde oybirliğiyle karar verildi.
