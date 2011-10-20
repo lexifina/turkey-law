@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2011/13450 E. , 2011/16810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 30.11.2010 gün ve 2010/13464 Esas - 2010/20182 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri H.U.M.K.'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Dava konusu taşınmazın imar durumuna ilişkin geri çevirme kararı üzerine dosyaya gönderilen, Siverek Belediye Başkanlığı İmar ve Şehircilik Müdürülüğü'nün 29.06.2011 tarihli yazısı ile, dava konusu taşınmazın fiili imar uygulamasına tabi tutulmadığı anlaşılmış olup, hükme esas alınan bilirkişi raporunda irtifak hakkı karşılığının hesaplanmasında yöntem itibariyle hata yapıldığından, hükmün bozulması gerekirken onandığı anlaşıldığından, davalı idare vekilinin bu yöne ilişkin karar düzeltme isteminin kabulüne, Dairemizin 30.11.2010 gün ve 2010/13464-20182 sayılı onama kararının kaldırılmasına karar verildikten sonra yeniden yapılan incelemede;
+Dava, kamulaştırmasız el atılarak üzerinden enerji nakil hattı geçirilen taşınmazın irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm; davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 11. maddesinin son fıkrası hükmüne göre irtifak hakkı karşılıkları bu hak nedeniyle taşınmazın tamamında meydana gelecek değer kaybıdır. Bu itibarla dava konusu taşınmazın irtifak hakkı kurulmasından önceki tüm değerinin tesbit edilmesi ve bundan sonra enerji nakil hattı nedeniyle taşınmazın tamamında meydana gelecek değer düşüklüğü oranı belirlenerek ve bu orana göre irtifak hakkı karşılığı olarak kabulü ile farklı bedele hükmedilmesi gerekirken, yazılı gerekçelerle enerji nakil hattının geçtiği bölümün bedeline hükmedilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin harcın istek halinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20.10.2011 gününde oybirliğiyle karar verildi.
