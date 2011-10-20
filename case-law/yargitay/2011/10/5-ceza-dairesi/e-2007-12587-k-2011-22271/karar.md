@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/12587 E. , 2011/22271 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 24.03.2006 gün ve 2006/3 Esas, 2006/84 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyulup, delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 20.10.2011 tarihinde oybirliğiyle karar verildi.
