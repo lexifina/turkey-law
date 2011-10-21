@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/11380 E. , 2011/3474 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Karşılıksız çek keşide etme
+Hüküm : Mahkûmiyet
+
+Karşılıksız çek keşide etme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) 3167 sayılı Kanunun 4814 sayılı Kanunla değişik 3. maddesinin 2. fıkrası ile 5. maddesinin 1 ve 2. fıkralarına, ayrıca Türkiye Cumhuriyet Merkez Bankası’nca hazırlanarak 09.04.2003 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2003/1 sayılı Tebliğin geçici 2. maddesine göre; 4814 sayılı Kanunun yürürlüğe girdiği 08.03.2003 tarihinden önce veya sözü edilen Tebliğin yayımını izleyen üçüncü ayın sonu olan 31.07.2003 tarihine kadar düzenlenmiş çeklere vergi kimlik numarasının yazılmamış olmasının “çekin geçerliliğini etkilemeyeceği”, 31.07.2003 tarihinden sonra düzenlenen çeklere vergi kimlik numarasının yazılmamış olması durumunda ise “çekin geçerli olmayacağı” kabul edildiğinden; keşide tarihi 29.06.2004 olan ve üzerinde vergi kimlik numarası bulunmayan çekin, belirtilen dönemde ileri tarihli olarak düzenlenip düzenlenmediği ve muhatap banka tarafından hesap sahibinin elindeki çek defterinin yenisi ile değiştirilip değiştirilmediği araştırılarak, sonucuna göre hukuki durumun belirlenmesi gerekirken, eksik inceleme ile mahkûmiyet kararı verilmesi,
+2) 20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün isteme uygun olarak BOZULMASINA, 21.10.2011 tarihinde oybirliğiyle karar verildi.
