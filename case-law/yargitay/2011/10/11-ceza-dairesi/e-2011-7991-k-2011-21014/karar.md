@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/7991 E. , 2011/21014 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1) Mağdur İbrahim Top'a yönelik işlenen suç nedeniyle: Lehe olduğu değerlendirilen 5237 sayılı TCK.nun 245/1, 43, 168/1-2, 62, 53 maddeleri gereğince sanığın 1 yıl 6 ay 21 gün hapis cezası ve 400 YTL adli para cezası ile cezalandırılmasına. CMK 231. madde gereğince hükmün açıklanmasının geri bırakılmasına .
+2) Mağdur Hasan Akman'a yönelik işlenen suç nedeniyle: Lehe olduğu değerlendirilen 5237 sayılı TCK.nun 245/1, 43, 168/1-2, 62, 53 maddeleri gereğince sanığın 1 yıl 6 ay 21 gün hapis cezası ve 400 YTL adli para cezası ile cezalandırılmasına. CMK 231. madde gereğince hükmün açıklanmasının geri bırakılmasına
+
+Sanık hakkında verilen "hükmün açıklanmasının geri bırakılmasına” ilişkin kararın 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca, Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 250/13 sayılı kararında da açıklandığı üzere, itiraza tabi olduğu anlaşılmakla; sanık ve müdafinin vaki temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK'nun 317. maddesi uyarınca REDDİNE, sanığın 30.10.2008 havale tarihli dilekçesiyle vaki isteminin, itiraz olarak değerlendirilip mercii Kadıköy 3. Ağır Ceza Mahkemesinin 13.11.2008 gün ve 2008/1119 değişik iş sayılı kararı ile reddedildiği, keza sanık müdafiinin 13.01.2009 havale tarihli dilekçesi üzerine de Kadıköy 2. Ağır Ceza Mahkemesinin 27.01.2009 gün ve 2008/145 esas sayılı müteferrik kararı ile sanığın istemi ile ilgili karar verildiği gerekçesiyle aynı hususta yeniden karar verilmesine yer olmadığına karar verildiği
+cihetle dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.10.2011 gününde oybirliğiyle karar verildi.
