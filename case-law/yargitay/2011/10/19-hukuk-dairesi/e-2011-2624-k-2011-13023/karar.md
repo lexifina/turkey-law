@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2624 E. , 2011/13023 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki sözleşmenin feshi -menfi tespit -alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davacı ile davalı ...Ş arasında düzenlenen finansal kiralama sözleşmesi ve finansal kiralama tadil sözleşmesi gereğince davalı satıcı tarafından finansal kiralama sözleşmesine konu baskı makinasının teslim edilmediği iddiasına dayalı finansal kiralama sözleşmesinin feshi, sözleşmeye konu sigorta poliçesinin iptali, davacı tarafından ödenen kira bedelinin tahsili ve finansal kiralama sözleşmesi gereğince bakiye kira bedelleri nedeniyle borçlu olmadığının tespitine ilişkindir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve bilirkişi raporuna göre, finansal kiralama sözleşmesi ve tadil sözleşmesi kapsamında davacıya makine teslimi yapılmadığından satıcı davalının ödenen meblağı iade etmesi gerektiği, davacının kendisine teslim edilmeyen makinenin sigorta bedellerinden sorumlu olmayacağı gerekçesiyle davalı ... şirketi ve davalı satıcı ... Makine ... Ltd. Şti hakkında açılan davanın kabulüne, davacı kiracının imzalayarak davalılardan ... Finansal Kiralama A.Ş'ne ilettiği 16.05.2006 tarihli yazıda, aslında teslim almadığı finansal kiralama konusu malın kendisine zamanında ve gereği gibi teslim edildiğini belirterek davalı ... şirketini aldattığından bu davalıdan, ödenen kira bedelini talep edemeyeceği gerekçesiyle bu davalı yönünden davanın reddine karar verilmiş, hüküm davacı vekili, tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 24.10.2011 gününde oybirliğiyle karar verildi.
