@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7608 E. , 2011/6277 K.
+
+"İçtihat Metni"MAHKEMESİ : 3. İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanık ... İşgör ( ... )'ün İİK'nun 337/a, 5237 sayılı TCK.nun 62/1, 51/3-4-7 maddesi gereğince 2 ay 15 gün hapis cezası ile cezalandırmasına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Hakkında çıkarılan yakalama kararına istinaden mahkeme önüne çıkarılmış olmasına rağmen sanığın savunmasının alındığı 05.06.2009 tarihli celsede adresinin tespitinin yapılmadığı, mahkeme kararının sanığın terk ettiği bildirilen adrese Tebligat Kanununun 35. maddesine göre tebliğ edilmesi usulsüz olup, bu hali ile kararın sanık yönünden kesinleşmediğinin anlaşılması nedeniyle sanığa usulüne uygun olarak (Tebligat Kanununun 35.maddesi dışında) tebligat yapılmasını takiben gerekli süre beklendikten sonra temyizen inceleme yapılmak üzere Dairemize gönderilmesi için dosyanın Yargıtay C.Başsavcılığına tevdiine, 24.10.2011 gününde oybirliği ile karar verildi.
