@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/10670 E. , 2011/12004 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişilerden ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... köyü 192 ada 5 ve 11 parsel sayılı sırasıyla 1001,24 m² ve 12209,26 m² yüzölçümündeki taşınmazlar, ham toprak ve hali arazi nitelikleriyle belgesizden Hazine adına tesbit edilmişlerdir. Davacı gerçek kişiler, kazandırıcı zamanaşımı zilyetliği iddiasıyla çekişmeli 192 ada 5 ve 11 parselin tespitlerinin iptali ile adlarına tescili, davacı köy tüzelkişiliği ise, köy orta malı olduğu iddiasıyla 192 ada 11 parselin tespitinin iptali ile köy adına tapuya tescili istemiyle dava açmışlardır. Mahkemece davalar birleştirildikten sonra tüm davaların REDDİNE ve dava konusu taşınmazların tespit gibi tesciline karar verilmiş, hüküm davacı gerçek kişilerden ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 28 nolu Orman Kadastro Komisyonuna bağlı 5 nolu Orman Kadastro Ekibince 6831 sayılı Yasaya göre 1985 yılında yapılıp kesinleşen orman kadastrosu ile 1744 sayılı Yasayla değişik 2. madde çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların zilyetlikle kazanılamayacak eylemli biçimde orman sayılan yerlerden olduğu belirlenmişse de Hazinenin bu yönde bir talebi veya usulünce açılmış davası bulunmadığı, ileride taşınmaz vasfının idari yolla değiştirilerek "orman" olarak tahsisinin mümkün bulunduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24.10.2011 günü oybirliği ile karar verildi.
