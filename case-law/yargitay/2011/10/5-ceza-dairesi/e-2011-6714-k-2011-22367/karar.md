@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6714 E. , 2011/22367 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Çorlu Ağır Ceza Mahkemesiyle, Çorlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Asliye Ceza Mahkemesinin 13.10.2010 gün ve 2008/246 E. 2010/878 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
