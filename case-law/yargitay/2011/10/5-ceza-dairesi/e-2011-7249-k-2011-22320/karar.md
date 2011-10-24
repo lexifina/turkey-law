@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7249 E. , 2011/22320 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Kütahya 2. Asliye Ceza Mahkemesiyle, Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kütahya 1. Ağır Ceza Mahkemesinin 11.03.2011 gün ve 2011/436 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 2. Asliye Ceza Mahkemesinin 08.02.2011 gün ve 2008/152 E. 2011/96 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
