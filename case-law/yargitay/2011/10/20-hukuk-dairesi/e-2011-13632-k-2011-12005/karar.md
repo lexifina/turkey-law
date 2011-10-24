@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/13632 E. , 2011/12005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan yargılaması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... köyü, ... mevkiinde bulunan yaklaşık 7000 m² yüzölçümündeki taşınmazın, tapuda kayıtlı olmadığını, eklemeli olarak kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Yargılama sırasında husumet orman yönetimine yaygınlaştırılmıştır. Mahkemece, davanın kabulüne ve bilirkişi kurulunun 13.04.2010 tarihli rapor ve ekindeki krokide (A) işaretli 6108,90 m² yüzölçümlü taşınmazın davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 9 nolu orman kadastro komisyonu 3 nolu orman kadastro ekibi tarafından 1744 sayılı Yasaya göre 1979 yılında yapılıp itirazsız yerlerde 30.06.1981 tarihinde kesinleşen, itirazlı yerlerde ise 9 nolu orman kadastro komisyonunca yapılan inceleme ile 14.01.1982 tarihinde kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır. Genel arazi kadastrosu 1977 yılında yapılıp kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 24/10/2011 gününde oybirliği ile karar verildi.
