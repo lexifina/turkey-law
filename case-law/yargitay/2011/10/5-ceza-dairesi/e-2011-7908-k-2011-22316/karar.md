@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7908 E. , 2011/22316 K.
+
+"İçtihat Metni"213 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 35. Asliye Ceza Mahkemesinin 25.05.2010 gün ve 2010/308 E. 2010/486 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
