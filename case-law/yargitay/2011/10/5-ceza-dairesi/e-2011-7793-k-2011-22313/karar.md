@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7793 E. , 2011/22313 K.
+
+"İçtihat Metni"213 sayılı Yasaya muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; ... 5. Asliye Ceza Mahkemesiyle, ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 02.04.2009 gün ve 2008/598 E. 2009/325 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
