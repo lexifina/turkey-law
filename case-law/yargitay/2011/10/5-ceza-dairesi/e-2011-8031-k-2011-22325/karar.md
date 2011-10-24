@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8031 E. , 2011/22325 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; İzmir 11. Sulh Ceza Mahkemesiyle, ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 11. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Sulh Ceza Mahkemesinin 18.08.2008 gün ve 2008/154 E. 2008/924 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
