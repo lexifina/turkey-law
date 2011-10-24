@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7051 E. , 2011/22358 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 5. Ağır Ceza (CMK.nun 250. maddesiyle görevli) Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 06.07.2010 gün ve 2010/1134 E. 2010/748 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
