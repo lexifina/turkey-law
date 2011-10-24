@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7993 E. , 2011/11930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... köyü 101 ada 109 parsel sayılı 22268.43 m2 yüzölçümündeki taşınmaz, 1937 tarih 297 sayı tahrir nolu vergi kaydı ile 6831 sayılı Yasanın 2/B maddesi gereğince orman sınırı dışında çıkarılan alanda kalması nedeniyle Hazine adına tesbit ve tescil edilmiştir. Davacılar, taşınmazın vergi kaydı 297 sayı ile adlarına kayıtlı olduğunu, ... Asliye Hukuk Mahkemesinin 1982/14 E.- 1987/59 sayılı kararı ile orman sınırı dışına çıkarıldığını, tapu kaydının iptali ile adlarına tescili iddiasıyla dava açmışlardır. Mahkemece davanın kabulüne ve dava konusu parselin 27/04/2010 tarihli krokide (T)= 10560 m2'lik kısmının tapu kaydının iptali ile veraset ilamındaki hisseleri oranında davacılar adına tapuya tesciline, geri kalan kısımın 101 ada 109 parsel olarak tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, 3402 sayılı Yasanın 12/3. maddesi kapsamında tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 13/11/1981 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından orman kadastrosuna, eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacılar yararına 3402 sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 24/10/2011 gününde oybirliği ile karar verildi.
