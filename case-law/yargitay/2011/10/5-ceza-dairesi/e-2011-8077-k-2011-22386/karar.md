@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8077 E. , 2011/22386 K.
+
+"İçtihat Metni"Tefecilik ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ödemiş 2. Asliye Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24.03.2011 gün ve 2011/323 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş 2. Asliye Ceza Mahkemesinin 09.02.2011 gün ve 2008/478 E. 2011/90 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
