@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6710 E. , 2011/22419 K.
+
+"İçtihat Metni" Kasten yaralama suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Antalya 3. Ağır Ceza Mahkemesiyle, Antalya 12 Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 3. Ağır Ceza Mahkemesinin 26.01.2011 gün ve 2011/49 E. 2011/10 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
