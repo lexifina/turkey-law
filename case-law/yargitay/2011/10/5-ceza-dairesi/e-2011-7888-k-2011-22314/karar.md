@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7888 E. , 2011/22314 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İskenderun Ağır Ceza Mahkemesiyle, Dörtyol 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dörtyol 2. Asliye Ceza Mahkemesinin 15.06.2010 gün ve 2010/54 E. 2010/253 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
