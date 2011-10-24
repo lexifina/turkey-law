@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2010/8791 E. , 2011/10982 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/06/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/12/2009 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince:
+Dava, trafik kazası nedeniyle, maluliyetten kaynaklanan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne karar verilmiş; karar, davalı tarafından temyiz edilmiştir.
+Dava konusu eylem nedeniyle, davalı sürücünün kullandığı aracın dava dışı sigorta şirketi tarafından davacıya 21.04.2008 günü 5.466 TL tazminat ödenmiştir. Yerel mahkemece benimsenen bilirkişi raporunda sigorta şirketi tarafından davacıya yapılan bu ödemeyle ilgili herhangi bir güncelleştirme yapılmadan tazminat hesabı yapılmış, davacı da sigortadan aldığı bu miktarı düşerek tazminat miktarını ıslah etmiştir.
+Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı günden önce alan davacı, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacağından; zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi tarafından yapılan ödemenin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenerek, hesaplanan tazminattan buna göre indirilmesi gerekir.
+Yerel mahkemece, olay nedeniyle sigorta şirketi tarafından davacıya ödemenin yapıldığı 21.04.2008 günü ile maluliyetten kaynaklanan tazminatın hesaplanmasına ilişkin bilirkişi raporunun düzenlendiği tarih arasında geçen sürede, sigorta şirketinden alınan paranın getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenmesi ve sigorta şirketi tarafından yapılan ödeme ile birlikte, hesaplanan tazminattan indirilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 24/10/2011 gününde oybirliğiyle karar verildi.
