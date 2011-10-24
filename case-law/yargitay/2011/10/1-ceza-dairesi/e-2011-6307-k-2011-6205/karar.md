@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6307 E. , 2011/6205 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten, yağmaya teşebbüsten ve izinsiz silah taşımaktan sanık ...'nın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Beşinci Ağır Ceza Mahkemesinden verilen 03/03/2011 gün ve 88/81 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Mağdur ...'un babası ...'in davaya katılma istemi ve bu konuda verilmiş bir karar bulunmadığı halde karar başlığında katılan olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın nitelikli insan öldürme, nitelikli yağmaya teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yağmaya teşebbüs suçunun sübutuna, öldürme suçunun vasfına, haksız tahrik bulunduğuna, takdiri indirim maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 24/10/2011 gününde oybirliği ile karar verildi.
