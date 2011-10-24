@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7900 E. , 2011/22324 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Mersin 6. Sulh Ceza Mahkemesiyle, Mersin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Ağır Ceza Mahkemesinin 15.02.2011 gün ve 2011/53 E. 2011/84 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
