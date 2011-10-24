@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17990 E. , 2011/1127 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan hükümlü ... hakkında 5728 sayılı Kanunun 562. maddesi ile değişik CMK.nun 231. maddesinin uygulanıp uygulanmayacağı ile ilgili olarak, Üsküdar 3. Ağır Ceza Mahkemesinden verilen 05.12.2005 gün ve 2005/511 Esas, 2005/480 Ek Karar sayılı hükmün Yargıtayca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlü hakkında 5728 sayılı Kanunla değişik 5271 sayılı CMK.nun 231/5. maddesinin uygulanması isteminin reddine dair yüzüne karşı verilen karara ilişkin olarak hükümlü ...'ın 23.08.2010 ve 30.09.2010 tarihli dilekçelerinde, karara saygı duyduğunu belirterek kararın onaylanmasını ve hakkında müddetname düzenlenmesini talep etmiş bulunmasının, Ek Karara karşı kanun yoluna başvurmama iradesi ve kesinleştirme istemi niteliğinde görülmesi karşısında, 19.10.2010 günlü temyiz isteminin 5320 sayılı Kanunun 8. maddesi de gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
