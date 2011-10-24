@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8009 E. , 2011/22398 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanmak suçlarından sanık ...'ün yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle, Marmaris 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Marmaris 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 01.03.2011 gün ve 2010/298 E. 2011/49 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
