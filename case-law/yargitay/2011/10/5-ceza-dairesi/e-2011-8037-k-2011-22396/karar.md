@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8037 E. , 2011/22396 K.
+
+"İçtihat Metni"213 sayılı Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ordu 1. Asliye Ceza Mahkemesiyle, Ordu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu Ağır Ceza Mahkemesinin 20.03..2009 gün ve 2009/64 E. 2009/34 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
