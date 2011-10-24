@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7963 E. , 2011/22342 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Muğla 1. Ağır Ceza Mahkemesiyle, ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 22.02.2011 gün ve 2010/349 E. 2011/115 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
