@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2011/11407 E. , 2011/16933 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının husumetten reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 28.03.2011 gün ve 2011/961 Esas - 2011/5381 Karar sayılı ilama karşı davacı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, mahkemece davanın husumetten reddine dair verilen karar, davalı vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davacı vekilince karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; Dosya içindeki fen bilirkişisinin krokili raporuna göre dava konusu taşınmazdan ifrazen oluşan 2786, 2787 ve 2788 nolu parsellerde; davacı, yapılan özel parselasyon sonucu 173 ve 187 nolu özel parsellerin kendisine bırakıldığını ileri sürdüğünden, davacının özel parselasyona ilişkin olarak tüm delilleri toplanıp, mahallinde yapılacak keşifte, özel parselasyon krokisi de zemine aplike edilerek, davacının elinde bulundurduğu yerler tesbit edildikten sonra, bu bölümlere el atılıp atılmadığı, el atılmış ise sorumlu olan belediye de belirlenerek sonucuna göre hüküm kurulması yerine, eksik inceleme ile ret kararı verilmesi doğru olmadığından hükmün bozulması gerekirken onandığı, bu kez yapılan incelemede anlaşılmakla, davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 28.03.2011 gün 2011/961-5381 sayılı onama ilamının kaldırılmasına ve hükmün yukarıda açıklanan nedenlerle BOZULMASINA, karar düzeltme ve temyiz harçlarının istenildiğinde ödeyene iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24.10.2011 gününde oybirliğiyle karar verildi.
