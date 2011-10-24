@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6731 E. , 2011/22423 K.
+
+"İçtihat Metni"Dikkatsizlik ve tedbirsizlikle ölüme sebebiyet suçundan sanık ...'ın yapılan yargılanması sırasında; Malazgirt Sulh Ceza Mahkemesiyle, Malazgirt Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Malazgirt Sulh Ceza Mahkemesi ile Malazgirt Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK.nun 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
