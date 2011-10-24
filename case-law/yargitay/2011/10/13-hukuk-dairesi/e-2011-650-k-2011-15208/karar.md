@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/650 E. , 2011/15208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan gelen olmadığından incelemenin evrak üzerinde yapılmasına karar verildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının fındık alım-satımı yaptığını, davalıya 8664 kg fındık teslim ettiğini, fındık bedelinin ödenmediğini toplak 38.988,00 Tl alacağının tahsiline karar verilmesini istemiştir.
+Davalı, duruşmalara katılmadığı gibi cevapta vermemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalıya sattıp teslim ettiği 8664 kg fındık bedeli olan 38.988,00 TL'nin tahsili istemi ile eldeki davayı açmıştır. Davalı cevap vermemiş, mahkemece davacıya çıkartılan yemin davetiyesi sonucu davalının yeminden imtina ettiğini belirterek davanın kabulüne karar vermiş isede HUMK 337. madde "Yemin için çağırılacak kimseye, geçerli bir özürü olmaksızın yemin için tayin olunan günde gelmediği takdirde yeminden kaçınmış ve yemin edeceği vakıaların sabit olmuş sayılacağına karar verileceği, çıkarılacak davetiyede yazılmak suretiyle bildirilir. Tayin edilen günde o kimse gelmezse yeminden kaçınmış ve yemin edeceği vakıaların da sabit olmuş sayılmasına karar verilir. Yemin davetiyesine yemine konu hususlar açıkça yazılır." demekle yemin davetiyesinin nasıl hazırlanacağına dair belirleme getirmiştir. Mahkemece yemin için davalıya gönderilip 12.8.2010 tarihinde tebliğ edilen davetiyenin kanunun belirlediği şartlara haiz olmadığı anlaşılmaktadır. Öyle olunca usulsüz yemin davetiyesine dayanılarak davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozma gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, peşin alınan 579.00 TL. temyiz harcının istek halinde iadesine, 24.10.2011 gününde oybirliğiyle karar verildi.
