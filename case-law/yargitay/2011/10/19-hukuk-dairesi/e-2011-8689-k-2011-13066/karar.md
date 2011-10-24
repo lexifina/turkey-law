@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8689 E. , 2011/13066 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Hükmüne uyulan bozma ilamında; “... Dava konusu senetlerin taraflar arasında düzenlenen... plakalı aracın harici satış sözleşmesi uyarınca düzenlenmiş olduğu ve senetlerin 30.000. TL.’lik bölümünün araç bedeline karşılık olup, 12.000.TL.’lik kısmının ise cezai şart olarak verildiği dosyadaki bilgi ve belgelerden anlaşılmaktadır. 2918 sayılı KTK’nun 20/d maddesi uyarınca tescilli araçların noter dışındaki her türlü satış ve devirleri geçersizdir. Geçersiz sözleşmelerde taraflar aldıklarını aynen iade etmekle yükümlüdürler. Öte yandan, geçersiz sözleşmeye dayanılarak cezai şart istenemez...” denilmiştir. Anılan bozma kararında belirtildiği üzere, trafiğe tescilli araçların harici satışları geçersizdir. Herkes aldığını iade ile mükelleftir. Hal böyle olunca davacı borçluların aracın devrini vermedikleri gözetilerek davalı alacaklı yanın araç devrine ilişkin sözleşmeden önceki alacaklı olduğu miktarı istemekte haklı olduğu, ne var ki geçersiz sözleşmeye ilişkin cezai şartı isteyemeyeceği, davanın asıl alacak yönünden reddi ile cezai şarta ilişkin istemin kabulü gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına, BOZULMASINA, peşin harcın istek halinde iadesine, 24.10.2011 gününde oybirliğiyle karar verildi.
