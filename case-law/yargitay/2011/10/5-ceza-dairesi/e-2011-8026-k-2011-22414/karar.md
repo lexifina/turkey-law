@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8026 E. , 2011/22414 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ..., ..., ... ve ...'in yapılan yargılanmaları sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle, Gaziantep 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Asliye Ceza Mahkemesinin 18.10.2010 gün ve 2008/34 E. 2010/835 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
