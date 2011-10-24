@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7907 E. , 2011/22341 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ...'nin yapılan yargılanması sırasında; Mardin 2. Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 2. Ağır Ceza Mahkemesinin 05.04.2011 gün ve 2011/81 E. 2011/98 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
