@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6603 E. , 2011/6285 K.
+
+"İçtihat Metni"
+Dava, kaçak elektrik kullanımından dolayı borçlu olmadığının tespiti istemine ilişkindir.
+Taraflar tacir olup, aralarında abonelik sözleşmesi bulunmaktadır. Bu olgu gözetildiğinde alacak sözleşmeden kaynaklanmaktadır. Hal böyle olunca davanın niteliği, tarafların sıfatı temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Yasası ve ilgili Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (19).Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 27.01.2011 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde kararı inceleyen 3. Dairece yapılan inceleme sonunda görevsizlik kararı vermesinden sonra dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığından ve daha önce Yargıtay (11). ve (7). Hukuk Dairelerince gönderme kararı verildiğinden, görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın YÜKSEK YARGITAY HUKUK DAİRELERİ BAŞKANLAR KURULU'na SUNULMASINA, 24.10.2011 gününde oybirliği ile karar verildi.
