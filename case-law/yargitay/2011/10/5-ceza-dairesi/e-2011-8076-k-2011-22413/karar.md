@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8076 E. , 2011/22413 K.
+
+"İçtihat Metni" Yalan tanıklık, resmi belgede sahtecilik ve alacaklıyı zarara uğratmak için mevcudu eksiltmek suçlarından sanıklar ..., ..., ... ve ...'ün yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Kurtalan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kurtalan Asliye Ceza Mahkemesinin 23.02.2011 gün ve 2010/21 E. 2011/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
