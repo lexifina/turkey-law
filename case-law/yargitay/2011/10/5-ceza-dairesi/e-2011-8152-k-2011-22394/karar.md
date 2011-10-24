@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8152 E. , 2011/22394 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 12.01.2011 gün ve 2010/120 E. 2011/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
