@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/6606 E. , 2011/22409 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesiyle, ... 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+HSYK.nun 12.07.2011 tarih ve 233 sayılı kararı ile ... Ağır Ceza Merkezine bağlı olarak faaliyet gösteren ... Adliye Teşkilatının kapatılarak İstanbul Adliyesi ile birleştirildiği gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 34. Asliye Ceza Mahkemesinin 22.04.2010 gün ve 2009/708 E. 2010/200 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
