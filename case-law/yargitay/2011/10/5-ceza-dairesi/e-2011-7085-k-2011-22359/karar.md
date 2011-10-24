@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7085 E. , 2011/22359 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesiyle, Salihli 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 2. Sulh Ceza Mahkemesinin 25.11.2010 gün ve 2010/389 E. 2010/822 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
