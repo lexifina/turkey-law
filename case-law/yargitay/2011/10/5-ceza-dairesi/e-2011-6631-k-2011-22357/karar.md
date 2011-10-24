@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6631 E. , 2011/22357 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ün yapılan yargılanması sırasında; Bartın Ağır Ceza Mahkemesiyle, Bartın Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Sulh Ceza Mahkemesinin 30.09.2010 gün ve 2010/818 E. 2010/713 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
