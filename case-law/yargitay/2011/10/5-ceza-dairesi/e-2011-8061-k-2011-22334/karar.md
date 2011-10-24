@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8061 E. , 2011/22334 K.
+
+"İçtihat Metni"Karşılıksız çek verme suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ankara 2. Sulh Ceza Mahkemesiyle, Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Ağır Ceza Mahkemesinin 09.12.2010 gün ve 2010/337 E. 2010/356 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
