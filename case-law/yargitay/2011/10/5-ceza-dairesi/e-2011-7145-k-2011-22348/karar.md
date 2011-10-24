@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7145 E. , 2011/22348 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... Taşımacılık ve Lojistik A.Ş.'nin itirazının incelenmesi sırasında; Sakarya 2. Sulh Ceza Mahkemesiyle, Kocaeli 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, itiraza konu olayın niteliğine ve Kocaeli 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 2. Sulh Ceza Mahkemesinin 03.03.2011 gün ve 2011/161 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
