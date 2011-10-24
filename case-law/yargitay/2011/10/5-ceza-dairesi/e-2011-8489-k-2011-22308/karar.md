@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8489 E. , 2011/22308 K.
+
+"İçtihat Metni"İmar kirliliğine yol açma ve mühür bozma suçlarından sanık ...'in yapılan yargılanması sonunda; davanın reddine dair, İzmir 10. Asliye Ceza Mahkemesinden verilen 31.01.2007 gün ve 2005/367 Esas, 2007/48 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Temyizin kapsamına, iddianamedeki sevke, hükmün içeriğine ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2011 tarihinde oybirliğiyle karar verildi.
