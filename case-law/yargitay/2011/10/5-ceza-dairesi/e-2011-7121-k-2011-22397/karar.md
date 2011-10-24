@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7121 E. , 2011/22397 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Ankara 4. Ağır Ceza Mahkemesiyle, Çamlıdere Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çamlıdere Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 4. Ağır Ceza Mahkemesinin 16.03.2011 gün ve 2010/42 E. 2011/174 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
