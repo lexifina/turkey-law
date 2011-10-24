@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6585 E. , 2011/22350 K.
+
+"İçtihat Metni"Taksirle yaralama suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Salihli 2. Asliye Ceza Mahkemesiyle, Alaşehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir 2. Asliye Ceza Mahkemesinin 26.10.2010 gün ve 2010/288 E. 2010/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
