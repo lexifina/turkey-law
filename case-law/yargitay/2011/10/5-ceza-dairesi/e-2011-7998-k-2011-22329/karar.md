@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7998 E. , 2011/22329 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; İkizce Asliye Ceza Mahkemesiyle, Babaeski Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İkizce Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Babaeski Asliye Ceza Mahkemesinin 11.11.2010 gün ve 2010/356 E. 2010/373 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
