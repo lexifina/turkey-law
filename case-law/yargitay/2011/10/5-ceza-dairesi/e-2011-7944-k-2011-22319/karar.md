@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7944 E. , 2011/22319 K.
+
+"İçtihat Metni"Sahtecilik ve tefecilik yapmak suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Ödemiş 1. Asliye Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin 11.03.2011 gün ve 2011/335 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş 1. Asliye Ceza Mahkemesinin 27.01.2011 gün ve 2008/21 E. 2011/76 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
