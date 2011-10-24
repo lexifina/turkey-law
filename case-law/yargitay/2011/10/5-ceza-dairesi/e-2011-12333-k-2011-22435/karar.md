@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12333 E. , 2011/22435 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ...'nun yapılan yargılanması sonunda; beraetine dair, Kayseri 3. Sulh Ceza Mahkemesinden verilen 04.03.2009 gün ve 2008/1182 Esas, 2009/260 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevk ve nitelemeye ve eylemlerin anlatılış şekline, hükümlere, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre, inceleme Yüksek 4. Ceza Dairesinin görevine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
