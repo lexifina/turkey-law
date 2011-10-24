@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/1554 E. , 2011/21061 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 204/3, 43/1, 62, 53/1-3 maddeleri gereğince 4 yıl 8 ay 7 gün hapis cezası ve 53.maddenin 1, 2.fıkraları ile 3.fıkrasının birinci cümlesinin uygulanması, haklarında CMK.nun 98/3 maddesi gereğince yakalama kararı çıkartılmasına
+
+1- Sanık ... hakkındaki hükmün temyiz incelenmesinde
+Sanık müdafiinin yokluğunda verilip, 28.06.2010 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 1412 sayılı CMUK.nun 310/1.maddesinde belirlenen bir haftalık yasal süresinden sonra 31.08.2010 havale tarihli, sanığında 17.09.2010 tarihli dilekçelerle temyiz ettikleri anlaşıldığından, sanık ve müdafiinin vaki temyiz istemlerinin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE,
+2- Sanık ... hakkındaki hükmün temyiz incelemesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “sahteliği kanıtlanıncaya kadar geçerli olan resmi belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun en son olarak işlendiği 27.09.1996 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3, 104/2 ve 5271 sayılı CMK.nun 223/8.
+maddeleri uyarınca DÜŞÜRÜLMESİNE, bozma nedenine göre sanık hakkındaki İstanbul 2. Ağır Ceza Mahkemesinin 28.05.2010 gün ve 2005/74 Esas, 2010/181 sayılı CMK 98/3 maddesi gereğince verilen yakalama kararının kaldırılmasına, bu suçtan verilen hükmün infazının durdurulmasına, 24.10.2011 gününde oybirliğiyle karar verildi.
