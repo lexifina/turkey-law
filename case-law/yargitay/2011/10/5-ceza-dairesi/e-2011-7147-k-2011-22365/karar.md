@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7147 E. , 2011/22365 K.
+
+"İçtihat Metni"Taksirle bir kişinin yaralanmasına neden olma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 15.12.2010 gün ve 2010/864 E. 2010/951 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
