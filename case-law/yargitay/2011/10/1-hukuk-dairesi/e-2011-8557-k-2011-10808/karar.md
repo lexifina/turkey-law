@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2011/8557 E. , 2011/10808 K.
+
+"İçtihat Metni"
+MAHKEMESİ : EDREMİT 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 14/04/2011
+NUMARASI : 2010/781-2011/244
+
+Taraflar arasında görülen davada;
+Davacı, davalılar adına tapuda kayıtlı 106 parsel sayılı taşınmazın 247,99 m2’lik kısmının kıyı-kenar çizgisi içerisinde kaldığını ileri sürerek, tapusunun iptali ile taşınmaz üzerinde bulunan teras balkonun yıkımına karar verilmesini istemiş, yargılama sırasında 316 m2'lik bölüm için talebini ıslah etmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Davanın hak düşürücü süre yönünden reddine ilişkin olarak verilen karar, Dairece; “......bozma ilamında bozma sebebi açıkça gösterildiğine ve mahkemece bozma ilamına uyulduğuna göre bozma gereklerinin yerine getirilmesi ve yargılama giderleri ve Avukatlık Ücretinden davalıların sorumlu tutulmalarına karar verilmesi gerekirken” gerekçesiyle bozulmuş olup, Mahkemece bozmaya uyularak davanın reddine karar verilmiştir.Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi . ... raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+Dava; tapu iptal ve kayıt terkini isteğine ilişkin olup, yerel mahkemece kurulan hükmün temyizi üzerine; 14.03.2009 tarihinde yürürlüğe giren 5841 Sayılı Yasa hükümleri uyarınca hak düşürücü süreden dolayı davanın reddinin doğru olduğu, ancak yargılama giderleri ve bu giderlerden sayılan Avukatlık Ücretinden davalı tarafın sorumlu tutulması gerektiği gerekçesiyle kararın bozulduğu ve Mahkemece bozmaya uyularak karar verilmiş olduğu görülmektedir.
+Gerçekten de; işin esası bakımından 5841 sayılı Yasanın yürürlüğü döneminde davanın hak düşürücü süreden reddedilmiş olması doğrudur. Ancak anılan yasa Anayasa Mahkemesinin 12.05.2011 tarih 2009/31 E. 2011/77 K. sayılı kararı ile iptal edilmiş ve 23.07.2011 tarihinde resmi gazetede yayımlanarak iptal hükmü yürürlüğe girmiştir.
+Öyle ise, kesin hüküm halini almamış ve kazanılmış hakkın istisnasını teşkil eden bu durum karşısında 5841 sayılı Yasa hükümleri uyarınca davanın reddine ilişkin olarak kurulan hükmün, verildiği tarih itibarıyla doğru olduğu düşünülse ve ayrıca Anayasanın 153.maddesine göre iptal kararı geriye yürümezse de 10.3.1969 gün ve 1/3 sayılı İçtihadı Birleştirme Kararının gerekçe bölümünde belirtildiği üzere iptal, kesin şekilde çözüme bağlanmış uyuşmazlıkları etkilemez ve henüz anlaşmazlık hali devam ediyorsa iptalin kapsamına girer. Öyleyse, davanın hak düşürücü süreden reddine ilişkin kurulan kararın Anayasa Mahkemesi’nin anılan iptal kararından sonra doğru olduğu söylenemez. Zira, kamu düzeninin söz konusu olduğu bütün haller istisnanın kapsamına girer.
+Hal böyle olunca; işin esasının 28.11.1997 tarih 5/3 sayılı İçtihadı Birleştirme Kararına göre değerlendirilmesi, davanın kısmen veya tamamen kabulü halinde de, 19.1.2011 tarihinde yürürlüğe giren 6099 sayılı Yasa hükümleri de gözetilerek taraf iddiaları doğrultusunda gerekli araştırma ve inceleme yapılmak suretiyle uyuşmazlığın çözüme kavuşturulması bakımından karar bozulmalıdır.
+Davacının, temyiz itirazlarının kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesine göre) açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 24.10.2011 tarihinde oybirliğiyle karar verildi.
