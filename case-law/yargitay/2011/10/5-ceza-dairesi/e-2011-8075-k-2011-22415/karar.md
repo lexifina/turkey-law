@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8075 E. , 2011/22415 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Kanuna muhalefet suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Van 1. Ağır Ceza Mahkemesiyle, Gürpınar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gürpınar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 1. Ağır Ceza Mahkemesinin 05.04.2011 gün ve 2011/152 E. 2011/220 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
