@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6700 E. , 2011/22354 K.
+
+"İçtihat Metni"Tehdit ve mala zarar vermek suçlarından sanık ...'in yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle, Ortaca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ortaca Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Muğla 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, görevsizlik kararının kaldırılmasına karar verdiği, Muğla ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
