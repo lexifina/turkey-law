@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7971 E. , 2011/22336 K.
+
+"İçtihat Metni"Tehdit ve konut dokunulmazlığını ihlal suçlarından sanık ...'ın yapılan yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Acıpayam Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Acıpayam Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 3. Ağır Ceza Mahkemesinin 15.02.2011 gün ve 2011/48 E. 2011/28 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
