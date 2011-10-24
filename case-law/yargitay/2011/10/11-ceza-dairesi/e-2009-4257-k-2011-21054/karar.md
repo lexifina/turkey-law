@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/4257 E. , 2011/21054 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanığın 5237 s. TCK.nun 204/2, 62, 51. maddeleri gereği 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve ertelemeye dair.
+
+Bozmaya uyulmak suretiyle yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığa yüklenen “resmi belgede sahtecik” suçunun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, ayrıntıları Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün ve 47/43 sayılı kararında açıklandığı üzere sanığın daha önce bir kez tanınmış olan atıfetin genişletilmesi suretiyle hakkaniyete aykırı, adalet ve eşitlik ilkelerinin zedelenmesine yol açacak biçimde önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan ikinci kez mahkûmiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasının mümkün bulunmadığı bu nedenle gerçekte alması gereken ceza miktarı itibari ile 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231/5. maddesinden yararlanamayağı anlaşılmış, incelenen dosyaya göre 5237 sayılı Yasa hükümlerinin lehe olduğunu kabul eden mahkemenin takdirinde ve verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın suç kastı olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümün ONANMASINA, 24.10.2011 gününde oybirliğiyle karar verildi.
