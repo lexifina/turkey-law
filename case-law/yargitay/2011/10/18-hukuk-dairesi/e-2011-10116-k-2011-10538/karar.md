@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/10116 E. , 2011/10538 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar kayyımı ile davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmazın tapu kaydında mevcut olan haciz ve vakıf şerhinin tespit edilen bedele yansıtılması ile yetinilmesi gerekirken ve Tapu Müdürlüğünden mahkemeye gönderilen 22.10.2010 tarihli yazıda dava konusu taşınmaz üzerindeki haciz şerhinin mahkemenin karar vermesinden sonra 22.10.2010 tarihinde terkin edilmiş olduğu da bildirilmiş olmakla, "Tapu kaydındaki haciz şerhlerinin yatırılan paradan alınacak şekilde bloke edilen bedele kaydırılmasına ve tapu kaydının haciz şerhsiz olarak davacı adına tescilinin sağlanmasına, bedelin hacize ilişkin hükümler saklı kalmak ve davalılara ödenmek üzere ilgili bankaya yazılmasına, Tapu kaydında taşınmazın zemininin Kadı İlyas Bey Vakfı'ndan mukataalı olması nedeniyle, depo edilecek kamulaştırma bedelinden vakıf taviz bedelinin ayrılarak ödenmesine" şeklinde infazda karışıklığa neden olacak biçimde hüküm kurulması doğru değil ise de, bu hususların düzeltilmesi yeniden yargılanmayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının 3 ve 4 nolu bentlerinin tamamının metinden çıkarılmasına, 3 nolu bent olarak "3-Davaya konu taşınmazın tapu kaydında mevcut vakıf şerhinin tespit edilen bedele yansıtılmasına" ifadesinin yazılmasına 5., 6. ve 7. bentlerin numaralarının sırasıyla "4-", "5-, "6-" olarak değiştirilmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz eden davacı tarafa yükletilmesine, 24.10.2011 gününde oybirliğiyle karar verildi.
