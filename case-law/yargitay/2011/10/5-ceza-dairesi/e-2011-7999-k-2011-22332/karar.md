@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7999 E. , 2011/22332 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; Karapınar Asliye Ceza Mahkemesiyle, Ereğli (Konya) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karapınar Asliye Ceza Mahkemesinin 24.12.2010 gün ve 2010/265 E. 2010/311 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
