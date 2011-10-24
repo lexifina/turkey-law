@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6752 E. , 2011/22389 K.
+
+"İçtihat Metni"5490 sayılı Kanuna muhalefet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle, Akçakale Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale Asliye Ceza Mahkemesinin 26.05.2010 gün ve 2009/68 E. 2010/422 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
