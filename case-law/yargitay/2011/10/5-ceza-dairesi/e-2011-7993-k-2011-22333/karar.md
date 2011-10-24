@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7993 E. , 2011/22333 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Gaziantep 17. Asliye Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 17. Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 31.01.2011 gün ve 2007/358 E. 2011/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
