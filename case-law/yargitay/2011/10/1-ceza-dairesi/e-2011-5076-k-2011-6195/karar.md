@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/5076 E. , 2011/6195 K.
+
+"İçtihat Metni"
+
+...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanıklar ..., ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 07.12.2010 gün ve 422/507 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Sanıklar Hakan ve ...’ın adli sicil kaydında yer alan sabıkasına ilişkin onaylı karar örnekleri getirtilip incelenerek, tekerrür hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ..., Hakan ve ...’ın kasten öldürme ve 6136 sayılı Kanuna Aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, tahrike ilişen cezayı azaltıcı sebebin derecesi ile takdiri indirim sebebinin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan, sanık ...’ın meşru savunmaya, sanık ... müdafiinin sübuta, delillerin hatalı takdir edildiğine, meşru savunmaya vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), sanıklar ... ve ...’e verilen cezanın miktarı ve tutuklulukta geçirdikleri süre dikkate alınarak sanıklar ... ve ...’in tahliye taleplerinin reddine 24.10.2011 gününde oybirliği ile karar verildi.
