@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8008 E. , 2011/22404 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık, bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçlarından sanık ...'in yapılan yargılanması sırasında; Isparta 1. Asliye Ceza Mahkemesiyle, Çorlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Asliye Ceza Mahkemesinin 17.12.2009 gün ve 2009/695 E. 2009/503 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
