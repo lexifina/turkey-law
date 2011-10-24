@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7081 E. , 2011/22391 K.
+
+"İçtihat Metni"Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satışa arzetmek suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Gelibolu Asliye Ceza Mahkemesiyle, Bozcaada Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Gelibolu Asliye Ceza Mahkemesiyle, Bozcaada Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.10.2011 tarihinde oybirliğiyle karar verildi.
