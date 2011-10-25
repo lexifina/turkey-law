@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7155 E. , 2011/22532 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve ...'un yargılanmaları sırasında; Pozantı Asliye Ceza Mahkemesiyle, Kadıköy 4. Asliye Ceza ve İstanbul 9. Asliye Ceza Mahkemeleri arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pozantı Asliye Ceza Mahkemesi ve İstanbul 9.Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Kadıköy 4. Asliye Ceza Mahkemesinin 04.03.2011 gün ve 2011/136 E. 2011/153 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
