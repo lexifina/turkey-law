@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7129 E. , 2011/22499 K.
+
+"İçtihat Metni"Terör örgütü adına suç işlemek ve terör örgütünün propagandasını yapmak suçlarından sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Silopi 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi 2. Asliye Ceza Mahkemesinin 04.03.2011 gün ve 2011/95 E. 2011/161 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
