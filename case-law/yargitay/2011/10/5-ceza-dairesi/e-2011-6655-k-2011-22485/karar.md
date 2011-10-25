@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6655 E. , 2011/22485 K.
+
+"İçtihat Metni"5490 sayılı Kanuna aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle, Diyarbakır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Diyarbakır 3. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Asliye Ceza Mahkemesinin 13.10.2010 gün ve 2010/534 E. 2010/698 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
