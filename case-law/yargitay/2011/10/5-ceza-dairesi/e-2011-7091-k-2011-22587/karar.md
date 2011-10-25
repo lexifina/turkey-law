@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7091 E. , 2011/22587 K.
+
+"İçtihat Metni"Uyuşturucu madde kullanmak suçundan Sanık ...'ın yargılanması sırasında; İzmir 5. Sulh Ceza Mahkemesiyle, ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 05.11.2010 gün ve 2010/903 E. 2010/1230 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
