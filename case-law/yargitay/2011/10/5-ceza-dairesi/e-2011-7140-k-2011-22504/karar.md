@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7140 E. , 2011/22504 K.
+
+"İçtihat Metni"Kullanmak maksadıyla uyuşturucu madde bulundurmak suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; İzmir 11. Ağır Ceza Mahkemesiyle, İzmir 14. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç vasfının tayin ve takdirinin üst dereceli mahkemeye ait bulunmasına ve İzmir 14. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 11. Ağır Ceza Mahkemesinin 29.12.2010 gün ve 2010/409 E. 2010/410 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
