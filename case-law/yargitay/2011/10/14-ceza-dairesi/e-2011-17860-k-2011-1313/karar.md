@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17860 E. , 2011/1313 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan beraatine dair Kemalpaşa Sulh Ceza Mahkemesinden verilen 20.03.2009 gün ve 2008/540 Esas, 2009/193 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 237, 238/2 ve 260. maddeleri gereğince suçtan zarar gören ve 17.06.2008 tarihli kollukta alınan ifadesinde sanıktan şikâyetçi olduğunu bildiren müşteki ... ’in kanun yoluna başvurma hakkının bulunduğu nazara alınarak yokluğunda verilen hükmün müştekiye tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığı giderilerek, verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
