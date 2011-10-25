@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7126 E. , 2011/22588 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Hatay 2. Ağır Ceza Mahkemesiyle, Hatay 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesinin amir hükmüne ve Hatay 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 2. Asliye Ceza Mahkemesinin 21.05.2010 gün ve 2009/571 E. 2010/363 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
