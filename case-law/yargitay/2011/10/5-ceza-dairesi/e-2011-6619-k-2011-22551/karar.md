@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6619 E. , 2011/22551 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, kasten yaralama, konut dokunulmazlığının ihlali ve hırsızlık suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle, ... 5. (İstanbul 46) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. (İstanbul 46) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Ağır Ceza Mahkemesinin 27.12.2010 gün ve 2010/485 E. 2010/534 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
