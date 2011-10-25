@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7669 E. , 2011/22632 K.
+
+"İçtihat Metni"Silahla kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Salihli 1. Asliye Ceza Mahkemesiyle, Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Salihli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20.10.2009 gün ve 2009/1121 Değişik İş sayılı itirazın kaldırılmasına dair kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 1. Asliye Ceza Mahkemesinin 09.09.2009 gün ve 2009/288 E. 2009/472 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
