@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7160 E. , 2011/22528 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yargılanması sırasında; Erdemli Sulh Ceza Mahkemesiyle, Van 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erdemli Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Sulh Ceza Mahkemesinin 26.07.2010 gün ve 2010/531 E. 2010/426 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
