@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2011/6773 E. , 2011/20289 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kırklareli İcra Hukuk Mahkemesi
+TARİHİ : 29/11/2010
+NUMARASI : 2010/220-2010/263
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İcra takibinin dayanağı çeklerin incelenmesinde, keşidecisinin, borçlu ............. Paz. Turz. San. Tic. Ltd. Şti., lehdarın, alacaklı ...........San ve Tic Ltd. Şti. olduğu, çek arkasında ise ilk cironun V. U.tarafından yapıldıktan sonra lehtarın cirosunun bulunduğu görülmüştür.
+TTK'nun 700/1. maddesi uyarınca, emre yazılı veya belirli bir kimse lehine düzenlenen çek ciro ve teslim yolu ile devredilebilir. Çekin emre yazılı veya belirli bir kişi lehine düzenlenmesi halinde ilk cironun lehdara ait olması gerekir. Lehdarın cirosundan önce başka ciro yapılması halinde, daha sonra lehdarın cirosunun bulunması durumunda, lehdarın cirosundan önceki cirolar yok sayılır. Lehdarın cirosundan sonra senedi devralan hamiller, yetkili hamil olurlar. Ancak cirosu yok sayılanlar yönünden takip hakları bulunmaz. Öte yandan geriye dönüş cirosu aranmadığından lehtarın, keşideci hakkında takip yapmasına yasal engel yoktur. Bir diğer anlatımla, senedin ciro silsilesindeki bozukluk, lehdarın keşideci hakkındaki takip hakkını ortadan kaldırmaz..
+Bu durumda, lehdarın cirosundan önce ilk ciro şerhini imzalayan V U’un cirosu yok sayılacağından çekler nedeniyle sorumluluğu yok ise de, keşidecinin, lehtara karşı sorumluluğu mevcut olup takip edilmesinde yasaya aykırılık yoktur.
+TTK'nun 708. ve 720. maddeleri gereğince takip dayanağı çekin yasal süresinde ödenmek üzere muhataba ibraz edilmesi zorunludur. Aynı kanunun 720. maddesi uyarınca süresinde ibraz edilen çekin ödenmediği ve ödemeden imtina durumu, muhatap tarafından, ibraz günü de gösterilmek suretiyle "çekin üzerine yazılmış olan tarihli bir beyanla" belirlenmesi halinde hamilin cirantalar, keşideci ve diğer çek borçlularına karşı müracaat hakkının varlığından söz edilebilir.
+Yine takip dayanağı 15.08.2010 keşide tarihli, 30.000,00 TL bedelli çekin, 16.08.2010 tarihinde muhatap bankaya vekaleten T.Garanti Bankası Kırklareli Şubesine ibraz edildiği ve bankaca ödenmeme sebebinin çekin arkasına yazıldığı belirlenmiştir. Ödenmeme sebebinin çekin arkasına bu şekilde muhatap bankaca tarihli bir açıklama ile yazılması geçerli bir ibrazdır. Bu durumda takip alacaklısı tarafından TTK'nun 708 ve 720 maddelerinde öngörülen şekilde çekin muhatap bankaya süresinde ibraz edildiği ve alacaklının takip hakkını kazandığı anlaşılmaktadır.
+O halde mahkemece şikayetin reddi yerine yazılı gerekçe ile kabul edilerek takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 25/10/2011 gününde oybirliğiyle karar verildi.
