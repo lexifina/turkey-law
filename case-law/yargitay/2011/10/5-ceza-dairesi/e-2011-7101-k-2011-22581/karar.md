@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7101 E. , 2011/22581 K.
+
+"İçtihat Metni"Hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık ...'nın yapılan yargılanması sırasında; Diyarbakır 2. Çocuk Mahkemesiyle, İstanbul 2. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 18/2. maddesine ve Diyarbakır 2. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Çocuk Mahkemesinin 17.12.2010 gün ve 2010/295 E. 2010/478 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
