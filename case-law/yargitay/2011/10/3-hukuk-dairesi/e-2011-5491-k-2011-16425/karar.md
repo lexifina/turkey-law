@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/5491 E. , 2011/16425 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin iptali istenilmiştir. Birleştirilen davada da; vasiyetnamenin iptali istenilmiştir. Mahkemece davacının, davalı ... Bakanlığına yönelik davasının açılmamış sayılmasına; diğer davalılara yönelik davasının reddine, birleşen davada ise, davacının davasının reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir. Hükmün temyiz incelemesinin duruşma olarak yapılması davacı ... tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı ... ile davacı Hazine vekili Av.... geldi. Aleyhine temyiz olunan davalı ... ... ve arkadaşları vekili Av.... ile birleşen dava dosyasında Mehmetçik Vakfı vs.vekili ... geldiler. Gelen asil ve vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalılar T.S.K Mehmetçik Vakfı ve ... ve arkadaşları yararına ayrı ayrı 825'er TL vekalet ücretinin davacı taraftan alınıp, davalılara verilmesine, 1,25 TL bakiye temyiz harcının temyiz eden davacı ...'a yükletilmesine, 25.10.2011 günü oybirliğiyle karar verildi.
