@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5042 E. , 2011/6509 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+İcra takip dosyası içerisinde bulunan ... Vergi Dairesinin 07.11.2009 tarih ve 007201 sayılı yazısına göre sanığın 30.12.2008 tarihinde ticareti re’sen terk ettirildiğinin bildirilmesi ve müşteki vekilinin İİK’nun 347. maddesinde düzenlenen her halde bir yıllık süre geçtikten sonra 20.01.2010 tarihinde şikayette bulunması nedeni ile müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, sanığın beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" kısmı çıkarılarak yerine İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun'un 8. Maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322.maddesi gereğince istem gibi hükmün düzeltilerek ONANMASINA, 25.10.2011 gününde oybirliğiyle karar verildi.
