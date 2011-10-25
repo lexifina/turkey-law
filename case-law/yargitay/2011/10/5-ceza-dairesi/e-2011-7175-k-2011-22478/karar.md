@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7175 E. , 2011/22478 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle Diyarbakır 5. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesi ve Diyarbakır 5. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 01.02.2011 gün ve 2011/256 E. 2011/54 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
