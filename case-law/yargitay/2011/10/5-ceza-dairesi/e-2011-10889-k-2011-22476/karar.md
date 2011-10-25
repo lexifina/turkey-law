@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10889 E. , 2011/22476 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'in yapılan yargılanması sırasında; Tokat Ağır Ceza Mahkemesiyle, Reşadiye Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Reşadiye Sulh Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 20.04.2011 gün ve 2011/83 E. 2011/176 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
