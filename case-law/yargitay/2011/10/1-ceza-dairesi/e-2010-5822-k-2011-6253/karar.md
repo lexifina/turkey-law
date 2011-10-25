@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/5822 E. , 2011/6253 K.
+
+"İçtihat Metni"
+
+...'ı kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin Birinci Ağır Ceza Mahkemesinden verilen 09/10/2007 gün ve 169/319 sayılı hüküm sanık ve C.Savcısnın temyizi ile Dairemizce onanması üzerine, katılanlar vekilinin kararın düzeltilmesi talebinde bulunması üzerine dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Mağdur müdahil ...’ı “öldürmeye teşebbüs” suçundan sanık Mehmet Bitirmiş’in cezalandırılmasına ilişkin Üsküdar 1. Ağır Ceza Mahkemesinin 09.10.2007 gün ve 169/319 sayılı kararının, sanık müdafii ve Cumhuriyet Savcısı tarafından temyiz edilmesi üzerine, Dairemizin 29.03.2010 gün ve 5351/1870 sayılı ilamıyla onanmasına karar verildiği, 14.06.2010 tarihinde müdahil vekilinin, Dairemizin kararının düzeltilmesi talebinde bulunduğu, bu talep üzerine, Yargıtay Cumhuriyet Başsavcılığının, 11.10.2010 gün ve 2010/179583 sayılı ek tebliğnamesiyle, hüküm fıkrasında kanun yoluna başvuru süresinin hangi tarihten itibaren başlayacağının gösterilmediği, mağdur müdahil vekilinin ıtılla üzerine bulunduğu karar düzeltme isteminin temyiz talebi niteliğinde olması gerektiği, bu sebeple de yerel mahkeme hükmünün, mağdur müdahilin yaralanması sonucu meydana gelen zararın ağırlığına göre, teşebbüs uygulamasında üst sınıra yaklaşarak ceza verilmesi ve sanık hakkında tekerrür hükmünün uygulanması gerektiğine ilişkin bozma öneren düşüncesi üzerine yapılan incelemede;
+5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8. maddesinin son fıkrasına göre, Ceza Dairelerinden verilen kararlara karşı “yazım hatası” dışında hiçbir nedenle karar düzeltmesi yoluna gidilmesi mümkün bulunmadığından, müdahil vekilinin karar düzeltme talebinin REDDİNE, itiraz yoluna gidilip gidilmeyeceğinin takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 25/10/2011 günü oybirliğiyle karar verildi.
