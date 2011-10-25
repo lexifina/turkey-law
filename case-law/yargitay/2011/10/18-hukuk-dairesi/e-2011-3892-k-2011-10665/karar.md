@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/3892 E. , 2011/10665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 42.341,74 TL'nin sarf tarihinden itibaren faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalılardan ...’ın Kara Harp Okulu öğrencisi iken kendi isteğiyle 07.08.2008 tarihinde okuldan ayrıldığını, davalıya eğitimi boyunca 42.341,74 TL masraf yapıldığını ileri sürerek yapılan bu masrafın sarf tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, mahkemece davanın kısmen kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Askeri Okullara Alınan Öğrenciler İle Silahlı Kuvvetler Hesabına Fakülte ve Yüksek Okullarda Okuyan Öğrenciler İçin Yüklenme Senedi Düzenlenmesine Ve Bu Okullardan Çeşitli Sebeplerle Ayrılacak Öğrencilere Veya Kefillerine Ödettirilecek Tazminata Dair Yönetmelik hükümlerine uygun olarak düzenlenen ve dosya içerisinde bulunan Askeri Lise dönemine ilişkin Bursa 16. Noterliği'nce düzenlenmiş 04.08.2004 gün ve 31287 yevmiye numaralı yüklenme senedinde yükümlünün okulla ilişiğinin kesilmesi halinde ödeyeceği masraf kalemleri arasında personel ve amortisman giderleri de sayılmış ve Kara Harp Okulu maliyet çizelgesinde personel ve amortisman giderleri de yer almış ise de; 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6000 sayılı Askeri Mahkemeler Kuruluşu Ve Yargılama Usulü Kanunu İle Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 18. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu'nun 115. maddesinin birinci fıkrasının son cümlesinde yapılan değişiklikle personel ve amortisman giderlerinin bundan böyle yükümlünün tazminat hesabında dikkate alınmayacağı öngörülmüştür. Bu durum karşısında yükümlüye eğitimi sırasında yapılan masraflar içerisinde yer alan personel ve amortisman giderinden davalıların sorumlu tutulmaması gerekirken, mahkemece; bu kalem masraflardan da sorumlu tutan bilirkişi raporuna göre hüküm kurulması doğru görülmemiştir.
+2011/3892-10665
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 25.10.2011 gününde oybirliğiyle karar verildi.
