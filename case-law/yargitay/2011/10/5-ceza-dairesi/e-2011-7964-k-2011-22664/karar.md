@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7964 E. , 2011/22664 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... Balıkçılık Sahil Su Ürün Gıda Tic. Ltd. Şti. ve ...'in yapılan yargılanmaları sırasında; Muğla 1. Ağır Ceza Mahkemesiyle, Milas 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Milas 2. Asliye Ceza Mahkemesinin 29.09.2009 gün ve 2008/384 E. 2009/239 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
