@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7272 E. , 2011/22508 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'ün yargılanmaları sırasında; Mersin 4. Sulh Ceza Mahkemesiyle, Mersin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıklar üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesinin amir hükmüne ve Mersin 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Sulh Ceza Mahkemesinin 24.11.2010 gün ve 2009/423 E. 2010/1274 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
