@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7880 E. , 2011/22644 K.
+
+"İçtihat Metni"Bıçakla yaralama ve bu suça iştirak suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle, Şanlıurfa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Asliye Ceza Mahkemesinin 30.12.2010 gün ve 2010/674 E. 2010/813 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
