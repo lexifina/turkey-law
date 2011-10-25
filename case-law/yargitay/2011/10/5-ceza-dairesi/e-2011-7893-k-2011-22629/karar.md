@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7893 E. , 2011/22629 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama, tehdit, hakaret ve kasten yaralamaya teşebbüs suçlarından sanık ...'in yapılan yargılanması sırasında; Görele Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin 15.02.2011 gün ve 2011/188 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Görele Asliye Ceza Mahkemesinin 31.12.2010 gün ve 2008/93 E. 2010/390 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
