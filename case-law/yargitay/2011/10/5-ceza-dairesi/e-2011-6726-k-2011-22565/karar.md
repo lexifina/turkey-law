@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6726 E. , 2011/22565 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle, Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 1. Ağır Ceza Mahkemesinin 07.02.2011 gün ve 2011/39 E. 2011/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
