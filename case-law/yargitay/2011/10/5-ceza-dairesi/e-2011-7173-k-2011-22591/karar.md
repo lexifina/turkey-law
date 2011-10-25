@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7173 E. , 2011/22591 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle, Şişli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. Ağır Ceza Mahkemesinin 31.01.2011 gün ve 2011/35 E. 2011/29 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
