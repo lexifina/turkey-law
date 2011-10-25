@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2011/9866 E. , 2011/12058 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı ... hükmün; Dairemizin 09/12/2010 gün ve 2010/13878-15491 sayılı ilamıyla onanmasına karar verilmiş, süresi içinde katılan ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için Yargıtayca incelenmesine gerek görülen;
+1) Çekişmeli parselin içinde bulunduğu iddia edilen 137 numaralı orman içi tarım poligonun aplikasyonuna ilişkin 1981 yılında yapılan aplikasyon ve 1744 sayılı Yasa ile değişik 6831 sayılı Yasanın 2. madde uygulaması, yine 1991 yılında yapılıp ilan edilen aplikasyon ve 2/B uygulaması sırasında düzenlenen çalışma tutanağı ve orman kadastro haritası,
+2) Çekişmeli parselin bulunduğu mevkiide adına başkaca kadastro tesbiti yapılıp yapılmadığının ve bu mevkiide başka bir parselle ilgili davaları bulunup bulunmadığının kadastro müdürlüğü ve mahkeme kayıtlarından araştırılması varsa ilgili kayıtların getirtilmesi,
+3) Çekişmeli parselin bulunduğu yere ilişkin kadastro tespit tarihine en yakın tarihte düzenlenmiş olan memleket haritası ve ... fotoğrafı getirtilerek dava dosyasına eklenmeli,
+4) Getirtilen yeni tarihli orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+Ayrıca, dava dosyasının da 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 25/10/2011 gününde oybirliği ile karar verildi.
