@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7965 E. , 2011/22675 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Kadıköy 1. Ağır Ceza Mahkemesiyle, Kadıköy 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 3. Asliye Ceza Mahkemesinin 16.12.2010 gün ve 2009/1281 E. 2010/1075 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
