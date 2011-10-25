@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2011/11245 E. , 2011/5763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tâbi olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4.maddesine göre, hesaplanan beş yıllık dava zamanaşımının, 25.05.2005 günlü mahkumiyet ile inceleme tarihleri arasında dolduğu, “memur olmayan kimsenin resmi belgede sahteciliği” suçunun ise 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tâbi bulunduğu aynı Yasanın 66/1-e ve 67/4. maddelerindeki dava zamanaşımının; suçun işlendiği 08.08.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki dolandırıcılık suçuna ilişkin kamu davasının gerçekleşen zamanaşımı nedeniyle 5320 sayılı kanunun 8/1 ve 1412 CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK.nun 223/8.maddesi gereğince DÜŞMESİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
