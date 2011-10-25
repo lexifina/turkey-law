@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7768 E. , 2011/22628 K.
+
+"İçtihat Metni"Silahla tehdit, basit yaralama, hakaret ve öldürmeye teşebbüs suçlarından sanık ...'ın yapılan yargılanması sırasında; Oltu Ağır Ceza Mahkemesiyle, Şenkaya Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şenkaya Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Oltu Ağır Ceza Mahkemesinin 31.12.2010 gün ve 2010/59 E. 2010/52 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
