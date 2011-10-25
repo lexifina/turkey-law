@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6633 E. , 2011/22482 K.
+
+"İçtihat Metni"Bedelsiz senedi kullanma suçundan sanık ...'nın yargılanması sırasında, Bursa 4. Sulh Ceza Mahkemesi ile Eskişehir 4. Sulh Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Sulh Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 4. Sulh Ceza Mahkemesinin 12.05.2010 gün ve 2010/461 E. 2010/481 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
