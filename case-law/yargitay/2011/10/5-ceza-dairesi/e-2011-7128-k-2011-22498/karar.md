@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7128 E. , 2011/22498 K.
+
+"İçtihat Metni"Terör örgütü adına suç işlemek, 2911 sayılı Yasaya muhalefet ve terör örgütünün propagandasını yapmak suçlarından sanık ...'in yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Silopi 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi 2. Asliye Ceza Mahkemesinin 04.03.2011 gün ve 2011/113 E. 2011/162 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
