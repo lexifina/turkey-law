@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6509 E. , 2011/22541 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’in yargılanması sırasında; Adana 6.Asliye Ceza Mahkemesiyle, Adana 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana'da birden fazla Ağır Ceza Mahkemesi bulunmakla; Adana 6.Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Adana 2. Ağır Ceza Mahkemesinin kararının kanun yararına bozma yoluyla usulen kaldırılmadığı müddetçe bağlayıcı ve kesin olduğu bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
