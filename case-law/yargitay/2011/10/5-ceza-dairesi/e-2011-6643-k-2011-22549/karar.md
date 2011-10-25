@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6643 E. , 2011/22549 K.
+
+"İçtihat Metni"Uyuşturucu madde kullanmak suçundan sanık ...’ın yargılanması sırasında; İzmir 5. Sulh Ceza Mahkemesi ile Urla Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi Yargı Çevresinde bulunan; İzmir 5. Sulh Ceza Mahkemesi ile Urla Sulh Ceza Mahkemesi arasında meydana geldiği ileri sürülen olumsuz yetki uyuşmazlığının çözüm yeri CMK.nun 17. maddesi uyarınca müşterek yüksek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
