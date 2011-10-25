@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/16783 E. , 2011/1341 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 26. Asliye Ceza Mahkemesinden verilen 30.06.2009 gün ve 2009/415 Esas, 2009/593 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelerek gereği düşünüldü:
+Katılan müdafiin temyiz isteminin gerekçesiz olmasının hükmün temyizinde hukuki yararın bulunmadığı anlamına gelmeyeceği kanaatiyle, katılan müdafiin temyiz talebi de gözetilmek suretiyle katılan müdafiin ve sanık tarafından yapılan temyiz talepleri incelenerek gereği düşünüldü:
+20.12.2009 tarihli Resmî Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve katılan vekili temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.10.2011 tarihinde oybirliğiyle karar verildi.
