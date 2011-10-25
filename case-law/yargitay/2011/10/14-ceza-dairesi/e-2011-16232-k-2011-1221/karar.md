@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/16232 E. , 2011/1221 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Gaziantep 11. Asliye Ceza Mahkemesinden verilen 11.02.2009 gün ve 2008/1389 Esas, 2009/150 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğnamesi ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Takibi şikâyete bağlı olan karşılıksız çek keşide etme suçundan dolayı katılan vekilinin hükümden sonra verdiği 17.06.2009 günlü dilekçesi ile şikâyetinden vazgeçtiği anlaşıldığından vaki feragat nedeniyle anılan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1. maddesi gereğince sanık hakkında açılan kamu davasının 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞMESİNE, 25.10.2011 tarihiyle oybirliğiyle karar verildi.
