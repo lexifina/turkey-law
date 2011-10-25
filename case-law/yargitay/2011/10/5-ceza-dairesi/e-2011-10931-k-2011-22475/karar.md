@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10931 E. , 2011/22475 K.
+
+"İçtihat Metni"Suçu ve suçluyu övmek ve 2911 sayılı Yasaya muhalefet suçlarından sanıklar ..., ..., ... ve ...'nın yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesine ve ... Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 22.03.2011 gün ve 2010/575 E. 2011/ 174 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
