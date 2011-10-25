@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7137 E. , 2011/22519 K.
+
+"İçtihat Metni"Hırsızlık, tehdit ve konut dokunulmazlığının ihlali suçlarından sanık ...'nın yapılan yargılanması sırasında; Bolvadin Ağır Ceza Mahkemesiyle, Bolvadin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Asliye Ceza Mahkemesinin 08.11.2010 gün ve 2010/272 E. 2010/293 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
