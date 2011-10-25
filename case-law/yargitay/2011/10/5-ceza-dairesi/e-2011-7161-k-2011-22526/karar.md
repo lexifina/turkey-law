@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7161 E. , 2011/22526 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nin yapılan yargılanması sırasında; Babaeski Asliye Ceza Mahkemesiyle, Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Babaeski Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli Ağır Ceza Mahkemesinin 25.02.2011 gün ve 2011/39 E. 2011/75 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
