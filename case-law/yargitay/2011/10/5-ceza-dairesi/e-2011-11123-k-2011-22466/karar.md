@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11123 E. , 2011/22466 K.
+
+"İçtihat Metni"Banka ve kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık suçundan sanıklar ..., ..., ..., ...'ın yapılan yargılanmaları sırasında; Mersin 7. Asliye Ceza Mahkemesiyle, Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Mersin 3. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Mersin 7. Asliye Ceza Mahkemesinin 11.04.2011 gün ve 2011/278 E. 2011/237 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
