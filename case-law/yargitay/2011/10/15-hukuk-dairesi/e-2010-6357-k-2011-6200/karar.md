@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2010/6357 E. , 2011/6200 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, eser sözleşmesinden kaynaklanan alacak ile ilgili yapılan icra takibine itirazın iptâli talebine ilişkin olup, mahkemece davanın kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı tarafından yapılan icra takibinde davalının inşaatın yapımı sırasında kullandığı elektrik bedelinin tahsili istenmiştir. Mahkemece yapılan yargılama sırasında kooperatife ait genel kurul kararı ve bilirkişi raporu dikkate alınarak alacağın varlığı belirlenmiş ve hüküm altına alınmıştır. Bu haliyle icra takibine konu alacağın borçlu tarafından bilinebilir ve likit olduğundan bahsedilemeyeceği halde mahkemece icra inkâr tazminatına hükmedilmiş olması doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğindin hükmün 6100 Sayılı HMK'nın 370/II. maddesi gereği düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasında 5 ve 6. satırda bulunan “asıl alacağın %40'ı oranında icra inkâr tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin karardan çıkarılmasına, yerine “davacının koşulları oluşmayan icra inkâr tazminatı talebinin reddine” cümlesinin eklenmesine hükmün değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 25.10.2011 gününde oybirliğiyle karar verildi.
