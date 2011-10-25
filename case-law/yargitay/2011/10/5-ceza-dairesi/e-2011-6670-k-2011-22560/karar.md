@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6670 E. , 2011/22560 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yargılanması sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle, Şişli 10. (İstanbul 33) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 10. (İstanbul 33) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Ağır Ceza Mahkemesinin 02.02.2011 gün ve 2010/356 E. 2011/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
