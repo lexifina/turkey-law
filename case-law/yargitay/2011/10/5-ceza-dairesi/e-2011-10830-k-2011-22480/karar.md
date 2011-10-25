@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10830 E. , 2011/22480 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ...'nın yapılan yargılanmaları sırasında; Van 3. Asliye Ceza Mahkemesiyle, Van 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Van 3. Asliye Ceza Mahkemesinin 04.11.2010 gün ve 2010/679 E. 2010/290 K. sayılı görevsizlik kararının itirazen Van 1. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Van'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 25.10.2011 tarihinde oybirliğiyle karar verildi.
