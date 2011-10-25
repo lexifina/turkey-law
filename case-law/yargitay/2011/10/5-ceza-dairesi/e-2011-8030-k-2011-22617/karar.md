@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8030 E. , 2011/22617 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; ... 31. Asliye Ceza Mahkemesiyle, Mersin 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 25.11.2008 gün ve 2008/1319 E. 2008/616 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
