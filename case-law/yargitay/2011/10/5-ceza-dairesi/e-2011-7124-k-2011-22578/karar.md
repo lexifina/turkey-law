@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7124 E. , 2011/22578 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... Vitrifiye ... Lojistik San. Tic. A.Ş.'nin itirazının incelenmesi sırasında; ... 1. Sulh Ceza Mahkemesiyle, İzmir 14. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, kabahatin işlendiği yere ve İzmir 14. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 15/06/2010 gün ve 2010/273 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10 .2011 tarihinde oybirliğiyle karar verildi.
