@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/16687 E. , 2011/1251 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan hükümlü ...'un yapılan yargılaması sonunda; yargılamanın yenilenmesi talebinin reddi ile ilk hükmün onaylanmasına dair Konya 4. Asliye Ceza Mahkemesinden verilen 17.12.2008 gün ve 2008/424 Esas, 2008/1167 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hüküm yokluğunda verilen ve yargılama aşamasında müdafii bulunmayan hükümlüye usulen tebliğ edilmiş bulunmasına göre, yasa yolu süresinin “tefhim ve tebliğden” itibaren başlayacağına ilişkin hüküm fıkrasındaki şerhin yanıltma özelliği bulunmadığından bu konuda tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle, yargılamanın yenilenmesi talebinin reddine ve ilk hükmün onaylanmasına dair hükmün ONANMASINA, 25.10.2011 tarihinde oybirliğiyle karar verildi.
