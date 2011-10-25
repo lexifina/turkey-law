@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6741 E. , 2011/22569 K.
+
+"İçtihat Metni"Bandrolsüz veya bandrol yükümlülüğüne aykırı olarak bir eseri satma, dağıtma, ticari amaçla satın alma suçundan sanık ...'un yapılan yargılanması sırasında; ... 3. Çocuk Mahkemesi ile ... 1 Nolu Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi Yargı Çevresinde bulunan; ... 3. Çocuk Mahkemesi ile ... 1 Nolu Fikri ve Sınai Haklar Ceza Mahkemesi arasında meydana geldiği ileri sürülen olumsuz görev uyuşmazlığının çözüm yeri CMK.nun 4/2. maddesi uyarınca müşterek yüksek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
