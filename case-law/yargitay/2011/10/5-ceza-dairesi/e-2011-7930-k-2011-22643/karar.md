@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7930 E. , 2011/22643 K.
+
+"İçtihat Metni"Öldürmeye teşebbüs, kasten yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Antalya 1. Ağır Ceza Mahkemesiyle, Antalya Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya Çocuk Mahkemesinin 22.02.2011 gün ve 2011/130 E. 2011/158 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
