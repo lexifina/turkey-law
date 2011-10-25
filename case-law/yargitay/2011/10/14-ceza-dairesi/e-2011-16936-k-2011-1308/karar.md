@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/16936 E. , 2011/1308 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etme suçundan sanık ...’ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair, Eyüp 3. Asliye Ceza Mahkemesinden verilen 15.03.2007 gün ve 2006/684 Esas, 2007/201 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+31 Temmuz 2003 tarih ve Z 3173733 seri numaralı çek nedeniyle verilen mahkûmiyet hükmüne yönelik temyiz incelemesinde;
+Oluşa ve dosya içeriğine uygun olarak kabul edilen karşılıksız çek keşide etme suçuna kanunda öngörülen cezanın üst sınırı itibariyle, 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 01.08.2003'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Kanunun 8/1. maddeleri gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
