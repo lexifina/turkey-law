@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6673 E. , 2011/22481 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında, Erzurum 1. Asliye Ceza Mahkemesi ile Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesi ve Erzurum 1. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 10.05.2007 gün ve 2007/119 E. 2007/165 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
