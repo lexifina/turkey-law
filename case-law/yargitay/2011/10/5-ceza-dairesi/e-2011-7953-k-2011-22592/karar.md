@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7953 E. , 2011/22592 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bartın Ağır Ceza Mahkemesiyle, Bartın Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Asliye Ceza Mahkemesinin 12.01.2011 gün ve 2011/19 E. 2011/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
