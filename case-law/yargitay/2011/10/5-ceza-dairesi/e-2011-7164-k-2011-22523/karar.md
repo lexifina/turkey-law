@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7164 E. , 2011/22523 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ün yapılan yargılanması sırasında; İzmir 12. Asliye Ceza Mahkemesiyle, İzmir 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç vasfının tayin ve takdirinin üst dereceli mahkemeye ait bulunmasına ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 9. Ağır Ceza Mahkemesinin 01.02.2011 gün ve 2011/35 E. 2011/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
