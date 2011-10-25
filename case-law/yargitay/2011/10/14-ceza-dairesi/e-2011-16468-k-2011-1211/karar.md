@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/16468 E. , 2011/1211 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Antalya 15. Asliye Ceza Mahkemesinden verilen 27.04.2009 gün ve 2009/247 Esas, 2009/441 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Takibi şikayete bağlı olan karşılıksız çek keşide etme suçundan dolayı katılan vekilinin hükümden sonra verdiği 23.02.2011 günlü dilekçesi ile şikayetinden vazgeçtiği anlaşıldığından vaki feragat nedeniyle anılan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1. maddesi gereğince sanık hakkında açılan kamu davasının 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞMESİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
