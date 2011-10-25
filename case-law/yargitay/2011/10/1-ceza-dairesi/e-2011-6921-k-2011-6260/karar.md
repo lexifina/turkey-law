@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/6921 E. , 2011/6260 K.
+
+"İçtihat Metni"İzinsiz silah taşımak suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak hükmün açıklanmasının geri bırakılması talebinin reddine dair (ERZURUM) Birinci Ağır Ceza Mahkemesinden verilen 24/02/2009 gün ve 286/208 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 6136 sayılı Kanunun 13/1 maddesi gereğince kurulup, Yargıtay 1. Ceza Dairesinin 21/11/2006 tarih 2006/247-5066 E-K sayılı ilamıyla ONANMAK suretiyle kesinleşen hükümden sonra, infaz aşamasında 08/02/2008 tarihinde yürürlüğe giren 5728 sayılı Kanunla değişik 5271 sayılı CMK.nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılması yönünden değerlendirme yapılmasının C.Başsavcılığı tarafından istenmesi üzerine değerlendirme sonucunda "hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanmasına yer olmadığına" dair kurulan hüküm, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 03/02/2009 gün ve 11/250-13 sayılı kararı uyarınca temyize tabi olmayıp, itiraza tabi kararlardan olup, bu hususta itiraz merciince karar verilmesi gerektiğinden, dosyanın incelenmeksizin mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/10/2011 gününde oybirliği ile karar verildi.
