@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7160 E. , 2011/6176 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Uyuşmazlık eser sözleşmesi gereği ödenmediği ileri sürülen iş bedelinin tahsili istemine ilişkin olup, mahkemece davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava, taraflar arasında kurulduğu iddia edilen akdî ilişki kanıtlanamadığı veya bir başka deyişle husumet yöneltilemeyeceği gerekçesiyle reddedilmiştir. Bu durumda karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/II. maddesi uyarınca davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmedilmesi gerekirken anılan husus nazara alınmaksızın üçüncü kısımda gösterilen değerlere göre nisbi vekâlet ücreti hesabı yapılarak yargılama sırasında kendisini vekille temsil ettiren davalı yararına hüküm altına alınması doğru olmamış, bozmayı gerektirmiş ise de, düşülen bu hatanın giderilmesi için yeniden yargılamaya luzüm olmadığından kararın HMK'nın 370/II. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, 2. bent gereğince mahkeme kararının hüküm fıkrasının 3. bendinin
+hükümden çıkartılarak yerine, “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/II. maddesi uyarınca 1.000,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” cümlesinin yazılmasına, kararın değiştirilen bu şekli ile DÜZELTİLEREK ONAMMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 25.10.2011 gününde oybirliğiyle karar verildi.
