@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7159 E. , 2011/22527 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden S.S. ... Konut ve Yapı Kooperatifinin itirazının incelenmesi sırasında; Kocaeli 1. Sulh Ceza Mahkemesiyle, Gebze 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, kabahatin işlendiği yere ve Kocaeli 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Sulh Ceza Mahkemesinin 31/12/2010 gün ve 2010/773 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
