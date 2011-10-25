@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6620 E. , 2011/22486 K.
+
+"İçtihat Metni"4733 sayılı Yasaya muhalefet (sahte rakı imal etmek) suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; İstanbul 3. Fikri ve Sınai Haklar Ceza Mahkemesiyle, Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 6. Asliye Ceza Mahkemesinin 23.09.2004 gün ve 2004/782 E. 2004/698 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
