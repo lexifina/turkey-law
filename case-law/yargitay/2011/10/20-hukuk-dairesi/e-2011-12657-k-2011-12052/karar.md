@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12657 E. , 2011/12052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, dava dilekçesinde sınırlarını bildirdiği ... kasabası, ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın kısmen kabulü ile 18.09.2008 tarihli ... bilirkişi raporunda (A1) işaretli 2505,04 m2'lik bölümün davacı adına tapuya tesciline, (A2) işaretli bölüme ilişkin davanın reddine karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 6831 sayılı Yasa gereğince yapılan orman kadastrosu ve (2B) uygulaması 04.03.1988 tarihinde ilan edilerek kesinleşmiştir. Genel arazi kadastrosu 1962 yılında yapılmış, çekişmeli yer tespit dışı bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 25/10/2011 gününde oybirliği ile karar verildi.
