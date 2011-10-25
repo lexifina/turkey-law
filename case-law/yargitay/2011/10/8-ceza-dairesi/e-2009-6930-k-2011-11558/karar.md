@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2009/6930 E. , 2011/11558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şekilde silahla ateş etme
+
+Gereği görüşülüp düşünüldü:
+I- Sanıklar ... ve ... haklarında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar 5271 sayılı CMK.nun 231/12. maddesi uyarınca itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından; sanıklar müdafiinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), mercide yanılma nedeniyle CMK.nun 264. maddesi gözetilerek sanıklar müdafiinin isteminin itiraz olarak kabulü ile gereğinin mahallinde yerine getirilmesine,
+II- Sanıklar ..., ... ve ... haklarında kurulan hükümlere ilişkin yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen suçun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmekle sair yönler incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 25.10.2011 gününde oybirliğiyle karar verildi.
