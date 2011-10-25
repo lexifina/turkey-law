@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8069 E. , 2011/22610 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Kocaeli 1. Ağır Ceza Mahkemesiyle, Karamürsel Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karamürsel Sulh Ceza Mahkemesinin 06.01.2011 gün ve 2011/21 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
