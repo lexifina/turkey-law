@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7757 E. , 2011/22641 K.
+
+"İçtihat Metni"Alenen hakaret, silahla kasten yaralama, silahla basit yaralamaya teşebbüs ve mala zarar verme suçlarından sanık ...'ın yapılan yargılanması sırasında; Sarız Asliye Ceza Mahkemesiyle, Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Sarız Asliye Ceza Mahkemesinin görevsizlik kararına itirazı inceleyen Kayseri 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Kayseri'de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
