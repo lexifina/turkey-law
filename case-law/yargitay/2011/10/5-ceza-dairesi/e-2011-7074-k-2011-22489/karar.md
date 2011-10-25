@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7074 E. , 2011/22489 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 16.12.2009 gün ve 2009/396 E. 2009/326 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
