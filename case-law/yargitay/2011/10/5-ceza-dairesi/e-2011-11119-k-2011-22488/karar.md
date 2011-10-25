@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11119 E. , 2011/22488 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Tokat Ağır Ceza Mahkemesiyle, Tokat 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Tokat Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Tokat 2. Asliye Ceza Mahkemesinin 31.12.2010 gün ve 2010/761 E. 2010/733 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
