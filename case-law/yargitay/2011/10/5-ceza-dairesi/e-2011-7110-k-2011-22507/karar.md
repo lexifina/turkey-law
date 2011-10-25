@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7110 E. , 2011/22507 K.
+
+"İçtihat Metni"Kullanmak maksadıyla uyuşturucu madde bulundurma suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle, ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 27.05.2010 gün ve 2010/2595 E. 2010/1045 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
