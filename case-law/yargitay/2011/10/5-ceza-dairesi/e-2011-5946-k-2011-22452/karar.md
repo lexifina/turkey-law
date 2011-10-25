@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5946 E. , 2011/22452 K.
+
+"İçtihat Metni"5809 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Şanlıurfa 2. Sulh Ceza Mahkemesiyle, Şanlıurfa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi Yargı Çevresinde bulunan Şanlıurfa 2. Sulh Ceza Mahkemesi ile Şanlıurfa 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK.nun 4/2. maddesi uyarınca müşterek yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
