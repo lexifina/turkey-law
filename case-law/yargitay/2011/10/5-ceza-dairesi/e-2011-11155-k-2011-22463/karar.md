@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11155 E. , 2011/22463 K.
+
+"İçtihat Metni"Başkasına ait banka ve kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; İzmir 24. Asliye Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 24. Asliye Ceza Mahkemesinin 15.04.2011 gün ve 2011/227 E. 2011/258 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
