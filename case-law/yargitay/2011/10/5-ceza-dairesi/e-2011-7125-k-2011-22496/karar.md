@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7125 E. , 2011/22496 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'ın yargılanması sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle, Gaziantep 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Asliye Ceza Mahkemesinin 15.02.2011 gün ve 2010/75 E. 2011/47 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
