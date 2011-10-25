@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7877 E. , 2011/22642 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bolu 1. Asliye Ceza Mahkemesiyle, Bolu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bolu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 26.03.2010 gün ve 2010/294 Değişik İş sayılı itirazın kabulüne dair kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 1. Asliye Ceza Mahkemesinin 24.02.2010 gün ve 2009/261 E. 2010/105 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2011 tarihinde oybirliğiyle karar verildi.
