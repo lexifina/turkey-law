@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6609 E. , 2011/6529 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı ... vekili Avukat ...ile aleyhine temyiz istenilen ... vekili Avukat ...geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 23 parsel sayılı 8471.24 metrekare yüzölçümündeki taşınmaz, 3303 sayılı Yasanın 3.maddesi kapsamında kalan yerlerden olduğu ve ... oğlu ...'nin ölü olduğu tutanağın beyanlar hanesinde belirtilerek; irsen intikal, taksim, satın alma, mübadele ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı ... vekili, yasal süresi içinde çekişmeli taşınmazın yarı payının davacı tarafından satın alındığı ve ... ile mübadele yapılmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 105 ada 23 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 825.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, 25.10.2011 gününde oybirliği ile karar verildi.
