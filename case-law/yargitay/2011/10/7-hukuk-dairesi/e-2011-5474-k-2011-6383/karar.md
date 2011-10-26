@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5474 E. , 2011/6383 K.
+
+"İçtihat Metni"
+Dairemizin 27.10.2010 tarih, 2009/7698-2010/6180 E.K. sayılı iade kararı tam olarak yerine getirilmemiştir.
+Dava ve temyize konu 361 parsel sayılı taşınmazın onaylı tutanak örneği, kesinleşmiş ise tapu kayıtları ilk tesis gününden itibaren tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğünden getirtilmemiştir. Öte yandan anılan taşınmaz hakkında derdest dava bulunduğu da bildirildiğine göre; Karataş Kadastro Mahkemesinin 2002/4 E. Sayılı dava dosyasının da mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakim ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.10.2011 gününde oybirliği ile karar verildi.
