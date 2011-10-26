@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8268 E. , 2011/22806 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'nun yapılan yargılanması sonunda; atılı suçtan beraetine dair, Mersin 5. Asliye Ceza Mahkemesinden verilen 29.11.2006 gün ve 2006/860 Esas, 2006/1148 Karar sayılı hükmün Yargıtay'ca incelenmesi şikayetçi vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Kamu davası açıldıktan sonra 5271 sayılı CMK.nun 237/1 ve izleyen maddeleri hükümlerine göre usulen mahkemeye başvurarak davaya katılmamış ve katılan sıfatı ile temyiz yetkisini kazanmamış olan şikayetçi vekilinin temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK.nun 317. maddesi gereğince isteme uygun olarak REDDİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
