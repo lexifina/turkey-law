@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6590 E. , 2011/22784 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'un yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatalca Asliye Ceza Mahkemesinin 29.01.2009 gün ve 2009/76 E. 2009/52 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
