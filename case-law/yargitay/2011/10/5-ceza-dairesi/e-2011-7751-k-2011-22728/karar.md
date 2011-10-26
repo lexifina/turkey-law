@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7751 E. , 2011/22728 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Ankara 10. Ağır Ceza Mahkemesiyle, ... Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 10. Ağır Ceza Mahkemesinin 18.03.2011 gün 2011/96 E. 2011/108 K. sayılı yetkisizlik kararıyla ... Nöbetçi Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği, ancak ... Nöbetçi Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararının bulunmadığı, bu itibarla ortada çözümü gereken bir yetki ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
