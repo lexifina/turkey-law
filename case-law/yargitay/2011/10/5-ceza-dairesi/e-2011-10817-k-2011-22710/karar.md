@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10817 E. , 2011/22710 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanıklar ..., ..., ...'in yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 28.03.2011 gün ve 2011/113 E. 2011/71 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
