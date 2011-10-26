@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7690 E. , 2011/22750 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve çocuğun soy bağını değiştirmek suçlarından sanık ...'ın yapılan yargılanması sırasında; Elazığ 3. Asliye Ceza Mahkemesiyle, Varto Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK.nun 18/2. maddesine ve Elazığ 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Varto Asliye Ceza Mahkemesinin 24/07/2010 gün ve 2010/51 E. 2010/150 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
