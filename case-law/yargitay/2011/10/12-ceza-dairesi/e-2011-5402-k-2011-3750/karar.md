@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/5402 E. , 2011/3750 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında kurulan beraat hükmü Mahalli Cumhuriyet savcısı ve Üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 22:30 sularında sanığa ait aracın Fatsa İlçesi istikametinden Ordu İli istikametine seyir halinde iken, Nefise Akçelik Tüneli çıkışına geldiğinde, yol kenarındaki korkuluklara çarparak zarar verdiği, sanığın olay günü 138 promil alkollü olduğunun tespit edildiği olay da; sanığın soruşturma aşamasında "Bana ait araçla seyir halindeyken tünel çıkışında kaza yaptım. Kaza esnasında aracı ben kullanmıyordum. Aracı kimin kullandığını hatırlamıyorum." şeklindeki beyanı sonrasında mahkemesinde "aracı kayınbiraderinin kullandığını" beyan ettiği, kayınbiraderinin mahkeme aşamasında bunu doğruladığı, yolun kaygan olduğundan bahsettiği, kaza tespit tutanağında ise yolun kuru olduğunun belirtildiği, tutanak mümzi tanığın olay yerine gittiklerinde bir kişiyi yaralı halde gördüklerini söylemesi karşısında, sanığın atılı suçu işlediği anlaşıldığından sanığın cezalandırılması yerine sanığın cezadan kurtulmaya yönelik savunması ve sanığın kayınbiraderinin olayın oluşuna uygun olmayan çelişkili beyanı nazara alınarak, yazılı şekilde beraatine karar verilmesi kanuna aykırı olup, Cumhuriyet Savcılarının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 26/10/2011 tarihinde oybirliğiyle karar verildi.
