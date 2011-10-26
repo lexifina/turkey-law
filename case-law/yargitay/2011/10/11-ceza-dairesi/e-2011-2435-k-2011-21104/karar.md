@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/2435 E. , 2011/21104 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK 342/1, 59 maddelerine göre 1 yıl 8 ay ağır hapis cezasının hapis cezasına dönüştürülmek suretiyle aynen infazına, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Bozma üzerine hükümlü hakkında, yapılan duruşmaya, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre, önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak önceki 765 sayılı Yasa uyarınca hükmolunan ceza ile uygulanması gereken 5237 sayılı Yasa hükümlerinin olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe kanun belirlenip sonucuna göre hüküm kurulmuş CMK.nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş, incelenen dosyaya döre verilen hükümde bir isabetsizlik görülmemiş olduğundan hükümlünün, savunma hakkının kısıtlandığına, zamanaşımı süresinin gerçekleştiğine, sübutun bulunmadığına, suçun unsurlarının gerçekleşmediğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 26.10.2011 gününde oybirliği ile karar verilmiştir.
