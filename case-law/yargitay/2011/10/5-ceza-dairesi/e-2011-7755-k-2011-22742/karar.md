@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7755 E. , 2011/22742 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Eskişehir 2. Asliye Ceza Mahkemesiyle, İzmir 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 22. Asliye Ceza Mahkemesinin 29.12.2010 gün ve 2010/842 E. 2010/1030 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
