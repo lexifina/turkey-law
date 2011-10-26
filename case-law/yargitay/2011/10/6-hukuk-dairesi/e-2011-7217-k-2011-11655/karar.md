@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/7217 E. , 2011/11655 K.
+
+"İçtihat Metni"MAHKEMESİ :Mersin 2.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kesinleşmiş icra takibi nedeniyle tahliye istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, kararı davacı vekili temyiz etmiştir.
+Davacı alacaklı, davalı hakkında tahliye istemli olarak başlattığı 25.11.2010 tarihli icra takibinde 2010/Ocak-Kasım arası birikmiş 2.750 TL kira alacağının tahsilini istemiştir. Davalı borçlu ise süresinde verdiği itiraz dilekçesinde; alacağın 500 TL’lik kısmını kabul ettiğini bakiye kısmı kabul etmediğini bildirerek borca kısmi itirazda bulunmuştur. Alacağın itiraz edilmeyerek kesinleşen bölümünün yasal sürede ödenmediğinden bahisle açılan tahliye davasında mahkemece, itirazın kaldırılması istenmeden tahliyeye karar verilemeyeceği gerekçesi ile davanın reddine karar verilmiştir.
+İcra İflas Kanunu'nun 269/a maddesi; “Borçlu itiraz etmez, ihtar müddeti İçinde kira borcunu da ödemezse, ihtar müddetinin bitim tarihini takip eden altı ay içinde alacaklının talebi üzerine İcra Mahkemesince tahliyeye karar verilir” hükmünü içermektedir. Olayımızda borçlu takibe konu alacağın 500 TL’lik kısmına itiraz etmemiş takip bu miktar için kesinleşmiştir. Alacağın itiraz edilmeyerek kesinleşen bölümü için İİK.'nun 269/a maddesine dayalı tahliye isteminde bulunulmasında bir usulsüzlük bulunmamaktadır. Otuz günlük ihtar süresi içinde borcun ödendiğine dair belgeye de dosya kapsamında rastlanmadığından davalı borçlu yönünden temerrüt gerçekleşmiş olup mahkemece istemin kabulü yerine yazılı gerekçe ile reddine karar verilmesi hatalı olmuştur.
+Karar bu nedenle bozulmalıdır
+SONUÇ: Yukarıda açıklanan nedenlerle alacaklı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.10.2011 tarihinde oybirliğiyle karar verildi.
