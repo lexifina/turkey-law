@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7687 E. , 2011/22834 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Şavşat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şavşat Asliye Ceza Mahkemesinin 15.12.2010 gün ve 2010/1 E. 2010/91 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
