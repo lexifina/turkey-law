@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7104 E. , 2011/22779 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 6. Sulh Ceza Mahkemesiyle, Çanakkale 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 1. Sulh Ceza Mahkemesinin 20.12.2010 gün ve 2010/1036 E. 2010/888 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
