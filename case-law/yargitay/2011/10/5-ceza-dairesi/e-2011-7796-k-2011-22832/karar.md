@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7796 E. , 2011/22832 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak, mala zarar vermek, izinsiz patlayıcı madde bulundurmak, 2911 sayılı Kanuna muhalefet ve örgüt adına suç işlemek suçlarından sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 14.01.2011 gün ve 2010/657 E. 2011/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
