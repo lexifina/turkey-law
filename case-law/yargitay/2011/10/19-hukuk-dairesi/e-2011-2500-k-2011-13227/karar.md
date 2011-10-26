@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2500 E. , 2011/13227 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi (Tic. Mah. Sıfatıyla)
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkilinin elektrik abonesi olduğunu, davalının müvekkili aleyhine kaçak elektrik faturası ve eksik tüketim bedeli faturası düzenlediğini, faturaların haksız olduğunu belirterek faturalar nedeniyle müvekkilinin borçlu olmadığının tespitini, faturaların iptalini, %40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacının sayacının bakanlık mühürlerinin kopuk olduğunun belirlendiğini, tespit anında sayaçların normal değer kaydetmesinin kaçak kullanım olmadığı anlamına gelmediğini savunarak davanın reddini istemiştir.
+Mahkemece, sayacın bakanlık mühürlerinin kopuk olmasının tek başına kaçak veya eksik tüketim yapıldığını göstermeyeceği, sayacın doğru değer kaydettiğinin tespit tutanağında belirtildiği, hükme esas bilirkişi raporunda davacının tespit tutanağının öncesi ve sonrasına ilişkin tüketim bilgileri arasında fark olmadığının belirlendiği, davacının kaçak veya eksik tüketiminin söz konusu olmadığı gerekçesiyle davanın kabulüne, kaçak elektrik bedeli ve eksik tüketim bedeline ilişkin faturalar nedeniyle davacının borçlu olmadığının tespitine, faturaların iptaline, davalının kötü niyeti ve ağır kusuru ispat edilemediğinden aleyhine tazminata hükmedilmesine yer olmadığına karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 26.10.2011 gününde oybirliğiyle karar verildi.
