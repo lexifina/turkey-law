@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15223 E. , 2011/1423 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit ve nitelikli dolandırıcılık suçlarından sanık ... ile hürriyeti tahdit suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Uşak Ağır Ceza Mahkemesinden verilen 22.01.2008 gün ve 2004/242 Esas, 2008/12 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında nitelikli dolandırıcılık suçundan verilen beraat hükmünün incelenmesinde,
+Sanığa isnat edilen suçun kanun maddesinde öngörülen cezasının üst sınırı itibariyle, 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tâbi olduğu, sanığın mahkemece ifadesinin alındığı 30.12.2004'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında bu suçtan açılan davanın zamanaşımı nedeniyle DÜŞMESİNE,
+Sanıklar haklarında hürriyeti tahdit suçundan verilen beraat hükümlerinin temyiz incelemesine gelince;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin tebliğname gibi ONANMASINA, 26.10.2011 tarihinde oybirliğiyle karar verildi.
