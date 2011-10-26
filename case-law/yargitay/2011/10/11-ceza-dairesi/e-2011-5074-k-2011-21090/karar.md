@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/5074 E. , 2011/21090 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 SK 339/1, 80, 31, 33 mad göre 7 yıl hp
+
+Dosya kapsamından, aynı olayla ilgili olarak sanık hakkında 01.10.2003 günlü ek iddianame ile nüfus memurları olan sanıklar ... ve ...’yı azmettirerek gerçekte aslen kendi üzerinde kayıtlı bulunmayan ... ve Dilan isimli çocukları bilgisayar kayıtlarında hayali nakil yaptırarak 2 adet sahte hüviyet cüzdanı düzenlettiği iddiası ile kamu davası açıldığı, 28.04.2005 günlü celsede sanık hakkındaki kamu davasının memur sanıkların dosyasından tefrikine karar verildiği, adı geçen nüfus memurları hakkında Kırşehir Ağır Ceza Mahkemesi’nin 25.05.2006 gün ve 2006/61 esas, 2006/104 karar sayılı ilamı ile memurun resmi belgede sahteciliği suçundan mahkumiyetlerine karar verildiği, dosya arasında soruşturma aşamasına ilişkin belgelerin bulunmadığı anlaşılmakla; söz konusu dava dosyasının celbi sağlanıp, derdest olması halinde davaların birleştirilmesi, aksi takdirde ilgili dosyanın hükme dayanak yapılan, delil olarak kabul olunan soruşturma aşamasını da kapsayan belgelerin onaylı örneklerinin dosya içerisine konulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden tefrik kararı verilerek eksik evraka dayalı olarak yargılamaya devamla yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 26.10.2011 gününde oybirliğiyle karar verildi.
