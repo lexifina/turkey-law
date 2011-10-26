@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8360 E. , 2011/22699 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanmak suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Koyulhisar Sulh Ceza Mahkemesinden verilen 17.01.2007 gün ve 2006/58 Esas, 2007/8 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+İddianame ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
