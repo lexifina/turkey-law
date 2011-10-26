@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2011/12337 E. , 2011/14528 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kocaeli 1. Asliye Ticaret Mahkemesi’nce verilen 08/10/2008 gün ve 2007/24-2008/333 sayılı kararı onayan Daire’nin 24.03.2011gün ve 2009/4547 - 2011/3341 sayılı kararı aleyhinde davalı Batı Gemi İşletmeciliği vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkile ait toplam 141.920 kg.narenciye yükünün Ukrayna Ilıcıvsky Limanına gönderilmek üzere Derince Limanına getirilip 24.11.2006 tarihinde Seewınd isimli gemiye yüklendiğini, geminin 25.11.2006 tarihinde sefere başlamasına rağmen makinalarında arıza olduğu iddiası ile 08.12.2006 tarihinde tekrar Derince Limanına çekildiğini, dava konusu taşımanın 1 nolu davalının gemisi ile 2 nolu davalının işletmeciliği ve taşıyan sıfatı ile yürütüldüğünü, narenciye yükünün bozulacak mal niteliğinde olduğundan 10 günlük ihraç süresinin bulunduğunu, yüklenildiği 24.11.2006 tarihinden itibaren 21 gün geçtikten sonra hala geminin sefere çıkmadığını öğrenmeleri üzerine 15.12.2006 tarihinde tespit yaptırdıklarını, tespit tarihi itibari ile narenciye yükünün satış imkanı olmadığından ekonomik değerinin kalmadığının belirlendiğini ileri sürerek, davacının uğramış olduğu 100.000,00 YTL tazminat ile 5.000,00 YTL navlun ücreti toplamı olan 105.000,00 YTL'nın avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüyle 105.000.000 YTL alacağın davalı donatan/malikten tahsiline, davalı Batı Gemi İşletmeciliği ve Ticaret A.Ş.'ne yönelik davanın ise reddine karar verilmiştir.
+Karar davacı vekili ile davalılardan M/V Seewınd gemisi donatanı vekili tarafından temyiz edilmiş, Dairemizce vekalet ücreti yönünden düzeltilerek onanmıştır.
+Bu kez davalı Batı Gemi İşletmeciliği ve Ticaret A.Ş. vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Batı Gemi İşletmeciliği ve Ticaret A.Ş. vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Batı Gemi İşletmeciliği ve Ticaret A.Ş. Vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 26.10.2011 tarihinde oybirliğiyle karar verildi.
