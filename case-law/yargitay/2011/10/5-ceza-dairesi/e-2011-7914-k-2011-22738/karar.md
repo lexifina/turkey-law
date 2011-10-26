@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7914 E. , 2011/22738 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanmak suçlarından sanık ...'un yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle, Marmaris 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Marmaris 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 22.02.2011 gün ve 2011/55 E. 2011/40 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
