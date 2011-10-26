@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2007/1920 E. , 2011/22756 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'un yapılan yargılanması sonunda; mahkümiyetine dair, Çanakkale Ağır Ceza Mahkemesinden verilen 22.12.2005 gün ve 2005/278 Esas, 2005/489 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suç tarihindeki ekonomik koşullar ve paranın satın alma gücü nazara alındığında zimmete konu miktarın normal değerde olmasına karşın hafif kabul edilerek cezada indirim yapılması karşı temyiz bulunmaması nedeniyle bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 26.10.2011 tarihinde oybirliğiyle karar verildi.
