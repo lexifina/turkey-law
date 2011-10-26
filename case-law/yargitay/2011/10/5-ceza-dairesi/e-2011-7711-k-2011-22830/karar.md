@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7711 E. , 2011/22830 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak ve terör örgütünün propagandasını yapmak suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle, Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, suç tarihine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 2. Ağır Ceza Mahkemesinin 29.07.2010 gün ve 2010/300 E. 2010/301 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
