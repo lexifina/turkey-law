@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/16095 E. , 2011/1370 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 9. Asliye Ceza Mahkemesinden verilen 10.04.2009 gün ve 2007/921 Esas, 2009/597 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Takibi şikâyete bağlı olan karşılıksız çek keşide etme suçundan dolayı katılan vekilinin hükümden sonra verdiği 14.01.2011 günlü dilekçesi ile şikâyetinden vazgeçtiği anlaşıldığından vaki feragat nedeniyle anılan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1. maddesi gereğince sanık hakkında açılan kamu davasının 5941 sayılı Çek Kanunu'nun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞMESİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
