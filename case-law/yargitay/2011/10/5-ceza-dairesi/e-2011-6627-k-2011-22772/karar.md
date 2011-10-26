@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/6627 E. , 2011/22772 K.
+
+"İçtihat Metni"Karşılıksız çek düzenlemek suçundan sanık ...'un yapılan yargılanması sırasında; Şişli 4. Sulh Ceza Mahkemesiyle, ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 18.06.2010 gün ve 2010/3248 E. 2010/1239 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
