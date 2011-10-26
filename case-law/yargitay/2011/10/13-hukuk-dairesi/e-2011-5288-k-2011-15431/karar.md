@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/5288 E. , 2011/15431 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... Factoring Hiz. A.Ş. vekili avukat ... 2-... Konut Sanayi İflas İdare Memurları avukat ... 2-... 3-... , Müdahale talebinde bulunan ... Metal İnş. Malz. Ltd. Şti. aralarındaki dava hakkında ... 3. Tüketici Hukuk Mahkemesinden verilen 20.4.2010 gün ve 1267-334 sayılı hükmün davalı ... ve Grup Metal İnş. Malz. avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davalılardan ... ' a mahkeme gerekçeli kararının tebliğ edildiğine ilişkin davetiye parçasının dosyada bulunmadığı anlaşılmıştır. Bu durumda öncelikle mahkeme gerekçeli kararı davalı ... ' a tebliğ edilmiş ise davetiye parçasının eklenmesi şayet gerekçeli karar tebliğ edilmemiş ise davalı ... ' a mahkeme gerekçeli kararı tebliğ edilerek yasal süreler geçirildikten sonra temyiz incelemesi yapılmak üzere Yargıtaya iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26.10.2011 gününde oybirliğiyle karar verildi.
