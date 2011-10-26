@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7707 E. , 2011/22739 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle, Şişli 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK.nun 6/1. maddesine ve Şişli 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Ağır Ceza Mahkemesinin 11.02.2011 gün ve 2010/391 E. 2011/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.10.2011 tarihinde oybirliğiyle karar verildi.
