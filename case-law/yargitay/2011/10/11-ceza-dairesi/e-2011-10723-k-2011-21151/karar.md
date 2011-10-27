@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10723 E. , 2011/21151 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılığı
+HÜKÜM : 5237 SK 204/1, 204/3, 53/1 mad. uyarınca 3 yıl hp, hak yoksunluğu, 5237 SK 157/1, 52/2, 53/1, 52/4.mad uyarınca 1 yıl hp ve 10.000 YTL apc, 10 taksitte tahsili, vekalet ücreti
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, sanığa yüklenen “resmi belgede sahtecilik ve dolandırıcılık” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezaları azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlendikten sonra dolandırıcılık suçu yönünden CMK.nun 231. maddesinin uygulanmama gerekçesi de gösterilerek karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın suç işlemediğine, taktiri indirim nedeninin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 27.10.2010 gününde oybirliğiyle karar verildi.
