@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12095 E. , 2011/22861 K.
+
+"İçtihat Metni"Görevi ihmal suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılanmaları sırasında; Ankara 11. Sulh Ceza Mahkemesiyle, Ankara 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Sulh Ceza Mahkemesinin 12.05.2011 gün ve 2008/1655 E. 2011/611 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.10.2011 tarihinde oybirliğiyle karar verildi.
