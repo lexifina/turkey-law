@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/6656 E. , 2011/14755 K.
+
+"İçtihat Metni"... (devredilen ...) adına ... ile 1-... adına Av. ..., 2-... adına...., 3-... aralarındaki dava hakkında .... İş Mahkemesi'nden verilen 02.02.2010 günlü ve 115 / 23 sayılı hükmün, davacı vekili, ile davalılar ... ve ... vekilleri tarafından ayrı ayrı temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerek .... temyiz kayıtlarından, gerekse harç tahsilât makbuzu ve muhtıra suretinden davalı ... vekilinin 10.03.2010 tarihinde hükmü temyiz ettiği anlaşılmaktadır. Ne var ki; .... kayıtlarında ve dosya içerisinde herhangi bir temyiz dilekçesi bulunmadığından, Mahkemece davalı ... vekilinden kesin süre içeren muhtıra ile anılan dilekçenin aslının ya da onaylı suretinin temini ile eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline, GERİ ÇEVRİLMESİNE, 27.10.2011 gününde oybirliğiyle karar verildi.
