@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6550 E. , 2011/10700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, galle alacağı olan 7.500 TL nin davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava; Mazbut Halil Ağa İbni Ali Vakfı'nın Erzurum 1. Asliye Hukuk Mahkemesinin 2009/131-2010/154 sayılı Kararı ile galle fazlasına müstahak vakıf evladı olduğunun tespitine karar verilen davacıya bu güne kadar davalı idarece herhangi bir ödeme yapılmadığı ileri sürülerek, fazlaya ilişkin haklar saklı kalmak kaydıyla, şimdilik 7.500 TL nin faiziyle davalıdan tahsili istemine ilişkindir. Davacının galle almaya müstahak vakıf evladı olduğuna dair Erzurum 1.Asliye Hukuk Mahkemesinin 2009/131-2010/154 sayılı kararı Yargıtay 18. Hukuk Dairesinin 21.04.2011 tarih 2011/1043-5476 sayılı ilamıyla bozulmuştur. Vakıflar Yönetmeliğinin 53/2 maddesinde, vakıf için belirlenen gelir fazlası (intifa hakları) vakfiye şartı gereği vakıf evladı veya ilgilisi olduğunu ve galleye hak kazandığını kesinleşen mahkeme kararıyla ispat edenler ile onların evladına vakıf mazbut ise ... mülhak ise mütevellisi tarafından ödeneceği öngörülmüştür. Davacının böyle bir davayı açabilmesi için galle almaya hak kazanmış vakıf evladı olduğunu kesinleşmiş bir mahkeme kararı ile tespit ettirmesi gerekirken, yukarıda açıklandığı gibi bu ön şart gerçekleşmediği gibi dava konusu vakfın 1006 tarihli vakfiyesine göre, gallenin vakfedenin evladından sonra gelen evlada bırakılmadığı da dikkate alınarak, davanın bu gerekçeyle reddi yerine yazılı gerekçeyle reddine karar verilmesi doğru değil ise de, sonucu itibariyle doğru olan kararının gerekçe değiştirilerek ONANMASINA, 27.10.2011 gününde oybirliğiyle karar verildi.
