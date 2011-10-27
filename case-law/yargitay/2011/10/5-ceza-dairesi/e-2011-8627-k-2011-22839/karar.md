@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8627 E. , 2011/22839 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'nın yapılan yargılanması sonunda; beraetine dair Haymana Asliye Ceza Mahkemesinden verilen 05.07.2007 gün ve 2007/47 Esas, 2007/212 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+CMK.nun 219/1. maddesinin amir hükmüne aykırı olarak esaslı işlemlerin yapıldığı, sanık ile müdafiin savunmaları, C.Savcısının esas hakkındaki mütalaası ve hükmün esasını oluşturan kısa kararın da yer aldığı 21.06.2007 ve 05.07.2007 günlü oturumlara ait duruşma tutanakların katip tarafından imzalanmaması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerine görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.10.2011 tarihinde oybirliğiyle karar verildi.
