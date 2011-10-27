@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7633 E. , 2011/6617 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sonucu 187 ada 14, 15, 1100 ada 3, 4, 5, 1101 ada 12, 1102 ada 22, 23, 1103 ada 3, 7, 1104 ada 5, 1126 ada 3 ada parsel sayılı 87.860, 90.640, 1.682, 7.250, 1.923, 10.769, 3.561, 10.779, 9.190, 21.917, 27.687, 21.690 metrekare yüzölçümündeki taşınmazlardan 187 ada 14, 15, 1101 ada 12, 1104 ada 5, 1126 ada 3 parsel sayılı taşınmazlar
+maliklerinin bilinememesi, 1100 ada 4 ve 1126 ada 3 sayılı parseller devletin hüküm ve tasarrufu altındaki yerlerden olmaları, 1102 ada 22 ve 23 sayılı parseller kaçak ve yitik kişilerden kalmaları nedeniyle davalı Hazine adına, 1103 ada 3 parsel sayılı taşınmaz tapu kaydı nedeniyle ... ve arkadaşları adına, 1100 ada 5 sayılı parsel ise eşit paylarla Hazine ve ... adlarına tespit ve tescil edilmişlerdir. Davacılar ... ve arkadaşları, tapu kaydına dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü sürenin geçmiş bulunması nedeniyle davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.10.2011 gününde oybirliği ile karar verildi.
