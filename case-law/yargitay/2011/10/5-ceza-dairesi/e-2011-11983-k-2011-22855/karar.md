@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11983 E. , 2011/22855 K.
+
+"İçtihat Metni"Bir suçu gizlemek veya yakalanmamak amacıyla insan öldürme ve yağma suçlarından hükümlü ...'nun infaz esnasında verdiği talep dilekçesinin değerlendirilmesi sırasında; Şebinkarahisar Ağır Ceza Mahkemesiyle, Rize İnfaz Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Rize İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Şebinkarahisar Ağır Ceza Mahkemesinin 18.04.2011 gün ve 2011/55 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.10.2011 tarihinde oybirliğiyle karar verildi.
