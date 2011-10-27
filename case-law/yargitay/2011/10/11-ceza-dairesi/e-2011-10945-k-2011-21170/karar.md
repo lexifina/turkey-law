@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10945 E. , 2011/21170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı VUK.na muhalefet
+HÜKÜM : 1-213 sayılı VUK.nun 359/b-1 mad ile 765 sayılı TCK.nun 59 mad göre 15 ay hpc
+2-213 sayılı VUK.nun 359/b-1 ve 765 sayılı TCK.nun 80, 59 mad göre 17 ay 15 gün hpc
+
+2004 ve 2005 takvim yıllarında sahte fatura düzenlemek suçlarından sanık ... hakkında Ankara 19. Asliye Ceza Mahkemesi'nce verilen 26.04.2011 tarih 2008/4 esas, 2011/475 karar nolu sanığın mahkumiyetine dair hükümlerin yapılan temyiz incelemesinde 213 sayılı Kanun'un 367. maddesi uyarınca dava şartı olan defterdarlık veya vergi dairesi başkanlığının mütalaasına rastlanılamadığı, Ankara Cumhuriyet Başsavcılığı'nın dosya içerisindeki 18.12.2006 tarihli "ayırma kararından" sanıkla ilgili 2003, 2004, ve 2005 takvim yıllarında işlediği iddia olunan sahte fatura düzenlemek suçlarından soruşturmanın tefrik edilerek hazırlığın 2006/215968 nolu soruşturmasına kaydına, 2001, 2002 takvim yıllarında işlediği iddia olunan sahte fatura düzenlemek suçlarından ise soruşturmanın 2006/123375 nolu dosyası üzerinden sürdürülmesine karar verildiğinin anlaşılması karşısında; defterdarlık veya vergi dairesi başkanlığının mütalaasının Ankara Cumhuriyet Başsavcılığı'nın 2006/123375 nolu dosyası içerisinde bırakılmış olması ihtimaline nazaran, sözkonusu mütalaa yazısının onaylı suretinin anılan soruşturma dosyasından araştırılıp temin edildiği takdirde temyiz incelemesine esas alınmak üzere iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 27.10.2011 gününde oybirliğiyle karar verildi.
