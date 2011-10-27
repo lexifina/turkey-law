@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/6505 E. , 2011/6298 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Turz. Tel. Tem. ... Eğt. Hizm. San. Tic. Ltd. Şti. ile davalı ... Uluslararası Çocuk Çarşıları A.Ş. arasındaki davadan dolayı Bursa 2. Asliye Ticaret Mahkemesince verilen 15.12.2008 gün ve 2007/466-2008/585 sayılı hükmü onayan Dairemizin 08.03.2010 gün ve 2010/17-2010/1305 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 7.044,48 TL.nin tahsili talep edilmiş, dava reddedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nın 440. maddesi uyarınca 01.01.2010 tarihinden itibaren miktar ve değeri 8.690,00 TL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacı geri verilmesine, 27.10.2011 gününde oybirliğiyle karar verildi.
