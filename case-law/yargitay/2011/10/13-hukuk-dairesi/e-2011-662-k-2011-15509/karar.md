@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/662 E. , 2011/15509 K.
+
+"İçtihat Metni"1-... 2-... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında Espiye Asliye Hukuk Mahkemesinden verilen 27.1.2010 gün ve 267-6 sayılı hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... geldi, davacılar tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen ve dosya içinde bulunmayan,davacıların davalı hakkında sahtecilik ve dolandırıcılık iddiası ile yaptıkları suç duyurusu üzerine Espiye Cumhuriyet Savcılığınca yapılan soruşturma dosyasının(dava açılmış ise ceza davası dosyasının) celbedilerek birlikte gönderilmek üzere dosyanın MAHALLİNE İADESİNE, 27.10.2011 gününde oybirliğiyle karar verildi.
