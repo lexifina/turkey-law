@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/140 E. , 2011/6422 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece aktarılan tescil davasının kapsamında kalan dava konusu taşınmazlar yönünden davalı Hazine aleyhine verilen 26.12.2006 gün, 2005/43-2006/51 E.K sayılı hükmün davacı ... ve davalı Hazine tarafından temyiz edildiği, Dairemizin 27.4.2007 gün 2007/1155-1437 E.K sayılı ilamı ile Hazine'nin tüm temyiz itirazlarının reddedildiği, davacı ...'ın temyiz itirazlarının kabulü ile hükmün bozulduğu, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne karar verildiği, önceki bozma ilamı kapsamı dikkate alındığında verilen son hükümle davalı Hazine aleyhinde değişik herhangi bir hukuksal durum yaratılmadığı anlaşılmaktadır. Hal böyle olunca davalı Hazine'nin hükmü temyizde hukuksal yararı bulunmadığından temyiz inceleme isteğinin REDDİNE, 27.10.2011 gününde oybirliği ile karar verildi.
