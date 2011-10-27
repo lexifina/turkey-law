@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/7343 E. , 2011/14808 K.
+
+"İçtihat Metni".. adına Av.... ile 1-........, 2-... A.Ş Genel Müdürlüğü adına Av.... arasındaki dava hakkında ...... 1.Asliye Hukuk Hakimliğinden İş Mahkemesi sıfatıyla verilen 30.04.2009 günlü ve 625/179 sayılı hükmün temyizen incelenmesi davacı vekilince istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay 10. Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde Yargıtay Kanununun 14. maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 5510, 506 ve 1479 sayılı Kanunlardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar; davacının, davalı bankada hizmet aktiyle çalışmakta iken bankaya yaptığı borçlanma nedeniyle verdiği borç senedine dayalı olarak, emekli maaşından yapılan mahsup işleminin iptali ve mahsuba konu tutarların iadesi istemine ilişkindir. Bu durumda dosyayı inceleme görevi Yargıtay 9.Hukuk Dairesine ait olup, dosyanın Yargıtay 9.Hukuk Dairesine GÖNDERİLMESİNE, 27/10/2011 gününde oybirliğiyle karar verildi.
