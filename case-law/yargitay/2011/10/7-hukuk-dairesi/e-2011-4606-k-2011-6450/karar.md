@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/4606 E. , 2011/6450 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, Adıyaman Valiliği ... tarafından dernek aleyhine açılmış genel kurul toplantısının iptali istemine ilişkindir.
+Mahkemece davanın ceza mahkemesinde görülmesi gerektiği gerekçe gösterilerek görevsizlik kararı verilmiş ise de varılan sonuç davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+5253 Sayılı Dernekler Kanununun 32.maddesinin (b) bendinde genel kurul toplantılarını kanun ve tüzük hükümlerine aykırı olarak veya dernek merkezinin bulunduğu veya tüzüğünde belirtilen yer dışında yapan dernek yöneticilerinin beş yüz lira idari para cezası ile cezalandırılacağı, mahkemece, kanun ve tüzük hükümlerine aykırı olarak yapılan genel kurul toplantılarının iptaline de karar verilebileceği açıklanmıştır. 5253 sayılı Dernekler Kanunu’nun 32/b bendinde düzenlenen adli para cezasının 08.02.2008 tarihli ve 26781 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 5728 sayılı Yasanın 558.maddesi ile idari para cezasına dönüştürülmekle bu değişiklikten sonra, dernek genel kurul toplantılarının iptali istemine ilişkin davaların ceza mahkemesinde görülmesi mümkün değildir.
+Hal böyle olunca mahkemece işin esasına girilerek bir karar verilmesi gerekirken görevsizlik kararı verilmesi isabetsiz, Adıyaman Valiliği ...’nün temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile BOZULMASINA, 27.10.2011 gününde oybirliğiyle karar verildi.
