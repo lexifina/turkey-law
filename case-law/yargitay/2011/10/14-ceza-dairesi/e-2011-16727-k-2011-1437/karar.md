@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/16727 E. , 2011/1437 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Şişli 2. Asliye Ceza Mahkemesinden verilen 17.03.2009 gün ve 2008/1125 Esas, 2009/348 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ... İletişim Sis. Dış. Tic. Ltd. Şti. adına, hükümlerden sonra şikâyetten vazgeçtiği anlaşılan Av. ....'ın dosya içerisinde vekaletname veya yetki belgesi bulunmadığından, yetkili vekil olup olmadığına ilişkin belgeler varsa kendisenden alınarak dosyaya konulmasından sonra iadesi için incelenmeyen dosyanın, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 tarih ve 233 sayılı kararı uyarınca İstanbul 25. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2011 tarihinde oybirliğiyle karar verildi.
