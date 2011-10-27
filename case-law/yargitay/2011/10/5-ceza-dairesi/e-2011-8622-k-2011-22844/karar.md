@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8622 E. , 2011/22844 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Kahramanmaraş 1. Asliye Ceza Mahkemesinden verilen 31.07.2007 gün ve 2006/456 Esas, 2007/650 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Savunmada yer alan kiracı hakkında suç duyurusunda bulunularak sonucunun beklenmesi, dava açılması halinde birleştirilmesinden sonra sanığın hukuki durumunun tayini gerekirken yetersiz ve dosya kapsamına uygun olmayan gerekçeyle yazılı şekilde karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.10.2011 tarihinde oybirliğiyle karar verildi.
