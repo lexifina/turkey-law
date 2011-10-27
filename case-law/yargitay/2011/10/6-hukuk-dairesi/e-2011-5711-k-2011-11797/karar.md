@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/5711 E. , 2011/11797 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul 11.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı ve icra tazminatı isteminde bulunmuştur. Mahkemece istemin reddine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+Davacı 30.12.2008 tarihinde başlatmış olduğu icra takibinde 09.10.2007 tanzim tarihli kira sözleşmesine ve bu sözleşmeden kaynaklanan 2008 Kasım ve Aralık aylarına ait kira paralarına ilişkin faturalara dayanmıştır. Davalı, itirazında, kira ilişkisinin varlığına, ibraz edilen kira sözleşmesine ve imzaya karşı çıkmamış, yetki itirazında bulunmuş,ayrıca borca ve ferilerine itiraz etmiştir. Davalının takipte dayanılan kira sözleşmesi altındaki imzayı inkar etmemesi karşısında davacının İ.İ.K.'nun 269 vd.devamı maddeleri gereğnice takip yapmasında ve dava açmasında usulsüzlük bulunmamaktadır. Bu nedenle mahkemece işin esasına girilerek esas hakkında bir karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.10.2011 tarihinde oy birliğiyle karar verildi.
