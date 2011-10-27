@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/146 E. , 2011/6413 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 20 parsel sayılı 32625 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davalılar ...(...) ve ... adlarına tespit edilmiştir. Davacı Hazine taşınmazın zilyetlikle iktisap edilebilen taşınmazlardan olmadığını öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın payları oranında ...(...) ve ... mirasçıları adlarına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 20 parsel sayılı taşınmaz üzerinde tespit gününde davalılar ...(...) ve ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.10.2011 gününde oybirliği ile karar verildi.
