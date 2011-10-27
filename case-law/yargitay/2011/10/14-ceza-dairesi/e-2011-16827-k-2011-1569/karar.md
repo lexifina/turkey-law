@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16827 E. , 2011/1569 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kahramanmaraş 1. Asliye Ceza Mahkemesinden verilen 29.01.2009 gün ve 2008/910 Esas, 2009/41 Esas sayılı hüküm ile temyiz talebinin reddine ilişkin 06.05.2009 gün ve 2008/910 Esas, 2009/41 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığa 24.02.2009 tarihinde yapılan tebligatın, 7201 sayılı Kanuna uygun şekilde yapılmaması karşısında, 06.05.2009 günlü temyiz isteminin reddine dair Ek Kararın kaldırılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Katılan müdafiin 09.08.2011 tarihinde hakim tarafından havale edilen şikayetten vazgeçme dilekçesinin mahkemesince değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.10.2011 tarihinde oybirliğiyle karar verildi.
