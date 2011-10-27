@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/7150 E. , 2011/11737 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Davalılar ..., ..., ...,...., ...'e hüküm ilanen tebliğ edilmiş ise de divanhane askı tutanağı dosyada bulunmamaktadır. Divanhane askı tutanağının evraka eklenmesi;
+Öte yandan davalıların adresleri Cumhuriyet Başsavcılığı vasıtasıyla araştırılmış, bulunmayınca ilanen tebligat yapılmış olmasına ayrıca ilanen tebligat yapılan bu şahısların adres kayıt sistemindeki adresleri araştırılarak tebligat imkanı varsa kararın tebliği,
+2-Davalılar ..., ..., ...,...'e hüküm Tebligat Kanunu 21. Maddesiye göre tebliğ edilmiş ise de bu tebligatlar usule uygun değildir. Adı geçenlere usulünce hükmün tebliği ile 11.01.2011 tarihinde kabul edilen 6099 sayılı Kanun ile adres kayıt sistemi esas alınarak 7201 Sayılı Tebligat Kanunun'da bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9. maddesi ile değiştirilen 7201 sayılı Tebligat Kanunu'nun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tesbit edilemedği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." bu düzenleme uyarınca davalı adres kayıt sistemindeki adresi araştırmalı, tespit edildiği takdirde hükmün öncelikle bu adreste tebliği, tespit edilemediği takdirde ise Yasa maddesinde belirtildiği şekilde işlem yapılması,
+3-Davalılar ...,, ..., ..., ..., ..., ...,'e karar 35. maddeye göre tebliğ edilmiştir. Usule uygun olmayan bu tebligatların usulünce yapılması ve ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.10.2011 tarihinde oybirliğiyle karar verildi.
