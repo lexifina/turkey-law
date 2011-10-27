@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7402 E. , 2011/6634 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 79 parsel sayılı 13.758 metrekare yüzölçümündeki taşınmaz, köy halkına ait kişilerin mülkü iken malikinin bilinememesi nedeniyle davalı Hazine adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde miras yoluyla gelen hak, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği iddiası ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın tespitinin iptali ile miras payları oranında ... ve ... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı temsilcisi tarafından temyiz edilmiştir.
+Çekişmeli parselin tarım arazisi olduğu, taşınmaz üzerindeki zilyetliğin tespit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 27.10.2011 gününde oybirliği ile karar verildi.
