@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7523 E. , 2011/6638 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmaza komşu olan 107 ada 9, 10, 11, 12, 13, 14 ve 15 parsel sayılı taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örnekleri ile tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+2- 104 ada 47, 48, 49, 50 ve 107 ada 15 parsel sayılı taşınmazların ... Köyü kadastro çalışma alanı içerisinde kalan komşularını gösterir krokisi ile sözkonusu taşınmazlara komşu olan taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örnekleri ile tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27/10/2011 gününde oybirliğiyle karar verildi.
