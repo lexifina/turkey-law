@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5307 E. , 2011/22860 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ağrı 2. Asliye Ceza Mahkemesiyle, Ağrı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ağrı Ağır Ceza Mahkemesinin 24.11.2010 gün ve 2010/275 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 2. Asliye Ceza Mahkemesinin 24.09.2010 gün ve 2010/164 E. 2010/315 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.10.2011 tarihinde oybirliğiyle karar verildi.
