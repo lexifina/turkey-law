@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/16750 E. , 2011/1439 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanıklar ... ve ... İş Enerji İmalat Taahhüt İnşaat Turizm San. ve Tic. Ltd. Şti'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Kayseri 2. Asliye Ceza Mahkemesinden verilen 05.12.2008 gün ve 2007/931 Esas, 2008/1226 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden 20.12.2009 tarihinde yayımlanarak yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanıkların hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle esası incelenmeyen hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.10.2011 tarihinde oybirliğiyle karar verildi.
