@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2011/1224 E. , 2011/5522 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+K A R A R
+
+Dava dilekçesinde davalı ...’ın açık adresi Mağralı mahallesi 103 sokak 3/1 Kahramanmaraş, davalı ... (...) ...’ın adresi ise, ... beldesi Orman Deposu yanı ... olarak gösterilmiş, adı geçen kişiler adına bu adreslere dava dilekçesi tebliğe çıkarılmış, ancak bu adreste bulunmadıkları gerekçesiyle tebliğ evraklarının geri iade edildiği belirlenmiştir. Daha sonra davalı ...’ın belirlenen yeni adresi olan ... mahallesi, 15. sokak, ...apt. altında bakkal işletir ... adresine tebliğ edilen dava dilekçesinin aynı çatı altında eşi ... imzasına tebliğ edildiği belirlenmiştir. Diğer davalı ... (...) ... ise, mahkeme kaleminde bizzat 30.5.2006 tarihinde dava dilekçesini almış, kalemde yapılan tebliğ evrakına yazılan bilgiden ise, açık adresinin ... ili, ...lçesi, ...Fabrikasında işçi- İskenderun olduğu yazılıdır.
+Mahkemece, dava dilekçesinde gösterilen adresler dışında davalı ...’ın ve ...’ın dava dilekçelerini aldıkları ve yukarıda açıklanan ikinci adresleri bilindiği halde dava dilekçesindeki adreslere mahkeme hükmünü (kararını) tebliğ ettirmesi 7201 sayılı Tebligat Kanunu hükümlerine aykırıdır. Bu nedenle yerel mahkeme hükmünün ... ile ...’a dava dilekçesinde belirtilen adresler dışında saptanan adreslere yöntemine uygun bir biçimde 7201 sayılı Tebligat Kanunu hükümleri uyarınca tebliğ ettirilmesi, tebliğ tarihinden itibaren yasal temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemesine GÖNDERİLMESİNE, 28.10.2011 tarihinde oybirliğiyle karar verildi.
