@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11251 E. , 2011/22893 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve yalan tanıklık suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle, Bismil Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bismil Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 25.03.2011 gün ve 2011/137 E. 2011/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
