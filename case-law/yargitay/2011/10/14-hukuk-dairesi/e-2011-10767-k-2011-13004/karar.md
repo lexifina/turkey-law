@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2011/10767 E. , 2011/13004 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 19.09.2005 gününde verilen dilekçe ile geçit hakkı tesisi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 07.04.2011 günlü hükmün Yargıtayca incelenmesi dahili davalılar ... mirasçıları vekili ve davacı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 104 no'lu parseli lehine, davalıya ait 107 parsel sayılı taşınmazdan geçit hakkı tesisi istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne, 104 no'lu parsel lehine, 107 parsel aleyhine 25.06.2010 tarihli krokide (a) harfi ile gösterilen 16,65 m2'lik kısım üzerinden geçit hakkı tesisine karar verilmiştir.
+Hükmü, taraf vekilleri ayrı ayrı temyiz etmişlerdir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalılar vekilinin sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı tesisi isteğine ilişkin olup mahkeme veznesine depo edilen 66,06 TL geçit bedelinin hükmün kesinleşmesi ile birlikte davalının mirasçılara veraset ilamındaki payları oranında ödenmesine karar verilmesi gerektiği halde bu hususun hüküm fıkrasında yazılmamış olması doğru değildir. Ayrıca,
+davanın kabulüne karar verilmiş olup geçit hakkı davalarının mahiyeti gereği yargılama giderlerinin ve yargılama giderlerinden olan vekalet ücretinin tamamının davacı üzerinde bırakılması gerektiği halde kendilerini vekil ile temsil ettirdiklerinden bahisle dahili davalılar lehine 550,00 TL ücreti vekalet takdiri doğru görülmemiştir. Ancak bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HUMK'nun 438/VII. maddesi gereğince aşağıda belirtilen şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte yazılı nedenlerle hüküm fıkrasına "Mahkeme veznesine depo edilen 66,06 TL geçit bedelinin karar kesinleştiğinde davalılara veraset ilamındaki payları oranında ödenmesine" cümlesinin eklenmesine, ayrıca hüküm fıkrasında yazılı bulunan "Dahili davalılar kendilerini vekil ile temsil ettirdiğinden, karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanıp takdir edilen 550,00 TL ücreti vekaletin vekilinin emek ve mesaisine karşılık davacıdan alınarak dahili davalılara verilmesine" cümlesinin karardan çıkartılmasına, hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan temyiz harcının istek halinde yatıran taraflara iadesine, 31.10.2011 tarihinde oybirliği ile karar verildi.
