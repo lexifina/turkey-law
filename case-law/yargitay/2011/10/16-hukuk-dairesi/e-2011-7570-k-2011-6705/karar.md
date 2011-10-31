@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7570 E. , 2011/6705 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanık ...'nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düşme istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Mahkemesince getirtilip dosya içerisine konulan nüfus kayıt örneğine göre, sanığın 01/09/2005 tarihinde öldüğünün anlaşılması karşısında; sanık hakkında açılan davanın 5237 sayılı TCK'nun 64.maddesinin birinci fıkrası uyarınca düşürülmesine karar verilmesi gerekirken yazılı şekilde sanığın beraatine karar verilmesi yasaya aykırı bulunduğundan hükmün BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" kısmı çıkarılarak yerine 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince "... 5237 sayılı TCK'nun 64.maddesinin birinci fıkrası uyarınca sanık hakkındaki DAVANIN DÜŞÜRÜLMESİNE " ifadesi yazılmak suretiyle hükmün düzeltilerek ONANMASINA, 31.10.2011 gününde oybirliğiyle karar verildi.
