@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8118 E. , 2011/23062 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Nazilli Ağır Ceza Mahkemesiyle, Nazilli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 1. Asliye Ceza Mahkemesinin 10.11.2010 gün ve 2010/815 E. 2010/881 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
