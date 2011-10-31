@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/7539 E. , 2011/15007 K.
+
+"İçtihat Metni"... adına Av. ... ile 1.....) arasındaki dava hakkında ...... 3. İş Mahkemesinden verilen 07/07/2009 günlü ve 40/441 sayılı hükmün, davacı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davalı ...'a gıyabi hükmün;dava dilekçesinin tebliğ edildiği adresten farklı bir adrese Tebligat Kanununun 35.maddesine göre tebliğ edildiği anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, dava dilekçesinin tebliğ edildiği adrese 7201 sayılı Tebligat Kanununda düzenlenen tebliğ yollarına başvurularak, usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 426/B-C-D ve F maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 31.10.2011 gününde oybirliğiyle karar verildi.
