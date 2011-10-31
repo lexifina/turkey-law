@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2008/16305 E. , 2011/18543 K.
+
+"İçtihat Metni"
+6762 sayılı Türk Ticaret Kanunu'na aykırılık suçundan sanık ...'un, aynı Kanun'un 58/5, 64/5 maddeleri gereğince 1.800 Yeni Türk lirası adli para cezası ile cezalandırılmalarına dair, Küçükçekmece 3. Sulh Ceza Mahkemesinin 25.01.2008 tarihli ve 2006/940 esas, 2008/30 sayılı ek kararı aleyhine Yüksek Adalet Bakanlığından verilen 18.09.2008 gün ve 48093 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 15.1110.2008 gün ve KYB. 2008-199266 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Sanık hakkında hükmedilen adli para cezasının 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 5/2 maddesi uyarınca 450,00 Yeni Türk lirası adli para cezası olarak belirlenmesi gerekirken yazılı şekilde uygulama yapılarak fazla ceza belirlenmesi suretiyle karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma talebine ihbarname içeriği yerinde görüldüğünden Küçükçekmece 3. Sulh Ceza Mahkemesinin, 25.01.2008 gün ve 2006/940 esas, 2008/30 karar sayılı kararının CMK.nın 309/4-b maddesi uyarınca BOZULMASINA, cezanın 450 Yeni Türk lirası olarak belirlenip, infazın bu miktar üzerinden yapılmasına, 31.10.2011 günü oybirliğiyle karar verildi.
