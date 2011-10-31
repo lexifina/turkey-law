@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/6548 E. , 2011/6534 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davaya konu 134 ada 116 parsel sayılı 20118,27 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Askı ilan süresinde davacı Hazine vergi kayıtlarına dayanarak taşınmazın kanunları uyarınca devlete kalan taşınmazlardan olduğunu bu nedenle zilyetlikle edinme koşullarının oluşmadığını öne sürerek dava açmıştır. Mahkemece davacının davasının kabulüne, dava konusu taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Dava konusu taşınmazın sınırında bulunan ve mera olarak sınırlandırılan komşu taşınmaz arasında ayırıcı unsur olarak doğal ya da yapay bir sınır bulunmadığından davaya konu taşınmazın meraya elatılarak kazanıldığının kabulü gerekir.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.10.2011 gününde oybirliği ile karar verildi.
