@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10803 E. , 2011/22976 K.
+
+"İçtihat Metni"Hakaret, basit yaralama ve konut dokunulmazlığının ihlali suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle, ... 12. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Sulh Ceza Mahkemesinin 07.10.2010 gün ve 2010/342 E. 2010/85 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
