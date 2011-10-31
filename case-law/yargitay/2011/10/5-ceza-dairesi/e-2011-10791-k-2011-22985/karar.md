@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/10791 E. , 2011/22985 K.
+
+"İçtihat Metni"Silahla kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 22.04.2011 gün ve 2011/171 E. 2011/123 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
