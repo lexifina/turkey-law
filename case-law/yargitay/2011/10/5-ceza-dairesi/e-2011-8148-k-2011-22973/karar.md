@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8148 E. , 2011/22973 K.
+
+"İçtihat Metni"Mala zarar verme ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Adana 4. Ağır Ceza Mahkemesiyle, Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 4. Ağır Ceza Mahkemesinin 18.02.2011 gün ve 2011/84 E. 2011/54 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
