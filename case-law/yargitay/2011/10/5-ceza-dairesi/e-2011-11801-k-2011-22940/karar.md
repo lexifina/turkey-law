@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11801 E. , 2011/22940 K.
+
+"İçtihat Metni"Anayasal düzeni zorla değiştirmeye teşebbüs etmek suçundan hükümlü ... müdafiin 6008 sayılı Yasa nedeniyle uyarlama talebi hususunda Ankara 11. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, Sivas Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlünün üzerine atılı suçun niteliğine ve Ankara 11. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen Sivas Ağır Ceza Mahkemesinin 30.03.2011 gün ve 2011/403 Değişik İş sayılı GÖREVSİZLİK kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2011 tarihinde oybirliğiyle karar verildi.
