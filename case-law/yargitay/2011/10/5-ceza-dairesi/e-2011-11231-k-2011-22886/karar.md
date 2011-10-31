@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11231 E. , 2011/22886 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ..., ... ve ...'nın yapılan yargılanmaları sırasında; Ödemiş Ağır Ceza Mahkemesiyle, Tire Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01.04.2011 gün ve 2011/279 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tire Asliye Ceza Mahkemesinin 30.09.2010 gün ve 2009/246 E. 2010/457 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
