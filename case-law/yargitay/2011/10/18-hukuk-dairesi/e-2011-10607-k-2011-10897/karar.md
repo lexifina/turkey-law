@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/10607 E. , 2011/10897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasası'nın 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'a gerekçeli karar ve temyiz dilekçesinin tebliği için çıkarılan tebligatta ...'a tebliğ edildiği yazılmıştır. Tebligat Yasası'nın 16. maddesine göre kendisine tebliğ yapılacak şahıs adresinde bulunmazsa, tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır. Bu yasa hükmüne göre davalı ile ...'ın aynı konutta oturdukları tebligat mazbatasında yazılmadığı için yapılan tebligat geçerli değildir. Bu nedenle davalı ...'a gerekçeli karar ve temyiz dilekçesinin yöntemince tebliğ edilerek temyiz ve cevap süresinin beklenmesinden,
+2-Gerekçeli karar ve temyiz dilekçesi ...'a Tebligat Yasasının 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmişse de; yargılama sırasında dava dilekçesinin aynı adrese tebliğe çıkarıldığı, bu adresten taşındığından bahisle iade edilince zabıta araştırmasında aynı adresin tespit edildiği ve sonrasında dava dilekçesinin ilanen tebliğ edildiği anlaşılmakla, davalının adresinin yeterince araştırılmadığı için gerekçeli karar ve temyiz dilekçesinin tebliğ işlemi usulüne uygun değildir. Davalının tebligata yarar açık adresinin ilgili kurumlardan araştırılıp Tebligat Yasası ve Tüzüğü hükümlerine uygun olarak davalıya gerekçeli karar ve temyiz dilekçesinin tebliğ edilerek temyiz ve cevap süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 31.10.2011 gününde oybirliğiyle karar verildi.
