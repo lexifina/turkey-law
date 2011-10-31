@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7934 E. , 2011/23019 K.
+
+"İçtihat Metni"Bilişim yoluyla haksız çıkar sağlamak suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Ankara 17. Asliye Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 17. Asliye Ceza Mahkemesinin 11.04.2011 gün ve 2011/262 E. 2011/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
