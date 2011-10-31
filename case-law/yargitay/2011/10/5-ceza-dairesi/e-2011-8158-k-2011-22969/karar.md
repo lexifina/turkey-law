@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8158 E. , 2011/22969 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'nın yapılan yargılanması sırasında; Ankara 7. Ağır Ceza Mahkemesiyle, Ankara 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Sulh Ceza Mahkemesinin 22.02.2011 gün ve 2010/1805 E. 2011/195 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
