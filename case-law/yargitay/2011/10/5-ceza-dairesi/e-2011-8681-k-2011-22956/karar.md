@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8681 E. , 2011/22956 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'nun yapılan yargılanması sonunda; atılı suçtan mahkumiyetine dair, Genç Asliye Ceza Mahkemesi'nden verilen 20/09/2007 gün ve 2007/33 Esas, 2007/71 Karar sayılı hükme karşı sanığın temyiz talebinin, yasal süresinden sonra yapılmış olduğundan bahisle reddine ilişkin aynı Mahkemece verilen 19/10/2007 gün ve 2007/33 Esas, 2007/71 sayılı ek Kararın süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığı'ndan tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanığın temyiz talebinin CMUK.nun 315. maddesi uyarınca reddiyle kararın tebliğname gibi ONANMASINA, 31.10.2011 tarihinde oybirliğiyle karar verildi.
