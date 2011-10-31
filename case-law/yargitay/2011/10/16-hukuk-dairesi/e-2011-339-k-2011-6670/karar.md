@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/339 E. , 2011/6670 K.
+
+"İçtihat Metni"MAHKEMESİ : TEFENNİ İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Suça konu taşınmazın tapuda devredildiği 02.06.2005 tarihinde atılı suçun işlenmesine rağmen İİK'nun 347. maddesinde öngörülen her halde bir yıllık süre geçtikten sonra 03.03.2008 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesi yerine sanığın beraatine karar verilmesi isabetsiz olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" kısmı çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince hükmün istem gibi düzeltilerek ONANMASINA, 31.10.2011 gününde oybirliği ile karar verildi.
