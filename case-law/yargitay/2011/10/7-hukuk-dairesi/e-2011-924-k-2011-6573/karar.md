@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/924 E. , 2011/6573 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 192 ada 1 parsel sayılı 361 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tassarufu altındaki yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olmayıp, tarım arazisi vasfında bulunmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.10.2011 gününde oybirliği ile karar verildi.
