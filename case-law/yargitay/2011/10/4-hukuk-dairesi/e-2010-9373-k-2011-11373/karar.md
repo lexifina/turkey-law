@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/9373 E. , 2011/11373 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/09/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/06/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı, öğrencisi olduğu davalı üniversite tarafından kendisine haksız yere okuldan uzaklaştırma cezası verildiğini ileri sürerek uğradığı maddi ve manevi zararın ödetilmesini istemiştir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Davalı Üniversite, Anayasa'nın 130. maddesi uyarınca kamu tüzel kişisidir. Kamu tüzel kişiliği bulunan davalı tarafından davacıya okuldan uzaklaştırma cezası verilmesi, bir idari işlemdir. Nitekim davacı, bu idari işlemin iptali için idare mahkemesine dava açmış ve kazanmıştır. Anılan idari işlem nedeniyle uğranılan zararın da 2577 sayılı İdari Yargılama Usulü Yasası'nın 2/1-b maddesi gereğince tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir. Yerel mahkemece uyuşmazlığın çözümünde idari yargı yerinin görevli olduğu benimsenerek yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalının öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına 31/10/2011 gününde oybirliğiyle karar verildi.
