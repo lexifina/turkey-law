@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8087 E. , 2011/22980 K.
+
+"İçtihat Metni"Basit yaralama, mala zarar verme, konut dokunmazlığını ihlal etme ve bina içinde muhafaza altına olan eşya hakkında hırsızlık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bolu Ağır Ceza Mahkemesiyle, Göynük Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Göynük Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu Ağır Ceza Mahkemesinin 08.04.2011 gün ve 2011/55 E. 2011/59 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
