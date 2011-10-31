@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11812 E. , 2011/22910 K.
+
+"İçtihat Metni"Sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ..., ..., ... ve ...'in yapılan yargılanmaları sırasında; İstanbul 7. Asliye Ceza Mahkemesiyle, İstanbul 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Ağır Ceza Mahkemesinin 18.10.2010 gün ve 2010/192 E. 2010/406 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
