@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/141 E. , 2011/21273 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Sahtecilik
+HÜKÜM : Dolandırıcılık suçu için Ortadan Kaldırma
+Sahtecilik suçu için Beraat
+
+1)Katılanlar vekilinin sanığın dolandırıcılık suçuna yönelen temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 20.08.1999 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki dava zamanaşımı nedeniyle ortadan kaldırılması gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanık hakkında anılan suçtan kurulan hükmün istem gibi ONANMASINA,
+2)Katılanlar vekilinin sanığın resmi belgede sahtecilik suçuna yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarı itibariyle tabi olduğu aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 15.08.1999-20.08.1999 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.102011 gününde oybirliğiyle karar verildi.
