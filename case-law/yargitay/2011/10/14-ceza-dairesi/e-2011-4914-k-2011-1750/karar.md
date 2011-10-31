@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4914 E. , 2011/1750 K.
+
+"İçtihat Metni"
+İrtikâp suçundan sanık ...'ın yapılan yargılaması sonunda; eyleminin rüşvet suçunu oluşturduğunu kabulü ile mahkûmiyetine dair Bilecik Ağır Ceza Mahkemesinden verilen 30.11.2006 gün ve 2005/138 Esas, 2006/261 Karar sayılı hüküm ile 18.07.2007 tarih ve aynı sayılı temyiz isteminin reddine ilişkin Ek Kararın Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Başkanlar Kurulu tarafından hazırlanan ve 6110 sayılı Kanunun 8. maddesi ile değişik Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
