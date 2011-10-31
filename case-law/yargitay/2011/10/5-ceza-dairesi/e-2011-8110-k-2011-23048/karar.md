@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8110 E. , 2011/23048 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Diyarbakır 4. Asliye Ceza Mahkemesiyle, Diyarbakır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 4. Asliye Ceza Mahkemesinin 22.02.2011 gün ve 2010/4 E. 2011/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
