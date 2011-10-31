@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/8591 E. , 2011/11936 K.
+
+"İçtihat Metni"MAHKEMESİ :Kayseri 3.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine vaki itiraz üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, istemin kabulüne karar verilmesi üzerine karar davalı vekili tarafından temyiz edilmiştir
+Davacı alacaklı Kayseri 4.İcra Müdürlüğü’nün 2008/7748 sayılı dosyası ile 20.08.2008 tarihinde 28.05.2007 başlangıç tarihli kira sözleşmesine dayanarak davalı borçlu hakkında tahliye istemli olarak başlattığı icra takibinde ondört aylık kira parası 1.415.- TL'nın tahsilini istemiştir. Davalı borçlu kira borcu bulunmadığını bildirerek itiraz etmiş ve davanın reddini savunmuştur. Mahkemece talep konusu aylara ait kira borcunun ödenidğine ilişkin herhangi bir ödeme belgesi sunulmadığından istemin kabulüne karar verilmiştir.
+Takibe dayanak yapılan ve karara esas alınan 28.05.2007 başlangıç tarihli 10 yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davalı temyiz dilekçesinde, davacı kiralayan ... adı ve soyadı yazılı, altında imzası da bulunan tarihsiz davadan feragat belgesini sunmuştur. Söz konusu bu belgenin davacı tarafından imzalanıp imzalanmadığının araştırılması için geri çevirme yazısı ile dosya mahalline gönderilmiş ise de davacı kiralayanın temyiz aşamasında 16.08.2009 tarihinde vefat ettiği bildirilmiştir. Bu durumda mahkemece, davacının mirasçıları davaya dahil edilerek feragat hakkındaki beyanları alınarak sonucuna göre bir karar verilmesi için kararın bozulması gerekmiştir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 31.10.2011 tarihinde oybirliğiyle karar verildi.
