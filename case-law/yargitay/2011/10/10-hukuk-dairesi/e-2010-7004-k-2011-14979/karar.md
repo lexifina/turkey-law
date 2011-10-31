@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/7004 E. , 2011/14979 K.
+
+"İçtihat Metni"... adına Av. ......arasındaki dava hakkında .... 2. İş Mahkemesi'nden verilen 20.04.2010 günlü ve 680/140 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) 1086 sayılı Yasanın 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 31.10.2011 gününde oybirliğiyle karar verildi.
