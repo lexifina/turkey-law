@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/16578 E. , 2011/1751 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etme suçundan sanıklar ... ve ...’ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Antalya 6. Asliye Ceza Mahkemesinden verilen 27.03.2009 gün ve 2008/363 Esas, 2009/448 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi.
+Sanık ...’nın yokluğunda verilip 28.04.2009 tarihinde tebliğ edilen hükmü bir haftalık yasal süre geçtikten sonra 06.05.2010 tarihinde temyiz ettiği anlaşılmakla vaki temyiz talebinin CMUK.nun 317. maddesi uyarınca REDDİYLE, incelemenin sanık ... hakkında kurulan hükümle sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.10.2011 tarihinde oybirliğiyle karar verildi.
