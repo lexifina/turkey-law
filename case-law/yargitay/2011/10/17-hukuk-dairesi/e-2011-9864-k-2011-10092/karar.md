@@ -1,0 +1,17 @@
+(Kapatılan)17. Hukuk Dairesi 2011/9864 E. , 2011/10092 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davalı ... vekilince temyiz edilmesi üzerine, dosya incelendi. Gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait araca, davalıların malik ve sürücüsü oldukları aracın çarpması sonucu hasarlandığını belirterek, 5.400.00 TL hasar bedeli, 225.00 TL ikame araç bedeli, 1.000.00 TL değer kaybı ve 190.00 TL tespit gideri olmak üzere toplam 6.815.00 TL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, müvekkili aracının, dava konusu 04.03.2006 tarihli kazadan önce 31.12.2005 tarihinde karıştığı kaza sonucu hurdaya ayrıldığını, Aksigorta A.Ş. tarafından kasko sigorta tazminatı ödenerek, 30.01.2006 tarihli vekaletname uyarınca internet ortamında üçüncü şahsa satıldığını bildirerek, husumet yönünden davanın reddini savunmuştur.
+Davalı ... vekili, derdestlik nedeniyle davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre, süresinde olmayan derdestlik itirazı reddedilerek, İzmir 1. Asliye Hukuk Mahkemesi’nin 2009/190 – 194 Esas ve Karar sayılı, aynı kaza nedeniyle ... tarafından ... aleyhine açılan tazminat davasında, karşı davacı ... lehine 2.568.00 TL tazminata hükmedildiği, kusur ve hasar konusunda bu dosyada bilirkişi incelemesi yapıldığı ve yeniden rapor alınmasına gerek bulunmadığı gerekçesiyle, davanın kısmen kabulüne, 2.568.00 TL’nın, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline, fazla istemin reddine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+1- Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir. Davalı ... aleyhindeki dava, kazaya karışan aracın maliki/işleteni sıfatıyla açılmıştır.
+2918 Sayılı KTK.’nun 20/d maddesi hükmünce, noterlerce gerçekleştirilen devir işlemleri araç mülkiyetinin devri için yeterli olup, işlemin tamamlanması için trafik tesciline alıcı adına tescil işlemi yapılması mutlak koşul değildir. Tescil işlemi idari bir tasarruf olup, yaptırılmaması ayrı bir yaptırıma tabidir ve mülkiyetin devri için kurucu nitelik taşımaz. Bunun sonucu olarak da, trafik kayıtları mülkiyeti gösteren sicillerden olmakla birlikte, bu karine kesin değildir. Ayrıca, noter satışıyla devralan, adına tescil işlemi yaptırmamış olsa dahi aracın maliki sayılır.
+Somut olayda, kazaya karışan ve davalı ... adına kayıtlı araç, Bornova 2.Noterliği’nin 14.02.2006 tarih, 03229 yevmiye numaralı “Kat’i Taşıt Satış Sözleşmesi” ile davalı ...’ye satılmıştır. Kaza ise, 04.03.2006 tarihinde meydana gelmiştir.
+Bu durumda mahkemece, davalı ...’nun araç maliki veya işleteni olmadığı anlaşılmakla, hakkındaki davanın pasif husumet yokluğu nedeniyle reddine karar vermek gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+2- Bozma neden ve şekline göre, davalı ... vekilinin sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile, hükmün bu davalı yararına BOZULMASINA, (2) nolu bentte açıklanan nedenlerle, diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan hacrın istek halinde temyiz eden davalı ...'ya geri verilmesine 31.10.2011 gününde oybirliğiyle karar verildi.
