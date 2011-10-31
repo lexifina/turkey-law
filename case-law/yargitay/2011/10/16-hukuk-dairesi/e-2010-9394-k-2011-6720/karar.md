@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9394 E. , 2011/6720 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sonucu dava konusu 389, 413, 414, 415 ve 416 parsel sayılı 77500, 13500, 15000, 7500 ve 50900 metrekare yüzölçümündeki taşınmazlardan 389 parsel sayılı taşınmaz tapu kaydı, pay satışı ve taksim nedeniyle davalılar ... ... ve müşterekleri adına, aynı nedenlerle 413 parsel sayılı taşınmaz davalı ... ..., 414 parsel sayılı taşınmaz davalı ... ..., 415 parsel sayılı taşınmaz davalılar ... ... ve ... ..., 416 parsel sayılı taşınmaz davalılar ... ve müşterekleri adına tespit ve tescil edilmiştir.Davacı Hazine tapu kayıt maliklerinden ...çocukları ...ve ..., ... oğlu ..., ... çocukları ...ve ...in mirasçı bırakmaksızın vefat ettiklerini, paylarının son mirasçı olarak Hazine adına tescil edilmesi gerektiğini iddia ederek, adı geçenlerin payları oranında tapu kayıtlarının iptali ile Hazine adına tescil edilmesini istemiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.10.2011 gününde oybirliği ile karar verildi.
