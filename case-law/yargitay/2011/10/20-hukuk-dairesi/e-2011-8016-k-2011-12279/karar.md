@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/8016 E. , 2011/12279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesinde sınırlarını bildirdiği ... köyü, ... mevkiinde bulunan taşınmazların tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni yasının 713. maddesi hükmüne göre taşınmazların adlarına tescilini talebi ile dava açmıştır. Mahkemece, davanın kısmen kabulüyle (B) ile gösterilen 62420,15 m2 ve (D) ile gösterilen 3272,13 m2 yüzölçümündeki taşınmazların davacı adına tapuya kayıt ve tesciline, (A) ile gösterilen 19988,60 m2 yüzölçümündeki taşınmaza yönelik davanın reddine karar verilmiş, hüküm davalı ... Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde dava tarihinden önce yapılan orman kadastrosu bulunmamaktadır.
+Çekişmeli taşınmazın bulunduğu yörede genel arazi kadastrosu 1982 yılında yapılmış ve 08.02.1985 – 09.03.1985 tarihlerinde ilan edilerek kesinleşmiştir. Dava tarihi ile kesinleşme tarihi arasında 20 yıllık süre geçmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davacı adına tesciline karar verilen (B) ve (D) ile gösterilen kısımların vasfının belirlenmemiş olması doğru değil ise bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm 1. fıkrasında kısımların cümlesinden sonra gelmek üzere “tarla vasfıyla davacı ... oğlu ... adına tapuya kayıt ve tesciline” cümlesinin yazılarak hükmün düzeltilmesine ve H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 31.10.2011 günü oybirliğiyle karar verildi.
