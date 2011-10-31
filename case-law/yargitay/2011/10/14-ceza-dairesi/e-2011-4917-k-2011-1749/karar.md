@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4917 E. , 2011/1749 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Yalvaç Ağır Ceza Mahkemesinden verilen 16.05.2007 gün ve 2004/55 Esas, 2007/35 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurulca onaylanıp 02.06.2011 tarih ve 27952 sayılı Resmî Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren işbölümü kararına ve 6110 sayılı Kanunun 8. maddesi ile değişik Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
