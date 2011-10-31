@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8036 E. , 2011/22878 K.
+
+"İçtihat Metni"Orman alanlarının işgali ormandan faydalanma ve orman içinde yerleşilmesi suçlarından sanık ...'un yapılan yargılanması sırasında; Çubuk Sulh Ceza Mahkemesiyle, Orta Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çubuk Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Orta Sulh Ceza Mahkemesinin 25.12.2009 gün ve 2009/50 E. 2009/63 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
