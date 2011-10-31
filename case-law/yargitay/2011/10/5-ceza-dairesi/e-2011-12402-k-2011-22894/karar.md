@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/12402 E. , 2011/22894 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Bayındır Asliye Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 10.06.2009 gün ve 2009/472 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayındır Asliye Ceza Mahkemesinin 24.03.2009 gün ve 2006/346 E. 2009/106 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
