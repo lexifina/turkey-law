@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1676 E. , 2011/6682 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Antalya Ticaret Sicili Memurluğunun 10.12.2009 tarihli yazısından gerçek kişi tacir olarak ticaret siciline kayıtlı olan sanığın ticareti gerçekten terk edip etmediğinin saptanabilmesi için, bağlı olduğu vergi dairesi müdürlüğünden mükellefliğinin devam edip etmediği sorularak ve kayıtlı olduğu adresten başka yerlerde de ticaret yapıp yapmadığı yönünde zabıta araştırması yaptırılarak sonucuna göre sanığın hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ve icra takibi aşamasında ödeme emrinin bizzat ticaret siciline kayıtlı adresine tebliğ edildiği ve mal beyanında bulunması nedeniyle işyerinin açık ve faal olduğu gerekçesiyle beraatine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün kısmen istem gibi BOZULMASINA, 31.10.2011 gününde oybirliğiyle karar verildi.
