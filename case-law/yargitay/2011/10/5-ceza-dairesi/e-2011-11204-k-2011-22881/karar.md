@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11204 E. , 2011/22881 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Ankara 5. Ağır Ceza Mahkemesi, Kayseri 1. Ağır Ceza Mahkemesi ile Yeşilhisar Asliye Ceza Mahkemesinin arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yeşilhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Ağır Ceza Mahkemesinin 01.06.2011 gün ve 2011/167 E. 2011/182 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
