@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11256 E. , 2011/22908 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesiyle, Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 4. Asliye Ceza Mahkemesinin 07.01.2011 gün ve 2011/14 E. 2011/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
