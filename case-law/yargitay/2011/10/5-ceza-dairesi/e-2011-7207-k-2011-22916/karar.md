@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7207 E. , 2011/22916 K.
+
+"İçtihat Metni"5682 sayılı Pasaport Kanunu’nun 34. maddesine muhalefet suçundan sanık ...'nin yapılan yargılanması sırasında; Ağrı Sulh Ceza Mahkemesiyle, ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Sulh Ceza Mahkemesinin 06/04/2010 gün ve 2010/38 E. 2010/288 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2011 tarihinde oybirliğiyle karar verildi.
