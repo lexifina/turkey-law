@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8129 E. , 2011/23066 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Sakarya 2. Ağır Ceza Mahkemesiyle, Kocaali Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaali Asliye Ceza Mahkemesinin 11.11.2010 gün ve 2009/196 E. 2010/128 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
