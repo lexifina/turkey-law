@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11252 E. , 2011/22891 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından sanıklar ... ve ...'nün yapılan yargılanmaları sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle, Diyarbakır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 25.03.2011 gün ve 2011/156 E. 2011/99 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
