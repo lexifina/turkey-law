@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7939 E. , 2011/23049 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Buldan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Buldan Asliye Ceza Mahkemesinin 06.07.2010 gün ve 2005/79 E. 2010/131 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
