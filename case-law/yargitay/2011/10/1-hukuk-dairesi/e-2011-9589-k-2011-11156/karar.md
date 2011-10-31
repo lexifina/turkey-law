@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2011/9589 E. , 2011/11156 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada;
+Davacı, miras bırakan ...'nin verdiği vekalet yetkisinin davalı ... tarafından kötüye kullanılarak 2779 ada 67 parsel 2/24 arsa paylı 5 sayılı bağımsız dairenin mirasçılardan mal kaçırmak amacıyla diğer davalı ...'e devredildiğini ileri sürerek miras payı oranında tapunun iptalini ve adına tesciline karar verilmesini talep etmiştir.
+Davalı ..., mirasbırakan ...'nin ölmeden önce bakıma muhtaç olduğunu, dava konusu taşınmazı mirasbırakan ...'nin bakım giderlerini karşılamak amacıyla devrettiğini, davanın reddine karar verilmesini dava ve talep etmiştir.
+Davalı ..., dava konusu taşınmazda kiracı sıfatıyla oturduğunu, daha sonra ...te bulunan dairesini satıp dava konusu taşınmazı satın aldığını, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davalı ...'un vekalet yetkisini kötüye kullanmak suretiyle dava konusu taşınmazı muvazaalı olarak diğer davalı ...'a devrettiği gerekçesiyle pay oranında tapunun iptaline ve davacı adına tesciline karar verilmiştir.
+Karar, davalı ... vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptali ve tescili isteğine ilişkindir.
+Mahkemece, istek gözetilmek suretiyle ( davacının) miras payı oranında davanın kabulüne karar verilmiştir.
+Bilindiği üzere; ... Medeni Kanununun 599.maddesi hükmü uyarınca; miras, murisin ölümüyle ve terekenin açılmasıyla mirasçılarına geçer ve mirasçılar terekedeki mallar (menkul-gayrimenkul) üzerinde bu tarih itibarı ile hak sahibi olurlar. ... Medeni Kanunun 640.maddesi hükmü gereğince birden çok mirasçının bulunması halinde, mirasın intikaliyle paylaşmaya kadar mirasçılar arasında terekedeki bütün hak ve borçları kapsayan bir ortaklık meydana gelir. Böylece, mirasçılar terekeye elbirliği mülkiyeti ile sahip olurlar ve sözleşme veya kanundan doğan temsil ya da yönetim yetkisi saklı kalmak üzere terekeye ait haklar üzerinde birlikte tasarruf ederler. ... Medeni Kanununun 701/2. maddesi hükmüne göre, elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp, her birinin hakkı ortaklığa giren malların tamamına yaygındır. Bir başka ifadeyle, tereke üzerindeki hak sahipliği ortaklardan tek başına hiçbirine ait olmayıp hak sahibi olan ortaklıktır.
+
+Bu yasal düzenlemelere göre, miras ortaklığı mirasın tümü üzerinde söz konusu olduğundan, terekedeki paylar ayrılmaksızın ortaklığa dahil olan mirasçılara aittir. Tereke üzerinde ortaklık devam ettiği sürece, mirasçıların terekeye giren mallar (menkul-gayrimenkul) üzerinde somut ve bağımsız payları mevcut değildir.
+O halde, yukarıda değinilen yasal düzenlemeler ve ilkeler dikkate alındığında ve dava dışı mirasçılarında bulunduğu gözetildiğinde, davacının vekalet görevinin kötüye kullanılması hukuksal nedeniyle ve kendi payına hasren tek başına dava açamayacağı tartışmasızdır. Esasen, mülkiyet çekişmesini içeren ve değinilen nitelikli davada pay oranıyla açılan davanın dinlenilmesine olanak yoktur. Öte yandan, ... Medeni Kanununun 702/4. maddesi hükmü ortaklığa ait mallara yönelik dışarıdan gelecek tehlikelere ve zararlara karşı koruyucu ve def’etmeye (... Medeni Kanununun 683/2.maddesinden kaynaklanan) ilişkin bir hüküm olup somut olayda uygulama yeri bulunmamaktadır.
+Hal böyle olunca, davanın reddine karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Davalı ... vekilinin temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerden ötürü ( 6100 sayılı HUMK'nun geçici 3. maddesi yollamasıyla) HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 31.10.2011 tarihinde oybirliğiyle (oyçokluğu ile) karar verildi.
