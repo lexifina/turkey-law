@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8095 E. , 2011/22981 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Gaziantep 4. Ağır Ceza Mahkemesiyle, Gaziantep 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 4. Ağır Ceza Mahkemesinin 06.04.2011 gün ve 2011/383 E. 2011/82 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
