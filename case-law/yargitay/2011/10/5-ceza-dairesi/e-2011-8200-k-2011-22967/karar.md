@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8200 E. , 2011/22967 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın yapılan yargılanması sırasında; Şişli 3. Sulh Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Şişli 3. Sulh Ceza Mahkemesi ile ... 1. Sulh Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
