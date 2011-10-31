@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/18845 E. , 2011/1658 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...’nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ümraniye 4. Asliye Ceza Mahkemesi tarafindan verilen 17.12.2008 gün ve 2008/910 Esas, 2008/1072 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine verilen temyiz isteğinin kanuni sürenin geçmesinden sonra yapılmış olması nedeniyle temyiz talebinin reddine dair Ümraniye 4. Asliye Ceza Mahkemesinin 01.04.2009 gün ve 2008/910 Esas, 2008/1072 Karar Sayılı Ek Kararının süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen 17.12.2008 tarihli hükmün kanun yoluna başvuru süresi ve şekli bakımından yeterince açık olmadığı, yanıltıcı olduğu anlaşıldığından temyiz talebinin süresinde olduğunun kabulü ile temyiz talebinin reddine dair Ümraniye 4. Asliye Ceza Mahkemesinin 01.04.2009 gün ve 2008/910 Esas, 2008/1072 Karar sayılı Ek Kararının kaldırılmasına;
+Sanık müdafii hükmü temyiz ettikten sonra 16.07.2010 günlü dilekçe ile temyiz isteğinden vazgeçmiş olmakla, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
