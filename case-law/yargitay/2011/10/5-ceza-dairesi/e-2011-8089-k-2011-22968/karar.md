@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8089 E. , 2011/22968 K.
+
+"İçtihat Metni"Tehdit, kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Kanuna aykırılık suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 15. Ağır Ceza Mahkemesiyle, ... 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 18. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 15. Ağır Ceza Mahkemesinin itirazı yerinde bularak, görevsizlik kararının kaldırılmasına karar verdiği, ... ilçesinde birden fazla ağır ceza mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
