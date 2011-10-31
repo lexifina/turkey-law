@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7223 E. , 2011/22995 K.
+
+"İçtihat Metni"Yaralama (yağma) suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Adıyaman 1. Ağır Ceza Mahkemesiyle, Gölbaşı (Adıyaman) Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölbaşı (Adıyaman) Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 10.02.2011 gün ve 2010/243 E. 2011/31 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
