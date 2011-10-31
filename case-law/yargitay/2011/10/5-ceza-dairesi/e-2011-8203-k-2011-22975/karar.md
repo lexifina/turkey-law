@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8203 E. , 2011/22975 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ..., ... ve ...'nun yapılan yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle, Artova Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tokat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 15.04.2011 gün ve 2011/725 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Artova Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 15.04.2011 gün ve 2011/725 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
