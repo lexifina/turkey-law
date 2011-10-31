@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12399 E. , 2011/22888 K.
+
+"İçtihat Metni"Sahte ikametgah belgesi kullanmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 3. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 21.01.2008 gün ve 2004/2015 E. 2008/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
