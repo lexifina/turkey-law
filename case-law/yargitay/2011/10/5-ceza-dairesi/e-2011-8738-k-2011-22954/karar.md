@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/8738 E. , 2011/22954 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Ankara 15. Asliye Ceza Mahkemesinden verilen 17.01.2008 gün ve 2007/637 Esas, 2008/8 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tasvif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 31.10.2011 tarihinde oybirliğiyle karar verildi.
