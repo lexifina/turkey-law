@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2011/8431 E. , 2011/12343 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... vekili ve davalı Ornman Yönetimi ile davalı köy tüzelkişiliği tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Yörede 1972 yılında yapılıp 1974 yılında kesinleşen orman tahdidi ile 2005 yılında yapılmış orman kadastrolarının işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanaklarının eksiksiz bir biçimde tamamı ile belirtilen orman kadastrolarında taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir (belirtilen tüm orman tahdit haritalarının) onaylı ve orijinalinden çekilmiş orman tahdit harita örneklerinin,
+2) Daha sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; 1972 ve 2005 yıllarında kesinleşmiş orman kadastrosu haritaları (orijinal renkli) ile, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu 122 ada 6 ve 168 ada 4 parsel sayılı taşınmazın ve komşu taşınmazların (parsel sayıları olacak şekilde) her iki orman kadastrosu hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp,
+3) Mahkemece, haklarında hüküm kurulan ... köyü 122 ada 6 ve 168 ada 4 parselin tutanak asıllarının ve 122 ada 3 parsel sayılı taşınmazın onaylı tutanak örneğinin ve tüm tutanakların varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay’a gönderilmiş iseler onaylı karar örneklerinin,
+4) ... köyü 122 ada 3 ve 6 ile 168 ada 4 parselleri ve geniş çevresi ile birlikte ve çevredeki taşınmazların ada ve parsel numaralarını da gösterir şekilde geniş kadastro paftası kadastro müdürlüğünden temin edilerek,
+bu dosya arasına konulması; ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 31/10/2011 günü oybirliği ile karar verildi.
