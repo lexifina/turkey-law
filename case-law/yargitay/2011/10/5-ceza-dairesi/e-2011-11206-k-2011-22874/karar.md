@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11206 E. , 2011/22874 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve kaybolmuş eşya üzerinde tasarrufta bulunmak suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 12.10.2010 gün ve 2008/281 E. 2010/200 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
