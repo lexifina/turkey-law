@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/7208 E. , 2011/23021 K.
+
+"İçtihat Metni"Bilişim yoluyla hırsızlık suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Isparta 1. Asliye Ceza Mahkemesiyle, ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 31. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 1. Asliye Ceza Mahkemesinin 31.12.2010 gün ve 2010/529 E. 2010/625 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
