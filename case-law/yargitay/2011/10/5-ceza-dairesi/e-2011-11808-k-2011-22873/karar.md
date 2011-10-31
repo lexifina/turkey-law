@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/11808 E. , 2011/22873 K.
+
+"İçtihat Metni"Sahte belge düzenlemek ve sahte olduğunu bildiği belgeyi kullanmak suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Boğazlıyan Ağır Ceza Mahkemesiyle, Çayıralan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Boğazlıyan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çayıralan Asliye Ceza Mahkemesinin 27.01.2011 gün ve 2008/43 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.10.2011 tarihinde oybirliğiyle karar verildi.
