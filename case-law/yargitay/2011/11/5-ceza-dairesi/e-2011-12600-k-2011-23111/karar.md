@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12600 E. , 2011/23111 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu madde bulundurmak ve uyuşturucu madde ticareti suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle, Adana 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Adana 1. Ağır Ceza Mahkemesine ve Adana 6. Ağır Ceza Mahkemesine açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünden fiili ve hukuki yarar bulunmamasına, Adana 6. Ağır Ceza Mahkemesinin 2011/98 Esas sayılı dava dosyasının mahkümiyetle, 2011/28 Esas sayılı dosyasının ise görevsizlikle sonuçlanmış olmasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Adana 1. Ağır Ceza Mahkemesinin 30.03.2011 gün ve 2010/301 E. 2011/138 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.11.2011 tarihinde oybirliğiyle karar verildi.
