@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2011/12448 E. , 2011/16963 K.
+
+"İçtihat Metni"Davacı Vakıflar Genel Müdürlüğü ile davalı ... aralarındaki alacak davasına dair ...2.Asliye Hukuk Mahkemesinden verilen 18.03.2010 günlü ve 2009/359 E.-2010/88 K.sayılı hükmün Bozulması hakkında dairece verilen 17.02.2011 günlü ve 2010/17539 E.-2011/2114 K.sayılı ilama karşı davalı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+BK.66.maddesindeki bir yıllık zamanaşımı tüzel kişilerde dava açılmak üzere emir vermeye yetkili organın zararı ve zarar vereni öğrenmesi (olur vermesi) ile başlar. Somut olayda Genel Müdürün durumu 16.01.2009 tarihinde öğrenmekle zamanaşımının bu tarihte başladığı ve davanın da 29.09.2009 tarihinde süresinde açıldığı anlaşılmakla, düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440.maddesindeki yazılı hallerden hiçbirisine uymadığından vaki düzeltme isteğinin REDDİNE, 01.11.2011 gününde oybirliğiyle karar verildi.
