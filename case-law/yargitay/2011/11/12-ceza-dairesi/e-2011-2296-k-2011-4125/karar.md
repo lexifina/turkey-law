@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/2296 E. , 2011/4125 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 765 sayılı TCK'nın 459/2-son, 59, 72 ve 647 sayılı Kanunun 4, 6. maddeleri uyarınca mahkumiyet, erteleme.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükme esas alınan 20/03/2006 tarihli raporu hazırlayan bilirkişiler..., ...ve ...'ın Adli Yargı İlk Derece Adalet Komisyonunca belirlenen resmi bilirkişi oldukları temin edilen listeden anlaşıldığından tebliğnamedeki bozma düşüncesine bu yönüyle iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına açıklanan gerekçeye göre; katılan vekilinin temel cezanın alt sınırdan uygulanması bilirkişi raporuna karşı itirazlarının gerekçesiz olarak reddedildiğine ve kusur durumuna ilişkin temyiz itirazları yerinde görülmediğinden reddine, ancak;
+Suç tarihi itibariyle temel adli para cezasının 450.00.-TL'den fazla olamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden, aynı kanunun 322. maddesi gereğince hüküm fıkrasındaki temel ceza ile birlikte hükmedilen adli para cezasının 450.00.-TL'ye indirilerek hükmün, 765 sayılı TCK’nın 459/2. maddesi gereğince 8 ay hapis ve 450 TL adli para cezası olarak tayin edilip, aynı kanunun 459/son. maddesi gereğince sanığın cezası kusur oranında indirilerek 6 ay hapis ve 336 TL adli para cezası ile cezalandırılmasına verilen cezadan aynı kanunun 59/2. maddesi gereğince 1/6 oranında indirim yapılarak 5 ay hapis ve 280 TL adli para cezası ile cezalandırılmasına, 647 sayılı Kanunun 4. maddesi uyarınca sonuç 5 ay hapis cezasının, günlüğü 12 TL’den paraya çevrilmesi ile bulunan 1.800.00 TL’nin 765 sayılı TCK’nın 72. maddesi ile toplanarak sonuç adli para cezasının 2.080.00 TL olarak belirlenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 01/11/2011 tarihinde oybirliğiyle karar verildi.
