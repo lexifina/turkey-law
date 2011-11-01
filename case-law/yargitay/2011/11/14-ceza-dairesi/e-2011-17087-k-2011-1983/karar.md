@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17087 E. , 2011/1983 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etme suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair, Ankara 24. Asliye Ceza Mahkemesinden verilen 18.05.2009 gün ve 2008/1215 Esas, 2009/463 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 237, 238/2 ve 260. maddeleri gereğince suçtan zarar gören ve 18.07.2008 tarihli dilekçe ile sanık hakkında vekili aracılığıyla şikayetçi olan .. Yumurta Gıda Ürün San. Tic.Ltd.Şti’nin vekillerinin soruşturma aşamasında görevlerinden istifa ettikleri dosya kapsamından belirlenmekle, yokluğunda verilen hükmün müştekiye tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair belgenin mevcut olmadığı anlaşıldığından, varsa eklenmesi, aksi takdirde anılan tebligat noksanlığı giderilerek, alındı belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.11.2011 tarihinde oybirliğiyle karar verildi.
