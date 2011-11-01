@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/15795 E. , 2011/15805 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... End. Inş. Taah. Teks. Nak. San. Ltd. Şti vekili avukat ... aralarındaki dava hakkında ... 5. Asliye Hukuk Mahkemesinden verilen 10.12.2009 gün ve 411-424 sayılı hükmün Dairemizin 17.6.2011 tarih ve 534-9568 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle makbuz asıllarının ibraz edilmesi davacı tarafından ödemenin yapıldığına dair bir karine oluşturacağından ve dava dışı ... ceza dosyasındaki anlatımları mahkemece değerlendirileceğinden, usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 185.00 (Yüzseksenbeş) Lira para cezasının karar düzeltme isteyene yükletilmesine, 1.11.2011 gününde oybirliğiyle karar verildi.
