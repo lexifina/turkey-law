@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/13152 E. , 2011/13586 K.
+
+"İçtihat Metni"Davacı .... vek. Av. ...arasında görülen dava hakkında İstanbul 13. Asliye Ticaret Mahkemesinden verilen 13.05.2009 gün ve 229/334 sayılı hükmün onanmasına ilişkin Dairemizin 27.04.2011 gün ve 11541/5670 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup dünüşüldü.
+- K A R A R -
+Davacı vekili davalı vekilinin karar düzeltme dilekçesine verdiği 08.08.2011 havale tarihli dilekçesinde, İstanbul 8. Asliye Ticaret Mahkemesi’nin 2010/519 E., 2010/540 K. sayılı kararı ile davalı şirketin iflasına karar verildiğini beyan etmiş olup, konunun araştırılarak şayet davalı şirket hakkında iflas kararı verilmişse, Yargıtay onama ilamının iflas masasını temsile yetkili kişiye tebliğ edilerek, gerekli karar düzeltme talebine ilişkin sürelerin beklenmesi ve sonucuna göre işlem yapılarak, tekrar gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 01.11.2011 gününde oybirliğiyle karar verildi.
