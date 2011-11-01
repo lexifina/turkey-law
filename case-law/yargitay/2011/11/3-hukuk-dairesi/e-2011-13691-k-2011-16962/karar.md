@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2011/13691 E. , 2011/16962 K.
+
+"İçtihat Metni"Davacı Çevre Ve Orman Bakanlığı DSİ Genel Müdürlüğü ile davalı ... aralarındaki elatmanın önlenmesi davasına dair ... Asliye Hukuk Mahkemesinden verilen 01.10.2010 günlü ve 2010/83 E.- 489 K.sayılı hükmün onanması hakkında dairece verilen 05.04.2011 günlü ve 2011/6606 E.- 5722 K.sayılı ilama karşı davalı mirasçıları tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltme istenen kararda davacının isminin maddi hata sonucu ... olarak yazıldığı, bu maddi hatanın tavzihen düzeltilebileceği tespit edildiğinden dairemizin 05.04.2011 günü 2011/6606 E.- 5722 sayılı kararındaki davalı ... adının çıkartılarak yerine (...) yazılmak suretiyle kararın düzeltilmesine, düzeltilmesi istenen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen diğer sebepler HUMK.nun 440.maddesindeki yazılı hallerden hiç birisine uymadığından vaki sair düzeltme isteğinin REDDİNE, peşin alınan temyiz harcının istek halinde düzeltme isteyene iadesine, 01.11.2011 gününde oybirliğiyle karar verildi.
