@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2011/115 E. , 2011/6590 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre, davacının aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davacının kabul edilen tazminat miktarına yönelik temyiz itirazlarına gelince, mahkemece davanın kısmen kabulüne karar verilmiş ise de, karar davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Haksız fiilden kaynaklanan alacaklarda, talep halinde haksız fiilin meydana geldiği tarihten itibaren faize hükmedilmesi gerekir.
+Somut olaya gelince: davacı, davalının kaçak elektrik borcunun tahsili amacıyla takip başlatmış, asıl alacak, işlemiş faiz ve KDV olmak üzere toplam alacağın tahsilini talep etmiştir. Mahkemece bilgisine başvurulan ve hükme esas alınan uzman bilirkişi raporunda, asıl alacak ve işlemiş faiz hesabı yapılmış, bu rapor doğrultusunda da sadece asıl alacağa yönelik itirazın iptaline karar verilmiştir. Ne var ki, icra takibine konu edilmesine rağmen işlemiş faize hükmedilmemiştir.
+Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak, asıl alacak ve işlemiş faiz toplam miktarı üzerinden itirazın iptaline, takibin devamına imkan verecek şekilde karar verilmesi gerekirken, talep edilmesine rağmen işlemiş faizin reddedilmesi doğru görülmemiş, davacının temyiz itirazının bu yönden kabulüne karar vermek gerekmiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle kararın davacı yararına BOZULMASINA, peşin ödenen harcın istek halinde davacıya iadesine, 01.11.2011 gününde oybirliği ile karar verildi.
