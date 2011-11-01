@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/625 E. , 2011/6606 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 123 ada 3 parsel sayılı 53 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ... ve arkadaşları adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak taşınmazdaki evin 1/2 hissesinin ... ... adına tespitini öne sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davacının davasını ispat edememesine göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın hükmü temyiz eden davacıdan alınmasına, 01.11.2011 gününde oybirliği ile karar verildi.
