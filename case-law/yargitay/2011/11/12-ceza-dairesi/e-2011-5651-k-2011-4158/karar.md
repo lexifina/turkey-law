@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/5651 E. , 2011/4158 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3 maddesi yollamasıyla 179/2, 62, 53, 58/7 maddeleri uyarınca mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Sanığın adli sicil kaydında Tavşanlı Sulh Ceza Mahkemesinin 21.09.2006 tarih, 2006/146 esas, 2006/261 karar sayılı, kasten yaralama suçundan 5237 sayılı TCK'nın 86/2,86/3-a, 52/2 maddeleri uyarınca 180,00 TL adli para cezası mahkumiyetini içerir ilamı bulunmakta ve mahkemece sözü geçen ilam tekerrüre esas alınmış ise de; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 305. maddesindeki temyiz sınırı, hükmolunan para cezalarının miktarı ve hüküm tarihi itibariyle sözü geçen kararın kesin nitelikte olması karşısında, sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik hükümlerinin uygulanmasına” karar verilmiş olması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik hükümlerinin uygulanmasına” karar verilmiş olan hükmün (1) numaralı bendinin 4. paragrafının hükümden çıkartılması, hükümdeki diğer hususların aynen bırakılması suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.11.2011 tarihinde oybirliğiyle karar verildi.
