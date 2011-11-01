@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/18465 E. , 2011/1921 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manisa 4. Asliye Ceza Mahkemesinden verilen 08.04.2009 gün ve 2008/484 Esas, 2009/232 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihinde yayımlanarak yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle esası incelenmeyen hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 08.06.2010 gün ve 536 sayılı kararı ile Manisa 4. Asliye Ceza Mahkemesi kapatıldığından ve dosyaların diğer üç mahkeme arasında eşit olarak dağıtılmasına karar verildiğinden, dosyanın tevzi edileceği mahkemenin mahallinde belirlenmesine, 01.11.2011 tarihinde oybirliğiyle karar verildi.
