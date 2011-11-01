@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12461 E. , 2011/23102 K.
+
+"İçtihat Metni"
+
+Kasten öldürmeye teşebbüs, silahla tehdit 6136 sayılı Yasaya muhalefet ve genel güvenliği tehlikeye sokmak suçlarından sanık ...'ün yapılan yargılanması sırasında; Ankara 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesiyle, Zonguldak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç tarihlerine, sanıkları farklı olmasına, dosyaların geldikleri safahata göre, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 12. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesinin 2011/113 Esas sayılı dava dosyası ile Zonguldak 2. Ağır Ceza Mahkemesinin 2010/28 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Zonguldak 2. Ağır Ceza Mahkemesinin 14.06.2011 gün ve 2010/28 E. 2010/105 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.11.2011 tarihinde oybirliğiyle karar verildi.
