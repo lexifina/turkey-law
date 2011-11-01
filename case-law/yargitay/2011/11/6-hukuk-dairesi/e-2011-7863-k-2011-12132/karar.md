@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/7863 E. , 2011/12132 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iki adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalının 169 ada 39 parsele ilişkin temyiz itirazları yerinde değildir.
+2-Davalının 2153 ada 20 nolu parsele ilişkin temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Olayımıza gelince; dava konusu 2153 ada 20 nolu parsel üzerindeki altı dükkan üstü mesken olan binanın davalıların miras bırakanı ... ’ya ait olduğu Bursa 6. Asliye Hukuk Mahkemesi’nin 2008/423 Esas sayılı kesinleşen mahkeme kararıyla belli olduğuna göre yukarıda açıklanan esaslar çerçevesinde bütünleyici parçanın değerinin taşınmazın toplam değerine oranlanması suretiyle satış parasının paylaştırılmasına karar vermek gerekirken infazda tereddüt yaratacak şekilde mülkiyet tespiti davasındaki durumun satış sırasında satış memurunca nazara alınmasına biçiminde karar verilmesi doğru değildir.
+
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle hükmün 169 ada 39 parsel nolu taşınmaza ilişkin kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle 2153 ada 20 parsel nolu taşınmaza ilişkin bölümünün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 01.11.2011 tarihinde oybirliğiyle karar verildi.
