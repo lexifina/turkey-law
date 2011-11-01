@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/14031 E. , 2011/15692 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın tekerrüre esas eyleminin mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiş ise de; 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1 maddesinde yer alan "Bölge Adliye Mahkemelerinin, 26.09.2004 tarihli ve 5325 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmi Gazetede ilan edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ila 326 ncı maddeleri uygulanır..." şeklindeki düzenleme ile 1412 sayılı Kanun'un 305/1-1 ve 305/2.maddelerine göre ikibin liraya kadar olan para cezalarının kesin olması ve tekerrüre esas alınamayacak olmaları karşısında, sanığın sabıkasına esas önceki para cezasının ikibin Türk Lirasının altında olduğu gözetilmeden, sanık mükerrir sayılarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, Ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesi gereğince, sanığın mükerrir sayılmasına ve sanık hakkında denetimli serbestlik tedbirinin uygulanmasına ilişkin paragrafın hükümden çıkartılması, sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01.11.2011 gününde oybirliğiyle karar verildi.
