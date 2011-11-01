@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/7275 E. , 2011/23146 K.
+
+"İçtihat Metni"
+
+Uyuşturucu ve uyarıcı madde ticareti yapma veya sağlama suçundan sanık ..., ... ve ...'ün yapılan yargılanmaları sırasında; ... 7. Ağır Ceza Mahkemesi ile İstanbul 9. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 7. Ağır Ceza Mahkemesine ve İstanbul 9. Ağır Ceza Mahkemesine (CMK.nun 250. maddesi ile görevli) açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 7. Ağır Ceza Mahkemesinin 11.03.2011 gün ve 2008/159 E. 2011/44 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 01.11.2011 tarihinde oybirliğiyle karar verildi.
