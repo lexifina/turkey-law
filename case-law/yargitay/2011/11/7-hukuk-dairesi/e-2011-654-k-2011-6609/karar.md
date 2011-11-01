@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/654 E. , 2011/6609 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 126 ada 18 parsel sayılı 7566 m2 yüzölçümündeki taşınmaz tapu kaydına, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufundaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 126 ada 18 parsel sayılı taşınmazın Hazine'nin temliki sonucu 4753 ve 5618 sayılı Yasalar uyarınca oluşan davalı tarafın tutunduğu 20.02.1956 gün 251 sıra nolu tapu kaydının ve dayanağı haritasının kapsamında kaldığı mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.11.2011 gününde oybirliği ile karar verildi.
