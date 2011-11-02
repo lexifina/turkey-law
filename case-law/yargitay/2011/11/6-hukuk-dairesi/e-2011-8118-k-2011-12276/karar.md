@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/8118 E. , 2011/12276 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hüküm, davalılardan ...'a 7201 Sayılı Tebligat Kanunu'nun 21. maddesine göre tebliğ edilmiş ise de usulüne uygun değildir.
+Muhatabın adreste bulunmaması veya bulunduğu halde tebellüğden imtina etmesi halinde tebliğ memurunun ne şekilde davranması gerektiği, Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesinde açıklanmıştır. Buna göre muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Öte yandan Tebligat Kanununun 21.maddesinin birinci fıkrasından sonra gelmek üzere bir fıkra ilave edilmesine ilişkin 6099 sayılı Kanun 19.01.2011 tarihinde yürürlüğe girmiş olup maddeye ilave edilen bu fıkra hükmüne göre gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memurunun tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına teslim edeceği ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştıracağı, ihbarnamenin kapıya yapıştırıldığı tarihin tebliğ tarihi sayılacağı öngörülmüştür.
+Ne var ki tebliğ işleminin Tebligat Kanununun değişik 21/2.maddesinde belirtilen bu usule uygun olup olmadığının denetlenmesi bakımından tebligat mazbatasındaki adresin “adres kayıt sistemi”nde belirtilen adres ile aynı olup olmadığının tebligat memurunca tebliğ zarfına yazılması zorunludur.
+Olayımızda,hüküm davalılardan ...'a Tebligat Kanununun 21.maddesine göre tebliğ edilmiş ise de tebligat mazbatasındaki adresin “adres kayıt sistemi”nde gösterilen adres ile aynı olup olmadığı belirtilmemiştir. Bu durumda tebliğ işleminin Tebligat Yasasının değişik 21/2.maddesinde belirtilen usule uygun olduğu
+
+düşünülemez. Öte yandan komşu imzası da alınmamış olup Tebligat Kanununun 21/1.maddesinde belirtilen usule de uyulmamıştır. Bu nedenle yapılan tebligat usulsüz olup mahkemece hükmün adı geçen davalıya yöntemine uygun tebliği ile temyiz süresinin beklenmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 2.11.2011 tarihinde oybirliğiyle karar verildi.
