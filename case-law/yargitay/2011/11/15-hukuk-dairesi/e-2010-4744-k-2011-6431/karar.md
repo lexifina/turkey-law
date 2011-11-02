@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/4744 E. , 2011/6431 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 1.Asliye Hukuk Hakimliğince verilen 08.12.2009 gün ve 2007/667-2009/682 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davacı, davalı yükleniciden bağımsız bölüm satın alan 3. kişi olup, açmış olduğu davada satın aldığı bağımsız bölümlere yönelik tapunun iptâli ile adına tescilini talep ve dava etmiştir. Yanlar arasında eser sözleşmesi ilişkisi mevcut değildir. Mahkemece yanlar arasında eser sözleşmesi ilişkisi bulunduğuna dair bir nitelendirme de yapılmamıştır. Davacının istemi şahsi hakka dayalı tapu iptâli ve tescil istemine ilişkin bulunduğundan kararın temyizen incelenmesi görevi Yargıtay Yüksek 14. Hukuk Dairesi'ne aittir.SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının temyiz itirazlarını incelemekle görevli Yargıtay Yüksek 14. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 02.11.2011 gününde oybirliğiyle karar verildi.
