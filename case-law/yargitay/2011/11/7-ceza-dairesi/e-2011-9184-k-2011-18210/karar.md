@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2011/9184 E. , 2011/18210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+15/12/2010 (Hükümlülüklerine dair)
+SUÇ : Kaçakçılık
+HÜKÜM : 03.02.2011 tarihli hüküm ile temyiz isteğinin reddine; 15.12.2010 tarihli hüküm ile hükümlülüklerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ... müdafiinin temyiz isteğinin reddine ilişkin 03.02.2011 gün ve 597-646 sayılı karar usul ve yasaya uygun bulunduğundan, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA,
+II-Sanık ... müdafii ile, katılan vekilinin bu sanıkla birlikte sanık ...'e yönelik temyizine göre yapılan incelemede;
+4926 sayılı yasanın 34.maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir." düzenlemesindeki "gümrük idaresince" ibaresinin 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, ödeme önerisinin gereğinin yerine getirilmemesi nedeniyle açılan kamu davasının yargılaması sonucunda kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğu gözetilerek, dava konusu eşyanın net miktarı tesbit edilip, en yakın rafineri aracılığıyla CİF değerinin belirlenmesi ve bu miktar üzerinnden gümrük idaresine hesaplattırılacak gümrüklenmiş değer üzerinden sanıklara yeniden ödeme önerisi tebliğ edilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ... müdafii ile, katılan vekilinin bu sanıkla birlikte sanık ...'e yönelik temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün sair yönleri incelenmeksizin istem gibi BOZULMASINA, hakkındaki hüküm kesinleştirilerek infaza verilen sanık ... için Adıyaman 1.Asliye Ceza Mahkemesinin 15.12.2010 gün ve 2007/597 esas, 2010/646 karar sayılı hükmü yönünden infaza başlanılmış ise infazın dudurulmasına ve tahliyesine, başka suçtan tutuklu ya da hükümlü değilse derhal tahliyesinin temini için Yargıtay Cumhuriyet Başsavcılığına müzekkere yazılmasına 02.11.2011 günü oybirliğiyle karar verildi.
