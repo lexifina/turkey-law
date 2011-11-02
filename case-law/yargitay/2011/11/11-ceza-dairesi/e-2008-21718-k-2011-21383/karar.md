@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21718 E. , 2011/21383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanığın yetkilisi olduğu şirket tarafından kullanılan ve sahte olarak düzenlendiği iddia olunup hakkında Vergi Teknik Raporu bulunan "Kardelen İnş. San. Tic. Ltd. Şirketi" ile ilgili olarak dava açılıp açılmadığı, açıldığının tespiti halinde, getirtilip incelenmesi bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, faturaların gerçek alım satım karşılığı olup olmadığının belirlenmesi amacıyla mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri ve fatura muhteviyatı olan malın bedelinin ödendiğine dair geçerli ödeme belgelerinin varlığı araştırılıp sanık tarafından ibraz edilen tahsilat makbuzları da incelenerek geçerli ödeme belgelerinin varlığı kabul edildiği halde bedelin satıcının kasasına ya da banka hesabına girip girmediğinin tespiti, sanığın mal aldığı mükellefin yeterli üretimi, mal girişi yada stoğu olup olmadığı da dikkate alınarak karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller değerlendirilerek sonra sanığın hukuki durumunun takdir ve tayini gerekirken, dosya üzerinden yapılan inceleme sonucu düzenlenen bilirkişi raporu esas alınarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.11.2011 gününde oybirliğiyle karar verildi.
