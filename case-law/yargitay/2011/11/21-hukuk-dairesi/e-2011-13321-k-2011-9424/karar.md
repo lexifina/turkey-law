@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2011/13321 E. , 2011/9424 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Dairemizin 19.07.2011 tarihli kararı ile davalılardan ... Tic. Ltd. Şti aleyhine hüküm kurulduğu halde, yokluğunda verilen kararın anılan davalıya tebliğ edilmediğinden bahisle tebligat noksanının giderildikten sonra gönderilmesi için, dosyanın mahalline geri çevrilmesine karar verilmiştir.
+Yerel mahkemece, İstanbul Ticaret Sicil Memurluğu'nun 7.9.2011 tarihli yazısı ile şirketin kaydı bulunamadığı belirtildiğinden tebligat noksanı giderilmeksizin dosyanın iade edildiği görülmüştür.
+Davalı ... Tic. Ltd. Şti’ne dava dilekçesinin tebliğine ilişkin tebligat parçasında böyle bir tüzel kişiliğin bulunmadığından değil, adres bırakmadan ayrıldığından söz edilmektedir. Her ne kadar davacı vekili ... tic. Ltd. Şti hakkındaki davasının atiye bırakıldığından söz etmekte ise de, davalı ... Tic. Ltd. Şti aleyhine de hüküm kurulduğu ortadadır. Yargıtay kararlarının gereğinin yerine getirilmemesinin dosyanın temyiz incelemesini geciktirdiği gibi ilgililerin sorumluluğuna yol açacağı da açıktır.
+Yukarıda açıklanan nedenlerle aleyhine hüküm kurulan davalı ... tic. Ltd. Şti’nin tebligata yarar adresinin kolluk eliyle önceki adresinden araştırılması ve ... Genel Müdürlüğünden davalı şirket adresinin kayıtlarında bulunup bulunmadığının sorulması, davalı şirketin adresi tespit edildiği takdirde şirketin yokluğunda verilen kararın yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.11.2011 gününde oybirliğiyle karar verildi.
