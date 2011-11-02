@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/7778 E. , 2011/23259 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ... 'in yapılan yargılanması sırasında; Bursa 4. Sulh Ceza Mahkemesiyle, ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 14.06.2010 gün ve 2010/3145 E. 2010/1197 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.11.2011 tarihinde oybirliğiyle karar verildi.
