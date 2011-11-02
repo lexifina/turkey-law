@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/6300 E. , 2011/21386 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bedelsiz kalan senedi tahsile koymak, evrakta sahtekarlık
+HÜKÜM : 1- Resmi evrakta sahtecilik suçundan, kesin ve inandırıcı delil elde edilemediğinden beraatine,
+2- Bedelsiz kalmış senedi tahsile koymak suçundan, suçun yasal unsurlarının oluşmaması nedeniyle beraatine,
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen bedelsiz senedi kullanmak suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK. nun 102/4. maddesi ile yüklenen resmi belgede sahtecilik suçunun tabi olduğu suç tarihinden sonra yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK. nun 66/1-e maddesinde öngörülen asli dava zamanaşımlarının, kesici son işlem olan sanığın sorgusunun yapıldığı 06.07.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında bedelsiz senedi kullanmak suçundan açılmış olan kamu davasının 765 sayılı TCK. nun 102/4 ve CMK’nun 223/8., resmi belgede sahtecilik suçundan açılmış olan kamu davasının ise 5237 sayılı TCK. nun 66/1-e ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 02.11.2011 gününde oybirliğiyle karar verildi.
