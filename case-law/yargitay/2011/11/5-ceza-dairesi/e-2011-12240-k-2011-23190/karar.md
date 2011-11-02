@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/12240 E. , 2011/23190 K.
+
+"İçtihat Metni"
+
+Zimmet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; sanıkların atılı suçtan mahkümiyetlerine ve sanık ...'ın ayrıca birleştirilen kamu davasına konu zimmet suçundan dolayı beraetine dair, Seydişehir Ağır Ceza Mahkemesinden verilen 17.11.2005 gün ve 2000/218 Esas, 2005/176 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri ve müşteki hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar haklarında zimmet suçundan kamu davası açıldığı, 3628 sayılı Yasanın 14 ve 18. maddelerine göre hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK.nun 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü'nün duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanunu'nun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanıklar müdafiileri ve müşteki hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden esası incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.11.2011 tarihinde oybirliğiyle karar verildi.
