@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2007/2447 E. , 2011/23230 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ... ve ...'in bozma üzerine yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, Kahramanmaraş Ağır Ceza Mahkemesinden verilen 27.04.2006 gün ve 2005/783 Esas, 2006/216 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri tarafından istenilmiş ve incelemenin sanık ... bakımından duruşmalı yapılmasının talep edilmesi üzerine, dosya Yargıtay C.Başsavcılığının 28.02.2007 günlü tebliğnamesiyle daireye gönderilmekle 20.06.2007 Çarşamba saat 14.00'e duruşma günü tayin olunarak sanık müdafiine çağrı kağıdı gönderilmişti.
+Belli günde hakimler duruşma salonunda toplanarak Yargıtay C.Savcılarından ... hazır olduğu halde oturum açıldı.
+Yapılan tebligat üzerine sanık ... müdafiin gelmediği anlaşılmakla Yargıtay C.Savcısının uygun görülen talep ve mütalaası dairesinde DURUŞMASIZ inceleme yapılmasına oybirliğiyle karar verilerek, vaktin darlığına binaen dosyanın incelenmesi başka bir güne bırakılmıştı.
+Bugün dava evrakı incelenerek aşağıda yazılı karar ittihaz olundu.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların işlediği iddia ve kabul edilen basit zimmet suçuna 765 sayılı Yasanın 202/1. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/3 ve 104/2 maddelerinde belirlenen 15 yıllık asli ve ilave zamanaşımına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği, ayrıca Dairemizce yapılan inceleme sırasında elektronik ortamda Mernis'ten temin edilen 25.10.2011 tarihli nüfus kaydına nazaran sanık ...'ün hükümden sonra 30.04.2007 tarihinde öldüğü anlaşıldığından hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1, 5271 sayılı CMK.nun 223/8 ve 5237 sayılı TCK.nun 64/1. maddeleri uyarınca sanık ... hakkındaki davanın zamanaşımı, sanık ... ile ilgili davanın ise ölümü nedenleriyle DÜŞMESİNE, 02.11.2011 tarihinde oybirliğiyle karar verildi.
