@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18644 E. , 2011/2208 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Antalya 9. Asliye Ceza Mahkemesinden verilen 15.12.2009 gün ve 2009/255 Esas, 2009/1302 Karar sayılı hükme yönelik vaki temyiz talebinin reddine dair 16.03.2011 tarih ve aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.11.2011 tarihinde oybirliğiyle karar verildi.
