@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/5434 E. , 2011/4241 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/2, 3, 62, 51. maddeleri gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında kurulan mahkumiyet hükmü Mahalli Cumhuriyet savcısı ve Üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 06.11.2007 gün ve 167/222 sayılı kararında belirtildiği üzere Ağır Ceza Mahkemesi nezdindeki Cumhuriyet savcılarının yargı çevresindeki Asliye ve Sulh Ceza Mahkemelerinin hükümlerine karşı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi gereğince tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı 19.02.2008 tarihinde verilen hükme karşı 11.04.2008 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, Üst Cumhuriyet savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca REDDİNE,
+Mahalli Cumhuriyet savcısının trafik güvenliğini tehlikeye sokma suçundan yaptığı temyize yönelik inceleme de;
+Sanığın olay tarihinde alkollü şekilde kullandığı aracıyla kaza yapması sonucu yaralamalı ve maddi hasarlı trafik kazasına sebebiyet verdiği, 5237 sayılı TCK'nın ''Trafik Güvenliğini Tehlikeye Sokma'' başlıklı 179. maddesinin 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek olan kişinin ... kullanma halinin suç olarak düzenlendiği maddede belirtilen suçun tehlike suçu, somut olayda ise birden fazla kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, 5237 sayılı Kanunun 44. maddesi dikkate alındığında sanığın bilinçle taksirle yaralamaktan mahkum edilmesi gerektiği halde iki ayrı suçtan mahkumiyetine karar verilmesi Kanuna aykırı olup, Mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün isteme aykırı olarak BOZULMASINA, 02.11.2011 tarihinde oybirliğiyle karar verildi.
