@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14532 E. , 2011/2266 K.
+
+"İçtihat Metni" Hürriyeti tahdit suçundan sanıklar ... ile ...'in bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Bursa 1. Ağır Ceza Mahkemesinden verilen 23.09.2008 gün ve 2008/159 Esas, 2008/279 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkumiyet hükümlerinin tebliğname gibi ONANMASINA, 02.11.2011 tarihinde oybirliğiyle karar verildi.
