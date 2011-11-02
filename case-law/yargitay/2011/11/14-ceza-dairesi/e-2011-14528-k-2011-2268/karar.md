@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14528 E. , 2011/2268 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ... ve... 'ın yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Aydın 1. Ağır Ceza Mahkemesinden verilen 13.02.2007 gün ve 2003/304 Esas, 2007/51 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükmedilen ceza miktarı nazara alınarak, sanık ... müdafiin duruşmalı inceleme talebinin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 318. maddesi gereğince REDDİYLE, incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Delillerle iddia, savunma ve duruşma göz önüne alınak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkumiyet hükümlerinin tebliğname gibi ONANMASINA, 02.11.2011 tarihinde oybirliğiyle karar verildi.
