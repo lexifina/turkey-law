@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "15. Daire",
+  "chamber_as_listed": "15. Daire",
+  "esas_no": "2011/12955",
+  "karar_no": "2011/3297",
+  "decision_date": "2011-11-02",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=45475100",
+  "source_id": "45475100",
+  "source_sha256": "cec7807d5f6aa016ce4e6a2accb0cd908510e59a792bfdd388754d5c6d635f45",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:45475100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
