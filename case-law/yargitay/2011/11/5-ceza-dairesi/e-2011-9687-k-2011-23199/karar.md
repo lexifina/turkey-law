@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/9687 E. , 2011/23199 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; beraetlerine dair, Bursa 6. Asliye Ceza Mahkemesinden verilen 27.04.2006 gün ve 2004/3 Esas, 2006/590 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname, Yüksek 2. Ceza Dairesinin görevsizlik kararı ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Sanıkların işlediği iddia edilen mühür bozma suçlarının 765 sayılı Yasanın 274/1. madde ve fıkrasında öngörülen cezalarının üst sınırı itibariyle aynı Kanunun 102/4. maddesinde belirtilen beş yıllık asli zamanaşımına tabi olduğu, sanık Asuman'ın savunmasının alındığı 14.04.2004 ve sanık ...'ın savunmasının alındığı 13.10.2004 tarihleri ile inceleme günü arasında bu sürelerin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 02/11/2011 tarihinde oybirliğiyle karar verildi.
