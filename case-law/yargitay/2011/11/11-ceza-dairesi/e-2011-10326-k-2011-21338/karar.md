@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/10326 E. , 2011/21338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Kanunun 359/b-1, 5237 sayılı TCK. nun 51 mad göre erteli 18 ay hpc, CMK'nun 231 mad uygulanmasına yer olmadığına
+
+1-09.07.2008 günlü oturumda, şikayetçi vekilinin katılma talebine karşı, hazır bulunan sanık müdafiinden diyecekleri sorulmadan, katılma kararı verilmek suretiyle 5271 sayılı CMK.nun 238/3.maddesine aykırı davranılması,
+2-5252 sayılı Yasanın 9/3. maddesi uyarınca, 765 sayılı Türk Ceza Yasası ile 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanıp, leh ve aleyhteki hükümleri ayrı ayrı somut olarak ele alınarak, ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle kararın gerekçe bölümünde lehe olan yasanın belirlenmesi gerektiği nazara alınmadan temel ceza belirlendikten sonra lehe yasa değerlendirmesi yapılmaması ve suçun 01.06.2005 tarihinden önce işlenmesi nedeniyle suç tarihinde yürürlükte bulunan 765 sayılı Türk Ceza Kanununda hak yoksunluğunun bulunmaması ve cezanın ertelenmesi halinde deneme süresi içerisinde suç işlenmediği takdirde anılan yasanın 95. maddesi uyarınca "mahkumiyetin vaki olmamış" sayılmasına karar verilmesinin 5237 sayılı TCK.nun 51. maddesinde yer alan "cezanın infaz edilmiş sayılmasına" hükmüne göre 647 sayılı Yasanın 6. maddesinin sanık lehine olduğu gözetilmeden ertelemenin 5237 sayılı TCK. nun 51. maddesine göre yapılması,
+3-Sanık hakkında 2004 takvim yılında sahte fatura kullanarak KDV ziyaına neden olunduğu iddiası ile kamu davası açıldığı ve hükmün gerekçesinde de anılan yıldan mahkumiyet hükmü kurulduğu halde gerekçeli karar başlığında suç tarihinin dava konusu edilmeyen 2003 yılı yazılmak suretiyle CMK. nun 232/2-c bendine aykırı davranılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.11.2011 gününde oybirliğiyle karar verildi.:
