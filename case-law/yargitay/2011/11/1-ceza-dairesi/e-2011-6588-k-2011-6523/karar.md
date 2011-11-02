@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6588 E. , 2011/6523 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/179819
+
+...'ı kasten öldürmekten sanık ..., işbu suça yardımdan sanık ...'un bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 15.02.2011 gün ve 1/40 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nin kasten insan öldürme suçu ile sanık ...'ın kasten insan öldürme suçuna yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin delillerin eksik ve hatalı değerlendirildiğine, beraat kararı verilmesi zorunluluğuna, tahrikin varlığına vesaireye ilişen, sanık ... ve müdafiinin eksik inceleme ile karar verildiğine, iştirak iradesinin bulunmadığına, sübuta, beraat kararı verilmesi gerektiğine, tahrikin varlığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ... müdafiinin tahliye talebinin reddine 02.11.2011 gününde oybirliği ile karar verildi.
