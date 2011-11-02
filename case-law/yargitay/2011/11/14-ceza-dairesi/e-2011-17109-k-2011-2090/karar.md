@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17109 E. , 2011/2090 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 3. Asliye Ceza Mahkemesinden verilen 20.02.2008 gün ve 2007/549 Esas, 2008/44 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 02.10.2009 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6/2. maddesi gereğince DÜŞMESİNE, 02.11.2011 tarihinde oybirliğiyle karar verildi.
