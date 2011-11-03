@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/3738 E. , 2011/6470 K.
+
+"İçtihat Metni"Davacı ... Tic. ve San. A.Ş. ile davalılar 1-... İnş. San. Tic. Ltd. Şti., 2-..., 3-... arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 28.07.2009 gün ve 2006/611-2009/406 sayılı hükmün duruşmalı olarak temyizen tetkiki davalılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... geldi. Davalılar vekilleri gelmedi. Hazır bulunan davacı avukatı dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 17.03.2011 günlü geri çevirme kararında 30.06.2005 tarihli ek sözleşme aslının gönderilmesi istendiği halde sözkonusu sözleşme aslının gönderilmediği, fotokopisinin gönderildiği anlaşıldığından, 30.06.2005 tarihli ek sözleşme aslının temin edilerek birlikte gönderilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 03.11.2011 gününde oybirliğiyle karar verildi.
