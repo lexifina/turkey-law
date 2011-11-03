@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8535 E. , 2011/23368 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Antalya 9. Asliye Ceza Mahkemesinden verilen 26.03.2007 gün ve 2006/185 Esas, 2007/353 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+27.10.2011 günü UYAP'tan alınmış güncellenmiş nüfus kayıt örneğinde sanık ...'ın hükümden sonra 28.12.2007 tarihinde vefat ettiği anlaşıldığından, kamu davasının 5237 sayılı TCK.nun 64. maddesi gereğince düşürülmesinde zorunluluk bulunması nedeniyle 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 maddesi uyarınca sanık ... hakkında açılan kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
