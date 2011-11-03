@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/3240 E. , 2011/4490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hükümlü ... hakkında kurulan hükmün temyiz incelemesinde:
+Hükümlü ... hakkında kurulan Kayseri 1.Asliye Ceza Mahkemesinin 24.10.2007 gün ve 2002/899 E., 2004/604 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere adı geçen hükümlüler hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep üzerine yada resen uyarlama yargılaması yapılmasının mümkün olduğu, hükümlü hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün sanık müdafii tarafından temyizi üzerine dosyanın Yargıtay 6.Ceza Dairesi’nin 19.12.2006 günlü kararıyla bozulması üzerine, duruşma açılarak sanık ... ile birlikte hükümlü ... hakkında da yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, hükümlü ...'ın temyiz itirazlarının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlü hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE,
+II- Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince:
+5237 sayılı TCY.nın 66/1. maddesinde, sanığa yüklenen ve eylemine uyan anılan Yasanın 142/1-b ile 116/1-4.maddelerindeki suçlar için 8 yıllık süre belirlenmesi, aynı maddenin 2. fıkrasına göre de 12-15 yaş grubunda bulunan sanık için bu sürenin yarısının geçmesiyle kamu davasının düşürülmesi gerektiği gözetildiğinde 4 yıllık asli zamanaşımının, sanık hakkında hükümlülük kararının verildiği 24/10/2007 tarihinden incelemenin yapıldığı tarihe kadar geçmiş bulunması ve bu süre içerisinde zamanaşımını kesen herhangi bir işlem yapılmamış olması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı ve tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2011 gününde oybirliğiyle karar verildi.
