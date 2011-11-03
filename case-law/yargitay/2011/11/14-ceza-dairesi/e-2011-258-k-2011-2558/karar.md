@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/258 E. , 2011/2558 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 3. Asliye Ceza Mahkemesinden verilen 30.07.2008 gün ve 2008/664 Esas, 2008/788 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 03.11.2011 tarihinde oybirliğiyle karar verildi.
