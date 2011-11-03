@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8538 E. , 2011/23369 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'nın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Ankara 19. Asliye Ceza Mahkemesinden verilen 05.06.2007 gün ve 2007/142 Esas, 2007/491 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun yasa maddesinde öngörülen cezasının tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşamına tabi olduğu, suç tarihi olan 19.07.2003 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
