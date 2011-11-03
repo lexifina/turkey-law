@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3867 E. , 2011/6677 K.
+
+"İçtihat Metni"
+Müdahil davacıların temyiz dilekçesi temyiz süresi içerisinde Hakim tarafından havale edilmiş ise de, bu temyize ilişkin temyiz defterine kaydedilip kaydedilmediği belli olmadığı gibi harcın yatırıldığına dair makbuza da rastlanmamıştır.
+21.05.1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK'nun 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla, müdahil davacılar tarafından verilen temyiz dilekçesinin temyiz defterine kaydedilip kaydedilmediğinin araştırılması, temyiz defterine süresinde kaydedilip harç yatırılmış ise makbuzun dosyaya konulması, aksi taktirde belirtilen işlem yapılmak suretiyle harcın ikmaline, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.11.2011 gününde oybirliği ile karar verildi.
