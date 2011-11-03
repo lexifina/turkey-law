@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2011/17477 E. , 2011/4441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların olay günü şikayetçinin 1995 model Tofaş Doğan marka ve model otosunu bulunduğu site bahçesi içindeki apartman dairesinin altındaki açık garajdan muhkem olmayan kapısını zorlamak suretiyle açarak düz kontak yapıp çalıştırmaları ve içinden teybini alarak boş bir arazide terk etmeleri şeklindeki eylemleri nedeniyle sanıklar hakkında 5237 sayılı TCK.nun 116/1, 119/1-c maddeleri gereğince konut dokunulmazlığını ihlal suçundan da hüküm kurulmaması ve 5237 sayılı TCK.nun 145. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği, sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken değer olarak gerekiyorsa ceza vermekten vazgeçilebileceği ölçüde düşük miktarlar esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz bulunmadığından, sanıkların eyleminin 5237 sayılı TCK'nın 142/1-b maddesindeki suçu oluşturduğu halde yazılı madde ile uygulama yapılması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanık ... hakkında 5237 sayılı Yasanın 53. maddesi ile uygulama yapılmaması, mahkumiyetin kanuni sonucu olarak infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından,
+sanıklar ... ve ... müdafiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, eleştiri dışında usul ve yasaya uygun bulunan kararın istem gibi ONANMASINA, 03.11.2011 gününde oy birliğiyle karar verildi.
