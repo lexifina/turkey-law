@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/3783 E. , 2011/4340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hükümlü ... hakkında kurulan hükmün temyiz incelemesinde:
+Hükümlü ... hakkında kurulan 16.05.2002 gün ve 2001/471 esas, 2002/202 karar sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez. Hükümlü ... hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ... ve ...'a ilişkin ilk hükmün, adı geçen sanıklar müdafii tarafından temyiz edilmesi ve Yargıtay 11.Ceza Dairesinin 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için bozma kararı üzerine, hakkında hüküm kesinleşmiş olan ...'nın tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hükümlü ... yönünden hukuki değerden yoksun ve yok hükmündü olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir. Bu nedenlerle, ... hakkında yeniden kurulan 2. hükme yönelik, hükümlü müdafiinin konusu bulunmayan temyiz itirazının 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nun 317.maddesi uyarınca isteme uygun olarak REDDİNE,
+Sanıklar ... ve ... hakkında kurulan hükmün temyiz incelemesine gelince:
+Sanıklara yüklenen ve 765 sayılı TCY'nın 491/ilk maddesine uyan suçun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 102/4.maddesinde öngörülen 5 yıllık zamanaşımının, sanıklar hakkında hükümlülük kararının verildiği 03.05.2006 ile inceleme tarihleri arasında geçmiş bulunması ve bu süre içerisinde zamanaşımını kesen herhangi bir işlem yapılmamış olması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin temyiz itirazı yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davasının 5271 sayılı CMK'nun 223/8.maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2011 gününde oybirliği ile karar verildi.
