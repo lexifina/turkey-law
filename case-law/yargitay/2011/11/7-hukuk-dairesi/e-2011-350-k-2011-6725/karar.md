@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/350 E. , 2011/6725 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 19 parsel sayılı 8519.51 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden ve kanunları uyarınca Hazine'ye kalan taşınmazlardan olduğunu öne sürerek dava açmıştır. Yargılama sırasında davacı Hazine ile davalı ... tapu kayıtlarına tutunmuşlardır. Mahkemece davanın reddine, tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 101 ada 19 parsel sayılı taşınmazın davacı Hazine'nin tutunduğu Mart 1285 tarih 109 sayılı tapu kaydı kapsamında kalmadığı, davalı ...'nin tutunduğu Hazine'nin temliki ile oluşan 4.5.1946 tarih 4 sayılı tapu kaydının miktarı ile kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.11.2011 gününde oybirliği ile karar verildi.
