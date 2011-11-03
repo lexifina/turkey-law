@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/19636 E. , 2011/2285 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Şişli 11. Asliye Ceza Mahkemesinden verilen 12.09.2008 gün ve 2008/438 Esas, 2008/1022 Karar sayılı hükme yönelik sanık müdafiinin vaki temyiz isteminin reddine ilişkin aynı mahkemece verilen 27.04.2009 gün ve 2008/438 Esas, 2008/1022 sayılı ek kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 tarih ve 233 sayılı kararı ile Şişli İlçesi adli teşkilatı kapatıldığından dosyanın İstanbul 34. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
