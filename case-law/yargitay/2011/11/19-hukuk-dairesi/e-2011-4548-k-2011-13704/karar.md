@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4548 E. , 2011/13704 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... Ltd. Şti. vek. Av. ... arasında görülen itirazın iptali davası hakkında Kadıköy 4. Asliye Ticaret Mahkemesinden verilen 09/11/2010 gün ve 1025-878 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av.... gelmiş gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Dosyanın incelenmesinde Kartal Cumhuriyet Başsavcılığı tarafından 2009/37112 sayılı dosyasında davalı hakkında ticari defterlerinde sahtecilik suretiyle dolandırıcılık yapıldığı iddiası ile soruşturma yapıldığı anlaşıldığından soruşturma sonucunun belirtilmesi iddianame düzenlenmiş ise iddianame suretinin gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.11.2011 gününde oybirliğiyle karar verildi.
