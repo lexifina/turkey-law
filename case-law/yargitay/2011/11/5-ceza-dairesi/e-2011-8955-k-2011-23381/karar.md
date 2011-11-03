@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/8955 E. , 2011/23381 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; CMK.nun 223/7. maddesi uyarınca iddianamenin reddine dair, Gölbaşı (Ankara) Asliye Ceza Mahkemesinden verilen 12.12.2007 gün ve 2007/442 Esas, 2007/457 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Gerekçeli kararın içeriğine göre mahkemece CMK.nun 223/7. maddesi gereğince "davanın reddine" ilişkin hüküm verildiği kabul edilerek yapılan incelemede;
+Suçtan zarar gören Ankara Büyükşehir Belediyesinin bu sıfatının gereği olarak CMK.nun 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.11.2011 tarihinde oybirliğiyle karar verildi.
