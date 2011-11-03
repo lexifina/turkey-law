@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19602 E. , 2011/2448 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Kahramanmaraş 1. Asliye Ceza Mahkemesinden verilen 25.03.2009 gün ve 2009/227 Esas, 2009/252 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılma hakkına sahip olan müşteki vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığının şikâyetten vazgeçme nedeniyle düşme isteyen tebliğnamesi ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından 29.06.2009 tarihinde görülerek havale edilen dilekçesiyle müşteki vekilinin şikâyetten vazgeçtiği anlaşıldığından hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6. ve 5271 sayılı CMK.nın 223/8. maddeleri gereğince DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
