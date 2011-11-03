@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2011/8263 E. , 2011/23348 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'un yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Akçakoca Asliye Ceza Mahkemesinden verilen 22.02.2007 gün ve 2006/225 Esas, 2007/25 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Gerekçeli kararda belirtilen 03/07/2003 tarihli tutanak ile Akçakoca Asliye Ceza Mahkemesinin 2006/224 Esas sayılı dosyasının, aslının veya onaylı suretinin Yargıtay denetimine olanak verecek biçimde dosya içine konulmadan eksik kovuşturmayla hüküm kurulması,
+Kabule göre de;
+5237 sayılı TCK.nun 61/9. maddesinde belirtilen "adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da, hapis cezasının üst sınırından fazla olamaz", şeklindeki düzenlemenin 19.12.2006 tarihinde 5560 sayılı Kanunla yürürlüğe girdiği, bu tarihten önceki seçimlik cezalarda temel adli para cezasının alt sınırının 5237 sayılı TCK.nun 52/2. maddesi uyarınca 5 gün olduğu nazara alındığında seçimlik cezalardan adli para cezasının tercih edilmesi halinde 5237 sayılı Yasanın sanık lehine olacağının gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.11.2011 tarihinde oybirliğiyle karar verildi.
