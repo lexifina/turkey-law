@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19420 E. , 2011/2542 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'ün yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Konya 8. Asliye Ceza Mahkemesinden verilen 07.04.2009 gün ve 2008/1104 Esas, 2009/333 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmü, süre tutum dilekçesiyle temyiz edip, gerekçeli kararın kendisine tebliğini isteyen sanık müdafiine gerekçeli kararın tebliğ edilmediği anlaşılmakla, gerekçeli kararın sanık müdafiine tebliği ile verdiği takdirde ayrıntılı temyiz dilekçesininin eklenmesinden sonra iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
