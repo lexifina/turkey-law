@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5303 E. , 2011/23281 K.
+
+"İçtihat Metni"
+Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanık ...'nun yapılan yargılanması sırasında; Fatih 3. Asliye Ceza Mahkemesiyle, Küçükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fatih 3. Asliye Ceza Mahkemesinin 24.09.2010 gün ve 2010/354 E. 2010/896 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, HSYK.nun 12.07.2011 gün ve 233 sayılı kararıyla Fatih ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın Fatih 3. Asliye Ceza Mahkemesi yerine kurulan İstanbul 42. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
