@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19662 E. , 2011/2281 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Uşak 1. Asliye Ceza Mahkemesinden verilen 28.01.2009 gün ve 2008/243 Esas, 2009/42 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile tarihinde Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 01.09.2009 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkındaki kamu davalarının, 5941 sayılı Çek Kanununun 6. ve CMK.nın 223/8. maddeleri gereğince DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
