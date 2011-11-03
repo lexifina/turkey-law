@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/8846 E. , 2011/23358 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Samsun 4. Asliye Ceza Mahkemesinden verilen 09.10.2007 gün ve 2007/331 Esas, 2007/634 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Sanığın borcunun ödenmemesi nedeni ile sayacının mühürlendiği 02.02.2005 günlü tutanakla bildirildiği anlaşıldığından, tutanak tanıklarının ve 30.03.2005 günlü tutanakta imzası bulunan sanığın çalışanı ...'nin mahkemeye celp edilerek tanık sıfatı ile dinlenilip mühürlemenin usulüne uygun olarak yapılıp yapılmadığı, sanığın suç tarihinde işyerinin işletmecisi olup olmadığının tespit edildikten sonra sanığın hukuki durumunun tayin ve takdiri yerine eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.11.2011 tarihinde oybirliğiyle karar verildi.
