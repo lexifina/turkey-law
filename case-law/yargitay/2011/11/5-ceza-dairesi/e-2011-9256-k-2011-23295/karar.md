@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/9256 E. , 2011/23295 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Ankara 15. Asliye Ceza Mahkemesinden verilen 30.07.2008 gün ve 2008/646 Esas, 2008/703 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun tabi olduğu yasa maddesinde öngörülen cezanın tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımı süresinin, suç tarihi olan 23.01.2004 ile inceleme günü arasında gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
