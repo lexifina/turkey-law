@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/411 E. , 2011/6718 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ...'nin tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 109 ada 21 ve 24 parsel sayılı sırasıyla 15613.82 m2 ve 1042.42 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... taşınmazın tapu ve vergi kayıtlarının olmadığını, davalının zilyetliğinin bulunmadığını, 3402 sayılı Kadastro Kanununun 18.madde hükmü gereğince Hazine adına tescil edilmesi gereken yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 109 ada 21 ve 24 parsel sayılı taşınmazlar üzerinde tespit tarihinde davalı ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.11.2011 gününde oybirliği ile karar verildi.
