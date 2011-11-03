@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19444 E. , 2011/2550 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Konya 3. Asliye Ceza Mahkemesinden verilen 27.03.2009 gün ve 2008/1158 Esas, 2009/374 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 11.08.2009 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6. Ve CMK.nun 223/8. maddeleri gereğince DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
