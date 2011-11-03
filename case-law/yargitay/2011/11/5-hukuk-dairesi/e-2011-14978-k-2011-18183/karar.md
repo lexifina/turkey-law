@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2011/14978 E. , 2011/18183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 05.07.2010 gün ve 2010/7656 Esas - 2010/13301 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dosyada bulunan kanıt ve belgelere göre, davalı idare vekilinin aşağıdaki bend kapsamı dışında kalan sair karar düzeltme istemleri H.U....nun 440.maddesinde yazılı nedenlerden hiç birine uymadığından yerinde değildir. Şöyle ki;
+Dosyadaki delil ve belgelere göre; taraflar arasında herhangi bir uzlaşmanın olamayacağı anlaşıldığından, davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 05.07.2010 gün ve 2006/7656 -2010/13301 sayılı bozma kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, taşınmazın el atılan 1063,50 m2'lik bölümü için davanın kısmen kabulüne, 880 m2'lik kısım yönünden ise 20 yıllık hak düşürücü süre nedeniyle reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Taşınmazın arsa olarak kabulü doğrudur.Ancak;
+1-Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tesbiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle dava konusu taşınmaza değer biçilmesi gerekir.
+Bilirkişi raporlarında bu yönteme uyulmadan genel deyimlerle değer biçilmiştir. Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak alınacak rapor sonucuna göre,
+2-Dava konusu taşınmazın 20 yıllık hak düşürücü süre nedeniyle reddine karar verilen 880 m2'lik bölümünün davalı idare tarafından kamulaştırıldığı ileri sürüldüğünden, kamulaştırma tarihindeki taşınmaz maliklerine usulüne uygun olarak yapılmış bir kamulaştırma tebligatı bulunup bulunmadığı hususu araştırılarak, usulüne uygun tebligatın varlığı halinde 30 günlük hak düşürücü süre nedeniyle davanın reddine, aksi halde işin esasına girilerek,
+Karar verilmesi gerektiğinden, hükmün yukarıda açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, 03.11.2011 gününde oybirliğiyle karar verildi.
