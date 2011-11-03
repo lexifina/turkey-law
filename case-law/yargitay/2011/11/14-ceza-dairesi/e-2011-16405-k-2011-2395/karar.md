@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16405 E. , 2011/2395 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanıklar ... ve ... Turizm Ticaret Limited Şirketinin yapılan yargılamaları sonunda; ...’ın atılı suçtan mahkûmiyetine, ... Hayvancılık Gıda İnşaat Turizm Ticaret Limited Şirketinin ise beraatine dair İzmir 7. Asliye Ceza Mahkemesinden verilen 16.02.2009 gün ve 2008/447 Esas, 2009/96 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... Turizm Ticaret Limited Şirketi hakkında kurulan hükmün incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kurulan hükmün incelemesine gelince;
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu ile 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı TCK.nun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.11.2011 tarihinde oybirliğiyle karar verildi.
