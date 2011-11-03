@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1488 E. , 2011/6625 K.
+
+"İçtihat Metni"
+Katılan davacı ...'e aleyhindeki mahkeme hükmünün tebliğine dair tebliğ belgesi dosya içerisinde bulunmamaktadır. Katılan davacı ...'in nüfus kaydı getirtilerek ve gerektiğinde kapalı kayıt açılarak açık kimlik bilgileri belirlendikten sonra katılan davacı ...'e veya mirasçılarına mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması, edilmediğinin belirlenmesi halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.11.2011 gününde oybirliği ile karar verildi.
