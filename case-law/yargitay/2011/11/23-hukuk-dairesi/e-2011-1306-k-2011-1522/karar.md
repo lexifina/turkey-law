@@ -1,0 +1,18 @@
+23. Hukuk Dairesi 2011/1306 E. , 2011/1522 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, müvekkilinin davalı .... aleyhine başlattığı takiplerin kesinleştiğini, davalılar arasındaki gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi uyarınca davalı borçlunun hak ettiği bir kısım dairelerin tapusunun borçluya verilmediğini, İİK'nun 94/2. maddesi uyarınca taşınmazların davalı şirket adına tescili için yetki aldığını ileri sürerek, inşaatın gerçekleşme seviyesine göre yükleniciye verilmesi gerekirken dairelerin tapusunun iptali ile davalı şirket adına tesciline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalılar arasındaki satış vaadi ve kat karşılığı inşaat sözleşmenin geçerli olduğu, sözleşme uyarınca yapılan inşaatın % 49.3 oranında tamamlandığı, davalı arsa sahibinin sözleşmenin feshi için Sincan 2. Asliye Hukuk Mahkemesi'nde açtığı davanın sonucunun beklenmesine gerek olmadığı, zira inşaatın seviyesi dikkate alındığında sözleşmenin geriye etkili olarak feshedilebileceğinden davalı yükleniciye bağımsız bölüm verilemeyeceği, davalılar arasındaki kat karşılığı inşaat sözleşmesi gereğince davalı yüklenicinin edimlerini tam olarak yerine getirmeyerek inşaatı % 49,30 seviyesinde bıraktığı, inşaatın bulunduğu seviyeye göre yüklenicinin 8 daireye hak kazanmasına rağmen arsa sahibince yükleniciye 10 daire verildiğinden yüklenici adına bağımsız bölüm tescilinin istenemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1) Dava, İİK’nun 94 ncü maddesinden kaynaklanan tapu iptali ve tescil istemine ilişkindir. Davada, yükleniciden alacaklı olduğunu iddia eden davacı İİK.nun 94. maddesine dayanarak, kat karşılığı inşaat sözleşmesinden dolayı borçlu namına tescili gereken bağımsız bölümlerin onun adına tescilini istemiştir.
+Davacı, davalılar arasındaki sözleşmenin tarafı değildir. Yasanın kendisine tanıdığı yetkiyi kullanarak bu davayı açtığından yüklenici adına tescil koşullarının oluşup oluşmadığının davalılar arasındaki sözleşme hükümleri doğrultusunda incelenerek değerlendirilmesi gerekir. Arsa sahibi davalı, davalı yüklenici aleyhine Sincan 2. Asliye Hukuk Mahkemesi’nin 2010/225 Esas sayılı dosyasında sözleşmenin feshi istemiyle dava açmıştır.
+Açılan davada, yüklenicinin, inşaatı tamamlama oranı, tamamlama oranına göre sözleşmeye göre daire tesciline hak kazanıp kazanmayacağı kesin olarak belirlenecektir. Bu durumda anılan davada verilecek hükmün, eldeki dava dosyasını da etkileyecek nitelikte olduğu göz önüne alınarak, mahkemece davalılar arasındaki davanın sonucunun beklenmesi veya davaların birleştirilme olanağı varsa birleştirilerek görülmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+2) Bozma neden ve şekline göre, davacı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin harcın istek halinde iadesine, 03.11.2011 tarihinde oybirliğiyle karar verildi.
