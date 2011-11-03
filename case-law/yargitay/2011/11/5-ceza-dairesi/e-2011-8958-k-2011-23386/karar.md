@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/8958 E. , 2011/23386 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ün yapılan yargılanması sonunda; beraetine dair, Antalya 7. Asliye Ceza Mahkemesinden verilen 04.12.2007 gün ve 2007/350 Esas, 2007/1200 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın üzerine atılı mühür bozma suçunun kanunda bu suç için öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre 5 yıl ve 7 yıl 6 aylık asli ve uzamış zamanaşımı sürelerine tabi olduğu, suç tarihi olan 25.09.2003 tarihi ile inceleme günü arasında uzamış zamanaşımı süresinin dolduğu anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Kanunun 8/1. maddeleri gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
