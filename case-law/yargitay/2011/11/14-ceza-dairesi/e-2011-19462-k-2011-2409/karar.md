@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19462 E. , 2011/2409 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 15. Asliye Ceza Mahkemesinden verilen 01.07.2009 gün ve 2009/120 Esas, 2009/619 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından 15.10.2009 tarihinde görülerek havale edilen dilekçesiyle katılan vekilinin şikâyetten vazgeçtiği anlaşıldığından hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davalarının, 5941 sayılı Çek Kanununun 6. ve 5271 sayılı CMK.nın 223/8. maddeleri gereğince DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
