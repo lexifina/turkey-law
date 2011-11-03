@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/19604 E. , 2011/2454 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Şişli 10. Asliye Ceza Mahkemesinden verilen 16.04.2009 gün ve 2007/1306 Esas, 2009/378 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün, duruşma aşamasında sanığın yokluğunda verilip 05.05.2009 tarihinde Tebligat Kanununa uygun şekilde tebliğ edilmiş bulunmasına göre, sanık tarafından CMK.nun 291. maddesinde öngörülen yedi günlük süreden sonra 14.05.2009 tarihinde temyiz edildiğinden, süresinde yapılmayan temyiz isteminin 1412 sayılı Kanununun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi gereğince REDDİNE, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 tarih ve 233 sayılı kararı ile Şişli İlçesi adli teşkilatı kapatıldığından dosyanın İstanbul 33. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
