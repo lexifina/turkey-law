@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19403 E. , 2011/2538 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Konya 9. Asliye Ceza Mahkemesinden verilen 31.12.2008 gün ve 2008/685 Esas, 2008/1257 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 26.02.2010 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davalarının, 5941 sayılı Çek Kanununun 6. ve CMK.nın 223/8. maddeleri gereğince DÜŞMESİNE, 03.11.2011 tarihinde oybirliğiyle karar verildi.
