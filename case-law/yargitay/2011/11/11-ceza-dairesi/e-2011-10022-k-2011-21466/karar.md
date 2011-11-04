@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2011/10022 E. , 2011/21466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet ( sahte fatura düzenlemek, defter ve belgeleri gizlemek)
+HÜKÜM : 2002 yılında işlenen Sahte fatura düzenlemek suçu nedeniyle:
+213 sayılı Vergi Usul Kanununun 359/b-1 maddesi, 765 sayılı TCK.nun 80. maddesi gereğince sanığın 21 ay hapis cezası ile cezalandırılmasına.Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+1- 2002 ve 2003 takvim yıllarında sahte fatura düzenlemek suçları ile ilgili hükümlere yönelik temyizin incenelmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki “2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+2- Defter ve belge gizleme suçu ile ilgili hükmün temyizine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Defter ve belgeleri gizlemek suçunun oluşabilmesi için, bunların vergi incelemesi amacıyla ibrazının istenmesi gerektiğinden, 28.02.2005 tarihinde şirket çalışanı Şahin Keskin’e yapılan tebligatta varlığı anlaşılan 24.02.2005 gün ve VDENY-2005-639/5 sayılı “defter ve belge istem yazısının” temin edilip defter ve belgelerin hangi amaçla istendiğinin tespiti ile sonucuna göre sanığın hukuki durumlarının takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 04.11.2011 gününde oybirliğiyle karar verildi.
