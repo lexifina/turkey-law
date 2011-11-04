@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/13140 E. , 2011/13448 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 16.12.1997 gününde verilen dilekçe ile tapu iptali ve tescil birleşen dosyada davacı ... ... vekili tarafından davalılar ... v.d. aleyhine 10.02.2000 günlü dilekçe ile tapu iptali ve tescil istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; davacı ...'nin isteminin kabulüne birleşen davanın reddine dair verilen 13.12.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 20.09.2011 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... geldi. Karşı taraftan gelen olmadı açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Dairemizce 20.09.2011 gün ve 2011/4945-10576 sayılı mahalline iade kararı verilmiş, mehkemece eksiklik tamamlanarak dosya gönderilmiştir. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04.11.2011 tarihinde oybirliği ile karar verildi.
