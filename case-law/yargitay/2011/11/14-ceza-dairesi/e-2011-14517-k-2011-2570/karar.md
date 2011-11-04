@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14517 E. , 2011/2570 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Ankara 6. Ağır Ceza Mahkemesinden verilen 22.04.2008 gün ve 2008/27 Esas, 2008/137 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek, delilleri takdir ve gerekçeleri gösterilmek suretiyle, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 04.11.2011 tarihinde oybirliğiyle karar verildi.
