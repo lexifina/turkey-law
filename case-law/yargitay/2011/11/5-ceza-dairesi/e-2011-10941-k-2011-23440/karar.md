@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/10941 E. , 2011/23440 K.
+
+"İçtihat Metni"
+
+Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Kartal 4. Sulh Ceza Mahkemesiyle Ümraniye 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Sancaktepe ilçesinin teşkilatlanma tarihinin 06.08.2008 olmasına ve Kartal 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 2. Sulh Ceza Mahkemesinin 30.12.2008 gün ve 2008/980 E. 2008/1081 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.11.2011 tarihinde oybirliğiyle karar verildi.
