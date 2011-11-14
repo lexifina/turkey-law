@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/8148 E. , 2011/12600 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili kadastro mahkemesine verdiği 13.10.2009 tarihli dava dilekçesiyle tapuda ... ilçesi ... köyü, ... mevkiinde cilt 46, sayfa 41 sıra 6 da davacı Tütün, Tütün mamulleri, ... İşletmeleri A.Ş adına kayıtlı olan 18386 m2 yüzölçümlü tapu kaydının yörede yapılan genel arazi kadastrosu sırasında uygulanmadığını ve kuruluş adına herhangi bir taşınmaz tespit edilmediğini bu tapu kaydı kapsamında kalan yerin tespit edilerek davacı şirket adına tescili talebiyle dava açmıştır. Mahkemece 30 günlük askı ilan süresi içinde dava açılmadığından mahkemenin görevsizliğine dosyanın talep halinde görevli ve yetkili Sulh Hukuk mahkemesine gönderilmesine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+3402 sayılı Yasanın 3402 sayılı Yasanın 26 maddesi gereğince 30 günlük askı ilan süresi içinde açılan davalara bakmakla kadastro mahkemesi görevlidir. Somut olayda, Serceler köyünde yapılan genel arazi kadastrosunun 03.06.2009-03.07.2009 tarihleri arasında askıya çıkarıldığı ve davacı vekili tarafından 13.10.2009 tarihinde kadastro mahkemesine dava açıldığı anlaşılmakta olup, davanın açıldığı 13.10.2009 tarihinde 3402 sayılı Yasanın 11 . maddesi gereğince 30 günlük yasal süre dolmuş olduğundan kadastro tutanakları kesinleşmiştir. Kadastro mahkemeleri 30 günlük yasal süre içinde açılan davalara bakmakla görev olup, bu süre geçtikten sonra açılan davalara bakamayacağından ve mahkemece bu husus dikkate alınarak mahkemenin görevsizliğine karar verilmiş olduğundan davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/11/2011 günü oybirliği ile karar verildi.
