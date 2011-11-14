@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/11789 E. , 2011/21484 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik (vasıf değişikliği nedeniyle bedelsiz kalan senedi tahsil etmek)
+HÜKÜM : 5237 sayılı TCK'nun 156/1, 43, 52/2, 53. md. 1 yıl 3 ay hapis cezası, güvenlik tedbiri uygulaması, 2.500 YTL a.p.c., 765 sayılı TCK'nun 345, 80. md. 1 yıl 9 ay hapis cezası,
+
+Gerekçeli karara yanlış yazılan suç tarihinin, 02.07.2003 olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanığa yüklenen “bedelsiz kalan senedi tahsile koymak ve özel belgede sahtecilik” suçlarının yasada gerektiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 02.07.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.11.2011 gününde oybirliğiyle karar verildi.
