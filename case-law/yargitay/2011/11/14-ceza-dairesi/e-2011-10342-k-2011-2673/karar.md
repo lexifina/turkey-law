@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/10342 E. , 2011/2673 K.
+
+"İçtihat Metni"
+Fuhşiyata tahrik etmek suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Lüleburgaz 1. Asliye Ceza Mahkemesinden verilen 06.05.2008 gün ve 2004/914 Esas, 2008/203 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanıklar hakkında hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve sanık ... müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14.11.2011 tarihinde oybirliğiyle karar verildi.
