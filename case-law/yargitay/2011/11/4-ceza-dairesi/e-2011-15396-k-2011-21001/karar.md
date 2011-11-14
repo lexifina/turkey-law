@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2011/15396 E. , 2011/21001 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü,
+Sanıklar hakkında görevsizlik kararı ile ihaleye fesat karıştırmak suçundan kamu davası açıldığı, 3628 sayılı Yasanın 14 ve 18. maddelerine göre Hazine ile ilgili kamu kurum ve kuruluşlarının bu suçun mağduru ve suçtan zarar göreni olduğu, bu sıfatlarının gereği olarak CMK.nun 234/b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile ilgili kamu kurum ve kuruluşlarının duruşmadan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların katılan olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ve ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; öncelikle davanın Hazine'ye bildirildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde kararın usulünce ve açıklamalı biçimde Hazine'ye tebliğ edilmesi, tebellüğ belgesinin ve Hazine tarafından hükümlerin temyiz edilmesi durumunda dilekçenin eklenmesinden sonra dosyanın tekrar gönderilmesi gerektiği,
+Anlaşıldığından katılan ... vekilinin tebliğnameye aykırı olarak, temyiz isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın incelenmeksizin, eksik işlemler tamamlandığında Yargıtay'a geri çevrilmek üzere, karar mahkemesine GERİ GÖNDERİLMESİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
