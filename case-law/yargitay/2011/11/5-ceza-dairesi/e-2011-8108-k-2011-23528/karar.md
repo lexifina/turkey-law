@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/8108 E. , 2011/23528 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve kullanmak için uyuşturucu veya uyarıcı madde kabul etmek veya bulundurmak suçlarından sanıklar ... ve ... 'ın yapılan yargılanmaları sırasında; Adana 3. Ağır Ceza Mahkemesi ile Adana 7. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Adana 7. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) birleştirmeye muvafakat vermeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden Adana 3. Ağır Ceza Mahkemesinin 2009/395 Esas sayılı dava dosyası ile, Adana 7. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 2009/200 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, Adana 3. Ağır Ceza Mahkemesinin 31.05.2010 gün ve 2009/395 E. 2010/229 K. sayılı birleştirme kararının KALDIRILMASINA, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
