@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17925 E. , 2011/2584 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu yanında tutmak suçundan sanık ...’nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Kahta Sulh Ceza Mahkemesine ait 07.04.2009 gün ve 2008/189 Esas, 2009/50 sayılı Karara yönelik itirazın kabulü ile anılan kararın kaldırılmasına ilişkin Kahta Asliye Ceza Mahkemesinden verilen 10.08.2009 tarih ve 2009/72 D.iş sayılı kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin hükmün kaldırılmasına dair kararın, 5271 sayılı CMK.nun 231/12 ve 271/4. maddeleri karşısında kesin nitelikte olup temyizi mümkün bulunmadığından, sanığın temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
