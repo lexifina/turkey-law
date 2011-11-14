@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7200 E. , 2011/7004 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 117 ada, 17 ve 19 parsel sayılı, 363,63 ve 335,33 metrekare yüzölçümündeki taşınmazlardan, 117 ada 17 parsel sayılı taşınmaz davacı - davalı ... adına, 117 ada 19 parsel sayılı taşınmaz ise davalı - davacı ... adına, kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmişlerdir. Davacı - davalı ..., yasal süresi içinde adına tespit edilen 117 ada 17 parsel sayılı taşınmazın yüzölçümünün eksik tespit edildiği, bir kısım yerinin 117 ada 19 parsel sayılı taşınmaz içinde kaldığı iddiasına dayanarak dava açmıştır. Davalı - davacı ... ise, 117 ada 17 ile 19 parsel sayılı taşınmazlar arasından geçen ve tespit sırasında 17 parsel sayılı taşınmaz içinde tespit edilen, yolun belirlenerek yol olarak bırakılması istemiyle dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda davacı - davalı ...'in davasının kabulüne, çekişmeli 117 ada 19 parsel sayılı taşınmazın, 26.06.2008 tarihli rapor ve krokide (A) harfi ile gösterilen 9,72 metrekarelik bölümünün davacı - davalı ... adına tesciline, aynı krokide (C) harfi ile gösterilen 325,61 metrekarelik bölümünün tespit gibi ... adına tesciline, ...'in birleşen davasının kısmen kabulü ile, 117 ada 17 parsel sayılı taşınmazın 26.06.2008 tarihli rapor ve krokide (B) harfi ile gösterilen 11,09 metrekarelik bölümünün paftasında yol olarak gösterilmesine, aynı krokide (D) harfi ile gösterilen 15,69 metrekarelik bölüme yönelik davanın reddine, geriye kalan 352,54 metrekarelik bölümünün tespit gibi ... adına tesciline karar verilmiş; hüküm, davalı - davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.11.2011 gününde oybirliği ile karar verildi.
