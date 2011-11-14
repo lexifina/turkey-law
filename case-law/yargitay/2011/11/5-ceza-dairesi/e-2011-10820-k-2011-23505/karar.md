@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/10820 E. , 2011/23505 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanıklar ..., ... ve ...'un yapılan yargılanmaları sırasında; Mut Asliye Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 2. Asliye Ceza Mahkemesinin 08.04.2010 gün ve 2009/1645 E. 2010/290 K. sayılı birleştirme kararının KALDIRILMASINA, Mut Asliye Ceza Mahkemesinin 2010/324 Esas sayılı dava dosyası ile, ... 2. Asliye Ceza Mahkemesinin 2009/1645 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 2. Asliye Ceza Mahkemesinin 2009/1645 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
