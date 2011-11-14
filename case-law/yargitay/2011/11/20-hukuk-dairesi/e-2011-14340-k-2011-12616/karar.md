@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/14340 E. , 2011/12616 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Mahkemece davanın kabulüne, 28 nolu Orman Kadastro Komisyonunun 6831 sayılı Yasa kapsamında orman kadastrosunda 7 parsel numarası altında tesis edilen ve bilirkişi raporunda Ek-1 nolu krokide kırık çizgilerle gösterilen 89, 93, 95, 96, 97, 98, 99, 100, 101, 113, 114, 115 ve 117 OS. noktaları ve noktaların oluşturduğu orman tahdit sınırının iptaline, Ek-1 nolu krokisinde gösterilen paftadaki OS noktalarına göre yeniden tesisine, iptal işlemi sonucu ortaya çıkan bölümleri orman vasfı ile Hazine adına tespit ve tesciline, geriye kalan Ek-1 nolu krokisinde düz çizgilerle gösterilen 90, 91, 92, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 113, 116, 118, 119 ve 120 OS noktaları ve bu noktaların oluşturduğu orman tahdit sınırının tespit gibi tapuya tesciline karar verilmişse de, Mahkemece hükme esas alınan 05.07.2010 tarihli rapor ve Ek-1 nolu krokisinde, iptal edilen OS noktaları kırık çizgilerle ve yine ipka suretiyle aynen bırakılan OS noktaları düz çizgiyle gösterilmişse de, iptal edilen noktalar ile ipka edilen hat ayrı ayrı renklerle ve iptal sonucu oluşturulacak tahdit haritası infaza olanak verecek şekilde çizilmemiştir.
+Bu nedenle; Dava dosyasının hükme esas alınan 05.07.2010 tarihli raporu ve Ek-1 nolu krokiyi düzenleyen fen bilirkişileri ile orman bilirkişisi ...'ya birlikte verilerek, Ek-1 nolu krokide kırık çizgilerle gösterilen ve mahkemece iptaline karar verilen 89, 93, 95, 96, 97, 98, 99, 100, 101, 113, 114, 115 ve 117 OS. noktaları ile yine Ek-1 nolu krokisinde düz çizgilerle gösterilen 90, 91, 92, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 113, 116, 118, 119 ve 120 OS noktaları ve bu noktaların oluşturduğu orman tahdit sınırının ayrı ayrı renklerle ve iptalden önceki ve iptalden sonraki konumlarını gösterecek şekilde ve hükmün infazında tereddüt oluşturmadan infaza olanak verecek biçimde çizilerek gösterilmesi ve bu hususta bilirkişilerden müşterek imzalı açıklamalı ek rapor alınarak,
+bu dosya arasına konulması; ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
