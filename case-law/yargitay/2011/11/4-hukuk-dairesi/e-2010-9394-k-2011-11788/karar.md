@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/9394 E. , 2011/11788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Genel Müdürlüğü'ne izafeten Milas Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalılar ..., ..., ... ve Süylemez ... aleyhine 25/07/2003 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 18/12/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalıların yasal erginlik yaşına ulaşmamış müşterek çocuklarının haksız eylemi nedeniyle uğranılan maddi zararın, Medeni Yasa'nın 369. maddesi uyarınca ev başkanının da sorumluluğu gereğince ödetilmesi istemine ilişkindir. Yerel mahkemece işin esası incelenerek, dava kabul edilmiş; karar, davacı tarafından temyiz edilmiştir.
+4787 sayılı Aile Mahkemesinin Kuruluş Görev ve Yargılama Usullerine Dair Yasa'nın 4/1. maddesi gereğince, 4721 sayılı Medeni Yasa'nın İkinci Kitabı'ndan doğan dava ve işlere aile mahkemesinde bakılır. Dava konusu olayda Medeni Yasa'nın İkinci Kitabı içerisinde yer alan 369. maddenin uygulanması gerektiğinden eldeki davaya aile mahkemesinde bakılması gerekir.
+Yerel mahkemece açıklanan yönler gözetilerek, mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdiden incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 14/11/2011 gününde oybirliğiyle karar verildi.
