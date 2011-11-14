@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2011/6971 E. , 2011/10426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak hukukuna ilişkin davada Ankara 3. Tüketici ve Ankara 24. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davacı tarafından davalı yüklenicinin kendisine düşen konutlardan iki nolu bağımsız bölümün satın alınmasından sonra taşınmazın başka kişiye satılmış olduğu iddiasıyla, taşınmaz bedelinin geri tahsili ile harici satış sözleşmesinin 4/b maddesi gereği rayiç kira bedelinin tahsili istemine ilişkindir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanununun Amaç başlıklı 2. maddesinde “Bu kanunun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiş, yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Arsa sahipleri ile davalı yüklenici arasında yapılan kat karşılığı inşaat sözleşmesi uyarınca yükleniciye düşen mesken nitelikli iki nolu bağımsız bölümün 16.10.2006 günlü harici satış sözleşmesi ile davacıya satılmasından sonra anılan bağımsız bölümün bir başkasına satıldığı iddiasıyla ortaya çıkan somut uyuşmazlıkta, taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 Sayılı Yasanın 23. maddesi bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre, uyuşmazlığın Ankara 3. Tüketici Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nun 21. ve 22 ( 1086 sayılı HUMK.’nun 25. ve 26.) maddeleri gereğince Ankara 3. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 14.11.2011 gününde oybirliğiyle karar verildi.
