@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/14108 E. , 2011/12597 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü 128 ada 1 parsel sayılı 14886.25 m2 yüzölçümündeki taşınmaz, 2/B uygulaması ile tarla niteliğiyle Hazine adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın kısmen kesinleşen orman tahdit sınırları içinde kaldığı iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin fen bilirkişi krokisinde (A) ile gösterilen 700.51 m2'lik bölümünün orman niteliğiyle Hazine adına, (B) ile gösterilen 14185.74 m2'sinin kullanıcısının ... oğlu ... olduğunun belirtilerek fındıklık niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 02.09.1992 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu dışında kalan yerlerden olduğu saptanarak yazılı şekilde hüküm kurulmasında bir isabetsizlik yoktur. Ancak, dava konusu taşınmazın ... köyü 128 ada 1 parsel sayılı taşınmaz olduğu halde, maddi hata sonucunda ... köyü 126 ada 1 parsel olarak hükümde yer alması doğru değil ise de, maddi hata sonucunda oluşan bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükmün 2 numaralı bendinin 1. satırında yer alan "... köyü 126 ada 1 parselin ... " kelimeleri hüküm yerinden çıkartılarak bunun yerine "... ... köyü 128 ada 1 nolu parselin ... " kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.UY.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/11/2011 günü oybirliğiyle karar verildi.
