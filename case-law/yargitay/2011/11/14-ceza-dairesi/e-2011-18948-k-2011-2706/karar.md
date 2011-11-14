@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/18948 E. , 2011/2706 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanıklar ... ve ... Gayrimenkul Yatırım Ticaret Sanayi A.Ş.’nin yapılan yargılamaları sonunda; sanık ...'nın atılı suçtan mahkûmiyetine, diğer sanığın beraatine dair Antalya 6. Asliye Ceza Mahkemesinden verilen 30.01.2009 gün ve 2008/839 Esas, 2009/101 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafindan istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderiimekle incelenerek incelendi;
+01.10.2011 gün ve 10/2009/209524 sayılı tebliğnamede, hükmü temyiz edilen sanık olarak ..., suçun müştekisi olarak da ... isimlerinin gösterilmesine rağmen uygulama kısmında sanık ...’nın isminin zikredildiği ve bu şekilde tebliğnamenin hangi sanık veya sanıklar hakkında tanzim olunduğu tespit edilemediğinden, açıklanan bu hususlar gözetilerek ek tebliğname düzenlenmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
