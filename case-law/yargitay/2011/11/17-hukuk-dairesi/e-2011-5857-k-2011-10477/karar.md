@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2011/5857 E. , 2011/10477 K.
+
+"İçtihat Metni"
+Davacı ... Oyak Sigorta A.Ş. ile davalı ... v.d. aralarındaki dava hakkında, Karamürsel Asliye Hukuk Mahkemesi’nden verilen 24.12.2008 gün ve 2007/255 - 2008/378 Karar sayılı hükmün, Daire’nin 03.03.2011 gün ve 2011/204 - 2011/1853 Karar sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davalı ...(Karamürsel) Belediye Başkanlığı vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi. Gereği düşünüldü:
+-K A R A R-
+Davacı vekili, asıl ve birleştirilen davada, 7.937.91 TL’lık alacak için istemde bulunmuş; mahkemece, asıl ve birleştirilen davanın kısmen kabulü ile, 4.031.00 TL’nın, davalılar Kızderbent(Karamürsel) Belediye Başkanlığı ile ...’dan tahsiline karar verilmiştir.
+6100 sayılı HMK.’nun geçici 3/2. maddesine göre, bölge adliye mahkemelerinin göreve başlama tarihinden önce, aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454. madde hükümlerinin uygulanmasına devam olunur.
+21.07.2004 tarihli Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile HUMK.’nun 427/5, 440/III-1. maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2011 tarihinden itibaren 9.350.00 TL’na çıkarılmıştır. Mahkeme hükmü anılan tarihten sonra incelenmekle, davalı ...(Karamürsel) Belediye Başkanlığı vekilinin karar düzeltme dilekçesinin REDDİNE, ve karar düzeltme peşin harcının istek halinde davalı ...(Karamürsel) Belediye Başkanlığı'na geri verilmesine 14.11.2011 tarihinde oybirliğiyle karar verildi.
