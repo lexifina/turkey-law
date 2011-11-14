@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Hukuk Dairesi",
+  "chamber_as_listed": "17. Hukuk Dairesi",
+  "esas_no": "2011/129",
+  "karar_no": "2011/10500",
+  "decision_date": "2011-11-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=792161200",
+  "source_id": "792161200",
+  "source_sha256": "8237c7c7627f7b701d013488188489d19df0308cd4ffd52066399628ef123779",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:792161200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
