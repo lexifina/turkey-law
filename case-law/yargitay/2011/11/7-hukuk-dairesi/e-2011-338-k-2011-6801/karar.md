@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/338 E. , 2011/6801 K.
+
+"İçtihat Metni"
+1-Dava konusu 192 ada 132 parsel sayılı taşınmaza komşu 192 ada 131 parsel sayılı taşınmazın kadastro tespitine esas alınan 26.08.2003 tarih 14 sayılı tapu kaydının tesisinden itibaren tüm tedavülleri, varsa haritasının Tapu Sicil Müdürlüğünden,
+2-Tapu kaydı hükmen oluşmuş ise tescil dosyasının ilgili mahkemesinden, dosyanın bulunamaması halinde ilamın onaylı örneğinin ve haritasının Tapu Sicil Müdürlüğünden,
+3-Tapu kaydının başka taşınmazlara revizyon görüp görmediğinin Tapu Sicil Müdürlüğünden sorulması, revizyon gördüğünün belirlenmesi halinde revizyon gördüğü taşınmazların kadastro tespit tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.11.2011 gününde oybirliği ile karar verildi.
