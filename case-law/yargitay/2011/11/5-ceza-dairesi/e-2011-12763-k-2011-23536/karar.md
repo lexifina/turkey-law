@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12763 E. , 2011/23536 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama, kullanmak amacıyla uyuşturucu veya uyarıcı madde satın alma ya da kabul etme suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'un yapılan yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) ile ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 18.01.2011 gün ve 2011/19 E. 2011/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, HSYK.nun 12.07.2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 2. Ağır Ceza Mahkemesi yerine kurulan İstanbul 19. Ağır Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2011 tarihinde oybirliğiyle karar verildi.
