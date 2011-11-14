@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4060 E. , 2011/6729 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 01.11.2011 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosyadaki belgeler incelendi. Gereği görüşüldü;
+Dava kesinleşmiş kadastroya karşı mahkeme hükmüne dayalı tapu iptal ve tescil istemine ilişkindir. İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, tebligat giderleri verilmeyen mazeretin kabulünün yasal olarak mümkün bulunmamasına, hakim tarafından kabulüne karar verilmeyen mazeret talebinin hiçbir hukuksal sonuç doğurmamasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, taraflar duruşmaya gelmediklerinden vekalet ücreti takdirine yer olmadığına, harç peşin alındığından yeniden alınmasına yer olmadığına, 14.11.2011 gününde oybirliği ile karar verildi.
