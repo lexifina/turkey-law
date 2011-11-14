@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2008/19016 E. , 2011/21502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 1- Sanık ...: Beraat
+2- Sanık ... Hakkında açılan kamu davasının 765 sayılı TCK.nun 102/3, 104/2. maddeleri gereğince zamanaşımı nedeniyle düşürülmesi
+
+1-Katılan vekilinin, sanıklar ..., ..., ..., ..., ... ile ... haklarındaki kamu davasının zamanaşımı nedeniyle düşürülmesine dair hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “memurun resmi evrakta sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/3. maddesinde öngörülen on yıllık asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı tarihlerden hüküm tarihine kadar gerçekleştiği mahkemece dosya içeriğine uygun olarak gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2--Katılan vekilinin, sanık ... hakkındaki beraat hükmüne yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “memurun resmi evrakta sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/3 ve 104/2. maddelerinde öngörülen kesintili dava zamanaşımının, suçun en son olarak işlendiği 1993 yılı Ocak ayından itibaren , temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüşolduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 14.11.2011 gününde oybirliğiyle karar verildi.
