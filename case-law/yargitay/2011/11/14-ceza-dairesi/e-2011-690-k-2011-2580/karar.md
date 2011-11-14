@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/690 E. , 2011/2580 K.
+
+"İçtihat Metni"
+466 sayılı Kanun uyarınca manevi tazminat talebinde bulunan ...’nın talebinin kısmen kabulüne, kısmen reddine dair Nevşehir Ağır Ceza Mahkemesinden verilen 26.01.2006 gün ve 2005/313 Esas, 2006/10 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davacı vekili ve davalı Hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Talebin niteliğine, temyizin kapsamına, Yargıtay Başkanlar Kurulu tarafından hazırlanan ve Yargıtay Büyük Genel Kurulu'nca onaylanıp 02.06.2011 tarih ve 27952 sayılı Resmî Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren işbölümü kararına ve Yargıtay Kanunu'nun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.11.2011 tarihinde oybirliğiyle karar verildi.
