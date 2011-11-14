@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2011/5720 E. , 2011/21780 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Denizli 2. İcra Hukuk Mahkemesi
+TARİHİ : 15/12/2010
+NUMARASI : 2010/933-2010/1006
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından, İş Mahkemesi'nin 09.11.2009 tarihli kıdem tazminatı ve fer'i alacakların tahsiline ilişkin ilamına dayalı olarak, borçlu şirket aleyhine 29/11/2010 tarihinde ilamların icrası yolu ile takibe başlanmıştır. Borçlu vekili, icra mahkemesine başvurarak, Denizli Asliye Ticaret Mahkemesi'nin tedbir kararı gereğince takibin durdurulmasını talep etmiş, mahkemece tedbir kararının HUMK'nun 101 ve devamı maddeleri kapsamında kaldığı, İİK'nun 179/b maddesi hükmünün uygulanamayacağı gerekçesiyle takibin durdurulmasına karar verilmiştir.
+Denizli Asliye Ticaret Mahkemesi'nin 14/01/2009 tarih ve 2009/12 E. sayılı tedbir kararı ile borçlunun iflasının ertelenmesi davası sonuçlanıncaya kadar, davacı şirket aleyhine İİK'nun 206. maddesinin 1.sırasında yazılı alacaklara ilişkin olanlar hariç olmak üzere İİK'nun 179/b maddesi gereğince, yapılan takiplerin durdurulmasına ve yeni takip yapılmamasına karar verildiği görülmektedir.
+İİK'nun 179/b maddesi hükmü gereğince iflasın ertelenmesi kararı üzerine borçlu aleyhine 6183 Sayılı Kanuna göre yapılan takipler de dahil olmak üzere, hiçbir takip yapılamaz ve evvelce başlamış takipler de durur. Ancak 206. maddesinin birinci sırasında yazılı alacaklar için haciz yoluyla takip yapılabilir.
+İşçilerin, iş ilişkisine dayanan ve iflasın açılmasından önceki bir yıl içinde tahakkuk etmiş ihbar ve kıdem tazminatları dahil alacakları ile iflas nedeniyle iş ilişkisinin sona ermesi üzerine hak etmiş oldukları ihbar ve kıdem tazminatları, İİK'nun 206. maddesinin birinci sırasındaki alacaklardandır.
+Bu düzenlemeler işçiyi koruma amaçlı olup, iflasın açılmasından öncesine ilişkin bir yıllık süre alt sınır olarak öngörülmüştür. Buna göre iflasın ertelenmesinden en fazla bir yıl öncesine ilişkin ve erteleme süresi içinde doğan işçi alacakları bu madde kapsamında kabul edilmelidir. Aksi halde iflasın ertelenmesi süresi içinde tek geçim kaynağı ücreti olan işçinin korumasız bırakılması, yasa koyucunun amacı ile bağdaşmayacaktır.
+Somut olayda, takibe konu alacak, işçi alacağı olup, tahakkuk tarihi, alacak ilamının karar tarihi olan 09.11.2009'dur. İflasın ertelenmesi davası devam ederken 14/01/2009 tarihinde tedbir kararı verildiği, ancak alacağın İİK'nun 206. maddesinin birinci sırasındaki alacaklardan olduğu ve dolayısıyla tedbir kararının istisnası kapsamında kaldığı anlaşıldığından, mahkemece şikayetin reddi yerine yazılı gerekçeyle kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 14/11/2011 gününde oybirliğiyle karar verildi.
