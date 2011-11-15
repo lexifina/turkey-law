@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/12759 E. , 2011/23624 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, örgüte üye olma, resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle Gaziantep 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 5. Asliye Ceza Mahkemesinin 06.04.2011 gün ve 2011/222 E. 2011/198 K. sayılı YETKİSİZLİK kararına karşı tebligat yapılmayan sanık ... tarafından yapılan itiraz ile ilgili olarak CMK.nun 18/3 ve 268/3-c maddelerine göre ... Ağır Ceza mahkemesince itirazın değerlendirilerek reddine karar verildiği ve yetkisizlik kararı kesinleştiği takdirde, gönderilmesi yerine henüz yetki ihtilafı oluşmadan dairemize gönderildiği anlaşıldığından gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2011 tarihinde oybirliğiyle karar verildi.
