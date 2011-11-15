@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2011/28 E. , 2011/6846 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacının aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davacı tarafın hükmedilen faizin niteliğine yönelik temyiz itirazlarına gelince, mahkemece davanın kısmen kabulüne karar verilmiş ise de, oluşturulan hüküm davanın niteliğine, tarafların sıfatına ve yasal düzenlemelere uygun düşmemiştir.
+3095 sayılı Yasa’nın 2/3 üncü maddesi uyarınca gerçek veya tüzel kişi tacirler arasında haksız eylem dâhil her türlü nedenden kaynaklanan alacaklarda istek halinde T.C. Merkez Bankası’nın kısa vadeli kredilere uyguladığı avans oranında temerrüt faizine hükmedilmesi zorunludur.
+Davanın niteliği dosyanın içeriği tarafların sıfatı ve yukarıda açıklanan hukuksal olgu dikkate alındığında haksız fiilin meydana geldiği tarihten itibaren avans oranında faize hükmedilmesi gerekirken, hüküm yerinde yasal faize hükmedilmesi doğru olmamıştır. Davacının temyiz itirazı bu nedenlerle yerinde ise de; yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, HUMK’nun 438/7.maddesine göre hükmün düzelterek onanması gerekmiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle hüküm yerinden “yasal” sözlerinin çıkarılmasına, yerine “avans” sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 15.11.2011 gününde oybirliği ile karar verildi.
