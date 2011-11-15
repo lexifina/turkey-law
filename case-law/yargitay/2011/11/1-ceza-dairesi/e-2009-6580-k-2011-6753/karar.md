@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2009/6580 E. , 2011/6753 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2009/112578
+
+...'yi kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanık ... Korkmaz'ın öldürmeye teşebbüs suçu ile adı geçen sanık ...'ın izinsiz silah taşımaktan CMK.nun 231/5.maddesi gereğince hükmün açıklanmasının geri bırakılmasına ilişkin (ALAŞEHİR) Ağır Ceza Mahkemesinden verilen 25/12/2008 gün ve 133/299 sayılı hükmün Yargıtay'ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında 6136 sayılı Yasaya aykırılık ve sanık ... hakkında kasten insan öldürmeye teşebbüs suçuna yardım etmek suçlarından CMK.nun 231/5.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair kurulan hükümler, 5271 sayılı CMK.nun 231/12.maddesi uyarınca itiraz yasa yoluna tabi olduğundan inceleme dışı bırakılmıştır.
+2) Oluşa ve dosya içeriğine göre; olay tarihinden önce mağdurun sanığın kardeşi Cengiz'i bıçakla yaralanmasından ibaret tahrik oluşturan eylemi nedeniyle verilen cezada tahrike ilişkin dörtte birinden dörtte üçüne kadar indirim öngören 5237 sayılı TCK.nun 29.maddesinin uygulanması sırasında daha ağır sonuçlar oluşturabilecek davranışlar dikkate alındığında makul bir oranda indirim yerine, hakkaniyet ve nesafet kurallarına aykırı olacak ve adalet ölçüsünü zedeleyecek şekilde 2/3 oranında indirim yapılarak eksik ceza tayini yasaya aykırı ise de, aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç vasfına, gönüllü vazgeçme hükmünün uygulanmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 15/11/2011 gününde oybirliği ile karar verildi.
