@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/19672 E. , 2011/2792 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ... 'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 4. Asliye Ceza Mahkemesinden verilen 06.05.2009 gün ve 2008/1079 Esas, 2009/939 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tebligat Kanununun 35. maddesine göre sanığa gerekçeli kararın gönderildiği tebliğ işleminin, sanığın adresine doğrudan yapılması sebebiyle usulüne uygun olmadığı, bu hususun CMK.nun 40/1. maddesi uyarınca eski hale getirme nedenlerinden olduğu, bu itibarla sanığa 12.05.2009 tarihinde tebliğ edilen hükme yönelik sanığın 28.05.2009 tarihli dilekçesinin eski hale getirme yoluyla süresinde yapılmış temyiz istemi niteliğinde olduğu kabul edilerek yapılan incelemede;
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilmek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2011 tarihinde oybirliğiyle karar verildi.
