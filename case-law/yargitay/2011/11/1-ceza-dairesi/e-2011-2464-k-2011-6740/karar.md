@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2464 E. , 2011/6740 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/306074
+
+...'ı kasten öldürmekten sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 14.05.2010 gün ve 350/188 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş, sanıklar müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanıklar hakkında duruşmalı, müdahillerin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın adam öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, duruşmalı incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin, sanık ... yönünden sübuta, sanık ... için yasal savunma ve sınırın aşılmasının bulunduğuna, suç vasfına yönelen, müdahiller vekilinin tahrikin bulunmadığına ve sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 15.11.2011 gününde oybirliği ile karar verildi.
+15.11.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı Mehmet ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ve ... müdafii Avukat ...’nun yokluğunda 17.11.2011 gününde usulen ve açık olarak anlatıldı.
