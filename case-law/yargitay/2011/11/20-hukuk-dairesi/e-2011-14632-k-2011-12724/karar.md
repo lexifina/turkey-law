@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/14632 E. , 2011/12724 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Konya 1. Sulh Hukuk Mahkemesinin 2011/1163 Esas sayılı dosyasında taraflar arasında görülen Genel Kurul Kararının iptali davasının yargılaması sırasında, davacı sahtecilik iddiasının incelenmesine karar verilmesini ve ihtiyatı tedbir kararı alınmasını talep etmiş, bu talebi red edilince Konya 6. Noterliğinden duruşma hakimi ...'ye ihtarname keşide etmesi üzerine hakim tarafından davacı hakkında Cumhuriyet Savcılığına suç duyurusunda bulunmuş ve akabinde de davadan çekilmiştir. Çekilme isteği Konya 2. Sulh Hukuk Mahkemesince kabul edilmiş ve bu karar davacı tarafından temyiz edilmiştir.
+
+K A R A R
+
+Konya 1. Sulh Hukuk Mahkemesinin 2011/1163 Esas sayılı dosyasında dava 20/06/2011 tarihinde açılmış, davacı 19/07/2011 tarihinde ise ihtiyati tedbir talepi etmiştir. Mahkemece, 25/07/2011 tarihli ara kararı ile davacının tedbir talebi reddedilmiştir. Davacı, Konya 6. Noterliğinin 28/07/2011 tarih 13546 yevmiye nosu ile duruşma hakimine ihtarneme göndermiştir. Duruşma hakimi ise davacı hakkında yargılama görevine müdahalede bulunduğu gerekçesi ile Cumhuriyet Savcılığına suç duyurusunda bulunmuş ve davadan çekilmiştir. Çekilme isteği merci tarafından incelenmiş ve kabul edilmiştir. Konya 2. Sulh Hukuk Mahkemesinin 2011/578 D.İş.- 2011/575 sayılı kabul kararı usul ve yasaya uygun görülmemiştir. Yargılama sürerken taraflardan birinin mahkeme hakimi hakkında şikayette bulunması veya aleyhine dava açması veya mahkeme hakiminin davanın taraflarından biri hakkında şikayette bulunması, (suç duyurusunda bulunması) H.Y.U.Y.'nın 29/5. maddesindeki "Davalı olmak" anlamında yorumlanamaz. Suç duyurusunda bulunulması hakimin tarafsızlığından şüpheyi gerektiren önemli bir sebep olarak da düşünülemez. Hakimin davadan çekilmesi için yasanın arandığı şartlar oluşmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINI, peşin alınan temyiz harcının istek halinde yatıranlara iadesine 15/11/2011 gününde oybirliği ile kabul edildi.
