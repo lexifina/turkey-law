@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3187 E. , 2011/6863 K.
+
+"İçtihat Metni"
+Mahkemece verilen hüküm davalılardan Hazine tarafından temyiz edilmiştir. Ne var ki, adı geçen davalıya yapılan tebligat belgesindeki tebliğ tarihinin daksil ile silinerek değiştirildiği ve bu değişikliğin tebliğ memurunca paraflanmadığı anlaşıldığından yapılan tebligatın hangi tarihte yapıldığı dolayısıyla da temyiz isteminin süresinde olup olmadığı anlaşılamamaktadır. Hal böyle olunca adı geçen davalıya mahkeme hükmünün hangi tarihte yapıldığının ilgili PTT Müdürlüğünden sorulup durumun belgelendirilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.11.2011 gününde oybirliği ile karar verildi.
