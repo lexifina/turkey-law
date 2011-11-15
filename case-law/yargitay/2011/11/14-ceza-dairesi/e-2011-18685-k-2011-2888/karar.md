@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/18685 E. , 2011/2888 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanıklar ... ve... Tekstil Elektrik Elektronik Dış Tic. İthalat İhracat San. ve Tic. Ltd. Şirketinin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bursa 3. Asliye Ceza Mahkemesinden verilen 19.02.2009 gün ve 2008/770 Esas, 2009/130 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık Medit Tekstil Elektrik Elektronik Dış Ticaret İthalat İhracat Sanayi ve Ticaret Limited Şirketi hakkında verilen ceza verilmesine yer olmadığına dair karara yönelik hükmü temyizde hukuki yararı bulunmadığından sanık müdafiin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca REDDİYLE, incelemenin diğer sanık hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2011 tarihinde oybirliğiyle karar verildi.
