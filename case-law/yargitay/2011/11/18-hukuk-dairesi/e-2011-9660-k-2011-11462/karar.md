@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/9660 E. , 2011/11462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ve davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu 4288 ada 2 ve 3 parsel sayılı taşınmazların kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskun olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine mesafesi, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının Belediye Başkanlığından sorulup alınacak cevap yazılarının dosyaya konulmasından,
+2-Dava konusu 4288 ada 2 ve 3 parsel sayılı taşınmazların değerlendirme tarihi olan 12.05.2010 itibariyle, bilirkişi kurulunca somut emsal olarak incelenen Kayhan Mahallesi 4305 ada 9 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 28.05.2002 satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşüldü ise ne oranda düşüldüğünün Belediye İmar Müdürlüğü ve Tapu Müdürlüğünden sorularak alınacak yazı cevaplarının dosyaya konulmasından,
+3-Dava konusu 4288 ada 2 ve 3 parsel sayılı taşınmazlar ile somut emsal alınan 4305 ada 9 parsel sayılı taşınmazların bulundukları cadde, sokak itibariyle belediyece belirlenen 2009 yılındaki emlak vergisine esas m² değerlerinin Belediye Başkanlığından temini ile dosyaya konulmasından,
+4-Bilirkişi kurulunca dava konusu taşınmaza somut emsal olarak alınan 4305 ada 9 parsel sayılı taşınmazın tapu kaydı ile 25.05.2002 tarihli satışına esas alıcısını, satıcısını ve satış bedelini gösterir resmi satış akit tablosunun Tapu Müdürlüğünden getirtilmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.11.2011 gününde oybirliğiyle karar verildi.
