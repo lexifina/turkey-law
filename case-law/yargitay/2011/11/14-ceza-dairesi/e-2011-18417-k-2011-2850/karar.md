@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/18417 E. , 2011/2850 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Beyoğlu 5. Asliye Ceza Mahkemesinden verilen 09.04.2009 gün ve 2008/911 Esas, 2009/313 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, Yargıtay Cumhuriyet Başsavcılığının şikâyetten vazgeçme nedeniyle düşme isteyen tebliğnamesi ile dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hâkim tarafından 06.10.2009 tarihinde görülerek havale edilen dilekçesiyle katılan vekilinin şikâyetten vazgeçtiği anlaşıldığından hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 gün ve 233 sayılı kararı ile Beyoğlu İlçesi adli teşkilatı kapatıldığından dosyanın İstanbul 19. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.11.2011 tarihinde oybirliğiyle karar verildi.
