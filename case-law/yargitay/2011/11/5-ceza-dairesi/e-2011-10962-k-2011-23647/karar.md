@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/10962 E. , 2011/23647 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olmak ve bu örgüt adına suç işlemek, suç örgütünün propagandasını yapmak, tehlikeli madde bulundurmak, genel güvenliğin kasten tehkileye sokulması ve 2911 sayılı Yasaya muhalefet suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'un yapılan yargılanmaları sırasında; Silopi 2. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi ve Diyarbakır 6. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Diyarbakır 6. Ağır Ceza Mahkemesiyle (CMK.nun 250. maddesiyle görevli) ... Ağır Ceza Mahkemesinin görevsizlik kararlarındaki gerekçeye göre, yerinde görülmeyen Silopi 2. Asliye Ceza Mahkemesinin 04.04.2011 gün ve 2011/575 E. 2011/250 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE,15.11.2011 tarihinde oybirliğiyle karar verildi.
