@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/18498 E. , 2011/2981 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 4. Asliye Ceza Mahkemesinden verilen 23.01.2009 gün ve 2008/1347 Esas, 2009/39 Karar sayılı hükme yönelik sanık müdafiin vaki temyiz talebinin reddine dair aynı mahkemeden verilen 04.05.2009 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Gerekçeli kararda temyiz mercii ve şekli açık biçimde gösterilmediğinden 23.01.2009 tarihli mahkûmiyet hükmüne ilişkin gerekçeli kararın usulüne uygun tebliğ edilmediği, temyiz süresinin geçirilmesinde sanığın kusurunun bulunmadığı ve eski hale getirme nedeninin oluştuğu nazara alınıp, temyiz isteminin süresi içinde yapıldığı anlışılmakla, yerel Mahkemenin 04.05.2009 günlü temyiz talebinin reddine dair kararının kaldırılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2011 tarihinde oybirliğiyle karar verildi.
