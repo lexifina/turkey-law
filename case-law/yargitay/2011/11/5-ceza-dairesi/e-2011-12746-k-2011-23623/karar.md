@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12746 E. , 2011/23623 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve resmi belgede sahtecilik suçlarından sanık ... 'ın yapılan yargılaması sırasında; Diyarbakır 5. Ağır Ceza Mahkemesi(CMK.nun 250. maddesi ile görevli) ile İstanbul 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç tarihlerine, sanıkların farklı olmasına, dosyaların geldikleri safahata göre, davaların birlikte yürütülmesinde yarar görülmediğinden, Diyarbakır 5. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 2010/545 Esas sayılı dava dosyası ile İstanbul 10. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 2010/104 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır 5. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 09.12.2010 gün ve 2010/545 E. 2010/865 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2011 tarihinde oybirliğiyle karar verildi.
