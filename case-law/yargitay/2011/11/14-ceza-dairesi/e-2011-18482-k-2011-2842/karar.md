@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18482 E. , 2011/2842 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Asliye Ceza Mahkemesinden verilen 24.03.2009 gün ve 2009/47 Esas, 2009/216 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, Yargıtay Cumhuriyet Başsavcılığının şikâyetten vazgeçme nedeniyle düşme isteyen tebliğnamesi ile dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hâkim tarafından 01.02.2010 tarihinde görülerek havale edilen dilekçesiyle katılan vekilinin şikâyetten vazgeçtiği anlaşıldığından hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 15.11.2011 tarihinde oybirliğiyle karar verildi.
