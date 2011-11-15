@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/18559 E. , 2011/2958 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanıklar ... ve tüzel kişi ... Tekstil Ltd. Şti.'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Denizli 1. Asliye Ceza Mahkemesinden verilen 30.04.2009 gün ve 2008/357 Esas, 2009/380 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii ve tüzel kişi vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tüzel kişi hakkında verilen beraat kararının temyizinde hukuki yararı bulunmadığı gibi gerekçeye yönelik bir temyizi de olmadığından, tüzel kişi vekilinin beraat hükmüne yönelik temyiz isteminin CMUK.nun 317. maddesi gereğince reddi ile tüzel kişi hakkında 1 yıl süre ile çek hesabı açtırmasının yasaklanmasına dair hükümle, sanık ... müdafiin temyizi ile sınırlı olarak yapılan incelemede;
+Hükümlerden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanıkların hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin ve tüzel kişi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2011 tarihinde oybirliğiyle karar verildi.
