@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18188 E. , 2011/2708 K.
+
+"İçtihat Metni" Karşılıksız çek keşide etmek suçlarından sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Beyoğlu 10. Asliye Ceza Mahkemesinden verilen 12.03.2009 gün ve 2008/713 Esas, 2009/88 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 31.01.2011 tarihli dilekçe ile katılan vekili şikâyetten vazgeçmiş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5941 sayılı Çek Kanununun 6/2 maddeleri uyarınca davaların şikâyetten vazgeçme nedeniyle DÜŞMESİNE, 15.11.2011 tarihinde oybirliğiyle karar verildi.
