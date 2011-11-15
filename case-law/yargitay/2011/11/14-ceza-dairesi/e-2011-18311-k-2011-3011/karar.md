@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/18311 E. , 2011/3011 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair İzmir 14. Asliye Ceza Mahkemesinden verilen 25.02.2009 gün ve 2008/495 Esas, 2009/118 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Tebligat Kanununun 35. maddesine göre sanığa gerekçeli kararın gönderildiği tebliğ işleminin, usulsüz olduğu, bu hususun CMK.nun 40/1. maddesi uyarınca eski hale getirme nedenlerinden olduğu, bu itibarla 25.02.2009 tarihli hükme yönelik sanık müdafiin 02.04.2009 tarihli dilekçesinin eski hale getirme yoluyla süresinde yapılmış temyiz istemi niteliğinde olduğu kabul edilip; mahkemenin 02.04.2009 tarihli temyiz isteminin reddine dair ek kararı kaldırılarak işin esasına ilişkin inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2011 tarihinde oybirliğiyle karar verildi.
