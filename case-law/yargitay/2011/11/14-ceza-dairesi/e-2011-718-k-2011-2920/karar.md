@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/718 E. , 2011/2920 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli dergi yayınlamak suçundan sanıklar ... ve ...’ün yapılan yargılamaları sonunda; mahkûmiyetlerine dair İstanbul 2. Asliye Ceza Mahkemesinden verilen 02.12.2005 gün ve 2004/1578 Esas, 2005/1188 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan müstehcen içerikli dergi yayınlamak suçunun kanun maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tâbi olduğu, zamanaşımını kesen son işlem 02.12.2005 günlü mahkûmiyet hükmü ve inceleme tarihi arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında cezalandırılmaları istemiyle açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 15.11.2011 tarihinde oybirliğiyle karar verildi.
