@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/666 E. , 2011/2905 K.
+
+"İçtihat Metni"
+
+Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...’ın bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Tokat Ağır Ceza Mahkemesinden verilen 24.10.2005 gün ve 2005/231 Esas, 2006/256 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine uygun olarak, sanıkların 765 sayılı Türk Ceza Kanunun 432. maddesi uyarınca mahkûmiyetlerine dair kaçırıp alıkoyma suçunun kanun maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 22 04 2001'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 15.11.2011 tarihinde oybirliğiyle karar verildi.
