@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2010/1131 E. , 2011/38656 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2008/106753
+MAHKEMESİ : Bakırköy 18. Asliye Ceza Mahkemesi
+TARİHİ : 26/02/2008
+NUMARASI : 2008/55
+SUÇ : Elektrik enerjisi hırsızlığı
+
+Dosya incelenerek gereği düşünüldü;
+Avukatlık Asgari Ücret Tarifesinin 13/1. maddesi uyarınca, kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine, vekil duruşmalara katılmamış olsa dahi, Tarifenin ikinci kısım ikinci bölümünde belirlenen maktu vekalet ücretine hükmedilmesi gerektiğinden tebliğnamedeki bu hususa değinen bozma görüşüne iştirak edilmemiş,
+Kaçak elektrik kullanmak suretiyle hırsızlık suçuna ilişkin zararın hazırlık soruşturması sırasında rızaen ve tamamen iade ve tazmin edilmesinin, 765 sayılı Türk Ceza Kanununun 523/1. maddesi gereğince cezadan indirim nedeni olduğu, bu nedenle yasal bir indirim nedeninin aynı zamanda hapis cezasını tamamen ortadan kaldıracak şekilde, 647 sayılı Yasanın 4. maddesi gereğince "tedbire" dönüştürülmesinin ve müşteki kurum zararının giderildiği gerekçesiyle cezanın infaz edilmiş sayılmasına karar verilmesinin mümkün bulunmadığının gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Suçun işlendiği tarihte yürürlükte bulunan Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin 13, 14 ve 15. maddeleri ile Enerji Piyasası Düzenleme Kurulunun 1 Nisan 2003 tarihinde yürürlüğe giren 122 sayılı kararı uyarınca, bağlantı anlaşmasının ve perakende satış sözleşmesinin birinin veya her ikisinin de imzalanmamış olması halinde kaçak elektrik enerjisi kullanma süresinin; doğru bulgu ve belgelere dayandırılması kaydıyla elektrik enerjisi kullanılmaya başlandığı tarih ile kaçak tespitinin yapıldığı tarih arasındaki süre olduğu, doğru bulgu ve belgelerin bulunmaması halinde bu sürenin 90 gün olarak alınacağı gözetilmeden, kaçak kullanım süresi usulüne uygun olarak belirlenip, kaçak olarak tüketilen elektrik bedeli normal tarifeye göre bilirkişiye hesaplattırıldıktan sonra, 765 sayılı TCK’nın 522. maddesinin değerlendirilmesi gerektiği gözetilmeden, katılan kurum tarafından 223 gün esas alınarak vergi ve K.D.V tutarları ile birlikte bildirilen 1.180.00 TL kaçak elektrik kulanım bedeli olarak kabul edilip sanık hakkında 765 Sayılı Türk Ceza Yasası'nın 522. maddesi gereğince normal değere ilişkin hükümler uygulanmak suretiyle fazla ceza tayini,
+2-Avukatlık Asgari Ücret Tarifesinin 20. maddesi uyarınca hüküm tarihinde geçerli olan miktarın esas alınması gerektiği nazara alınmayarak, maktu vekalet ücreti hüküm tarihi itibariyle 500 TL olduğu halde, katılan kurum lehine 550 TL maktu vekalet ücreti hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 15.11.2011 gününde oybirliğiyle karar verildi.
