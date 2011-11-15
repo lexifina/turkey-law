@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/9380 E. , 2011/11861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 02/12/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... yönünden dava dilekçesinin reddine, diğer davalılar yönünden davanın kısmen kabulüne dair verilen 24/12/2009 günlü kararın Yargıtay’ca incelenmesi davalı ... Market Tüketim Malları Paz. Ve Tic. A.Ş vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, her ne kadar karar gerekçesinde tarafların eşit kusurlu oldukları belirtilmiş ise de, hükme esas alınan bilirkişi raporunda davalı tarafın %37.5 oranında kusurlu olduğu benimsenmek suretiyle karar verilmiş bulunmasına göre, kusura ilişkin gerekçedeki yanılgının sonuca etkili olmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 15/11/2011 gününde oybirliğiyle karar verildi.
