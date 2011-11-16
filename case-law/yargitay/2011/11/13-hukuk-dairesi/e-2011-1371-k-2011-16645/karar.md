@@ -1,0 +1,18 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/1371 E. , 2011/16645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... vekili avukat ... geldi, davacı tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, davalılar tarafından yapılacak binanın 14 nolu bağımsız bölümünün anahtar teslimi yapımını üstlendikleri halde bitirilip teslim ile tapu devrinin sağlanmadığını öne sürerek 74.675.54 TL’nin müştereken ve müteselsilen tahsilini istemişlerdir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki
+2011/1371-16645
+faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Yasada açıklandığı üzere Tüketici “bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan, veya yararlanan gerçek ya da tüzel kişidir. Somut uyuşmazlıkta taraflar arasında yapı ortaklığı bulunduğu ve tarafların yasada tanımlanan tüketici ve satıcı sıfatının bulunmadığı dosya içindeki bilgi ve belgelerden anlaşılmakta olup taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kalmadığı anlaşılmaktadır. Bu durumda uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Hal böyle olunca davaya bakmaya tüketici mahkemesi değil genel mahkemeler görevlidir. Mahkemece görevsizlik kararı verilerek Davaya genel mahkeme sıfatıyla karar verilmesi gerekirken, tüketici mahkemesi sıfatıyla davanın esasına girilerek hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: 1 nolu bentte gösterilen nedenlerle temyiz olunan hükmün BOZULMASINA, 2 nolu bentte gösterilen nedenle davalıların sair temyiz itirazlarının incelenmesine yer olmadığına, 825,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan 110.00 TL. temyiz harcının istek halinde iadesine, 16.11.2011 gününde oybirliğiyle karar verildi.
