@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/16977 E. , 2011/3058 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Söke Ağır Ceza Mahkemesinden verilen 26.02.2009 gün ve 2009/29 Esas, 2009/41 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına, Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayımlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 10. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.11.2011 tarihinde oybirliğiyle karar verildi.
