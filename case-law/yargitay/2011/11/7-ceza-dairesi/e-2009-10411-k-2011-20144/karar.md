@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/10411 E. , 2011/20144 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 5179 Sayılı kanuna muhalefet
+HÜKÜM : Görevsizlik
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra, 13.12.2010 tarihinde yürürlüğe giren ve 5179 sayılı yasayı yürürlükten kaldıran 5996 sayılı yasanın 40/1-a maddesine göre Türk Ceza Kanununun " Kamunun Sağlığına Karşı Suçlar" başlıklı bölümünde yer alan hükümlere göre cezalandırılacağı düzenlenmiş olup, 5237 sayılı TCK.nun 186/1. Maddesinde " Kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde bozulmuş, değiştirilmiş her tür yenilecek veya içilecek şeyleri veya ilaçları satan, tedarik eden, bulunduran kimseye bir yıldan beş yıla kadar hapis ve bin beşyüz güne kadar adli para cezası" öngörüldüğünden ve bu itibarla her ne kadar sanığın üzerine atılı suç bakımından yargılama yapma görevi Asliye Ceza Mahkemesi`ne ait ise de tüm dosya kapsamından bisküvi numunesinde koliform bakteri üremesinin insan sağlığına zararlı olacağı açıkça anlaşıldığından bu itibarla eylemin suç olma özelliği devam ettiğinden suç tarihi itibariyle inceleme gününde suç tarihinde yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı tamamlanmış bulunduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA 16.11.2011 günü oybirliğiyle karar verildi.
