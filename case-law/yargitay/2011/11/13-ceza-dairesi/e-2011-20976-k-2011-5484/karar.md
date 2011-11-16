@@ -1,0 +1,17 @@
+(Kapatılan)13. Ceza Dairesi 2011/20976 E. , 2011/5484 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hükümlü ... hakkında kurulan hükmün temyiz incelemesinde;
+Hükümlü ... hakkında kurulan 24.04.2003 gün ve 2002/556E ve 2003/265K sayılı hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 18.9.2007 gün ve 2007/125-2007/186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm ancak, suç tarihinden sonra yürürülüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Hükümlü hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ...'e ilişkin ilk hükmün, adı geçen sanık tarafından temyiz edilmesi ve Yargıtay Cumhuriyet Başsavcılığınca 5320 Sayılı Yasa'nın 8/2 maddesinin verdiği yetkiye dayanılarak iadesi üzerine, hakkında hüküm kesinleşmiş olan ...'ın tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır.Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenle ... hakkında yeniden kurulan 2. hükme yönelik, hükümlü müdafiinin konusu bulunmayan temyiz itirazının 5320 Sayılı Yasanın 8/1 maddesi yollamasıyla 1412 Sayılı CMUK'nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, 5252 Sayılı Kanunun 9/3 maddesine göre, gereğinin takdiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II-Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince:Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 Sayılı CMK'nın 231/6 maddesinin a bendinde yazılı '' kasıtlı bir suçtan mahkum olmama '' koşulunun bulunmaması nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın ve yanındaki hakkında red kararı verilen ...'ın yakınanların başvurusu olmaksızın, kuşku üzerine kollukça yakalanmaları sonucunda suçlarını kabul edip, yer göstererek, suça konu malların iadesini sağlamaları karşısında; haklarında 765 sayılı TCK'nın 523/1. maddesinin uygulanmaması,
+2-5271 sayılı CMK.nın 326/2. maddesi uyarınca birlikte işlenmiş suç nedeniyle mahkum edilmiş olan sanıkların sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden de paylarına düşen miktarda eşit olarak sorumlu tutulmaları gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK.nun 325. maddesi uyarınca bozmadan hakkında red kararı verilen hükümlü ...'ın yararlandırılmasına, 16/11/2011 tarihinde oybirliğiyle karar verildi.
