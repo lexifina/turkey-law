@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/12335 E. , 2011/11928 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Koop. aleyhine 11/06/2007 gününde verilen dilekçe ile haksız haciz nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/06/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız haciz nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Dava konusu icra takibinin dayanağını oluşturan senet ile ilgili olarak Fethiye 1. Asliye Ceza Mahkemesi’nin 2008/248 Esas sayılı dava dosyasında davacı ile oğlu hakkında dolandırıcılık ve resmi belgede sahtecilik suçundan dolayı açılan kamu davasının henüz sonuçlanmadığı anlaşılmaktadır. Borçlar Yasası'nın 53. maddesi gereğince hukuk hakimi ceza mahkemesinin beraat kararı ile bağlı değil ise de ceza mahkemesince belirlenecek maddi olgular ile bağlıdır. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonucu beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir. Yerel mahkemece açıklanan yönler gözetilmeyerek, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 16/11/2011 gününde oybirliğiyle karar verildi.
