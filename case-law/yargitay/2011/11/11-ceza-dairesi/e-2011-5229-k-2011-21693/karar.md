@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/5229 E. , 2011/21693 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1 ve 59 mad.ce 1 yıl 8 ay hapis cezasının 647 S.Y.nın 6 mad.ce ertelenmesine.
+
+Yapılan duruşmaya, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca 765 ve 5237 sayılı TCK.nun hükümlerinin olaya uygulanması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulduğundan, hükümlü müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ceza Genel Kurulunun 07.02.2006 gün ve 11/12 sayılı kararında açıklandığı gibi, önceki kesinleşmiş hükümden sonra yürürlüğe giren 5237 sayılı Yasa ile hükümlü lehine bir düzenleme olup olmadığının yeniden değerlendirilmesi için yapılan uyarlama yargılamasındaki giderlerin yargılamaya neden olmayan hükümlüye yüklenemeyeceğinin ve infazda tereddüte neden olunmaması için infaz edilme olanağı kalmayan önceki kararda yazılı yargılama giderinin tahsiline karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de ; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uıygulanması gereken 1412 sayılı CMUK.nun 322/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki uyarlama yargılaması için yapılan "16 TL yargılama giderinin tahsiline" ilişkin kısmın çıkartılarak yerine "uyarlama yargılamasında yapılan yargılama giderinin hazine üzerinde bırakılmasına ve 25.02.1997 tarihli kararla alınmasına karar verilen 609 TL yargılama giderinin hükümlüden tahsiline" ibaresinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 16.11.2011 gününde oybirliği ile karar verildi.
