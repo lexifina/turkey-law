@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/3375 E. , 2011/6823 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2008/60712
+
+...'u kasten öldürmeye teşebbüsten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARTAL) Çocuk Ağır Ceza Mahkemesinden verilen 29/11/2007 gün ve 109/54 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1) Sanık ...'ün, mağdur ...'u bıçakla batın sağ alt ve sol göğüs bölgesinden kemik kırığına neden olacak ve hayati tehlike geçirecek şekilde yaraladığı anlaşılmakla; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35.maddesi uygulanırken, meydana gelen zararın ağırlığı da dikkate alınarak, alt ve üst sınırlar arasında makul bir ceza tayin edilmesi yerine, alt sınırdan uygulama yapılarak eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Sanık ... müdafiinin temyiz talebi üzerine, sanık ... hakkında mağdur ...'u öldürmeye teşebbüs suçundan kurulan hüküm yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'u öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunma koşullarının bulunduğuna, suç vasfına, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/11/2011 gününde oybirliği ile karar verildi.
