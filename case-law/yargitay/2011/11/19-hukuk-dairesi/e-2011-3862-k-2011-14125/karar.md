@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/3862 E. , 2011/14125 K.
+
+"İçtihat Metni"Davacı karşı davalı ... aralarındaki karşı alacak davası hakkında Çorum 1. Asliye Hukuk Mahkemesinden verilen 24.06.2010 gün ve 281-413 sayılı hükmün davacı karşı davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacı (karşı davalı) vekili, davalı aleyhine açılan ve reddedilen alacak davasına konu kararla birlikte davalı (karşı davacı) tarafından müvekkili aleyhine açılan ve mahkemece kabulüne karar verilen (birleşen davaya konu) hükmü birlikte temyiz etmiştir. Ne var ki reddedilen davaya dair maktu temyiz harcının yatırıldığı halde aleyhine hükmolunan kararla ilgili nispi temyiz harcının tahsil edilmediği dosyadaki harç alındı belgesinin tetkikinden anlaşılmaktadır. Dairemizce kararın temyiz incelemesinin yapılabilmesi için tahsil edilmesi gereken nispi temyiz harcının davacı (karşı davalı)’dan tahsiline yönelik HUMK 434/son maddesi uyarınca işlem yapıldıktan sonra dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 16.11.2011 gününde oybirliğiyle karar verildi.
