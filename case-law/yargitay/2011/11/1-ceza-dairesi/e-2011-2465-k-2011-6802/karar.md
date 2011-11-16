@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/2465 E. , 2011/6802 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/306117
+
+Eşi ...'ı öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 10.05.2010 gün ve 247/95 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahilin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Oluşa ve dosya içeriğine göre; sanık lehine tahrik hükmünü uygulayan mahkemenin kararında bir isabetsizlik görülmediğinden, tebliğnamede yer alan tahrik bulunmadığına ilişkin bozma düşüncesine iştirak edilmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın eşi olan maktüle ...'ı öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde eksik incelemeye, tahrikte indirim oranına, fazla ceza verildiğine vesaireye, müdahil vekilinin tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA 16.11.2011 gününde oybirliği ile karar verildi.
+16.11.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı Mehmet ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 17.11.2011 gününde usulen ve açık olarak anlatıldı.
