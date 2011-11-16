@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19324 E. , 2011/3053 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, ulaşım araçlarının kaçırılması veya alıkonulması suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan beraatine dair Şarköy Asliye Ceza Mahkemesinden verilen 25.06.2008 gün ve 2007/318 Esas, 2008/258 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında verilen beraat hükümlerinin gerekçesine yönelik temyizinin bulunmaması nedeniyle kararları temyizde hukuki yararı bulunmadığından sanık müdafiin temyiz talebinin CMUK.nun 317. maddesi uyarınca REDDİNE, 16.11.2011 tarihinde oybirliğiyle karar verildi.
