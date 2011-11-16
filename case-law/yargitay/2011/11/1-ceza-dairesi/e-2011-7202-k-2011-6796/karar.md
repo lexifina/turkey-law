@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/7202 E. , 2011/6796 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/211368
+
+Silahlı tehditten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARAMAN) Ağır Ceza Mahkemesinden verilen 29/03/2011 gün ve 53/45 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in silahlı tehdit ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, takdir hükmü ile paraya çevirme erteleme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Sanık hakkında silahlı tehdit suçundan kurulan hükümde, CMK.nun 234.maddesi gereğince baro tarafından atanan vekil için katılan lehine vekalet ücretine hükmolunamayacağı, 5320 sayılı Yasanın 13/1 ve ilgili yönetmeliğin 8/3.maddesi gereğince baro tarafından atanan vekile ödenen ücretin sanığa yargılama gideri olarak yüklenmesi gerektiği cihetle, aleyhe temyiz olmadığı da gözetilerek hüküm fıkrasının vekalet ücretine ilişkin bendinin hükümden çıkartılmasına karar verilmek suretiyle CMUK.nun 322.maddesindeki yetkiye dayanılarak DÜZELTİLEN hüküm ile 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/11/2011 gününde oybirliği ile karar verildi.
