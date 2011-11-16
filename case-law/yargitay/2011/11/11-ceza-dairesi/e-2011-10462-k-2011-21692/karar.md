@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10462 E. , 2011/21692 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak, hırsızlık
+HÜKÜM : 765 SK 491/3, 522, 81/1, 59/2. mad. uyarınca 3 ay 26 gün hp, 491/3, 522, 81/1, 59/2. mad. uyarınca 3 ay 26 gün hp, 765 SK 504/3, 80, 81/1, 59/2 mad. uyarınca 2 yıl 3 ay 6 gün hp ve 1629.00 YTL apc, tutukluluğun mahsubu
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "hırsızlık ve dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 31.08.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 16.11.2011 gününde oybirliği ile karar verildi.
