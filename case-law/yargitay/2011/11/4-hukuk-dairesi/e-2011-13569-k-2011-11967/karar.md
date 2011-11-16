@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/13569 E. , 2011/11967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki baz istasyonunun kaldırılması davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 05/05/2011 gün ve 2011/3769-2011/5171 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalı ... İletişim Hizmetleri AŞ vekili Avukat ... Kafadar tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkeme kararının davalılar temyizi üzerine Dairemizin onama kararına karşı yine tüm davalıların karar düzeltme isteği üzerine yapılan incelemede karar düzeltme isteği kabul edilerek Dairemiz onama kararı kaldırılarak mahkeme kararının bozulmasına karar verilmiştir. Karar düzelme aşamasında verilen bozma kararının yazımında maddi hata ile tüm davalılarca karar düzeltme isteğinde bulunulduğu halde sadece davalı ... İletişim Hiz. AŞ’nin karar düzeltme isteği kayda girmiştir. ... AŞ nin adının yazılmasının unutulmuş olması her zaman düzeltilebilir niteliktedir. Bu nedenle davalı ...’nın tavzih niteliğindeki isteği kabul edilerek karar metnine adının eklenmesi gerekmiştir.
+SONUÇ: Davalı ... AŞ nin tavzih isteğinin kabulü ile, Dairemiz bozma karar metninin son paragrafı ile hüküm fıkrasındaki Türkcell İltişim Hiz.AŞ den sonra gelmek üzere “ile ... AŞ’nin” kelimelerinin eklenmesine 16.11.2011 gününde oybirliğiyle karar verildi.
