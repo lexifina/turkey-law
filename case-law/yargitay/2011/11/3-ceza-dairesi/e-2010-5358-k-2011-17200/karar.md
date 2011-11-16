@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2010/5358 E. , 2011/17200 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+HÜKÜM : Hükmün açıklanmasının geri bırakılmasına dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün açıklanmasının geri bırakılması kararına karşı, 5271 Sayılı CMK'nın 231/12. maddesine göre yapılan itiraz üzerine, merciince itirazın reddine karar verilmek suretiyle kesinleşen hükümle ilgili olarak temyiz incelemesi yapılması mümkün bulunmadığından, dosyanın mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.11.2011 gününde oybirliğiyle karar verildi.
