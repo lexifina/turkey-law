@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2007/8614 E. , 2011/23743 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 02.05.2006 gün ve 2005/152 Esas, 2006/74 Karar sayılı hükmün Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın zimmetine geçirdiği parayı hakkında dava açıldıktan sonra ancak hüküm verilmezden önce ödediği bu yüzden cezasından TCK.nun 248/2 maddesi 2. cümlesi gereği 1/3 oranında indirim yapılması ve suçun 5237 sayılı TCK.nun 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen sanık hakkında aynı Yasanın 53/5 madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi ve katılan lehine noksan vekalet ücretine hükmedilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 16.11.2011 tarihinde oybirliğiyle karar verildi.
