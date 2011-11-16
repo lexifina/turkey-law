@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19277 E. , 2011/3059 K.
+
+"İçtihat Metni"Aralarında evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'in yapılan yargılaması sonunda; resmî evlilik nedeniyle kamu davasının ortadan kaldırılmasına dair Bozova Sulh Ceza Mahkemesi'nden verilen 29.05.2007 gün ve 2007/172 Esas, 2007/96 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin sanık hakkında verilen ortadan kaldırma kararına yönelik hükmü temyizde hukuki yararı bulunmadığından temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 16.11.2011 tarihinde oybirliğiyle karar verildi.
