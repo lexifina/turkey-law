@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19375 E. , 2011/3483 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Alanya 4. Asliye Ceza Mahkemesinden verilen 06.03.2009 gün ve 2008/140 Esas, 2009/210 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüzüne karşı verilen hükmü, süre tutum dilekçesiyle temyiz edip, gerekçeli kararın kendisine tebliğini isteyen sanık müdafiine gerekçeli kararın tebliğ edilmediği anlaşılmakla, gerekçeli kararın sanık müdafiine tebliği ile verdiği takdirde ayrıntılı temyiz dilekçesinin eklenmesi için inelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
