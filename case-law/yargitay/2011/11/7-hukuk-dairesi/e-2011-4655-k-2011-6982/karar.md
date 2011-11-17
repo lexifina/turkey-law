@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/4655 E. , 2011/6982 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 01.11.2011 günü belirlenen saatte temyiz eden davalı ... vekili Av.... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+Altsoyu bulunmayan miras bırakanın mirasçıları, ana ve babasının olduğu ve eşit olarak mirasçı olacakları, bir tarafta hiç mirasçı bulunmadığı takdirde, bütün mirasın diğer taraftaki mirasçılara kalacağı, miras bırakanın anne ya da babası sağ ise hala, dayı teyzesinin mirasçı olamayacağına göre mahkemece eşi ve alt soyu bulunmayan miras bırakan ... ...'in bütün mirasının sağ olan babası davalı ...'e aidiyetine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz davalının temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan 108.40 TL harcın istek halinde ilgilisine iadesine, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davalı ... vekili yararına takdir ve tespit olunan 825,00 TL vekalet ücretinin davacı taraftan alınarak davalı ...'e verilmesine, 17.11.2011 gününde oybirliği ile karar verildi.
