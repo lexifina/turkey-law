@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/12523 E. , 2011/12049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 24/05/2011 gün ve 2010/4073-2011/5827 sayılı ilamıyla taraflar yönünden onanmasına karar verilmiştir. Süresi içinde davalılar vekilleri tarafından ayrı ayrı kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen Ek Madde 4’e göre karar düzeltmeye konu bölümünün 8.690,00 TL’den az olması durumunda karar düzeltilmesi yoluna gidilemez. Davalıların İstanbul 8. AHM nin 2008/150-2009/35 Esas Karar sayılı ilamı ile (asıl dava ile) birleşen davaya yönelik karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçelerin reddi gerekir.
+2-Davalıların asıl davaya yönelik karar düzeltme istemlerinin temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmadığından reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) sayılı bentte gösterilen nedenlerle davalıların birleşen dosyaya ilişkin karar düzeltme dilekçelerinin reddine; (2) sayılı bentte gösterilen nedenlerle davalıların asıl davaya yönelik karar düzeltme istemelerinin reddine ve aynı kanunun 442/3 ve 4421sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 185,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine 17/11/2011 gününde oybirliğiyle karar verildi.
