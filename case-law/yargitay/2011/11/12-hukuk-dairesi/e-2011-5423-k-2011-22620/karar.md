@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/5423 E. , 2011/22620 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İnegöl İcra Hukuk Mahkemesi
+TARİHİ : 26/03/2009
+NUMARASI : 2009/42-2009/141
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan çeke dayalı kambiyo senetlerine mahsus haciz yoluyla takipte, şikayetçi bankanın, borçlunun Garanti Bankası A.Ş. İnegöl Şubesindeki hesapları üzerine haciz konulmasına ilişkin gönderilen haciz müzekkeresine bankanın rehin,hapis,takas ve mahsup hakkından sonra gelmek üzere haczin işlendiği bildirildiği halde icra müdürlüğünce paranın gönderilmesine ilişkin kararının iptali istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+Takip dosyasının incelenmesinde;İcra müdürlüğünce, 26/12/2008 tarihli haciz yazısı ile şikayetçi üçüncü kişi bankadan, borçlunun bankadaki hesapları ile bankadan olan tüm hak ve alacaklarının haczinin istendiği, bankaca verilen cevapta, borçlunun imzalamış olduğu çek taahhütnamesi ile medeni kanunun ilgili hükümleri uyarınca hesaptaki para üzerinde rehin/hapis, takas ve mahsup hakları olduğunun bildirildiği, icra müdürlüğünün 12/01/2009 tarihli yazısı ile borçlunun hesaplarında bulunan mevcudun icra dosyasına gönderilmesinin istendiği görülmektedir.
+İcra müdürlüğünün, borçlunun bankadaki mevduatının haczi için doğrudan gönderdiği haciz yazısı İİK. nun 88.maddesi kapsamında olup, İİK. nun 89. madde anlamında haciz ihbarnamesi değildir. Haciz yazısının icra dairesinde yazıldığı tarihte haciz tamamlanmış olacağından, üçüncü kişi durumundaki bankanın haciz yazısına karşı “mevduat üzerinde rehin, hapis, takas ve mahsup hakkının olduğunu” ileri sürmesi istihkak iddiası niteliğindedir. Bu durumda icra müdürünün İİK. nun 99.maddesindeki kurallara göre işlem yapması ve istihkak prosedürünün uygulanması yerine istihkak iddiasına rağmen paranın bankadan istenmesi yasaya aykırıdır.
+Bu durumda, mahkemece, işlemin açıklanan gerekçe ile iptaline karar verilmesi gerekirken, olaya uygun düşmeyen gerekçe ile iptali isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, sonuç itibariyle şikayet kabul edilip işlemin iptaline karar verildiğinden sonucu doğru olan kararın onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, 17/11/2011 gününde oybirliğiyle karar verildi.
