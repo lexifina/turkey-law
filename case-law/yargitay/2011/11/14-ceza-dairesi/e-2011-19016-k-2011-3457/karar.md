@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19016 E. , 2011/3457 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ... 'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 28. Asliye Ceza Mahkemesinden verilen 03.07.2009 gün ve 2009/46 Esas, 2009/744 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... müdafii olarak kararı temyiz eden Av. ... dosya içerisinde vekâletnamesi bulunmadığından varsa kendisinden vekâletname alınarak dosya içerisine konulup iadesi için incelenmeyen dosyanın, Hakimler ve Savcılar Yüksek Kurulunun 13.12.2010 gün ve 798 sayılı kararı ile Ankara 28. Asliye Ceza Mahkemesi kapatıldığından Ankara 2. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
