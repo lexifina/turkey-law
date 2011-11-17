@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5146 E. , 2011/6910 K.
+
+"İçtihat Metni"
+Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirası reddeden mirasçıların paylarınında mirası reddetmeyen diğer mirasçılara verilmesini sağlayacak şekilde mirasçılık belgesi verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, mirasçılık belgesinde kan bağı yönünden mirasçı olana tüm mirasçıların ve paylarının gösterilmesi gerekmesine, mirası red olgusunun kişinin miraçı sıfatını sona erdirmeyeceğinden mirasçılık belgesinde mirasçı olarak gösterilmesine ve kendisine mirastan pay verilmemesine engel bir neden oluşturmamasına, red olgusunun ancak terekenin tasfiyesi sırasında tasfiyeyi yapacak mahkeme tarafından dikkate alınması gerekmesine, davacının isteminin bu nedenle yasaya aykırı bulunmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Bankasının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacı taraf harçtan muaf olduğundan harç alınmasına yer olmadığına, 17.11.2011 gününde oybirliği ile karar verildi.
