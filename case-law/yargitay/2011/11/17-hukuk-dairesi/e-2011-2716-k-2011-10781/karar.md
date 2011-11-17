@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2011/2716 E. , 2011/10781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Turizm San. Tic. Ltd. Şti vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerinin desteği ...’ın kullandığı araç ile, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın çarpışması sonucunda ...’in ve ...’in hayatını kaybettiğini ileri sürerek, ıslah dilekçesi ile dava dilekçesindeki müddeabihi artırmak suretiyle, her bir davacı için ayrı ayrı 20.000,00 TL manevi tazminatın, davacı ... için 12.962,64 TL, ... için 1.567,64 TL, diğer davacıların her biri için 100,00 TL destekten yoksun kalma tazminatının davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... Turizm San. Tic. Ltd. Şti. vekili davanın reddini savunmuştur.
+Davalı ... vekili, müvekkilinin kanıtlanan maddi tazminattan poliçe limiti ile sorumlu olduğunu savunarak, davanın reddini istemişlerdir.
+Dava kendisine ihbar edilen ... Tur. San. Tic. Ltd. Şti. vekili, işleten olarak sorumlu tutulamayacağını savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, iddia, savunma ve benimsenen bilirkişi raporuna göre kazanın meydana gelmesinde davalı araç sürücüsünün tam kusurlu olduğu, aracın kaza sırasında işleteninin kayıt maliki davalı ... Turizm San. Tic. Ltd. Şti olduğu gerekçesi ile Genel Sigorta A.Ş tarafından yapılan ödemeler ve bilirkişi raporu hükme esas alınarak, davanın kısmen kabulü ile, davacı ... için 12.962,64 TL destekten yoksun kalma tazminatının, davacı ... için 1.567,64 TL destekten yoksun kalma tazminatının davalılar ..., ... Turizm, San. Tic. Ltd. Şti ve davalı Genel Sigorta A.Ş'den, davacı ... için 18.000,00 TL ve diğer davacıların her biri için 10.000,00 TL manevi tazminatın davalılar ... ve ... Turizm San. Tic. Ltd. Şti’nden müteselsilen tahsiline karar verilmiş; hüküm, davalı ... Turizm San. Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı ... Turizm San. Tic. Ltd. Şti. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.676,69 TL kalan harcın temyiz eden davalı ... Turizm San. Tic. Ltd. Şti.'nden alınmasına 17.11.2011 gününde oybirliğiyle karar verildi.
