@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/6358 E. , 2011/6909 K.
+
+"İçtihat Metni"
+Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ; zayi belgesi verilmesi istemine ilişkindir.
+Mahkemece, davacı derneğin tacir olmadığı bu nedenle zayi belgesi isteme hakkının bulunmadığı, dernek yöneticilerinin Valilik Dernekler masasından yeniden belgeleri çıkartma olanaklarının bulunduğu gerekçesiyle davanın reddine karar verilmiş ise de varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+23.01.2008 tarih 5728 sayılı Kanunun 558. maddesiyle yapılan değişiklik ile 5253 sayılı Dernekler Kanunu'nun 32/k maddesine eklenen hüküm fıkrası uyarınca, dernek yöneticilerinin, dernekler tarafından tutulması zorunlu defter ve belgelerin gerekli dikkat ve özen gösterilmiş olması şartıyla, elde olmayan bir nedenle okunamayacak hale gelmesi veya kaybolması halinde, bu hususun öğrenilmesi tarihinden itibaren 15 gün içinde dernek merkezinin bulunduğu yer mahkemesinde zayi belgesi almak için dava açma zorunluluğu getirilmiştir. Zayi belgesi istemek için tacir olma zorunluluğu bulunmamaktadır.
+Hal böyle olunca, davanın açıldığı tarihte yürürlükte bulunan yasal düzenlemeler uyarınca, davacı dernek yöneticilerinin zayi belgesi isteminde bulunabilecekleri gözetilerek işin esasına girilerek bir karar verilmesi gerekirken, yazılı gerekçeyle davanın reddedilmesi doğru görülmediğinden davacının temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA, bozma nedenine göre davacının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 17.11.2011 gününde oybirliği ile karar verildi.
