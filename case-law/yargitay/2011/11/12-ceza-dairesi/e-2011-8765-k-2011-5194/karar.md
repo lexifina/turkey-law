@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/8765 E. , 2011/5194 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna muhalefet
+Hüküm : 765 sayılı TCK’nın 102/4 maddesi uyarınca ortadan kaldırma
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihi ile karar tarihi arasında zamanaşımı dolduğu gerekçesiyle davanın düşmesine karar verilmesinde isabetsizlik görülmediğinden, üst Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 17/11/2011 tarihinde oybirliğiyle karar verildi.
