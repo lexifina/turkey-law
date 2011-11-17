@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12085 E. , 2011/23795 K.
+
+"İçtihat Metni"
+
+Bina içinde muhafaza altına alınmış eşya hakkında hırsızlık, konut dokunulmazlığnı ihlal etmek, mala zarar verme, suç işlemek amacıyla örgüt kurma suçlarından sanıklar ..., ..., ..., ... ve ...'nun yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... Asliye Mahkemesinin 2011/51 Esas sayılı dava dosyası ile, ... 2. Asliye Mahkemesinin 2010/646 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 2. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
