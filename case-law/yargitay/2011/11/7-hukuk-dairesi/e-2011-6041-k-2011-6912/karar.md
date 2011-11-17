@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6041 E. , 2011/6912 K.
+
+"İçtihat Metni"
+Düzce ili merkez ilçesi ... Mahallesi hane 344'te nüfusa kayıtlı iken 26.06.1985 tarihinde vefat eden ... ve ... oğlu 16.03.1921 doğumlu ...'ün nüfus kaydı ile eşi ...'ün önceki eşi ... ile olan evliliğini ve bu evlilikten dünyaya gelen çocuklarını gösterir nüfus aile tablosu ile Düzce ili merkez ilçesi ... Mah. 206 cilt 4, aile 6 sıra numarasında kayıtlı ... ve ... oğlu ... (... T.C. Nolu) ve kardeşlerini gösterir nüfus aile tablolarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.11.2011 gününde oybirliği ile karar verildi.
