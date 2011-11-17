@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19943 E. , 2011/3292 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair İzmir 26. Asliye Ceza Mahkemesinden verilen 12.03.2009 gün ve 2008/688 Esas, 2009/189 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve Av. ... tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kararı 20.06.2009 tarihinde temyiz eden Av. ...'in kararı kimin adına temyiz ettiği temyiz dilekçesinden anlaşılamadığından ve dosya içerisinde vekaletnamesi bulunmadığından varsa kendisinden vekaletnamesi temin edilerek dosya içerisine konulup iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
