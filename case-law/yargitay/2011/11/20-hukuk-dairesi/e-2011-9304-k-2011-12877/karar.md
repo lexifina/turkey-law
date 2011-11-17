@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/9304 E. , 2011/12877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesinde, sınırlarını bildirdiği ... köyünde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece; davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmüne göre taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmaz 2003 yılında yapılan tapulama çalışmaları sırasında tapulama harici bırakılmıştır. Bölgede 1966 yılında kesinleşen 6831 sayılı Yasaya göre yapılan orman kadastrosu, 1979 yılında kesinleşen orman kadastrosu ve 1744 sayılı Yasayla değişik 2. madde uygulamaları ile 1986 yılında ilan edilerek kesinleşen 3302 sayılı Yasayla değişik 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazın 1966 yılında kesinleşen orman tahdidi içinde kalan Devlet ormanı olduğu, ormanların imar- ihya veya kazandırıcı zamanaşımı zilyetliği yoluyla edinilmesinin mümkün bulunmadığı gözetilerek mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; Avukatlık Asgari Ücret Tarifesinin 3/2. maddesi gereği “ ret sebebi ortak olan davalılar vekili lehine tek vekalet ücretine hükmedilmesi” gerekirken davalı idareler lehine ayrı ayrı vekalet ücreti takdiri doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün vekalet ücretine yönelik 4. paragrafının kaldırılarak, bunun yerine “Avukatlık Asgari Ücret Tarifesinin 3/2. maddesi gereği 2.400,00.- TL vekalet ücretinin davacıdan alınarak 1/2’şer oranında kendisini vekille temsil ettiren davalı idarelere verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/11/2011 günü oybirliği ile karar verildi.
