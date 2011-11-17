@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/14480 E. , 2011/21774 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 s.y. TCK'nun 349. mad.de. 342/1, 80, 59. mad.ge.1 yıl 11 ay 10 gün hapis cezasına ilişkin.
+
+Sanığın dosya içerisinde bulunan adli sicil özetinden ve ilam örneklerinde daha önce kasıtlı suçtan engel mahkûmiyetleri bulunduğu anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Daha önce kasıtlı suçtan kesinleşmiş mahkumiyetleri bulunması nedeniyle karar tarihinden sonra 08.02.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın suç kastının bulunmadığı, çek asıllarının temin edilmediği ve cezasının ertelenmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.11.2011 gününde oybirliğiyle karar verildi.
