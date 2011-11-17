@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/3155 E. , 2011/3369 K.
+
+"İçtihat Metni"Müessir fiil suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Samsun 1. Sulh Ceza Mahkemesinden verilen 16.03.2006 gün ve 2005/722 Esas, 2006/109 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere ve hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 3. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
