@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/19960 E. , 2011/3293 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Safranbolu Asliye Ceza Mahkemesinden verilen 23.10.2008 gün ve 2008/183 Esas, 2008/191 Karar sayılı hükmün Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikâyet dilekçesinin müşteki vekili tarafından verilmiş olmasına karşın duruşma günü vekil yerine asile tebliğ edilerek müştekinin davaya müdahale etme hakkının kısıtlanması,
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, müşteki vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17.11.2011 tarihinde oybirliğiyle karar verildi.
