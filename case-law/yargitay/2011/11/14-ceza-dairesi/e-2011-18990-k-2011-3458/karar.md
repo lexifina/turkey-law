@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18990 E. , 2011/3458 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'un yapılan yargılaması sonunda; karşılıksız çek keşide etmek suçundan mahkûmiyetine dair Ankara 7. Ağır Ceza Mahkemesinden verilen 09.07.2009 gün ve 2009/153 Esas, 2009/248 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına, Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.11.2011 tarihinde oybirliğiyle karar verildi.
