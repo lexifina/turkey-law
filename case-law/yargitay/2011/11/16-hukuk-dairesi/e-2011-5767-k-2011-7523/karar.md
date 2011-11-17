@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5767 E. , 2011/7523 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : .... İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi ve sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçlarından sanık ...'nın beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma-düzelterek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Ticaret şirketlerinde hukuken veya fiilen yönetim etkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi suçuna yönelik olarak yapılan temyiz incelemesi sonunda ;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2- Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçuna yönelik olarak yapılan temyiz incelemesi sonunda;
+Borçlu şirket yetkilisi sanığın, 9.9.2002 tarihli dilekçesi ile şirketin iflas ettiğini bildirmesine ve müşteki vekilinin de 30.10.2002 tarihinde icra takip dosyasında işlem yapmak suretiyle bu durumu öğrenmesine rağmen, İİK'nun 347. maddesinde öngörülen "her halde bir yıllık" süre geçtikten sonra 14.8.2007 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, sanığın beraatine karar verilmesi isabetsiz olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "... sanığın beraatine" kısmı çıkarılarak yerine "İİK'nun 347. maddesi uyarınca müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle, 5320 sayılı Yasanın 8. maddesi ile yürürlükte bulunan CMUK'nun 322. maddesi gereğince hükmün düzeltilerek ONANMASINA, 17.11.2011 gününde oybirliğiyle karar verildi.
