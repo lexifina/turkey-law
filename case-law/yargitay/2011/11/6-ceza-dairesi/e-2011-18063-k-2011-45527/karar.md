@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2011/18063 E. , 2011/45527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 19.9.2011 günlü kenar yazısı ile Daireye gönderilerek, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ... ile (iade kararından sonra öldüğü anlaşılan sanık ...) hakkında Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 12.02.2004 tarih, 2002/47 esas ve 2004/106 karar sayılı ilamı ile yoklukta verilen mahkumiyete ilişkin ilk hükmünün, anılan sanıklara doğrudan 7201 sayılı Tebligat Kanunun 35. maddesine göre tebliğ edildiğinin ve dolayısıyla yapılan tebligatın usulsüz olduğunun, bu bağlamda yukarıda belirtilen ilk hükmün kesinleşmediğinden bahisle adı geçen sanıklara, belirtilen ilk kararın hükmü temyiz etme yetkileri olduğu, nereye, nasıl ve ne şekilde başvurabilecekleri ve temyiz süresi de gösterilmek suretiyle, açıklamalı tebligat yapılması için Dairemizin 14.10.2010 tarihli hükmü ile dosyanın iadesine karar verildiği ancak mahkemece iade kararından sonra yukarıda belirtilen Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 12.02.2004 tarih, 2002/47 esas ve 2004/106 karar sayılı ilamı yerine, 03.05.2007 tarih ve 2005/807 esas, 2007/415 karar sayılı sonraki hükmü tebliğe çıkardığının anlaşılması karşısında; sanık ...’e Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 12.02.2004 tarih, 2002/47 esas ve 2004/106 karar sayılı ilamı ile yoklukta verilen mahkumiyete ilişkin ilk hükmünün, yukarıda belirtildiği şekilde tebliğiyle bunu gösterir belgeler ve sunarsa temyiz dilekçesi eklendikten ve bu konuda ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 17.11.2011 tarihinde oybirliği ile karar verildi.
