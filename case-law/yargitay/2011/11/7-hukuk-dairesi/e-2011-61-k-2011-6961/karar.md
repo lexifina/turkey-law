@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/61 E. , 2011/6961 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 129 ada 48 parsel sayılı 1246.05 m2 yüzölçümündeki taşınmaz ...'a ait olduğu belirtilerek Asliye Hukuk Mahkemesinde davalı olması nedeniyle malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Tespitten önce davacı ... tarafından davalılar ..., ... ve ... aleyhine açılan el atmanın önlenmesi davası görevsizlik kararıyla Kadastro Mahkemesine aktarılmıştır. Davalılar yargılama sırasında tapu kaydı ve satın almaya dayanmışlardır. Mahkemece davanın reddine, dava konusu taşınmazın davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın davacıdan alınmasına, 17.11.2011 gününde oybirliği ile karar verildi.
