@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2855 E. , 2011/14251 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+Tarih : 18.08.2010
+No : 568-964
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili aleyhine bonoya dayalı takip başlattığını, ödeme emrinin tebliğinin usule uygun olmadığını, senet üzerinde müvekkilinin imzasının bulunmadığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının davasını imza inkarı ve tebligatların geçersizliği hukuki sebeplerine dayandırdığını, bu nedenle dava açma süresinin ödeme emrinin tebliğinden itibaren başlayan (1) yıllık süre ile sınırlı olduğunu, davacının davayı süresinde açmadığını, icra dosyasının infazen işlemden kaldırıldığından dava açmakta hukuki yarar bulunmadığını yapılan tebligatların usulüne uygun olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, ödeme emrinin davalıya 28.04.2006 tarihinde tebliğ edildiği, ödeme emrinin usulsüz tebliğ edildiği iddiasıyla Sincan İcra Hukuk Mahkemesinde açılan davanın reddedildiği ve bu kararın kesinleştiği, ayrıca icra takibine konu alacağın ödendiği, bir yıllık süre içerisinde İİK 'nun 72. maddesi uyarınca menfi tespit ve istirdat davası açılmadığı ve davalı tarafça süresi içinde hak düşürücü süre ve zamanaşımı yönünden itiraz edildiği gerekçeleriyle davanın hak düşürücü süre nedeniyle reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı, dava dilekçesinde davalıya borçlu olmadığının tespitini talep etmiş ve ödenen meblağlar yönünden istirdat hakkını saklı tuttuğunu belirtmiştir. Mahkemece menfi tespit davasının hak düşürücü sürede açılmadığı gerekçesiyle dava reddedilmiştir.
+İİK'nun 72. maddesi uyarınca açılan menfi tespit davalarında kural olarak herhangi bir süre öngörülmemiştir.Aynı hükümde istirdat davası için ödeme tarihinden itibaren (1) yıl içinde istirdat davası açılabileceği belirtilmişse de mahkemece davacının talebi gözetilmeden ve anılan hükümdeki ödemeden itibaren dava açma süresinin başlayacağı hususları dikkate alınmadan karar verilmiştir. Öte yandan menfi tespit davası devam ederken takip konusu borcun icra tehdidi altında ödenmesi halinde menfi tespit davası istirdat davasına dönüşür. Bu durumda mahkemece davacının menfi tespit talebi yönünden işin esasına girilerek İİK'nun 72. maddesindeki menfi tespit ve istirdat davası ile ilgili hükümler gözetilerek bir karar verilmesi gerekirken olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması doğru değildir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 17.11.2011 gününde oybirliğiyle karar verildi.
