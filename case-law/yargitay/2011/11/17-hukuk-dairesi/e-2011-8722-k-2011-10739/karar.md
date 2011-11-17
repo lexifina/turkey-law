@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2011/8722 E. , 2011/10739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 16.000 TL hasar bedelinin sigortalıya ödendiğini, davalı aracının trafik sigortasından 2.000 TL tahsil edildiğini, davalının kaza tesbit tutanağına göre 8/8 oranında kusurlu olduğunu, davalı ve dava dışı araç işleteni aleyhine, Yalova İcra Müdürlüğünün 2005/3068 sayılı dosyasında 14.000 TL asıl alacak ve ferileri yönünden icra takibi yapıldığını, davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına ve inkar tazminatına karar verilmesini talep etmitir.
+Davalı duruşmalara katılmadığı gibi davaya yazılı olarakta cevap vermemiştir.
+Mahkemece, davanın kısmen kabulü ile Yalova İcra Müdürlüğünün 2005/3068 sayılı dosyasındaki icra takibinin 6.000 TL asıl alacak ve 3.710,67 TL işlemiş faiz olmak üzere toplam 9.710,67 TL.lık kısmı hakkında davalı borçlunun itirazının iptali ile takibin devamına inkar tazminatı talebinin reddine karar verilmiş; hüküm, davacı Birlik Sigorta A.Ş vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava itirazın iptali şeklinde TTK.nun 1301.maddesine dayanılarak açılan rücuen tazminat istemine ilişkindir.
+BK.nun 50,51. maddelerinde düzenlenen müteselsil sorumlulukta, kural olarak borçlulardan herbiri BK.nun 141,142.maddeleri gereğince borcun tamamından sorumludurlar. Nitekim 2918 sayılı KTK.nun 88 maddesinde bir motorlu aracın katıldığı kazada bir 3. kişinin uğradığı zarardan dolayı birden fazla kişi tazminatla yükümlü bulunuyorsa, bunların müteselsil olarak sorumlu tutulacağı hüküm altına alınmıştır. Zarar gören dilerse sorumlulardan birisine dilerse hepsine veya bir kısmına karşı dava açabilir. BK.nun 146.maddesi uyarınca sorumluların iç ilişkide kusur oranına göre birbirlerine rücu haklarıda mevcuttur.
+Somut olayda davacı icra takibini tam kusura ve teselsül hükümlerine dayanarak yapmış ve davalının itirazı üzerine eldeki davayı açmıştır. Kusur durumu hakkında Adli Tıp Kurumundan alınan raporda dava dışı 3. aracın sürücüsüne de kusur verilmiş ise de, müteselsil sorumluluk hükümlerine göre bu kaza sonucu meydana gelen davacıya kasko sigortalı araçtaki hasarın tamamından davalının sorumlu tutulması gerekirken yazılı olduğu biçimde %50 kusur oranına isabet eden tazminattan sorumlu tutulması doğru görülmemiştir.
+SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı Birlik Sigorta A.Ş vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacı ... şirketine geri verilmesine 17.11.2011 tarihinde oybirliğiyle karar verildi.
