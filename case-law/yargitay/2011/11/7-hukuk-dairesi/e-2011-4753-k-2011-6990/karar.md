@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4753 E. , 2011/6990 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 01.01.2011 günü belirlenen saatte temyiz eden müdahil ... vekili Av.... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyaki belgeler incelendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından müdahil ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 10.50 TL harcın istek halinde müdahil ...'na iadesine, 17.11.2011 gününde oybirliği ile karar verildi.
