@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17636 E. , 2011/3694 K.
+
+"İçtihat Metni" Zorla kaçırıp alıkoyma suçundan sanıklar ..., ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair, Denizli 1.Ağır Ceza Mahkemesinden verilen 14.07.2009 gün ve 2009/221 Esas, 2009/296 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 18.11.2011 tarihinde oybirliğiyle karar verildi.
