@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/15798 E. , 2011/21823 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memura yalan beyanda bulunmak
+HÜKÜM : 765 sayılı TCK'nun 343/2, 647 sayılı Yasanın 4, 5 ve 6. maddeleri gereğince 2.673.000.000TL Ağır para cezası ile cezalandırılmasına ve ertelenmesine ilişkin.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddelerin hükmü karşısında; sanığa yüklenen “resmi evrak tanzimi sırasında memura yalan beyanda bulunmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 17.01.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve üst Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 18.11.2011 gününde oybirliğiyle karar verildi.
