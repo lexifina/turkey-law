@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/19388 E. , 2011/3665 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Aliağa Asliye Ceza Mahkemesinden verilen 12.05.2009 gün ve 2008/291 Esas, 2009/439 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün temyizinden sonra mahkemisince verilen hükmün bütün sonuçlarıyla birlikte ortadan kaldırılmasına dair 21.05.2009 tarihli Ek Kararın hukuki değerinin bulunmadığı kabul edilmiştir.
+Hakim tarafından havale edilen 20.05.2009 tarihli dilekçesiyle katılan vekilinin şikâyetten vazgeçtiği anlaşıldığından, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1, 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının DÜŞMESİNE, 18.11.2011 tarihinde oybirliğiyle karar verildi.
