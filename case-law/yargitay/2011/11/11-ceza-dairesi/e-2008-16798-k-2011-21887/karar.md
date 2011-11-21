@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2008/16798 E. , 2011/21887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği,Dolandırıcılık,Memura yalan Beyan
+HÜKÜM : 5237 s.lı TCK nun 204/1-3,43,62, md.si gereiğince 3 yıl 1 ay 15 gün hp.
+5237 s.lı TCK nun 206/1,62,52/2.md.lerigereğnce 300 ytl APC .
+765 s.lı TCK nun 504/1,61,522,59,81,72, 647 s.y.nın 4.md.leri gereğince 859 ytl APC ile cezalandırılmasına dair.
+
+I-Sanık müdafiinin resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Hükümde gösterilmemiş ise de kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olan 5237 sayılı TCK.nun 53. maddesinin 1. fıkrasında yazılı hak yoksunluğunun infazda gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere göre, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş; 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün istem gibi ONANMASINA,
+II-Sanık müdafiinin memura yalan beyanda bulunmak ve dolandırıcılığa eksik teşebbüs suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri hükmü karşısında; sanığa yüklenen “memura yalan beyanda bulunmak ve dolandırıcılığa eksik teşebbüs” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde
+yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son usuli işlem olan mahkumiyet hükmünün kurulduğu 09.05.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 21.11.2011 gününde oybirliğiyle karar verildi.
