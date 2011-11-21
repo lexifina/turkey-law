@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/12324 E. , 2011/12161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 07/12/1998 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/06/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava ve birleşen dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, asıl davanın kabulüne, birleşen davanın ise zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Davaya konu olay, 14/07/1998 tarihinde meydana gelmiş; birleştirilen dava ise 07/02/2006 tarihinde açılmıştır. Davacının yaralanmasının niteliği ve derecesi 22/10/2004 günlü raporla belirlenmiş olup; rapor, 10/02/2005 günlü oturumda okunmak suretiyle davacı tarafından öğrenilmiştir. Davacının yaralanması itibariyle gelişen durum söz konusu olup; maluliyet durumu da 10/02/2005 gününde öğrenilmiştir. Şu durumda, 2918 sayılı Yasa'nın 109. ve BK'nun 60. maddesinde düzenlenen zamanaşımı süreleri dolmamıştır. Mahkemece, birleşen davanın da esasının çözümlenmesi gerekir. Karar, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 21/11/2011 gününde oybirliğiyle karar verildi.
