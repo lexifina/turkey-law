@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/3660 E. , 2011/15557 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İskenderun 1. Asliye Hukuk Mahkemesi’nce verilen 17/12/2009 tarih ve 2007/128-2009/338 sayılı kararın Yargıtayca incelenmesi davalılar İsdemir A.Ş. Çalışanlar Yardımlaşma Sandığı Vakfı ve Erdemir A.Ş. vekilleri tarafından ayrı ayrı istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin çalışanı bulunduğu İsdemir A.Ş.’nin davalı Erdemir A.Ş.’ye devri ile ilgili olarak Özelleştirme Yüksek Kurulu’nca şirketin %11 payının çalışanlarına bedelsiz olarak dağıtılması kararı alındığını ve bu amaçla davalı vakfın kurulduğunu, ancak bu konuda çıkarılan yönetmelikte hisse senetlerine sadece 01.06.2002 tarihinde İsdemir’de çalışanların hak kazanacağı hükmüne yer verilerek müvekkillerinin yararlandırılmadığını ileri sürerek, muarazanın giderilmesini ve bedelsiz hisselerden müvekkillerinin de hak sahibi olduğunun tesbitini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, bir kısım davacının 08.02.2001 tarihinde ve sonrasında İsdemir A.Ş.’de çalışıyor oldukları, bir kısım davacıların taşeron işçisi statüsünde oldukları, ancak bu durumda olan kişilerin aslında İsdemir A.Ş.’nin işçisi olduklarına ilişkin kesinleşmiş adli ve idari yargı kararlarının bulunduğu, bu nedenle taşeron işçi statüsündeki davacıların da 08.02.2001 tarihinde İsdemir A.Ş. çalışanı oldukları gerekçesiyle davanın kabulüne ve davacıların hisse devir sözleşmesinde belirtilen %11 bedelsiz intifa senedinden yararlanma hakkının bulunduğunun tesbitine, davalı ... hakkında açılan davanın ise reddine karar verilmiştir.
+Kararı, davalılar İsdemir A.Ş. Çalışanları Yardım Sandığı Vakfı ve Erdemir A.Ş. vekilleri ayrı ayrı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar İsdemir A.Ş. Çalışanlar Yardımlaşma Sandığı Vakfı ve Erdemir A.Ş. vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar İsdemir A.Ş. Çalışanlar Yardımlaşma Sandığı Vakfı ve Erdemir A.Ş. vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,25 TL temyiz ilam harcının temyiz edenden alınmasına, 21.11.2011 tarihinde oybirliğiyle karar verildi.
