@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/604 E. , 2011/7092 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 125 ada 22 parsel sayılı 22.334 m2 yüzölçümündeki taşınmaz dava dışı 125 ada 1 parsel sayılı taşınmaza uygulanan tapu kayıt miktar fazlası olarak tarla niteliği ile davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 125 ada 22 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 24,00 TL harcın davacı ...’dan alınmasına, 21.11.2011 gününde oybirliği ile karar verildi.
