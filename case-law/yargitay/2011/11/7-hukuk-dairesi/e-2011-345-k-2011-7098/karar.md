@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/345 E. , 2011/7098 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 29 parsel sayılı 449,68 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... dava konusu taşınmazın kamu malı niteliğinde mera olduğunu öne sürerek, davacı ... ise kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece davacı ...'un davasının reddine, davacı ... Kişiliğinin davasının kabulüne, dava konusu 101 ada 29 parsel sayılı taşınmazın kışlak olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davacı ... ve davalı ... tarafından ayrı ayrı temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde kışlak olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ... ve davalı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın ayrı ayrı hükmü temyiz eden davacı ve davalı taraftan alınmasına, 21.11.2011 gününde oybirliği ile karar verildi.
