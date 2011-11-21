@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/5957 E. , 2011/23924 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’nin yapılan yargılanması sonunda; mahkümiyetine dair, Burhaniye Ağır Ceza Mahkemesinden verilen 02.03.2006 gün ve 2004/60 Esas, 2006/113 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdur S. S. ... Konut Yapı Kooperatifi ve 1163 sayılı Kooperatifler Kanunun Ek 2/son maddesi gereğince, Sanayi ve Ticaret Bakanlığı (Bilim, Sanayi ve Teknoloji Bakanlığı)'nın, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkı olduğu halde dava ve duruşmalardan haberdar edilmeden karar verildiği, gıyaplarında verilen bu hükmün ise tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığının giderilmesi ve verildiği takdirde temyiz ile cevap dilekçelerinin eklenmesinden sonra iade edilmesinin temini için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21.11.2011 tarihinde oybirliğiyle karar verildi.
