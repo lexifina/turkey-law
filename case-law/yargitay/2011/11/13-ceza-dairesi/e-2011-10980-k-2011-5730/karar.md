@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/10980 E. , 2011/5730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A) Hükümlü ... bakımından yapılan incelemede;
+Mahkemece, yaşı küçük sanıklar için 1412 sayılı CMUK'un 138 maddesi gereği atanan Av.... ... ...'ın askerlik görevini ifa etmek için görevinden ayrıldığının anlaşılması üzere; 06/10/2004 tarihli karar celsesinde sanıklar için müdafi olarak Av....'in görevlendirildiği;
+Av....'in, mahkemenin 06/10/2004 tarihli kararına karşı yöneltmiş olduğu temyiz itirazlarını, sadece sanıklardan ...'e hasrettiği; bu bakımdan, diğer sanık ... bakımından önceki hükmün kesinleştiği anlaşılarak yapılan incelemede ;
+Hükümlü ... hakkında kurulan Kayseri 1.Asliye Ceza Mahkemesinin 06/10/2004 günlü, 2004/293 - 2004/1010 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere, adı geçen hükümlü hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep halinde yada resen uyarlama yargılamasına konu edilmesinin mümkün olduğu, hükümlü hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün sanık savunmanı tarafından temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'nın 10.11.2005 günlü yazısı ile lehe Yasa değerlendirmesi yapılmak üzere mahalline iade edildiği, bozma sonrasında dosyanın yeniden ele alınıp hükümlü ... hakkında yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, Av. ...'in hükümlü ... bakımından yeniden kurulan hükme yönelik temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlü hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE,
+B) Sanık ... bakımından yapılan incelemede ;
+Sanığın üzerine atılı hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4 maddesinde belirtilen zamanaşımını kesici işlemlerden herhangi birisi gerçekleşmeden 5 yıllık asli zamanaşımının, kararın verildiği 22/05/2006 tarihinden inceleme tarihine kadar geçmiş bulunması;
+Bozmayı gerektirmiş, sanık savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 21.11.2011 gününde oybirliğiyle karar verildi.
