@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/210 E. , 2011/3791 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma ve sarkıntılık suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Karabük Ağır Ceza Ceza Mahkemesinden verilen 10.06.2008 gün ve 2005/294 Esas 2008/83 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan kaçırıp alıkoyma suçundan kurulan hükmün tebliğname gibi ONANMASINA,
+Sarkıntılık suçundan kurulan hükme ilişkin temyiz incelemesine gelince;
+Hükümden önce 19.12.2006 tarihinde yayımlanarak yürürlüğe giren 5560 sayılı Kanunun 23, 08.02.2008 tarihli 5728 sayılı Kanunun 562 ve 6008 sayılı Kanunun 7. maddeleri ile değişik 5271 sayılı CMK.nun 231. maddesi karşısında; koşulların varlığı halinde hükmün açıklanmasının geri bırakılıp bırakılmayacağının mahkemece karar yerinde tartışılmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen sarkıntılık suçundan verilen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi gereğince tebliğname gibi BOZULMASINA, 21.11.2011 tarihinde oybirliğiyle karar verildi.
