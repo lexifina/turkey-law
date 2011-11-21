@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14476 E. , 2011/3702 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair, Niğde Ağır Ceza Mahkemesinden verilen 24.11.2010 gün ve 2010/102 Esas, 2010/277 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 21.11.2011 tarihinde oybirliğiyle karar verildi.
