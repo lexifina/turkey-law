@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20473 E. , 2011/3930 K.
+
+"İçtihat Metni" Karşılıksız çek keşide etmek suçundan sanık ... yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 2. Asliye Ceza Mahkemesinden verilen 14.07.2009 gün ve 2009/263 Esas, 2009/846 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından havale edilen 05.11.2010 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6 ve CMK.nun 223/8. maddeleri gereğince DÜŞMESİNE, 21.11.2011 tarihinde oybirliğiyle karar verildi.
