@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/251 E. , 2011/7088 K.
+
+"İçtihat Metni"
+1-Davacı ...’in tutunduğu Nisan 1314 tarih ve 25 sicilden gelen 13.11.1996 tarih ve 21 sayılı tapu kaydının tesisinden itibaren tüm tedavülleri, dayanağı belgeler ve varsa haritalarıyla birlikte Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2-Davacı ...’in tutunduğu 13.11.1996 tarih ve 21 sayılı tapu kaydının geldisi Nisan 1314 tarih 25 sayılı kök tapu kaydı ve tedavüllerinin kadastro çalışmaları sırasında herhangi bir taşınmaza uygulanıp uygulanmadığı, uygulanmışsa uygulandığı taşınmazlara ait onaylı kadastro tutanak örneklerinin Kadastro Müdürlüğünden, kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+3-... tarafından davalı ... aleyhine dava konusu 378 ada 33 parsel sayılı taşınmazla ilgili açtığı tapu iptal ve tescil davasına ait ilam örneğinin Tapu Sicil Müdürlüğünden, ilgili dosyasının da mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.11.2011 gününde oybirliği ile karar verildi.
