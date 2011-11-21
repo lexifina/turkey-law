@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/3506 E. , 2011/5570 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 22/3, 62, 53/6, 63. maddeleri uyarınca mahkûmiyet, sürücü belgesinin geri alınmasına dair.
+
+Taksirle öldürme suçundan sanık hakkında kurulan mahkumiyet hükmü Sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+02.06.2006 günü saat 22.00 sıralarında, sevk ve idaresindeki minübüsle içinde 7-8 yolcu bulunan sanığın, 205 promil alkollü olarak, önünde seyreden motosiklete arkadan çarparak, motosikleti sürüklediği, yolcuların ikazlarına rağmen bir süre daha aracının tamponuna motosiklet takılı bir durumda yoluna devam ettiği, araçtan inen yolcuların, yaralıya müdahale etmek veya ambulans çağırmak yönündeki ısrarlarını da dinlenmeyip, yolcuları araca bindirerek tekrar yoluna devam ettiği, 02.06.2006 tarihinde gerçekleşen bu kaza nedeniyle hastanede tedavi altına alınan Mete Böceoğlu'nun çarpmanın etkisiyle 07.06.2006 tarihinde vefat ettiği, bu şekilde önceden gerçekleştirdiği davranışla başkalarının hayatı için bir tehlike oluşturan sanığın, öngelen tehlikeli fiilden kaynaklanan neticeyi önleme yükümlülüğü doğduğu halde, yaralanan kişiyi bir an önce tedavi ettirmenin arayışına girmek yerine, olay yerinden uzaklaşmak ve müdahale etmek isteyenlere de engel olmak suretiyle yükümlülüğünü yerine getirmediği, meydana gelen ölümden 5237 sayılı TCK'nın 83. maddesi uyarınca sorumlu tutulması ve hukuki durumunun buna göre tayini ve delilleri değerlendirme yetkisinin Ağır Ceza Mahkemesine ait olduğu gözetilmeksizin, yargılamaya devamla sanığın taksirle öldürme suçundan mahkûmiyetine karar verilmesi,
+İsabetsiz olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21/11/2011 tarihinde oybirliğiyle karar verildi.
