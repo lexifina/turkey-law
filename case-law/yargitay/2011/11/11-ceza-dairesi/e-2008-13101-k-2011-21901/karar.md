@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/13101 E. , 2011/21901 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık- Dolandırıcılık
+HÜKÜM : 1- ...: 765 sayılı TCK. 491/3, 522, 81/1-3, 59.md. 3 ay 11 gün hp.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yapılan yargılama sonunda sanıklara yüklenen “hırsızlık, nitelikli dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların mahkumiyetine karar verildiği 16.03.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, o yer Cumhuriyet savcısı ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçlardan açılan kamu davalarının gerçekleşen asli dava zamanaşımları nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 21.11.2011 gününde oybirliğiyle karar verildi.
