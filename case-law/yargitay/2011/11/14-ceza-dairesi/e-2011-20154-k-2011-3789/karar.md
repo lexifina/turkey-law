@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20154 E. , 2011/3789 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 1. Asliye Ceza Mahkemesinden verilen 29.04.2009 gün ve 2009/501 Esas, 2009/436 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından 07.04.2010 tarihinde görülerek havale edilen dilekçesiyle katılanın şikâyetten vazgeçtiği anlaşıldığından hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMUK.nun 223/8. maddeleri gereğince DÜŞMESİNE, 21.11.2011 tarihinde oybirliğiyle karar verildi.
