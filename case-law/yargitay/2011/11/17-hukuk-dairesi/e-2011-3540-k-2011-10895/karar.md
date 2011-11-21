@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3540 E. , 2011/10895 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuan tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline kasko poliçesi ile sigortalı olan araca davalıların maliki ve sürücüsü oldukları aracın çarparak ağır şekilde hasarlanmasına ve hurdaya ayrılmasına neden olduğunu, sigorta bedeli 37.750 TL'nin müvekkili tarafından sigortalısına ödendiğini, sigortalı aracın sovtaj değeri 15.750 TL ile davalılara ait aracın trafik sigortasından tahsil edilen 15.000 TL'nin tenzil edilmesi ile müvekkilinin 7.000 TL zararının olduğunu, davalı sürücünün olayda %100 kusurlu olduğunu iddia ederek, 7.000 TL tazminatın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, talep edilen tazminatın fahiş olduğunu, olayda müvekkili sürücünün tamamen kusurlu olduğu iddiasını kabul etmediklerini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü 7.000 TL tazminatın ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 415,80 TL peşin harcın onama harcına mahsubuna 21.11.2011 gününde oybirliğiyle karar verildi.
