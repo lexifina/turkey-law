@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4940 E. , 2011/7080 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, kadastro tespitine itiraz davasıdır. Tespit davacı Hazine lehine yapılmıştır. Davacı Hazine Kadastro Müdürlüğü aleyhine dava açmıştır. Mahkemece davacının davasının feragat nedeniyle reddine karar verilmiş ise de 4353 sayılı Yasa gereğince Mal Müdürlerinin yetkili merciden izin almadan davadan feragat yetkisi bulunmamaktadır. Hal böyle olunca davanın feragat nedeniyle reddine karar verilmesi isabetsizdir. Ne var ki, tespitin davacı lehine yapıldığı dikkate alındığında, kişinin kendi aleyhine dava açmakta hukuki yararı bulunduğundan söz edilemeyeceğinden, davanın bu nedenle reddi gerektiği gözetildiğinde davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile gerekçesinde isabet bulunmayan, sonucu bakımından doğru hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.11.2011 gününde oybirliği ile karar verildi.
