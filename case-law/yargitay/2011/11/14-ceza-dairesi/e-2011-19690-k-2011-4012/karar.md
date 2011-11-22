@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19690 E. , 2011/4012 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...’un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 1. Asliye Ceza Mahkemesinden verilen 10.06.2009 gün ve 2009/191 Esas, 2009/625 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen hükümlerin sanığa 24.06.2009 tarihinde tebliğ edildiği halde sanık tarafından CMUK.nun 310. maddesinde öngörülen yedi günlük süreden sonra 06.07.2009 tarihinde temyiz edildiğinden, süresinde yapılmayan temyiz isteminin 1412 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi gereğince REDDİNE, 22.11.2011 tarihinde oybirliğiyle karar verildi.
