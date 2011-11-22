@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/15735 E. , 2011/6025 K.
+
+"İçtihat Metni"
+
+Hırsızlık malını bilerek satın almak suçundan sanık ... hakkında yapılan yargılama sonunda, Sulh Ceza Mahkemesince kurulan hüküm temyiz olunmaksızın kesinleşmiş olduğundan bu hususta yeniden hüküm verilmesine yer olmadığına ilişkin Konya Ereğli 1. Asliye Ceza Mahkemesinin 13/12/2007 tarihli ve 2006/322 esas, 2007/572 sayılı kararına karşı Adalet Bakanlığının 05.11.2009 tarih ve 2009/12687/62349 sayılı kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyasının Yargıtay C.Başsavcılığının 07.12.2009 tarih ve 2009/259604 sayılı tebliğnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre, sanık ... hakkında hırsızlık malını bilerek satın almak suçundan verilen Konya Ereğli Sulh Ceza Mahkemesinin 30/04/2003 tarihli ve 2003/51 esas, 2003/235 sayılı kararının temyiz incelemesi sonucu Yargıtay 7. Ceza dairesinin 28/02/2006 tarihli ve 2005/1551 esas, 2006/911 sayılı ilâmı ile 01/06/2005 tarihinde yürürlüğe giren yeni ceza kanunu yönünden lehe kanun değerlendirmesi için bozulmasına karar verilmiş olması karşısında, Yargıtay bozma ilâmı sonrası yeniden hüküm kurulması gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK.nun 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile hırsızlık malını bilerek satın almak suçundan sanık ... hakkında Konya Ereğli 1. Asliye Ceza Mahkemesinin 13.12.2007 tarih 2006/322 Esas 2007/572 karar sayılı kararının 5271 sayılı CMK'nun 309.maddesi gereğince BOZULMASINA, mahkemesince yeniden yargılama yapılarak bozma doğrultusunda karar verilmesine, 22.11.2011 gününde oybirliğiyle karar verildi.
