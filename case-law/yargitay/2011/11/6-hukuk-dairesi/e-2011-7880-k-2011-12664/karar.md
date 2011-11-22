@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/7880 E. , 2011/12664 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava,feshi ihbar sebebiyle kiralananın tahliyesi ve ödenmeyen kira alacağının tahsili istemlerine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından ve faize ilişkin olarak da davacı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere ve hükmün dayandığı gerekçelere bozma ilamı doğrultusunda karar verilmiş olmasına göre; davalı vekilinin hükmün esasına yönelik, davacı vekilinin ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Ancak davaya konu asıl alacak miktarı olan 16.327,71 TL'nin dava tarihinden itibaren yasal faiziyle birlikte tahsiline karar verilmesi gerekirken, mahkemece ıslah tarihinden itibaren yasal faizi ile birlikte davalıdan alınmasına karar verilmesi doğru değil ise de, bu yüzden hükmün bozularak yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasının birinci bendindeki "ıslah" kelimesinin çıkartılarak yerine "dava" ibaresinin eklenerek 6100 Sayılı HMK.'ya 6217 Sayılı Kanunla eklenen geçici 3. Maddesi hükmü gözetilerek HUMK.'nun 438. maddesi gereğince davacı vekilinin temyiz itirazlarının kabulü ile hükmün bu düzeltilmiş şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz eden davalıdan alınmasına, aşağıda yazılı temyiz harcının temyiz eden davacıya iadesine, 22.11.2011 tarihinde oybirliğiyle karar verildi.
