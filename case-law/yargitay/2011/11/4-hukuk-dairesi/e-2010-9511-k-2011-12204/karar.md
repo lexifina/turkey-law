@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/9511 E. , 2011/12204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... İl Müdürlüğü vekili Avukat ... ve Avukat ... tarafından, davalı ... aleyhine 19/09/2007 gününde verilen dilekçe ile spor payının ödenmemesi nedeniyle yapılan icra takibine itirazın iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/02/2010 günlü kararın Yargıtay’ca incelenmesi davacı ... davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davacı ... Genel Müdürlüğüne izafeten Gençlik ve Spor İl Müdürlüğü tarafından, davalı ... aleyhine açılan %1'lik spor payının ödenmesine ilişkin icra takibine itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı ... davalı tarafından temyiz edilmiştir.
+3533 sayılı Kanun'un 1. maddesine göre genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyelere yahut özel idarelere ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adli yargının görevi içinde bulunanlar o kanunda yazılı tahkim usulüne göre çözümlenir.
+Tarafların sıfatı gereği aralarındaki uyuşmazlığın tahkim usulüne göre çözümlenmesi gerektiği gözetilerek sözü edilen yasa hükmü uyarınca dava dilekçesinin görev yönünden reddine karar verilmesi gerekirken işin esasının incelenmiş olması usul ve yasaya aykırı olup kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer yönlerin şimdilik incelenmesine yer olmadığına ve temyiz eden taraflardan peşin alınan harçların istekleri halinde geri verilmesine 22/11/2011 gününde oybirliğiyle karar verildi.
