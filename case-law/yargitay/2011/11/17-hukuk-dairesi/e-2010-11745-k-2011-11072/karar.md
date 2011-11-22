@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2010/11745 E. , 2011/11072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 20.000 TL manevi ve 30.000 TL destek, davacı ... için 20.000 TL manevi ve 20.000 TL destek tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen (davalı ... sadece maddi tazminattan poliçe limiti ile sınırlı sorumlu olarak) tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, davacılar için 5.000'er TL manevi ve 11.336'er TL destekten yoksun kalma tazminatının 20.2.2004 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan (davalı ... sadece maddi tazminattan ve limit ile sorumlu olarak) tahsiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma ve manevi tazminat istemine ilişkindir.
+Davalı ... vekili, davacıların desteğinin araçta hatır için taşındığını, mahkemece dinlenen tanıklarda davacı ...'e ait aracın bedelsiz olarak hatır için alındığını ifade etmiş olmasına rağmen mahkemece bu konular değerlendirilmeden yazılı şekilde karar verilmiştir.
+Hatır taşımaları bir menfaat karşılığı olmadığından, bu gibi taşımalarda BK.nun 43. maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. Bu itibarla, öncelikle bu savunma üzerinde durularak, mahkemece taşımanın hatır için olup olmadığı, tarafların yakınlığı, varsa hatır için taşımanın kimin arzusu ve ne amaçla yapıldığı, yani olayın özel şartları gözönüne alınarak araştırılmalı, hatır taşıması olduğunun anlaşılması halinde bilirkişi tarafından hesaplanan destekten yoksun kalma tazminatından uygun oranda indirim yapıldıktan sonra poliçe limiti dikkate alınarak karar verilmesi gerekir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle aynı davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'ye geri verilmesine 22.11.2011 gününde oybirliğiyle karar verildi.
