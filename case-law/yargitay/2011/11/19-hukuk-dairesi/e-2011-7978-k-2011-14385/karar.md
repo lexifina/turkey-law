@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7978 E. , 2011/14385 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1- ... vek. Av. ...aralarındaki birleşen menfi tespit davası hakkında Ankara 6. Asliye Ticaret Mahkemesinden verilen 20.04.2011 gün ve 103/172 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılardan... gelmiş, diğer davalı taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan asiller ve avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Heyetçe incelenmesine gerek görülen dava konusu senet ve dayanağı Ankara 14. İcra Müdürlüğü'nün 2010/3984 esas sayılı takip dosyası ile cezai şartın tahsili istemine ilişkin Ankara 3. Asliye Hukuk Mahkemesi'nin 2010/87 E. sayılı dava dosyasının (dayanağı icra takip dosyasının da) onaylı örneklerinin birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 22.11.2011 gününde oybirliğiyle karar verildi.
