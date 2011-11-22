@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/9015 E. , 2011/11809 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av.... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi kurulu raporu hükme yeterli değildir.
+Şöyle ki;
+1-Tüm araştırmalara karşın kamulaştırılan taşınmazın bulunduğu il veya ilçede uygun emsal bulunamaması halinde, benzer sosyo-ekonomik özellikte olması kaydıyla, emsalin civar il ve ilçelerde yer alan taşınmazlar arasından seçilebileceği Yargıtay’ın yerleşmiş uygulamalarından olmakla birlikte, Silifke gibi gelişmiş ve taşınmaz alım satımının çok olduğu bir ilçede uygun emsal bulunamayacağı kabul edilemeyeceğinden bilirkişi kurulunun raporunda emsalin komşu ilçe olan Gülnar'dan seçilmiş olması ve buna göre değerlendirme yapılması,
+2-Emsal taşınmaza ait tapu kayıt örneğinin dosyaya getirtilip raporun denetlenmesi gerektiğinin düşünülmemiş olması,
+3-Kamulaştırılan taşınmazın tapu kaydında mevcut olan ipoteğin tespit edilen kamulaştırma bedeline yansıtılması gerektiğinin düşünülmemesi,
+4-Dava konusu taşınmaz üzerindeki seranın plastik olduğu belirlendiğine göre ilçe tarım müdürlüğünden birim fiyatı sorulup buna göre değerinin tespiti gerekirken Bayındırlık Bakanlığı yapı yaklaşık birim fiyat listesindeki birinci sınıf yapı kabul edilerek enkazın mal sahibine bırakılıp bırakılmadığı da araştırılmadan değer biçilmesi,
+5-13.07.2010 tarihinde yürürlüğe giren 6001 sayılı ... Teşkilat ve Görevleri Hakkındaki Kanun'un 22.maddesinin (1) nolu bendi “Genel Müdürlük, görev alanına giren her türlü karayolunun yapımı, geliştirilmesi, çevresinin korunması ve düzenlenmesi ve/veya tesislerin yapımı için gerekli taşınmazları kamulaştırma yetkisine sahiptir” hükmünü ve aynı Kanunun Geçici 1. maddesinin (5) nolu bendi ise "Genel Müdürlüğün mülkiyetinde iken 5018 Sayılı Kanunun Geçici 12. maddesi gereğince Hazineye devredilen taşınmazlardan satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyeti, bu Kanunun yayımı tarihinden itibaren üç ay içinde Genel Müdürlüğe devredilir” hükmünü içermekte olup, bu yasal düzenlemeye göre kamulaştırılan taşınmazın davacı ... adına tesciline karar verilmesi gerektiğinin dikkate alınmaması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı ve davacı yararına takdir edilen 825,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa, davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 22.11.2011 gününde oybirliğiyle karar verildi.
