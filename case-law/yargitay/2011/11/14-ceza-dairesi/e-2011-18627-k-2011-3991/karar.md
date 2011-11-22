@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18627 E. , 2011/3991 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Konya 6. Asliye Ceza Mahkemesinden verilen 24.04.2009 gün ve 2009/210 Esas, 2009/415 karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından havale edilen 23.03.2010 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6. ve CMUK.nun 223/8. maddeleri gereğince DÜŞMESİNE, 22.11.2011 tarihinde oybirliğiyle karar verildi.
