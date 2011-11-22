@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/11087 E. , 2011/24070 K.
+
+"İçtihat Metni"
+
+Bilişim sistemlerinin kullanılması suretiyle haksız çıkar sağlamak ve bilişim sistemlerinin kullanılması suretiyle hırsızlık suçlarından sanık ...’ın yargılanması sırasında; İstanbul 2. Ağır Ceza Mahkemesi ile Şişli 2. (İstanbul 25.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225. maddesi ve İstanbul 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Şişli 2. (İstanbul 25.) Asliye Ceza Mahkemesinin 03.06.2008 gün ve 2007/1004 E. 2008/756 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, HSYK.nun 12.07.2011 gün ve 233 sayılı kararıyla Şişli ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın Şişli 2. Asliye Ceza Mahkemesi yerine kurulan İstanbul 25. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.11.2011 tarihinde oybilriğiyle karar verildi.
