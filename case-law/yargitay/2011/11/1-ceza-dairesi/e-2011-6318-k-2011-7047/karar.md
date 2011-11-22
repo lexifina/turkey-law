@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6318 E. , 2011/7047 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/138011
+
+...'yı kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanık ... Balta'nın üzerine atılı suçtan beraatine ilişkin (ÖDEMİŞ) Ağır Ceza Mahkemesinden verilen 09.11.2010 gün ve 293/283 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık ... müdafii ile müdahiller vekili taraflarından da istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız, müdahillerin temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, sanık ... Balta'nın öldürme suçu ile ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığından beraatine karar verilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin haksız tahrik hükümlerinin uygulanması gerektiğine, delillerin takdirinde hata edildiğine vesaireye yönelen, müdahiller vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında kurulan mahkumiyet hükmü ile sanık ... hakkında kurulan beraat hükmünün tebliğnamedeki düşünce gibi ONANMASINA, 22.11.2011 gününde oybirliğiyle karar verildi.
