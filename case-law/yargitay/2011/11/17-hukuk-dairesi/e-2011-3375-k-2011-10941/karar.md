@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3375 E. , 2011/10941 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 22.11.2011 Salı günü davacı ... AŞ vekili Avukat ... ile davalı ... vekili Avukat ... geldiler. Diğer davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili davalı ...’ın müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazları diğer davalıya sattığını öne sürerek yapılan tasarrufların iptalini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece aciz belgesi ibraz edilmemesi nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, İİK.nun 277 ve devamı maddelerine dayalı tasarrufun iptali istemine ilişkin olup, bu tür davaları elinde kat'i (İİK.nun 143.md) yada geçici (İİK.nun 105.md) aciz belgesi bulunan alacaklılar açabilir. Bu husus davanın görülebilme koşulu olup mahkemece re'sen (kendiliğinden) gözönüne alınması gerekir. Aciz belgesinin dava açılmadan dava açıldıktan sonra veya temyiz aşamasından ve hatta hükmün Yargıtay'ca onanmasından veya bozulmasından sonra bile sunulma olanağı vardır. Somut olayda davacı alacaklı tarafından İİK.nun 143. maddesi uyarınca kesin aciz belgesi ibraz edilmemiş ise de davacının dayanağı İstanbul 13. icra müdürlüğünün 2009/26395 sayılı takip dosyasında 11.11.2009 tarihinde borçlu davalının adresinde yapılan haciz sırasında haciz konulan malların belirlenen değerine göre borcu karşılamaktan uzak oldukları gibi yine aynı icra dosyasında yapılan araştırmada borçlunun borcuna yetecek haczi kabil malı da bulunamamıştır. Bu durumda borçlu davalı ...’ın aciz halinde olduğu ve dava şartının gerçekleştiği düşünülerek tarafların delilleri toplandıktan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken yazılı olduğu üzere karar verilmiş olması doğru bulunmamıştır.
+SONUÇ: Davacı vekilinin temyiz itirazları yerindedir. Kabulü ile hükmün yukarıda açıklanan nedenlerden ötürü BOZULMASINA ve 825,00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacıya verilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 22.11.2011 tarihinde oybirliğiyle karar verildi.
