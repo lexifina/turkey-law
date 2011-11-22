@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2011/8025 E. , 2011/12936 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu yapılan taşınmazın paydaşlarından ... Ünye Sulh Hukuk Mahkemesi'nin 10.02.2011 tarih 2010/1567 Esas, 2011/141 Karar sayılı ilamı ile Medeni Kanun'un 405.maddesi gereği vasi atandığı dosyaya davacı tarafından karardan sonra ibraz edilen vesayet kararından anlaşılmıştır. Medeni Kanun'un 405.maddesi gereğince kendisine vasi atanan kişinin hukuki ehliyeti bulunmadığından, kendisine yapılan tebligatın geçerli olduğundan bahsedilemez. Mahkemece adı geçen davalıya atanan vasinin davaya dahil edilerek taraf teşkilinin sağlanması ve bundan sonra işin esası hakkında hüküm kurulması gerekirken yazılı şekilde karar verilmesi doğru olmadığı gibi ... ve ... tapuda paydaş olmasına rağmen davaya dahil edilmedikleri, sadece ... davalı olarak gösterildiği, davalı ... ile bu paydaşların aynı şahıs olup olmadığı üzerinde durulmaması da doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 22.11.2011 tarihinde oybirliğiyle karar verildi.
