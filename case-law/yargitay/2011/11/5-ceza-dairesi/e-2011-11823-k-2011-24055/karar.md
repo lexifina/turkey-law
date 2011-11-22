@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/11823 E. , 2011/24055 K.
+
+"İçtihat Metni"
+
+5682 sayılı Pasaport Kanunun 34. maddesine aykırılık suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yargılanmaları sırasında; ... 2. Sulh Ceza Mahkemesi ile Çatalca Sulh Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Hadımköy ilçesinin teşkilatlanma tarihinin 01.01.2009 olmasına ve ... 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatalca Sulh Ceza Mahkemesinin 31.07.2008 gün ve 2006/336 E. 2008/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.11.2011 tarihinde oybirliğiyle karar verildi.
