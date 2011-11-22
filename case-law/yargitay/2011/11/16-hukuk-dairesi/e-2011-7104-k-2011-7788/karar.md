@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7104 E. , 2011/7788 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... İCRA MAHKEMESİ
+
+Ticaret şirketi yetkililerinin alacaklıları zarara uğratmak kastiyle ticari işletmenin borcunu kısmen ya da tamamen ödememesi suçundan sanıklar ... ve ...'nun beraatlerine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme, raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıkların üzerine atılı bulunan ve İİK'nun 333/a maddesinde yaptırıma bağlanan ticari işletmeyi hukuken veya fiilen yöneten yetkilinin, alacaklıları zarara uğratmak kastiyle ticari işletmenin borcunu kısmen ya da tamamen ödememesi suçunun oluşabilmesi için, takibin kesinleştiği tarih itibariyle ticari işletmenin borcu ödeme gücüne sahip olması ve işletmeyi hukuken veya fiilen yönetim yetkisine sahip olan sanıkların alacaklıları zarara uğratma kastiyle şirket borcunu kısmen ya da tamamen ödememesi gerekmektedir. Somut olayda 02.04.2009 tarihinde takibin kesinleştiği ve mahkemece yaptırılan bilirkişi incelemesine göre 2009 yılı içerisinde borçlu şirketin aktifinin pasifinden fazla ve borcu ödeme gücüne sahip olduğunun belirlenmesi ve mahkemece de bu durumun kabul edilmesi nedeniyle suçun oluştuğu gözetilmeksizin, aynı Yasanın 331. maddesinin birinci fıkrasında yaptırıma bağlanan alacaklıdan mal kaçırmak için mevcudunu eksiltmek suçuna ilişkin gerekçe ile sanıkların beraatlerine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün isteme aykırı olarak BOZULMASINA, 22.11.2011 gününde oybirliğiyle karar verildi.
