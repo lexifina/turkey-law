@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2011/9869 E. , 2011/11092 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat hukukuna ilişkin davada İstanbul 3. Asliye Ticaret Mahkemesi ve İstanbul 4. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dava, uçak yolculuğu sırasında daha önceden teyit edilmesine rağmen davacının sağlığı açısından sakıncalı yiyeceklerin verilmesi nedeniyle uğranılan manevi zararın tazmini istemine ilişkindir.
+İstanbul 3. Asliye Ticaret Mahkemesince, taraflar arasındaki uyuşmazlığın Tüketicinin Korunması Hakkında Kanun kapsamında kaldığı ve uyuşmazlığın çözümünde görevli mahkemenin Tüketici Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+İstanbul 4. Tüketici Mahkemesi ise, taraflar arasındaki ihtilafın taşıma hukukundan kaynaklanması nedeniyle, görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu Kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar.” hükmüne yer verilmiştir. Yasanın 3. maddesinde " Mal: Alış-verişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları " ifade eder. Satıcı, Kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişi; Tüketici ise, Bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişi olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda, davalı şirkete ait uçakla yolculuk yapıldığı sırada, davacının sağlığı bakımından zararlı yiyeceklerin ikram edilmesi nedeniyle davacı tarafın uğramış olduğu manevi zararın tazmini istenmektedir. Bu durumda taraflar arasındaki ihtilafın Türk Ticaret Kanununda düzenlenen taşıma hukukundan kaynaklandığı anlaşıldığından uyuşmazlığın Türk Ticaret Kanununun 4/1. maddesi uyarınca genel hükümlere göre Asliye Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK.’nun 21. ve 22. maddeleri (1086 sayılı HUMK'nun 25. ve 26. maddeleri) gereğince İstanbul 3. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 23.11.2011 gününde oybirliğiyle karar verildi.
