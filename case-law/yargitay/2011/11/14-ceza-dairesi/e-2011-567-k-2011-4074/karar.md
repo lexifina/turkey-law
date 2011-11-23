@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/567 E. , 2011/4074 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan dolayı sanık hakkında ceza tertibine yer olmadığına dair Adana 11. Asliye Ceza Mahkemesinden verilen 06.01.2006 gün ve 2005/1273 Esas, 2006/23 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen ceza tertibine yer olmadığına ve tedbire dair verilen karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA, 23.11.2011 tarihinde oy birliği ile karar verildi.
