@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/13911 E. , 2011/17115 K.
+
+"İçtihat Metni" ... ile Türksat Uydu Haberleşme .... A.Ş vekili avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 5.5.2010 tarih ve 126-125 sayılı hükmün Dairenin 24.1.2011 tarih ve 9682-580 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, 23.11.2011 gününde oybirliğiyle karar verildi.
