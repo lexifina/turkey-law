@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/1465 E. , 2011/24197 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'in yapılan yargılanması sonunda; mahkümiyetine dair, İstanbul 3. Ağır Ceza Mahkemesinden verilen 17.09.2009 gün ve 2004/173 Esas, 2009/332 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan basit zimmet suçunun yasa maddesinde öngörülen cezasının tutarına göre 765 sayılı TCK.nun 102/3. maddesinde belirlenen 10 yıllık asli zamanaşımı süresine tabi olduğu, ilk gıyabi tutuklama tarihi olan 27.04.1999 tarihi ile sanığın sorgusunun yapıldığı 05.08.2009 tarihi arasında bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 23.11.2011 tarihinde oybirliğiyle karar verildi.
