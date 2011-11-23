@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4127 E. , 2011/7891 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanıklar ... ve ...'ın ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç İİK'nun 333/a maddesinde; "Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde" cezalandırılacakları öngörüldüğüne göre, atılı suçun oluşumu için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olması ve şirketi hukuken veya fiilen yönetim yetkisine sahip olan sanıkların alacaklıyı zarara uğratmak kastiyle şirket borcunu ödememesi gerekir. Hal böyle olunca, takibin kesinleştiği tarih itibariyle borçlu şirketin ödeme gücüne sahip olup olmadığı hususunda şirket defter ve kayıtları ile banka hesapları üzerinde bilirkişi marifetiyle inceleme yaptırılarak sonucuna göre sanıkların hukuki durumunun takdiri gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 23.11.2011 gününde oybirliğiyle karar verildi.
