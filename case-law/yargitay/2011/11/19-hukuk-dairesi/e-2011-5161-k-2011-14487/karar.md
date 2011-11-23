@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/5161 E. , 2011/14487 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 06.02.2009
+Nosu : 420/23
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne ksımen reddine yönelik olarak verilen hükmün davalı ... ve ... vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılardan ... vekili Av.... ile davalı ... vek.Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, ... Kimya ve Sanayi Ticaret AŞ.’nin ortağı ve temsilcisi olan müvekkilinin kullanılan kredilerin teminatı olarak bono verdiğini ve ipotek tesis ettiğini, daha sonra bankanın hesabı kat ederek kredi borcunun ödenmesi amacıyla ipotekler için ipoteğin paraya çevrilmesi yoluyla takip, senetler için de icra takibi yaptığını, davalı bankanın alacağını daha sonra davalılara temlik ettiğini, ancak ipotekli taşınmazların davalı ...’ün ortağı olduğu dava dışı ... Nakliyat Şirketine alacağına mahsuben devri suretiyle borcun ödendiğini belirterek, müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı banka vekili, alacağın temlik edilmiş olması nedeniyle davanın müvekkili yönünden husumet yokluğu nedeniyle reddini savunmuştur. Diğer davalılar vekilleri davanın reddini savunmuştur.
+Mahkemece, davadan önce alacaklarını temlik eden ... ve ... Bank yönünden davanın husumet yokluğu nedeniyle reddine, BK’nun 167.maddesine göre davacının temlik edene karşı ileri sürebileceği def’ileri temellük edene karşı da ileri sürebileceği, ipotekli taşınmazların borcun çok üzerinde bir değer ile davalı ...’ın ortağı ve temsilcisi olduğu şirketlere devrinin sağlandığı, bu nedenle davacının davalılara borcunun bulunmadığını belirterek davanın kabulüne karar verilmiş, hüküm davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... ve ... vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 23.11.2011 gününde oybirliğiyle karar verildi.
