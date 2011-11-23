@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20616 E. , 2011/4101 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılamsı sonunda; atılı suçtan mahkûmiyetine dair Manavgat 1. Asliye Ceza Mahkemesinden verilen 22.01.2009 gün ve 2008/663 Esas, 2009/24 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından havale edilen 01.04.2011 tarihli dilekçesiyle katılan vekili şikayetten vazgeçmiş olduğundan hükmün BOZULMASINA, 1412 sayılı CMK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanunun 6. ve CMK.nun 223/8 maddeleri gereğince DÜŞMESİNE, 23.11.2011 tarihinde oybirliğiyle karar verildi.
