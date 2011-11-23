@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/24616 E. , 2011/18861 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanık hakkında açılan kamu davasının düşürülmesine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Önödemeye esas alınan adli para cezasının miktarına göre; hükmün 14.7.2004 ... ve 5219 sayılı Kanun ile değişik 1412 sayılı CMUK’un 305/1.maddesi gereğince temyizi mümkün bulunmadığından katılan temsilcisinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK’un 317. maddesi uyarınca REDDİNE, 23.11.2011 gününde oybirliğiyle karar verildi.
