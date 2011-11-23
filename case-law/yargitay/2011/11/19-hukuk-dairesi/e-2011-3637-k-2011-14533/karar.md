@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/3637 E. , 2011/14533 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit-senet iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ... kuruluşunda doğan müvekkilinin çocuğunun doğum sonrasında bu hastanede tedavi gördüğünü, tedavi bedelinin 1.500,-TL. olacağının söylenmesine rağmen bebeğin durumunun ağırlaşması üzerine tam teşekküllü bir devlet hastanesine nakledilmesi gerektiği belirtilerek 8.680-TL. tedavi masrafı istendiğini, müvekkilinin bebeğin bir an önce sevkinin sağlanması için 1.000,-TL. nakit ödediğini, 7.680,-TL. içinde senet vermek zorunda kaldığını, bebeğin sevkediliği hastanede davalının yanlış teşhis koyduğu ve yapılan tüm tedavilerin ters etki yaptığını öğrendiğini, senet ve nakit paranın müvekkilinden müzayaka halinde alındığını belirterek, müvekkilinin davalıya borçlu olmadığının tespitini, takibe konu senedin iptalini, 1.000,-TL. nin iadesini talep ve dava etmiştir.
+Davalı vekili, davacının sağlık hizmeti bedeli konusunda önceden bilgilendirildiğini, bebeğe yanlış tedavi uygulanmadığını savunarak davanın reddini istemiştir.
+Mahkemece; 19.06.2009 havale tarihli bilirkişi ek raporun davacı vekilince kabul edildiği, sonraki raporların davalı aleyhine olduğu gerekçesiyle davanın kısmen kabulüne, davacının takibe konulan senet dolayısıyla davalı tarafa 2.920,39,-TL. borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 23.11.2011 gününde oybirliğiyle karar verildi.
