@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/1456 E. , 2011/5800 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 765 sayılı TCK'nın 459/2-son, 59, 72, 647 sayılı Kanunun 4, 6. maddeleri uyarınca mahkumiyet, erteleme.
+
+Taksirle yaralama suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii ve katılan vekili tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin bir nedene dayanmayan ve katılan vekilinin eksik inceleme yapıldığına ilişkin temyiz itirazları yerinde görülmediğinden reddine, ancak;
+TCK’nın 459/2. maddesi gereğince temel adli para cezasının 450 TL'den fazla olamayacağının gözetilmemesi kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, mahkemenin takdiri de gözetilerek sanığın 765 sayılı TCK’nın 459/2. maddesi uyarınca 3 ay hapis 450 TL adli para, kusur nedeniyle aynı maddenin son fıkrası uyarınca 6/8 oranında indirim yapılarak 22 gün hapis 112 TL adli para, TCK'nın 59/2. maddesi uyarınca 1/6 indirim yapılarak 18 gün hapis ve 93 TL adli para cezası, 647 sayılı Kanunun 4. maddesi uyarınca hapis cezasının günlüğü 12 TL’den olmak üzere 216 TL adli para cezasıyla cezalandırılmasına, TCK'nın 72. madde gereğince aynı neviden para cezaları toplanarak 309 TL adli para cezası ile cezalandırılmasına, hükümdeki sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23.11.2011 tarihinde oybirliği karar verildi.
