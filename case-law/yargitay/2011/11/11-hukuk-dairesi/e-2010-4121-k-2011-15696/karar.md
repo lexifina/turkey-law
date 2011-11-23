@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/4121 E. , 2011/15696 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İzmir 1. Asliye Ticaret Mahkemesi’nce verilen 09.09.2009 tarih ve 2007/628-2009/375 sayılı kararın Yargıtayca incelenmesi davalı Primer Elektrik Mak. İnş. San.Tic. A.Ş., ..., ..., ... vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili , davalılardan Primer A.Ş.'nin asıl borçlusu, diğer davalıların müşterek borçlu müteselsil kefili bulundukları genel kredi sözleşmelerinden kaynaklanan borçlarını ödemediklerini, bu nedenle kredi sözleşmelerine dayalı hesapların kat edildiğini ileri sürerek, ( 5.883.046.253 ) TL. tutarındaki teminat mektubu bedelinin davalılardan tahsili ile faiz getirmeyen bir hesapta depo edilmesini, dava sırasında müvekkili tarafında ödenecek teminat mektubu bedellerinin de temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılardan ... vekili, davanın reddini savunmuştur, diğer davalılar duruşmalara katılmamış ve savunmada bulunmamıştır.
+Mahkemece, toplananan kanıtlar ve bilirkişi raporuna göre, iade olunan teminat mektupları yönünden dava konusuz kalmakla karar verilmesine yer olmadığına, davaya konu diğer teminat mektupları yönünden davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalılardan Primer A.Ş. , ..., ..., ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı Primer Elektrik Mak. İnş. San.Tic. A.Ş., ..., ..., ... vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Primer Elektrik Mak. İnş. San.Tic. A.Ş., ..., ..., ... vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 212,35 TL temyiz ilam harcının temyiz edenden alınmasına, 23.11.2011 tarihinde oybirliğiyle karar verildi.
