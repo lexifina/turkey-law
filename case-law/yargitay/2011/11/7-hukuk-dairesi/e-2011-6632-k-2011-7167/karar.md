@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6632 E. , 2011/7167 K.
+
+"İçtihat Metni"
+Dairemizin 01.06.2011 tarih, 2010/5365-2011/3667 E.K. sayılı iade kararı tam olarak yerine getirilmemiştir.
+Davalı ... Tüzel Kişiliği adına senetsizden tespit edildiği bildirilen (Kemaliye Tapu Sicil Müdürlüğü'nün 26.12.2008 tarih 2174 sayılı yazısında) taşınmazların kesinleşme tarihlerini de gösterecek şekilde tespit tutanağı suretleri, varsa dayanakları tapu kayıtları Tapu Sicil Müdürlüğünden, vergi kayıtları ilgili merciinden veya Devlet Arşivleri Genel Müdürlüğünden, davalı iseler dava dosyaları mahkemesinden getirtilerek dosyaya konulmalı, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C. Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.11.2011 gününde oybirliği ile karar verildi.
