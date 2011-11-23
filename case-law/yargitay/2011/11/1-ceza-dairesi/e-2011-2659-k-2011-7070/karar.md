@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/2659 E. , 2011/7070 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/33896
+
+...'i kasten öldürmekten sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüğüne, diğer sanıklar ..., ..., ... ile ... hakkında ...'i kasten yaralamaktan açılan kamu davalarının TCK.nun 86/2 ile 73/4 ve CMK.nun 223/1-8 maddeleri gereğince ayrı ayrı düşürülmesine ilişkin (ÇORLU) Ağır Ceza Mahkemesinden verilen 03.04.2009 gün ve 49/49 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ... ile İlhan müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Sanklar ... ve ... müdafiileri ile müdahiller vekilinin temyiz talepleri üzerine, sanıklar İlhan ve ... hakkında maktül ...'i kasten öldürme, sanıklar ..., ..., ... ve ... haklarında maktül ...'i yaralama suçlarından kurulan hükümler yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, sanıklar ... ve İlhan yönünden tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, eksik incelemeye, tahrikte indirim oranına vesaireye, sanık ... müdafiinin bir sebebe dayanmayan, müdahiller vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ..., ..., ... ve ... haklarında şikayet bulunmaması nedeniyle verilen DÜŞME kararı ile sanıklar ... ve... haklarında adam öldürme suçundan kurulan mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA 23.11.2011 gününde oybirliği ile karar verildi.
