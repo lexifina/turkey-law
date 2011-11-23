@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/8097 E. , 2011/12742 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Keşan İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava İİK.nun 269/a maddesi uyarınca tahliye istemine ilişkindir. Mahkemece istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili tarafından 11.01.2010 tarihinde başlatılan tahliye istemli icra takibinde, 5.400 TL tutarındaki 2009 yılına ilişkin bir yıllık kira parasının tahsili istenilmiştir. Davalı borçlu süresinde verdiği borca itiraz dilekçesinde, alacaklıya borcu bulunmadığını ve alacaklı ile kira ilişkisi olmadığını savunmuştur. Alacaklı vekili tarafından itirazın iptali ve tahliye istemiyle Keşan Sulh Hukuk mahkemesinde dava açılmış olup mahkemenin 2010/169 esas ve 2010/1975 sayılı karar ile itirazın iptaline karar vermekle birlikte tahliye istemine ilişkin olumlu veya olumsuz bir hüküm verilmemiştir. Alacaklı vekili tarafından tahliyeyi sağlamak üzere icra mahkemesinde açılan işbu tahliye davasında mahkemece davanın 6 aylık hak düşürücü sürede açılmadığından bahisle istemin reddine karar verilmiştir.
+Alacaklı vekili tarafından itirazın iptali ve tahliye istemiyle Keşan Sulh Hukuk Mahkemesinde açılan davada, itirazın iptaline karar verilmiş ise de, verilen karar henüz kesinleşmemiştir. Ortada itiraz edilmemek suretiyle veya mahkeme hükmüyle kesinleşen bir takip bulunmamaktadır. Mahkemece istemin bu nedenle reddine karar verilmesi gerekirken yazılı gerekçe ile reddine karar verilmesi doğru değil ise de sonucu itibariyle doğru olan kararın değişik bu gerekçe ile ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 23.11.2011 tarihinde oybirliğiyle karar verildi.
