@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18670 E. , 2011/4025 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Muğla 2. Asliye Ceza Mahkemesinden verilen 05.05.2009 gün ve 2008/519 Esas, 2009/579 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Tebliğnamede, temyize konu hükümlerle ilgili olarak sonuç bakımından görüş yer almadığından bu noksanlığın ikmali için ek tebliğname düzenlenmesi gerektiği anlaşıldığından, bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.11.2011 tarihinde oybirliğiyle karar verildi.
