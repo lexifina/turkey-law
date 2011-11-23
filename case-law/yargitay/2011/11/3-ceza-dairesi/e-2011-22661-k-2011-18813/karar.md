@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2011/22661 E. , 2011/18813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasanın 40/2, CMK’un 34/2, 231/1 ve 232/6 maddelerinin açık hükmüne göre başvurulacak kanun yolunun hangisi olduğu, süresi, merci ve şekli tereddüte yer bırakmayacak şekilde açıkça gösterilmesi gerektiği halde hüküm fıkrasında, “sanıkların yokluklarında” denmesine rağmen “verilen kararın tefhim tarihinden itibaren CMK. 291. maddesi gereğince sanıkların 7 günlük süre içerisinde ...” şeklinde sanığın kanun yoluna başvuru süresinin hangi tarihte başlayacağı hususunda tereddüt oluşturulduğundan, sanığın kararı öğrendiğini beyan ettiği ve aynı ... olan 27/10/2008 tarihli temyiz başvurusu süresinde kabul edilerek yapılan temyiz incelemesinde;
+Mağdur sanık ...'un temyizinin sadece sanık sıfatıyla ve sadece müessir fiil suçu yönünden kabul edilerek;
+Sanığın sair temyiz itirazlarının reddine, ancak;
+1 – Sanık ...'in savunması, tanık ...'nın anlatımı ve dosya kapsamından, olayın müşteki sanık ...'in sanık ...'a yönelik yaralama eyleminden korunmak amacıyla olduğu gözetilmeden haksız tahrik hükümleri tartışılmadan karar verilmesi,
+2 - Hakkında geçmişte hükümlülüğü bulunmayan sanık ...'un kişilik özellikleri ile duruşmadaki tutum ve davranışları irdelenerek ve Yargıtay Ceza Genel Kurulunun 03.02.2009 tarih ve 2008011-250 2009/13 sayılı kararında kabul edildiği gibi hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın mahkemece yapılacak basit bir araştırmayla tespit edilip, maddi zararın tespit edilmesi halinde maddi zararı gidermek isteyip istemediği sanıktan sorularak sonuca göre sanık hakkında bir hukuki sonuç doğurmaması nedeniyle daha lehine olan CMK.nın 231/5 madde ve fıkrası uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağı konusunda bir karar verildikten sonra, hapis cezasının ertelenmesi ve seçenek yaptırımlara çevrilmesi hususlarının tartışılması gerektiği ve CMK nın 231. maddesinin 11. fıkrası gereğince geri bırakılan hükmün açıklanması halinde de, hapis Cezasının seçenek yaptırımlara çevrilmesi ve ertelenmesinin mümkün olduğu halde CMK.'nun 231/5. madde ve fıkrası uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususu tartışılmadan karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan tebliğnamedeki onama düşüncesine iştirak olunmayarak hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.11.2011 gününde oybirliğiyle karar verildi.
