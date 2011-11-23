@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18527 E. , 2011/4029 K.
+
+"İçtihat Metni"Çek karnesini iade etmemek suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Eskişehir 1. Sulh Ceza Mahkemesinden verilen 18.09.2007 gün ve 2007/565 Esas, 2007/672 Karar sayılı hükme yönelik sanığın vaki temyiz isteminin reddine ilişkin aynı Mahkemece verilen 14.03.2008 gün ve 2007/565 Esas, 2007/672 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar, usul ve kanuna uygun olduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.11.2011 tarihinde oybirliğiyle karar verildi.
