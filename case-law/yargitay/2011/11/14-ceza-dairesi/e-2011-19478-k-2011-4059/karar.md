@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19478 E. , 2011/4059 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 6. Asliye Ceza Mahkemesinden verilen 18.06.2009 gün ve 2009/461 Esas, 2009/673 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi şikâyetçi vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kovuşturma aşamasında usulüne uygun olarak duruşmadan haberdar edilen şikâyetçi ... Akaryakıt Mad. Unlu Mam. İş. Nak. Turz. Gıd. San. Tic. Ltd. Şirketinin CMK.nun 238. maddesinde belirlenen geçerli usul ile katılma talebinde bulunmadığı anlaşılmakla temyiz ... bulunmayan şikâyetçinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE, 23.11.2011 tarihinde oybirliğiyle karar verildi.
