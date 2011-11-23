@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20611 E. , 2011/4097 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ... yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 2. Asliye Ceza Mahkemesinden verilen 18.12.2008 gün ve 2008/849 Esas, 2008/1184 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından havale edilen 01.09.2009 tarihli dilekçesiyle katılan vekili şikâyetten vazgeçmiş olduğundan hükmün BOZULMASINA, 1412 sayılı CMK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanunun 6. ve CMK.nun 223/8 maddeleri gereğince DÜŞMESİNE, 23.11.2011 tarihinde oybirliğiyle karar verildi.
