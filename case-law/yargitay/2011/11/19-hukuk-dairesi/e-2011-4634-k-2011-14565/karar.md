@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4634 E. , 2011/14565 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+Tarih : 19.10.2010
+No : 2009/371-2010/1138
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılardan ... Otomotiv Tek. Gıda İnş. San. ve Tic. Ltd. Şti. vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı Kadir Küçükrendeci'ye rakamla ve yazıyla miktar kısmı boş olan çeki imzalayıp verdiğini, ancak dava dışı kişinin çeki çaldırdığını, çekin arka yüzünde davalı ...'nın diğer davalı ... Ltd. Şti.'ne çeki ciro ettiğinin görüldüğünü, davalı şirketin çeke dayalı olarak müvekkili aleyhine icra takibi yaptığını ileri sürerek çekten dolayı davalılara borçlu olunmadığının tespitine, çekin davalı şirketten istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı ... Ltd. Şti. vekili müvekkilinin diğer davalı ...'ya un satıp ciro yoluyla davaya konu çeki aldığını, müvekkilinin davaya konu çeki iyiniyetle elde eden meşru hamil olduğunu belirterek, davanın reddini savunmuştur.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece, davalı ... Ltd.Şti.'ne ait ticari defter ve kayıtları üzerinde bilirkişi incelemesi yapılmasına karar verildiği, ancak davalı şirketin kesin mehile rağmen defterlerini sunmadığı gerekçesiyle davanın kabulüne, davacının icra takip dosyasından ve takibe konu 20.02.2009 keşide tarihli 6.400. TL bedelli çekten dolayı davalılara borçlu olmadığının tespitine, çekin davalı şirketten istirdadına karar verilmiş, hüküm davalı şirket vekilince temyiz edilmiştir
+Davacı davalı şirket tarafından takibe konu çekin boş olarak ... Spor Kulübü hocasına teslim edildiğini bu kişinin çeki kaybettiğini, çek nedeniyle çekte ciranta olarak ismi geçen davalı ... ve hamil davalı şirkete borcu bulunmadığını ileri sürerek, borçlu olmadığının tespitini talep etmiştir. Davalı şirket vekili müvekkilinin çeki diğer davalı ...’dan ticari ilişki nedeniyle ciro yoluyla devraldığını, meşru hamil olduğunu belirterek davanın reddini istemiştir. Mahkemece davalı şirketin ticari defterlerini ibraz etmediği gerekçesiyle davanın kabulüne karar verilmiştir.
+Ticari defterlerin delil olabilmesi için tarafların tacir olması TTK’nun 82 vd. madde hükümlerinde gösterilen şartların gerçekleşmesi gerekir. Bir tarafın ticari defterlerinin ibrazının istenebilmesi için iddiada bulunan kişinin TTK’nun 83. maddesi ve 6100 Sayılı HMK’nun 222 maddesi uyarınca münhasıran diğer tarafın defterlerine dayanması gerekir. Davacı, dava açarken davalının defterlerine dayanmadığından davalının ticari defterlerini hazır etmediği gerekçesiyle davanın kabulüne karar verilmesinde isabet bulunmamaktadır. Mahkemece bu yönler gözetilerek bir karar verilmesi gerekirken yazılı gerekçeyle davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmü temyiz eden davalı ... Ltd. Şti. yararına BOZULMASINA, peşin harcın istek halinde iadesine, 23.11.2011 gününde oybirliğiyle karar verildi.
