@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2008/9478 E. , 2011/22097 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanığın 765 s. TCK. nun 342/1, 80, 59/2; 647 SK. nun 6. maddeleri gereği 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına ve ertelemeye dair., ...: Beraat.
+
+Gerekçeli karar başlığına, suç duyurusu tarihi esas alınarak 12.06.2002 olarak yanlış yazılan suç tarihinin, mahallinde 03.02.2000 olarak düzeltilmesi mümkün görülmüştür.
+I-Sanık ...'nın beraatine dair hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, suçun sabit olduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ...'nin mahkümiyetine dair hükme yönelik müdafi ile katılan vekilinin temyiz itirazlarına gelince:
+1-Suç tarihinden önce yurt dışında bir süre ikamet eden ve Türkiye’ye kesin dönüş yapacağını bildirerek ikamet nakil belgesi alan sanık ...'nin, Kırgızistan’da 31.12.1999 tarihinde satın aldığı iddia olunan ve araç sertifikasında (Ruhsatname) özellikleri yazılı 1986 model Mercedes marka aracı 11.09.1997 tarihinde edinmiş gibi 01.02.2000 tarihli “Bedelsiz İthalat Müracaat ve İzin Formu” ile ithal ederek, ... aracılığıyla yurda sokup tescilini sağladığı iddiasından ibaret olayda, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi için öncelikle, Başbakanlık Gümrük Müsteşarlığı Teftiş Kurulu Raporunun onaylı örneğinin temin edilerek incelenmesi, 11.09.1997 tarihli Araç Kayıt Sertifikasının gerçek olup olmadığı ve suça konu aracın sanık ... tarafından hangi tarihte satın alındığı, sanıktan önceki malik ya da maliklerinin kimler olduğunun Kırgızistan Cumhuriyeti Devleti’nin yetkili makamlarından sorulması, sanık hakkında kaçakçılık suçundan açıldığı anlaşılan dava dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ve Dairemizin 2011/9061 Esas sayılı dosyasına ibraz edilen Başbakanlık Gümrük Müsteşarlığı Teftiş
+
+Kurulu Başkanlığının 14.02.2002 tarih ve 787 sayılı Müsteşarlık Makamına hitaben yazdığı yazı içeriğine göre aracın ithalatının yapıldığı suç tarihinde “21.11.1997 tarihinden önce satın alma ve bulundukları ülkede adlarına kayıtlı olma şartı aranıp aranmadığı” hususunun Gümrük Müsteşarlığından sorulup bedelsiz ithalatla ilgili değişiklikleri kapsayan mevzuat da nazara alınarak, toplanan deliller bir bütün halinde değerlendirildikten sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı,
+2-Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafi ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.11.2011 gününde oybirliğiyle karar verildi.:
