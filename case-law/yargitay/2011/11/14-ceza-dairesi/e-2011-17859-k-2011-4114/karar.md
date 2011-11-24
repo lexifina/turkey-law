@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17859 E. , 2011/4114 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraatine dair Keles Sulh Ceza Mahkemesinden verilen 28.04.2009 gün ve 2008/99 Esas, 2009/39 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığında tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısı, 28.04.2009 tarihinde verilen hükmü, CMUK.nun 310. maddesinde öngörülen bir aylık süreden sonra 29.05.2009 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 24.11.2011 tarihinde oybirliğiyle karar verildi.
