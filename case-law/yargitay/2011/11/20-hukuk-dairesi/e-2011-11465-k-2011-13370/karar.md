@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/11465 E. , 2011/13370 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi(Müstemir Yetkili)
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi dahili davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, davaya konu ... ilçesi ... mahallesi 173 ada 1 parsel sayılı taşınmaz, 6831 sayılı Yasanın 2/B maddesi gereği Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu ve üzerindeki bahçe ve 4 katlı binanın ...'ın fiili kullanımında olduğu belirtilerek Hazine adına tespit edilmiştir. Davacı, tesbitin iptali ile adına tesbit ve tescil edilmesini istemiştir. Mahkemece davanın kabulü ile 173 ada 1 parselde kayıtlı taşınmazın beyanlar hanesindeki şerh de davacı ...'ın ... olan baba adının ... olarak düzeltilmesine karar verilmiş, hüküm dahili davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, toplanan kanıtlara ve kararın dayandığı gerekçeye göre mahkemece davanın kabulü yolunda hüküm kurulmasında bir isabetsizlik bulunmamaktadır. 3402 sayılı Yasa hükümleri uyarınca kadastro hakimleri infaza elverişli doğru sicil oluşturmakla görevli ve yetkilidir. Somut olayda, dava konusu 173 ada 1 parsel sayılı taşınmazın beyanlar hanesindeki şerh dava edildiğine göre, kadastro parselinin tamamının itirazlı olacağı düşünülüp taşınmazın tespitte olduğu gibi Hazine adına tapuya tesciline karar verilmesi gerekirken sicil oluşturulmaması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına "Dava konusu 173 ada 1 parsel sayılı taşınmazın tespitteki niteliği ile 2/B şerhi de verilmek suretiyle Hazine adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine, hükmün 6100 sayılı Yasanın 3. maddesi göndermesiyle H.Y.U.Y'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 24.11.2011 günü oybirliği ile karar verildi.
