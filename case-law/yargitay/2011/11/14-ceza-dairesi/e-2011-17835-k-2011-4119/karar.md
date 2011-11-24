@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17835 E. , 2011/4119 K.
+
+"İçtihat Metni"Çocuğun kaçırılıp alıkonulması suçundan sanık ... ’nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Dinar Sulh Ceza Mahkemesinden verilen 16.03.2009 gün ve 2008/295 Esas, 2009/61 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 24.11.2011 tarihinde oybirliğiyle karar verildi.
