@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10148 E. , 2011/22191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Lehe olduğu değerlendirilen 765 sayılı TCK.nun 342/1, 59 maddeleri gereğince sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “resmi belgede sahtecilik” suçunun, suç tarihinden sonra 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 204/1. maddesindeki cezasının miktarı itibariyle tabi olduğu aynı Yasanın 66/1-e maddesinde öngörülen asli dava zamanaşımının kesici en son işlem olan sanığın sorgusunun yapıldığı 24.10.2000 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.11.2011 gününde oybirliğiyle karar verildi.
