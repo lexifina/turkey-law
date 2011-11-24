@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/686 E. , 2011/7272 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece 22.5.2001 gün 1996/96-2001/27 E.K. sayılı ilamla davanın reddine karar verildiği, davacı ... tarafından hükmün temyiz edilmediği, ...'in temyizi üzerine hükmün Dairemizin 2003/1676-2298 E.K sayılı ilamı ile araştırmaya yönelik bozulduğu, mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verildiği, oluşturulan bu hükümle de davacı ... aleyhinde herhangi bir hukuksal durum yaratılmadığı tüm dosya kapsamından anlaşılmaktadır. Az yukarıda açıklanan hukuksal nedenlerle davacı ...'in hükmü temyizde hukuksal yararı bulunmadığından temyiz inceleme isteğinin REDDİNE, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL. red harcının davacı ...'den alınmasına, 24.11.2011 gününde oybirliği ile karar verildi.
