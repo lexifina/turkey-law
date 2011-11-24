@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11885 E. , 2011/24232 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve uyuşturucu madde kullanma suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Göksun Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıklardan ...'ın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine TCK.nun 188/3. maddesinde uyuşturucu veya uyarıcı maddeleri başkalarına verme eyleminin de suç olarak düzenlenmesine ve Göksun Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 03.05.2010 gün ve 2010/58 E. 2010/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/11/2011 tarihinde oybirliğiyle karar verildi.
