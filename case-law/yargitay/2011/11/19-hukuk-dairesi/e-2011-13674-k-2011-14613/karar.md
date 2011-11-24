@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/13674 E. , 2011/14613 K.
+
+"İçtihat Metni"Davacı ... vek. av. ... ile davalı ... Av. ... arasında görülen dava hakkında Kumluca Asliye Hukuk Mahkemesinden verilen 20/7/2010 gün ve 71/261 sayılı hükmün bozulmasına ilişkin Dairemizin 16.6.2011 gün ve 13856 / 8164 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyada mevcut tebligat belgesinden Yargıtay bozma ilamının davalı vekiline hangi tarihte tebliğ edildiği anlaşılamadığı gibi davalı vekilinin 9.9.2011 hakim havale tarihi bulunan karar düzeltme dilekçesinin de temyiz defterine hangi tarihte kaydedildiğine dair dilekçe üzerinde kayıt bulunmadığı ve dosya gönderme formunda da farklı tarihler yer aldığından, Yargıtay bozma ilamının davalı vekiline tebliğ tarihinin belirlenmesi ve davalı vekilinin karar düzeltme dilekçesinin temyiz defterine kaydedildiği tarihin tespit edilip bildirilmesi için dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 24.11.2011 gününde oybirliğiyle karar verildi.
