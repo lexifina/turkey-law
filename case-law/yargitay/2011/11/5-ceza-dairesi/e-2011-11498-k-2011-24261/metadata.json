@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Ceza Dairesi",
+  "chamber_as_listed": "5. Ceza Dairesi",
+  "esas_no": "2011/11498",
+  "karar_no": "2011/24261",
+  "decision_date": "2011-11-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1021515200",
+  "source_id": "1021515200",
+  "source_sha256": "4e80d580c3de61cd29624f28fc8d7257a4b7150ad49a4991f0bfc1949e6bf292",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1021515200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
