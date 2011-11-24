@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20637 E. , 2011/4131 K.
+
+"İçtihat Metni" Çek karnesini iade etmemek suçundan sanık ...'ın yapılan yargılaması sonunda atılı suçtan mahkumiyetine dair Ankara 7. Sulh Ceza Mahkemesinden verilen 28.05.2009 gün ve 2008/1127 esas ve 2009/749 karar sayılı hükme yönelik sanık müdafiin vaki temyiz isteminin reddine ilişkin aynı mahkemece verilen 30.06.2009 gün ve 2008/1127 esas ve 2009/749 karar sayılı ek kararın Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305. maddesinin 1. bendi gereğince 2.000 TL’ye kadar para cezalarına dair hükümler kesin olduğundan, yasaya uygun olarak verilen 30.06.2009 tarihli ret kararının ONANMASINA, 24.11.2011 tarihinde oybirliğiyle karar verildi.
