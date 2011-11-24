@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/12064 E. , 2011/10883 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat, ortadan kaldırma
+
+Dosya incelenerek gereği düşünüldü;
+1)Sanıklar hakkında nitelikli dolandırıcılık suçundan verilen ortadan kaldırma kararına yönelik temyiz isteğinin incelenmesinde;
+Sanıkların üzerine atılı suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 maddesinde öngörülen kesintisiz dava zamanaşımının, sanıkların sorgularının yapıldığı 05.12.2000 tarihinden karar tarihi olan 28.02.2006 tarihine kadar gerçekleşmesine göre, davanın gerçekleşen bu zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. ve 5271 sayılı CMK.nun 223/8 maddeleri gereğince düşmesine karar verilmesi yerine, 7 yıl 6 aylık kesintili zamanaşımı süresinin gerçekleştiği gerekçesiyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince kamu davasının ortadan kaldırılmasına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 Sayılı CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılıklar aynı kanunun 322. Maddesi gereğince yeniden yargılamayı gerektirmediğinden; aynı Yasanın 322. maddesine göre hüküm fıkrasından bu kısmın çıkartılarak yerine "sorgu tarihi olan 05.12.2000 tarihinden karar tarihi olan 28.02.2006 tarihine kadar kesintisiz zamanaşımının gerçekleştiği anlaşıldığından davanın 765 sayılı TCK.nun 102/4. ve 5271 sayılı CMK.nun 223/8 maddeleri gereğince düşmesine karar verilmesi" denilmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2)Sanıklar hakkında resmi belgede sahtecilik suçundan verilen beraat kararına yönelik temyiz isteğinin incelenmesinde;
+Sanıklara atılı suçun gerektirdiği cezaların miktar ve nev’i itibariyle tabi olduğu 5237 sayılı TCK.nun 66/1-e maddesine göre, hesaplanan sekiz yıllık dava zamanaşımının 05.12.2000 tarihli sorgu ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla; hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 1412 sayılı CMUK 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının 5271 sayılı CMK’nun 223/8. maddesi gereğince DÜŞMESİNE, 24.11.2011 tarihinde oybirliğiyle karar verildi.
