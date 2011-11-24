@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19865 E. , 2011/4180 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair İstanbul 5. Asliye Ceza Mahkemesinden verilen 02.04.2009 gün ve 2008/953 Esas, 2009/270 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile 21.10.2011 tarihinde Daireye gönderilmekle incelenerek gereği düşünüldü;
+Hakim tarafından havale edilen 22.09.2010 tarihli dilekçesiyle müşteki şikâyetten vazgeçmiş olduğundan hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkındaki kamu davalarının, 5941 sayılı Çek Kanununun 6 ve CMK.nun 223/8. maddeleri gereğince DÜŞMESİNE, 24.11.2011 tarihinde oybirliğiyle karar verildi.
