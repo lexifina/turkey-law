@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/11073 E. , 2011/24247 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Eskişehir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, dolandırıcılık suçundan açılmış bir kamu davasının bulunmamasına, dolandırıcılık ve sahtecilik suçlarının birbirinden bağımsız suçlar olup sübutu halinde her iki suçun oluşmasının mümkün olmasına, hükmün konusunun iddianamedeki fiil olmasına, iddianame kapsamı dışına çıkan görevsizlik kararına dayanılarak dava açılmayan bir suçtan hüküm kurulmasının mümkün olmamasına ve Eskişehir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Asliye Ceza Mahkemesinin 06.04.2010 gün ve 2008/194 E. 2010/268 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/11/2011 tarihinde oybirliğiyle karar verildi.
