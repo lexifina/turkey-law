@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/6679 E. , 2011/7274 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... mirasçıları ..., ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 145 ada 54 ve 55 parsel sayılı sırasıyla 1127.67 m2 ve 346.21 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir.
+Davacı ... tapu kaydına dayanarak her iki taşınmaza yönelik dava açmıştır. Mahkemece davacının davasının kabulü ile dava konusu taşınmazların davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... mirasçıları ..., ..., ... ve ... tarafından temyiz edilmiştir.
+Dava konusu 145 ada 54 ve 55 parsel sayılı taşınmazların davacı ...'un tutunduğu 19.6.1975 tarih 42 sayılı sicilden gelen 18.8.1995 tarih 14 sayılı tapu kaydının kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ... mirasçıları ..., ..., ... ve ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 56,00 TL harcın istek halinde davalılara iadesine, 24.11.2011 gününde oybirliği ile karar verildi.
