@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/6900 E. , 2011/22159 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıkların beraatlerine
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen “dolandırıcılık” suçunun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, sanıklar ..., ..., ... yönünden 29.09.2004, 10.12.2004 ve 08.03.2005 sorgu tarihlerinden, anılan yasanın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının sanıklar ..., ... ve ... yönünden 01.05.2003 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak gerçekleşen zamanaşımı nedeniyle kamu davalarının sanıklar ..., ..., ... yönünden 765 Sayılı TCK.nun 102/4, CMK’nun 223/8, sanıklar ..., ... ve ... yönünden 765 sayılı TCK.nun 102/4, 104/2 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 24.11.2011 gününde oybirliğiyle karar verildi.
