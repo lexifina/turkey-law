@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2008/17150 E. , 2011/22206 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1- Sanık ..., Sanık ..., Sanık ..., Sanık ...: Beraat kararına ilişkin.
+2- Sanık ...: 5237 s.y. TCK'nun 204/1, 62/2, 53, 51. mad.ge.1 yıl 8 ay erteli hapis cezasına ilişkin.
+
+1- Sanıklar ..., ..., ... ve ... haklarındaki beraat hükmüne yönelik şikâyetçi kurum vekilinin temyizinde;
+Sanıkların, ...’ın doğurduğu çocuğu, sanık ... ve ...’ın müşterek çocukları gibi nüfusa kaydettirmek suretiyle memur olmayan kişinin resmi belgede sahteciliği suçunu işlediklerinin iddia olunması karşısında; şikâyetçi Başbakanlık Sosyal Hizmetler ve Çocuk Esirgeme Kurumu Genel Müdürlüğünün yüklenen resmi belgede sahtecilik suçundan doğrudan doğruya zarar görmediği ve katılma hakkı bulunmadığı cihetle; usulsüz verildiğinden dolayı hukuken geçersiz olan katılma kararı hükmü temyiz etme hakkı vermeyeceğinden, şikâyetçi idare adına vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE,
+2- Sanık ... hakkındaki mahkûmiyet hükmüne yönelik sanık müdafiinin temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 12.08.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeöngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.11.2011 gününde oybirliğiyle karar verildi.
