@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20617 E. , 2011/4128 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manavgat 1. Asliye Ceza Mahkemesinden verilen 26.02.2009 gün ve 2008/727 Esas, 2009/120 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın temyiz dilekçesinin yasal süre içinde verildiği, hâkim tarafından tarih yazılıp imzalanarak kaleme havale edildiği ve kalem görevlisi tarafından temyiz defterine kaydı yapılarak işleme konulduğu, ancak dilekçede sanığın imzasının bulunmadığı anlaşıldığından; mahkeme tarafından dilekçenin sanığa gösterilmesi ve kendisi tarafından düzenlenmiş ise imzalaması sağlandıktan sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.11.2011 tarihinde oybirliğiyle karar verildi.
