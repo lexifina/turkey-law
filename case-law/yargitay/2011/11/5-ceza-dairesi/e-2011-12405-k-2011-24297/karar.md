@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/12405 E. , 2011/24297 K.
+
+"İçtihat Metni"
+5683 sayılı Kanuna muhalefet ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanık ...'nın yapılan yargılanması sırasında; ... 7. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 25/11/2010 gün ve 2010/1805 E. 2010/1578 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, HSYK.nun 12.07.2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 2. Sulh Ceza Mahkemesi yerine kurulan İstanbul 21. Sulh Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/11/2011 tarihinde oybirliğiyle karar verildi.
