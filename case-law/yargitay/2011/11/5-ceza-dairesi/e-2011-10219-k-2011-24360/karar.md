@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/10219 E. , 2011/24360 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; kamu davasının düşürülmesine dair, Antalya 6. Asliye Ceza Mahkemesinden verilen 29.01.2009 gün ve 2008/755 Esas, 2009/79 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+13.12.2007 tarihli yakalama emrinin zamanaşımını kestiği, bu nedenle hüküm tarihinde zamanaşımının dolmadığı ancak sanığa atılı mühür bozma suçunun kanun maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 03.03.2003'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 24.11.2011 tarihinde oybirliğiyle karar verildi.
