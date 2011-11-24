@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2011/10970 E. , 2011/13642 K.
+
+"İçtihat Metni" Suç işlemek amacıyla kurulan örgüte üye olma suçundan hükümlü ...'ın 1 yıl 15 gün hapis cezası ile cezalandırılmasına dair Ankara 11. Ağır Ceza Mahkemesinin 22.10.2005 tarihli ve 2004/145 esas, 2005/388 sayılı kararının infazı esnasında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107/4 ve 108/1. maddelerine göre infaz edilecek cezadan 1/4 üzerinden indirim yapılmasına ilişkin Ankara 11. Ağır Ceza Mahkemesinin 30.06.2010 tarihli ve 2010/668 değişik iş sayılı kararına yönelik itirazın reddine yönelik (ANKARA) 12. Ağır Ceza Mahkemesinin 26.01.2011 tarihli ve 2011/49 değişik iş sayılı kararını kapsayan infaz dosyası ile ilgili olarak;
+
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkında Kanun'un 107/4. maddesinde yer alan "suç işlemek için örgüt kurmak veya yönetmek ya da örgütün faaliyeti çerçevesinde işlenen suçtan dolayı mahkûmiyet hâlinde; ağırlaştırılmış müebbet hapis cezasına mahkûm edilmiş olanlar otuzaltı yılını, müebbet hapis cezasına mahkûm edilmiş olanlar otuz yılını, süreli hapis cezasına mahkûm edilmiş olanlar cezalarının dörtte üçünü infaz kurumunda çektikleri takdirde, koşullu salıverilmeden yararlanabilirler." şeklindeki düzenleme örgüt üyesi olmak suçundan mahkum olmayı kapsamadığı hâlde, hükümlü hakkında cezasının 1/4'ünün indirilmesi suretiyle şartla tahliyenin uygulanmasına karar verilemeyeceği gözetilerek itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 08.06.2011 gün ve 32699 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 28.06.2011 gün ve KYB-2011/233630 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Sanık hakkında düzenlenen iddianame ve temyizin kapsamına, Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulu’nun 02.06.2011 günlü Resmi Gazete’de yayımlanan 12.05.2011 gün ve 2011/1 sayılı kararına göre temyiz inceleme görevi Yargıtay Yüksek (9.) Ceza Dairesine ait olmakla Dairemizin görevsizliğine, dosyanın ilgili Daireye gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 24.11.2011 gününde oybirliğiyle karar verildi.
