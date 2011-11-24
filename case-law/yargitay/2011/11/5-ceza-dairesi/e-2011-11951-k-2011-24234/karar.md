@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11951 E. , 2011/24234 K.
+
+"İçtihat Metni"
+Bilişim sistemleri, banka veya kredili kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle, İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, sanıkların menfaat teminine yönelik eylemlerinin, sahte olduğu bildirilen çeki, ... yargı çevresinde bulunan Güngören ilçesinden faaliyet gösterdiği anlaşılan şikayetçi şirkete ciro etme şeklinde tanımlanmasına ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 11/03/2011 gün ve 2010/431 E. 2011/84 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/11/2011 tarihinde oybirliğiyle karar verildi.
