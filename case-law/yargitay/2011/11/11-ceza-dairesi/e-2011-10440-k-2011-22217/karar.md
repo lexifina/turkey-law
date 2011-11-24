@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10440 E. , 2011/22217 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 2000 takvim yılına ait suçla ilgili işlem ve suç duyurusu yapılmasına imkan olmadığının bildirildiği, böylece dava şartının yerine gelmesinin mümkün olmadığı anlaşıldığından kamu davasının düşürülmesine,
+
+Dairemizin 12.04.2010 gün ve 4726/4334 sayılı kararında; İstanbul 7. Ağır Ceza Mahkemesinin 03.03.2009 gün ve 2000/7 esas, 2003/215 sayılı ek kararının sanık ve katılan vekiline tebliğ olunduğuna dair dosyada belgeye rastlanılmaması nedeniyle tebligat yapılmışsa belgesinin, yapılmamış olması durumunda ise usulüne uygun tebligat yapılarak buna dair belge ile verilmesi halinde temyiz dilekçelerinin eklenerek iadesi istenildiği halde, incelenen dosya içeriğine göre anılan kararın yalnızca katılan vekiline tebliğ edildiği ve buna ilişkin tebligat belgesinin gönderildiği, kararın sanığa tebliği için çıkarılan tebligatın gereği yerine getirilemeden 02.06.2010 tarihinde iade olunduğu anlaşılmakla, anılan kararımız gereğinin öncelikle yerine getirilmesi, yargılamanın uzamasına sebep olunmadan, İstanbul 7. Ağır Ceza Mahkemesinin 03.03.2009 gün ve 2000/7 esas, 2003/215 sayılı ek kararının sanığa tebliğe ilişkin belge ile verilmesi halinde temyiz dilekçesinin eklenerek iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 24.11.2011 gününde oybirliğiyle karar verildi.
