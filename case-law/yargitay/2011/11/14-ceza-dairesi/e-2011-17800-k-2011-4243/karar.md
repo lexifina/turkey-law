@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17800 E. , 2011/4243 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'un yapılan yargılaması sonunda: atılı suçtan mahkûmiyetine dair Gölbaşı (Adıyaman) Sulh Ceza Mahkemesinden verilen 01.10.2007 gün ve 2006/160 Esas, 2007/165 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen O Yer C umhuriyet Savcısının temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 25.11.2011 tarihinde oybirliğiyle karar verildi.
