@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/9491 E. , 2011/6089 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna muhalefet
+Hüküm : Sanıklar ... ve ...'un beraatine, sanık ..., ..., ... hakkında 2863 sayılı Kanunun 67. maddesi gereğince mahkûmiyet, sanık ... hakkında 2863 sayılı Kanunun 67 maddesi gereğince mahkûmiyet, sanık ... hakkında 2863 sayılı Kanunun 67, 765 sayılı Kanunun 36, 81/2. maddeleri gereğince mahkûmiyet
+
+2863 sayılı Kanun muhalefet suçundan sanıklar Sanıklar ... ve ...'un beraatine, sanık ..., ..., ..., ..., ...'in mahkumiyetine ilişkin hüküm Katılan vekili, sanık ..., sanık ... müdafii, sanık ..., sanık ... müdafileri tarafından temyiz edilmekle,
+Hüküm verildikten sonra davadan haberdar edilen ve suçtan zarar gördüğü anlaşılan müşteki ... vekilinin katılma talebinin kabulüne karar verilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 65/b maddesinde yaptırıma bağlanmış olup, eylem 765 sayılı Kanunun 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 11/12/2002 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, katılan vekili, sanık ..., sanık ... müdafii, sanık ..., sanık ... müdafileri temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. Maddesinin verdiği yetkiye dayanılarak, 765 sayılı TC102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 25/11/2011 tarihinde oybirliğiyle karar verildi.
