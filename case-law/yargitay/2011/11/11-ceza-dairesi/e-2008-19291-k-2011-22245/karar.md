@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/19291 E. , 2011/22245 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği- görevi ihmal- görevi kötüye kullanmak
+HÜKÜM : ..., ..., ... ve ...:CMK 223/2 maddesi gereğince; ayrı ayrı BERAATLARINA.
+
+I-Sanıklar ... ve ...’e yüklenen resmi belgede sahtecilik suçunda kast ve taksirlerinin bulunmadığı, mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin suçun unsurlarının gerçekleştiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Görevi ihmal suçundan sanıklar ... ve ... hakkında kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen “görevi ihmal ” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 08.06.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25.11.2011 gününde oybirliği ile karar verildi.
