@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1515 E. , 2011/7323 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 138 ada 316 ve 228 ada 16 parsel sayılı taşınmazlar malikinin kesin olarak bilinemediğinden söz edilerek davalı Hazine adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne dava konusu taşınmazların davacı adına tapuya tesciline karar verilmiş; hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 138 ada 316 ve 228 ada 16 parsel sayılı taşınmazlar üzerinde tespit gününde lehine tescil hükmü verilen davacı taraf yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.11.2011 gününde oybirliği ile karar verildi.
