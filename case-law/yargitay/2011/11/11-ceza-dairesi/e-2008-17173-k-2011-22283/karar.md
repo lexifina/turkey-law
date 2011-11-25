@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/17173 E. , 2011/22283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Beraat kararına ilişkin.
+
+Sanık ...'nin sorgusu sırasında suça konu çeki, deneme amaçlı çalıştırdığı pazarlamacı personellerinden birinin sattığı enerji içecekleri karşılığında müşterilerden alıp kendisine verdiğini, hazırlık aşamasındaki ifadelerinde ise Adana'daki işyerinde müşteriden aldığını ve kimden aldığı hususunu Antakya'daki işyerinin kayıtlarına bakarak bildirebileceğini beyan etmesi, bilirkişi raporunda sadece sanık ...'nin mahkeme huzurunda alınan imza, yazı ve rakam örneklerinin karşılaştırmaya esas alınması, katılan ile sanık ... yönünden ise bilirkişi incelemesi yaptırılmaması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından sanık ...'nin başka amaçlarla atılmış samimi imza, rakam ve yazılarını içeren belgeler getirtildikten, katılan ile sanık ...'in de imza, rakam ve yazı örnekleri temin edildikten sonra çekteki yazı, rakam ve imzaların sanıkların eli ürünü olup olmadığının tespiti açısından bilirkişi incelemesi yaptırılarak ve suça konu çekin kimden alındığı hususunun Sanık ...'nın ifadesinde bildirdiği Cumhuriyet mahallesi .....Antakya adresindeki işyeri kayıtları incelenip tespit edilerek sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumunun takdir ve tayini gerekirken yazılı şekilde eksik inceleme ile karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.11.2011 gününde oybirliğiyle karar verildi.
