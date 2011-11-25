@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/2203 E. , 2011/7306 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14.510 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Kadastro sırasında dava konusu 108 ada 36 parsel sayılı 40,26 m2 yüzölçümündeki taşınmaz 3402 sayılı Yasanın 16/A maddesi gereğince kargir fırın niteliği ile hizmet malı olarak davalı ... adına tespit edilmiştir. Davacı ... miras hakkına, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu 108 ada 36 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 108 ada 36 parsel sayılı taşınmazın davalı ... Kişiliğine ait hizmet mallarından olduğu, anılan taşınmaz üzerindeki fırının halen köy halkının kullanımında bulunduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+3402 sayılı Kadastro Kanununun 16/A maddesi hükmü dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ...'un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 25.11.2011 gününde oybirliği ile karar verildi.
