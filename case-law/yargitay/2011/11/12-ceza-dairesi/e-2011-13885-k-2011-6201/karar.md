@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/13885 E. , 2011/6201 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Karşılıksız çek keşide etme
+Hüküm : Mahkumiyet
+
+Karşılıksız çek keşide etme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) 3167 sayılı Kanun’un 16/b maddesinde “16’ncı maddede öngörülen suçlardan dolayı soruşturma ve kovuşturma yapılması, hamilin, çeki elinde bulundurmaları koşulu ile ödemede bulunan cirantanın veya kanuni veya akdi teminatı nedeniyle tam ödemede bulunan bankanın şikâyetine bağlıdır” hükmüne yer verildiği dikkate alınarak yapılan incelemede; suça konu çekin dosyadaki fotokopisinde, “Sane İçecek Sanayi ve Ticaret Anonim Şirketi” emrine düzenlenen çekteki birinci cironun adı geçen şirkete ait olduğu, ancak ciro silsilesinde şikayetçi Fet Bilgisayar Yazılım ve Danışmanlık Sanayi ve Ticaret Limited Şirketi'nin cirosunun görülemediği ve dosya kapsamına göre de bu çeki bankaya ibraz ettiğinin anlaşılamadığı hususları dikkate alınarak; muhatap bankadan şikayetçinin ibraz eden hamil sıfatını taşıyıp taşımadığının sorulması ve ayrıca; çekin ibraz sırasında alınan onaylı örneği ile lüzumu halinde aslı getirilip, katılanın ibraz anında cirosunun bulunup bulunmadığının ve buna bağlı olarak, şikâyet hakkına sahip olup olmadığının saptanmasından sonra, sonucuna göre hukuki durumun tayin ve takdiri gerekirken, eksik araştırma ile hüküm kurulması kanuna aykırı,
+2) 20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün isteme uygun olarak BOZULMASINA, 25.11.2011 tarihinde oybirliğiyle karar verildi.
