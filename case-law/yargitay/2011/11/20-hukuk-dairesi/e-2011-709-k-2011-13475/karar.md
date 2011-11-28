@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/709 E. , 2011/13475 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü, 102 ada 17 parsel sayılı 959,27 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine, dava konusu parselin devletin hüküm ve tasarrufu altında bulunan yerler ile kaçak ve yitik kişilerden kalma yerlerden olduğu iddiasıyla dava açmış, Orman Yönetimi ise, 22/03/2010 tarihli harçlı dilekçesiyle, taşınmazın orman sayılan yerlerden olduğu iddiasıyla davaya katılmıştır. Mahkemece, davacı Hazinenin açtığı davanın reddine, katılan davacı ... Yönetiminin açtığı davanın ise kabulüne ve dava konusu ... köyü, 102 ada 17 parsel sayılı taşınmazın tespit tutanağının (kadastro tespitinin) iptali ile taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılan ve 16/04/2007 ila 16/10/2007 tarihleri arasında ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına ve kararın dayandığı gerekçeye, uzman orman ve ziraat bilirkişi raporları doğrultusunda çekişmeli taşınmazın orman sayılan yerlerden olduğu belirlenerek hüküm kurulduğuna göre, mahkemece katılan davacı ... Yönetiminin davasının kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkemece, dava konusu taşınmazın kadastro tespitinin iptaline karar verilmesi gerekirken tutanağın iptaline karar verilmiş olması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasının üçüncü bendinin ikinci satırında yer alan “Tespit tutanağının” kelimeleri hükümden çıkarılarak; bunun yerine, “Kadastro tespitinin” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın değişik 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 28/11/2011 günü oybirliği ile karar verildi.
