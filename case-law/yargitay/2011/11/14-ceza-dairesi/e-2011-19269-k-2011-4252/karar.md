@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19269 E. , 2011/4252 K.
+
+"İçtihat Metni"Aralarında evlenme olmaksızın evlenmenin dini törenini yaptırma suçundan sanık ... (...) ... yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Nizip Sulh Ceza Mahkemesinden verilen 05.03.2009 gün ve 2009/62 Esas, 2009/91 Karar sayılı hükme yönelik temyiz talebinin reddine dair aynı mahkemenin 06.05.2009 tarihli Ek Kararının süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen, tayin edilen sonuç para cezasının miktarı itibariyle kararın kesin olduğu gerekçesiyle temyiz isteminin reddine dair karar, usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 28.11.2011 tarihinde oybirliğiyle karar verildi.
