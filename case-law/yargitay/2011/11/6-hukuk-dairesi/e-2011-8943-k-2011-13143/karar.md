@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/8943 E. , 2011/13143 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalı ...'a gerekçeli karar 7201 Sayılı Tebligat Kanununda 6099 Sayılı Yasa ile değişiklikten önce 28.09.2010 tarihinde T.K'nun 35. maddesi gereğince yapılmış ise de, tebligat tarihindeki yasa hükümlerine göre yapılmıştır. Tebligat yapılan adres diğer davalının, davalının adresi olarak bildirilen ve emniyet araştırılması ile tespit edilen, adres olup, gerekçeli karar tebliğinden önce de bu adrese usulünce bir tebligat yapılmadan doğrudan T.K'nun 35. maddesi gereğince tebliğ yapılması nedeni ile usulsüzdür. Yine gerekçeli karar davalı ...'ye Tebligat Yasasının 20-21 ve Tüzüğün 28.maddesindeki açıklamaya göre yapılmamış, 2 nolu form kapıya yapıştırıldıktan sonra adreste bulunmama sebebine ilişkin açıklama tebligat parçasına yazılmamıştır. Bu nedenlerle tebligatlar geçersiz kabul edilmiştir. Davalıların en son Adres Kayıt Sistemindeki adresleri de temin edilerek, gerekçeli kararın davalılara usulünce tebliğ edilerek, temyiz süresinin beklenilmesi, akabinde gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.11.2011 tarihinde oybirliğiyle karar verildi.
