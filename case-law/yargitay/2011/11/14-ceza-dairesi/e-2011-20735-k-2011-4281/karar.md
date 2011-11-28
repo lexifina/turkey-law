@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20735 E. , 2011/4281 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’un yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Bucak Asliye Ceza Mahkemesinden verilen 27.04.2009 gün ve 2008/164 Esas, 2009/323 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 8. Ceza Dairesinin görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Usûlen davaya katılıp müdahil sıfatını almayan yaşı küçük mağdureye, baro tarafından atanan vekilin 02.02.2009 günlü celsede sanıktan şikâyetçi olup davaya katılma talebinde bulunduğu anlaşıldığı halde, mahkemece 5271 Kanunun 238/3. maddesi uyarınca bu hususta olumlu ya da olumsuz bir karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, mağdure vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2011 tarihinde oybirliğiyle karar verildi.
