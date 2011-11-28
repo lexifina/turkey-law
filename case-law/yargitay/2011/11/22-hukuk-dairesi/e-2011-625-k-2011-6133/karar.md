@@ -1,0 +1,25 @@
+(Kapatılan)22. Hukuk Dairesi 2011/625 E. , 2011/6133 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm duruşmalı olarak süresi içinde davalı avukatı tarafından temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, iş sözleşmesinin geçerli neden olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücretinin belirlenmesini istemiştir.
+Davalı işveren, davacıdan kaynaklanan sebeplerle iş sözleşmesinin 03.08.2009 tarihinde feshedilmesine rağmen dava tarihinden sonra 22.10.2009 tarihli noter ihtarı ile Şirketin 13.8.2009 tarihinde almış olduğu Yönetim kurulu kararı ile bireysel satış ekibini tasfiyesi ile kurumsal satışlara ağırlık ve bu doğrultuda acentalar ve brokerler ile ilişkilerin güçlendirilmesine karar verildiği bu doğrultuda davacının fesihten önce çalıştığı “Acentalar ve Kurumsal Satış Müdürünün “istihdam edilmesi gereksiniminin doğduğu halihazır dava nedeniyle ilk önce bu işin davacıya teklif edilerek maaş haklarının ve görev tanımının aynı kalacak ve hiç ara vermemiş sayılarak iki aylık ücret tutarının ödenerek iş aktinin şirket tarafından hiç kesintiye uğramamışcasına işe başlamış olduğu 27.11.2006 tarihinden itibaren devam ettirileceği yolunda ihtar çekildiği ihtarın davacıya tebliğ edilememesine rağmen bu davetin davalı işveren vekilince 09.11.2009 tarihli duruşmada yenilendiği görülmüştür.
+Mahkemece davanın kabulü ile fesih işleminin geçersizliğine ve davacının işe iadesine karar verilmiştir.
+Karar davalı işverence temyiz edilmiştir.
+Dosya içeriğine göre davacının 27.11.2006 tarihinden itibaren Acentalar ve Kurumsal satış Müdürü olarak çalışmakta iken iş sözleşmesinin 03.08.2009 tarihinde performans düşüklüğü nedeniyle feshedildiği davacının yasal 30 günlük süre içersinde 20.08.2009 tarihi itibariyle görülmekte olan bu davayı açtığı yargılama sırasında davalı işverenin 22.10.2009 tarihli ihtarnamesi ile işe davet edildiği bu davetin 09.11.2009 tarihli duruşmada da yenilendiği,davacı vekilinin 16.12.2009 tarihli dilekçesi ile davacının 01.09.2009 tarihinde başka bir işyerinde işe başladığını davalı işverenin bunu tespit etmesi nedeniyle işe dön ihtarında bulunduğunu bu aceleci yaklaşımın davacıyı zor durumda bırakmayı hedefleyen kötüniyetli tavır olduğunu belirtmiştir.
+İşe iade davalarındaki temel gaye işinden yoksun kalan işçinin işe kavuşmasını sağlamaktır. Bu nedenle işçinin işe iade yönündeki başvurusu samimi olmalıdır. İşçinin gerçekte işe başlamak niyeti olmadığı halde, işe iade davasının sonuçlarından yararlanmak için yapmış olduğu başvuru geçerli bir işe iade başvurusu olarak değerlendirilemez. İşçinin gerek işe iade davası yoluyla gerekse bu davanın lehine sonuçlanması halinde süresi içinde işe iade yönünde başvurusunun ardından, işverenin daveti üzerine işe başlamamış olması halinde, işçinin gerçek amacının işe başlamak olmadığı kabul edilmelidir. Başka bir anlatımla, işçi işverene hiç başvurmamış gibi sonuca gidilmelidir. Bu durumda işverence yapılan fesih, 4857 sayılı İş Kanununun 21/5. maddesine göre geçerli bir feshin sonuçlarını doğurur. Bunun sonucu olarak da, işe iade davasında karara bağlanan işe başlatmama tazminatı ile boşta geçen süreye ait ücret ve diğer hakların talebi mümkün olmaz. Ancak, geçerli sayılan feshe bağlı olarak işçiye ihbar ve koşulları oluşmuşsa kıdem tazminatı ödenmelidir (Yargıtay 9.HD. 14.10.2008 gün 2008/ 29383 E, 2008/ 27243 K.).
+Somut olayda davalı işveren iş sözleşmesinin feshinden sonra yargılama sırasında davacıyı aynı şartlarda çalışması için usulüne uygun olarak davet etmiş olmasına rağmen davacı haklı bir neden göstermeden davete icabet etmemiştir. Nitekim davacının başka bir işyerinde çalıştığı bizzat davacı vekili tarafından bildirilerek işçinin asıl gayesinin işe dönmek olmadığı açıkça ortadadır. Bu durumda fesih 4857 sayılı Yasanın 21/5.maddesi uyarınca geçerli bir feshin sonuçlarını doğuracağından davanın reddine karar verilmesi gerekirken kabulü usul ve yasaya aykırı olup bozmayı gerektirir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Yukarda açıklanan gerekçe ile;
+1.Mahkeme kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2.Davanın REDDİNE,
+3.Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4.Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 60.00 TL yargılama giderinin davacıdan alınarak davalıya verilmesine,
+5.Karar tarihinde yürürlükte bulunan tarifeye göre 1.100.00 TL ücreti vekâletin davacıdan alınarak davalıya verilmesine,
+6.Peşin alınan temyiz harcının isteği halinde davalıya iadesine, kesin olarak 28.11.2011 tarihinde oybirliğiyle karar verildi.
