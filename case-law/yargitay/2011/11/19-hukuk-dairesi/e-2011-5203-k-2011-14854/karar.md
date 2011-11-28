@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/5203 E. , 2011/14854 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalılar aleyhine yapılan icra takibinde borçlu davalıların faiz oranına itiraz ettiklerini ve kısmi ödeme yaptıkları iddiasında bulunduklarını, davalılarca ihtarname tarihinden sonra yapılmış herhangi bir ödeme bulunmadığını, keza borçluların imzaladıkları Genel Kredi Sözleşmesi'ne uygun olarak icra takibinde %99 temerrüt faizinin uygulandığını,faize yapılan itirazın varit olmadığını beyanla, itirazın iptali ile takibin devamına, davalılara %40'dan az olmamak kaydıyla icra inkar tazminatı yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalılardan ... ve ... takip konusu kredi nedeniyle toplam 8.920.00 TL ödeme yaptıklarını beyan etmişler ve buna ilişkin dekont suretlerini ibraz etmişler, diğer davalılar ise davaya cevap vermemişlerdir.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda; davanın kısmen kabulü ile takip dosyasındaki davalı borçluların 10.213.87. TL asıl alacak, 945.62 TL işlemiş faiz, 47.27 TL işlemiş faiz gideri vergisi, 271.97 masraf üzerindeki itirazlarının iptali ile bu miktarlar üzerinden takibin devamına, davalılardan ...'ın sorumluluğunun 10.000 TL ile sınırlı tutulmasına, itiraz konusu 9.133.83 TL asıl alacak üzerinden davalıların %40 oranında icra inkar tazminatına mahkum edilmelerine karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalıların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 28.11.2011 gününde oybirliğiyle karar verildi.
