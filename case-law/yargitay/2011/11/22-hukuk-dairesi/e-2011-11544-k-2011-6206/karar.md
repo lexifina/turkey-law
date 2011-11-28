@@ -1,0 +1,5 @@
+(Kapatılan)22. Hukuk Dairesi 2011/11544 E. , 2011/6206 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davalı ... San. Tic. A.Ş. ile ...Büyükşehir Belediye Başkanlığı arasında ve davalı ... San. Tic. A.Ş ile diğer davalı ... İnş. San. Paz. Ve Dış Tic. Ltd. Şti. arasında yapılan hizmet alım sözleşmeleri, ihale şartnameleriyle tüm sözleşmelerin dosya arasına konularak gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.11.2011 gününde oybirliğiyle karar verildi.
