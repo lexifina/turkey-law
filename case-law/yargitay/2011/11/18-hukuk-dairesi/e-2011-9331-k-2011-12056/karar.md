@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/9331 E. , 2011/12056 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... vd. aralarındaki eğitim ve öğretim giderinin tahsili davasına dair Ankara 2. Asliye Hukuk Mahkemesinden verilen 20.02.2007 günlü ve 2006/33-2007/39 sayılı hükmün onanması hakkında Dairece verilen 19.02.2008 günlü ve 2008/1345-1762 sayılı ilama karşı, davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin karar düzeltme dilekçesi ile eklerinin ve dava dosyasının yeniden incelenmesi sonucunda; 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6000 Sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 18. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'nun 115. maddesinin birinci fıkrasının son cümlesinde yapılan değişiklikle personel ve amortisman giderlerinin bundan böyle yükümlünün tazminat hesabında dikkate alınmayacağı öngörüldüğünden davalılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 19.02.2008 gün 2008/1345-1762 sayılı onama kararının kaldırılmasına karar verildikten sonra dosyadaki tüm bilgi ve belgelerin incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Yargılama sırasında 30.06.2010 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6000 Sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 18. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'nun 115. maddesinin birinci fıkrasının son cümlesinde yapılan değişiklikle personel ve amortisman giderlerinin bundan böyle yükümlünün tazminat hesabında dikkate alınmayacağı öngörülmüştür. Bu durum karşısında mahkemece yükümlünün eğitim sırasında yapılan masraflar içerisinde yer alan personel ve amortisman giderinden sorumlu tutulmaması gerekirken bu kalem masraflardan da sorumlu tutan bilirkişi raporunun hükme esas alınması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 28.11.2011 gününde oybirliğiyle karar verildi.
