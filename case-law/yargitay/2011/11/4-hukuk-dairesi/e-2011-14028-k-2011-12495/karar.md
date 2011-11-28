@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/14028 E. , 2011/12495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/02/2004 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 05/07/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, Cumhuriyet Savcısı olan davalının hukuki sorumluluğu nedeniyle manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Yargılama aşamasında, "Bazı Kanunlarda Değişiklik Yapılmasına Dair" 6110 sayılı Yasa kabul edilmiş ve 14/02/2011 tarihli Resmi Gazete'de yayımlanmak suretiyle yürürlüğe girmiştir. 6110 sayılı Yasa'nın 12. maddesi ile 2802 sayılı Hakimler ve Savcılar Kanunu'na 93/A maddesi eklenmiş ve Cumhuriyet Savcılarının da, hakimlerin hukuki sorumluluğuna ilişkin kurallara tabi olduğu; Yasa'nın Geçici 2. maddesinde ise, tazminat davasının ilgili hukuk dairesinde açılacağı düzenlenmiştir. Yine, yargılama aşamasında ve 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 47. maddesinde de, tazminat davasının Yargıtay'ın ilgili hukuk dairesinde açılacağı belirtilmiştir.
+Açıklanan yasal düzenlemeler karşısında, görev hususunun kamu düzenine ilişkin olması nedeniyle mahkeme görevli bulunmamakta olup; görevsizlik kararı verilmesi gerekir. Hüküm, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 28/11/2011 gününde oybirliğiyle karar verildi.
