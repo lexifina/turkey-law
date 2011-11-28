@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/7958 E. , 2011/19255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+İddianamede belirtilen eylemin niteliğine,sevk maddelerine,kurulan hükme, temyizin kapsamına ve Yargıtay Kanununu 14.maddesine göre temyiz inceleme görevi Yargıtay 9. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, Dosyanın 9. Ceza Dairesi Başkanlığına Gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.11.2011 gününde oybirliğiyle karar verildi.
