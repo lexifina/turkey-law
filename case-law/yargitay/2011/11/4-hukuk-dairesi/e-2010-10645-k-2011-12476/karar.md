@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/10645 E. , 2011/12476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... vd. aleyhine 07/10/2005 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 12/05/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi tazminat istemlerine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava dilekçesinde, davalıların haksız eylem faili ve ev başkanı sıfatları nedeniyle sorumlu oldukları ileri sürülmüştür.
+4787 sayılı Aile Mahkemelerinin Kuruluş ve Yargılama Usüllerine Dair Kanunun 4/1. maddesi, 4721 sayılı Türk Medeni Kanununun Üçüncü Kısım hariç olmak üzere İkinci Kitabı (TMK md. 118-395, 5133 sayılı K. md. 2) ile 03/12/2001 tarihli ve 4722 sayılı Türk Medeni Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanuna göre aile hukukundan doğan dava ve işlere aile mahkemesinde bakılacağını, geçici 1. maddesi de; sonuçlanmamış davaların yetkili ve görevli aile mahkemesine devredileceğini hükme bağlamıştır. Dava, TMK'nun ikinci kitabında yer almaktadır. Bu haliyle uyuşmazlığın aile mahkemesinde çözümlenmesi gerekir. Şu durumda dava dilekçesinin görev yönünden reddi yerine işin esasının incelenerek karara bağlanması usul ve yasaya aykırı olup kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle taraflar yararına BOZULMASINA, bozma nedenine göre öteki yönlerin şimdilik incelenmesine yer olmadığına 28/11/2011 gününde oybirliğiyle karar verildi.
