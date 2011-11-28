@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20785 E. , 2011/4257 K.
+
+"İçtihat Metni"Aralarında evlenme olmaksızın evlenmenin dini törenini yaptırma suçundan sanıklar ... ve ...’in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Yunak Sulh Ceza Mahkemesinden verilen 08.05.2007 gün ve 2006/160 Esas 2007/42 Karar sayılı hükümlerin Yargıtayca incelenmesi müşteki tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+08.05.2007 günlü oturumda müşteki Gülen Özdemir’in "sanıkların cezalandırılmalarını talep ediyorum" şeklinde beyanda bulunmuş olmasına göre, CMK.nun 238/2. maddesi gereğince kamu davasına katılmak isteyip istemediği sorularak sonucuna göre bu konuda bir karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, müştekinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2011 tarihinde oybirliğiyle karar verildi.
