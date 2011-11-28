@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/17718 E. , 2011/22302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 Syl.TCK.Md.342/1 647 Syl.Yasa Md.6 gereğince 2 yıl hapis cezası ve erteleme.
+
+Birden fazla sahte belge kullanan sanık hakkında koşulları oluştuğu halde 765 sayılı TCK’nın 80. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığa yüklenen “resmi belgede sahtecik” suçunun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, ayrıntıları Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün ve 47/43 sayılı kararında açıklandığı üzere sanığın daha önce bir kez tanınmış olan atıfetin genişletilmesi suretiyle hakkaniyete aykırı, adalet ve eşitlik ilkelerinin zedelenmesine yol açacak biçimde önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan ikinci kez mahkûmiyetin sonuçlarını da kapsayacak şekilde yararlandırılmalarının mümkün bulunmadığı bu nedenle gerçekte alması gereken ceza miktarı itibari ile 5728 sayılı Yasa ile değişik 5271 sayılı CMK'nın 231/5. maddesinden yararlanamayacağı anlaşılmış, incelenen dosyaya göre 765 sayılı Yasa hükümlerinin lehe olduğunu kabul eden mahkemenin takdirinde ve verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.11.2011 gününde oybirliğiyle karar verildi.
