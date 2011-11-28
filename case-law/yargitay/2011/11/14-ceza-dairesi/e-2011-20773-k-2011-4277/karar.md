@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/20773 E. , 2011/4277 K.
+
+"İçtihat Metni" Çocuğun kaçırılması ve alıkonulması suçlarından sanıklar ... , ... ve ...’in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Adana 5. Sulh Ceza Mahkemesinden verilen 21.05.2009 gün ve 2008/34 Esas, 2009/650 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müşteki ...’ın 12.06.2009‘da kendisine tebliğ olunan hükmü temyiz etmediği anlaşıldığından tebliğnamedeki bu hususta bozma isteyen düşünceye iştirak edilmemiştir.
+Mahkemece şikâyet ve katılma hususunda beyanının alınmadığı anlaşılan mağdure ... vekilinden 5271 Kanunun 238/2. maddesi uyarınca şikâyetçi olup olmadığı, şikâyetçi ise davaya katılmak isteyip istemediği sorulduktan sonra, katılmak istemesi halinde aynı Kanunun 238/3. maddesi uyarınca bu hususta olumlu ya da olumsuz bir karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, mağdure vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2011 tarihinde oybirliğiyle karar verildi.
