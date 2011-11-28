@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Ceza Dairesi",
+  "chamber_as_listed": "13. Ceza Dairesi",
+  "esas_no": "2011/17673",
+  "karar_no": "2011/6621",
+  "decision_date": "2011-11-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=743695000",
+  "source_id": "743695000",
+  "source_sha256": "1aabb1ada3a38f62368150d682d411c14f0a1664136a9ff233b33b3421dab666",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:743695000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
