@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/11145 E. , 2011/24562 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna aykırılık suçundan sanıklar ... ve ... 'un yapılan yargılanmaları sırasında; Tarsus 1. Asliye Ceza Mahkemesiyle Mersin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tarsus 1. Asliye Ceza Mahkemesinin 2008/315 Esas sayılı dosyasında sanıklar ... ve ... hakkında 5607 sayılı Kanuna aykırılık suçundan, Mersin 1. Asliye Ceza Mahkemesinin 2010/1202 Esas sayılı dosyasında ise sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında 5607 sayılı kanuna aykırılık suçundan kamu davalarının açıldığı belirlenerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Tarsus 1. Asliye Ceza Mahkemesinin 2008/315 Esas sayılı dava dosyası ile, Mersin 1. Asliye Ceza Mahkemesinin 2010/1202 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Mersin 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2011 tarihinde oybirliğiyle karar verildi.
