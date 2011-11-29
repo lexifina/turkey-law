@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/13978 E. , 2011/14915 K.
+
+"İçtihat Metni"Davacı... arasında görülen dava hakkında Erzurum 2. Asliye Hukuk Mahkemesinden verilen 18.02.2010 gün ve 2/50 sayılı hükmün bozulmasına ilişkin Dairemizin 09.06.2011 gün ve 5365/7774 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 29.11.2011 gününde oybirliğiyle karar verildi.
