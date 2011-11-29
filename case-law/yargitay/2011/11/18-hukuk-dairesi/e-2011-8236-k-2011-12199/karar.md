@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/8236 E. , 2011/12199 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, ortak alanlara yapılan müdahalenin önlenmesini istemiş, mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacı dava dilekçesinde, davalılardan ...'ın ortak bahçeye, çeşitli yerlere gürültü çıkaran hidrofor sistemi ile bahçeyi kullanmaya mani olacak şekilde su deposu koyarak ve kendi başına ağaç dikerek mevcutları budayarak ortak yerlere müdahale ettiğini ileri sürmüş, mahkemece, davalı ...'ın taşınmazda malik olmadığı gerekçesiyle hakkında açılan davanın husumet nedeniyle reddine karar verilmiştir. Kat Mülkiyeti Yasası'nın 19.maddesi hükmü, kat maliklerinin anataşınmazın mimari durumu ile güzelliğini titizlikle korumaya zorunlu olduklarını ve kat maliklerinden beşte dördünün yazılı rızası olmadıkça ortak yerlerde onarım tesis ve değişiklik yapamayacağını öngörmektedir. Kat maliklerinin borç ve yükümlülükleri ile ilgili genel kuralı düzenleyen 18.maddenin 2.fıkrasında ise bu yasada kat maliklerinin borçlarına ilişkin olan hükümlerin, bağımsız bölümlerdeki kiracılara, oturma (sükna) hakkı sahiplerine ya da bu bölümlerden herhangi bir yolla sürekli olarak yararlananlara da uygulanacağı belirtilmiş, borç ve yükümlülüklerini yerine getirmeyenleri kat malikleriyle birlikte sorumlu tutmuştur. Madde metninden anlaşıldığı üzere, bağımsız bülümde oturanlar 18.maddenin birinci fıkrasında sayılan genel kurula (doğruluk kurallarına uymak, birbirini rahatsız etmemek, birbirinin haklarını çiğnememek ve yönetim planı hükümlerine) uymakla birlikte
+bu yasada kat maliklerinin borçlarına ilişkin olan diğer hükümlere de uymakla yükümlüdürler. Bu bağlamda elatmanın önlenmesi davası malik olmasa bile bağımsız bölümü devamlı kullanan ve müdahaleyi fiilen gerçekleştirdiği iddia olunan kişi hakkında da açılabilir.
+Yukarıda anlatılan hususlar dikkate alınarak mahkemece, malik olmayan ancak bağımsız bölümü kullanan davalı ... hakkında da işin esasına girilerek dava konusu taşınmaza ait onaylı mimari proje ve varsa çevre düzenleme planı getirtilip bu davalının diktiği iddia edilen ağaçların hangileri olduğu tespit edilerek bunların çevre düzenleme planına uygun olup olmadığı, ağaç dikmek, hidrofor sistemi ve su deposu koymak sureti ile bahçeye bir müdahalesinin bulunup bulunmadığı araştırılıp sonucuna göre bir karar verilmesi gerekirken, yerinde olmayan gerekçe ile davalı ... hakkında açılan davanın husumet yokluğundan reddine karar verilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 29.11.2011 gününde oybirliğiyle karar verildi.
