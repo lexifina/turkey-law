@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/11964 E. , 2011/24569 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'nin yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 2. Sulh Ceza Mahkemesinin 2011/16 Esas sayılı dosyasında sanık ... hakkında kullanmak için uyuşturucu madde bulundurmak suçundan, ... Ağır Ceza Mahkemesinin 2010/397 Esas sayılı dosyasında ise aynı sanık hakkında aynı eylem nedeniyle uyuşturucu madde ticareti yapmak suçundan kamu davalarının açıldığı belirlenerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, ... Ağır Ceza Mahkemesinin birleştirmeye muvafakat verilmeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden ... 2. Sulh Ceza Mahkemesinin 2011/16 Esas sayılı dava dosyası ile, ... Ağır Ceza Mahkemesinin 2010/397 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 2. Sulh Ceza Mahkemesinin 30.05.2011 gün, 2011/16 Esas, 2011/337 Karar sayılı birleştirme kararının KALDIRILMASINA, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2011 tarihinde oybirliğiyle karar verildi.
