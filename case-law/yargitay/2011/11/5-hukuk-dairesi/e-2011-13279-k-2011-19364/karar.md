@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2011/13279 E. , 2011/19364 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 16.02.2011 gün ve 2010/15735 Esas - 2011/2471 Karar sayılı ilama karşı davalılardan ... vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tesciline ilişkin davada, davanın kabulüne dair verilen hüküm, davacı idare vekili ile davalılardan ... vekilinin temyizi üzerine Dairemizce onanmış, bu onama kararına karşı davalı ... vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; dosyada bulunan Belediye Başkanlığı yazısına göre dava konusu taşınmazın imar planı dışında, Belediye mücavir alan sınırları içinde bulunduğu, belediye hizmetlerinden kısmen yararlandığı ve etrafının meskun olduğu taşınmazın bu niteliğine göre arsa vasfında kabul edilmesi gerektiği anlaşılmıştır.
+Bu nedenle, davalılardan ... vekilinin karar düzeltme isteminin kabulü ile Dairemizin 16.02.2011 tarih ve 2010/15735-2011/2471 sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm davacı idare vekili ile davalılardan ... vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Bir taşınmazın belediye imar planı içinde olması, olmadığı takdirde belediye veya mücavir alan sınırları içerisinde bulunmakla birlikte belediye hizmetlerinden yararlanması ve etrafının meskun olması halinde arsa olarak kabul edilmesi gerekir.
+Dosyada bulanan kanıt ve belgeler, Sinop Belediye Başkanlığı’nın yazıları ve taşınmazın bilirkişi kurulu raporunda yazılı özellikleri dikkate alındığında, dava konusu taşınmazın arsa olarak kabulü ile Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılmak suretiyle değer biçilmesi gerektiği düşünülerek; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re’sen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak alınacak rapor sonucuna göre karar verilmesi gerekirken, taşınmazı arazi olarak nitelendirip net gelirine göre değer belirleyen rapora itibar edilerek hüküm kurulması,
+2-Davanın mahiyeti gereğince davalılardan ... kendisini vekil ile temsil ettirdiğinden, lehine vekalet ücretine hükmedilmesi gerekirken, bu konuda bir karar verilmemiş olması,
+Doğru görülmemiştir;
+Davacı idare vekili ile davalılardan ... vekilin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davalılardan ...'dan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 29.11.2011 gününde oybirliğiyle karar verildi.
