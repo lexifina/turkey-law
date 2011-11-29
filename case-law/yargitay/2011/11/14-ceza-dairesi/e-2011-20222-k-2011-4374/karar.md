@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20222 E. , 2011/4374 K.
+
+"İçtihat Metni"Çek karnesini iade etmeme suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan beraatine dair Nazilli 1. Sulh Ceza Mahkemesinden verilen 10.03.2009 gün ve 2008/226 Esas, 2009/137 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden önce 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nun 305. maddesinin 2. bendi gereğince yukarı sınırı 10.000 TL'yi geçmeyen para cezasını gerektiren suçlardan dolayı verilen beraat hükümleri kesin olduğundan, 1412 sayılı CMUK.nun 317. maddesi uyarınca O Yer Cumhuriyet Savcısının temyiz isteğinin REDDİNE, 29.11.2011 tarihinde oybirliğiyle karar verildi.
