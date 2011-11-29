@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/11906 E. , 2011/24543 K.
+
+"İçtihat Metni"
+Olası kastla yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 1. Asliye Ceza Mahkemesinin 2007/513 Esas sayılı dosyasında kayıtlı davanın, ... Ağır Ceza Mahkemesinin 2006/210 Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE, davanın ... Ağır Ceza Mahkemesinin 2006/210 sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2011 tarihinde oybirliğiyle karar verildi.
