@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2007/12768 E. , 2011/24608 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... 3. Ağır Ceza Mahkemesinden verilen 28.12.2006 gün ve 2002/49 Esas, 2006/311 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu’nun 16.12.2008 gün ve 2008/146-235 sayılı kararına göre mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda suçun maddi konusunu oluşturan değerlerin müsaderesine karar verilemeyeceğinden kazanç müsaderesine hükmedilmesi gerektiğine dair tebliğnamedeki düşünceye iştirak edilmemiş; suçun 5237 sayılı TCK.nun 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.11.2011 tarihinde oybirliğiyle karar verildi.
