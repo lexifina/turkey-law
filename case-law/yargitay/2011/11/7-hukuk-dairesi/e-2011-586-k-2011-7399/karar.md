@@ -1,0 +1,17 @@
+7. Hukuk Dairesi 2011/586 E. , 2011/7399 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Sulh Hukuk Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava haksız fiilden kaynaklanan alacağın tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, temyiz eden davalının aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davalı tarafın kabul edilen tazminat miktarına yönelik temyiz itirazlarına gelince, mahkemece davanın kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma yeterli olmadığı gibi, varılan sonuç ve oluşturulan kararda davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Yargıtay Hukuk Genel Kurulu’nun, 08.12.2010 tarih, 2010/7-530 E, 2010/636 K.sayılı ilamında da vurgulandığı üzere, hukukumuzda gerçek zarar ilkesi geçerlidir. Zarar gören ancak haksız fiil nedeniyle uğradığı gerçek zararını haksız fiil sorumlularından isteyebilir.
+Somut olaya gelince, dosya içeriğinden alacak olarak istenilen bedelin bir bölümünün davacının kendi çalıştırdığı işçilere ödediği ücretlere, bir başka deyişle genel idare giderlerine ilişkin olduğu anlaşılmaktadır.
+Mahkemece bilgisine başvurulan bilirkişi raporunda yukarıda açıklanan hukuksal olgular gözardı edilerek, zarar kalemleri sıralanırken genel idare giderlerine yer verilerek hesaplamaya dâhil edilmiş, talep edilen işlemiş faizin hesaplanması için ayrıca bilirkişi raporu alınmamış ya da mahkemece hesaplanmamış, benimsenen bu rapor doğrultusunda karar verilmiştir. Davacı kurumun onarım giderleri belgelerinde belirtilen miktarlar doğru kabul edilerek, eksik araştırma ve soruşturma ile hüküm verilemez.
+Hal böyle olunca, yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak, hasarın giderilmesi için özel olarak işçi tutup çalıştırma veya harcama yapma söz konusu ise bunların kanıtlanması için davacı tarafın delillerinin sorulup saptanması, bu konuda gösterilecek delillerin toplanması, özel olarak işçi tutup çalıştırıldığının ve harcama yapıldığının kanıtlanması halinde gerekirse bu yönden de zararın hesaplanması için yeniden bilirkişi incelemesi yaptırılarak rapor alınması, genel idare giderlerine hükmedilemeyeceğinin bilirkişiye hatırlatılması, işletme zararı hesaplanırken işletme giderinin mahsup edilmesi davacının takip tarihi itibariyle tahsilini istemekte haklı olduğu işlemiş faiz ve toplam alacak miktarı yeniden hesaplatılması, davacı tarafın isteyebileceği gerçek zarar miktarı duraksamasız belirlendikten sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması doğru görülmemiş, temyiz eden davalının temyiz itirazının bu yönden kabulüne karar vermek gerekmiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz eden davalının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle kararın temyiz eden davalı yararına BOZULMASINA, peşin ödenen harcın istek halinde temyiz eden davalıya iadesine, 29.11.2011 gününde oybirliği ile karar verildi.
