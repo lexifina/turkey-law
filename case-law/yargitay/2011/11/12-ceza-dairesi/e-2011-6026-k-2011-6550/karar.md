@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/6026 E. , 2011/6550 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, Mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan kanaat ve takdirine, göre; Mahalli Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29.11.2011 tarihinde oybirliğiyle karar verildi.
