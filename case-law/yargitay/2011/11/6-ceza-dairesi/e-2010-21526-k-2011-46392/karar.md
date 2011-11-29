@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2010/21526 E. , 2011/46392 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin ERZURUM 1.Asliye Ceza Mahkemesinden verilen 18/02/1992 tarihli hükmün o yer Cumhuriyet Savcısının temyizi üzerine Dairemizin 2008/21209 2010/8147 sayılı ilamı ile bozma yolundaki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 23.06.2010 gün ve 174317 sayılı yazısı ile kararın hüküm bölümünde 765 sayılı Yasanın 55/3. maddesi gereğinde 1/3 oranında indirim yapılması sırasında 3 ay 3 gün hapis yerine sehven 3 ay 6 gün hapis ve 647 sayılı Yasanın 4.maddesinin uygulanması ile sonuç para cezasının da 465.000. Lira yerine sehven 480.000 (0.48 YTL) lira adli para cezası olarak belirlenip maddi hata yapıldığından bahisle kararın düzeltilmesi isteminde bulunulması üzerine dosya 15/07/2010 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Yargıtay Cumhuriyet Başsavcılığının maddi hata nedeniyle karar düzeltme istemi yerinde görüldüğünden kabulü ile Dairemizin 02.06.2010 gün ve 2008/21209 esas ve 2010/8147 karar sayılı kararının hüküm bölümünde; sanık ... hakkında 4 ay 20 gün hapis cezasında 765 sayılı Yasanın 55/3. maddesiyle 1/3 oranında indirim yapılarak 3 ay 6 gün hapsine, sanık hakkında hükmolunan kısa süreli özgürlüğü bağlayıcı cezanın 647 sayılı Yasanın 4. maddesi uyarınca günlüğü 5000 lira (0,005 YTL) hesabıyla 480.000 Lira (0,48 YTL) adli para cezasına çevrilmesine yazılarak maddi yazım hatası yapıldığının anlaşılması karşısında; anılan kararımızın hüküm bölümünde yer alan kısmın “aynı yasanın 55/3. maddesiyle 1/3 oranında indirim yapılarak sanığın 3 ay 3 gün hapsine, sanık hakkında hükmolunan kısa süreli özgürlüğü bağlayıcı cezanın 647 sayılı Yasanın 4. maddesi uyarınca günlüğü 5000 lira (0,005 TL) hesabıyla 465.000 lira (0,46 TL) adli para cezasına çevrilmesine,” olarak düzeltilmesine ve kararın diğer yönlerinin aynen korunmasına, 29.11.2011 tarihinde oybirliğiyle karar verildi.
+
+...
