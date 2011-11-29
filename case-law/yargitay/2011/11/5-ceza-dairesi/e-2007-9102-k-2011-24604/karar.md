@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/9102 E. , 2011/24604 K.
+
+"İçtihat Metni"
+Rüşvet verme suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; mahkümiyetine dair, Elazığ 1. Ağır Ceza Mahkemesinden verilen 27/03/2007 gün ve 2006/185 Esas, 2007/159 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanığın adli sicil kaydı da gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiilerin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.11.2011 tarihinde oybirliğiyle karar verildi.
