@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/11190 E. , 2011/24566 K.
+
+"İçtihat Metni"
+Hakaret ve tehdit suçlarından sanıklar ... ve ...'nun yargılanmaları sırasında; Ankara 6. Sulh Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ankara 6. Sulh Ceza Mahkemesinin 2010/1457 Esas sayılı dosyasında sanıklar ... ve ... hakkında hakaret ve tehdit suçlarından, Ankara 2. Ağır Ceza Mahkemesinin 2011/34 Esas sayılı dosyasında ise sanık ... hakkında hakaret ve tehdit suçlarından kamu davalarının açıldığı belirlenerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Ankara 6. Sulh Ceza Mahkemesinin 2010/1457 Esas sayılı dava dosyası ile, Ankara 2. Ağır Ceza Mahkemesinin 2011/34 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2011 tarihinde oybirliğiyle karar verildi.
