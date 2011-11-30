@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4086 E. , 2011/14971 K.
+
+"İçtihat Metni"Davacı.... aralarındaki itirazın iptali davası hakkında Antalya 5. Sulh Hukuk Mahkemesinden verilen 11.11.2010 gün ve 204-1372 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacı vekili katılma yoluyla temyiz dilekçesinde hükme ilişkin itirazlarını da ileri sürmüş ise de, sözkonusu dilekçenin temyiz defterine kaydedildiğine ve harcının da yatırıldığın ilişkin bir bilgi veya belge dosya içeriğinde yer almamaktadır. Hükmü katılma yolu ile temyiz eden davacı vekili tarafından verilen temyiz dilekçesinin temyiz defterinde kaydının bulunup bulunmadığı araştırılarak temyiz isteminin süresinde olup olmadığının değerlendirilmesi, temyiz isteminin süresinde olduğunun tespiti halinde ise temyiz harcının yatırıldığına dair bilgi ve belge bulunmadığından temyiz harcının yatırılması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
