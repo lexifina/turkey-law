@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/11224 E. , 2011/22493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 2001, 2002 ve 2003 takvim yılları için ; 5237 sayılı TCK'nun 7/2. maddesi gereği 213 sayılı Yasanın 359/b-1, 765 sayılı TCK'nun 80. maddeleri uyarınca 21 ay hapis cezası ile cezalandırılmalarına ilişkin.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "2001, 2002, 2003 takvim yıllarında sahte fatura düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu; olay tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği en aleyhe kabulle 31.12.2011, 31.12.2002, 31.12.2003 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.11.2011. gününde oybirliğiyle karar verildi.
