@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/9990 E. , 2011/22556 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 5237 s.k'nun 204/1, 62/1, 53/1. maddesi gereği 1 yıl 8 ay hapis ve hak yoksunluğu.
+
+Suç tarihinden önce tekerrüre esas olacak biçimde kasıtlı suçtan dolayı kesinleşmiş mahkumiyet hükmünün bulunması nedeniyle sanık hakkında 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanma olanağı bulunmadığından tebliğnamedeki görüşe iştirak edilmemiş ve 765 sayılı TCK.nun 81. maddesinin uygulanması durumunda 5237 sayılı TCK.na göre yapılan uygulama, sonucu itibariyle lehe bulunduğundan mahkemece lehe yasa karşılaştırmasının yetersiz bulunması bozma nedeni yapılmamıştır
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin paraya çevirme ve erteleme hükümlerinin uygulanmamasına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 53. maddesinin 3. fıkrasına aykırı olarak 1. fıkranın (c) bendinde yer alan alt soy üzerindeki haklarından koşulllu salıverilme tarihi yerine cezanın infazı tamamlayıncaya kadar yoksun bırakılmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK.nun 53. maddelerinin uygulanmasına ilişkin bölümlerin çıkartılarak yerine "sanığın 5237 sayılı TCK.nun 53. maddesinin 3. fıkrası uyarınca 1. fıkranın (c) bendinde yer alan alt soy üzerindeki haklarından koşullu salıverilme tarihine, 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.11.2011 gününde oybirliğiyle karar verildi.
