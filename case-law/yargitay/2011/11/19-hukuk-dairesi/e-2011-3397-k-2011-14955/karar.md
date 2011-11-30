@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/3397 E. , 2011/14955 K.
+
+"İçtihat Metni"Davacı ... aralarındaki itirazın iptali davası hakkında İstanbul 4.Asliye Ticaret Mahkemesinden verilen 20.10.2004 gün ve 838/1013 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Dosyanın incelenmesinden; davalılar vekili Av. ...'un 03.06.2009 tarihinde ... Yağ. San. A.Ş. ve ...'in vekilliğinden istifa ettiğini bildirdiği, mahkeme kararı ve davacının temyiz dilekçesinin istifa eden davalılar vekiline 14.10.2010 tarihinde tebliğ edildiği, Av. ...'un 01.11.2010 tarihinde ise tüm davalılar adına temyiz dilekçesine karşı cevap dilekçesi sunduğu görülmüş, davalılar vekilinin dosya içerisinde vekaletname örneğine rastlanmamış olup davalılar tarafından Av. ... adına düzenlenmiş bulunan vekillikten çekilme tarihi olan 03.06.2009 tarihinden sonraki tarihli vekaletname var ise örneğinin dosyaya ibrazının sağlanması, aksi takdirde mahkeme kararı ve temyiz dilekçesinin davalı-asillere tebliği ile eksiklikler giderildikten sonra dosyanın temyiz incelemesi için Dairemize gönderilmesi gerektiğinden bu nedenlerle dosyanın GERİ ÇEVRİLMESİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
