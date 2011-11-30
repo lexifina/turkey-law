@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12668 E. , 2011/24696 K.
+
+"İçtihat Metni"
+
+Elektrik enerjisi hakkında hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; Kadıköy 3. Asliye Ceza Mahkemesiyle, Ümraniye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi sınırları içerisinde ilçe kurulması ve bazı kanunlarda değişiklik yapılması hakkındaki kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Ataşehir ilçesinin teşkilatlanma tarihinin 16.11.2009 olmasına, suç tarihine ve Kadıköy 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 1. Asliye Ceza Mahkemesinin 26.02.2009 gün ve 2008/900 E. 2009/245 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2011 tarihinde oybirliğiyle karar verildi.
