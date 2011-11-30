@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/9821 E. , 2011/24670 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda; mahkümiyetine dair, İstanbul 15. Asliye Ceza Mahkemesinden verilen 14.07.2008 gün ve 2008/392 Esas, 2008/721 Karar sayılı hükmün Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+Sanık hakkında 765 sayılı TCK.nun 274/1. maddesi gereğince verilen hapis cezasının paraya çevrilip, bu cezanın da ertelenmemesi, 5237 sayılı Yasanın 7/2. maddesi gereğince, 01.06.2005 tarihinden önce işlenen suçlar hakkında aynı Yasanın 58. maddesi hükmünün uygulanamayacak olması, 5237 sayılı TCK.nun mühür bozma suçunu düzenleyen 203. maddesinde hapis veya adli para cezası olarak seçenekli cezaların öngörülmesi ve 5560 sayılı Yasa yürürlüğe girmeden önce işlenen suçlarda, adli para cezasının alt sınırının açıkça gösterilmediği durumlarda, alt sınırın 5 gün olarak belirlenecek olması karşısında, sanık hakkında 5237 sayılı TCK.nun 203. maddesindeki seçimlik adli para cezası uygulamasının tercih edilmesi durumunda, yeni yasanın daha lehe sonuç doğuracağı gözetilmeden, 765 sayılı TCK.nun 274. maddesi ile hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.11.2011 tarihinde oybirliğiyle karar verildi.
