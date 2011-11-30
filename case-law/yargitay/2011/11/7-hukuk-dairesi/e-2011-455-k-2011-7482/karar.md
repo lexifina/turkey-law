@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/455 E. , 2011/7482 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulmasına göre davacı ...'in sair temyiz itirazları yerinde değildir.
+Ne var ki; hüküm yerinde paylar belirlendiği halde taşınmazın iştirak halinde mülkiyet hükümlerine göre tapuya tesciline karar verilmesi isabetsiz, davacı ...'in temyiz itirazları bu nedenlerle yerinde ise de; yanılgının düzeltilmesi yargılamanın tekrarını gerektirmediğinden hükmün B-1 nolu bendinde yazılı bulunan “iştirak halinde mülkiyet hükümlerine göre” sözlerinin hüküm yerinden çıkarılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 30.11.2011 gününde oybirliği ile karar verildi.
