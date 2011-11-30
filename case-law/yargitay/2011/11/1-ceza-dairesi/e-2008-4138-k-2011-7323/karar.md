@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/4138 E. , 2011/7323 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2008/23032
+
+Müstakil faili belli olmayacak şekilde ve de kastın aşılması suretiyle ... ...'in ölümüne sebebiyet vermekten sanıklar ..., ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine, diğer sanıklar ... ile ...'un beraatlerine ilişkin (MUĞLA) Birinci Ağır Ceza Mahkemesinden verilen 27/09/2007 gün ve 348/263 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Sanıklar ..., ... ve Kazım ... müdafiileri, müdahil vekili ve Cumhuriyet Savcısının temyiz talepleri üzerine, sanıklar ..., ..., ..., ...ve ... haklarında kurulan hükümler yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ...'ın asli faili belli olmayacak şekilde kastın aşılması suretiyle adam öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar ...ve ... haklarında asli faili belli olmayacak şekilde kastın aşılması suretiyle adam öldürme suçundan açılan davada elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin subuta, tahrik bulunduğuna vesaireye, müdahil vekilinin suç vasfına, beraat eden sanıklar yönünden subut bulunduğuna vesaireye, Cumhuriyet Savcısının sanık ... yönünden subut bulunduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 30.11.2011 gününde oybirliği ile karar verildi.
