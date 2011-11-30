@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2011/10434 E. , 2011/13740 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kullanım kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro tespiti sırasında davacı adına, ... l13282 ada 15 parsel sayılı taşınmazda zilyetlik şerhi konulmuştur. Davacı 06/07/2010 tarihinde ,adına 527 m2'lik kısımla ilgili zilyetlik oluşturulduğunu aslının 1000 m2 olması gerektiğini belirterek dava açmıştır. Mahkemece davacının davası ile ilgili makul delil getiremediği gerekçesiyledava reddedilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kullanım kadastrosuna itiraz davasıdır.
+5831 sayılı Yasa ile 3402 sayılı Yasaya eklenen EK 4/1 madde gereğince “ 6831 sayılı Orman Kanununun 20/06/1973 tarihli ve 1744 sayılı Kanunla değişik 2'nci maddesi ile 23/9/1983 tarihli ve 2896 sayılı, 05/06/1986 tarihli ve 3302 sayılı Kanunlarla değişik 2'nci maddesinin (B) bendine göre orman kadastro komisyonlarınca Hazine adına orman sınırları dışına çıkarılan yerler, fiili kullanım durumları dikkate alınmak ve varsa üzerindeki muhdesatın kime veya kimlere ait olduğu ve kim veya kimler tarafından ne zamandan beri kullanıldığı kadastro tutanağının beyanlar hanesinde gösterilmek suretiyle, bu Kanunun 11'inci maddesinde belirtilen askı ilanı hariç diğer ilanlar yapılmaksızın öncelikle kadastrosu yapılarak Hazine adına tescil…” edilir.
+Kadastro tesbitine itiraz davalarında davalı sıfatı tesbit malikiyle birlikte var ise beyanlar hanesinde yararına şerh yazılan kişi yada kişilere aittir. HGK.2010/7-70-86 sayılı kararında da değinildiği gibi, aleyhine dava açılanların davalı sıfatının bulunmaması halinde dava, sıfat yokluğundan (husumet yönünden) reddedilecektir. 6100 sayılı HMK 119/1 (1086 sayılı HUMK. 179/1.) maddesi gereğince dava dilekçesinde tarafların ve varsa kanuni temsilcilerinin ad ve adreslerinin bildirilmesi gereklidir. Bu bildirim esnasında yapılan yanlışlıklardan bazıları, davanın sıfat (husumet) yokluğundan reddi sonucunu doğurmamakta, oluşan hataların giderilmesi, davalının temsilcisinde yanılmış olması halinde olduğu gibi olanak dahilindedir. Somut olayda, Kadastro Müdürlüğü’nün davalı gösterilmesinin ve hazine vekili tarafından temsil edilmiş olmanın temsilcide yanılgı olarak değerlendirilmesi gereklidir.
+Davacı taşınmaz üzerinde adına zilyetlik şerhi konulan kısımda yüzölçümü artışı istemiyle dava açmış olup, davanın tesbit maliki hazineye yöneltilmesi gerekirken, dava dilekçesinde sadece kadastro müdürlüğü hasım gösterilmiştir. Dava dilekçesindeki anlatım ve istemden, asıl dava edilmek istenenin kadastro müdürlüğü değil, Hazine olduğu anlaşılmaktadır. Hal böyle olunca, davanın davalı olarak sadece kadastro müdürlüğüne yöneltildiğinden söz edilemez. Ortada belirgin biçimde temsilcide yanılma hali vardır.
+
+Mahkemece temsilde yanılma hali re’sen gözetilerek, davanın tesbit maliki Hazineye yönlendirilmesi için davacı yana olanak verilmeli, davanın Hazineye yaygınlaştırılması halinde davaya devam edilmelidir.
+Açıklanan hususlar gözetilmeden yargılama devamla hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının yatırana iadesine 30/11/2011 günü oybirliği ile karar verildi
