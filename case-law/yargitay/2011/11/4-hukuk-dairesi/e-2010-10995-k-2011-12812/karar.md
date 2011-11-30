@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/10995 E. , 2011/12812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 10/05/2007 gününde verilen dilekçe ile ağaçlandırma gideri istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/103/2007 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 6831 sayılı Orman Kanununa muhalefet dolayısıyla ağaçlandırma gideri istemine ilişkindir. Mahkemece; istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz olunmuştur.
+Davaya konu edilen olay nedeniyle davalı hakkında Milas Sulh Ceza Mahkemesinin 2006/231 E. ve 2007/185 K. sayılı dosyasında kamu davası açılarak mahkumiyet kararı verildiği ve dosyanın Yargıtay 'da temyiz aşamasında olduğu anlaşılmaktadır. Borçlar Kanunu’nun 53.maddesi düzenlemesine göre; hukuk hakimi ceza mahkemesinin kararı ile bağlı değilse de, olgu belirlenmesi ve mahkumiyet kararları ile bağlıdır. Somut olayın niteliği de gözetilerek yerel mahkemece, ceza davasının kesinleşmesinin beklenmesinde varılacak sonuç bakımından yarar olduğu anlaşılmaktadır. Şu halde, anılan ceza dosyasının kesinleşmesi beklenmeli ve oluşacak sonuca göre karar verilmelidir. Bu yönün gözetilmemiş olması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve ve peşin alınan harcın istek halinde geri verilmesine 30/11/2011 gününde oybirliğiyle karar verildi.
