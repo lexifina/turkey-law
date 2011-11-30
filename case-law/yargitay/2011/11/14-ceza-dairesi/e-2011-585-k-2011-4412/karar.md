@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/585 E. , 2011/4412 K.
+
+"İçtihat Metni"
+Porno CD bulundurmak suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Konya 3. Sulh Ceza Mahkemesinden verilen 13.12.2005 gün ve 2005/631 Esas, 2005/1678 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara yüklenen Porno CD bulundurmak suçunun kanunda öngörülen cezasının üst sınır itibariyle 765 sayılı TCK.nun 102/4. maddesine göre 5 yıllık asli zamanaşımına tabi olduğu, mahkûmiyet hükümlerinin kurulduğu 13.12.2005 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 30.11.2011 tarihinde oybirliğiyle karar verildi.
