@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/1470 E. , 2011/7495 K.
+
+"İçtihat Metni"
+1-Davacılar ... ve arkadaşları vekili Av....'a verilen ... 28.Noterliğinin 28.12.1998 tarih 41798 yevmiye numaralı vekaletnamenin müstenidi olan ... 4. Noterliğinin 12.04.1993 tarih 14404 ve 14.04.1993 tarih 15149 yevmiye numaralı vekaletnamelerin tüm sayfalarının eksiksiz olarak aslının ya da onaylı örneklerinin getirtilerek dosyaya konulması,
+2-Davacılar vekili Av.... 'ün ..., ... ve ...'den alınmış vekaletnameleri varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek hükmün davacılar ..., ... ve ...'ye 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.11.2011 gününde oybirliği ile karar verildi.
