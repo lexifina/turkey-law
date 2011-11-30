@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/454 E. , 2011/7493 K.
+
+"İçtihat Metni"
+Mahkeme hükmünün katılan davacı ...'ı duruşmalarda temsil eden kocası ...'a ... vekili sıfatıyla tebligat yapıldığına dair belge dosyada bulunmamaktadır. Katılan davacı ... vekili kocası ...'a ... vekili olarak mahkeme hükmü ve temyiz dilekçelerinin tebliğ edilmiş ise tebliğ belgelerinin dosyaya konulması, tebliğ edilmediği belirlendiği takdirde durumun belgelendirilerek 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği ile temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.11.2011 gününde oybirliği ile karar verildi.
