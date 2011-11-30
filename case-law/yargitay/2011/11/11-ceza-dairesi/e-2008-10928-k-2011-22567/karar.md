@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/10928 E. , 2011/22567 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarrufta bulunmak
+HÜKÜM : Beraat
+
+Davaya konu, katılanın kaybolmuş kredi kartının haksız olarak ele geçirilmesi suretiyle sanığın işyerinde alışveriş yapılmasından ibaret eylemin suç tarihinde yürürlükte bulunan 765 sayılı TCK’nın 525/b-2. maddesinde öngörülen “bilişim” suçunu oluşturup oluşturmayacağına ilişkin delillerin taktir ve değerlendirmesinin üst dereceli Asliye Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen değişen suç niteliğine göre “bilişim” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 22.03.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
