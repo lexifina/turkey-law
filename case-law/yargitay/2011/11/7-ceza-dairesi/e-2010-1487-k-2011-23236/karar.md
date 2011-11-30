@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/1487 E. , 2011/23236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükmün açıklanmasının geri bırakılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece verilen ceza CMK.nun 231. maddesi uyarınca itiraza tabi olup, bu kararla birlikte verilen müsadere kararlarına karşı itiraz edilmesi mümkün olup, kararın temyizi kabil olmadığından, temyiz dilekçesi itiraz mahiyetinde kabul edilerek gereği mahallinde değerlendirilmek üzere dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
