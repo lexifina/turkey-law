@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Hukuk Dairesi",
+  "chamber_as_listed": "16. Hukuk Dairesi",
+  "esas_no": "2011/7144",
+  "karar_no": "2011/8210",
+  "decision_date": "2011-11-30",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=785676000",
+  "source_id": "785676000",
+  "source_sha256": "752bea2c34a49f6965f0843e18f9ce2352e6854d4f2e1e21a333678a3c3ffccc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:785676000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
