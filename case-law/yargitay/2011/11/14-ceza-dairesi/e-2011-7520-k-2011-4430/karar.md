@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7520 E. , 2011/4430 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ile ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Finike Asliye Ceza Mahkemesinden verilen 08.05.2008 gün ve 2006/641 Esas, 2008/210 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önüne alınarak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıkların temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin tebliğname gibi ONANMASINA, 30.11.2011 tarihinde oybirliğiyle karar verildi.
