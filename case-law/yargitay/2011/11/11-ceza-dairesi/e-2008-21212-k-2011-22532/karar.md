@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21212 E. , 2011/22532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak ve dolandırıcılık
+HÜKÜM : 1- Beraat
+2- 765 sayılı TCK 240/1, 59/2 md 10 Ay Hapis ve 366 YTL Adpc ve 647 sk 4 md ve TCK 72 md 3.066 YTL Adpc ve 1 yıl süreyle memuriyetten yoksun bırakılmasına ve 647 sk 6 md ertelenmesine dair.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "görevi kötüye kullanmak" ve "dolandırıcılık" suçlarının tabi olduğu suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/4. maddesinde öngörülen asli dava zamanaşımının, dolandırıcılık suçu yönünden kesici son işlem olan sanıkların sorgularının yapıldığı sanık ... bakımından 14.06.2005, sanık ... bakımından 13.07.2005, görevi kötüye kullanmak suçu yönünden ise kesici son işlem olan sanıkların mahkümiyetine karar verildiği 25.04.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafi ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında görevi kötüye kullanmak ve dolandırıcılık suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
