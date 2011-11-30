@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/20478 E. , 2011/22572 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Noterde sahte vekaletname tanzim ettirmek suretiyle sahtecilik
+HÜKÜM : 5237 Sayılı TCK'nun 204/1,3, 62, 53 maddeleri gereğince 2 yıl 6 ay hapis cezası ile cezalandırılmasına ilişkin
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Dosya kapsamından sanığın, hacizli taşınmazının yarı hissesini Avukat ...’a satıp tapuyu devretmesine rağmen, onun kendisine hiç bir ödemede bulunmadığını, taşınmaz üzerindeki haczi kaldıracağını vaat etmesine rağmen bunu da yapmadan ortadan kaybolduğunu, yaptığı araştırmada adı geçenin vefat ettiğini öğrenince, ailesine haber verdiğini, ölenin ağabeyi ...’’ın gelerek biz size para vermedik, bu evi geri size devredelim diyerek birlikte notere gittiklerini ve ...’ın, ölen kardeşinin pasaportu ile taşınmazın satış yetkisini veren suça konu vekaletnameyi düzenlettirdiğini, bu vekaletname ile tapuya işlem yapmak üzere gittiğinde, ...’ın vefat ettiğini öğrenen görevlilerin işlem yapmadıklarını savunması karşısında; yüklenen sahtecilik suçunun haklı ve yasal olduğu inancıyla bir hukuki ilişkiye dayanan alacağın ispatı amacıyla işlenip işlenmediği ve sanık hakkında 5237 sayılı Yasanın 211. maddesinin uygulanma koşullarının bulunup bulunmadığı karar yerinde açıklanıp tartışılmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.11.2011 gününde oybirliğiyle karar verildi.
