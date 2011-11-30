@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1314 E. , 2011/7475 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 282 ada 5 parsel sayılı 252.06 m2 yüzölçümündeki taşınmaz iki katlı kargir ev niteliği ile kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 282 ada 5 parsel sayılı taşınmaz üzerinde tespit tarihinde davalı ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.11.2011 gününde oybirliği ile karar verildi.
