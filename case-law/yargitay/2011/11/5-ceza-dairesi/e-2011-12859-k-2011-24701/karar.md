@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12859 E. , 2011/24701 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 14. Asliye Ceza Mahkemesiyle, Karşıyaka 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi sınırları içerisinde ilçe kurulması ve bazı kanunlarda değişiklik yapılması hakkındaki kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Bayraklı ilçesinin teşkilatlanma tarihinin 30.07.2008 olmasına ve İzmir 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 4. Asliye Ceza Mahkemesinin 04.07.2008 gün ve 2008/127 E. 2008/672 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2011 tarihinde oybirliğiyle karar verildi.
