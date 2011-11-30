@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10341 E. , 2011/22495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 s. TCK'nun 333/1. maddesi gereğince 1 yıl hapis ve 440 TL adli para cezası
+
+Trafik işlemleri takipçiliği yapan sanığın temyiz dışı ...'a ait 41 LH 532 plaka sayılı aracın ruhsatnamesinin 19.04.2004 günlü fenni muayene bölümünde sahtecilik yaptığının iddia ve kabul olunması karşısında; eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 350. maddesi kapsamında ruhsatnamede sahtecilik suçunu oluşturacağı gözetilmeden suç vasfının tayininde yanılgıya düşülerek yazılı şekilde aynı Yasanın 331/1. maddesi ile ceza tayini yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "sahte ruhsatname düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 19.04.2004 günlü sahte fenni muayene tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.11.2011 gününde oybirliğiyle karar verildi.
