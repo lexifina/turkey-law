@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/842 E. , 2011/7473 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 162 ada 2 parsel sayılı 392.41 m2 yüzölçümündeki taşınmaz dava dışı Hazine adına tespit edilerek üzerindeki kargir ev ve arsanın davalı ... tarafından kullanıldığı beyanlar hanesinde gösterilmiştir. Davacı ... ... beyanlar hanesindeki şerhe yönelik olarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... ... tarafından temyiz edilmiştir.
+Dava konusu 162 ada 2 parsel sayılı taşınmaz üzerinde bulunan evin afet konutu olarak verildiği 1978 yılından tespit gününde kadar davalının zilyetliğinde bulunduğu, davacının tutunduğu dava konusu evin adına verildiğine dair 1978 tarihli kura çekim zabıt varakasının mülkiyet belgesi olarak değerlendirilemeyeceği, mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ... 'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 30.11.2011 gününde oybirliği ile karar verildi.
