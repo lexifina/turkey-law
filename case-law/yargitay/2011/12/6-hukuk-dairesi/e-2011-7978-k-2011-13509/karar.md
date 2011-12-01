@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/7978 E. , 2011/13509 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine vaki itiraz üzerine davacı alacaklı İcra Mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece istemin reddine karar verilmiş, karar davacı alacaklı tarafından temyiz edilmiştir.
+Davacı tarafından 2.2.2009 başlangıç tarihli 1 yıl süreli kira akdine dayanılarak 6.8.2010 tarihinde başlatılan icra takibi nedeniyle düzenlenen ödeme emrinin davalı borçluya 11.8.2010 tarihinde tebliği üzerine davalı tarafından 17.8.2010 tarihinde süresi içerisinde itiraz edilmesi üzerine davacı alacaklı tarafından 26.4.2011 tarihinde İcra Mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunulmuştur. Mahkemece her ne kadar İİK.nun 269/3. maddesinde öngörülen altı aylık süre geçtikten sonra dava açıldığından söz edilerek istemin reddine karar verilmiş ise de, İcra ve İflas Kanunu 269/3.maddesine göre itirazın kaldırılması talebi için öngörülen altı aylık süre, itirazın tebliği tarihinden itibaren başlayacak olup, dosyada davalı borçlunun itiraz dilekçesinin davacı alacaklıya tebliğ edildiğine dair her hangi bir evraka rastlanmamıştır. Mahkemece bu husus üzerinde durularak işin esası ile ilgili bir karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenle temyiz itirazının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 1.12.2011 tarihinde oybirliğiyle karar verildi.
