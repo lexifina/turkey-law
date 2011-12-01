@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5926 E. , 2011/13792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında Esadiye köyü 136 parsel sayılı 11.920 m2 yüzölçümündeki taşınmaz, 53 ve 54 yazım numaralı vergi kayıtları uygulanarak kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile ... Ekler adına tespit edilmiş, itirazsız kesinleşmiştir. Daha sonra 2859 sayılı Yasa uyarınca yapılan yenileme kadastrosu sırasında 107 ada 9 parsel numarasını almıştır. 107 ada 9 sayılı 11.640,40 m2 yüzölçümündeki taşınmaz tarla niteliği ile davalıların miras bırakanı ... adına tapuda kayıtlıdır.
+Davacı ... Yönetimi, çekişmeli taşınmazın kesinleşen tahdit içinde kaldığından tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili, davalının elatmasının önlenmesi ve beyanlar hanesindeki haciz şerhleri ile 3. kişi veya kurumlar lehine konulan tüm şerhlerin silinmesi istemiyle dava açmıştır. Mahkemece, dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline ve davalının bu yere yönelik elatmasının önlenmesine karar verilmiş, hüküm davalı kişiler tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdit içinde kalan taşınmazların tapu kayıtlarının iptali, tescil, elatmanın önlenmesi ve beyanlar hanesindeki şerhin silinmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 1947 yılında 3116 sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1950 yılında 5653 sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1959 yılında genel arazi kadastrosu, 21.11.1991 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 3302 sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın, 1947 tahdidi içinde kaldığı, 1950 yılında makiye ayrılmadığı, bir an için makiye ayrıldığı düşünülse dahi makiye ayrılan yerlerde özel yasalar uyarınca oluşturulan tapulara değer verileceği Y.İ.B.B.K.nın 22.03.1996 gün 5-11 sayılı ve H.G.K.nun Y.K.D'nin Ekim 2002 sayısında yayınlanan 27.02.2002 gün ve 2002/1-19/97 sayılı kararı ile kabul edildiğine, çekişmeli taşınmaza ilişkin makiye ayırmadan sonra özel yasalar uyarınca oluşturulan tapu kaydı bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 01/12/2011 günü oybirliğiyle karar verildi.
