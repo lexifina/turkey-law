@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17849 E. , 2011/4473 K.
+
+"İçtihat Metni"Çocuğun kaçırılıp alıkonulması suçundan sanık ...’nın yapılan yargılanması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 20.01.2009 gün ve 2008/794 Esas, 2009/20 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 01.12.2011 tarihinde oybirliğiyle karar verildi.
