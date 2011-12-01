@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/22905 E. , 2011/20564 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mükerrirliği net olarak tespit edilerek hakkında TCY'nın 58. maddesi uyarınca cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen sanık hakkında, sonradan yürürlüğe giren 5728 sayılı kanun ile yaptırımı idari para cezasına dönüştürülen ... Sulh Ceza Mahkemesinin 01.09.2003 tarih, 2003/347 esas, 2004/13 karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden Yargıtay Ceza Genel Kurulu'nun 2011/9-88-116 Ek sayılı kararında da belirtildiği üzere aleyhe değiştirme yasağı kapsamına girmeyen bu hususla ilgili olarak CMUK.nun 322. maddesi gereğince, Sanık ... hakkındaki hükmün 8. fıkrasındaki "... Sulh Ceza Mahkemesince verilen 2003/347-13 esas ve karar sayılı ve 05.03.2004 tarihinde kesinleşen 1.155,00 YTL para cezasının" ifadesinin hükümden çıkarılmasına, yerine; "... Sulh Ceza Mahkemesinin 03.05.2004 tarih, 1999/101 esas, 2004/131 karar sayılı ilamıyla verilen 01.07.2004'te kesinleşen hapisten çevirme 5.460.000 TL erteli Para Cezasının" ifadesinin ve fıkra sonuna da; "5275 sayılı Yasanın 108/2 maddesindeki infaza eklenecek süre yönünden aleyhe değiştirmeme ilkesinin gözetilmesine" ifadelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01.12.2011 gününde oybirliğiyle karar verildi.
