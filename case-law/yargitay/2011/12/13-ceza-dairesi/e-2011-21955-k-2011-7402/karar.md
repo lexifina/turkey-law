@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2011/21955 E. , 2011/7402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hükümlü ... ve ... hakkında kurulan hükmün temyiz incelemesinde:
+Hükümlü ... hakkında kurulan ... 2.Asliye Ceza Mahkemesinin 07.09.2004 gün ve 2004/193-698 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere adı geçen hükümlü hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep üzerine yada resen uyarlama yargılaması yapılmasının mümkün olduğu, hükümlü hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün sanık müdafii tarafından temyizi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'nca lehe Yasa değerlendirmesi için iade edildiği, iade sonrası duruşma açılarak sanık ... ile birlikte hükümlü ... hakkında da yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu, hükümlü ... hakkında ise temyizi kabil herhangi bir karar verilmediği anlaşıldığından, hükümlüler ... ve ... müdafiinin temyiz itirazlarının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca istem gibi REDDİNE, hükümlü ... hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE,
+II- Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1- 5237 sayılı yasanın 31/3 maddesinin uygulanması sırasında, suç tarihine göre 1/2 oranında indirim yapılması gerektiği gözetilmeden 1/3 oranından indirim yapılarak fazla ceza verilmesi,
+2- 5237 sayılı Yasanın 53/3.maddesi göz ardı edilerek, 53/1-c bendinde belirtilen haklardan sanığın mahkum olduğu hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmiş olması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 Sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında sonuç olarak hırsızlık suçundan hükmolunan 1 yıl 3 ay 16 gün hapis cezasının, 11 ay 20 gün hapis cezasına, işyeri dokunulmazlığını bozma suçundan hükmolunan 6 ay 20 gün hapis cezasının, 5 ay hapis cezasına dönüştürülmesi ve ‘‘53/1. maddesinin uygulanmasına’’ ilişkin bölümün çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.12.2011 tarihinde oybirliğiyle karar verildi.
