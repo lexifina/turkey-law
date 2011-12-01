@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4878 E. , 2011/15098 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan uzun yıllardır yedek parça satın aldığını, müvekkilinin aldığı yedek parça bedellerini mal tesliminden önce çek göndererek ödediğini, müvekkilince davalıdan alınan enjektör test seti makinasının ayıplı çıktığını, davalının ayıbı gidermediğini ve gerçekte alacaklı olmadığı halde, daha sonra teslim edilecek parçalar karşılığında davalı yana teslim edilen çeklerden vadesi gelen üç adette toplam 25.000 TL.lik çekleri kötüniyetli olarak araya dava dışı ... ’nın cirosu alınmak suretiyle icra takibine konu ettiğini, müvekkilinin şikayeti üzerine icra hukuk mahkemesi kararıyla bu takiplerin iptal edildiğini, davalının üç adet çeki ibrazlarından sonra kötüniyetli olarak temlike konu ettiğini belirterek bahse konu çekler nedeniyle müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, çekin bir ödeme aracı olduğunu, davadan sonra bu çeklerin İzmir’de icra takibine konu edildiğini, davacının bir itirazının bulunmadığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının iddiaları ispatlayamadığı, usulüne uygun tutulmayan davacı defterlerinde davalıya borçlu göründüğü, davacı yanca yemin teklif hakkının da kullanılmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 01.12.2011 gününde oybirliğiyle karar verildi.
