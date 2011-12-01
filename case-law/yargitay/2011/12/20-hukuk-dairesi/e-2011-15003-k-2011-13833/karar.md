@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/15003 E. , 2011/13833 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ile davacılar ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ..., 05/09/2006 tarihli dava dilekçesinde sınırlarını bildirdiği ... köyü Arkaltı mevkisinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zaman aşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Davacılar ... ve ... ise 06/06/2007 tarihinde aynı yerle ilgili olarak açmış oldukları davada bu yerin kendilerine ait olduğunu, dayıları olan davalı ... tarafından bu yere el atıldığını ileri sürmüşler; dava dosyaları birleştirilmiştir. Mahkemece yapılan yargılama sonucunda ... ve ...'ın davalarının reddine; ...'ın davasının kabulüne; fen bilirkişi krokisinde sınırları gösterilen 27957.96 m2 yüzölçümündeki taşınmazın ... adına tapuya tesciline karar verilmiş, hüküm Hazine ile davacılar ... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Taşınmazın bulunduğu yerde genel arazi kadastrosu işlemi 1966 yılında yapılmış ve 04/12/1967 tarihinde kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Yine bu yerde 30/05/2005 tarihinde 60 nolu orman kadastro komisyonunca 6831 sayılı Yasaya göre orman kadastrosuna başlanmış, sonuçları 10/08/2006 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 01/12/2011 gününde oybirliği ile karar verildi.
