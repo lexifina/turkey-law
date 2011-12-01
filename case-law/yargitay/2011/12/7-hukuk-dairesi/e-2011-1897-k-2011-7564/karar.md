@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1897 E. , 2011/7564 K.
+
+"İçtihat Metni" Dava konusu 48 ada 112, 142 ada 2, 41, 42, 52, 192 ada 12, 16, 143 ada 9, 128, 146 ada 10, 14, 324 ada 1, 3 ve 380 ada 60, 119 ve 120 parsel sayılı taşınmazlara ait tespit tutanakları örnekleri ile kadastro tespitlerinin kesinleştirilmesi sonucu oluşan tapu kayıtlarının bulunduğu mahalle isimleri de belirtilerek Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.12.2011 gününde oybirliği ile karar verildi.
