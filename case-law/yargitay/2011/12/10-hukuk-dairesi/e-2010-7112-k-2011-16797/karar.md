@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/7112 E. , 2011/16797 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Yargıtay 10. Hukuk Dairesi'nin iş bölümü alanı, özel kanunlarda başkaca hüküm bulunmadığı takdirde, 6110 sayılı Kanun ile değişik Yargıtay Kanunu'nun 14. maddesi uyarınca, Yargıtay Büyük Başkanlar Kurulu'nun 12.05.2011 tarih ve 14 sayılı kararı ve iş bölümü karar tasarısını görüşmek üzere toplanan Yargıtay Büyük Genel Kurulu'nun 12.05.2011 tarih ve 1 sayılı kararı ile belirlenmiştir.Anılan kararlar gereğince, Dairemiz 5510, 506, 1479, 2925, 2926, 2108, 2829, 2147, 3201, 6183, 5458 sayılı Yasalardan doğan uyuşmazlıklar nedeniyle İş Mahkemeleri tarafından verilen hüküm ve kararları incelemekle görevlidir.
+İnceleme konusu davada, uyuşmazlık hizmet akdine bağlı olarak geçen sigortalı hizmet süresinin tespiti istemi ile birlikte, işçilik alacaklarının tahsili istemine ilişkin olup, her iki istem yönünden de temyiz edilmiş olması karşısında, belirgin şekilde Dairemizin görev alanı dışında kalmakta olup, niteliği bakımından Yargıtay 21. Hukuk Dairesi'ni ilgilendirmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerden ötürü dava dosyasının Yargıtay 21. Hukuk Dairesi'ne GÖNDERİLMESİNE, 01.12.2011 gününde oybirliğiyle karar verildi.
