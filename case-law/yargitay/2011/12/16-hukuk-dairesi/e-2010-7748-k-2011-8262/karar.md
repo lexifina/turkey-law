@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7748 E. , 2011/8262 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 119 ada 30 parsel sayılı 2506,03 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği ve irsen intikal nedeni ile paylı olarak ... mirasçıları ... ve müşterekleri adına tespit edilmiştir. Davacı ..., taşınmazın 1/2 payının annesi ...’a ait olduğunu belirterek 1/2 payın iptali ile adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.12.2011 gününde oybirliği ile karar verildi.
