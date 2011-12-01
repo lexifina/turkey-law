@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2010/730 E. , 2011/40311 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2008/101875
+MAHKEMESİ : Sakarya 3. Asliye Ceza Mahkemesi
+TARİHİ : 31/07/2007
+NUMARASI : 2007/605
+SUÇ : Elektrik hırsızlığı
+
+Dosya incelenerek gereği düşünüldü;
+Kaçak tespit tutanağında sayacın kancasının düşük olduğu, tespit anındaki kurulu güç olarak ısıtıcı ve semaverin bulunduğu, sayacın yazmadığı, kancanın düzeltildiği, sayaç endeksinin 5130 olduğunun tespit edildiği, sanığı aşamalardaki savunmasında, tutanak tutulan yerin diş muayenehanesinin deposu olarak kullanıldığını, boş olduğunu, lamba dahil elektrikli cihaz bulunmadığnı, kullanılan kompresörün elektriğinin muayenehaneden çekilen üçlü prizden sağlandığını belirttiği ve suça konu yerde elektrik kullanılmadığı, boş olduğu, kompresörün elektriğinin bitişik işyerinden alındığı gerekçesiyle beraat hükmü kurulmuş ise de, elektrik mühendisi bilirkişinin “06.07.2007 tarihinde yapılan keşifte sayaç endeksinin 5736 kilowatt olduğu, tüketim föyüne göre 2001 yılının 7.ayına kadar endeksin 220 olduğu ve abonenin tahliye olduğu kaydı bulunduğundan bu tarihten sonra endeks okuma işleminin Sedaş tarafından yapılmadığı” raporu karşısında, 2001 yılının 7. Ayında 220 kw. olan endeksin kaçak tespit tutanağının tutulduğu 26.12.2006 tarihinde 5130 olduğu, aradan geçen 5 yıl 5 aylık sürede 4910 kw. elektrik kullanıldığı, kaçak tespit tutanağıyla keşif tarihi arasında geçen 7 aylık sürede de 606 kw. elektrik kullanıldığının anlaşılması karşısında, tutanak tanıkları çağrılıp, tespit anında suça konu yerde bulunan elektrikli ısıtıcı ve semaverin çalışır durumda olup olmadığı, bu yerin depo olarak kullanılıp kullanılmadığı, boş olup olmadığı, elektrikli aletler çalıştığı halde sayacın çalışıp çalışmadığı sorularak ve tespit tarihinden ileriye
+doğru dönemlere ait tüketim miktarlarını gösteren föy yakınan kurumdan getirtilip, kaçak kullanımda bulunulduğu iddia edilen dönemdeki tüketim ile suç tarihinden sonra yapılan tüketimde bariz bir artma olup olmadığı belirlenerek, sonucuna göre, sanığın hukuki durumunun takdir ve tayini gerekirken, elektrik mühendisi bilirkişinin yetersiz raporuna dayanarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 01.12.2011 tarihinde oybirliğiyle karar verildi.
