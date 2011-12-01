@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/11986 E. , 2011/24807 K.
+
+"İçtihat Metni"
+
+Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık, işyeri dokunulmazlığını ihlal etme, mala zarar verme, kasten yaralama ve 6136 sayılı Kanuna aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Van. 2 Ağır Ceza Mahkemesiyle Van 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, yağma suçundan açılmış bir dava bulunmadığından dava konusu edilmeyen bir eylem nedeniyle yargılama yapılmasının ve hüküm kurulmasının CMK.nun 225. maddesine aykırı olmasına, dava konusu edilen eylemlerin bir başka eyleme dayalı olmaksızın bağımsız olarak açıklanmasının gerekmesine ve Van 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Asliye Ceza Mahkemesinin 03.05.2011 gün ve 2009/618 E. 2011/181 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.12.2011 tarihinde oybirliğiyle karar verildi.
