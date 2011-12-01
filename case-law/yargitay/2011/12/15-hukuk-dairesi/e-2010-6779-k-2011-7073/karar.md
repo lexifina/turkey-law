@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2010/6779 E. , 2011/7073 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava ve karşı dava Borçlar Yasası’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan alacak ve tazminat; birleştirilen dava alacak istemine ilişkindir.
+Yerel mahkemede görülen davanın yapılan açık yargılaması sonucunda asıl davanın kısmen kabulüne, karşı davanın reddine birleşen davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Asıl ve birleştirilen dava dosyasında davacı ... İnşaat Müh.A.Ş’nin sair, davalı karşı davacı T.C Başbakanlık GAP Bölge Kalkınma İdaresi'nin tüm, temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Asıl dava ve birleştirilen davada davacı ... İnş.Müh.A.Ş’nin diğer temyiz itirazlarının incelenmesine gelince;
+Yerel mahkemece asıl davanın kısmen kabulü ile 14.574,60 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin istemin reddine; birleştirilen dava dosyası yönünden davanın kabulü ile 26.627,73 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir. Oysa davacı vekili asıl dava yönünden 19.11.2004 havale tarihli ıslah dilekçesiyle birleşen davada dava dilekçesiyle hükmedilecek alacak için avans faizi uygunlamasını talep etmiştir. Türk Ticaret Yasası’nın 12/III. maddesi uyarınca her türlü imâl veya inşa işinin ticari iş olduğu kabul edilmiştir. Dava konusu somut olayda da yanlar arasındaki ilişki eser sözleşmesinden kaynaklanmakta olup, Yasa'nın tanımladığı anlamda ticari iş niteliğindedir. Bu durumda hükmedilen alacağa avans faizi uygulanması gerekirken yasal faiz yürütülmesi isabetli olmamıştır. Bu nedenle kararın bozulması gerekirse de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HMK’nın 370/2. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle asıl dava ve birleşen davada davacının sair; karşı davacının tüm temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm kısmının asıl dava bölümündeki birinci bentte yer alan “yasal” kelimesinin, birleşen dava yönünden birinci bentte yer alan “yasal” kelimesinin çıkarılmasına; her iki bende de “avans” kelimesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacı-k.davalı ... İnş.Müh.A.Ş'ye geri verilmesine, aşağıda yazılı bakiye 1.909,55 TL temyiz ilam harcının temyiz eden davalı-k.davacı T.C Başbakanlık GAP Bölge Kalkınma İdaresi'nden alınmasına, 01.12.2011 gününde oybirliğiyle karar verildi.
