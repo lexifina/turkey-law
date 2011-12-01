@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17805 E. , 2011/4472 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’in yapılan yargılanması sonunda; beraatine dair ... 2. Sulh Ceza Mahkemesinden verilen 22.04.2008 gün ve 2007/986 Esas, 2008/461 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili ve mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi.
+Duruşmada sanık hakkında şikâyet beyanı olmayan ve usulen davaya katılmadığı anlaşılan mağdur vekilinin hükmü temyize yetkisi bulunmadığından temyiz isteminin CMUK.nun 317. maddesi uyarınca REDDİYLE incelemenin katılan vekilinin temyizleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle atılı suçtan verilen beraat hükmü usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.12.2011 tarihinde oybirliğiyle karar verildi.
