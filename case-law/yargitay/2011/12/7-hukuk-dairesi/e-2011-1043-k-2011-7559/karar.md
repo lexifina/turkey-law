@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1043 E. , 2011/7559 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 180 ada 30 parsel sayılı 5847.03 m2 yüzölçümündek taşınmaz miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davacı ... ve davalılar ... ve paydaşları adlarına tespit edilmiştir. Davacı ... tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalılardan ..., ... ve ... tarafından temyiz edilmiştir.
+Dava konusu 180 ada 30 parsel sayılı taşınmazın davacı ...'nin tutunduğu 24.4.1998 tarih 1 sayılı tapu kaydı kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalılar ..., ... ve ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 278.60 TL harcın istek halinde hükmü temyiz eden davalılara iadesine, 01.12.2011 gününde oybirliği ile karar verildi.
