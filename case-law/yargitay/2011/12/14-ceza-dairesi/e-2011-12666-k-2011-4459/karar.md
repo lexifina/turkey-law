@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/12666 E. , 2011/4459 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma, hakaret, tehdit ve görevi yaptırmamak için direnme suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair, ... 7. Asliye Ceza Mahkemesinden verilen 26.03.2009 gün ve 2008/763 Esas, 2009/279 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere ve hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.12.2011 tarihinde oybirliğiyle karar verildi.
