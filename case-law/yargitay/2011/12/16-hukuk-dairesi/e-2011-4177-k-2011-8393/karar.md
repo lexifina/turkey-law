@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4177 E. , 2011/8393 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Alacaklıyı zarara uğratmak kastiyle mevcudu eksiltmek suçundan sanık ...'ün beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekili şikayet dilekçesinde, sanığın alacaklısını zarara sokmak maksadıyla mevcudunu eksiltmek için, borçlu şirkete ait... plaka sayılı aracı ... isimli şahsa sattığını ileri sürerek şikayette bulunduğu dikkate alındığında, 27.3.2008 tarihinden çok kısa bir süre önce 3.3.2008 tarihinde suça konu aracın satılması da göz önünde bulundurularak, satışın muvazaalı olup olmadığının anlaşılabilmesi için aracı satın alan ... isimli şahıs dinlenilmeden, sanık ile ... ... arasında yakın akrabalık ya da yakın arkadaşlık ilişkisi bulunup bulunmadığı yönünde zabıta araştırması yaptırılmadan eksik inceleme ile yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle, hükmün istem gibi BOZULMASINA 1.12.2011 gününde oybirliğiyle karar verildi.
