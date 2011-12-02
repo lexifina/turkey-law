@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17812 E. , 2011/4548 K.
+
+"İçtihat Metni"Çocuğun Kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 21.11.2008 gün ve 2008/515 Esas, 2008/848 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun hükmün ONANMASINA, 02.12.2011 tarihinde oybirliğiyle karar verildi.
