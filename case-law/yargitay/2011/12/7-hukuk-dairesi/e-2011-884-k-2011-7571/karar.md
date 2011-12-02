@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/884 E. , 2011/7571 K.
+
+"İçtihat Metni" Davacının tutunduğu 19.08.1994 tarih 4 sayılı tapu kaydının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte onaylı örneğinin ayrıca kadastro sırasında başka taşınmazlara revizyon görüp görmediği, görmüş ise o taşınmazların da kadastro tutanak örneklerinin Tapu Sicil Müdürlüğünden getirtilerek dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.12.2011 gününde oybirliği ile karar verildi.
