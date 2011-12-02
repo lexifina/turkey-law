@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17852 E. , 2011/4533 K.
+
+"İçtihat Metni"Çocuğun kaçırılıp alıkonulması suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 15.05.2008 gün ve 2007/78 Esas, 2008/41 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenilen suçun, 5271 sayılı CMK.nun 5560 sayılı Kanun ile değişik 253 ve 254. maddelerine göre uzlaşma kapsamında kaldığı, uzlaşmanın da bir kovuşturma şartı olduğu gözetilerek öncelikle uzlaştırma işlemi yapılması, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.12.2011 tarihinde oybirliğiyle karar verildi.
