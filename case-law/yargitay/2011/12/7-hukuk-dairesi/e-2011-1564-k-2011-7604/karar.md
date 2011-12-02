@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1564 E. , 2011/7604 K.
+
+"İçtihat Metni" 1-Davalılar ..., ..., ..., ..., ... ve ...'e aleyhlerindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde tebliği, temyiz süresinin beklenmesi,
+2-İkmal edilmeden iade edilen tebliğ belgesinde davalı ...'nun ölü olduğu bildirildiğinden, nüfus aile kayıt tablosunun getirtilerek sağ ise kendisine, ölmüş ise mirasçılarına gerekçeli kararın tebliğ edilerek temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.12.2011 gününde oybirliğiyle karar verildi.
