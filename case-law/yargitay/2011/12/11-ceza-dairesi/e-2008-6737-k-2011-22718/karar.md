@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/6737 E. , 2011/22718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : CMK.nun 223/2-e maddesi gereğince sanığın beraatine ilişkin
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin sahte düzenlendiği iddia edilen son fatura tarihi olan 23.08.2004 şeklinde mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın suça konu sahte faturaları düzenlediği Yürütücü Turbo Ltd. şirketi hakkında İzmir Vergi Dairesi Başkanlığı Grup Müdürlüğü'nün 27.12.2006 tarihli yazılarında karşıt inceleme yapıldığının belirtilmesi karşısında, bu incelemenin sonucunun beklenmesi, düzenlenmesi halinde vergi inceleme ve sair raporların onaylı suretleri getirtilerek incelenmesi, şirket yetkilileri hakkında kamu davası açılıp açılmadığının araştırılıp, açıldığının tespiti halinde dava dosyasının intikalinin sağlanarak ayrıntılı özetinin tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, suça konu faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden sanığın şirketi ile adına fatura düzenlenen şirket arasındaki mal ve para akışını gösteren taşıma, sevk irsaliyeleri, teslim-tesellüm belgeleri, bedellerinin ödendiğine ve satıcı hesabına girdiğine dair ticari teamüle uygun kanıtlama yeteneğini haiz, banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığı araştırılıp toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumun takdir ve tayini gerekirken, eksik soruşturmayla yazılı biçimde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.12.2011 gününde oybirliği ile karar verildi.
