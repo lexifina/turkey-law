@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/12958 E. , 2011/6936 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Karşılıksız çek keşide etme
+Hüküm : Mahkûmiyet
+
+Karşılıksız çek keşide etme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) Şikayet dilekçesini veren Avukat ...ACA'nın dosya içinde şikayetçi Dekor Mobilya, Halı, Orman Ürünleri, Nakliyat Sanayi ve Ticaret Limited Şirketi adına vekaletnamesinde dayanak teşkil eden şirket yetkilisini gösteren kayıt örneğinin dosyada mevcut olmadığı gibi, suça konu çekin dosyadaki fotokopisinde, hamiline düzenlenen çekteki ciro silsilesinde şikayetçi şirketin cirosunun görülemediği ve dosya kapsamına göre de bu çeki bankaya ibraz ettiğinin anlaşılamadığı hususları dikkate alınarak; şikayetin yapıldığı 02.06.2008 tarihini de kapsayacak şekilde sözü edilen belgelerin bulunup bulunmadığı ile muhatap bankadan şikayetçinin ibraz eden hamil sıfatını taşıyıp taşımadığının sorulması ve ayrıca; çekin ibraz sırasında alınan onaylı örneği ile lüzumu halinde aslı getirilip, katılanın ibraz anında cirosunun bulunup bulunmadığının ve tüm bunlara bağlı olarak, şikâyet hakkına sahip olup olmadığının saptanmasından sonra, sonucuna göre hukuki durumun tayin ve takdiri gerekirken, eksik araştırma ile hüküm kurulması kanuna aykırı,
+2) 20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün isteme uygun olarak BOZULMASINA, 02.12.2011 tarihinde oybirliğiyle karar verildi.
