@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/964 E. , 2011/7569 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 185 ada 103 parsel sayılı 2404,02 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek davalı Hazine adına, 185 ada 104 parsel sayılı 4715,67 m2 yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ... adına tespit edilmiştir. Davacı ... ve arkadaşları tapu kaydına dayanarak dava açmışlardır. Mahkemece davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 02.12.2011 gününde oybirliği ile karar verildi.
