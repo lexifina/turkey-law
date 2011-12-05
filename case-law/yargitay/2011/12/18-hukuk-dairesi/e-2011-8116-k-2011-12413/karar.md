@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/8116 E. , 2011/12413 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dava konusu taşınmazda kat irtifakı veya kat mülkiyeti kurulmuş olup olmadığının tapu müdürlüğünden sorulması ve kurulmuş ise tüm bağımsız bölümleri gösteren tapu kaydı örneğinin dosyaya getirtilmesinden sonra temyiz incelemesi yapılmak üzere iade edilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.12.2011 gününde oybirliğiyle karar verildi.
