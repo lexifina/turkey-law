@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/788 E. , 2011/7689 K.
+
+"İçtihat Metni" Dava ve temyiz konusu ... mahallesi 863 ada 4 parsel sayılı taşınmazın batı ve kısmen güney sınırını teşkil eden Karaelmas mahallesi kadastro çalışma alanındaki komşu taşınmazları gösterir kadastro haritası ve tutanakları ile varsa dayanakları kayıtların getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2011 gününde oybirliği ile karar verildi.
