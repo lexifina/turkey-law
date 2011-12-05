@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/13282 E. , 2011/7102 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanununun 179/2-3, 50/1-a maddeleri gereğince 600 YTL adli para cezası ile cezalandırılmasına dair Fethiye 2. Sulh Ceza Mahkemesinin 17/07/2008 tarihli ve 2008/137-573 sayılı kararı ile ilgili olarak;
+Kayden 20/06/1990 doğumlu olup, suçun işlendiği 23/12/2007 tarihinde 18 yaşını ikmal etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanunu'nun 31/3. maddesi gereğince indirim yapılmamış bulunulmasında isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 30.05.2011 gün ve 2011/30958 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 29.06.2011 gün ve 2011/217830 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği, incelenen dosya kapsamına nazaran yerinde görüldüğünden, Fethiye 2. Sulh Sulh Ceza Mahkemesinin 17.07.2008 tarih ve 2008/137 - 2008/573 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; hükümlünün trafik güvenliğini tehlikeye sokma suçundan 5237 sayılı TCK'nın 179/2-3. maddesi gereğince tayin olunan 1 ay hapis cezasından aynı Kanunun 31/3. maddesi uyarınca 1/3 oranında indirim yapılarak 20 gün adli para cezası ile cezalandırılmasına, 20 gün hapis cezasının 5237 sayılı TCK'nın 50/a ve 52/2. maddesi uyarınca belirlenen 20 TL den adli para cezasına çevrilmek suretiyle, hükümlünün 400 TL adli para cezası ile cezalandırılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
