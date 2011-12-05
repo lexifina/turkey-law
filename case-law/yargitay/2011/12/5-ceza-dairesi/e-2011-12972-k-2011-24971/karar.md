@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12972 E. , 2011/24971 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma, kullanmak amacıyla uyuşturucu madde bulundurmak, görevi kötüye kullanma, göreve ilişkin sırrı açıklama ve suçluyu kayırma suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...´in yapılan yargılanmaları sırasında; Ödemiş Ağır Ceza Mahkemesiyle İzmir 10. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 29.12.2010 gün ve 2007/422 E. 2010/398 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
