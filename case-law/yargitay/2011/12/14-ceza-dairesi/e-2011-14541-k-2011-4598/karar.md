@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14541 E. , 2011/4598 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 29.07.2008 gün ve 2008/150 Esas, 2008/229 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Tayin edilen cezanın miktarına göre, sanıklar müdafiin duruşma isteğinin CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak, delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.12.2011 tarihinde oybirliğiyle karar verildi.
