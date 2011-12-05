@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/1932 E. , 2011/4553 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...’in yapılan yargılaması sonunda; sanık hakkındaki kamu davasının şikâyetten vazgeçme nedeniyle düşmesine dair ... Asliye Ceza Mahkemesinden verilen 22.02.2006 gün ve 2005/266 Esas, 2006/42 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin duruşmada şikâyetinden vazgeçmesi üzerine vazgeçmeyi kabul eden sanığın, hakkında verilen düşme kararını temyizde hukuki yararı bulunmadığından sanık müdafiin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
