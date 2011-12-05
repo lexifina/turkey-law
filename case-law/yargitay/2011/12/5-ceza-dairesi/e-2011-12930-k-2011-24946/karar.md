@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12930 E. , 2011/24946 K.
+
+"İçtihat Metni"
+
+Hamiline çek defteri yaprağını kullanmadan hamiline çek düzenlemek suçundan sanık ...'in yapılan yargılanması sırasında; Büyükçekmece 5. Sulh Ceza Mahkemesiyle ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Büyükçekmece 5. Sulh Ceza Mahkemesinin yetkisizlik kararında dosyanın yetkili ... Sulh Ceza Mahkemesine gönderilmesine karar vermesi, ... 1. Sulh Ceza Mahkemesinin de yetkisizlik kararında dosyanın yetkili ... Sulh Ceza Mahkemesine gönderilmesine karar vermesi karşısında iki mahkeme arasında yetki ihtilafı oluşmadığının anlaşılması ve ayrıca yetki ihtilafının oluştuğu kabul edilse dahi aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan her iki mahkeme arasında meydana geldiği ileri sürülen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesine göre müşterek yüksek görevli Ağır Ceza Mahkemesi olduğu anlaşıldığından, incelenmeyen dosyanın gereği için mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
