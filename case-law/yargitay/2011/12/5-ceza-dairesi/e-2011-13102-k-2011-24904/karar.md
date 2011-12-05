@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13102 E. , 2011/24904 K.
+
+"İçtihat Metni"
+
+Kasten öldürme, kasten öldürme suçuna yardım etme ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ..., ..., ..., ... ve ...'in yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, İstanbul 10. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesi tarafından verilen 07.04.2011 gün ve 2011/59 E. ve 2011/83 K. sayılı görevsizlik kararına karşı sanık ... vekili tarafından süresinde itiraz edildiği, CMK.nun 5/2. maddesine görev adli yargı içerisindeki mahkemeler bakımından verilen görevsizlik kararlarının itirazı kabil kararlardan olması ve itiraz konusundan merciinde bir karar verilmemiş olması nedeniyle ... 1. Ağır Ceza Mahkemesinin görevsizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken görev uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
