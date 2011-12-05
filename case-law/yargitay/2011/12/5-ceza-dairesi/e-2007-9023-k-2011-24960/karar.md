@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2007/9023 E. , 2011/24960 K.
+
+"İçtihat Metni"
+
+Zimmet ve görevi kötüye kullanma suçlarından sanık ...'nin yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Adana 2. Ağır Ceza Mahkemesinden verilen 15.03.2006 gün ve 2005/56 Esas, 2006/133 Karar sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Görevi kötüye kullanma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Oluşa uygun olarak sanığın işlediği kabul edilen görevi kötüye kullanma suçuna 765 sayılı TCK.nun 240/2. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 27.10.1999 tarihinden inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE,
+Zimmet suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Zimmet suçundan sanık lehine olduğu kabul edilen 5237 sayılı TCK.nun 247/1, 247/2, 43/1, 248/1, 62, 53 ve 63. maddelerinden hüküm kurulmakla birlikte, aynı Kanunun 212. maddesindeki "Sahte resmi veya özel belgenin başka bir suçun işlenmesi sırasında kullanılması halinde hem sahtecilik hem de ilgili suçtan dolayı ayrı ayrı cezaya hükmolunur" şeklindeki düzenlemeye ve sanığın Enver Kısa'yı yanıltıp boş fişe imza atmasını sağlayarak nitelikli zimmetin açığa çıkmasını engellemek için
+sahte belge düzenlemiş olmasına göre, sanık hakkında sahtecilik suçundan da hüküm kurularak, sonucuna göre lehe kanun değerlendirilmesi yapılması gerektiğinin gözetilmemesi,
+Suçun 5237 sayılı TCK.nun 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen, aynı Kanunun 53/5. maddesi gereğince sanık hakkında, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin ve katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün belirtilen nedenlerle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.12.2011 tarihinde oybirliğiyle karar verildi.
