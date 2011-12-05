@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/14835 E. , 2011/19488 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 3.157,52 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, davalının ... Sitesi ...Blok 60 nolu bağımsız bölümün maliki olduğu ve 1999-2009 arası ortak gider borcunu ödemediği ileri sürülerek tahsili istenilmiştir.Davalı, davanın reddini savunmuştur.Mahkemece, davanın kabulüne karar verilmiş, hüküm, süresinde davalı tarafından temyiz edilmiştir.B.K.'nun 125. maddesi hükmü gereğince ortak gider alacağının tahsili istemine ilişkin davalarda on yıllık zamanaşımı süresi uygulanır.Somut olayda, davalının süresinde zamanaşımı def'i bulunmakta olup mahkemece bunun dikkate alınarak dava tarihinden on yıl öncesine ilişkin olarak zamanaşımına uğrayan kısım yönünden istemin reddine karar verilmesi gerekirken bu yönde inceleme yapılmaması usul ve yasaya aykırı olup bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.12.2011 tarihinde oybirliğiyle karar verildi.
