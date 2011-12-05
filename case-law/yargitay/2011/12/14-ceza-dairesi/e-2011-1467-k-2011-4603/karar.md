@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/1467 E. , 2011/4603 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçuna fer'an iştirakten sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 4. Asliye Ceza Mahkemesinden verilen 21.02.2006 gün ve 2005/735 Esas, 2006/63 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü;
+İddianamede sanık hakkında mağdureyi zorla kaçırıp alıkoyma suçundan dava açılmış bulunması karşısında; suç tarihi itibariyle davaya bakma, delillerin takdir ve tayini ile suçun niteliğinin belirlenmesi görevi üst dereceli ağır ceza mahkemesine ait bulunduğundan, görevsizlik kararı verilmesi gerektiği gözetilmeden duruşmaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.12.2011 tarihinde oybirliğiyle karar verildi.
