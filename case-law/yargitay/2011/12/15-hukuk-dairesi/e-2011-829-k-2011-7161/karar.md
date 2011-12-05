@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2011/829 E. , 2011/7161 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, asansör imâli ve montajına ilişkin sözleşmeden kaynaklanan zarar ile, gecikme cezasının tahsili istemi ile açılmış, davalılar reddini savunmuş, mahkemenin kısmen kabule dair kararı, davalılar vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları rededilmelidir.
+2-Taraflar arasında imzalanan 23.01.2007 tarihli sözleşmede, 60.000,00 ... bedelle gösterilen özelliklerde insan ve yük asansörünün yapımı kararlaştırılmıştır. Davacı iş sahibi, davalı ... Asansör ve Makine San.Ltd.Şti. yüklenici, diğerleri kefil olarak sözleşmeyi imzalamıştır. Davacı-iş sahibi 04.04.2008 tarihli ihtarında, ek sözleşmede belirtilen tarihlerde dahi asansörlerin yapım işinin tamamlanmadığından bahisle, sözleşmeyi feshettiğini bildirmiştir. Eldeki bu davada, eksik bırakılan işlerin yapım bedeli ile sözleşmedeki gecikme halinde ödenmesi kabul edilen cezai şartı istemiştir. Kural olarak, sözleşmeyi fesheden taraf BK'nın 96 ve 108. maddeleri hükmünce, menfi zararlarını isteyebilir. Menfi zarar, akdin hükümsüzlüğünden kaynaklanan zarara ilişkindir. Sözleşmenin feshi halinde, sözleşme ortadan kalktığından sözleşmeye dayanılarak zarar istenemez. Bir başka anlatımla, sözleşmenin hiç veya gereği gibi ifa edilmemesinden doğan müspet zarar fesih halinde talep
+edilemez. Eksik imalât bedeli akdin ifasına yönelik olumlu zarar niteliğinde olduğu gibi, aktin süresinde ifa edilmemesi nedeni ile kararlaştırılan ceza da ifaya ekli olup fesih halinde istenemez. Bu nedenle davacının cezai şart isteminin reddi yerinde olmuş ise de, ifa niteliğindeki eksik imalât bedelinin kabulü doğru olmamıştır.
+O halde mahkemece yapılması gereken iş; sözleşmenin götürü bedelli olduğu gözetilerek, yüklenicinin gerçekleştirdiği imalâtın sözleşmeye göre fiziki oranını belirlemek, bunu götürü bedele uygulamak suretiyle yüklenicinin hakedişini bulmak, iş sahibince yapılan ödemelerden mahsubu ile varsa fazla ödemenin istirdadına karar vermekten ibarettir. Bu hususlar üzerinde durulmadan yazılı gerekçe ile hükme varılması usul ve yasaya aykırı olmuş, bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca hükmün davalılar yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalılara geri verilmesine, 05.12.2011 gününde oybirliğiyle karar verildi.
