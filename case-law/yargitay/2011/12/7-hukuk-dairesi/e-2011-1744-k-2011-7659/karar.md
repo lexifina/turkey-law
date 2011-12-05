@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1744 E. , 2011/7659 K.
+
+"İçtihat Metni" 1-Gerekçeli karar dosyada bulunmamaktadır. Bu nedenle gerekçeli kararın dosyasına konulması,
+2-Müdahil davacılar ... ve ...'ın aleyhlerindeki hükmün tebliğine dair bir belge de dosyada bulunmamaktadır. Adı geçenlere mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması aksi halde adı geçenlere aleyhindeki mahkeme kararının 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2011 gününde oybirliği ile karar verildi.
