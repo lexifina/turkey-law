@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/2258 E. , 2011/7674 K.
+
+"İçtihat Metni" 1-Davacı tarafın tutunduğu 7.4.1949 tarih ve 5 sayılı sicilden gelen 7.4.2003 tarih ve 1 sayılı tapu kaydının dayanağı belgelerin ve haritasının Tapu Sicil Müdürlüğünden,
+2-Toprak Tevzi çalışmalarında 1 parsel sayılı taşınmaza uygulanan davalı Hazine'nin 1937 tarih 6 ve 7 sayılı vergi kayıtları ve varsa dayanağı belgelerin İlçe Özel İdare Müdürlüğü ile ... Arşiv Dairesi Başkanlığından getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2011 gününde oybirliği ile karar verildi.
