@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/1707 E. , 2011/4605 K.
+
+"İçtihat Metni"Sarkıntılık, sövme, tehdit ve müessir fiil suçlarından sanık ...'ın yapılan yargılanması sonunda; atılı suçlardan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 04.04.2006 gün ve 2004/971 Esas, 2006/159 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin 04.04.2006 tarihinde tefhim olunan hükmü, 1412 sayılı CMUK.nun 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 12.04.2006 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
