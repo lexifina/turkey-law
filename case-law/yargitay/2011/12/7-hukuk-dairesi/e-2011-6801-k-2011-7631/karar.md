@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6801 E. , 2011/7631 K.
+
+"İçtihat Metni" Dava tacir ve aynı zamanda elektrik abonesi olan davacı ... Petrol Ürünleri San.ve Tic.Ltd.Şti ile elektrik dağıtımını üstlenen davalı Boğaziçi Elektrik Dağıtım A.Ş. arasında haber vermeden elektrik akımının kesilmesi ve öngörülenden yüksek voltajda elektrik verilmesi suretiyle verildiği öne sürülen zararın bir başka deyişle, abonelik sözleşmesiyle üstlenilen edimin kusurlu ifası nedeniyle uğranıldığı öne sürülen zararın tazmini istemine ilişkindir.
+Açıklanan bu olgu gözetildiğinden alacak haksız fiilden değil abonelik sözleşmesinin ihlalinden ve Borçlar Kanununun 96-97 maddesinden kaynaklanmaktadır.
+Davanın açıklanan bu niteliğine göre, verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün Yargıtay Yüksek (19).Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 05.12.2011 tarihinde oybirliğiyle karar verildi.
