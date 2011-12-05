@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6149 E. , 2011/8471 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 10. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ve ... hakkındaki davanın reddine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekilinin, ... 6.Asliye Ticaret Mahkemesinin 2008/315 esas sayılı dosyası ile tasarrufun iptali davası açarken 27/05/2008 tarihinde şikayete konu eylemlerin işlendiğini öğrenmesine karşın, İİK'nun 347. maddesinde öngörülen üç aylık süre geçtikten sonra 25/09/2008 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıklar hakkındaki davanın reddine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "...sanıklar hakkındaki davanın reddine" kısmı çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince hükmün istem gibi düzeltilerek ONANMASINA, 05.12.2011 gününde oybirliğiyle karar verildi.
