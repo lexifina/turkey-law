@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2011/1504 E. , 2011/6613 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil ve katkı payı alacağı
+
+... ile ... aralarındaki tapu iptali, tescil ve katkı payı alacağı davasının taraflar arasındaki sulh anlaşmasının onaylanmasına dair ... Aile Mahkemesinden verilen 05.07.2007 gün ve 359/244 sayılı hükmün Yargıtay'ca incelenmesi davalı vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekili tarafından davalı ... aleyhine açılan tapu iptali ve tescil, olmadığı takdirde katkı payı alacağı davasının yargılaması sonunda, taraflar arasındaki sulh anlaşmasının onaylanmasına karar verilmesi üzerine; hüküm, yargılama harcına ilişkin olarak davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, peşin alınan harcın mahsubu ile 6.727 TL harcın davalı taraftan alınmasına karar verilmiş ise de, belirlenen bu harç miktarına nasıl ulaşıldığı karar gerekçesinde açıklanmadığı gibi sulh anlaşmasında öngörülen ve mahkemece de onaylanan 100.000 CHF.nın (İsviçre Frangı) ödeme tarihindeki Türk Lirası karşılığı ve Harçlar Kanununun 22.maddesi ile (1) sayılı Harçlar Tarifesi dikkate alınmadan karar ve ilam harcına hükmedilmiştir.
+492 sayılı Harçlar Kanununun 22.maddesinde; davadan feragat, davayı kabul veya sulhun, muhakemenin ilk celsesinde vuku bulması halinde karar ve ilam harcının üçte biri, daha sonra olması halinde üçte ikisinin alınacağı açıklanmıştır. O halde; taraflar arasındaki sulh anlaşması ile belirlenen alacağın Türk Lirası karşılığı üzerinden Harçlar Kanununun 22.maddesi ile Harçlar Tarifesinin nisbi harçlara ilişkin bölümünde gösterilen oran dikkate alınarak davalı taraftan harç alınmasına karar verilmesi gerekirken hangi değer üzerinden nasıl belirlendiği açıklanmaksızın yazılı şekilde karar ve ilam harcının alınmasına karar verilmesi doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile hükmün karar ve ilam harcına ilişkin bölümünün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla HUMK.nun 428.maddesi uyarınca BOZULMASINA ve 17,15 TL peşin harcın istek halinde temyiz eden davalıya iadesine 05.12.2011 tarihinde oybirliğiyle karar verildi.
