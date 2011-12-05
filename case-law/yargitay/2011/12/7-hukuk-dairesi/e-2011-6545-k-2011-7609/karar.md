@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6545 E. , 2011/7609 K.
+
+"İçtihat Metni" 1-10.02.2010 tarihli celsede 17.05.2010 günü yapılan keşif zaptı, fenni ve zirai bilirkişi raporu dosyada bulunmadığından keşif yapılmış ise noksan belgelerin araştırılarak dosya içerisine konulması,
+2-Bağış yapan bayii ... Keskin ile davalı ...'in adlarına tespit ya da tescil edilmiş taşınmazların kadastro tutanak örneklerinin Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden sorularak cevabi belgelerinin evrakına eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2011 gününde oybirliği ile karar verildi.
