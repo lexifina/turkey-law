@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/2775 E. , 2011/7447 K.
+
+"İçtihat Metni"
+TEBLİĞNAME : 1-B/2011/36215
+
+...'yi tasarlayarak öldürmekten ve izinsiz silah taşımaktan sanıklar ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine, diğer sanıklar ..., ..., ... ile ...'in suçluyu kayırmaktan ve gizliliğin ihlali suçlarından beraatlerine ilişkin (BURSA) İkinci Ağır Ceza Mahkemesinden verilen 28/07/2010 gün ve 380/227 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar müdafiileri ve müdahil vekili taraflarından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık ... hakkında kararda açıklanan nedenle duruşmasız, müdahilin ve C.Savcısının temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...’ın tasarlayarak öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ve öldürme suçu yönünden tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, sanıklar ..., ... ve ...’in suçluyu kayırma, sanık ...’in suçluyu kayırma ve gizliliğin ihlali suçlarından elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş bulunduğundan, sanık ... müdafiinin sübuta, tahrikin derecesine vesaireye yönelen, sanık ...’ın bir sebebe dayanmayan, Cumhuriyet Savcısının suç niteliğine, öldürme suçundan verilen cezalarda tahrik nedeniyle indirim yapılmaması gerektiğine ilişen, katılan ... vekilinin eksik soruşturmaya, suç niteliğine, TCK.nun 29 ve 62. maddelerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, öldürme suçları yönünden resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 05 /12/2011 gününde oybirliği ile karar verildi.
