@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/8273 E. , 2011/26322 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 20. İcra Hukuk Mahkemesi
+TARİHİ : 13/12/2010
+NUMARASI : 2010/1019-2010/996
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı vekili, müvekkilinin alacağının tahsili için Eyüp 1. İcra Müdürlüğünün 2010/5215 esas sayılı dosyası ile takibe başladıklarını, ek haciz ve muhafaza taleplerinin, icra müdürlüğü tarafından, Maden Kanunu'nun 40. maddesindeki “haczedilmezlik ilkesi” gereği reddedildiğini belirterek, 30/11/2010 tarihli icra müdürlüğü kararının kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, Maden Kanunu'nda, maden faaliyetini durduracak şekilde faaliyete müdahale edilmesinin yasaklandığı, icra dosyası içinde bulunan haciz tutanaklarına göre, mahcuzların maden faaliyeti alanında haczedildiği, haczedilen malların muhafaza altına alınmasının madenin faaliyetine müdahale niteliğinde olduğu gerekçesiyle şikayetin reddine karar verilmiştir.
+İcra müdürüne, alacaklının haciz isteminin yerine getirilmesi konusunda, takdir yetkisi tanınmadığı gibi, başka alanlarda tanınmış takdir yetkisinin kapsamının yorum yolu ile genişletilmesi de mümkün değildir. Gerek İİK'nun 79.maddesi, gerekse İİK'nun 85.maddesi içeriğinden ortaya çıkan sonuç, icra müdürlüğüne, haciz uygulaması konusunda bir takdir yetkisi tanınmadığıdır. Borçlu haczi caiz olmayan bir malın haczine, malın haczi sırasında muvafakat edebileceği gibi, şikayet yoluna gitmeyerek de zımnen rıza gösterebilir.
+3213 Sayılı Maden Kanunu'nun 40. maddesi gereğince; madenin işletilmesinde gerekli olan kuyular, ocaklar ve galeriler ile makineler, binalar, yer altında ve yer üstünde kullanılan her türlü nakil vasıtaları ile madenin çıkarılması, temizlenmesi, izabesi gibi cevherin kıymetlendirilmesine yarayan alet ve tesisler ve bir senelik işletme malzemesinin haczi mümkün değil ise de, bu husus haciz işleminden sonra, borçlu tarafından şikayet konusu yapılabileceğinden ve haczedilmezlik iddiası ancak borçluya tanınan bir hak olduğundan, icra müdürlüğünün, alacaklının haciz talebinin reddine dair kararının iptali gerekir (HGK 31.03.2004 tarih ve 2004/12-202 E, 2004/196 K.-HGK. 17.1.2007 tarih ve 2007/12-12 E.).O halde mahkemece şikayetin kabulü yerine yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 05/12/2011 gününde oybirliğiyle karar verildi.
