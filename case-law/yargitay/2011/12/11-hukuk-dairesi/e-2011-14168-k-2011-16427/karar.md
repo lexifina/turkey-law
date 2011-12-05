@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/14168 E. , 2011/16427 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 46. Asliye Ticaret Mahkemesi’nce verilen 20/10/2011 tarih ve 2011/148-2011/149 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz talep eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, borçlu tarafından müvekkiline verilen çekin süresinde ibrazında karşılığının çıkmadığını, alacağının rehinle de teminat altına alınmadığını ileri sürerek, İİK'nın 257. maddesindeki şartların gerçekleşmesi nedeniyle borçlular hakkında ihtiyati haciz kararı verilmesini talep ve dava etmiştir.
+Mahkemece, ihtiyati haciz talep edilen çek bedelinin ödenmemesi hususunda ödeme yasağı kararı mevcut olduğu ve dosya kapsamında bu kararın kaldırıldığına ilişkin bilgi bulunmadığı gerekçesi ile talebin reddine karar verilmiştir.
+Kararı, ihtiyati haciz talep eden vekili temyiz etmiştir.
+İstem, süresinde ibraz edilmesine rağmen ödenmeyen çek'e dayalı olarak ihtiyati haciz kararı verilmesi talebine ilişkindir.
+Dosyada bulunan bilgi ve belgelerin incelenmesinden, ihtiyati haciz isteğine konu çekin bankaya ibraz edildiğinde, TTK'nın 711/son maddesi uyarınca ödeme yapılmadığı anlaşılmaktadır. Anılan madde, çekin rızası dışında elinden çıkmış olduğunu iddia eden keşideciyi korumak amacıyla getirilen bir düzenleme olup, bu madde uyarınca muhatap bankayı çeki ödemekten men eden keşideci, tek taraflı olarak yaptığı bu işleme dayalı olarak çeki elinde bulunduran hamilin yasalar ile kendisine tanınan haklarını kullanmasına engel olamaz. İhtiyati hacze karar verilmesi için gereken şartlar İİK'nun 257. maddesinde düzenlenmiş olup, yasal şartlar dikkate alındığında ödemeden men talimatının bulunması, ihtiyati haciz kararı verilmesine engel değildir. Bu durum karşısında mahkemece istemin kabulü gerekirken, yazılı gerekçe ile reddine karar verilmesi doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 05.12.2011 tarihinde oybirliğiyle karar verildi.
