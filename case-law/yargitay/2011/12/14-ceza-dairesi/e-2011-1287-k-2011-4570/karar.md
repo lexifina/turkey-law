@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/1287 E. , 2011/4570 K.
+
+"İçtihat Metni"Müstehcen yayınları bunların satışına mahsus alışveriş merkezleri dışında satmaya arz etmek, satmak veya kiraya vermek suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Çocuk Mahkemesinden verilen 25.01.2007 gün ve 2006/702 Esas, 2007/30 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükme esas alınan 22.02.2006 tarihli raporu tanzim eden bilirkişi Lütfü Balaban'ın kimliği belirlenip yemini yaptırılmadan; kimliği belirlenip yemini yaptırılmış ise buna dair tutanak dosyasına konulmadan hüküm kurulması suretiyle 5271 sayılı CMK.nun 64. maddesine aykırı davranılması;
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.12.2011 tarihinde oybriliğiyle karar verildi.
