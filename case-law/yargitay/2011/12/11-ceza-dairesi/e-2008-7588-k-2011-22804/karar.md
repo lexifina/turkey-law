@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/7588 E. , 2011/22804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 64/1-2. mad.si yollamasıyla 339/1 ve 59. mad.ce 2 yıl 6 ay h.c.
+
+Yasal koşulları bulunmadığından sanıklar müdafiinin vaki duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+S.S Köy Ev Konut Yapı kooperatifinin yönetim kurulu üyesi olan sanıkların, kooperatifin 12.05.1996 tarihli olağan genel kurulunda, yönetim kuruluna tasfiye kurulunu tayin etme yetkisi verilmesi ile yetinildiği halde sözkonusu genel kurul tutanağının bu kısmını değiştirerek üyelerden ...’un tasfiye memuru olarak seçildiğine ilişkin ibareyi ekleyerek yeni bir genel kurul tutanağı düzenleyip altındaki imzaları taklit etmek suretiyle sahte oluşturulmuş 12.05.1996 tarihli olağan genel kurul toplantı tutanağını, 12.05.1998 tarihinde ticaret siciline tescil ve ilan ettirerek sahtecilik suçunu işlediklerinin iddia olunması, görevsiz mahkemede yapılan yargılamanın 17.10.2001 tarihli celsesinde katılanın 'kooperatifin tasfiyesi için tasfiye memuru olarak iki kişinin görevlendirilmesi gerektiği, bir kişinin görevlendirilmesi nedeniyle tasfiyenin yapılamadığı ve kooperatifin faaliyetine devam ettiğini' beyan etmesi, görevsiz mahkemecede aynı celsede bu hususun araştırılması için ara kararı oluşturulması karşısında; ara kararının gereği yerine getirilip suça konu belgenin mevcut haliyle hukuki sonuç doğurup doğurmayacağı hususu araştırılmadan eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.12.2011 gününde oybirliğiyle karar verildi
