@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/11752 E. , 2011/4581 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...’nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 16.09.2008 gün ve 2005/498 Esas, 2008/856 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 tarih ve 2008/11-250 Esas, 2009/13 Karar sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve olayda da katılanın dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilmeden, yasal bir gerekçe içermeyen sanık hakkında katılanın zararının giderilmemesi nedeniyle 5271 sayılı CMK.nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.12.2011 tarihinde oybirliğiyle karar verildi.
