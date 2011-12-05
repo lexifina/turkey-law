@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7937 E. , 2011/8467 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ... ölmüş olduğundan hakkındaki davanın ortadan kaldırılmasına, sanık ... mirasçıları, ......’den İİK’nun 89. maddesi gereğince 33.694,46 TL tazminatın dava tarihinden işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak şikayetçiye verilmesine karar verilmiş, hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Dairemizin 2010/8955-3313 Esas ve Karar sayılı ilamıyla tazminat istemine yönelik hükmün bozulmasına karar verilmesi üzerine, sanıklar müdafii 10.08.2011 havale tarihli dilekçesiyle tashihi karar talebinde bulunması nedeniyle Yargıtay C.Başsavcılığı tarafından dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK’nun geçici madde 3. maddesiyle HUMK’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 185.00 TL. para cezası ile 38.20 TL. red harcının karar düzeltme isteminde bulunanlardan alınmasına, 05.12.2011 gününde oybirliğiyle karar verildi.
