@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/1256 E. , 2011/4578 K.
+
+"İçtihat Metni"Sarkıntılık ve sövme suçlarından sanık ...'in yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 02.02.2006 gün ve 2005/96 Esas, 2006/35 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında hükmolunan cezaların miktar ve türüne göre 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nun 305/1. maddesi gereğince temyizi mümkün olmadığından, O Yer Cumhuriyet Savcısı ve sanık müdafiin temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 05.12.2011 tarihinde oybirliğiyle karar verildi.
