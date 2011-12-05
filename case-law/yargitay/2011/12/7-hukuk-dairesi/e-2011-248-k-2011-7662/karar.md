@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/248 E. , 2011/7662 K.
+
+"İçtihat Metni" 1-Dava konusu 101 ada 56 parsel sayılı taşınmaza ait tutanak örneğinin Tapu Sicil Müdürlüğünden,
+2-Dava konusu 101 ada 20 ve 24 parsel sayılı taşınmazlarla ilgili ... Kadastro Mahkemesinin 1999/17-2002/7 E.K. ile 101 ada 42 ve 44 parsel sayılı taşınmazlarla ilgili ... Kadastro Mahkemesinin 1999/11-2002/2 E.K. sayılı dava dosyalarının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2011 gününde oybirliği ile karar verildi.
