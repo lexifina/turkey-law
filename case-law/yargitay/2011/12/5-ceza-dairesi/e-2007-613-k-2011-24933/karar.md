@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/613 E. , 2011/24933 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ..., ..., ..., Erdoğan Bulut, ..., ..., ..., ... ve Mesut Yassıtepe’nin yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, ... 2. Ağır Ceza Mahkemesinden verilen 09.11.2005 gün ve 2003/297 Esas, 2005/332 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre, sanıkların işledikleri eylemin görevi kötüye kullanma suçunu oluşturacağı, bu suçun ise yasa maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, mahkemece sorgu tarihi olan 07.03.2003'ten inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 05/12/2011 tarihinde oybirliğiyle karar verildi.
