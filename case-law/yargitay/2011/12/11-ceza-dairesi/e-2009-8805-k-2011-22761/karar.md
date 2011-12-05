@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/8805 E. , 2011/22761 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 347, 59/2, 647 sayılı Kanunun 4, 6 TCK.nun 94 ve 95 maddeleri uyarınca erteli 75 YTL adli para cezası
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "alacağın tahsili amacıyla resmi belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, suç tarihi olan 12.04.2000 tarihi ile iddianame tarihi olan 11.05.2005 tarihleri arasında olduğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması yasaya aykırı ve katılan vekili ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 05.12.2011 gününde oybirliğiyle karar verildi.
