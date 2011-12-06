@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2011/6398 E. , 2011/7499 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/193103
+
+...'yi kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., işbu suça azmettirmekten sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 10/02/2011 gün ve 473/28 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık ... hakkında duruşmalı, sanık ...'nin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1. ... Cumhuriyet Başsavcılığı'nın 30.01.2006 tarihli İddianame içeriğine göre, sanık ... hakkında mağdur ...'ı öldürmeye teşebbüs, sanık ... hakkında da mağdur ...'ı öldürmeye teşebbüse azmettirme suçlarından açılan davalar ile ilgili olarak karar verilmemiş ise de, zamanaşımı süresi içerisinde karar verilmesi mümkün görülmüştür.
+2. Sanık ... hakkında mağdur ...'i öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık, sanık ... hakkında mağdur ...'i öldümeye teşebbüse azmettirme suçlarından kurulan hükümlerin incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'in suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin duruşmalı incelemede ve temyiz dilekçesinde sübuta yönelen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında kurulan hükümde kazanılmış hak nedeniyle yapılan uygulama sırasında kanun maddesinin gösterilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322.maddesindeki yetkiye istinaden, sanık ... hakkında kurulan hükmün ilgili bölümündeki “sanığın kazanılmış hak ilkesi de gözetilerek” ibaresinden sonra gelmek üzere “CMUK.nun 326/son maddesi uyarınca” ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN hüküm ile sanık ... hakkında insan öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06/12/2011 gününde oybirliği ile karar verildi.
+
+06/12/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'in yokluğunda 08/12/2011 gününde usulen ve açık olarak anlatıldı.
