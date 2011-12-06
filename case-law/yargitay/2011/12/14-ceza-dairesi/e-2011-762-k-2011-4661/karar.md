@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/762 E. , 2011/4661 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoymak suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; sanık ...'ın beraatine, diğer sanıklar ..., ... ve ...'ın mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 27.10.2005 gün ve 2005/107 Esas, 2005/288 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle gereği düşünüldü:
+Hükümlerin 01.11.2005 havale tarihli dilekçe ile katılan vekili tarafından da temyiz edilmesine rağmen 20.02.2007 gün ve 2006/55491 sayılı tebliğnamede bu hususta görüş bildirilmediği anlaşıldığından açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.12.2011 günü oybirliğiyle karar verildi.
