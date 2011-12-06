@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/11793 E. , 2011/13055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... aleyhine 15/11/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 13/04/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 06/12/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... ile karşı taraftan davacılardan asil ... ve vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, davalı şirket tarafından kullanılan yolda, ağır vasıtaların çıkardığı tozların davacıların ekili pamuk ürününe verdiği zararın tazmini istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava konusu yolun yalnızca davalı şirket tarafından kullanılmadığı, çevre köyler tarafından da kullanılmakta olduğu gözetilerek belirlenen tazminattan BK'nun 43. maddesi gereğince uygun bir tutarda indirim yapılmamış olması usul ve yasaya uygun düşmediğinden kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA, diğer temyiz itirazlarının ilk bentteki nedenlerle reddine ve temyiz eden davalı yararına takdir olunan 825.00 TL duruşma avukatlık ücretinin davacılara yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 06/12/2011 gününde oybirliğiyle karar verildi.
