@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2009/1393 E. , 2011/24219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6762 sayılı kanuna muhalefet
+HÜKÜM : Beraate
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+6762 sayılı TTK'nın 57'ncı maddesinin 5'inci fıkrasında; başkasının haklı olarak kullandığı ad, unvan, işaret gibi tanıtma vasıtaları haklarına tecavüzün yanında, tescilli ve tescilsiz ayırımı yapmadan marka hakkına tecavüz de haksız rekabet suçu olarak tanımlanmış ve cezası 64'üncü maddede belirtilmiştir. Bu Kanunun yürürlük tarihinden sonra 3 Mart 1965 tarihinde yürürlüğe giren 551 sayılı Markalar Kanununun 47'inci maddesinde de tescil edilmiş marka hakkına tecavüz halleri ayrı ayrı tanımlanmış ve yaptırımı da 51 ve 52`nci maddelerde belirtilmiştir. Her iki düzenlemede de tescilli marka kullanma haklarına tecavüz halleri belirlenmekte ve yaptırıma bağlanmaktadır. Bu nedenle gerek Türk Ticaret Kanunu ve gerekse 551 sayılı Markalar Kanunundaki düzenlemeyle korunan ortak değer, marka kullanma hakkından doğan haklardır. Marka hakkına tecavüz fiillerinin unsurları her iki düzenlemede de aynıdır ve iki yasa birlikte uygulanamayacağından tam olarak oluşan yasa çatışması kuralları uyarınca sonradan yürürlüğe giren, tescilli markalara hukuki ve cezayi koruma getiren 551 sayılı kanundaki düzenleme TTK'nın 57/5 fıkra hükmünü tescilli markalarla sınırlı olmak üzere örtülü olarak yürürlükten kaldırmıştır. Bu kanun da (551 sayılı kanun) 556 sayılı KHK'nın değişik 82'nci maddesiyle yürürlükten kaldırılmış bulunduğundan ve yürürlükten kalkan eski düzenlemeler canlanamayacağından sanığa atılı eylem haksız rekabet suçunu da oluşturmamaktadır.
+Açıklanan bu nedenlerle sonuç olarak doğru olan hükmün ONANMASINA, 06.12.2011 tarihinde oybirliğiyle karar verildi.
