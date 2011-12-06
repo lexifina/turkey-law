@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/2231 E. , 2011/7728 K.
+
+"İçtihat Metni" 1-Dava konusu muhdesatların üzerinde bulunduğu 53,423,2079 ve 2082 parsel sayılı taşınmazların tapu kayıt malikleri ... oğlu ... ile ... oğlu ... ...’e ait mirasçılık belgelerinin taraflardan temini ile dosya içerisine konulması,
+2-Akhisar Sulh Hukuk Mahkemesinin 2006/284 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2011 gününde oybirliği ile karar verildi.
