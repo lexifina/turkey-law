@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/3069 E. , 2011/22873 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80, 59, 40. maddeleri gereğince 2 sene 11 ay hapis cezası ile cezalandırılmasına ilişkin.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “memur olmayan kişinin resmi evrakta sahteciliği” suçunun suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezanın niteliği ve üst sınırı itibariyle tabi olduğu aynı Yasanın 66/1-e, 67/4. maddelerindeki dava zamanaşımının, suç tarihi olan 25.10.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanık müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında "memur olmayan kişinin resmi evrakta sahteciliği" suçundan açılan kamu davasının 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.12.2011 gününde oybirliğiyle karar verildi.
