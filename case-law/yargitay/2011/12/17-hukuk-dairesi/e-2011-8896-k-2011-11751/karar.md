@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/8896 E. , 2011/11751 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Sigorta A.Ş arasındaki dava hakkında Alanya 2.Asliye Hukuk Mahkemesi’nden verilen 11.5.2010 gün ve 2008/118E-2010/270 K. sayılı kararı ile davanın kabulüne dair verilen karar davalı vekilinin temyiz istemi üzerine dairemizin 6.12.2010 gün ve 2010/10251 esas - 2010/10643 karar sayılı kararı ile onanmasına karar verilmişti. Süresi içerisinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna 6.12.2011 tarihinde oybirliğiyle karar verildi.
