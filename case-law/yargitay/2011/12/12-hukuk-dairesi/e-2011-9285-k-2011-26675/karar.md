@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2011/9285 E. , 2011/26675 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 21/01/2011
+NUMARASI : 2011/44-2011/31
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı K. E. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, 06/12/2011 gününde oybirliğiyle karar verildi.
