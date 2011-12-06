@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/7942 E. , 2011/13876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar Dairemizin 01.04.2010 gün ve 8898-3781 sayılı ilamı ile bozulmasına karar verilmesi üzerine davacı vekili tarafından yasal süresinde karar düzeltme isteminde bulunulmuş ancak, davacının karar düzeltme isteminin Dairemizin 01.11.2010 gün 8533 - 11904 sayılı ilamı ile maddi hata sonucu dava değerinin karar düzeltme sınırı altında kaldığından bahisle reddedildiği anlaşıldığından Dairemizin bu ret kararının kaldırılmasına oybirliği ile karar verildi. Karar düzeltme isteminin esastan incelenmesine geçildi. Dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE, temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve aynı yasanın 442.maddesi gereğince takdiren 185.-TL para cezasının karar düzeltme isteyenden alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına 06.12.2011 tarihinde oybirliğiyle karar verildi.
