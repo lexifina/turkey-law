@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/3168 E. , 2011/22870 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Resmi Belgede Sahtecilik
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 02.03.1999 suç tarihinden temyiz inceleme tarihine kadar, “resmi evrakta sahtecilik suçu” yönünden ise, suçun 5237 sayılı TCK.nun 204/1. maddesindeki cezasının türü ve üst sınırı itibariyle tabi olduğu, aynı yasanın 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, 02.03.1999 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık ve resmi evrakta sahtecilik suçundan açılan kamu davalarının 765 sayılı TCK'nun 102/4, 104/2, 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.12.2011 gününde oybirliğiyle karar verildi
