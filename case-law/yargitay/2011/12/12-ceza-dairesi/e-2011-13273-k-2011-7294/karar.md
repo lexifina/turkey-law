@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2011/13273 E. , 2011/7294 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Sulh Ceza Mahkemesi
+Karar Tarihi : 11.11.2010
+Esas-Karar No : 2009/336-2010/485
+
+Trafik güvenliğini tehlikeye düşürmek suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 179/2, 62/1,52/2. maddeleri uyarınca 500 Türk lirası adlî para cezası ile cezalandırılmasına, Kuşadası 2. Sulh Ceza Mahkemesin 27/04/2009 tarihli ve 2009/170 esas, 2009/96 sayılı ilâmı tekerrüre esas teşkil ettiğinden sanık hakkında anılan Kanun'un 58. maddesi gereğince mükerrirlere özgü infaz rejimi uygulanmasına dair, Kuşadası 1. Sulh Ceza Mahkemesinin 11/11/2010 tarihli ve 2009/336 esas, 2010/485 sayılı kararını kapsayan dosya incelendi.
+5237 sayılı Türk Ceza Kanunu'nun 58/6. maddesine göre, tekerrür hâlinde hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesi ve aynı maddenin 8. fıkrasında yer alan mükerrirlerin mahkûm olduğu cezanın infazı ile denetimli serbestlik tedbirinin uygulanmasının, kanunda gösterilen şekilde yapılması gerektiği biçimindeki düzenlemeler doğrultusunda, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/1-c maddesinde, tekerrür hâlinde işlenen suçtan dolayı mahkûm olunan süreli hapis cezasının dörtte üçünün infaz kurumunda iyi hâlli olarak çekilmesi durumunda, koşullu salıverilmeden yararlanılabileceği ve ancak aynı maddenin 2. fıkrasına göre, tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağına dair hükümler içerdiği nazara alındığında, mükerrirlere özgü infaz rejiminin uygulanabilmesi için hapis cezasına hükmedilmesi gerektiği cihetle, hakkında para cezasına hükmedilen sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu'nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 20/05/2011 gün ve B.03.0.CİG.0.00.00.04-105-09-3528-2011/6459/29159 sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 20.05.2011 gün ve 29159 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 21.06.2011 gün ve 210518 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kuşadası 1. Sulh Ceza Mahkemesinin 11.11.2010 tarih ve 2009/336-2010/485 değişik iş sayılı kararının CMK'nın
+309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak hüküm fıkrasından, sanık hakkında TCK'nın 58/7. maddesinin uygulanmasına ilişkin bölümün çıkartılmasına, diğer hususların aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.12.2011 tarihinde oybirliğiyle karar verildi.
