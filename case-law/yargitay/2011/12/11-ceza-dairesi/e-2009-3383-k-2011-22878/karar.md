@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/3383 E. , 2011/22878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek ve satmak
+HÜKÜM : 765 Sayılı TCK'nun 345, 80, 40 maddeleri gereğince 1 yıl 2 ay hapis cezası ile cezalandırılmasına ilişkin.
+
+Sanık müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 318 maddesi gereğince REDDİNE karar verilip, incelenerek gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "özel belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK. nun 102/4 maddesinde öngörülen 5 yıllık asli dava zamanaşımının kesici son işlem olan sanık hakkında mahkumiyet kararının verildiği 25.07.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen, bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.12.2011 gününde oybirliğiyle karar verildi.
