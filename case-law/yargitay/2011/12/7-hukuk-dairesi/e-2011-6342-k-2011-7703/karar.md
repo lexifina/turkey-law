@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/6342 E. , 2011/7703 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiştir. Bu durumda karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12.maddesi gereğince davalı yararına tarifenin üçüncü kısmına göre asıl alacak miktarı üzerinden nispi vekâlet ücreti verilmesi gerekirken, maktu vekâlet ücretine karar verilmesi doğru görülmemiş, ancak bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nun 438/7.maddesine göre hükmün düzelterek onanması gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenle davalının temyiz itirazının kabulü ile hüküm fıkrasının 3 numaralı bendinden “450,00 TL” sözlerinin çıkarılmasına, yerine “2.059,39 TL” sözlerinin yazılmasına, kararın düzeltilen bu şekli ile ONANMASINA, karar düzeltilerek onandığından harç alınmasına yer olmadığına, davalı tarafından peşin ödenen harcın istek halinde ilgilisine iadesine, 06.12.2011 gününde oybirliği ile karar verildi.
