@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/25073 E. , 2011/21361 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların REDDİNE, ancak,
+Yargıtay Ceza Genel Kurulu'nun dairemizce benimsenen 17.04.2007 tarih ve 2007/10-71 esas 2007/98 karar sayılı ilamında belirtildiği üzere, sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken hangi mahkûmiyetin tekerrüre esas alındığı, tekerrür koşullarının bulunup bulunmadığı ve hükümlü hakkında kaçıncı kez tekerrür hükümlerinin uygulandığı ve tekerrür nedeniyle hükümlünün cezaevinde kalacağı süreye eklenecek sürenin belirlenmesi için mahkûmiyet hükmünde açıkça hangi hüküm nedeniyle kişinin mükerrir sayıldığı ve hangi mahkûmiyetin tekerrüre esas alındığının belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesi gereğince, sanık hakkında TCK.nun 58. maddesinin uygulanmasına ilişkin paragrafın hükümden çıkartılması ve “sanığın adli sicil kaydında yer alan ... 2.Asliye Ceza Mahkemesinin 24/11/2006 tarih ve 2006/152 esas 646 karar sayılı ilamı ile mahkum olduğu 765 ve 647 sayılı yasa hükümlerine göre hapisten çevrili adli para cezasının tekerrüre esas olması sebebi ile sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbiri uygulanmasına” ilişkin paragrafın eklenmesi sureti ile hükmün DÜZELTİLEREK ONANMASINA, 06/12/2011 gününde oybirliğiyle karar verildi.
