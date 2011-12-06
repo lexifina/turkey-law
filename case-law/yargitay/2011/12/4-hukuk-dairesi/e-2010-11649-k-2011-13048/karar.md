@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/11649 E. , 2011/13048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Köy İşleri Bakanlığı'na izafeten Hazine vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 28/11/2002 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 12/03/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ..., ..., ..., ..., ..., ..., duruşmasız olarak incelenmesi de diğer davalı ... ile davacı vekili taraflarından istenilmekle, daha önceden belirlenen 06/12/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalılardan asil ... ve diğerleri vekili Avukat ... ve davalı asil ... ile karşı taraftan davacı hazine vekili Avukat ... geldiler. Açık duruşmaya başlandı. Hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Davalılardan ...'a mahkeme kararının tebliğ edildiğine dair tebligat belgesine dosya içerisinde rastlanmamıştır. Varsa tebligat belgesinin eklenmesi, yoksa kararın tebliğ edildikten sonra gönderilmek üzere dosyanın yerel mankemesine geri çevrilmesine 06/12/2011 gününde oybirliğiyle karar verildi.
