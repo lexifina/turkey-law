@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/12928 E. , 2011/12970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı T.C Çalışma ve Sosyal Güvenlik Bakanlığı ... Kurumu Genel Müdürlüğü aleyhine 11/05/2009 gününde verilen dilekçe ile ödenen idari para cezasının yasal faizi ile tahsilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; alacağın ödenmesi nedeniyle dava konusu kalmadığından karar verilmesine yer olmadığına dair verilen 06/05/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız olarak alınan paranın faizinin ödetilmesi istemine ilişkindir. Yerel mahkemece dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş; karar davacı tarafından temyiz edilmiştir.
+Davacı, iptal edilen idari para cezası nedeniyle ödediği paranın gelirinden yoksun kaldığını belirterek uğradığı faiz kaybının, dava tarihinden itibaren işleyecek yasal faizi ile ödetilmesini istemiştir.Davalı tarafından davaya konu edilen miktar olan 9.814,82 TL. 22/04/2011 tarihinde ödenmiştir.
+Davacı tarafın istemi ödenmeyen faiz alacağına ilişkin olup faiz tutarının dava değeri olarak belirlenip dava gününden itibaren faiziyle ödetilmesinin istenmesi ve kabul edilen tutara dava gününden itibaren faiz uygulanmış olması, faize faiz yürütülmesi olarak nitelendirilemeyeceğinden dava tarihinden ödeme tarihine kadar olan faiz miktarı belirlenip hüküm altına alınması gerekirken davanın konusuz kaldığından bahisle karar verilmesine yer olmadığına karar verilmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA 06/12/2011 gününde oybirliğiyle karar verildi.
