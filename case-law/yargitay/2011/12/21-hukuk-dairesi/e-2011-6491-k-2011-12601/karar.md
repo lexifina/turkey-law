@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2011/6491 E. , 2011/12601 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, davalılardan Anadolu Anonim Türk Sigorta A.Ş. yönünden davadan feragat nedeniyle, ... yönünden kusuru bulunmadığından reddine, 85.230.32 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan ... İnş. A.Ş.’den alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan ... İnşaat A.Ş. vekillerince istenilmesi ve davalılardan ... İnşaat A.Ş. vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 06.12.2011 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... İnşaat A.Ş. vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+
+K A R A R
+7201 Sayılı yasanın 11.maddesi gereğince avukat ile takip edilen işlerde tebligatın avukata yapılması gerekir. Davalı ...’in avukat ile temsil edildiği ve avukatının bu davalı ile ilgili olarak vekillikten vazgeçmesinin söz konusu olmadığı dosya kapsamından anlaşılmaktadır. Hal böyle olunca da avukatı yerine davalı ... ...’e gıyabi hükmün tebliğinin geçersiz olduğu ortadadır.
+Yukarıda açıklanan nedenlerle göre gıyabi hükmün davalı ...’in avukatı olduğu anlaşılan Avukat ... ...’a yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.12.2011 gününde oybirliğiyle karar verildi.
