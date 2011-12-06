@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13306 E. , 2011/25038 K.
+
+"İçtihat Metni"
+
+Nitelikli mala zarar verme, hakaret, kasten yaralama ve görevi yaptırmamak için direnme suçlarından sanıklar ..., ... ve katılan sanık ... ile nitelikli mala zarar verme, hakaret, kasten yaralama, kasten yaralamaya teşebbüs, görevi yaptırmamak için direnme ve tehdit suçlarından sanık ... ve silahla kemik kırığına sebep olacak sekilde kasten yaralama suçundan sanık ...’ın yapılan yargılamaları sonunda; sanıklar Şenol, Dinçer, Muharrem ve katılan sanık ...’in atılı suçlardan mahkümiyetlerine, sanık ... hakkında TCK.nun 27/2. maddesi uyarınca ceza verilmesine yer olmadığına dair, ... 2. Asliye Ceza Mahkemesinden verilen 22/02/2010 gün ve 2009/117 Esas, 2010/94 Karar sayılı hükümlerin Yargıtay'ca incelenmesi sanıklar Şenol Dinçer, Muharrem ve katılan sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 3. Ceza Dairesi'ne ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/12/2011 tarihinde oybirliğiyle karar verildi.
