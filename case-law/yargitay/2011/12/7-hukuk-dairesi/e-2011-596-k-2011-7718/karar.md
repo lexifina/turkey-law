@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/596 E. , 2011/7718 K.
+
+"İçtihat Metni" 107 ada 221 parsel sayılı taşınmaza ait tutanak aslı ve dayanağı belgelerin Kadastro Mahkemesi'nin 2008/231 esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, davalı ise dava dosyalarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2011 gününde oybirliği ile karar verildi.
