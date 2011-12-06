@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/7478 E. , 2011/22829 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK 204/1, 62/1, 51/1-3 maddeleri gereğince; 1 yıl 8 ay hapis cezası, hapis cezasının ertelenmesine ve hapis cezası süresince denetim süresi belirlenmesine.
+
+Suç tarihinden önce kasıtlı suçtan kesinleşmiş mahkumiyetleri bulunması nedeniyle koşulları bulunmadığından 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5 maddesinden sanıkların yararlanamayacağı anlaşıldığından tebliğnamedeki hükmün açıklanmasının geri bırakılmasının değerlendirilmesi gerektiği yönündeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK.nun hükümleri olaya uygulanarak ortaya çıkan sonuçlar denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar müdafinin suçun maddi ve manevi unsurlarının gerçekleşmediğine, sanığın statüsünün suç işlemeye uygun olmadığına, eylemin yalan beyanda bulunma suçunu oluşturabileceğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 06.12.2011 gününde oybirliği ile karar verildi.
