@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/18176 E. , 2011/4641 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan tüzel kişi Vitalife Dış Ticaret Ltd. Şti.'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 4. Asliye Ceza Mahkemesinden verilen 21.06.2007 gün ve 2007/44 Esas, 2007/505 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan, Yargıtay Cumhuriyet Başsavcılığının incelenmesine yer olmadığına karar verilmesi isteyen tebliğnamesi ile dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hâkim tarafından 15.09.2009 tarihinde havale edilen dilekçesiyle katılan vekillerinin şikâyetten vazgeçtikleri anlaşıldığından hükmün BOZULMASINA, 1412 sayılı CMUK.un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının, 5941 sayılı Çek Kanununun 6 ve 5271 sayılı CMK.nın 223/8. maddeleri gereğince DÜŞMESİNE, 06.12.2011 tarihinde oybirliğiyle karar verildi.
