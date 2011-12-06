@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2011/9005 E. , 2011/12580 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı ,ilk işe başladığı tarihte 27.5.1963 doğumlu olduğunun kabulüyle 1.2.2008 tarihinden itibaren yaşlılık aylığı bağlanmasına karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 06.12.2011 gününde oybirliğiyle karar verildi.
