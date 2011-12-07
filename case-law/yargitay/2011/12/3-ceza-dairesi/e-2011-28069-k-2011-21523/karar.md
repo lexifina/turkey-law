@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2011/28069 E. , 2011/21523 K.
+
+"İçtihat Metni" 6831 sayılı Orman Kanununa aykırılık suçundan sanık ...'ın anılan Kanunun 91/5,5237 sayılı Türk Ceza Kanununun 62/1,50/1-a,52/2. maddeleri gereğince 500 Türk lirası ve 500 Türk Lirası adli para cezaları ile cezalandırılmasına dair ... 2. Sulh Ceza Mahkemesinin 26.04.2011 tarihli ve 2009/68 Esas-2011/525 sayılı kararına karşı Adalet Bakanlığı'nın 26.09.2011 tarih ve 2011/11780-48224 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 18.10.2011 tarih ve 2011/291295 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre,14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 11.maddesi ile 6831 sayılı Kanunun 91/5.maddesinde öngörülen yaptırımın idari para cezasına dönüştürüldüğü gözetilmeden yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nun 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden ... 2. Sulh Ceza Mahkemesinin 26.04.2011 tarih ve 2009/68 esas,2011/525 sayılı kararının 5271 sayılı CMK'nun 309/3 maddesi gereğince kanun yararına BOZULMASINA,müteakip işlemlerin mahallinde yerine getirilmesine,dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.12.2011 gününde oybirliğiyle karar verildi.
