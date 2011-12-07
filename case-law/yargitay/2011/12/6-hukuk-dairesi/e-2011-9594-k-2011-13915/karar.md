@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/9594 E. , 2011/13915 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı tarafından davalı borçlular aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı- borçlu şirket vekilinin ve davalı -(kefil) borçlu ...'ın vaki itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş, mahkemece itirazın kaldırılmasına, tahliyeye karar verilmiş, karar davalı-şirket vekili tarafından temyiz edilmiştir.
+Davalı -borçlu Şirket adına icra müdürlüğüne yapılan itiraz, vekili tarafından yapılmış, vekilin vekaletnamesini icra dosyasına sunduğu görülmüştür.
+Mahkemece duruşma gün ve saatini bildirir tebligat davalı asile yapılmıştır. Borca itiraz vekil tarafından yapıldığına göre, HUMK.'nun 62. Avukatlık Kanunu'nun 41. ve Tebligat Kanunu'nun 11. maddesi uyarınca takibin devamı niteliğinde olan itirazın kaldırılması davasında duruşma gün ve saatini bildirir tebligatın vekile yapılması gerekirken asile yapılması usulsüzdür. Bu usul eksikliği giderilmeksizin savunma hakkı kısıtlanır şekilde taraf teşkili sağlanmadan işin esasına girilerek sonuca gidilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 7.12.2011 tarihinde oybirliğiyle karar verildi.
