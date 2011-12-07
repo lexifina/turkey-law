@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/10552 E. , 2011/14010 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, davalıların icra takibine itirazlarının kaldırılması ve %40 oranında icra inkar tazminatına mahkum edilmeleri talebine ilişkindir.Mahkemece davalılardan ...'ın icra takibine ilişkin itirazının kaldırılması yönündeki talebin reddine, davalı ... Kırtasiye Elektrik Med.ve İnş.Ltd.Şti.'nin itirazının kaldırılması yönündeki talebin kısmen kabulü ile bu davalının icra inkar tazminatına mahkum edilmesine karar verilmiş,hüküm davalı şirket tarafından temyiz edilmiştir.
+Kiralananın tahliye edildiği ve anahtarın teslim edildiğini ispat külfeti davalı kiracıya aittir. Kiralayanın anahtarı teslim almaması halinde kiracının tevdi mahalli tayin ettirmesi, anahtarı tevdii mahalline teslim etmesi ve tevdii mahalli kararını kiralayana tebliğ ettirmesi gerekir. Tevdi mahalli kararının kiralayana tebliğ tarihi tahliye tarihi kabul edilir.
+Olayımıza gelince;Tevdi mahalline kiralananın anahtarının teslim edildiği hususunun kiralayana mahkemece 28.10.2010 tarihinde tebliğ edildiğinin anlaşılmasına göre tahliye tarihinin 28.10.2010 olarak kabulü gerekir. Mahkemece bu tarih nazara alınarak alacak hesabı yaptırılarak hüküm tesisi gerekirken yazılı şekilde karar verilmesi, ayrıca davalı tarafından dava tarihinden önce (03.05.2010 tarihinde) yapılan ödeme nazara alınmaksızın davalı aleyhine fazla icra inkar tazminatına hükmedilmesi doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 7.12.2011 tarihinde oybirliğiyle karar verildi.
