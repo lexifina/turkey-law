@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/11883 E. , 2011/22938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : TCK 342/1, 59/2, 503/1, 522, 71, 72. maddeleri uyarınca 1 yıl 11 ay hapis ve 83 YTL adli para cezasına ilişkin
+
+I- Sanık ... müdafiinin 25.04.2006 tarihinde yüzüne karşı verilen hükmü, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde belirlenen bir haftalık süre geçtikten sonra 04.05.2006 havale tarihli dilekçe ile temyiz ettiği anlaşılmakla, vaki temyiz isteminin aynı Yasanın 317. maddesi uyarınca istem gibi REDDİNE,
+II- Sanıklar ... ve ... müdafilerinin “dolandırıcılık” suçundan kurulan mahkümiyet hükmüne yönelen temyizlerinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.02.2003 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar ... ve ... hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+III- Sanıklar ... ve ... müdafilerinin “resmi belgede sahtecilik” suçundan kurulan mahkümiyet hükmüne yönelen temyizlerine gelince;
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231. ve TCK. nun 7/2. maddeleri gereğince, sanıklar hakkında “hükmün açıklanmasının geri bırakılması”nın takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 07.12.2011 gününde oybirliği ile karar verildi.
