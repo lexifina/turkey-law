@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/5500 E. , 2011/15440 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekili ile davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin abonesi olan davalının işyerinde kaçak elektrik kullandığının 12.09.2008 tarihli ve 01.11.2008 tarihli kaçak elektrik tespit tutanaklarıyla belirlendiğini, 23.068,23 TL. alacağın tahsili için yapılan icra takibinin haksız itiraz nedeniyle durduğunu ileri sürerek, itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı, işyerinde kaçak elektrik kullanmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda, davalının elektrik piyasası Müşteri Hizmetleri Yönetmeliği'nin 13/b maddesinde düzenlenen "Dağıtım Lisansı sahibi tüzel kişinin ilgili mevzuata uygun olarak kestiği elektrik enerjisini, yükümlülüklerini yerine getirmeden dağıtım lisansı sahibi tüzel kişinin izni dışında açması" fiilinin içinde kalacak şekilde kaçak elektrik kullandığı gerekçesiyle davanın kısmen kabulüne, davalının icra takip dosyasında yaptığı itirazın kısmen iptaline, takibin 15.263,00 TL. asıl alacak ve 1.407,63 TL. faiz alacağı üzerinden asıl alacağa takip tarihinden itibaren yıllık %27 oranında faiz yürütülerek takibin devamına, davacının fazlaya ilişkin talebinin ve icra inkar tazminatı talebinin reddine karar verilmiş, hüküm davacı vekili ile davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekili ile davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 07.12.2011 gününde oybirliğiyle karar verildi.
