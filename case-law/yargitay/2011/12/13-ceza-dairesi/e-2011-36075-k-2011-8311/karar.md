@@ -1,0 +1,6 @@
+(Kapatılan)13. Ceza Dairesi 2011/36075 E. , 2011/8311 K.
+
+"İçtihat Metni"Hırsızlık ve mala zarar verme suçundan sanık ... hakkında yapılan duruşma sonunda, hırsızlık suçundan mahkumiyetine, mala zarar verme suçundan beraatine ilişkin Sındırgı Asliye Ceza Mahkemesince verilen 27.03.2008 tarih 2007/173 Esas, ve 2008/56 karar sayılı hükümlerin sanığın temyizi üzerine Yargıtay 13.Ceza Dairesi'nin 12.10.2011 tarih ve 2011/14312-2011/2642 sayılı ilamı ile kararın onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı'nın 25.11.2011 tarih ve 2008/153410 sayılı yazısı ile verilen kararda maddi hata olup olmadığı yönündeki karar düzeltme talebinde bulunulması üzerine dosya 07.12.2011 gününde Daireye gönderilmekle;
+Gereği görüşülüp düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının 25.11.2011 tarih ve 2008/153410 sayılı karar düzeltme istemi yerinde görülmüş olduğundan 13.Ceza Dairesinin 12.10.2011 tarih ve 2011/14312-2011/2642 sayılı onama kararı kaldırılarak yeniden yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'un temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve yasaya uygun bulunan hükmün isteme aykırı olarak ONANMASINA, 07.12.2011 gününde oybirliğiyle karar verildi.
