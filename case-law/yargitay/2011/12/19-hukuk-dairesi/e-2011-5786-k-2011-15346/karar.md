@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/5786 E. , 2011/15346 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, davalı vekiline çıkartılan tebligatın bila ikmal iade edilmiş olması nedeniyle davacı vekilince yeni adres bildirilmesinin mümkün görülmediği belirtilerek duruşma isteminden vazgeçilmiş olması üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, sözleşme uyarınca verilen avansın sözleşmenin haksız feshi nedeniyle iadesi istemli takibe vaki itirazın iptaline ilişkindir.
+Davalılar vekili, davacının sözleşmeden kaynaklanan yükümlülüklerini yerine getirmeyerek zamanında ödeme yapmaması nedeniyle 27.10.2009 tarihli ihtarname ile sözleşmenin feshedildiğini, müvekkili ... Gıda San. ve Tic. Ltd. Şti.’nin maddi zarara uğradığını belirterek davanın reddini savunmuştur.
+Mahkemece, sözleşmenin feshi ile tarafların aldıklarını iade etme borcu altına girdikleri, bu nedenle davacının ... Gıda Ltd. Şti.’ne yaptığı ödemenin iadesi gerektiği, diğer davalı ... Gıda A.Ş.’nin ise sözleşmede kefil sıfatıyla sorumlu olduğunun yazılı olmamasına ve sorumluluk sınırının sözleşmede belli olmamasına göre geçerli bir kefalet sözleşmesinin bulunduğunun kabul edilemeyeceği gerekçesiyle ... Gıda San. ve Tic. Ltd. Şti. yönünden davanın kısmen kabulü ile itirazın kısmen iptaline, diğer davalı ... yönünden davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle sözleşmeyi kefil olarak imzalayan ... Gıda Tic. İnş. AŞ.’nin kefalet limitinin gösterilmemiş olduğu gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 07.12.2011 gününde oybirliğiyle karar verildi.
