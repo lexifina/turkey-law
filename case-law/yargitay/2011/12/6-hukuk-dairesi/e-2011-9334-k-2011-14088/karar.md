@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/9334 E. , 2011/14088 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iki haklı ihtar nedeniyle tahliye davasıdır. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+6570 Sayılı Yasanın 7/e maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının yerleşik içtihatlar uyarınca kira sözleşmesinin bitiminden itibaren bir ay içerisinde açılması zorunludur.
+İki haklı ihtar nedeniyle açılan davada tahliyeye karar verilebilmesi için kiracının bir kira yılı içerisinde iki haklı ihtara sebebiyet vermiş olması gerekir. İhtar tebliğinden sonra yapılan ödemeler iki haklı ihtarın oluşmasına engel teşkil etmez. Süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hallerde ve bir yıldan kısa süreli sözleşmelerde iki haklı ihtar oluşmaz.
+Kira sözleşmesinde muacceliyet koşulunun bulunması halinde muaccel (istenebilir) hale gelen kiranın tek ihtarla istenmesi gerektiğinden bu kira parasının bölünüp değişik ihtarlarla istenerek iki haklı ihtara konu yapılması mümkün değildir.
+Olayımıza gelince; davaya dayanak yapılan ve hükme esas alınan 20.03.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin Özel Şartlar bölümünün 19.maddesinde; “ ...bir aylık kira bedelinin ödenmemesi halinde gelecek kiraların muaccel olacağı” kararlaştırılmıştır. Tarafların serbest iradeleriyle kararlaştırdıkları bu hüküm geçerli olup tarafları bağlar.
+Davacı ilk ihtar olan ...Noterliğinin 07.02.2011 tarihli 5127 sayılı ihtarında 2010 yılı Ağustos, Ekim, Aralık ve 2011 yılı Ocak ayı kira alacağının ödenmesini istemiştir.
+Yukarıdaki ilke gereğince sözleşmede muacceliyet koşulu bulunması nedeniyle davacı ilk ihtar olan ...Noterliğinin 07.02.2011 tarihli 5127 sayılı ihtarında, ikinci İhtarla istenen Şubat 2011 ayı kira alacaklarını da isteyebilecek iken bölerek ikinci ihtara konu edemeyeceğinden iki haklı ihtar olgusunun gerçekleştiğinden söz edilemez. Bu durumda mahkemece iki haklı ihtara dayalı tahliye isteminin şartları gerçekleşmediğinden davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kiralananın tahliyesine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.12.2011 tarihinde oybirliğiyle karar verildi.
