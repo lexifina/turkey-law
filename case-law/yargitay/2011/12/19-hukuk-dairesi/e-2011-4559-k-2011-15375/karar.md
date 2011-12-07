@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4559 E. , 2011/15375 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalılar 1- ... vek. Av. ... 2-... Gıda Dayanıklı Tüketim Mall. Tic. ve San. AŞ. aralarındaki menfi tespit davası hakkında Karaman 1.Asliye Hukuk Mahkemesinden verilen 23.03.2010 gün ve 297/68 sayılı hükmün davalılardan ... Gıda AŞ. tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+19.01.2011 tarihli 27820 sayılı Resmi Gazetede Yayımlanan 6099 sayılı "Tebligat Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun"un 5. maddesi uyarınca 7201 Sayılı Yasanın 21.maddesine eklenen fıkra gereğince" Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adresde hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresdeki binanın kapısına yapıştırır.İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." denilmektedir. Buna göre davacı muris ... mirasçılarından ...'nin adres kayıt sistemindeki adresine anılan yasa hükmü uyarınca mahkeme kararı ve davalı şirket temyiz dilekçesinin tebliğ edilerek yasal süreler beklendikden sonra dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2011 gününde oybirliğiyle karar verildi.
