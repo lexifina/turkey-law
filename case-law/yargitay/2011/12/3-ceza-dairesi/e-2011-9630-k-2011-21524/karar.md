@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/9630 E. , 2011/21524 K.
+
+"İçtihat Metni" Kanunu'nun 86/1,87/3,50/1-a,52/2. maddeleri uyarınca 7300 Türk Lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 19.04.2010 tarihli ve 2010/118 esas, 2010/150 sayılı kararına karşı, Adalet Bakanlığının 26.04.2011 tarih ve 2011/4893-22253 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 09.06.2011 tarih ve 2011/192258 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+1-Sanık hakkında verilen 5237 sayılı Türk Ceza Kanununun 86/1,87/3.maddeleri uyarınca verilen 1 yıl 1 ay hapis cezasının kısa süreli hapis cezası olmadığı cihetle,para cezasına çevrilemeyeceğinin gözetilmemesi,
+2-Sanık hakkında,5237 sayılı Türk Ceza Kanununun 86/1,87/3.maddeleri uyarınca verilen 1 yıl 1 ay hapis cezasının,günlüğü 20 yeni Türk Lirası üzerinden paraya çevrilmesi sonucunda 7900 Türk Lirası yerine ,hesap hatası yapılmak suretiyle 7300 Türk lirası adli para cezasına hükmedilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK' nun 309. maddesi uyarınca anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü;
+Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen hususlar yerinde görüldüğünden, ...(...) Asliye Ceza Mahkemesinin 19.04.2010 tarih ve 2010/118 Esas, 2010/150 sayılı kararının 5271 sayılı CMK'nun 309. maddesi gereğince aleyhe sonuç doğurmamak üzere kanun yararına BOZULMASINA, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.12.2011 gününde oybirliğiyle karar verildi.
