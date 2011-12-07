@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/8495 E. , 2011/25087 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanıklar ... ve ...ın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, ... 3. Asliye Ceza Mahkemesinden verilen 30.11.2006 gün ve 2006/119 Esas, 2006/416 Karar sayılı hükmün Yargıtay'ca incelenmesi sanıklar müdafii tarafından süresi içinde istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanıkların işlediği iddia edilen mühür bozma suçu için 765 sayılı Yasanın 274/1. madde ve fıkrasında öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, 21.11.2002 olan suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 07.12.2011 tarihinde oybirliğiyle karar verildi.
