@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1052 E. , 2011/7755 K.
+
+"İçtihat Metni" Davacılar ... ve arkadaşları vekili Av. ...'a verilen Beyoğlu 28.Noterliğinin 28.12.1998 tarih 41798 yevmiye numaralı vekaletnamenin müstenidi olan Beşiktaş 4. Noterliğinin 12.04.1993 tarih 14404 ve 14.04.1993 tarih 15149 yevmiye numaralı vekaletnamelerin tüm sayfalarının eksiksiz olarak aslının ya da onaylı örneklerinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.12.2011 gününde oybirliği ile karar verildi.
