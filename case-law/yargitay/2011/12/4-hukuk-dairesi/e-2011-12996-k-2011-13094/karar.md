@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/12996 E. , 2011/13094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/01/2007 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yargı yolu bakımından reddine dair verilen 07/12/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı idarenin memurları tarafından usulüne uygun düzenlenmeyen reçeteler nedeniyle kurum zararının tazmini istemine ilişkindir. Mahkemece, davanın idari yargıda görülmesi gerektiği gerekçesi ile yargı yolu bakımından reddine karar verilmiş; hüküm, davacı idare tarafından temyiz edilmiştir.
+Davacı, idarenin hizmet kusuruna değil, davalı idare çalışanlarının haksız eylemine ve taraflar arasında düzenlenen protokole dayanmıştır. Bu nedenle idari yargı yolunun görevli olduğuna ilişkin mahkeme kararı doğru bulunmamıştır.
+3533 Sayılı Yasa'nın 1. maddesi gereğince genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı Devlete veya belediyelere yahut özel idarelere ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adli yargının görevi içinde bulunanlar, o Yasa'da yazılı tahkim usulüne göre çözümlenir.
+Yerel mahkemece tarafların durumu gereği aralarındaki uyuşmazlığın tahkim usulüne göre çözümlenmesi gerektiği gözetilerek, sözü edilen Yasa'daki düzenleme uyarınca, mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken davanın yargı yolu bakımından reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve davacıdan peşin alınan harcın istek halinde geri verilmesine 07/12/2011 gününde oybirliğiyle karar verildi.
