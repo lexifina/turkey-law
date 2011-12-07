@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/2607 E. , 2011/4712 K.
+
+"İçtihat Metni"466 sayılı Kanun uyarınca tazminat talebinde bulunan ...'ın tazminat talebinin kısmen kabûlüne ve kısmen reddine dair ... Ağır Ceza Mahkemesinden verilen 11.07.2006 gün ve 2006/49 Esas, 2006/113 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı ... vekili ve davacı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Talebin niteliğine, hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.12.2011 tarihinde oybirliğiyle karar verildi.
