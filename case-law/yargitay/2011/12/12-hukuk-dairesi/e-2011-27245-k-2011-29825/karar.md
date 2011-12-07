@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/27245 E. , 2011/29825 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 4. İcra Hukuk Mahkemesi
+TARİHİ : 10/09/2009
+NUMARASI : 2009/1528-2009/1280
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle borçlu tarafından İİK.nun 71 ve 33-a maddeleri uyarınca icra mahkemesinden icranın geri bırakılmasına karar verilmesinin istenildiği, mahkemece zamanaşımı dolduğundan icranın geri bırakılmasına karar verildiği anlaşılmaktadır.
+Takip dayanağı belge kambiyo senedi niteliğinde çek olduğundan olaya TTK.nun 726 ve 730. maddesi göndermesi ile 662 ve 663. maddelerinin uygulanması gerekir. Borçlar Kanunu'nun 133.maddesine nazaran daha özel nitelikte bulunan ve T.T.K.'nun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662.maddesi zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının itirazını defi yolu ile ileri sürdüğü cihetle borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da bu nedenle zamanaşımını kesmesi gerekir. Nitekim Yargıtay HGK. nun 20.1.1996 tarih ve 1996/12¬654 Esas 1996/805 Karar sayılı kararı ile de aynı ilke kabul edilmiştir.
+Somut olayda borçlu tarafından 19.08.2008 tarihinde Şişli 2.Asliye Hukuk Mahkemesi'ne 2008/399 Esas, 2009/481 Karar sayılı menfi tespit davası açıldığı ve 08.12.2009 tarihinde davanın reddine karar verildiği, kararın Yargıtay 11. Hukuk Dairesince onanması üzerine kesinleştiği görülmüştür. Bu davanın açıldığı tarihe kadar da zamanaşımının gerçekleşmediği anlaşılmıştır. Menfi tespit davası zamanaşımını keseceğinden ve kararın kesinleşme tarihine kadar zamanaşımı işlemeyeceğinden mahkemece borçlu isteminin reddi yerine kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 07/12/2011 gününde oybirliğiyle karar verildi.
