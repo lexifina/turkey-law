@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/14790 E. , 2011/16632 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Batman 2.Asliye Hukuk Mahkemesi’nce verilen 07.10.2009 tarih ve 2007/495 - 2009/525 sayılı kararın Yargıtayca incelenmesi duruşmalı olarak davalı vekili tarafından istenmiş olmakla, duruşma için belirlenen 06.12.2011 gününde davacı avukatı .....gelip, davalı avukatı tebligata rağmen gelmediğinden, temyiz dilekçesinin süresinde verildiği anlaşıldıktan ve duruşmada hazır bulunan davacı avukatı dinlenildikten sonra, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakılmıştı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkil şirkete ait tomografi cihazının davalı şirket tarafından sigortalandığını, 03.09.2007 tarihinde çıkan yangın sonucu sigorta edilen tomografi cihazı ve diğer malzemelerin tamamen yandığını ve kullanılmaz hale geldiğini, Batman 2.Noterliği'nin 08.10.2007 tarih ve 20967 nolu ihtarnamesi ile dava konusu alacağın ödenmesinin talep edildiğini, ancak sigorta bedelinin ödenmediğini ileri sürerek, 10.000,00 TL'nın faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davacı vekili 08.07.2009 tarihli ıslah dilekçesi ile 216.423,10 TL'nın davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabulü ile 216.432,10 TL tazminatın 17.10.2007 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı vekili duruşmaya gelmediğinden duruşma vekalet ücretinin takdirine yer olmadığına, aşağıda yazılı bakiye 9.934,10 TL temyiz ilam harcının temyiz edenden alınmasına, 08.12.2011 tarihinde oybirliğiyle karar verildi.
