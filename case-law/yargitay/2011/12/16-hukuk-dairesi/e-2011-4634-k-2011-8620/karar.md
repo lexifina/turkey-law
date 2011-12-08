@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4634 E. , 2011/8620 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Davacı Hazine dayanağı olan 14.09.1955 tarih 46 sıra numaralı tapu kaydında sözü edilen .... Asliye Hukuk Mahkemesi'nin 29.11.1954 günlü 1954/492 Esas, 716 Karar sayılı ilamının,
+2- Davalı ... dayanağı olan 07.12.1955 tarih 12 sıra numaralı tapu kaydının iktisap nedenleri belirtilecek şekilde tesisinden itibaren (birbirini okur ve okunaklı şekilde) tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Tapu Arşiv Dairesi Başkanlığından getirtilerek dosyasına konulması ve Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2011 gününde oybirliğiyle karar verildi.
