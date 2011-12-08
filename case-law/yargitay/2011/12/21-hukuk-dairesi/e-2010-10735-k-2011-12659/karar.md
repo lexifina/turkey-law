@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2010/10735 E. , 2011/12659 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Hükmün davalılardan ... Havalandırma Sistemleri İmalat San. ve Tic.Ltd.Şti'ne "... Mah....Sk.... Han No:3/4 .../..." adresinde 11.08.2010 tarihinde 7201 Sayılı Yasa'nın 35.maddesine göre tebliğ edildiği anlaşılmaktadır.
+7201 Sayılı Yasa'nın 35.maddesine göre kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimsenin adresini değiştirmesine rağmen yenisini hemen tebliği yaptırmış olan kaza merciine bildirmemesi nedeniyle eski adrese çıkarılan tebliğlerin muhataba yapılmış sayabilmesi için, tebligat çıkarılan adreste daha önce kanunun gösterdiği usullere göre tebliğ yapılmış olması veya daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adreslerinde tebliğ yapılması gerekir.
+Dava dilekçesinde yazılı " ... Cad. Rezidans A Blok K:7 D:30 ... / ..." adresinde tebliğ yapılamadığı, davacı vekilinin sunduğu ito.org.tr internet adresinden alındığına dair ibare bulunan ancak resmi niteliği bulunmayan ve davacı vekilinin de onayını taşımayan belgede yer alan "... Mah....Sk.... Han No:3/4 .../..." adresine davetiye gönderildiği, mahkemece tebliğin yöntemine uygun olduğu kabul edilerek yargılamaya devam olunduğu ancak tebliğ evrakında kendisine durumdan haber verilen muhatabın komşusunun imzası alınmadığı gibi imzadan imtina edip etmediğinin de tebliğ evrakına yazılmadığı anlaşılmakla 24.10.2008 tarihli tebliğin kanunun gösterdiği usullere yapılmadığı anlaşılmaktadır. Belirtelen adrese daha önce kanunun gösterdiği usüllere göre tebliğ yapılmadığı için gerekçeli kararın bu adreste 7201 Sayılı Yasa'nın 35.maddesine göre tebliğ edilmesi de mümkün değildir.
+Bu nedenlerle, İlgili Ticaret Sicil Müdürlüğünden davalı ... Havalandırma Sistemleri İmalat San. ve Tic.Ltd.Şti'nin adresi sorularak gerekçeli karar tebilğ edilerek tebliğ evrakı da eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.12.2011 gününde oybirliğiyle karar verildi.
