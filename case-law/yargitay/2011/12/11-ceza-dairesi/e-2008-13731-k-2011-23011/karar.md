@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/13731 E. , 2011/23011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair karar
+
+Katılan ...’ın aşamalarda suça konu çeki kendisinin ciro edip vermediğini, sanıklarla arasında herhangi bir alışverişin olmadığını, ortağı ...ile sanık ... ile arasında bir alacak verecek meselesi olduğunu beyan etmesi, sanık ... Karanın da aynı şekilde kendisine asıl borçlu olanın ...olduğunu söylemesi, sanık ...’in çeki sanık ...’dan devralması, sanık ...’un da çek üzerinde herhangi bir sıfatının bulunmaması karşısında; sanıkların eylemlerinin sübutu halinde suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 342/1 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 204/1. maddesinde öngörülen “resmi belgede sahtecilik” suçunu oluşturacağı, suç tarihi (16.08.2000) ve kesici son işlem olan sanıkların sorgularının yapıldığı 11.07.2001, 06.05.2002 ve 06.02.2006 tarihi itibari ile hüküm tarihinde zamanaşımının gerçekleşmediği gözetilmeden ve karar yerinde eylemin hangi gerekçelerle 765 sayılı TCK.nun 347. maddesinde düzenlenen “sahih bir keyfiyetin esbabı sübutiyesini tedarik maksadıyla sahtecilik” suçunu oluşturduğu gösterilmeden yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan ve vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA, 08.12.2011 gününde oybirliği ile karar verildi.
