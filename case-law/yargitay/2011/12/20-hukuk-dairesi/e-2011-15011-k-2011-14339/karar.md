@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2011/15011 E. , 2011/14339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi ve davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Dairenin 13.10.2010 gün 2010/8547-12302 sayılı geri çevirme kararında çekişmeli taşınmazın bulunduğu yörede 1744 sayılı Yasa hükümlerine göre yapılıp 01.11.1976 tarihinde ilanı yapılıp dava tarihinde kesinleşen orman kadastrosu ve 2. madde uygulaması ile 3302 sayılı Yasaya göre yapılıp 22.10.1987 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 2/B madde uygulamasına ve 07.04.2005 tarihinde ilan edilerek kesinleşen 6831 sayılı Yasanın 4999 sayılı Yasa ile değişik 9. madde uyarınca yapılan düzeltme işlemine ilişkin çalışma tutanakları istendiği halde gönderilmemiştir. Diğer taraftan orman ve ... bilirkişi tarafından ortak düzenlenen ek raporda uygulanan 1963 tarihli aplikeli memleket haritasındaki renkler ve rumuzlar net olarak gözükmediği gibi uygulanan ... fotoğrafının da tarihi belirtilmemiştir. Bu sebeplerle ;
+1) ... Mahallesine ilişkin en eski tarihli ... fotoğrafı ve bu ... fotoğrafına dayalı olarak üretilen en eski tarihli memleket haritası bulunduğu yerden getirtilerek, getirtilen memleket haritasının orijinalinden renkli onaylı bir suretinin,
+2) Çekişmeli taşınmazın bulunduğu yörede 1744 sayılı Yasa hükümlerine göre yapılıp 01.11.1976 tarihinde ilanı yapılıp dava tarihinde kesinleşen orman kadastrosu ve 2. madde uygulaması ile 3302 sayılı Yasaya göre yapılıp 22.10.1987 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 2/B madde uygulamasına ve 07.04.2005 tarihinde ilan edilerek kesinleşen 6831 sayılı Yasanın 4999 sayılı Yasa ile değişik 9. madde uyarınca yapılan düzeltme işlemine ilişkin P10 numaralı (düzeltme işleminde P10/1 10/2, 10/3, 10/4, 10/5, 10/6 numaralı) iç poligona ait orman kadastro çalışma tutanakları orman yönetiminden getirtildikten sonra dava dosyası, raporları hükme dayanak yapılan orman ve ... bilirkişilerine verilerek,
+En eski tarihli orijinal-renkli (renkli fotokopi) memleket haritası ve ... fotoğrafı, kesinleşen ilk orman kadastrosu, aplikasyon, 2. madde ve 2/B madde uygulama ile düzeltme haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek çekişmeli taşınmazın konumunu ... parsellerle birlikte memleket haritası ve ... fotoğrafı üzerinde gösterecekleri ayrıca ... fotoğrafı, kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, çekişmeli taşınmazın üzerinde neler gözüktüğünü belirtir şekilde müşterek imzalı rapor kendilerinden alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle
+H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın Yerel Mahkemeye Gönderilmesine 08.12.2011 günü oybirliğiyle karar verildi.
