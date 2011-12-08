@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8274 E. , 2011/15462 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av.... ile davalı ... arasında görülen menfi tespit davası hakkında Tarsus 2.Asliye Hukuk Mahkemesinden verilen 25.02.2010 gün ve 330/78 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Dairemizin 17.02.2011 tarihli geri çevirme kararında heyetçe incelenmesine gerek görülen; 05.01.2010 tarih ve 8707 nolu Adli Tıp Kurumu raporu ile dava konusu bono aslının birlikte gönderilmesi için dosya mahalli mahkemesine geri çevrilmiş, mahkemece Adli Tıp Kurumu raporu sureti gönderilmiş, gönderme formunda bono aslının da gönderildiği belirtilmiş ise de, bono aslının dosya içerisinden çıkmadığı, 09.06.2011 tarihli tutanak ile belirlendiğinden, önceki geri çevirme kararının yerine getirilmesi konusunda titizlik gösterilmesi, Yargıtay kararlarının gereği gibi yerine getirilmemesi halinde ilgililer hakkında yasal işlem yapılacağının bilinmesi ve ilk geri çevirme kararında istenen bono aslının eklenerek birlikte Dairemize gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 08.12.2011 gününde oybirliğiyle karar verildi.
