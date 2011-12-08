@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5216 E. , 2011/8690 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Davaya konu takip dosyası içerisinde yer alan 02.01.2008 tarih ve 6968 Sayılı Ticaret Sicil Gazetesi nüshasından, müşteki vekilinin şikayet dilekçesinde bildirdiği takip borçlusunun “...San. ve Tic. A.Ş.” ve sanığın da şirket yönetim kurulu başkanı sıfatını haiz olduğunun anlaşılmasına rağmen, takibin kesinleştiği 23.04.2008 tarihi itibariyle borçlu şirketin borcu ödeme gücüne sahip olup olmadığının belirlenebilmesi için, defter ve belgeleri ile banka hesapları üzerinde bilirkişi marifetiyle inceleme yaptırılarak sonucuna göre sanığın hukuki durumunun takdiri gerekirken, yazılı şekilde borçlunun ticaret şirketi olmadığı gerekçesiyle beraat kararı verilmesi,
+Yasaya aykırı olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün CMUK’nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, 08.12.2011 gününde oy birliğiyle karar verildi.
