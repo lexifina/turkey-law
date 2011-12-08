@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7222 E. , 2011/8687 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Alacaklıyı zarara uğratmak kastiyle mevcudu eksiltmek suçundan sanık ...'nun İİK'nun 331. maddesi gereğince 3 ay hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın üzerine atılı suçun işlediği tarih itibariyle yürürlükte bulunan İİK'nun 331. maddesinin birinci fıkrasında “altı aydan üç yıla kadar hapis ve bin güne kadar adlî para cezası” ile yaptırıma bağlanmasına rağmen, mahkemece sadece 3 ay hapis cezası verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır. Ancak;
+1- Müşteki şikayet dilekçesinde, sanığın tavuk çiftliğini, içindeki kanatlı hayvanları ve taşınmazlarını üçüncü şahıslara devrettiğini iddia etmesi karşısında, söz konusu devirlerin yapılıp yapılmadığı, varsa bedellerinin ne kadar ve devralanların kimler olduğu, devir tarihlerine göre şikayetin süresinde yapılıp yapılmadığı, süresinde olduğunun anlaşılması halinde satış işlemlerinin alacaklıyı zarara uğratmak kastiyle yapılıp yapılmadığı hususları araştırılmadan eksik incelemeyle sanığın mahkumiyetine karar verilmesi,
+2- Anayasa'nın 141., CMK'nun 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay'ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ve suçun ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak hüküm kurulması,
+Yasaya aykırı bulunduğundan, temyiz itirazları bu itibarla yerinde görülmekle, hükmün CMUK’nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, 08.12.2011 gününde oybirliğiyle karar verildi.
