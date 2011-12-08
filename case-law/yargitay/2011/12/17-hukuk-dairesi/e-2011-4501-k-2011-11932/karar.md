@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2011/4501 E. , 2011/11932 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait kasko sigortalı aracın tek taraflı kazada hasarlandığını, ihbara rağmen davalı sigorta şirketinin hasar bedelini ödemediğini belirterek 18.000 TL hasar bedeli ile 603,70 TL tedavi giderinin kaza tarihinden işleyecek en yüksek mevduat faizi ile tahsilini talep etmiş, 3.11.2010 tarihli duruşmada davalı ünvanının ... Sigorta AŞ olarak düzelttiğini beyan etmiştir. ... Sigorta AŞ vekili yetki ve iş bölümü itirazında bulunarak davanın zamanaşımına uğradığını, davanın ... Holding AŞ aleyhine açıldığını, pasif husumet nedeniyle davanın reddinin gerektiğini, kazanın ihbar edilen yer ve şekilde meydana gelmediğini, hasarın ve tedavi giderinin teminat kapsamında olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın pasif husumet ehliyeti yokluğundan reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 18,40 TL peşin harcıno onama harcına mahsubuna 8.12.2011 gününde oybirliğiyle karar verildi.
