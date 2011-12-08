@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1042 E. , 2011/7823 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Tüzel Kişiliği tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 102 ada 29 parsel sayılı 344064.46 m2 yüzölçümündeki taşınmaz kadim kullanıma dayanılarak mera niteliği ile sınırlandırılmak suretiyle tespit edilmiştir. Davacı ... Tüzel Kişiliği kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi mera niteliği ile sınırlandırılmasına karar verilmiş; hüküm, davacı ... Tüzel Kişiliği tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından, davacı Köy Tüzel Kişliğinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 08.12.2011 gününde oybirliği ile karar verildi.
