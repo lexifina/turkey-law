@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4078 E. , 2011/7797 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespiti istemine ilişkindir.
+Tapuda kayıtlı, taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen 1648 parsel sayılı taşınmaz üzerinde bulunan ve fen bilirkişisi krokisinde (A) harfi ile gösterilen muhtesatın davacı tarafından meydana getirilmediği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere, davacı vekilinin 12.04.2010 tarihli duruşmada 1659 parsel sayılı taşınmaza yönelik davalarının bulunmadığını beyan etmesine göre davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 08.12.2011 gününde oybirliğiyle karar verildi.
