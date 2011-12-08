@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/15391 E. , 2011/22991 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevli Memura etkin direnme ve sahte sürücü belgesi kullanmak
+HÜKÜM : 1- 765 sayılı TCK 258/1 md 6 Ay Hapis 2- 765 sayılı TCK 350/1-2 md 1 Yıl Hapis cezsına dair.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “sahte sürücü belgesi kullanmak” ve “görevli memura etkin direnme” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen beş yıllık asli dava zamanaşımının, kesici son işlem olan mahkûmiyet kararının verildiği 29.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 08.12.2011 gününde oybirliği ile karar verildi.
