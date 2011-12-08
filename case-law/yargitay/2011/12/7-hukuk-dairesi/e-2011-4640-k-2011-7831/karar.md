@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/4640 E. , 2011/7831 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 03.02.2011 gün ve 2010/2049-2011/587 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 185,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, Hazine harçtan muaf olduğundan ret harcı alınmasına yer olmadığına, 08.12.2011 gününde oybirliği ile karar verildi.
