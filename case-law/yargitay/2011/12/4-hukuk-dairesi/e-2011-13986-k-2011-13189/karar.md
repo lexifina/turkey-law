@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/13986 E. , 2011/13189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... aleyhine 13/02/2004 gününde verilen dilekçe ile trafik kazası nedeniyle bakiye zararın tazmininin istenmesi üzerine mahkemece yapılan yargılama sonunda; verilen kararın dairece bozulması üzerine bozmaya uyularak davanın kısmen kabulüne dair verilen 09/11/2010 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ile davalı taraflarından istenilmekle süresinde olduğu anlaşılan davalının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Karar, taraflarca temyiz edilmiştir. Bunlardan davacıların HUMK’nun 432/1. maddesinde yazılı onbeş günlük ve 427/4 ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra temyiz ettiğine göre davacıların temyiz dilekçeleri reddedilmelidir.
+2-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre davalının temyiz dilekçeleri reddedilmelidir.
+SONUÇ:Temyiz olunan kararın, davacıların temyiz itirazları bakımından yukarıda 1 nolu bentte gösterilen nedenlerle temyiz istem ve dilekçesinin reddine, davalının temyiz itirazları bakımından yukarıda 2 nolu bentte gösterilen nedenlerle reddi ile kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine ve temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 08/12/2011 gününde oybirliğiyle karar verildi.
