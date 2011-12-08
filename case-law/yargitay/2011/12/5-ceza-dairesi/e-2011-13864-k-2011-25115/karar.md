@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13864 E. , 2011/25115 K.
+
+"İçtihat Metni"
+
+İş ve çalışma hürriyetini ihlal etme, mala zarar verme ve işyeri dokunmazlığını ihlal etme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesiyle Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde; teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Arnavutköy İlçesinin teşkilatlanma tarihinin 01.01.2009 olmasına ve Çatalca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 11.07.2011 gün ve 2010/1188 E. 2011/593 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08.12.2011 tarihinde oybirliğiyle karar verildi.
