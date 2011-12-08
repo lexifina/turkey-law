@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/1098 E. , 2011/23048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma
+HÜKÜM : Beraat
+
+Sanığın haciz sırasında ikamet adresini icra memuruna yanlış bildirmesi şeklindeki olayda, alacaklı olan şikayetçinin suçtan doğrudan doğruya zarar gördüğü gözetilmeden 24.01.2005 tarihli oturumda verilen katılma kararının, kaldırılmasına ilişkin 16.03.2006 tarihli ara kararı usul ve yasaya aykırı olduğundan, katılma kararının kaldırılmasına ilişkin ara karar kaldırılarak yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın işlediği iddia olunan '' kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma '' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 03.05.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK'nun 223/8 maddeleri gereğince DÜŞÜRÜLMESİNE, 08.12.2011 gününde oybirliği ile karar verildi.
