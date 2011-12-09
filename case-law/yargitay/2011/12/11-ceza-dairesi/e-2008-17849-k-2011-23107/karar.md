@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/17849 E. , 2011/23107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : Beraat
+
+2004 yılına ait defter ve belgelerinin incelenmek üzere ibrazı istenen vergi mükellefi sanık her ne kadar Karşıyaka 1. Ağır Ceza Mahkemesi'ndeki davası nedeniyle kaçak durumuna düştüğünü ve işleri ile ilgilenemediğini, işyerinde bulunan defter ve belgelerinin çalındığını beyan etmiş ve bu yönde zayi halinin tespitine ilişkin karar almış ise de sanığın dosyada mevcut adli sicil kaydından, 2 yıl ağır hapis cezası ile cezalandırılmasına ilişkin Karşıyaka 1. Ağır Ceza Mahkemesi kararının 17.01.2005 te kesinleşmesi, 20.09.2006 tarihinde defter ve belgelerin ibrazı için yapılan tebligattan sonra 22.09.2006 tarihinde zayi halinin tespiti için dava açması, alınan zayi kararının nizasız ve hasımsız kaza usulüne tabi olması, başka bir suç nedeniyle kaçak duruma düştüğü ve işleri ile ilgilenemediği kabul edilse bile defter ve belgelerin muhafazası için gerekli dikkatin gösterilmemesi sonucu kayba sebebiyet verildiğinin anlaşılması nedeniyle kaybın mücbir sebep olarak kabul edilemeyeceği ve bu durumun sanığın kastını ortadan kaldırmayacağı cihetle, tüm yasal unsurları itibariyle oluşan suçtan sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeden suç işleme kastının bulunmadığından bahisle beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 09.12.2011 gününde oybirliğiyle karar verildi.
