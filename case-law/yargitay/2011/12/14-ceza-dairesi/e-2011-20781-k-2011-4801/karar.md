@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20781 E. , 2011/4801 K.
+
+"İçtihat Metni" Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar ... ve ...'ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 7. Asliye Ceza Mahkemesinden verilen 19.03.2009 gün ve 2008/982 Esas, 2009/206 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2011 tarihinde oybirliğiyle karar verildi.
