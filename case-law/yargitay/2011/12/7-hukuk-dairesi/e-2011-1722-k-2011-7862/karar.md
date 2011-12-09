@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1722 E. , 2011/7862 K.
+
+"İçtihat Metni" Adına tescil kararı verilen davalılar ...ve ... ile miras bırakanları ... ... adlarına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle başkaca taşınmaz mal tespit ya da tescil edilip edilmediğinin Kadastro, Tapu Sicil ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorularak alınacak cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine gerilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine İADESİNE, 09.12.2011 gününde oybirliği ile karar verildi.
