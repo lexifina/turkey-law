@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/1475 E. , 2011/4799 K.
+
+"İçtihat Metni" Resmi belgenin düzenlenmesinde yalan beyan ve müstehcen içerikli CD satmak suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 1. Çocuk Mahkemesinden verilen 26.02.2007 gün ve 2005/704 Esas, 2007/100 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2011 tarihinde oybirliği ile karar verildi.
