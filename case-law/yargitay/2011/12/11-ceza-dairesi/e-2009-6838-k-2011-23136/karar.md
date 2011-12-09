@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6838 E. , 2011/23136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Fatih 2. As. C: M.)
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 62, 53 mad. uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, kısıtlama
+
+T.C. Anayasasının 141. maddesi ile 5271 sayılı CMK'nun 34 ve 230 .maddelerine göre mahkeme kararlarının; sanıkları, mağdurları ve Cumhuriyet savcısını ve de herkesi inandıracak ve Yargıtay denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerde tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianın, savunma ve varsa tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılmasının gerekli olduğu, dosyanın incelenmesinde mahkemenin sanık hakkındaki 13.10.2006 tarih 2006/616 esas, 2006/1174 karar sayılı gerekçeli kararının gerekçe kısmında, sanığın üzerine atılı ve yargılama konusu edilen “resmi belgede sahtecilik”suçuna ilişkin iddia, savunma ve delil değerlendirmesi yerine yargılama konusu yapılmayan “6136 sayılı Yasaya Muhalefet” suçu ile ilgili iddia, savunma ve delil değerlendirmesinin bulunduğu, bu haliyle kararın gerekçesi ile hüküm bölümü arasında farklılık oluşturularak 5271 sayılı CMK'nun 34 ve 230. maddelerine aykırı davranılması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı sair yönleri incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca istem gibi BOZULMASINA 09.12.2011 gününde oybirliğiyle karar verildi.
