@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/1530 E. , 2011/7848 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14.510,00 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Kadastro sırasında dava konusu 132 ada 13 parsel sayılı 1211,43 m² yüzölçümündeki taşınmaz tapu kaydına dayanılarak ... ve paydaşları adlarına tespit ve tescil edilmiştir. Davacılar tapu dışı ifraza ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen diğer gerekçelere göre mahmece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 09.12.2011 gününde oybirliği ile karar verildi.
