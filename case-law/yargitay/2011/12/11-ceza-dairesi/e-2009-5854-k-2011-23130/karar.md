@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/5854 E. , 2011/23130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT., Banka veya kamu kurumlarını kul.dolandırıcılık, hırsızlık
+HÜKÜM : TCK 491/3, 522, 59, 647/4. 900 YTL adpc.,TCK 504/3, 80, 522/1, 523/2, 59, 647/4 693 YTL TCK 72 1617 YTL adpc.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "nitelikli dolandırıcılık " ve “hırsızlık” suçlarının yasada gerektirdiği cezaların türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 03.03.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.12.2011 gününde oybirliğiyle karar verildi.
