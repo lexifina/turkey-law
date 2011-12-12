@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/15784 E. , 2011/25156 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 556 sayılı KHK muhalefet
+HÜKÜM : Beraatine, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 18.09.2003 tarihi itibariyle temyiz inceleme gününde suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4. Maddesinde öngörülen asli zamanaşımı tamamlanmış bulunduğundan, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan madde uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, taklit olarak üretildiği tespit edilen dava konusu eşya hakkında 4703 sayılı Yasa'nın 10 ve 11. Maddeleri gereğince mahallinde işlem yapılmasına, 12.12.2011 gününde oybirliğiyle karar verildi
