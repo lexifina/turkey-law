@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21089 E. , 2011/4875 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 26.03.2009 gün ve 2008/261 Esas, 2009/723 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 10. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2011 tarihinde oybirliğiyle karar verildi.
