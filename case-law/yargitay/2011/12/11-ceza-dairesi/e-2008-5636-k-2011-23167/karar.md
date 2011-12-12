@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/5636 E. , 2011/23167 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıkların 765 S.Y.nın 342/1, 59/2. maddelerine göre 2 yıl 6 ay hapis cezası ile cezalandırılmalarına
+
+Toplanan deliller karar yerinde incelenip sanıklara yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı bir sebebin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş, hükmolunan ceza miktarı itibari ile sanıklar hakkında 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşılmış ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin, suçun sabit olmadığına ve eylemin teşebbüs aşamasında kaldığına, sanık ... müdafiinin ise sanığın resmi belgeyi düzenleyen, değiştiren, kullanan kişi olmadığı, alt sınırdan ceza tayin edilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 12.12.2011 gününde oybirliğiyle karar verildi.
