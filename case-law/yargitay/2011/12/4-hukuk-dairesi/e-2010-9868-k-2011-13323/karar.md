@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/9868 E. , 2011/13323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... AŞ ve diğerleri vekili Avukat ... tarafından, davalı ... Haber ve Görsel Yayıncılık AŞ ve diğerleri aleyhine 11/05/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/04/2010 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz olunmuştur.
+Dava dilekçesinde davalı olarak gösterilen ... AŞ.'nin , Radyo ... logosu ile yayın yapan radyo kanalının yayıncı kuruluşu olmadığı, yayıncı kuruluşun ... Uluslararası Programlar A.Ş olduğu, Radyo ... nin ayrı bir tüzel kişiliğinin olmadığı anlaşılmaktadır. Bu durumun temsilcide hata olduğu kabul edilerek ... Uluslararası Programlar A.Ş ye dava dilekçesi tebliğ edilip taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken, belirtilen yönler gözetilmeksizin, ... Uluslararası Programlar A.Ş nin yokluğunda yargılama yapılarak karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/12/2011 gününde oybirliğiyle karar verildi.
