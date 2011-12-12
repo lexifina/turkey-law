@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/28441 E. , 2011/22455 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine, Ancak;
+Sanığın adli sicil kaydında yer alan ... 2. Ağır Ceza Mahkemesinin 09.10.2003 ... ve 2002/183 Esas- 2003/229 Karar sayılı ilamının 5237 sayılı TCK'nun 58/5 maddesi gereğince tekerrüre esas alınamayacağı halde, tekerrüre esas alınarak sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmiş olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden 1412 sayılı CYUY'nın 5320 sayılı Yasa uyarınca halen yürürlükte bulunan 322 maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki hükümde TCY'nın 58 maddesinin uygulanmasına ilişkin bölümün "sanığın ... 2. Asliye Ceza Mahkemesinin 21.12.2005 tarih ve 2005/516- 1323 sayılı hükmü ile mükerrir olduğu anlaşıldığından TCY'nın 58 maddesi uyarınca cezasının mürerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Yasanın 8 maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CYUY'nın 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2 maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın ... 2. Ağır Ceza Mahkemesinin 09.10.2003 ... ve 2002/183 Esas, 2003/229 Karar sayılı ilamı esas alınarak belirlenmesine" şeklinde değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.12.2011 gününde oybirliğiyle karar verildi.
