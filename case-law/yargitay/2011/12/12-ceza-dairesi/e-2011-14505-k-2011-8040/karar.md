@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/14505 E. , 2011/8040 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK’nın 85/1, 22/3, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin 1 yıl süre ile geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Alkolmetre ile yapılan ölçümde 208 promil, kan numunesi üzerinden yapılan ölçümde ise 261 promil alkollü olduğu tespit edilen ve olay öncesinde iki şişe viski içtiğini soruşturma aşamasındaki ifadelerinde ikrar eden sanığın, saat 00:30 sıralarında Bakırköy sahil yolundan Yeşilköy istikametine doğru aşırı hızla seyir halinde iken Galeria alış veriş merkezi karşısı kuzey yolda trafik alkol uygulaması yapmak üzere hazırlık yapan ve üzerlerinde reflektörlü polis yelekleri olup kontrol noktasının 100 m. önüne kontrol levhası koymuş bulunan polis memurlarını gördüğünde aracının hızını düşürerek yavaşlayan tanığın aracını geçerek söz konusu kontrol için yolu tek şeride düşürmek için yolda duba ile işaretleme yapan polis memuru ...'e çarparak 35 m. savurup, ölümüne neden olduğu ve ancak tanığın aracına arkadan çarparak durabildiği olayda yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, sanık hakkında fazla ceza verildiğine, cezanın TCK’nın 62. maddesi ile indirilmesi ve para cezasına çevrilmesi gerektiğine, olayda bilinçli taksir halinin bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, tahliye talebinin reddine 12/12/2011 tarihinde oybirliğiyle karar verildi.
