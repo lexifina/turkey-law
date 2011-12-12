@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1192 E. , 2011/8768 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 205 ada 27, 29 ve 39; 207 ada 97, 128 ada 14, 67 ve 78 ile 130 ada 66, 103 ve 113 parsel sayılı sırasıyla 10499,88, 2668,57, 27831,36, 48210,52, 2742,50, 21865,13, 7480,80, 9475,06, 3346,19 ve 8090,47 metrekare yüzölçümündeki taşınmazlardan, 205 ada 27, 29 ve 39; 207 ada 97 parseller ile 130 ada 103 parsel sayılı taşınmazlar davalı ...,130 ada 66 ve 113 parsel sayılı taşınmazlar davalı ..., 128 ada 14 ile 78 parsel sayılı taşınmazlar davalı ..., 128 ada 67 parsel sayılı taşınmaz ise davalı ... ile müşterekleri adına irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacılar, yasal süresi içinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği iddiası ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davaların reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.12.2011 gününde oybirliği ile karar verildi.
