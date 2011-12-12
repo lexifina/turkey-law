@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/7625 E. , 2011/12111 K.
+
+"İçtihat Metni"Davacı ... ... Yönetim A.Ş ile davalılar ..., ..., ..., ..., ... ve ... arasındaki dava hakkında Şişli Asliye 1. Hukuk Mahkemesinden verilen 27/01/2010 gün ve 2006/322 E. ve 2010/010 K. Sayılı hükmün Dairenin 07/03/2011 gün ve 2010/5070 Esas ve 2011/2403 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde ..., ..., ..., ... ve ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00'er TL para cezasının davalılar, ..., ..., ..., ... ... ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 152,80 TL fazla alınan peşin harcın istek halinde davalılar ..., ..., ..., ... ... ve ...'ya geri verilmesine 12.12.2011 tarihinde oybirliğiyle karar verildi.
