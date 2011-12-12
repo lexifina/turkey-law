@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/11300 E. , 2011/13337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... aleyhine 11/06/2003 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/03/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince; dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, karar davacılar vekili tarafından temyiz edilmiştir.
+Davacılar yargılama sırasında avukatla temsil edilmiştir. Mahkemece, kabul edilen miktar üzerinden davacılar yararına vekalet ücreti verilmesi gerekirken bu konuda bir karar verilmemiş olması yanlıştır. Ancak, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının sonuna "Davacılar yararına 693 TL maddi tazminattan, 600 TL. manevi tazminattan olmak üzere, toplam 1.293 TL vekalet ücreti takdirine, davalıdan alınarak davacılara verilmesine" yazılmasına, diğer temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilmiş bu durumunun ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/12/2011 gününde oybirliğiyle karar verildi.
