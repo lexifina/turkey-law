@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12791 E. , 2011/25281 K.
+
+"İçtihat Metni"
+
+İrtikap suçundan sanık ...'in yapılan yargılanması sonunda; atılı suçtan dolayı CMK.nun 231. maddesine göre hükmün açıklanmasının geri bırakılmasına dair, Fethiye Ağır Ceza Mahkemesinden verilen 27.10.2009 gün ve 2008/44 Esas, 2009/193 sayılı Kararın ve 03.11.2009 gün ve 2008/44 Esas, 2009/193 Ek Karar sayılı itirazın reddine dair karara karşı yapılan itiraz Muğla Ağır Ceza Mahkemesi'nin 14.12.2009 tarih 2009/1174 D.İş nolu kararı ile reddedilmiş olduğundan bu kararın Yargıtay'ca incelenmesinin sanık tarafından istenilmesi üzerine dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında CMK.nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın temyiz olanağı bulunmayıp, aynı Yasanın 5560 sayılı Yasa ile değişik 231/12. maddesine göre itiraza tabi olduğu ve karara karşı yapılan itirazın da Muğla Ağır Ceza Mahkemesince reddedildiği, itiraz üzerine verilen kararın ise kesin mahiyette ve temyiz edilemez nitelikte olduğu anlaşıldığından, CMUK.nun 317. maddesi uyarınca temyiz talebinin REDDİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12.12.2011 tarihinde oybirliğiyle karar verildi.
