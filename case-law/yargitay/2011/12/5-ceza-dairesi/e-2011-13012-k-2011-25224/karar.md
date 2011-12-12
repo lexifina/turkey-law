@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13012 E. , 2011/25224 K.
+
+"İçtihat Metni"
+
+Erteli ilamın aynen infazına ilişkin hükümlü ... hakkında yapılan yargılanma sırasında; Nazilli 1. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Nazilli 1. Asliye Ceza Mahkemesinin 17.11.2009 tarih 2009/184 E. 2009/712 K. sayılı kesinleşen ilamında hükümlü ... hakkında ... 2. Asliye Ceza Mahkemesinin 25.03.2008 gün ve 2007/209 E. 2008/128 K. sayılı ilamının TCK.nun 51/7. maddesi gereğince ele alınması için ihbarda bulunulmasına karar verildiği, ihbarda bulunulan ... 2. Asliye Ceza Mahkemesince bu konuda karar verilmeksizin dosyanın Nazilli 1. Asliye Ceza Mahkemesine gönderildiği, Nazilli 1. Asliye Ceza Mahkemesinin 03.11.2010 gün ve 2010/298 Değişik İş sayılı görevsizlik kararı ile ... 2. Asliye Ceza Mahkemesinin görevli olduğunun belirtildiği, ancak ... 2. Asliye Ceza Mahkemesi tarafından verilmiş bir karşı görevsizlik kararı bulunmadığı, bu itibarla henüz ortada çözümü gereken bir görev ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12.12.2011 tarihinde oybirliğiyle karar verildi.
