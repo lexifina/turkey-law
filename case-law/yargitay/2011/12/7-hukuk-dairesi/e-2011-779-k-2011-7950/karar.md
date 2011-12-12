@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/779 E. , 2011/7950 K.
+
+"İçtihat Metni" Hüküm davacı vekili yerine davacıya tebliğ edilmiştir. 7201 sayılı Tebligat Kanununun 11.maddesine göre "vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır". Bu nedenle davalı ... vekiline mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun biçimde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine İADESİNE, 12.12.2011 gününde oybirliği ile karar verildi.
