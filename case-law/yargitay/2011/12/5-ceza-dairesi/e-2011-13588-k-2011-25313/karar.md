@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/13588 E. , 2011/25313 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'un yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Hanak Asliye Ceza Mahkemesinden verilen 20.06.2007 gün ve 2006/89 Esas, 2007/16 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydına göre; Hanak Asliye Ceza Mahkemesinin 12.11.2003 gün ve 2003/9 Esas, 2003/86 sayılı Kararı ile geceleyin konut dokunulmazlığını ihlal suçundan 765 sayılı TCK.nun 193/2 ve 647 sayılı Yasanın 4. maddeleri uygulanmak suretiyle verilen adli para cezasının 11.12.2003 tarihinde kesinleştiği ve 14.05.2006 tarihinde infaz edildiği ve suç tarihine göre silinme koşulları gerçekleşmemiş olduğu anlaşıldığından, CMK.nun 231. maddesindeki hükmün açıklanmasının geri bırakılmasına ilişkin düzenlemenin uygulanıp uygulanmayacağının değerlendirilmesi hususu bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın ve müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12.12.2011 tarihinde oybirliğiyle karar verildi.
