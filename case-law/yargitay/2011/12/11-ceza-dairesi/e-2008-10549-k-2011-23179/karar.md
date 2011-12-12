@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/10549 E. , 2011/23179 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM :765 sayılı TCK'nun 342/1,80 maddeleri gereğince 2 yıl 4 ay hapis cezası ile cezalandırılmasına
+
+Alışılmışın dışında “...” şeklinde üç ismi olan sanığın, suça konu çeklere yaygın olarak kullandığı “...” ismini yazıp, kendi imzası ile imzalamış olması karşısında; döviz çeki olarak basılan çeklerde, muhatap banka şubesinin adı, kodu, hesap numarası ve keşideci ismine çek karnesinin basımı ya da teslimi sırasında neden yer verilmediği, bu çeklerin bankanın başka şubelerine ibrazı halinde ne şekilde işlem yapıldığı, sanığın ibrazdan önce kayıp ya da çalıntı gibi bir sebeple ödeme yasağı koydurup koydurmadığı, Yeniköy şubesi dışında başka şubelerde de döviz çek hesabı bulunup bulunmadığı, varsa o hesaplar üzerinden bastırılan döviz çeklerinde de şube adı, kodu, hesap numarası ile keşideci ismine basım sırasında yer verilip verilmediği hususları ile sanığın suça konu çekteki imzaların kendisine ait olup, benzer şekilde ismini yazıp ödediği bir çok çek olduğunu savunması dikkate alınıp ismini “Erkan Temizyürek” olarak yazıp imzalayarak piyasaya verdiği ve ödendiğini söylediği çeklerin olup olmadığı da araştırılarak sonucuna göre hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, 12.12.2011 gününde oybirliğiyle karar verildi.
