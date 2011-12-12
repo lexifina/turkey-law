@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/5539 E. , 2011/23152 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik, çıkar araçlı suç örğütüne üye olmak
+HÜKÜM : 765 s.TCK 350/1-2, 80, 59/2. maddeleriyle 1 yıl 5 ay 15 gün hapis; 313/1, 59/2. maddeleriyle 10 ay hapis cezaları toplanarak 1 yıl 15 ay 15 gün hapis cezasına dair
+
+Yargıtay Ceza Genel Kurulu'nun 14.10.2008 gün ve 49/219 sayılı kararında da açıklandığı üzere; Ceza Yargılamasının amacı, somut gerçeğin ortaya çıkarılması olup bunun için başvurulan kanıtlama araçlarından biri de belgelerdir. Yargılama makamları suç isnadı nedeniyle oluşan uyuşmazlığı çözümlerken ele geçirilen ve kendiliklerinden getirtilen ya da iddia ve savunma doğrultusunda sunulan belgelerin güvenilirliğini de denetlemek durumundadırlar. Güvenilirliğin denetlenebilmesi için, belgenin aslının veya bunun olanaklı olmaması halinde de aslına uygunluğu yetkili makam veya kişilerce onanmış örnek ya da kopyalarının dosyaya konulması gerekir. Cumhuriyet Başsavcılıkları ile Adli Yargı İlk Derece Ceza Mahkemeleri Kalem Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 26. maddesinde soruşturma evrakının ayrılmasına karar verildiği takdirde, belgelerin onaylı birer örneğinin ayrılan soruşturma evrakına konulacağı belirtilmektedir,
+Bu açıklamalar ışığında,inceleme konusu dosyanın tefrik edildiği mahkemenin 2005/174 Esas sayılı dosyasına ait duruşma tutanakları ve belgeler ile soruşturma belgelerinin onaylanmış örnekleri getirtilmeden, onaysız fotokopileri ile yetinilerek yargılamaya devamla yazılı şekilde hüküm kurulması suretiyle 5271 sayılı CMK. nun 219 ve devamı maddelerine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi gereğince istem gibi BOZULMASINA, 12.12.2011 gününde oybirliğiyle karar verildi.
