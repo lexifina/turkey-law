@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/6012 E. , 2011/23166 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik
+HÜKÜM : 765 sayılı TCK. 339/1, 80, 59. md. 2 YIL 11 AY HAPİS ile hükümlülüğe ilişkin.
+
+Toplanan deliller karar yerinde incelenip sanıklara yüklenen "memurun resmi belgede sahteciliği" suçunun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş, hükmolunan ceza miktarı itibari ile sanıklar hakkında 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşılmış ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ...'in eksik inceleme ile karar verildiğine, sanık ... müdafiinin sanığın suç kastı olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar hakkındaki hükümlerin istem gibi ONANMASINA, 12.12.2011 gününde oybirliğiyle karar verildi.
