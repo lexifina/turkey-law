@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/2206 E. , 2011/4881 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanık ...’nin yapılan yargılaması sonunda; cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair ... 1. Ağır Ceza Mahkemesinden verilen 26.04.2006 gün ve 2005/66 Esas, 2005/122 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın eylemini bıçak kullanarak gerçekleştirdiği kabul edildiği halde, cezasının TCK.nın 109/3.a maddesi uyarınca artırılmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12.12.2011 tarihinde oybirliğiyle karar verildi.
