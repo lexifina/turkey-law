@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19923 E. , 2011/4883 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yargılaması sonunda; atılı suçtan yapılan yargılamanın 5941 sayılı Kanunun 1/b maddesi uyarınca 01.03.2012 tarihinde kadar koğuşturmanın durdurulmasına dair ... 3. Asliye Ceza Mahkemesinden verilen 27.07.2010 gün ve 2010/306 Esas, 2010/375 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün niteliği gereği itiraza tâbi olup temyizi mümkün bulunmadığından CMK.nun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile gereğinin itiraz merciince yerine getirilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.12.2011 tarihinde oybirliğiyle karar verildi.
