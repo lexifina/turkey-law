@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/7171 E. , 2011/25361 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'nın yapılan yargılanmaları sonunda; eylemlerinin görevi kötüye kullanma suçunu oluşturduğunun kabulüyle mahkümiyetlerine dair, Ankara 9. Ağır Ceza Mahkemesinden verilen 01.03.2007 gün ve 2005/242 Esas, 2007/64 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri ile katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların işlediği kabul edilen görevi kötüye kullanma suçunun 765 sayılı Yasanın 240. maddesinde öngörülen cezaların üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 13.12.2011 tarihinde oybirliğiyle karar verildi.
