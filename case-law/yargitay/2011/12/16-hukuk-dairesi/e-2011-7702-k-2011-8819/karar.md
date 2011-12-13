@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7702 E. , 2011/8819 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu olan 128 ada 68 parsel sayılı 13372,10 metrekare yüzölçümündeki taşınmaz, toprak tevzi komisyonunun 1448 parsel sayılı taşınmazı olduğu açıklanarak, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden ve mera olduğu iddiasına dayanarak; davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda Hazinenin davasının reddine,...'nın davasının kabulüne çekişmeli 128 ada 68 parsel sayılı taşınmazın tamamı 40 pay kabul edilerek 20 payının davalı ... adına; 20 payının payları oranında davacı ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.12.2011 gününde oybirliği ile karar verildi.
