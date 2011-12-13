@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/10306 E. , 2011/12163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... AŞ. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı ...ne Zorunlu Mali Sorumluluk Sigortası ile sigortalı otomobil ile davalı ... sigorta A.Ş. Zorunlu Mali Sorumluluk Sigortası ile sigortalı otonun çarpışması sonucu otomobilde yolcu olarak bulunan davacılar murisi Arif Karadeniz’in öldüğünü, sürücü ...’in yaralandığını,...’e ait aracın hasar gördüğünü belirterek, fazlaya ilişkin hakları saklı kalmak üzere her davalı yönünden 1.000 TL. den 2.000 TL. destekten yoksun kalma tazminatı, 100 TL. araç hasarı ve ... yönünden 150 TL. tedavi giderinin davalılardan tahsilini talep etmiş ıslah dilekçesi ile destekten yoksun kalma tazminatı talebi yönünden davacı ... dışındaki davacılar için talepleri olmadığını ... için 18.000 TL. destekten yoksun kalma tazminatı, ... için 2.000 TL. araç hasarı,... için 150 TL. tedavi gideri bedelinin davalılardan tahsili için ıslah etmiştir.
+Davalı ... şirketleri davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; davacı ... yönünden 18.000 TL. destekten yoksun kalma tazminatının, ... yönünden 150 TL. tedavi giderinin davalılardan tahsiline, 2.000 TL. araç hasarının davalı ...Ş. den tahsiline karar verilmiş; hüküm, davalı ...Ş. vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle, ceza yargılaması sırasında alınan ve kesinleşen bilirkişi raporundaki kusur dağılımının oluşa ve dosya içeriğine uygun bulunması sebebiyle mahkemece benimsenmesinde ve uzman bilirkişice düzenlenen tazminata ilişkin raporun hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... AŞ vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.196,95 TL peşin harcın onama harcına mahsubuna 13.12.2011 gününde oybirliğiyle karar verildi.
