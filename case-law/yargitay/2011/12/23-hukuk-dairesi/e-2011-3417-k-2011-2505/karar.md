@@ -1,0 +1,13 @@
+(Kapatılan)23. Hukuk Dairesi 2011/3417 E. , 2011/2505 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinin tespiti davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... ile davacı vekili Av. ...'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Davacı vekili, müvekkilinin Büyükçekmece 6. Noterliği'nce düzenlenen 13.03.2006 tarihli kooperatif ortaklık hakkı devir ve sözleşmesi uyarınca davalı kooperatifin 256 sayılı ortaklık hak ve hissesini davadışı Mustafa Kuşaslan' dan devir ve temlik aldığını, müvekkilinin bu hususu aynı noterliğin 13.03.2006 tarihli ihtari ile davalıya bildirip, ayrıca 15.03.2006 tarihinde de davalı kooperatif yönetim kuruluna başvurduğunu, ancak davalının müvekkilinin bu talebini kabul etmediği gibi genel kurul gündemine de getirmediğini bu nedenle 1163 Sayılı Kooperatifler Kanunu'nun 14/son maddesi uyarınca dava açma zarureti doğduğunu ileri sürerek, müvekkilinin davalı kooperatifin üyesi olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın davacıya üyelik hakkını devreden kişiye karşı da açılması gerektiğini aynı vekil tarafından müvekkiline karşı açılmış benzer nitelikli (30) adet dava daha olduğunu bu davaların birleştirilmesi gerektiğini, davacıya hissesini devreden davadışı Mustafa Kuşaslan'ın kooperatif payını parçalara ayırıp yeni üyeler yaratmaya çalıştığını, hisse devrinin muvazaalı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, emsal dosya olan İstanbul 4. Asliye Ticaret Mahkemesi'nin 2007/78 Esas sayılı dosyasında alınan bilirkişi kurulu raporu ve tüm dosya içeriğine göre, davacının, davalı kooperatifin eski üyesi olan davadışı Mustafa Kuşaslan'dan 256 numaralı üyelik hakkını devraldığı, bu durumun davalıya bildirilmesine rağmen davalının haksız olarak davacının üyelik talebini yerine getirmediği gerekçesi ile davanın kabulüne karar verilmiştir.
+Karar, davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 825,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, 13.12.2011 tarihinde oybirliğiyle karar verildi.
