@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/6957 E. , 2011/7789 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/191148
+
+...'yi kasten yaralamaktan sanık ..., izinsiz silah taşımaktan sanık ...'nin bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 24/02/2011 gün ve 53/44 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1.Sanık ...'in "6136 sayılı Kanuna muhalefet" suçu yönünden, 07.10.2009 gün ve 27369 rayılı Resmi Gazetede yayınlanan Anayasa Mahkemesinin 23.07.2009 tarih ve 2006/65 esas, 2009/114 karar sayılı kararı ile; 1412 sayılı CMUK.nun 2789 sayılı Yasanın 1. maddesi ile değiştirilen 305. maddesinin 2. fıkrasının, 3842 sayılı Yasanın 28. maddesi ile değiştirilen (1) numaralı bendinin iptaline karar verilmesi ve iptal hükmünün, hüküm tarihi olan 24.02.2011 tarihinden önce, 07.10.2010 tarihinde yürürlüğe girmesi karşısında; tebliğnamenin hükmolunan adli para cezasının miktarı itibarıyla, hüküm tarihinde yürürlükte bulunan 21.7.2004 tarihli 5219 sayılı Kanunla değişik CMUK.nun 305/1 maddesi uyarınca kesin nitelikte olup temyizi mümkün olmadığı gerekçesiyle sanık müdafiinin temyiz isteminin reddine karar verilmesi gerektiğine ilişkin görüşü benimsenmemiştir.
+2.Toplanan deliller karar yerinde incelenip, sanık ...'ın "kasten yaralama"; sanık ...'in "6136 sayılı Kanuna muhalefet" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin haksız tahrikin varlığına ilişen, sanık ... müdafiinin sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA, 13/12/2011 gününde oybirliği ile karar verildi.
