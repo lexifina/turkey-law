@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13776 E. , 2011/25391 K.
+
+"İçtihat Metni"
+
+Terör örgütü üyesi olmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 14. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesiyle ... 3. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 3. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 10.03.2011 gün ve 2010/36 E. 2011/28 K. sayılı dava dosyası ile, İstanbul 14. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 2010/123 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 14. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.12.2011 tarihinde oybirliğiyle karar verildi.
