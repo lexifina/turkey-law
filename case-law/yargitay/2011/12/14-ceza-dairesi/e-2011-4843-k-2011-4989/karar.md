@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4843 E. , 2011/4989 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve suça konu 4 adet CD’nin müsaderesine dair, ... 2. Çocuk Mahkemesinden verilen 24.09.2008 gün ve 2006/69 Esas, 2008/378 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Cezanın miktar ve türü ile müsadereye konu CD’lerin bilinen değerine göre; hükmün 21.07.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik CMUK.nun 305. maddesi uyarınca hüküm tarihine göre temyizi mümkün olmadığından, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 13.12.2011 tarihinde oybirliğiyle karar verildi.
