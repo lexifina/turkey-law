@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2009/15410 E. , 2011/25783 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 5179 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Takibi şikayete bağlı olmayan sanığın üzerine atılı 5179 sayılı yasaya muhalefet suçu, suç tarihi itibariyle karar tarihinde yürürlükte bulunan 5560 sayılı yasa ile değişik 5271 sayılı yasanın 231. maddesi kapsamında kalmadığı ve uygulanma yeri bulunmadığı halde bu konuda karar verilmesinin yasaya aykırı olduğu gözetilerek yapılan incelemede;
+1-5271 sayılı CMK.nun 5560, 5728 ve 6008 sayılı yasalar ile değişik 231.maddesinin 5, 6 ve 14. fıkralarında yapılan değişiklikler uyarınca hükmün açıklanmasının geri bırakılması uygulaması olanaklı hale geldiğinden, 5237 sayılı TCK.nun 7.maddesi gözetilerek, yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Hükümden sonra, 13.12.2010 tarihinde yürürlüğe giren ve 5179 sayılı yasayı yürürlükten kaldıran 5996 sayılı yasanın 40/1-a maddesine göre Türk Ceza Kanununun "Kamunun Sağlığına Karşı Suçlar" başlıklı bölümünde yer alan hükümlere göre cezalandırılacağı düzenlenmiş olup; 5237 sayılı TCK.nun 186/1.maddesinde "Kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde bozulmuş, değiştirilmiş her tür yenilecek veya içilecek şeyleri veya ilaçları satan, tedarik eden, bulunduran kimseye bir yıldan beş yıla kadar hapis veya binbeşyüz güne kadar adli para cezası" öngörüldüğünden, anılan hapis cezasının üst sınırı itibariyle suç tarihine göre lehe yasanın belirlenip uygulanması bakımından davaya bakma görevinin 5235 sayılı yasanın 11.maddesi uyarınca asliye ceza mahkemesine ait bulunduğu gözetilerek 5728 sayılı yasanın geçici 2.maddesi uyarınca görevsizlik kararı verilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1 maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA 13.12.2011 günü oybirliğiyle karar vekildi.
