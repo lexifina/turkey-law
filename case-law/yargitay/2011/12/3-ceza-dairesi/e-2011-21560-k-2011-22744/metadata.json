@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Ceza Dairesi",
+  "chamber_as_listed": "3. Ceza Dairesi",
+  "esas_no": "2011/21560",
+  "karar_no": "2011/22744",
+  "decision_date": "2011-12-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=969154800",
+  "source_id": "969154800",
+  "source_sha256": "123a57d4ed830496f796304db3396157a29e5430753766e9fb51b400d0bfa5b4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:969154800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
