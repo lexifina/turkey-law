@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/16266 E. , 2011/4959 K.
+
+"İçtihat Metni"Kullanmak amacı ile uyuşturucu ve uyarıcı madde bulundurmak suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 3. Ağır Ceza Mahkemesinden verilen 26.05.2009 gün ve 2008/169 Esas, 2009/212 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 10. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.12.2011 tarihinde oybirliğiyle karar verildi.
