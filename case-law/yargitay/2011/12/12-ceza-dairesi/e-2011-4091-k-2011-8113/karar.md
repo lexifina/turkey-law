@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/4091 E. , 2011/8113 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1,62/1,51,53/6,63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın daha önce kasıtlı suçtan mahkumiyetinin bulunduğu ve adli sicil kaydında yer alan ilamın silinme koşullarının oluşmadığı anlaşılmakla, hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6. maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilemeyecek olması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiilerinin bir nedene dayanmayan ve yerinde görülmeyen diğer temyiz itirazlarının reddine;ancak,
+Taksirle işlenen suçlarda 5237 sayılı TCK'nın 53/1 maddesinde öngörülen hak yoksunluklarına hükmedilemeyeceği halde, “Sanığa verilen kısa süreli hürriyeti bağlayıcı cezanın ertelenmesine karar verildiğinden TCK: 53/4 maddesi gereğince belli hakları yoksun bırakılmasına karar verilmesine yer olmadığına” şeklindeki yasal olmayan gerekçeyle hüküm kurulması,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 4. paragrafının d bendindeki “Sanığa verilen kısa süreli hürriyeti bağlayıcı cezanın ertelenmesine karar verildiğinden TCK: 53/4 maddesi gereğince belli hakları yoksun bırakılmasına karar verilmesine yer olmadığına”cümlesinin çıkartılması, hükümdeki diğer hususların aynen bırakılması suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.12.2011 tarihinde oybirliğiyle karar verildi.
