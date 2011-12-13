@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/26272 E. , 2011/8726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : ...
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Sanığın müştekiler..., ..., ... ve ...'e yönelik eylemler nedeniyle kurulan hükümlerin temyiz incelemesinde;
+5237 sayılı TCK'nın 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1, 522 (hafif ve pek hafif) ve 491/4, 522 maddelerinde yer alan suçun öğelerinin farklı olduğu; hükümlünün eyleminin, 5237 sayılı TCK'nın 142/1-b, maddesine uyan hırsızlığın yanı sıra, aynı Yasanın 116/1 ve 116/4 maddelerine uyan konut dokunulmazlığını bozma ve 151/1. maddesine uyan mala zarar verme suçlarını da oluşturduğu gözetilmemiş ise de, her durumda 765 sayılı TCK'nın hükümleri uyarınca yapılan uygulamanın sanık lehine sonu doğurduğu anlaşıldığından,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre hükümlü ... ve müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, hükümlü hakkındaki usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA,
+B- Sanığın müşteki ...'ya yönelik eylemi nedeniyle kurulan hükmün temyiz incelemesine gelince;
+5237 sayılı TCK'nın 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1, 522 (pek fahiş) maddelerinde yer alan suçun öğelerinin farklı olduğu; hükümlünün eyleminin, 5237 sayılı TCK'nın 142/1-b, maddesine uyan hırsızlığın yanı sıra, aynı Yasanın 116/1 maddesine uyan konut dokunulmazlığını bozma ve 151/1. maddesine uyan mala zarar verme suçlarını da oluşturduğu ve bu suçlar yönünden 5271 sayılı CMK'nın 253 ve 254. maddelerinde öngörülen uzlaşma hükümlerinin uygulanma olanağı değerlendirilip sonucuna göre, 765 sayılı TCK ile 5237 sayılı TCK'nın ilgili maddeleri uyarınca denetime olanak verecek şekilde ayrı ayrı uygulamalar yapılıp, cezalar belirlenip, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe olan Yasanın belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, hükümlü ... ve müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 13.12.2011 tarihinde oybirliğiyle karar verildi.
