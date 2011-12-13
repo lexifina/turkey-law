@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/11339 E. , 2011/23262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik (Zimmet)
+HÜKÜM : 5237 sayılı TCK.nun 247/1, 43/1, 248/1, 62, 63. maddeleri gereğince 1 yıl 8 ay 25 gün hapis cezası ile cezalandırılması, 51/3-4-6-7-8. maddeleri gereğince erteleme, 53/1-2. maddesinin uygulanması
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa değişen suç vasfı uyarınca "zimmet" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/3. ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 01.03.1993 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/3, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 13.12.2011 gününde oybirliği ile karar verildi.
