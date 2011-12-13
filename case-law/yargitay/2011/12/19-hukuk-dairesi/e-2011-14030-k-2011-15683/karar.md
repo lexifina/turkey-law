@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/14030 E. , 2011/15683 K.
+
+"İçtihat Metni"
+Davacı ... İsviçre A.Ş vek. ... ile davalı 1- ... 2- ... vek. Av.... arasında görülen dava hakkında Malatya 1. Asliye Hukuk Mahkemesinden verilen 22.12.2010 gün ve 525/699 sayılı hükmün bozulmasına ilişkin Dairemizin 01.06.2011 gün ve 6115-7243 sayılı ilamına karşı davalı ... ve davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemenin 30.9.2011 tarih, 2008/163 Esas, 2009/425 Karar sayılı ilk kararında davalı ... hakkında açılan davanın kısmen kabul-kısmen reddi ile davalının icra takibine yaptığı itirazın 60.000 TL üzerinden iptali ile takibin devamına, fazlaya ilişkin istemlerinin reddine karar verilerek, reddedilen işlemiş faiz kalemi bakımından davalı lehine vekalet ücreti ile hüküm altına alınan miktar yönünden de aleyhine icra inkar tazminatına hükmolunmamıştır. Anılan ilk karar taraf vekillerinin temyizi üzerine Dairemizin 9.6.2010 gün, 2010/2010/39-7175 E.K sayılı bozma ilamının 1.bendinde davalı ... vekilinin temyiz itirazlarının tümü, davacı vekilinin davalılardan ...'na yönelik temyiz itirazları dışındaki diğer temyiz itirazlarının reddine karar verilmiştir. Bu hal taraflar yararına usuli kazanılmış hak oluşturmuştır.
+Bu durumda mahkemece bozma kararına uyularak verilen hükümde usuli müktesep hak kuralı gözetilmeden reddedilen kısım üzerinden davalı ... yararına vekalet ücretine hükmolunması isabetli olmadığı gibi, her iki davalının da davacı lehine taktir olunan vekalet ücretinden sorumlu tutulması gerektiğinin düşünülmemesi doğru olmayıp, mahkeme kararının bu nedenlerle bozulması gerekirken, ilamda yazılı gerekçelerle bozulduğu anlaşıldığından davalı ... ve davacı vekilinin karar düzeltme istemlerinin kabulü gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı ve davalı ... vekilinin karar düzeltme isteminin kabulü ile Dairemizin 1.6.2011 gün, 2011/6115 E-7243 K. sayılı bozma kararının kaldırılarak yerel mahkeme hükmünün açıklanan gerekçelerle BOZULMASINA, peşin harcın istek halinde iadesine, 13.12.2011 gününde oybirliğiyle karar verildi.
