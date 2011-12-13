@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/6754 E. , 2011/23248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : TCK 204/1, 53/1-a,b,d,e maddeleri gereğince; 2 yıl hapis ve yasada sayılı haklardan yoksun bırakılmasına, suça konu senetlerin delil olarak dosyada saklanmasına.
+
+Suç tarihinden önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığa yüklenen “resmi belgede sahtecilik” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin cezayı arttırıcı ve azaltıcı bir neden bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle ehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın bir sebebe dayamayan ve yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 13.12.2011 gününde oybirliğiyle karar verildi.
