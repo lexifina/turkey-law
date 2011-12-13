@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18056 E. , 2011/23295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Kamu davasının 765 sayılı TCK'nun 102/4 ve 104/2 mad. ce zamanaşımı nedeniyle ortadan kaldırılmasına
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca yüklenen "memur olmayan kimsenin “resmi belgede sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nun 342/1 mddesinde öngönülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı kanunun 102/3, 104/2 maddelerinde öngörülen dava zamanaşımının, hüküm tarihi itibariyle gerçekleşmediği gözetilmeden yazılı şekilde kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak anılan sürenin temyiz inceleme tarihi itibariyle gerçekleştiği anlaşıldığından bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı kanunun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca gerçekleşen zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 13.12.2011 gününde oybirliği ile karar verildi.
