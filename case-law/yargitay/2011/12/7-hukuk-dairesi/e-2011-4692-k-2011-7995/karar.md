@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4692 E. , 2011/7995 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 06.12.2011 günü belirlenen saatte temyiz eden ... ve arkadaşları vekili Av.... geldi, gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dava, taşınmazlar üzerinde muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, muhdesatı meydana getirdiği öne sürülen davacıların babası ... Çelik'in sağ olduğu dikkate alındığında bu kişinin sebepsiz zenginleşmeden kaynaklanan alacak davası açmasının mümkün bulunmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 13.12.2011 gününde oybirliği ile karar verildi.
