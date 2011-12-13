@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7025 E. , 2011/8008 K.
+
+"İçtihat Metni" 1-Davalı ...'nün dayanağı olan Eylül 1313 tarih 4 sayılı tapu kaydının Tapu Kadastro Genel Müdürlüğü'nden ilk oluştuğu tarihten itibaren tedavülleri ile istenilerek kayıtların getirtilmesi,
+2-Davacıların dayandığı Mart 303 Y. 46 sayılı tapu kaydında malik olarak gözüken ... Tavil ile davacılar ve ... arasında ırsi ilişkinin sağlanabilmesi için veraset ilamına esas teşkil edecek şekilde kayıt maliki ... oğlu ... Tavil'in tüm mirasçılarını gösterir nüfus aile kayıt tablosunun Nüfus Müdürlüğünden getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2011 gününde oybirliği ile karar verildi.
