@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7517 E. , 2011/8869 K.
+
+"İçtihat Metni"MAHKEMESİ : TUZLA İCRA MAHKEMESİ
+
+Ticari işletmede yöneticinin sorumluluğu hükmüne muhalefet etmek suçundan sanık ...'nin beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın üzerine atılı bulunan İİK'nun 333/a maddesi ile yaptırıma bağlanan ticari işletmede yöneticinin sorumluluğu suçunun oluşumu için en önemli unsurlardan biri de, eylemin başka bir suç oluşturmaması gerekmekte olup, temyiz nedeniyle incelenen ve Dairemizin 2011/7220 Esas sırasında kayıtlı mahkemenin 2009/5 Esas sırasında kayıtlı müştekisi ve sanığı aynı olan dava dosyasında, müştekinin bu kez aynı tarihli dilekçe ile ve aynı iddialarla sanık hakkında İİK'nun 331/1. maddesinde müeyyideye bağlanan alacaklıdan mal kaçırmak kastiyle mevcudunu eksiltmek suçundan şikayette bulunduğunun anlaşılması karşısında, müştekinin temyiz itirazlarının reddiyle, usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 13.12.2011 gününde oybirliği ile karar verildi.
