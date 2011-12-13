@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2009/24803 E. , 2011/23882 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Eyleme ve yükletilen suça yönelik O yer C.Savcısının temyiz iddiaları yerinde görülmediğinden ve 5271 sayılı CMK’nın 193/1. maddesinde hazır bulunmayan sanık hakkında duruşma yapılamayacağı kuralı getirilirken, kanunun ayrık tuttuğu haller saklı tutulmuş ve aynı maddenin 25.5.32005 tarihli ve 5353 sayılı yasayla değişik ikinci fıkrasında ayrık tutulan hallerden birine yer verilerek, sorgusu yapılmamış olsa dahi toplanan delillere göre mahkumiyet dışında bir karar verilmesine olanak sağlanmış olup, anılan fıkranın gerekçesinde de “böylece sanığın lehine bir düzenleme getirilmiş ve gereksiz yere davanın uzaması önlenmek istenmiştir” denilerek değişikliğin amacının açıklanmış bulunması ve bu doğrultuda konuyu değerlendiren Yargıtay Ceza Genel Kurulunun 20.10.2009 gün ve 89/243 sayılı kararında belirtildiği üzere Kanunun 223/9. maddesindeki “derhal beraat kararı verilebilecek haller” ile bağlantısı olmaksızın yasanın 193/2. maddesi uyarınca sorgusu yapılmamış olsa bile delillerin takdiri sonucunda ulaşılacak kanıya göre beraat kararı verilebileceği sebebiyle tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 13.12.2011 tarihinde oybirliğiyle karar verildi.
