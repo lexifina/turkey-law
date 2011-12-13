@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/6575 E. , 2011/7787 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/170037
+
+Adam öldürmek ve yağmaya teşebbüs suçlarından sanıklar ... ile ... haklarında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h, 39/2-e, 149/1-c-d, 35/2 maddeleri gereğince hükümlülüklerine dair (ÇORUM) Ağır Ceza Mahkemesinden verilen 17/12/2009 gün ve 279/321 sayılı kararın Yargıtay’ca incelenmesi hükümlü ... müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+l-Hükümlü ... ve müdafiinin temyiz istemi bulunmadığından, re'sen temyize tabi olmayan yağmaya teşebbüs suçu yönünden kurulan hüküm inceleme dışı bırakılmıştır.
+2-Hükümlüler hakkında Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 17/04/2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, 765 sayılı TCK.nun 68-77 maddelerindeki ilkelere göre cezaların toplanmasına karar verilmemiş ise de, içtimanın infaz aşamasında merciiden karar alınmak suretiyle yerine getirilebileceğinden, bu husus bozma nedeni yapılmamıştır.
+3-Hükümlü ... hakkında 765 sayılı TCK.nun 450/7, 65/3, 31, 33; 495/1, 61, 522, 31, 33 ve hükümlü ... hakkında 765 sayılı TCK.nun 450/7, 65/3, 31, 33 maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan yargılama sonucu kurulan hükümlerde isabetsizlik görülmediğinden, hükümlü ... müdafiinin lehe hükümlerin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 13/12/2011 gününde oybirliği ile karar verildi.
