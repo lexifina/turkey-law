@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7211 E. , 2011/8840 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kasdiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... hakkındaki davanın, aynı mahkemenin 2009/132 esas sayılı dosyası ile birleştirilmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının iade talepli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekilinin 15/10/2010 tarihli süre tutum dilekçesinde, sanıkların beraatine ilişkin kararı temyiz ettiği, sanıkların beraatlerine ilişkin kararın ise aynı mahkemenin 13/10/2010 tarih ve 2009/132 esas, 2010/614 sayılı kararı olduğu, mahkemece temyize ilişkin süre tutum dilekçesi verilen bu dosyanın aynı mahkemenin 2009/132 esas sayılı dosyası ile birleştirilmesine karar verildiği, 5271 sayılı CMK'nun 223. maddesinin birinci fıkrası uyarınca, birleştirme kararının yargılamayı sonuçlandıran hüküm olmaması nedeniyle temyiz edilebilir kararlardan olmaması karşısında, dosyanın istem gibi incelenmeksizin mahalline İADESİNE, 13.12 .2011 gününde oybirliğiyle karar verildi.
