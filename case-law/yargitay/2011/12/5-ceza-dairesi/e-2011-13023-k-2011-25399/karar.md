@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13023 E. , 2011/25399 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla kurulan örgüte üye olma, cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma, yaralama, hırsızlık, silahlı birden fazla kişi ile tehdit ve suç eşyasının satın alınması suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Diyarbakır 6. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi ve Diyarbakır 1. Ağır Ceza Mahkemesiyle Diyarbakır 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine CMK.nun 225. maddesi ve Diyarbakır 6. Asliye Ceza Mahkemesinin ve Diyarbakır 1. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesinin 17.02.2011 gün ve 2011/75 E. 2011/72 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.12.2011 tarihinde oybirliğiyle karar verildi.
