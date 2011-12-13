@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/9975 E. , 2011/14678 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili ve davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Kapukargun köyü 114 ada 88 parsel sayılı, 1919,52 m2 yüzölçümlü taşınmaz, kesinleşen 2/B madde uygulaması nedeniyle tutanağın beyanlar hanesinde ...’in zilyetliğinde olduğu şerhi de verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın eylemli orman olduğunu belirterek orman niteliği ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili ve davalı Hazine vekili tarafından vekalet ücretine ilişkin temyiz temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 1943 yılında 3116 sayılı Yasa gereğince orman tahdidi yapılmamıştır. 3 Nolu Orman Kadastro Komisyonu tarafından yapılan orman kadastrosu ve 1744 sayılı Yasa ile değişik 2. madde uygulaması 17/06/1983 tarihinde ilan edilmiştir. 1992 yılında 3302 sayılı Yasa ile değişik 2B madde uygulaması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ne var ki, kadastro hakiminin sicil oluşturma görevi bulunmasına rağmen davalı taşınmaz için sicil oluşturacak şekilde hüküm kurulmaması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinin çıkartılarak yerine “Davanın reddi ile dava konusu 114 ada 88 sayılı parselin tespit gibi tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın değişik 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 13/12/2011 günü oybirliğiyle karar verildi.
