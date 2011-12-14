@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/1480 E. , 2011/5029 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 20. Asliye Ceza Mahkemesinden verilen 15.09.2005 gün ve 2005/669 Esas, 2005/744 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmolunan ceza miktarı nazara alındığında, hükümden sonra yürürlüğe giren 5560 sayılı Kanunun 23. maddesi ile eklenen hükmün açıklanmasının geri bırakılmasına dair 5271 sayılı CMK.nun 231/5. maddesinin sanık hakkında uygulanıp uygulanamayacağının takdir ve değerlendirilmesinin mahkemesince yapılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14.12.2011 tarihinde oybirliğiyle karar verildi.
