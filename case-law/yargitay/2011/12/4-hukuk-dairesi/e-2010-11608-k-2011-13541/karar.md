@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/11608 E. , 2011/13541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/05/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabul kısmen reddine dair verilen 29/04/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, hakaret ve tehdit eylemleri nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, kabul ve reddedilen kısım üzerinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 10/1,3 maddeleri gözetilerek davacı ve davalı taraf yararına maktu vekalet ücreti takdir edilmiş ise de; davalı yararına verilmesi gereken vekalet ücreti, tashih şerhindeki yazım hatası sonucu davacı yararına olacak şekilde gösterilmiştir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438/son maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle hükmün tashih şerhinde yer alan “…davalıdan…” sözcüğünün silinerek yerine “…davacıdan…”, “…davacıya…” sözcüğünün silinerek yerine “…davalıya…” sözcüğünün yazılmasına, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/12/2011 gününde oybirliğiyle karar verildi.
