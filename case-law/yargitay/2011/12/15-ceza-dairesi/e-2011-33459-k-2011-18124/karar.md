@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2011/33459 E. , 2011/18124 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 3167 sayılı kanuna muhalefet
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+.... Giyim San.A.Ş.nin Yapı ve Kredi bankası İstanbul/..... şubesi neznindeki hesabından tanzim edilen ..... seri numaralı, 26.04.2006 keşide tarihli çekin, 03.05.2006 tarihinde bankaya ibraz edildiği ve karşılığının bulunmadığı, sanığın yargılama aşamasındaki ifadelerinde, şirketin işlerinin bozulması nedeniyle iflasın ertelenmesi istemiyle dava açıldığı, mahkemenin 21.04.2006 tarihli ihtiyati tedbir kararı uyarınca şirket aleyhine yapılmış ve yapılacak tüm takiplerin durdurulmasına ve şirkete kayyum atanmasına karar verildiğini savunduğu, yerel mahkemece ihtiyati tedbir kararı kalktığı tarihten sonra şikayet hakkı doğacağından açılan kamu davasında şikayet doğmadığından sanık hakkında açılan kamu davasının düşürülmesine karar verildiği anlaşılmış isede; taraflarca dosyaya sunulan İstanbul 1.Asliye Ticaret Mahkemesi'nin 04.04.2007 tarih 2006/236 esas 2007/185 karar sayılı iflasın ertelenmesine ve kayyum atanmasına ilişkin kararın henüz kesinleşmediği, ayrıca suça konu çekin belirtilen dönemde ileri tarihli olarak düzenlenip düzenlenmediğinin mahkemece tespit edilerek suç konusu çekin ihtiyati tedbir kararından önce keşide edilmiş olması durumunda karşılıksız çek keşide etme suçunun oluşacağı ihtiyati tedbir kararından sonra keşide edilmesi durumunda ise dolandırıcılık suçunun tartışılması gerektiği gözetilmeden eksik inceleme ile hüküm tesisi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 14.12.2011 tarihinde oybirliğiyle karar verildi.
