@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1319 E. , 2011/8031 K.
+
+"İçtihat Metni" Davalı-davacı ...'a yapılan tebligat Tebligat Kanununa uygun bulunmamaktadır. Davalı-davacı ...'a 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.12.2011 gününde oybirliği ile karar verildi.
