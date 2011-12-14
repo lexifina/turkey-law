@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/607 E. , 2011/25417 K.
+
+"İçtihat Metni"
+
+Zimmet ve sahtecilik suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...'nın bozma üzerine yapılan yargılanmaları sonunda; haklarındaki kamu davalarının zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3 ve 104/2. maddeleri uyarınca düşürülmesine dair, Zonguldak 1. Ağır Ceza Mahkemesinden verilen 24.02.2010 gün ve 2007/130 Esas, 2010/29 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suç tarihi 1995 olan ve S.S. ... Albatros Yapı Kooperatifine ait paraları zimmete geçirdikleri ile sahte hakediş raporları düzenledikleri iddiasıyla sanıklar hakkında açılan kamu davalarına konu eylemlere ilişkin olarak yapılan yargılamada dosya kapsamı ve mahallinde yapılan keşif neticesinde bilirkişiler tarafından verilen rapora göre müteahhidin hak edişinin 41.044.933.804 TL, kendisine ödenen miktarın ise 22.671.390.956 TL. olduğunun belirlenmesi suretiyle sanıklara atılı basit zimmet ve sahtecilik suçlarına ilişkin verilen kamu davalarının düşürülmesine dair hükümler usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle ONANMASINA, 14.12.2011 tarihinde oybirliğiyle karar verildi.
