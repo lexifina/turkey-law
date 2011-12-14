@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/12342 E. , 2011/23342 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıklar ..., ......, ...: Beraat
+Sanık ...; 5237 sayılı TCK.nun 204/1, 62, 51/3-7. maddeleri uyarınca erteli 1 yıl 8 ay hapis cezası
+
+Katılan vekillerinin yasal koşulları oluşmayan duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK'nun 318. maddesi uyarınca reddine karar verilip dosya incelenerek gereği görüşüldü:
+Bakırköy Cumhuriyet Başsavcılığının 18.01.2005 tarihli iddianamesi ile, sanıkların ortakları olduğu ... Havayolları Anonim şirketi ile Üyyy Otomotiv Ticaret Anonim şirketinin 2000 yılı faaliyetleri ile ilgili 25.10.2001 tarihinde yapılan olağan genel kurul toplantı tutanakları ile bu toplantılara ait hazirun cetvellerini sahte olarak düzenlediklerinin iddia edilmesi karşısında; sanıkların eylemlerinin 765 Sayılı TCK.nun 345.maddesinde düzenlenen “özel belgede sahtecilik” suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek resmi belgede sahtecilik suçundan sanıklardan ...'nin mahkumiyetine diğer sanıkların beraatine karar verilmesi yasaya aykırı ise de, değişen suç vasfına göre “özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.10.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili ile sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak tüm sanıklar hakkındaki kamu davasının
+gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 14.12.2011 gününde oybirliği ile karar verildi.
