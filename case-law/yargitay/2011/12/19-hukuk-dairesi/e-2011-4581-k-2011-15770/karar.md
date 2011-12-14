@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/4581 E. , 2011/15770 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili; davalı banka ile dava dışı ... Teknik Hırdavat -... arasında akdedilen Genel Kredi Sözleşmesinde müvekkillerinin kefil olarak yer aldığını ve yine bu sözleşmenin teminatı amacıyla düzenlenen 20.000 TL. tutarlı bonoda da müvekkillerinin kefil sıfatıyla imzalarının bulunduğunu kredi ilişkisi nedeniyle müvekkillerinin 4.420 TL. borçlu olduğu kendilerine bildirildiği halde bono bedelinin tamamı üzerinden davalı yanca müvekkilleri aleyhine takip başlatıldığını belirterek fazlaya dair hakları saklı kalmak kaydıyla davalıya 15.580 TL. borçlu bulunmadığının tespitine karar verilmesini talep ve dava etmiş ve %40 oranında tazminatın davalıdan tahsilini istemiştir.
+Davalı vekili; davanın reddi gerektiğini savunmuştur.
+Mahkemece; benimsenen bilirkişi raporu doğrultusunda takibin sadece 3.121 TL.'lik kısmı için davacıların borçlu olmadığının belirlendiği gerekçesiyle davanın kısmen kabulüne, takibe konu 20.000 TL. tutarlı bono nedeniyle davacıların davalıya 3.121 TL. borçlu bulunmadıklarının tespitine, fazlaya dair istemin reddine, davalının bir güven kurumu olması ve ayrıntılı hesaplama yapmadan takibe geçmesinde kötüniyetli olduğundan bahisle %40 oranında hesaplanan 1.248 TL. tazminatın davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 14.12.2011 gününde oybirliğiyle karar verildi.
