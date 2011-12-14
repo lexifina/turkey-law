@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/19446 E. , 2011/23383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : 765 sayılı TCK nun 342/1, 59/2, 647 sayılı Yasanın 6. md.leri gereğince 1 yıl 8 ay hapis cezası ile cezlandırılmasına ve cezanın ertelenmesine dair.
+
+1- Sahtecilik suçlarında aldatma niteliğinin takdir ve tayini hakime ait olup, sanığın talimatla 11.04.2007 tarihinde alınan ifadesinde, suça konu diploma üzerinde soğuk mühür ve resim bulunmadığını savunması karşısında, adli emanette kayıtlı suça konu diploma duruşmada incelenerek özelliklerinin duruşma tutanağına yazılması, ilgili üniversiteden orjinali getirtilerek karşılaştırılması ve ayrıca denetime olanak verecek şekilde dosya içerisinde bulundurulması gerektiği gözetilmeden bilirkişinin yetersiz raporuna dayanarak yazılı şekilde karar verilmesi,
+2- Kabule göre de; dosya içerisindeki adli sicil kaydına konu sabıkasının suç tarihinden sonra işlenen suça ilişkin bulunması nedeniyle hükümden önce, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK.nun 231. maddesinin uygulanmasına engel oluşturmayacağının gözetilmemesi ve hükmolunan hürriyeti bağlayıcı cezanın "sanığın sabıka kaydı içeriği, gözlenen pişmanlık hali ve cezanın tecili ileride bir daha suç işlemeyeceği hususunda yeterli kanaat hasıl olduğundan sanığa verilen cezanın 647 sayılı 6. maddesi uyarınca ertelenmesine," karar verildiği halde "daha önceden kasıtlı suçtan mahkumiyeti bulunduğundan CMK.231 maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına" karar verilerek yasal ve yeterli olmayan gerekçe ile çelişkiye düşülmesi,
+3-Kendisini vekil ile temsil ettiren katılana vekalet ücreti verilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğinceuygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.12.2011 gününde oybirliğiyle karar verildi.
