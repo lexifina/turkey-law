@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2011/20505 E. , 2011/49576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ...'a yüklenen hırsızlık suçunun uyduğu 765 sayılı TCK.nun 492/7 maddesinde öngörülen cezanın türü ve süresine göre sanığın lehine olduğu belirlenen 765 sayılı TCY.nın 102/4, 104/2.maddelerindeki 7 yıl 6 aylık zamanaşımı süresinin, suç tarihi olan 03/08/2001 gününden inceleme tarihine kadar geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının 765 sayılı TCY.nın 102/4, 104/2. maddeleri uyarınca DÜŞMESİNE (ORTADAN KALDIRILMASINA), 14.12.2011 gününde oybirliğiyle karar verildi.
