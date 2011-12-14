@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/280 E. , 2011/8901 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 146 ada 4 parsel sayılı 2393,25 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ..., 146 ada 5 parsel sayılı 2688,86 metrekare yüzölçümündeki taşınmaz ise aynı nedenlerle davacı ... adına sınırları kesinleştirilmeksizin tespit edilmiştir. Davacı ... tarafından davalı ... aleyhine Sulh Hukuk Mahkemesinde açılan el etmanın önlenmesi davası çekişmeli taşınmazlar hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda 08.11.2010 havale tarihli fen bilirkişi rapor ve krokisine göre çekişmeli 146 ada 4 parsel sayılı taşınmazın 2374,60 metrekare yüzölçümlü olarak davalı ... adına, 146 ada 5 parsel sayılı taşınmazın 2669,50 metrekare yüzölçümlü olarak davacı ... adına, çekişmeli taşınmazlar arasında kalan ve aynı fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 38,01 metrekare yüzölçümündeki bölümün ise davacı ... ile davalı ... adlarına iştirak halinde mülkiyet hükümlerine göre tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.12.2011 gününde oybirliği ile karar verildi.
