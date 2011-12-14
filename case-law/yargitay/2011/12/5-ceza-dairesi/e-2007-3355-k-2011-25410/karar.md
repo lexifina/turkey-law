@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2007/3355 E. , 2011/25410 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar , ... ve ...'ın, görevi ihmal suçundan ...'ın, hizmet nedeniyle emniyeti suistimal suçundan sanık ...’in yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, İstanbul 6. Ağır Ceza Mahkemesinden verilen 23.12.2005 gün ve 2004/490 Esas, 2005/305 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın adı, soyadı ve açık kimlik bilgilerinin yazılmaması mahallinde düzeltilmesi olanaklı görüldüğünden bozma nedeni yapılmamıştır.
+Sanık ...'in üzerine atılı hizmet nedeniyle emniyeti suistimal ile sanık ...'ın üzerine atılı görevi ihmal suçlarından kurulan hükümlerin incelenmesinde;
+Sanıkların işlediği iddia edilen görevi ihmal ve hizmet nedeniyle güveni kötüye kullanma suçları için 765 sayılı Yasanın 230/1 ve 510. maddelerinde öngörülen cezaların üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen yedi yıl altı aylık eklemeli zamanaşımına tabi olduğu, 05.07.2002 olan suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE,
+Sanıklar Özgül İlgün, ... ve ... hakkında zimmet suçundan kurulan hükümlerin incelenmesinde ise;
+Sanıkların kendilerine teslim edilen kontör kartlarını koli yapıp kargoyla göndermeleri gerekirken mahalline ulaştığında kartların kolide bulunmayıp eksik çıktığı ve bu suretle zimmet suçunu işledikleri iddia edilmişse de; delilleri takdir ve gerekçesi gösterilmek suretiyle atılı suçtan verilen beraet hükümleri usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.12.2011 tarihinde oybirliğiyle karar verildi.
