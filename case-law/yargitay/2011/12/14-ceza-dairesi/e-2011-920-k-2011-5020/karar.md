@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/920 E. , 2011/5020 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanıklar ..., ..., ..., ..., ..., ... ve ...'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair, ... Ağır Ceza Mahkemesinden verilen 25.01.2006 gün ve 2003/111 Esas, 2006/6 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ile sanıklar ... ve Yavuz tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerin aynı zamanda sanıklar müdafii tarafından sanık ... yönünden de temyiz edildiği, ancak tebliğnamede bu temyiz talebi hususunda görüş bildirilmediği anlaşıldığından, bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.12.2011 günü oybirliğiyle karar verildi.
