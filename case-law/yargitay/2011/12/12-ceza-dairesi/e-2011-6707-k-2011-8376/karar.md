@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/6707 E. , 2011/8376 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 Sayılı Kanuna göre tazminat talebi
+Hüküm : 593,59 TL maddi 1.000,00 manevi tazminat ile 191,23 TL nisbi vekalet ücretinin davalıdan alınarak davacıya verilmesine, 191,23 TL nisbi vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+
+Davacının tazminat talebinin kabulüne ilişkin hüküm davalı vekili ile davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekili ile davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere: haksız tutuklamadan kaynaklanan tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunacağından, davanın kısmen kabulü halinde davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi,
+2- 466 sayılı Kanun uyarınca yapılan haksız tutuklama tazminatı başvurusunda avukatlık ücretinin, Avukatlık Kanununun 168. maddesine göre hazırlanan ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 3. fıkrası uyarınca saptanması gerektiği ve tarifenin üçüncü kısmındaki oranlara göre hükmedileceği, ancak bu şekilde belirlenecek ücretin tarifenin ikinci kısmı ikinci bölümünün onuncu sıra numarasındaki ücretten az olamayacağı gözetilmeden eksik avukatlık ücreti tayini,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenlerle BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, davalı idare lehine hükmedilen vekalet ücretine ilişkin kısmın çıkartılması, davacıya vekalet ücreti verilmesine ilişkin hüküm fıkrası yerine gelmek üzere, “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 900,00 TL vekalet ücretinin davalı hazineden alınarak davacıya verilmesine” fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA 14/12/2011 tarihinde oybirliğiyle karar verildi.
