@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7561 E. , 2011/8936 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 4. İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanıklar ... ve ...'ın beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun işlendiğinden 29.06.2009 tarihinde yapılan haciz sırasında haberdar olan müşteki vekilinin, İİK'nun 347. maddesinde düzenlenen üç aylık süre geçtikten sonra 27.05.2010 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatlerine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "...sanıkların beraatlerine" kısmının çıkartılarak, yerine "İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun'un 8. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 14.12.2011 gününde oybirliği ile karar verildi.
