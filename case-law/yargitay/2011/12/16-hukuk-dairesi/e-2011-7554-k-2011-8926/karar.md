@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7554 E. , 2011/8926 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Ticareti usulüne aykırı terk etmek suçundan sanıklar ... ve ...'nın beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+... Güneşli Vergi Dairesi Müdürlüğünün 15.12.2009 tarih ve 65223 sayılı yazısı ile borçlu işyerinin 31.12.2006 tarihi itibariyle ticareti re'sen terk işleminin yapıldığının bildirilmesi ve müşteki vekilinin, İİK'nun 347. maddesinde öngörülen üç ay ve her halde bir yıllık süreler geçtikten sonra 23.01.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların ayrı ayrı beraatlerine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "....sanıkların ayrı ayrı beraatlerine" kısmının çıkartılarak, yerine "İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun'un 8. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 14.12.2011 gününde oybirliği ile karar verildi.
