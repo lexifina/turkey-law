@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/10756 E. , 2011/20565 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde suya elatmanın önlenmesi istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava, suya elatmanın önlenmesine ilişkindir. Davacı, sulamada kullanılan yeraltı su kaynaklarından çıkan suya davalının içme suyu götürmek amacıyla el atmasının önlenmesini istemiştir. Dava konusu suyun genel sulardan olduğu ve öncelik hakkı ihlal edilmemek koşuluyla herkesin ihtiyacı oranında kullanabileceği, davacının sulama suyu olarak öncelik hakkı bulunduğu, davalı belediyenin bu sudan içme suyu olarak yararlanmak istediği anlaşılmaktadır. İçme suyunun sulama suyuna göre önceliği bulunmaktadır. Mahkemece suyun içilebilir nitelikte olup olmadığı araştırılarak içilebilir nitelikte ise davalının öncelik hakkı bulunduğu benimsenerek davalının içme suyu ihtiyacının belirlenerek karşılanması ve kalan suyun davacı kullanımına bırakılması su içilebilir nitelikte değilse davacının öncelik hakkı bulunduğu benimsenerek davanın şimdiki gibi kabul edilmesi gerekirken, eksik incelemeyle karar verilmesi bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 14/12/2011 tarihinde oybirliğiyle karar verildi.
