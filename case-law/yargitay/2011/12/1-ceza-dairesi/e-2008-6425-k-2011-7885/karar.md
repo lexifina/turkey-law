@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2008/6425 E. , 2011/7885 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2008/73158
+
+...'ı kasten yaralamaktan ve izinsiz silah taşımaktan sanık ..., suç delillerini yok etmekten sanık ...'nın yapılan yargılanmaları sonunda: Hükümlülüklerine, geceleyin konut dokunulmazlığını bozmaktan adı geçen sanık ... ile ..., kasten yaralama ve izinsiz silah taşımak suçlarından adı geçen sanık ...'nın beraatlerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 22/11/2007 gün ve 98/266 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Müşteki ...’ın CMK.nun 238.maddesi uyarınca usulüne uygun olarak müracaatı üzerine katılan sıfatını kazanmamış olması nedeniyle hükmü temyiz etmeye hakkı bulunmadığından, sanıklar hakkında mahkumiyet ve beraat hükümlerine yönelik temyiz istemi ile katılan ...’ın yetkisi bulunmadığından vekilinin 6136 sayılı Kanuna muhalefet etmek suçundan sanık ...’in mahkumiyetine, sanık ...’nın beraatine ilişkin hükümlere yönelik temyiz isteminin CMUK.nun 317.maddesi uyarınca reddine,
+2) Toplanan deliller karar yerinde incelenip, sanık ...’in mağdur müdahil ...’i yaralama, 6136 sayılı Yasaya muhalefet, sanık ...’nın suç delillerini yok etmek suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... müdafiinin sair temyiz itirazları ile incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sair temyiz itirazları ile sanık ... müdafiinin yaralama suçundan sübuta, müdahil ... müdafiinin sübuta, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A) Sanık ... hakkında mağdur-müdahil ...’i yaralama ve geceleyin konut dokunulmazlığını ihlal, sanık ... hakkında geceleyin konut dokunulmazlığını ihlal suçlarından verilen beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA,
+B) Sanık ... hakkında mağdur-müdahil ...’i kasten yaralama ve 6136 sayılı Yasaya aykırılık, sanık ... hakkında suç delillerini yok etmek suçundan kurulan hükümler yönünden;
+Karar tarihiden sonra yürürlüğe giren 5728 sayılı Kanunun 562.maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231.maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında üst sınırın 2 yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle, yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin tebliğnamedeki düşünce gibi BOZULMASINA, 14/12/2011 gününde oybirliği ile karar verildi.
