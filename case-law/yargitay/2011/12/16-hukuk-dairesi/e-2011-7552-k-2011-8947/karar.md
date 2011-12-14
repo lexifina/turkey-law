@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7552 E. , 2011/8947 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkındaki davanın düşmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın ... Köyü, 1136 parsel sayılı taşınmazını 24.09.2007 tarihinde satmasına rağmen, İİK' nun 347. maddesinde belirtilen her halde bir yıllık süre geçtikten sonra, 02.11.2010 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, açılan davanın düşmesine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "...davanın düşmesine" kısmının çıkartılarak, yerine "İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 14.12.2011 gününde oybirliğiyle karar verildi.
