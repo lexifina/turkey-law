@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/23237 E. , 2011/8900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kilitlenmek Suretiyle Muhafaza Altına Alınan Eşya Hakkında Hırsızlık- Konut dokunulmazlığını bozmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+Mahkemece sanıklar hakkında her bir suçtan dolayı kurulan mahkumiyet hükmünde, 5237 sayılı TCK.'nın 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de, hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden; sanıkların konut dokunulmazlığının ihlali suçuna önceden verdikleri karar uyarınca, kimliği tespit edilemeyen ve yakalanamayan şahsa müştekiye ait konuta tırmanmasında elleriyle ve omuzlarıyla yardım ettikleri ve bu haliyle suça doğrudan katılan sanıklar hakkında TCK'nın 37/1 maddesi yerine 39/1 maddesiyle uygulama yapılması; aynı suça katılan sanık sayısına göre TCK'nın 119/1-c maddesiyle arttırım yapılmaması hususları karşı temyiz olmadığından ve sanıklardan ...'ın sabıka kaydındaki erteli mahkumiyetin TCK'nın 51/7 maddesi yerine, 5275 Sayılı 107. maddesi gereğince mahkemesine ihbarda bulunulması, yerinde düzeltilebilir yazım hatası değerlendirilmiş olup, belirtilen hususlar bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5271 sayılı CMK.'nın 326/2. maddesi uyarınca birlikte işlenmiş suç nedeniyle mahkum edilmiş olan sanıkların sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden de paylarına düşen miktarda eşit olarak sorumlu tutulmaları gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden,5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerinin müştereken ve müteselsilen alınmasına ilişkin bölüm çıkarılarak, yerine ''sanıkların sebebiyet verdikleri yargılama giderlerinden ayrı ayrı; ortak yargılama giderlerinden de eşit olarak sorumlu tutulmalarına'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/12/2011 gününde oybirliğiyle karar verildi.
