@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/8324 E. , 2011/7853 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/71482
+
+Görevli memura görevini yaptırmamak için direnmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BİLECİK) Ağır Ceza Mahkemesinden verilen 07/10/2009 gün ve 103/145 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar Yerinde incelenip, sanığın kamu görevlisine direnme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanığın eksik soruşturma ile karar verildiğine, sübuta, delillerin takdirinde hata yapıldığına, cezada teşdit uygulanamayacağına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde takdiri indirim nedeniyle 5237 sayılı TCK.nun 62.maddesi uyarınca yapılan uygulamada sanığın “1 yıl 10 ay hapis ve 412-TL.adli para cezası” yerine hesap hatası sonucu “1 yıl 10 ay hapis ve 413-TL.adli para cezası” ile cezalandırılmasına hükmedilmesi bozmayı gerektirmekte ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının “sanığın 5237 sayılı TCK.nun 62.maddesi uyarınca 1 yıl 10 ay hapis ve 412-TL.adli para cezası ile cezalandırılmasına” şeklinde değiştirilmesine karar verilmesi suretiyle CMUK.nun 322.maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 14/12/2011 gününde oybirliği ile karar verildi.
