@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/6137 E. , 2011/7843 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/182511
+
+...'u kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ... ile ...'nın beraatlerine ilişkin (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 06.11.2009 gün ve 186/339 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Müdahil ... ve ...'un 08.12.2009 tarihinde tebliğ edilen kararı, bir haftalık yasal süre dolduktan sonra müdahil ...'nın 04.01.2010 tarihinde, müdahil Hikmet'in 29.01.2010 tarihinde temyiz ettikleri anlaşılmakla, müdahiller ... ve Hikmet'in yasal süreden sonra olan temyiz inceleme istemlerinin CMUK.nun 310 ve 317. maddeleri uyarınca reddine karar verilmiştir.
+2- Sanık ... müdafii ve müdahil ... vekilinin temyiz talepleri üzerine, sanık ... hakkında maktül ...'u öldürme ve 6136 sayılı Yasaya aykırılık, sanıklar ... ve ... haklarında maktül ...'u öldürme suçlarından kurulan hükümler yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'ın maktü1 ...'u kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında maktü1 ...'u öldürmeye azmettirme, sanık ... hakkında maktül ...'u öldürme suçundan açılan davada elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin yasal savunma koşullarının bulunduğuna, suç vasfına, tahrik nedeniyle daha fazla indirim yapılması gerektiğine vesaireye, müdahil ... vekilinin beraat eden sanıklar yönünden sübuta, sanık ... yönünden tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 14.12.2011 gününde oybirliği ile karar verildi
