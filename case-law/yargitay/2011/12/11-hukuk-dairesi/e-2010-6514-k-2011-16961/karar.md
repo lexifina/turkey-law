@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2010/6514 E. , 2011/16961 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İzmir 3.Asliye Ticaret Mahkemesi’nce verilen 18.03.2010 tarih ve 2009/401 - 2010/141 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili sigorta şirketine nakliyat rizikolarına karşı sigortalı emtianın davalıya ait olan araçlarla taşınması sırasında hasarlandığını, emtianın hasarlanması nedeniyle sigortalısına müvekkilince 10.178,48 TL ödendiğini ileri sürerek, bu meblağın davalıdan rücuen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının aktif dava ehliyetinin bulunmadığını savunarak, davanın usul ve esas yönünden reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporu doğrultusunda,davacı ... şirketinin geçerli bir sigorta poliçesi olmadan ödeme yaptığı, halefiyet ilkesinin gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen ve aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava, nakliyat sigorta poliçesine dayalı rücuen tazminat istemine ilişkin olup, mahkemece halefiyet hakkının doğmadığı gerekçesiyle davanın reddine karar verilmiştir. Oysa, davacı ile sigortalısı arasında düzenlenen ibranamede davacı şirket, hasar ile ilgili olarak sigortalının üçüncü şahıslara karşı olan talep ve dava haklarını temlik almıştır. Başka bir deyişle, dava dışı mal sahibi, dava konusu taşıma ile ilgili olarak uğradığını iddia ettiği zarar nedeniyle davalıdan talep edebileceği alacağını BK’nun 162 ve devamı maddeleri uyarınca davacı şirkete temlik etmiştir. Bu durumda davacının sigorta ilişkisi dışında alacağın temliki hükümlerine göre talep hakkı bulunduğu kuşkusuzdur.
+O halde, mahkemece, davacının tazminat isteme hakkı bulunduğu kabul edilerek, işin esasına girilip, iddia ve savunma doğrultusunda inceleme yapılıp sonucuna göre bir hüküm kurulması gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 14.12.2011 tarihinde oybirliğiyle karar verildi.
