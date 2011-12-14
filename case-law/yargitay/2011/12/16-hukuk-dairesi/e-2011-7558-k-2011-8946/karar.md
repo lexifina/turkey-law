@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7558 E. , 2011/8946 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Alacaklısını zarar sokmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkındaki davanın düşmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçiler vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+... Merkez Çarşı Mahallesi 565 ada 12 parsel sayılı taşınmazını 22.12.2006 tarihinde satmasına rağmen, müşteki vekilinin İİK'nun 347. maddesinde öngörülen her halde bir yıllık süre geçtikten sonra 02.11.2010 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde açılan davanın düşmesine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "...davanın düşmesine" ifadesi çıkartılarak, yerine "İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 14.12.2011 gününde oybirliği ile karar verildi.
