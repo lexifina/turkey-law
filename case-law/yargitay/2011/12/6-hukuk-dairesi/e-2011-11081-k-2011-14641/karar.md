@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/11081 E. , 2011/14641 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 284 ada 36 ve 240 ada 14 parsel numaralı taşınmazlardaki ortaklığının giderilmesine ilişkindir. Mahkemece taşınmazların satış suretiyle ortaklığının giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalının 240 ada 14 parsel numaralı taşınmaza yönelik temyiz itirazları yerinde değildir.
+2-Davalının 284 ada 36 numaralı parsele yönelik temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu 284 ada 36 parsel numaralı taşınmazda paydaş olan ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'nun davalı olarak davada yer almadıkları anlaşılmıştır. Bu durumda mahkemece adı geçen paydaşların davaya dahil edilerek adlarına usulüne uygun dava dilekçesinin tebliğ olunması ve taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru değildir.
+SONUÇ: Yukarıda 1 no'lu bentte yazılı nedenlerle hükmün 240 ada 14 parsel numaralı taşınmaza ilişkin kısmının ONANMASINA, 2 no'lu bentte yazılı nedenlerle 284 ada 36 parsel numaralı taşınmaza ilişkin hükmün BOZULMASINA, bozma nedenine göre 284 ada 36 parsele ilişkin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 14.12.2011 tarihinde oybirliğiyle karar verildi.
