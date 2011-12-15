@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/31640 E. , 2011/9098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Cumhuriyet Savcısının, ...Sulh Ceza Mahemesi'nin 18.07.2002 tarihli kararına karşı yöneltmiş olduğu temyiz itirazlarını, sadece sanıklardan ...'e hasrettiği; bu bakımdan, diğer sanıklar ... ve ... bakımından önceki hükmün kesinleştiği anlaşılarak yapılan incelemede;
+Hükümlüler ... ve ... hakkında kurulan ...Sulh Ceza Mahemesi'nin 18.07.2002 günlü, 2002/194-655 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere, adı geçen hükümlüler hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep halinde yada resen uyarlama yargılamasına konu edilmesinin mümkün olduğu, hükümlüler hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün o yer Cumhuriyet Savcısı tarafından temyiz edilmesi üzerine dosyanın Yargıtay 11.Ceza Dairesinin 03.10.2005 tarih 2004/2859-2005/7877 sayılı kararı ile lehe Yasa değerlendirmesi yapılmak üzere bozulduğu, bozma sonrasında dosyanın yeniden ele alınıp hükümlüler ... ve ... hakkında yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, hükümlü müdafilerinin ... ve ... bakımından yeniden kurulan hükme yönelik temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlüler hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE, 15/12/2011 tarihinde oybirliğiyle karar verildi.
