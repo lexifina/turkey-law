@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/14061 E. , 2011/25449 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla örgüt kurma, kurulan örgüte üye olma, zimmet, zimmete iştirak, resmi belgede sahtecilik, özel belgede sahtecilik, kamu kurum ve kuruluşlarının zararına dolandırıcılık, banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık, 6136 sayılı Yasaya muhalefet, tehdit, ihaleye fesat karıştırma, görevi kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 5. Ağır (CMK.nun 250. maddesi ile görevli) Mahkemesiyle Şanlıurfa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 5. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 09.06.2011 gün ve 2011/335 E. 2011/243 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.12.2011 tarihinde oybirliğiyle karar verildi.
