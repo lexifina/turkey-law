@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/20049 E. , 2011/23439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, hırsızlık
+HÜKÜM : 1- Hırsızlık suçundan; 765 sayılı TCK.nun 491/4, 523/1 ve 81/2-3. maddeleri gereğince 3 ay 14 gün hapis cezası,
+2- Dolandırıcılık suçundan; 765 sayılı TCK.nun 504/3, 80, 59/2 ve 81/2-3. maddeleri gereğince 1 yıl 11 ay 14 gün hapis cezası ve 1.215 YTL adli para cezasının TCK.nun 71 ve 72. maddelerine içtima edilerek neticeden 1 yıl 14 ay 28 gün hapis ve 1.215 YTL adli para cezası
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık ve hırsızlık ” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan 21.04.2006 mahkumiyet karar tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 15.12.2011 gününde oybirliğiyle karar verildi.
