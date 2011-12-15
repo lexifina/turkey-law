@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/3431 E. , 2011/23435 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCY.nın 342/1 ve 80. maddeleri gereği 2 yıl 4 ay hapis cezası
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine,incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Katılan bankadan kullandığı kredi teminatı olarak, 01.08.2000 ve 29.09.2000 tanzim tarihli iki adet bononun sahte olarak düzenlenip verilmesinden ibaret olayda, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 80.maddesinin koşulları oluşmakta ise de, farklı bir düzenleme getiren 5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, aksi halde suçun, aynı anda bir kişiye karşı birden fazla işlenmesi halinde teselsülün gerçekleşmediğinin kabulü gerektiğinden, katılan bankadan, 2 adet senedin hangi tarihte ve aynı anda verilip verilmediği sorulup sonucuna göre 5237 sayılı TCK.nun 7/2 maddesi de gözetilerek, her iki yasanın olaya ilişkin tüm hükümleri uygulanarak, cezanın kişiselleştirilmesinden sonra lehe yasanın tespiti gerekirken, 5237 sayılı Yasanın 43. maddesinin aleyhe olduğundan bahisle ve denetime olanak verecek şekilde senet asılları dosya içinde bulundurulmadan yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 15.12.2011 gününde oybirliğiyle karar verildi.
