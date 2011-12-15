@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/8418 E. , 2011/25426 K.
+
+"İçtihat Metni"
+
+Nitelikli zimmet ve ihaleye fesat karıştırmak suçlarından sanıklar ..., ..., ..., ..., ..., ..., , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve müşteki sanık ...’ün yapılan yargılanmaları sonunda; ... hakkında açılan kamu davasının ölümü nedeniyle 5237 sayılı TCK.nun 64. maddesi gereğince düşmesine, diğer sanıkların atılı suçlardan beraetlerine dair, Antalya 2. Ağır Ceza Mahkemesinden verilen 27.12.2005 gün ve 2005/28 Esas, 2005/702 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi müşteki ... ve müşteki sanık ... tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Güney Antalya Turizmi Geliştirme ve Altyapı İşletme Birliğine (GATAB) karşı işlendiği iddia edilen nitelikli zimmet ve ihaleye fesat karıştırmak suçlarının niteliği itibariyle müdahil sıfatını alabilecek surette doğrudan zarar görmeleri söz konusu olmayan ve bu nedenle müdahil sıfatları bulunmayan ... ve ...’ün temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317. maddesi uyarınca REDDİNE, 15.12.2011 tarihinde oybirliğiyle karar verildi.
