@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/9994 E. , 2011/18270 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-..... adına Av. ... 2-... adına Av. ... 3..... adına Av. ... arasındaki dava hakkında ...... 4. İş Mahkemesinden verilen 31.05.2010 günlü ve 320/270 sayılı hükmün, davacı ve davalılardan ..... Başkanlığı avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılara ait .... sicil numaralı işyerinden ve .... sicil nolu işyerinden Kuruma intikal ettirilen dönem bordrolarının Kurumdan celbi ile, davalı ...... nezdindeki davacıya ait ücret ödeme belgelerini de içerir işyeri dosyası işverenden celbedilerek dosya içine konulmasından sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 15.12.2011 gününde oybirliğiyle karar verildi.
