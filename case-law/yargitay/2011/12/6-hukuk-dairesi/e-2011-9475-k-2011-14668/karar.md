@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/9475 E. , 2011/14668 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere,hükmün dayandığı gerekçelere ve satışın umum arasında yapılacağının taşınmazların tapu kaydındaki yükümlülükleriyle birlikte satılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak mahkemece satış bedelinin tapu kaydı ve mirasçılık belgesindeki oranlar doğrultusunda dağıtılması ile yetinilmesi gerekirken ölünceye kadar bakma vaadi sözleşmesi gözetilerek dağıtılmasına karar verilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından 2 nolu bendin çıkarılarak yerine “satış bedelinin tapu kaydı ve mirasçılık belgesindeki oranlar doğrultusunda dağıtılmasına” ibaresinin eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 15.12.2011 tarihinde oybirliğiyle karar verildi.
