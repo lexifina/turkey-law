@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3872 E. , 2011/8099 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespiti istemine ilişkindir.
+Davaya konu muhdesatların üzerinde bulunduğu 159 ada 1 parsel sayılı taşınmaz hakkında açılan ortaklığın giderilmesi davasının bu davanın açıldığı günden önce karara bağlandığı ve verilen kararın kesinleştiği, derdest bir ortaklığın giderilmesi davasının bulunmadığı, taşınmaz ve üzerindeki muhtesatın yetkili idare merciler tarafından da kamulaştırılmadığı anlaşılmıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davanın hukuki yarar bulunmadığı gerekçesi ile reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına 15.12.2011 gününde oybirliği ile karar verildi.
