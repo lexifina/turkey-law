@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4975 E. , 2011/8960 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. İCRA MAHKEMESİ
+
+Alacaklıyı zarara uğratmak kastiyle mevcudu azaltmak suçundan ...'ın İİK'nun 331, TCK'nun 50/a, 52/1-2 maddeleri gereğince neticeten 3.700,00 TL. adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili ve sanık müdafii tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın üzerine atılı bulunan suç, suç tarihi itibari ile sanığın lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca 5 yıllık asli ve 7,5 yıllık kesintili zamanaşımı süresine tabi olup, 26.04.2005 tarihinde Cumhuriyet Başsavcılığına yapılan şikayet üzerine kararın verildiği 09.06.2010 tarihine kadar yukarıda belirtilen 5 yıllık zamanaşımı süresinin dolduğu anlaşılmakla hükmün BOZULMASINA, 5320 sayılı Yasa'nın 8.maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322/1 ve 765 sayılı TCK'nın 102/4 ve 104/2. maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 15.12.2011 gününde oybirliği ile karar verildi.
