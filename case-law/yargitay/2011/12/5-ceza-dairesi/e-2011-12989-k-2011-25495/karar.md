@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/12989 E. , 2011/25495 K.
+
+"İçtihat Metni"
+
+İşyeri dokunulmazlığını ihlal etme, mala zarar verme, kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık suçlarından sanık ... 'in yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Sancaktepe ilçesinin teşkilatlanma tarihinin 06.08.2008 olmasına, suç tarihine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 24.11.2008 gün ve 2008/1460 E. 2008/1981 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.12.2011 tarihinde oybirliğiyle karar verildi.
