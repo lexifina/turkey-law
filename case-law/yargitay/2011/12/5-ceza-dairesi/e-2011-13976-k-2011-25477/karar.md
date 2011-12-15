@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13976 E. , 2011/25477 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle, Ankara 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ankara 4. Asliye Ceza Mahkemesince birleştirmeye muvafakat verilmemesi üzerine ... 3. Asliye Ceza Mahkemesinin birleştirme mahiyetinde değerlendirilen görevsizlik kararı vermiş olmasına göre, birleştirme uyuşmazlığı doğmuş olmakla incelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinden yarar görüldüğünden ... 3. Asliye Ceza Mahkemesinin 2010/360 Esas sayılı dava dosyası ile, Ankara 4. Asliye Ceza Mahkemesinin 2009/1003 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 4. Asliye Ceza Mahkemesinin 2009/1003 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.12.2011 tarihinde oybirliğiyle karar verildi.
