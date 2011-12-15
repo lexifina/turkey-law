@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/3446 E. , 2011/25465 K.
+
+"İçtihat Metni"
+
+Rüşvet vermek suçundan sanıklar ..., ve ...’in, irtikap suçundan sanıklar ..., ..., ..., ..., ...'ın yapılan yargılanmaları sonunda; beraetlerine dair, ... 2. Ağır Ceza Mahkemesinden verilen 01.11.2006 gün ve 2004/167 Esas, 2006/303 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Bir ulusal TV.kanalında yayınlanan, Türkiye Bulgaristan arasında sefer yapan Bosfor treninde rüşvet karşılığı yurda kaçak et ve eşya girişi yapıldığına ilişkin iki günlük gizli kamera çekiminin montajlanması suretiyle oluşturulmuş ihbar niteliğindeki görüntülerin, usulune uygun şekilde elde edilmiş yasal delil niteliği taşımadığı, sanıkların savunmalarının aksine mahkümiyetlerine yeter her türlü kuşkudan uzak, somut ve yasal delil de elde edilemediği bu itibarla mahkemenin kabulünde bir isabetsizlik görülmediğinden, delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar hakkında verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen O Yer C.Savcısının temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.12.2011 tarihinde oybirliğiyle karar verildi.
