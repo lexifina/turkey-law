@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/9705 E. , 2011/14874 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+2010 yılında yapılan 3402 sayılı Yasaya 5831 sayılı Yasa ile eklenen ek 4. maddesi uyarınca 2/B madde alanlarında yapılan kadastro sırasında ... mahallesi 3995 sayılı 70,55 m2 yüzölçümündeki taşınmaz, Mart 1997 tarih 7722 sayfa nolu tapu kaydı uygulanarak beyanlar hanesine 6831 sayılı Yasanının 2/B madde uygulamasıyla Hazine adına orman rejimi dışına çıkarıldığı ve taşınmazın ... oğlu ... 'un zilyetliğinde olduğu açıklaması yazılarak tarla niteliği ile Hazine adına tespit edilmiştir.
+Davacı ... oğlu ..., 3995 sayılı taşınmazın zilyedinin kendisi olduğu halde beyanlar hanesinde baba adının ... olarak yazıldığı, beyanlar hanesindeki şerhin silinerek bunun yerine ... oğlu ...'un zilyetliğinde olduğu şerhinin yazılması istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın beyanlar hanesine yazılan “... oğlu ... tarafından kullanılmaktadır” şerhinin iptal edilerek bunun yerine “... oğlu ... tarafından kullanılmaktadır” şerhinin yazılmasına karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespit tutanağının beyanlar hanesine zilyetlik şerhinin yazılması istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın ... oğlu ...'un zilyetliğinde bulunduğu anlaşıldığından davanın kabulüne karar verilmesinde isabetsizlik bulunmamaktadır. Ancak, kadastro hakimleri infaza elverişli doğru sicil oluşturmakla görevli oldukları halde, mahkemece dava konusu taşınmazın tespit gibi Hazine adına tapuya tesciline karar verilmemesi doğru değil ise de, bu durum hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanmasına karar vermek gerekmiştir. Bu sebeple; hükmün 2 rakamlı bölümünün birinci cümlesinde yer alan “parselin” sözcüğünden sonra “Tespit gibi Hazine adına tapuya tesciline” sözcüklerinin yazılması suretiyle hükmün düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle 438/7. maddesine göre bu düzeltilmiş şekli ile ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 15/12/2011 günü oybirliği ile karar verildi
