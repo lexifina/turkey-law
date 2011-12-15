@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2007/8685 E. , 2011/25431 K.
+
+"İçtihat Metni"
+
+Zimmet ve görevi kötüye kullanma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, Denizli 3. Ağır Ceza Mahkemesinden verilen 21/02/2006 gün ve 2005/6 Esas, 2006/42 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar haklarında zimmet suçundan verilen beraet hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar haklarında görevi kötüye kullanma suçundan kurulan hükümlerin incelenmesinde ise;
+Sanıklara isnat olunan ve 765 sayılı TCK.nun 240. maddesinde düzenlenen görevi kötüye kullanma suçunun kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tabi olduğu, beraet hükmünün zamanaşımını kesen niteliğinin bulunmaması nazara alınarak sanıkların sorgularının yapıldığı 22/02/2005 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar da bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar haklarında açılan kamu davalarının aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 15/12/2011 tarihinde oybirliğiyle karar verildi.
