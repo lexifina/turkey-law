@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/24688 E. , 2011/9205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, görevli memura mukavemet, ruhsatsız silah taşımak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkındaki netice para cezasının hapisten çevrilmek suretiyle verildiği anlaşılmakla, sanık müdafiinin temyiz talebi hakkında Acıpayam Asliye Ceza Mahkemesinin 20.04.2010 tarihli temyiz talebinin reddine dair ve bu karara yapılan itiraz üzerine Denizli 1. Ağır Ceza Mahkemesinin 01.06.2010 tarihli red kararlarının hukuken yok hükmünde olması nedeniyle kaldırılmasına karar verilerek yapılan incelemede;
+Sanıkların, olay günü bir başka ailenin fertleriyle önceye dayalı husumet nedeniyle kavga ettikleri sırada olaya müdahale eden polis memurlarına direnip memurları darp etmek suretiyle mukavemette bulunmaları, katılana ait silahı sanık ...'nin katılanın belinden çekip alması ve polislere doğrultması akabinde olay yerinden kaçması, 6 gün sonra tabancayı geri iade etmesi şeklindeki eylemlerine uyan ve zamanaşımı bakımından lehe olan 765 sayılı TCK'nın 258. maddesindeki görevli memura mukavemet, 492/7. maddesindeki hırsızlık ve 6136 sayılı yasaya muhalefet suçları için öngörülen cezaların türü ve üst sınırına göre, 765 sayılı TCK'nın 102/4. maddesinde belirtilen 5 yıllık asli dava zamanaşımının, mahkemede sanıkların sorgusunun yapıldığı 11.03.2004 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmemiş olduğundan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, CMK.'nın 223/8. maddesi uyarınca sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 15.12.2011 gününde oybirliğiyle karar verildi.
