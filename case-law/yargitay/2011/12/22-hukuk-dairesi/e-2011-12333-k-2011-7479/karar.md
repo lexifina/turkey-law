@@ -1,0 +1,8 @@
+(Kapatılan)22. Hukuk Dairesi 2011/12333 E. , 2011/7479 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Davanın karar tarihi itibari ile mahkemece hüküm altına alınan miktar 921,43TL. kesinlik sınırı içinde bulunduğundan, davalının temyiz isteminin Hukuk Muhakemeleri Kanunu Geçici 1. maddesi gereğince yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanunu’nun 427/2, 432/4.maddeleri uyarınca REDDİNE, 15.12.2011 gününde oybirliği ile karar verildi.
