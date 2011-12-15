@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/833 E. , 2011/5092 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ..., ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 04.10.2005 gün ve 2005/339 Esas, 2005/345 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelerek gereği düşünüldü:
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin tebliğname gibi ONANMASINA, 15.12.2011 tarihinde oybirliğiyle karar verildi.
