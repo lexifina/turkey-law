@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6047 E. , 2011/9022 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 112 ada 34 parsel sayılı 7825,31 metrekare yüzölçümündeki taşınmaz, toprak tevzii komisyonunca oluşturulmuş Hazine'ye ait tapu kaydı kapsamında kaldığı ve ..., ..., ...'ün işgalinde olduğu belirtilerek davalı Hazine adına tespit edilmiştir. Davacılar ... ve ..., miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile eşit paylarla davacılar adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine’nin sair temyiz itirazları yerinde değildir. Ancak çekişmeli taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümü kamulaştırma planı içerisinde kalmakta olup bu bölümün tespit gibi tesciline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir. Ancak, yanlışlığın giderilmesi yeniden yargılama yapmayı gerektirmediğinden, hükmün 1. fıkrasının tamamen hükümden çıkarılarak yerine "davanın kabulüne, ... İli ... İlçesi ... Köyü 112 ada 34 parsel sayılı taşınmazın, fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 6868,27 metrekarelik bölümünün tespit gibi tesciline, bu kısım üzerinde davacıların mülkiyetinin tespitine; aynı fen bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 956,81 metrekarelik bölümün tespitinin iptali ile yeni bir parsel numarasıyla 1/3'er hisse ile davacılar ..., ... ve ... adına tapuya kayıt ve tesciline" sözcüklerinin yazılmasına ve hükmün düzeltilmiş bu hali ile ONANMASINA, 15.12.2011 gününde oybirliği ile karar verildi.
