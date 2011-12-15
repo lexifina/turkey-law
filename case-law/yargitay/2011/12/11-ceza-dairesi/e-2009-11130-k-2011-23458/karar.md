@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/11130 E. , 2011/23458 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahteciliki
+HÜKÜM : 765 sayılı TCK.nun 504/3,522,59/2(iki kez), 350/1-3,72,647 SY 4-5 mad göre 4.633 YTL apc, zoralım
+
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa yüklenen "dolandırıcılık ve nüfus cüzdanında sahtecilik ” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, dolandırıcılık suçu yönünden alışverişin yapıldığı 24.12.2003; sahtecilik suçu yönünden ise sahte kimlikle yakalandığı 27.12.2003 olan suç tarihlerinden 27.12.2003 temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.12.2011 gününde oybirliği ile karar verildi.
