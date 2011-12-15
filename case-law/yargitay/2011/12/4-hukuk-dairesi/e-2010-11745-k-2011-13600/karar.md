@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/11745 E. , 2011/13600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/06/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/07/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle davacının dava dilekçesinde faiz istememiş olmasına rağmen kısa kararda faize hükmedilmesi gerekçeli kararda ise faize hükmedilmemesi çelişki doğurmakta isede gerekçeli kararda faize hükmedilmemiş olması ayrıca kararında sadece davalı tarafından temyiz edilmesi ve davalı aleyhine bozma yapılmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/12/2011 gününde oybirliğiyle karar verildi.
