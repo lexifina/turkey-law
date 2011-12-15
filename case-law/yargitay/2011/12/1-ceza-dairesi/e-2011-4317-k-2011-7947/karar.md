@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/4317 E. , 2011/7947 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/69199
+
+... ile ...'ı kasten yaralamaktan, ... ile ...'u kasten yaralamaya teşebbüsten sanıklar ..., ..., ..., ..., ..., ..., ..., ...'u kasten yaralamaktan sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine, adı geçen sanık ... ile sanık ... hakkında tehditten açılan kamu davasının CMK.nun 223.maddesi uyarınca düşmesine, adı geçen sanıklar ..., ... ve ...'ın yaralama suçlarından hükmün açıklanmasının geri bırakılmasına, adı geçen sanıklar ..., ..., ..., ... ile ...'ın izinsiz silah taşımaktan açılan kamu davasının ortadan kaldırılmasına ilişkin (AKSARAY) Ağır Ceza Mahkemesinden verilen 02/07/2010 gün ve 233/182 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanıklar ... ve ... hakkında tehdit suçundan verilen düşme kararlarına, sanıklar ..., ..., ..., ..., ... hakkında ruhsatsız av tüfeği bulundurmaktan verilen ortadan kaldırma kararlarına ilişkin gerekçeye yönelik olmayan temyizinde sanıkların hukuki yararı bulunmadığından, hükümlere yönelik sanıklar müdafiilerinin temyiz isteminin reddine karar verilmiştir.
+2) Sanıklar ..., ... ve ...’nin sabıkalı olmaları nedeniyle haklarında CMK.nun 231.maddesinin uygulanmadığı belirtilmekle birlikte, sanıklar hakkında 647 sayılı yasanın 6.maddesiyle uygulama yapılmak suretiyle gerekçede çelişki yaratılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır
+3) Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ... haklarında kasten yaralama ve yaralamaya teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta ve suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 15/12/2011 gününde oy birliği ile karar verildi.
