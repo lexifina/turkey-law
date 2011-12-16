@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/1791 E. , 2011/5117 K.
+
+"İçtihat Metni"
+
+Alenen cinsel ilişkiye girme suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; beraatlerine dair Çivril Sulh Ceza Mahkemesinden verilen 05.05.2006 gün ve 2006/9 Esas, 2006/175 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnad olunan suçun 765 sayılı TCK.nun 419. maddesinde öngörülen cezasının üst sınırı itibariyle, aynı Kanunun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tâbi olduğu, sanıkların mahkûmiyetine dair 13.12.2004 tarihli hükümden sonra zamanaşımını kesen işlem bulunmadığı ve inceleme gününe kadar bu sürenin geçtiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanıklar hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMUK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 16.12.2011 tarihinde oybirliğiyle karar verildi.
