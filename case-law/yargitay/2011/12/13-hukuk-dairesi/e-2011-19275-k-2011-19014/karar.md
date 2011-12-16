@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2011/19275 E. , 2011/19014 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Dava, kira sözleşmesinden kaynaklı alacağın tahsili için yapılan icra takibine vaki itirazın iptali isteğine ilişkin olup Sulh Hukuk Mahkemesince hükme bağlandığından kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanunu'nun 14.maddesi uyarınca 3.Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 3.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 16.12.2011 gününde oybirliğiyle karar verildi.
