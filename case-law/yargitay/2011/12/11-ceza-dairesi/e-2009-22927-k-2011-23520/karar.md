@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/22927 E. , 2011/23520 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 765 sayılı TCK.nun 504/1, 61, 59/2 ve 647 sayılı Yasanın 4. mad.ce 400 YTL APC.nın 647 S.Y.nın 6. mad.ce (tüm sanıklar hakkında ayrı ayrı)
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen “banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihi olan 20.12.1999'dan temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.12.2011 gününde oybirliği ile karar verildi.
