@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/7139 E. , 2011/7619 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacılar 1-..., 2-... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 14.10.2010 gün ve 2010/342-2010/799 sayılı hükmü onayan Dairemizin 06.06.2011 gün ve 2011/2352-2011/3315 sayılı ilâmı aleyhinde davacı-k.davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davada 14.400,00 TL'nin tahsili talep edilmiş, 5.250,00 TL'ye, birleşen davada 5.930,00 TL'nin tahsili talep edilmiş, 2.500,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2011 tarihinden itibaren miktar ve değeri 9.350,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacı-k.davalı ...'a geri verilmesine, 16.12.2011 gününde oybirliğiyle karar verildi.
