@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/6085 E. , 2011/7638 K.
+
+"İçtihat Metni"Davacı ... İnş.Taah.Haf.Turz.Taş.San.Tic.Ltd.Şti. ile davalı ...Konut Yapı Kooperatifi Fer'i müdahil ...arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 01.07.2011 gün ve 2007/655-2011/331 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Hüküm, taraf vekillerince temyiz edilmiş ise de, davacı ve davalı vekilleri Avukat ... ve Avukat ...'ın, 17.11.2011 tarihli dilekçe ile temyizden feragat ettiği, dosyada mevcut ve ... 11. Noterliği'nin 13.10.2011 ve 26.01.1990 tarih, 22747 ve 3010 yevmiye sayılı vekâletnamelerden Avukat ... ve Avukat ...'ın feragata yetkili olduğu anlaşılmış olmakla, temyiz dilekçelerinin reddi gerekmiştir. SONUÇ:Yukarıda açıklandığı üzere feragat nedeniyle taraf vekillerinin temyiz dilekçelerinin REDDİNE, ödedikleri temyiz ve Yargıtay başvurma peşin harçlarının istek halinde temyiz eden taraflara geri verilmesine, 16.12.2011 gününde oybirliğiyle karar verildi.
