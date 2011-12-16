@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/2218 E. , 2011/8145 K.
+
+"İçtihat Metni" Dava, kadastro sırasında kuru dere ve yol olarak tescil harici bırakılan ve tutanağı düzenlenmeyen yer hakkında tapu kaydına dayalı olarak açılmış tescil istemine yönelik olmasına göre, verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (16).Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 16.12.2011 tarihinde oybirliğiyle karar verildi.
