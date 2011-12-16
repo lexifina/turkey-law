@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3999 E. , 2011/12370 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki menfi tespite ilişkin davada ... 3. Sulh Hukuk ve ... 4.Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R –
+
+Dava, davacı adına çıkartılan nüfus cüzdanı kullanılarak alınan tüketici kredisi nedeniyle hakkındaki icra takibine konu borçtan dolayı borçlu olmadığının tespiti istemine ilişkindir.
+... 3. Sulh Hukuk Mahkemesince, tüketici kredi sözleşmesinden kaynaklanan uyuşmazlığın 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında olduğu bildirilerek görevsizlik kararı verilmiştir.
+... 4. Tüketici Mahkemesi ise, davacının tüketici konumunda olmadığını belirtip, uyuşmazlığı doğuran asıl ilişkinin haksız fiilden kaynaklandığını belirterek görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Kredi veren ise, mevzuatları gereği nakit kredi vermeye yetkili olan banka özel finans kuruluşu ve finansman şirketlerini ifade eder. Tüketici de, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Davalı banka ile tüketici kredi sözleşmesini akdedenin davacı değil, haksız olarak davacı adına nüfus cüzdanı düzenleten dava dışı üçüncü kişi olduğunun iddia edilmesi ve bu konuda açılmış ceza davası bulunması nedeniyle, taraflar arasında bir sözleşme ilişkisinin varlığından söz edilemeyeceği açık olup, taraflar arasında sözleşme ilişkisi bulunmadığından ve uyuşmazlığı doğuran asıl hukuki ilişki, “haksız fiil”den kaynaklandığından, uyuşmazlığın genel hükümlere göre ... 3. Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nun 21. ve 22. (1086 sayılı HUMK.’nun 25. ve 26.) maddeleri gereğince ... 3. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 16.12.2011 gününde oybirliğiyle karar verildi.
