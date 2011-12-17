@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2009/15791 E. , 2011/23689 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Nitelikli dolandırıcılık:765 sayılı TCK.nun 102/4 ve104/2 mad. göre ortadan kaldırılması,
+...: Resmi belgede sahtecilik suçundan beraat
+.. ve ...Resmi belgede sahtecilik suçundan: 5237 sayılı TCK.nun 204/1,53/1 mad göre 3 yıl hapis cezası
+
+Karar başlığına yanlış yazılan suç tarihinin suça konu beyannamelerin kullanıldığı tarih olan 18.09.1998 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I- Katılan vekilinin sanıklar hakkında dolandırıcılık suçundan kurulan ortadan kaldırmaya yönelik hükme dair temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK' nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki dava zamanaşımı nedeniyle ortadan kaldırılması gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar hakkında anılan suçtan kurulan hükmün istem gibi ONANMASINA,
+II- Katılan vekilinin sanık ... hakkında ''resmi evrakta sahtecilik'' suçundan verilen beraat hükmü ile diğer sanıklar ..., ..., ... ve ... müdafilerinin adı geçenlerin "resmi belgede sahtecilik" suçundan mahkumiyetlerine dair hükümlere yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun suç tarihinden sonra yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK' nun 204/1. maddesinde öngörülen cezanın miktarı itibariyle tabi bulunduğu aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihi olan 18.09.1998 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafiler ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 yollamasıyla 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK' nun 66/1-e. ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.12.2011 gününde oybirliğiyle karar verildi.:
