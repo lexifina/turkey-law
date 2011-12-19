@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7618 E. , 2011/8206 K.
+
+"İçtihat Metni" Dairemizin 12.9.2011 tarihli eksik iade kararının gereği yerine getirilmemiştir.
+1-Davalı M. ... Erinç’in tutunduğu 20.2.1956 tarih ve 140 sayılı tapu kaydının revizyon gördüğü anlaşılan dava dışı 128 ada 91 parsel sayılı taşınmaz ile bu taşınmaza komşu taşınmazlara ait tutanak örnekleri, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Dava konusu 128 ada 48 parsel sayılı taşınmaz, dava dışı 128 ada 91 parsel sayılı taşınmaz ile bu taşınmazlara komşu taşınmazları birlikte gösterecek şekilde geniş kapsamlı birleşik kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.12.2011 gününde oybirliği ile karar verildi.
