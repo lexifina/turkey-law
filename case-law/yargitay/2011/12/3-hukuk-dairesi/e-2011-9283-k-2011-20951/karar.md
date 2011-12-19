@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2011/9283 E. , 2011/20951 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık ve hüküm tenkise ilişkin bulunmaktadır. Birleştirilen 1996/16 E. sayılı dava dosyası ile 1994/263 E. Sayılı dava dosyasında; vasiyetnamenin tenfizi ve vasiyetnamede vasiyet edilen gayri menkullerin teslimi de talep edilmiş ise de; bu davalarla ilgili mahkemece kurulan ilk hükümde davanın kısmen kabulüne karar verilmiş, taraflarca bu yöne ilişkin, temyiz bulunmadığından kesinleşmiştir. Yargıtay 2.Hukuk Dairesinin bozması sadece tenkise ilişkindir. Vasiyetnamenin iptaline ilişkin açılan dava ise; ...... Asliye Hukuk Mahkemesinin 1983/40 E.- 1991/324 K. Sayılı dosyasında redle sonuçlanmış, Yargıtay aşamasından geçerek kesinleşmiştir. Dolayısıyla, vasiyetnamenin geçerliliği hususunda bir sorun bulunmamaktadır. Bu duruma göre, inceleme görevi Yargıtay 16.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 16.Hukuk Dairesine gönderilmesine, 19/12/2011 gününde oybirliğiyle karar verildi.
