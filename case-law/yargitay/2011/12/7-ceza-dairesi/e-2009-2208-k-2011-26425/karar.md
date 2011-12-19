@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/2208 E. , 2011/26425 K.
+
+"İçtihat Metni"
+5846 sayılı Fikir ve Sanat Eserleri Kanununa aykırı davranmak suçundan sanık ... hakkında yapılan yargılama sonunda, 5271 sayılı Ceza Muhakemesi Kanununun 231.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 3 yıllık denetim süresi getirilmesine ve yükümlülüklere hükmedilmesine yer olmadığına dair Bakırköy 3. Çocuk Mahkemesinin 10.06.2008 tarihli ve 2006/2337 Esas, 2008/794 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 02.01.2009 gün ve 64250 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.02.2009 gün ve KYB. 2009-7150 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Benzer bir olay sebebiyle Yargıtay 2. Ceza Dairesinin 24.09.2008 tarihli ve 2008/22700 Esas, 2008/14606 sayılı ilamında belirtildiği üzere, 5271 sayılı Ceza Muhakemesi Kanununun 231/5.maddesinde yer alan "Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adli para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir." şeklindeki düzenleme karşısında, sanık hakkında öncelikle suçun sabit olması halinde ceza hükmü kurulması gerektiği nazara alınmadan, yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Bakırköy 3. Çocuk Mahkemesinin 10.06.2008 tarihli ve 2006/2337 E. 2008/794 K. sayılı kararının CMK.nın 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına 19.12.2011 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+Kanun yararına bozma talebinde bulunulan karar CMK.nun 309/4-b kapsamında kesinleşmiş bir karar değildir. Kararın CMK.nun 309/4-c maddesi hükmüne göre incelenerek karar verilmesi gerektiği görüşünde olduğumdan sayın çoğunluğun görüşüne katılmıyorum.
