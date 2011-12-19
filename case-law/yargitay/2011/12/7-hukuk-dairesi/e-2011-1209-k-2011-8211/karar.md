@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1209 E. , 2011/8211 K.
+
+"İçtihat Metni" 1-Tespit maliki ... kızı ...'ın (TC Kimlik No ...) verasete esas aile nüfus kayıt örneklerinin Nüfus Müdürlüğünden getirtilerek dosyaya konulması,
+2-Davalı ...'a yapılan mahkeme hükmünün tebligat parçasına öldüğüne dair şerh düşüldüğünden adı geçenin verasete esas aile nüfus kayıt örneğinin Nüfus Müdürlüğünden getirtilerek, ölü olması durumunda hükmün tüm mirasçılarına, sağ ise kendisine 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.12.2011 gününde oybirliği ile karar verildi.
