@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/19414 E. , 2011/5285 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ... ve tüzel kişi ... Mobilya Sistemleri ve Bilgi Teknolojileri Limited Şirketi'nin yapılan yargılamaları sonunda; sanık ...'nun atılı suçlardan mahkûmiyetine, Ticaret Şirketi hakkında ceza verilmesine yer olmadığına dair Konya 3. Asliye Ceza Mahkemesinden verilen 27.03.2009 gün ve 2008/714 Esas, 2009/380 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve tüzel kişi temsilcisi tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... mobilya sistemleri ve bilgi teknolojileri limited şirketi'ni temsilen sanık ...'nun ceza verilmesine yer olmadığı kararının gerekçesine yönelik bir temyizi bulunmadığından temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca reddiyle, incelemenin diğer sanık hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, sanığın hukukî durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.12.2011 tarihinde oybirliğiyle karar verildi.
