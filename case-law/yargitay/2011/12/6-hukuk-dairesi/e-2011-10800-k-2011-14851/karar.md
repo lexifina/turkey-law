@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/10800 E. , 2011/14851 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece taşınmazın satılarak ortaklığının giderilmesine karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dava konusu ... İlçesi ... Beldesi 139 ada 78 parsel sayılı taşınmaz 65.120,00 m2 yüzölçümünde tarla vasfıyla tapuya kayıtlıdır. ... Beldesi Belediye Başkanlığınca mahkemeye gönderilen 28.10.2010 tarih ve 1300 sayılı yazıda taşınmazın bulunduğu yerde imar uygulaması yapılmadığı belirtilmesine rağmen davalılar vekilinin temyiz dilekçesi ekinde sunmuş olduğu aynı belediye başkanlığının tarihsiz ve 1498 sayılı yazısında davaya konu taşınmazın ... 1/25000 ölçekli çevre düzeni planında konut alanı içerisinde kaldığı, alt ölçekli planlama çalışmalarının devam ettiği belirtilmiş, davalılar vekili tarafından sunulan 28.11.2011 havale tarihli dilekçe ekindeki ... Belediye Başkanlığının 20.10.2011 tarih ve 1130 sayılı yazısında ise 139 ada 78 nolu parselin de bulunduğu bölgenin uygulama imar planının askıya çıktığı ve 29.10.2011 tarihinde askıdan indirileceğinin belirtildiği görülmüştür.
+Bu durumda davaya konu taşınmazın bulunduğu ... Beldesi Belediye Başkanlığının, mahkemece karar verildikten sonra dosyasına gönderilen cevabi yazısına göre, davaya konu taşınmazla ilgili yapıldığı anlaşılan imar uygulamasının sonucunun beklenmesi ve oluşacak sonuca göre karar verilmesi gerektiğinden hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.12.2011 tarihinde oybirliğiyle karar verildi.
