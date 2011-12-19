@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/11911 E. , 2011/23664 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1- Sanık ...; 2000/17 esas ve birleştirilen 6. ACM,nin 2000/153 sayılı dosyasında, sanığın atılı suça katılmadığı anlaşıldığından beraatine,
+2- Sanıklar ... ve ...'ın; Lehe olduğu değerlendirilerek,765 sayılı TCK'nun 342/1, 80, 59/2, 40. maddeleri uyarınca 2'şer yıl 11'er ay hapis cezası ile cezalandırılmalarına, mahsup
+
+Sanık ... müdafiinin yasal şartları oluşmayan duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 Sayılı TCK’nun 204/1. maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 07.06.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ... ve ... müdafileri ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.12.2011 gününde oybirliğiyle karar verildi.
