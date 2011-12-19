@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/2100 E. , 2011/5159 K.
+
+"İçtihat Metni"
+
+Zorla kaçırıp alıkoyduğu mağdureyi şehevi harekette bulunmaksızın serbest bırakma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Nazımiye Asliye Ceza Mahkemesinden verilen 01.03.2006 gün ve 2005/27 Esas, 2006/10 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın oluşa uygun olarak işlediği kabul edilen zorla kaçırıp alıkoyduğu mağdureyi şehevi harekette bulunmaksızın serbest bırakma suçunun 765 sayılı TCK.nun 430/1 ve 432. maddelerinde öngörülen cezasının üst sınırı itibariyle, aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımının, suç tarihi olan 25.09.1999'dan inceleme tarihine kadar gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan davanın aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 19.12.2011 tarihinde oybirliğiyle karar verildi.
