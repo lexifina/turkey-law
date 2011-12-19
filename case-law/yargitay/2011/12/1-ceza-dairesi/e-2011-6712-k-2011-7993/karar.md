@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/6712 E. , 2011/7993 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/148507
+
+...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ..., ..., ... ile ...'in üzerlerine atılı suçtan beraatlerine ilişkin (BAKIRKÖY) Üçüncü Ağır Ceza Mahkemesinden verilen 30.12.2010 gün ve 124/422 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, insan öldürme suçu yönünden cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, 6136 sayılı Yasaya aykırılık suçu yönünden cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanıklar Nuh, Talip, Nuri ve Semra'nın insan öldürmeye azmettirme suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınıp beraat kararı verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılan Sevim vekilinin bir nedene dayanmayan, Cumhuriyet Savcısının sanık ...'in suçu tasarlayarak işlediğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, insan öldürme suçu yönünden resen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık ...'in tahliye isteminin reddine 19.12.2011 gününde oybirliği ile karar verildi.
