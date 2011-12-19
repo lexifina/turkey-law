@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/31306 E. , 2011/24263 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine, Ancak;
+Yargıtay Ceza Genel Kurulu'nun dairemizce benimsenen 17.04.2007 tarih ve 2007/10-71 esas 2007/98 karar sayılı ilamında belirtildiği üzere, sanık hakkında mükerrirlere özgün infaz rejiminin uygulanmasına karar verilirken hangi mahkumiyetin tekerrüre esas alındığı, tekerrür koşullarının bulunup bulunmadığı ve hükümlü hakkında kaçıncı kez tekerrür hükümlerinin uygulandığı ve tekerrür nedeniyle hükümlünün cezaevinde kalacağı süreye eklenecek sürenin belirlenmesi için mahkumiyet hükmünde açıkça hangi hüküm nedeniyle kişinin mükerrir sayıldığı ve hangi mahkumiyetin tekerrüre esas alındığının belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesi gereğince, sanık hakkında TCK.nun 58. maddesinin uygulanmasına ilişkin 6 numaralı hüküm fıkrasının hükümden çıkartılması ve "sanığın adli sicil kaydında yer alan en ağır nitelikli mahkumiyeti içeren ... Ağır Ceza Mahkemesi'nin 09/03/2003 tarih ve 2003/10-64 E-K. sayılı ilamı ile mahkum olduğu 10/06/2004 tarihinde kesinleşen 16 yıl 8 ay hapis cezasının tekerrüre esas olması sebebi ile sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbiri uygulanmasına" ilişkin paragrafın eklenmesi sureti ile hükmün DÜZELTİLEREK ONANMASINA, 19.12.2011 gününde oybirliğiyle karar verildi.
