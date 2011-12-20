@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/11 E. , 2011/8270 K.
+
+"İçtihat Metni" Dava konusu muhdesatın üzerinde bulunduğu 355 ada 17 parsel sayılı taşınmazın tespit maliki ölü ... oğlu ... ...’in tüm mirasçılarını gösterir şekilde nüfus aile kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilmesi ya da adı geçene ait mirasçılık belgesinin taraflardan temini ile dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.12.2011 gününde oybirliği ile karar verildi.
