@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/13321 E. , 2011/14990 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi(icra)
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 21.3.2011 gün ve 2010/13912-3347 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davalılar tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlular aleyhine kira alacağının tahsili amacıyla başlatılan icra takibine davalı borçluların itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve icra inkar tazminatı isteminde bulunmuştur. Mahkemece istemin kısmen kabulü ile takip konusu yapılan Şubat-Ekim 2008 arası aylar kirası yönünden Şubat 2008 ayı kirası için ödenen 1.000 TL’nin haricindeki itirazın kaldırılmasına, takibin devamına, işlemiş faizin de 1.223.09 TL üzerinden devamına, davalı borçluların % 40 icra inkar tazminatına karar verilmesi üzerine karar davalı borçlular vekili tarafından temyiz edilmiş ve yerel mahkeme kararı Dairemizin 21.3.2011 gün ve 2010 / 13912 esas 2011 / 3347 karar sayılı kararı davalı borçlu ... Süs Hayvanları Tek Güv. San ve Tic Ltd Şti yönünden bozulmuştur.
+Davalıların temyiz incelemesinden önce 24.5.2010 tarihli dilekçeleri ile temyiz istemlerinden feragat etmelerine karşın, Dairece esasa girilip karar verilmiş ise de, temyiz isteminden feragat nedeniyle temyiz isteminin reddi gerekeçeğinden Dairemizin 21.3.2011 gün ve 2010/13912 Esas, 2011/3347 Karar sayılı kararının kaldırılarak temyizden feragat sebebiyle davalıların temyiz istemlerinin REDDİNE, 20.12.2011 tarihinde oybirliğiyle karar verildi.
