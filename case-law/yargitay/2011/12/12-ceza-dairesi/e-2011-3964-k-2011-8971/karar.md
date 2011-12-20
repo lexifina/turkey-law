@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/3964 E. , 2011/8971 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 50/1-a, 52/1-2-3-4, 53/6, 63/1. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temyiz incelemesi sırasında sanığın sürücü belgesinin geçerli olduğuna dair belgenin Pol-Net ortamından temin edilerek dosya içersine alınmış ve soruşturma aşamasında sanığa ait sürücü belgesinin onaylı örneğinin dosyaya konularak, trafik kazası tespit tutanağında işaretlenmiş bulunması karşısında, tebliğnamedeki sanığa ait sürücü belgesinin suç tarihinde geçerli olup olmadığına dair araştırma yapılmadan sürücü belgesinin geri alınmasına karar verilmesi sebebiyle bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeyle hüküm kurulduğuna, kusur durumuna ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine;ancak,
+İki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, sanığın idaresindeki kamyonla önünde giden traktöre süratli olması ve takip mesafesini ayarlayamaması sonucu arkadan çarpıp, traktörde bulunan ...,... ve ...'ın ölümüne sebebiyet verdiği olayda, tam kusurlu olarak meydana getirdiği kaza sonucu üç kişinin ölümüne neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmolunması,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20.12.2011 tarihinde oybirliğiyle karar verildi.
