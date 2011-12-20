@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/12540 E. , 2011/13810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 09/09/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/06/2010 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı ... tarafından süresi içinde istenilmekle daha önceden belirlenen 20/12/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ... ve vekili Av.... ile karşı taraftan ... vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalılardan ...'a takdir olunan 825.TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 20/12/2011 gününde oybirliğiyle karar verildi.
