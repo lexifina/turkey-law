@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/19328 E. , 2011/23742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 s.y nın 359/a-2,62,52/4, md.leri gereğince 39750 ytl APC ile cezalandırılmasına ve taksitlendirmeye dair.
+
+Karar başlığına yanlış yazılan suç tarihinin, suça konu defter ve belgelerin inceleme için istenmesine ilişkin tebligatın yapıldığı tarihten 15 gün sonrası olan 16.12.2006 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I- Dosyada mevcut vergi suçu raporu ile eki vergi inceleme raporlarından sanığın temsilcisi olduğu şirketin ticari faaliyetini sürdürdüğü anlaşıldığı gibi defter ve belgelerin ibrazı için çıkartılan yazının işyeri adresinde muhasebecisi ...’a tebliğ edildiğinin anlaşılması karşısında; incelemenin dairede yapılmasına imkan veren 213 sayılı Yasanın 139/2. maddesindeki isnistalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulup, buna ilişkin bir tespiti varsa belgesini dosyaya ibrazının istenmesi aksi takdirde, yapılan tebligatın hukuki geçerliliği bulunmayacağından atılı suçun yasal unsurlarının oluşmayacağı gözetilmeden, eksik soruşturmayla yazılı şekilde mahkumiyet kararı verilmesi,
+II- Kabul ve uygulamaya göre ise,
+a- 213 sayılı VUK.nun suç tarihinde yürürlükte bulunan 359/a-2. maddesinde yüklenen suçun cezası 6 aydan 3 yıla kadar hapis olarak öngörüldüğü ve 5728 sayılı Yasanın 276. maddesi ile yapılan değişiklikle 1 yıldan 3 yıla kadar hapis cezası ve hapis cezasının adli para cezasına çevrilmesinde asgari ücret esasından vazgeçildiği ayrıca hükmolunan hapis cezasının ertelenmesinin her iki düzenlemede de mümkün olduğu gözetilip buna göre kararın gerekçe bölümünde: 01.06.2005 günü yürürlüğe giren 5252 sayılı Yasanın 9/3. maddesi uyarınca olay tarihinde yürürlükte bulunan ve sonradan yürürlüğe giren yasa hükümleri olaya uygulanarak bulunacak sonuç cezaların karşılaştırılması suretiyle lehe hükmün tayini gerekirken, somut karşılaştırma yapılmadan yazılı şekilde karar verilmesi,
+b- 5237 sayılı Yasanın 52/4. maddesi uyarınca; ödenmeyen adlî para cezasının hapse çevrileceğinin belirtilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, 20.12.2011 gününde oybirliği ile karar verildi.
