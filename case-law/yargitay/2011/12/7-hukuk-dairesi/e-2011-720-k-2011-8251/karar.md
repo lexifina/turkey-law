@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/720 E. , 2011/8251 K.
+
+"İçtihat Metni" Davalı ... mirasçısı ...'e aleyhindeki hükmün Tebligat Kanununun 35.maddesine göre yapıldığı, bununla birlikte şahsın Hollanda vatandaşı olup yurtdışında yaşadığı dosya içeriğinden anlaşılmaktadır. Adı geçene aleyhindeki mahkeme kararının 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.12.2011 gününde oybirliği ile karar verildi.
