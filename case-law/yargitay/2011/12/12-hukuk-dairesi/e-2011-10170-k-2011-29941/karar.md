@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2011/10170 E. , 2011/29941 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. İcra Hukuk Mahkemesi
+TARİHİ : 23/03/2011
+NUMARASI : 2011/277-2011/273
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK'nun 89/4. maddesinde "Üçüncü şahıs haciz ihbarnamesine müddeti içinde itiraz ederse alacaklı, üçüncü şahsın verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü şahsın 338. maddenin 1. fıkrası hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. İcra mahkemesi tazminat hakkındaki davayı genel hükümlere göre halleder" hükmü yer almaktadır.
+Somut olayda kendisine 1. haciz ihbarnamesi tebliğ edilen Türkiye İş Bankası borçlunun şube nezdindeki yatırım hesabındaki para ve fondan oluşan kıymetlere bankanın rehin hapis ve takas hakkından sonra hüküm ifade etmek üzere haczin işlendiği bildirilerek süresi içinde cevap vermiştir. Banka cevabı yerleşik Dairenin uygulamalarına göre 89/1 haciz ihbarına itiraz niteliğindedir. Bu durumda alacaklının verilen cevabın gerçeğe aykırılığı iddiası varsa yukarıda yazılı olduğu üzere İİK'nun 89/4. maddesi uyarınca işlem yapması gerekir. 89/1'e verdiği cevapla banka sorumluluğunu yerine getirdiğinden bunun dışında bankanın banka sırrına giren hususları bildirmesi bu takip yönünden işin sonuçlanması için gerekli ve zorunlu değildir. İcra müdürlüğünce "rehin hapis, takas, mahsup hakkının doğumunu sağlayan kredi sözleşmesinin ve diğer sözleşme ve evrakların dosyaya gönderilmesi, haciz yazısının bankaya tebliği tarihinde bankadaki riskinin ne kadar olduğu, risk mevcutsa riskten ötürü icra takibi yapılıp yapılmadığı, yapıldı ise dosya numaralarının bildirilmesi" yönünde muhtıra gönderilmesinin yasal bir dayanağı bulunmamaktadır. Mahkemece müdürlük işleminin iptaline karar verilmesi gerekirken şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 20/12/2011 gününde oybirliğiyle karar verildi.
