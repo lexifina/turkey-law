@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2011/12880 E. , 2011/17303 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Uşak 2. Asliye Hukuk Mahkemesi’nce verilen 23/10/2008 gün ve 2000/872-2008/316 sayılı kararı bozan Daire’nin 23/05/2011 gün ve 2009/13353-2011/6246 sayılı kararı aleyhinde davalı TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı ...Ş.'nin Uşak şubesi müşterilerinden olduğunu, müvekkili tarafından banka şubesine yatırılan 52.000 DM'nin, davalı banka şubesi müdür vekili olan davalı ... tarafından rızası hilafına alınarak kullanıldığını, davalı ...’ın bunun üzerine 52.000 DM'yi 21.07.2000 günü akşamı müvekkiline evde teslim ettiğini, ancak bu paraların 24.07.2000 tarihinde polis tarafından müvekkilinden alınarak davalı banka şubesine teslim edildiğini, davalı banka şubesinin kendi personeli olan davalı ...’a rücu etmesi gerekirken müvekkiline ait paraya el koyduğunu ileri sürerek 52.000 DM'nin 24.07.2000 tarihinden itibaren işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı ..., davaya cevap vermemiştir.
+Davalı ...Ş. vekili, müvekkili banka şubesinde müdür yardımcısı olarak görev yapan davalı ...’ın banka şubesinde bulunan paraları çekerek harcadığını, bir kısmını başka kişilere teslim ettiğini, olay sonrasında banka kayıtları üzerinde yapılan incelemede davacı ...’ın 11 DM hesap bakiyesinin mevcut olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, davacının davalı banka şubesindeki kayıtlara göre herhangi bir alacağının bulunmadığı, davalı ... tarafından 21.07.2000 tarihi akşamı davacıya evinde teslim edilen 52.000 DM'nin davacıya ait para olmadığı, ...’ın banka kasasını soyduktan sonra oradan aldığı paraları ve dövizleri değişik kişilere ve davacıya verdiği gerekçesiyle davanın reddine dair tesis edilen karar, davacı vekilinin temyizi üzerine, Dairemizce ilamda belirtilen nedenlerle bozulmuştur.
+Davalı TMSF vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı TMSF vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TMSF vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 20/12/2011 tarihinde oybirliğiyle karar verildi.
