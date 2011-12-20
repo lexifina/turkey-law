@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/908 E. , 2011/8242 K.
+
+"İçtihat Metni" Hasarın meydana geldiği yere ilişkin olarak davalılar arasında düzenlenen ”İçme suyu ve atık su kanallarının rehabilitasyonu” işine ait sözleşmenin ve eki idari ve teknik şartnamelerin aslı ya da onaylı örneğinin getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.12.2011 gününde oybirliği ile karar verildi.
