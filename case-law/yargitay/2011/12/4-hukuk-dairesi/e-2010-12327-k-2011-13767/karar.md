@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/12327 E. , 2011/13767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 20/05/2009 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/07/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz olunmuştur.
+Dava konusu olayda, davalı ...'nın yol yapım çalışması sırasında zarara sebebiyet verdiğinden sorumluluğunun bulunduğu ileri sürülmüştür.
+Davalı ... bir kamu tüzel kişiliği olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Davalının, yasa ile kendisine verilmiş bulunan görevi gereği gibi yerine getirmediğinden zararın ortaya çıktığı ileri sürülmüştür.Görevin, hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalı yönünden idari yargı yolu bakımından görevsizlik kararı verilmesi gerekir. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 20/12/2011 gününde oybirliğiyle karar verildi.
