@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/2171 E. , 2011/5338 K.
+
+"İçtihat Metni"
+
+Sarkıntılık ve sövme suçlarından sanık ...’in yapılan yargılaması sonunda; atılı sövme suçundan beraatine, sarkıntılık suçundan ise mahkûmiyetine dair Beykoz Sulh Ceza Mahkemesinde verilen 18.04.2006 gün ve 2005/784 Esas, 2006/159 Karar sayılı hükümlerin süresi içinde sanık müdafii ile katılan vekili tarafından temyiz edilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa atılı sövme ve sarkıntılık suçlarının kanunda öngörülen cezalarının üst sınırları itibarıyla, 765 sayılı ...nun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi oldukları, suçun işlendiği 23.06.2003 tarihinden itibaren inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı ...nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 20.12.2011 tarihinde oybirliğiyle karar verildi.
