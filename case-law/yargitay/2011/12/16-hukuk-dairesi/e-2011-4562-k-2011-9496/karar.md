@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4562 E. , 2011/9496 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 4. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...'in ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç 19.03.2004 ve 20/03/2004 tarihlerinde işlenmesine rağmen müştekinin, İİK'nun 347. maddesinde öngörülen üç aylık ve her halde bir yıllık süreler geçtikten sonra 07.11.2005 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesi yerine yazılı şekilde sanıkların beraatlerine karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından ".... sanıkların beraatlerine" kısmı çıkartılarak yerine "....İİK’nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 20.12.2011 gününde oybirliği ile karar verildi.
