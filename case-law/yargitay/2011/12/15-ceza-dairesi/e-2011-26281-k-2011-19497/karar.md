@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2011/26281 E. , 2011/19497 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nın, 5941 sayılı Çek Kanunu'nun 5/1, 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddeleri uyarınca 7.000 Türk lirası adlî para cezası ile cezalandırılmasına dair ... 1. Sulh Ceza Mahkemesinin 20/07/2010 tarihli ve 2010/675 esas, 2010/633 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 05/01/2011 gün ve 2010/256/1652 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/02/2011 gün ve 2011/21384 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, 20/12/2009 tarihinde yürürlüğe giren 5941 sayılı Çek Kanunu'nun 9. maddesi ile 3167 sayılı Kanun'un yürürlükten kaldırılmış bulunması ve 5941 sayılı Kanun'da, 3167 sayılı Kanun'un aksine sanık gelmese bile duruşma yapılabileceğine ilişkin bir düzenlemeye yer verilmemesi karşısında, sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesi uyarınca sanığa meşruhatlı davetiye tebliğ edilerek yargılamaya devamla yazılı şekilde karar verilmek suretiyle savunma hakkının kısıtlanmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... 1.Sulh Ceza Mahkemesinden verilen 20.07.2010 gün ve 2010/675 esas 2010/633 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 20.12.2011 gününde oybirliğiyle karar verildi.
