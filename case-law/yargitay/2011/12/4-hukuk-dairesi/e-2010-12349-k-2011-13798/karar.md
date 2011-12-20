@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/12349 E. , 2011/13798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 20/03/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; mahkemece davanın kısmen kabulüne dair verilen 20/04/2010 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 20/12/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... geldi karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinin olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/12/2011 gününde oybirliğiyle karar verildi.
