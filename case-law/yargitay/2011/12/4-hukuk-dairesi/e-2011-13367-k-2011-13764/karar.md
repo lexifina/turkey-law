@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/13367 E. , 2011/13764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 23/02/2007 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 17/02/2011 günlü kararın Yargıtay’ca incelenmesi davalı tarafından talep edilmiş, dairemizin 30/05/2011 tarih 2011/5311E.-2011/6034K. sayılı kararı ile temyiz süresinin geçirildiği gerekçesiyle temyiz dilekçesinin reddine karar verilmiş ise de; davalı vekilinin karar düzeltme isteği üzerine yapılan incelemede temyiz itirazının süresinde olduğu anlaşılmış ve red kararı düzeltilerek süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine ve peşin alınan harcın bundan mahsubuna yükletilmesine 20/12/2011 gününde oybirliğiyle karar verildi.
