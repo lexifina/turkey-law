@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/14072 E. , 2011/25653 K.
+
+"İçtihat Metni"
+
+Eşe karşı kasten yaralama ve tehdit suçlarından sanık ...'nın yargılanması sırasında; İzmir 7. Sulh Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Bayraklı ilçesinin teşkilatlanma tarihinin 30.07.2008 olmasına ve İzmir 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 18.07.2008 gün ve 2007/1697 E. 2008/1002 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.12.2011 tarihinde oybirliğiyle karar verildi.
