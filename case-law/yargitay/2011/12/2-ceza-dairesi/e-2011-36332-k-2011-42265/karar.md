@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2011/36332 E. , 2011/42265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik Enerjisi Hırsızlığı
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanığa atılı elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 Sayılı TCK.nun 102/4. maddesin göre hesaplanan beş yılık asli zamanaşımının sorgusunun yapıldığı 20.02.2006 tarihi ile inceleme tarihi arasında gerçekleştiği anlaşılmakla hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
