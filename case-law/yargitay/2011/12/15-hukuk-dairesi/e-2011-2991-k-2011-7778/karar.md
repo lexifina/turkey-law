@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/2991 E. , 2011/7778 K.
+
+"İçtihat Metni"Davacılar ... 2-... Gıda İht. Mad.Tur.San.Tic.Ltd.Şti. ile davalılar 1-... 2-... Mak.San.Tic.Ltd.Şti. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 30.04.2009 gün ve 2006/4-2009/157 sayılı hükmü onayan Dairemizin 02.12.2010 gün ve 2010/1294-6637 sayılı ilamı aleyhinde davalı ... Mak.San.Tic.Ltd.Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davada 6.000,00 TL.nin tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nın 440. maddesi uyarınca 01.01.2010 tarihinden itibaren miktar ve değeri 8.690,00 TL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği temyiz peşin harcının istek halinde karar düzeltme isteyen davalı ... Mak.San.Tic.Ltd.Şti.'ye geri verilmesine, 21.12.2011 gününde oybirliğiyle karar verildi.
