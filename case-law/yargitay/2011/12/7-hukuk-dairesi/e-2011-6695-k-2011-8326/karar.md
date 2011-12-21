@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6695 E. , 2011/8326 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükme yönelik olarak daireden verilen 28.4.2011 gün ve 2010/4094-2011/2886 E.K. sayılı temyiz isteminin reddi kararının tashihi karar yoluyla incelenmesi müdahil ... ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 185,00 TL para cezasının karar düzeltme isteğinde bulunanlardan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 21.12.2011 gününde oybirliği ile karar verildi.
