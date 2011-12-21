@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2009/2197 E. , 2011/27295 K.
+
+"İçtihat Metni"
+5682 sayılı Pasaport Kanununa aykırı davranmak suçundan sanık ... hakkında yapılan yargılama sonunda, sanığın nüfus kaydı bulunmadığı gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 223/8 maddesi gereğince yargılamanın durdurulmasına dair Bakırköy 6. Sulh Ceza Mahkemesinin 10.04.2008 tarihli ve 2007/693 Esas, 2008/167 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 02.01.2009 gün ve 64287 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.02.2009 gün ve KYB. 2009-7138 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanununun 223/8 maddesi gereğince durma kararı verilebilmesi için, kovuşturma veya soruşturmanın şarta bağlı tutulup şartın gerçekleşmemesinin anlaşılması gerekmekte olup, somut olayda kimliği belli sanığın yabancı uyruklu olması sebebiyle nüfus kaydının temin edilemediğinden bahisle durma kararı verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosyanın yapılan incelenmesinde sanığın yokluğunda verilen ve 5271 sayılı CMK 223.madde kapsamında hüküm niteliğinde bulunmayan, itiraz yasa yoluna açık durma kararının kesinleşmediği anlaşıldığından Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin REDDİNE, 21.12.2011 günü oybirliğiyle karar verildi.
