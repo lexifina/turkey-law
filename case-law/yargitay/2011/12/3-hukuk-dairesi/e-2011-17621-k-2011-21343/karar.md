@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2011/17621 E. , 2011/21343 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava sözleşmeden kaynaklanan alacak davasına ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 13. Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13. Hukuk Dairesine gönderilmesine, 21.12.2011 gününde oybirliğiyle karar verildi.
