@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/17161 E. , 2011/5445 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...’in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Kahramanmaraş 4. Asliye Ceza Mahkemesinden verilen 01.04.2009 gün ve 2009/50 Esas, 2009/204 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Ceza Genel Kurulunun 07.11.2006 gün ve 2006/213-229 sayılı kararında ayrıntısı açıklandığı üzere; CMK.nun 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak kanun yolu, süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde aynı Kanunun 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, 01.04.2009 günlü kararda ise temyiz süresinin tefhim ve tebliğden itibaren başlayacağı belirtilerek tereddüte yol açıldığı, bu itibarla sanığın 07.05.2009 günlü temyiz isteminin de süresinde olduğunun kabulüne karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21.12.2011 tarihinde oybirliğiyle karar verildi.
