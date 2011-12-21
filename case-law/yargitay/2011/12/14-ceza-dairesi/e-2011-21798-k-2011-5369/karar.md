@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/21798 E. , 2011/5369 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli CD satmak suçundan sanık ...'nın bozma sonrası yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 2. Asliye Ceza Mahkemesinden verilen 29.12.2009 gün ve 2009/756 Esas, 2009/1509 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa atılı müstehcen içerikli CD satmak suçunun 765 sayılı ...nun 426/1. maddesinde öngörülen cezasının üst sınırı itibarıyla 765 sayılı ...nun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 14.03.2003 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı ...nun 7 ve 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı sebebiyle DÜŞMESİNE, 21.12.2011 tarihinde oybirliği ile karar verildi
