@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/4027 E. , 2011/7779 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-..., 2-...İnşaat Turz. Tic. Ve San. Ltd. Şti., 3-..., 4-..., 5-..., 6-..., 7-... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 09.02.2010 gün ve 2002/370-2010/102 sayılı hüküm davacı vekilince temyiz edilmiş, taraf vekillerince duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı ..., ... vekili Avukat ... geldi. Diğer davalılar ve davalı asil ... ve davalı asil ... gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+K A R A R -
+İncelenmesine gerek görüldüğünden; bilirkişi ...'ın imzası bulunduğu iddia edilen kesin hesap cetvelinin getirtilip birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
