@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2009/48 E. , 2011/27293 K.
+
+"İçtihat Metni"
+5682 sayılı Pasaport Kanununa aykırı davranmak suçundan sanıklar ..., ... ve ... haklarında yapılan yargılama sonunda, 5271 sayılı Ceza Muhakemesi Kanununun 223/8 maddesi gereğince yargılamanın durdurulmasına dair Bakırköy 7. Sulh Ceza Mahkemesinin 05.06.2008 tarihli ve 2007/198 Esas, 2008/391 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 03.12.2008 gün ve 61505 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 02.01.2009 gün ve KYB. 2008-270978 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanununun 223/8 maddesi gereğince durma kararı verilebilmesi için, kovuşturma veya soruşturmanın şarta bağlı tutulup şartın gerçekleşmediğinin anlaşılması gerekmekte olup, somut olayda kimliği belli sanıkların yabancı uyruklu olmaları sebebiyle nüfus kayıtlarının temin edilemediğinden bahisle durma kararı verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosyanın yapılan incelemesinde sanıkların yokluklarında verilen ve 5271 sayılı CMK 223.madde kapsamında hüküm niteliğinde bulunmayan, itiraz yasa yoluna açık Durma kararının kesinleşmediği anlaşıldığından Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin REDDİNE, 21.12.2011 günü oybirliğiyle karar verildi.
