@@ -1,0 +1,4 @@
+4. Ceza Dairesi 2011/15189 E. , 2011/24878 K.
+
+"İçtihat Metni"Hakaret suçundan hükümlü ...'in, Samsun 2. Sulh Ceza Mahkemesi'nin 21.05.2009 tarih ve 2008/296 Esas ve 2009/759 sayılı kararı Adalet Bakanlığı'nca 17.06.2011 gün ve 34668 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 29.06.2011 gün ve 2011/237588 sayılı istem yazısı ile dava dosyası Daireye gönderilmekle incelendi:
+Sanık hakkında kurulan hükme konu suçun niteliğine, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun 12.05.2011 tarih ve 1 sayılı kararı ve temyizin kapsamına göre, işin incelenmesi Yüksek 2. Ceza Dairesi'nin görevine girdiğinden, dosyanın ilgili daireye sunulmak üzere, Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 21.12.2011 gününde oybirliğiyle karar verildi.
