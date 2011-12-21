@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2011/7864 E. , 2011/8174 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/292253
+MAHKEMESİ :Kahramanmaraş 2. Ağır Ceza Mahkemesi
+TARİH VE NO :12/07/2011 - 2011/504(K)
+SUÇ :Kasten öldürmeye teşebbüs ve nitelikli kasten yaralama suçları
+
+Kasten öldürmeye teşebbüs ve nitelikli kasten yaralama suçlarından sanık Z.. Ş.. hakkında hükmolunan cezaların 10 yıl 7 ay 15 gün hapis cezası olarak toplanmasına dair Kahramanmaraş 1. Ağır Ceza Mahkemsinin 22/08/2008 tarihli ve 2008/378 değişik iş sayılı kararının infazı sırasında, adı geçen hükümlünün hakkında Gaziantep ve Kahramanmaraş Cumhuriyet Başsavcılıklarınca koşullu salıverilme tarihleri farklı olarak düzenlenen müddetnamelere yaptığı itirazın kabulü ile şartla salıverilme tarihinin 28/04/2013 olarak belirlenmesine ilişkin Kahramanmaraş 1. Ağır Ceza Mahkemesinin 29/04/2011 tarihli ve 2011/377 değişik iş sayılı kararına karşı yapılan itirazın reddine dair Kahramanmaraş 2.Ağır Ceza Mahkemesinin 12/07/2011 tarihli ve 2011/504 değişik iş sayılı kararının Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 26/09/2011 tarihli ve B.03.0.CİG.0.00.00.04-105-46-6898-2011/11800/48264 sayılı istemlerine dayanılarak 5271 sayılı CMK'nun 309. Maddesi gereğince kanun yararına bozulmasına ilişkin Yargıtay Cumhuriyet Başsavcılığının 19.10.2011 tarihli ve 2011/292253 sayılı tebliğnamesine bağlı dosyası, Dairemize gönderilmekle; okundu, gereği konuşulu düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Hükümlü Z.. Ş..'e ait Gaziantep Cumhuriyet Başsavcılığı'nın 2011/7-783 nolu ilamat dosyası incelendiğinde;
+Hükümlü'nün Kahramanmaraş 1. Ağır Ceza Mahkemesinin 22/08/2008 tarih 2008/378 değişik iş sayılı içtima kararı ile 10 yıl 7 ay 15 gün hapis cezasının infazı amacı ile 03/03/2006 tarihinde cezaevine alındığı, dosya kapsamında hükümlüye ilişkin infaz hesap tablosunun bulunduğu, tablo hesabında 5237 Sayılı TCK'nun 61/6. maddesinin dayanak yapıldığı anlaşılmaktadır.
+Hükümlü Z.. Ş.. hakkında 5237 Sayılı TCK'nun 61/6 maddesi gözetilerek koşullu salıverilme süresinin hesaplanmasına ilişkin yasal dayanak doğru ise de, Kahramanmaraş Cumhuriyet Başsavcılığının 15/09/2008 tarihli müddetnamesi ile hükümlünün 29/04/2013 olarak tesbit edilen koşullu salıverilme tarihi ile Gaziantep Cumhuriyet Başsavcılığının 16/02/2011 tarihli müddetnamesinin içeriğine göre 30/04/2013 olarak tesbit edilen koşullu salıverilme tarihleri arasındaki farklılık nedeniyle hükümlünün yaptığı itiraz üzerine, Kahramanmaraş 1. Ağır Ceza Mahkemesi 29/04/2011 tarih ve 2011/377 değişik iş sayı ile itirazın kabulüne ve artık yıllar dikkate alınarak hükümlünün koşullu salıverilme tarihinin 28/04/2013 olarak tesbiti gerekeceği belirtilmiştir.
+5237 Sayılı TCK'nın 61/6 maddesi: “ Hapis cezasının süresi, gün, ay ve yıl hesabıyla belirlenir. Bir gün yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adli para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez. “ şeklinde düzenlenmiştir.
+Yasal düzenleme karşısında hükümlünün cezalarının öncelikle yıl hesabı ile resmi takvime göre, kalan sürelerin ise, ay ve gün üzerinden belirtilen müddetler üzerinden yapılması gerekliliğinden bahisle, koşullu salıverilme tarihinin 30/04/2011 tarihinin olacağı açık ve net olduğundan, Gaziantep Cumhuriyet Başsavcılığının, bu yönde yaptığı itirazı inceleyen Kahramanmaraş 2. Ağır Ceza Mahkemesinin 12/07/2011 tarih ve 2011/ 504 değişik iş sayılı itirazın reddine dair kararı usule ve yasaya aykırı görüldüğünden, bozulmasına karar verilmesi gerekmiştir.
+4-SONUÇ VE KARAR ;
+Yargıtay Cumhuriyet Başsavcılığının istemi yerinde görüldüğünden, Kahramanmaraş 2. Ağır Ceza Mahkemesinin 12/07/2011 tarihli ve 2011/ 504 D.İş sayılı kararının 5271 sayılı CMK.nun 309.maddesi uyarınca BOZULMASINA,
+Diğer işlemlerinin yapılabilmesi için dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE) 21.12.2011 gününde oy birliğiyle karar verildi.
