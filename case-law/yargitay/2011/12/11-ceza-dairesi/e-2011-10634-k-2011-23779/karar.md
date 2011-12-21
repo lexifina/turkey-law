@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10634 E. , 2011/23779 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1 ve 59/2 mad göre 1 yıl 8 ay hpc
+
+Bozma üzerine toplanan deliller karar yerinde incelenip, hükümlünün suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, CMK.nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan hükümlü müdafiinin hükmün açıklanmasının geri bırakılması gerektiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine ancak:
+Sonradan yürürlüğe giren yasa nedeniyle hükmün yeniden değerlendirilmesi için yapılan yargılama giderlerinin hükümlüye yüklenemeyeceği gözetilmeden uyarlama yargılaması için yapılan yargılama giderlerine hükmolunması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarında yer alan yargılama giderine ilişkin bölüm tümden çıkartılıp yerine “Uyarlama yargılaması için yapılan yargılama giderlerinin Hazine üzerinde bırakılması” ibaresi eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 21.12.2011 gününde oybirliğiyle karar verildi.
