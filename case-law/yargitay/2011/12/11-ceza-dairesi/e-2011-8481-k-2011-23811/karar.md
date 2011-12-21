@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/8481 E. , 2011/23811 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 sayılı TCK.nun 345. maddesi uyarınca 1 yıl hapis ve 5271 sayılı CMK.nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına.
+
+5271 sayılı Yasanın 271. maddesi uyarınca,hükmün açıklanmasının geri bırakılması kararına yapılan itiraz üzerine mercii tarafından yapılan inceleme sonucunda, itiraz yerinde görülmez ise itirazın reddine karar verilecektir. İtiraz yerinde görülürse itiraz kabul edilip söz konusu karar saptanan hukuka aykırılık gerekçesiyle kaldırılacak ve konu hakkında yeniden karar verilmesi için dosya mahkemesine gönderilecektir. Somut olayda ise; katılan vekilinin, Ankara 9. Ağır Ceza Mahkemesi'nin 12.02.2009 tarihli ek kararına karşı itiraz yasa yoluna başvuruda bulunduğu, itiraz mercii tarafından bu başvurunun incelenip hükmün açıklanmasının geri bırakılmasına ilişkin kararın kaldırılmasına ve dosyanın gereği için Ankara 9. Ağır Ceza Mahkemesine gönderilmesine karar verildiği, akabinde mahalli mahkemesince duruşma açılarak yeniden hüküm kurulması gerektiği ancak henüz böyle bir işlem yapılmamışken Cumhuriyet savcısı tarafından verilen ancak temyiz dilekçesi gereğince incelenmesi mümkün temyizi kabil hüküm niteliğinde bir karar bulunmadığının anlaşılması karşısında,mahkemesince gereğinin takdir ve ifası için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
