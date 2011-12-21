@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/8193 E. , 2011/8148 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/275090
+
+..., ... ile ...'u kasten yaralamaktan ve genel güvenliği kasten tehlikeye sokmaktan sanık ..., işbu suçlara yardımdan sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 25.03.2010 gün ve 192/84 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdurlar ..., ... ve ...'ı yaralama ve genel güvenliğin kasten tehlikeye sokulması suçları ile sanık ...'ın mağdurlar ..., ... ve ...'ı yaralamaya yardım ve genel güvenliğin kasten tehlikeye sokulması suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin ve takdir kılınmış, sanıkların genel güvenliğin kasten tehlikeye sokulması suçlarına isnat edilen zamanaşımı süresinin, 5237 sayılı TCK'nun 66/1-e maddesine göre lehe olan 765 sayılı TCK'nun 102 ve 104. maddesi gereğince 7 yıl 6 ay olduğu, 765 sayılı TCK.nun 102/4-104/2. maddeleri uyarınca yaralama ve genel güvenliğin tehlikeye sokulması suçları ile ilgili dava zamanaşımı süresi olan 7 yıl 6 aylık sürenin, suç tarihi olan 18.10.2003 tarihi de dikkate alındığında, inceleme tarihi itibariyle dolduğu anlaşılmakla hükümlerin bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının 765 sayılı TCK. nun 102/4 ve 104/2. Maddeleri ile 5271 sayılı CMK.nun 223/8. Maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 21.12.2011 gününde oybirliği ile karar verildi.
