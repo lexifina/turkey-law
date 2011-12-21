@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/3027 E. , 2011/25630 K.
+
+"İçtihat Metni"
+
+Denetim görevini ihmal ederek zimmete neden olma suçundan sanıklar , ..., ..., ... ve ...'ın bozma üzerine yapılan yargılanmaları sonunda; beraetlerine dair, ... Ağır Ceza Mahkemesinden verilen 14.11.2007 gün ve 2007/142 Esas, 2007/217 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların işlediği iddia edilen denetim görevini ihmal ederek zimmete neden olma suçu için 765 sayılı Yasanın 203/1 maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, suçun işlendiği Ağustos 2001 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 21/12/2011 tarihinde oybirliğiyle karar verildi.
