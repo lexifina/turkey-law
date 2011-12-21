@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2687 E. , 2011/9615 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 236 parsel ve 1474,54 m2, 103 ada 243 parsel ve 6890,39 m2, 236 ada 49 parsel ve 1385,95 m2, 203 ada 64 parsel ve 8295,78 m2, 237 ada 13 parsel ve 1152,96 m2 ile 203 ada 59 parsel ve 4588,09 m2 yüzölçümündeki taşınmazlar ... Tarihi Sit Alanı içinde kaldıklarından ve zilyetlikle iktisaplarının mümkün olmadığından söz edilerek davalı Hazine adına tespit edilmişlerdir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile davacı ... adına tescillerine, taşınmazların beyanlar hanesine "Kocatepe Tarihi Sit Alanı içinde kalmaktadır" şerhinin yazılmasına karar vermiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.12.2011 gününde oybirliği ile karar verildi.
