@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/2483 E. , 2011/5370 K.
+
+"İçtihat Metni"
+
+Sarkıntılık ve şartlı tehdit suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... 2. Asliye Ceza Mahkemesinden verilen 02.03.2006 gün ve 2005/343 Esas, 2006/100 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa atılı sarkıntılık ve şartlı tehdit suçlarının 765 sayılı ...nın 421/2 ve 188/1. maddelerinde öngörülen cezalarının üst sınırları itibarıyla 765 sayılı ...nın 102/4. maddesine göre 5 yıllık asli zamanaşımına tâbi olduğu, sanığın sorgusunun yapıldığı 12.07.2005 tarihinden itibaren inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı ...nın 7 ve 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca sanık hakkında açılan kamu davalarının zamanaşımı sebebiyle DÜŞMESİNE, 21.12.2011 tarihinde oybirliği ile karar verildi.
