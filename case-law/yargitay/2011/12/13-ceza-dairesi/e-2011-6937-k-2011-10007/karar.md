@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/6937 E. , 2011/10007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık-Cürüm Eşyasını Bilerek Satın Almak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müştekinin suç tarihinde içindeki kolonya ve malzemeleriyle birlikte çalınan kamyonunun olaydan 2 ay sonra ... Vezirköprü ilçesinde bulunup müştekiye teslim edildiğinin müşteki beyanından anlaşıldığı, müştekinin aşamalarda alınan beyanlarından kamyonu ne şekilde parkedip bıraktığının ( aracın kilitli olup olmadığı, kapısının ve kilidinin sağlam ve muhkem olup olmadığının ) net anlaşılamadığı, kamyonun bulunup kamyon üzerinde ne soruşturmada ne de kovuşturmada herhangi bir inceleme ve araştırma yapılmadığı, hırsızlık eyleminden itibaren ancak 52 gün sonra çalınan kamyonun kasasında bulunan malzemelerden kolonyaların sanıklar tarafından piyasaya satılmaya çalışılırken yakalandığı, "şüpheden sanık yararlanır" genel hukuk ilkesi de gözönüne alındığında sanıkların eyleminin hırsızlık suçunu değil, 765 sayılı TCK'nın 512/1.maddesinde tanımlanan suçu oluşturduğunun kabulü gerekeceği düşünüldüğünden, sanık ... yönünden eylemi 765 sayılı TCK'nın 493/1 maddesi kapsamında kabul eden tebliğnamedeki görüş benimsenmemiştir.
+Sanıkların eylemlerine uyan 765 sayılı TCK’nın 512/1. maddelerinde tanımlanan suçların aynı Yasanın 102/4.maddesine göre 5 yıllık asli dava zamanaşımı süresine bağlı olup sanıkların hükümlülüğüne karar verildiği 20.02.2006 tarihinden incelemenin yapıldığı tarihe kadar zamanaşımını kesen herhangi bir işlem yapılmadan bu sürenin geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafiilerinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK'nın 223/8 maddesi gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
