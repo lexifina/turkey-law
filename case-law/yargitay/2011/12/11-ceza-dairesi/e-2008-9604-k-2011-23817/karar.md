@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/9604 E. , 2011/23817 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Lehe olduğu değerlendirilerek, 765 sayılı TCK'nun 504/1,80,522/1,59/2.mad.uyarınca 3 er yıl 2 şer ay 15 er gün hapis,64.166 şar YTL adli para cezası ile cezalandırılmalarına,5237 sayılı TCK'nun 54/1 maddesi uyarınca emanete kayıtlı suç konusu eşyaların zoralımına,
+
+Sanık ... müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi gereğince REDDİNE karar verilip incelenerek gereği görüşüldü.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen "dolandırıcılık" suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların mahkümiyetlerine karar verildiği 30.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/4 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
