@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2009/19585 E. , 2011/26627 K.
+
+"İçtihat Metni"
+Kaçakçılık suçundan sanık ...'ün, 4926 sayılı Kaçakçılıkla Mücadele Kanununun 4/a-4.maddesi delaleti ile aynı kanunun 4/a-2, 4/3.maddeleri uyarınca 328,1 yeni Türk lirası adli para cezası ile cezalandırılmasına dair Marmaris 1. Asliye Ceza Mahkemesinin 27.03.2007 tarihli ve 2004/526 esas, 2007/1385 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 02.11.2009 gün ve 61465 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 20.11.2009 gün ve KYB. 2009-254882 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre, sanığın kayden 20.08.1987 doğumlu olması, mahkemesince de suç tarihinin 30.09.2004 kabul edilmesi karşısında, suç tarihinde 18 yaşını ikmal etmediği anlaşılan sanık hakkında, 5237 sayılı Türk Ceza Kanununun yaş küçüklüğüne dair indirim maddelerinin lehine uygulanmamasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Tazmini nitelikteki para cezalarından yaş küçüklüğü nedeniyle indirim yapılmasına yasal olanak bulunmadığından, Yargıtay Cumhuriyet Başsavcılığının yerinde görülmeyen kanun yararına bozma istemini içerir ihbarnamesinin REDDİNE, 21.12.2011 gününde oybirliğiyle karar verildi.
