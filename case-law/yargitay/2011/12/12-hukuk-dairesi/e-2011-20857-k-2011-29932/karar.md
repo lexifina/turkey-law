@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2011/20857 E. , 2011/29932 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ödemiş İcra Hukuk Mahkemesi
+TARİHİ : 06/07/2010
+NUMARASI : 2010/183-2010/207
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.05.2011 tarih, 2010/27982 Esas, 2011/8761 Karar sayılı daire i1amının müddeti içinde tashihen tetkiki davalı alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+Ayni haklar bir kimseye bir mal üzerinde doğrudan doğruya hakimiyet sağlayan haklardır. Herkese karşı ileri sürülebilir.İntifa hakkı da ayni haklardandır.Ancak 4721 sayılı Türk Medeni Kanunu'nun 795.'nci maddesinde" İntifa hakkı, taşınırlarda zilyetliğin devri, alacaklarda alacağın devri, taşınmazlarda tapu kütüğüne tescil ile kurulur"amir hükmünü içermektedir. Ödemiş 1. İcra Müdürlüğü'nün 2010/2070 takip sayılı dosyasında takibe konulan Ödemiş 2. Asliye Hukuk Mahkemesinin 17.3.2010 tarihli 2009/147 Es. ve 2010/81 Karar sayılı i1amının konusu imar planına aykırı olarak çekilen ve yasal dayanağı bulunmayan Enerji Nakil Hattının kaldırılmasına yöneliktir. Davacı kurum adına bu hatla ilgili tapuda şerh bulunmadığı için taşınmaz üzerinde ayni bir hakkı yoktur. Meni müdahale kararı taşınmazın aynına ilişkin olmadığından infazı için kesinleşmesine gerek yoktur. Mahkemece, şikayetin açıklanan nedenlerle reddi gerekirken yazılı gerekçeyle kabulü doğru değildir. Dairemizce mahkeme kararının açıklanan nedenlerle bozulması gerekirken onanması doğru olmadığından alacaklı-davalı idare vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Alacaklı-davalı idarenin karar düzeltme isteminin kabulü ile Dairemizin 09.05.2011 tarih ve 2010/27982 Esas, 2011/8761 Karar sayılı onama ilamının kaldırılmasına, Alacaklı-davalı idare vekilinin temyiz itirazlarnın kabulü ile mahkeme kararının yukarıda yazılı nedenlerle iiK 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), 21.12.2011 gününde oybirliğiyle karar verildi.
