@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/9602 E. , 2011/23799 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olanın ve memur olmayanların resmi evrakta sahteciliği
+HÜKÜM : Tüm sanıklar hakkında 765 sayılı TCK'nun 339/1,80,59 maddelerinin uygulanarak sanıkların 2'şer yıl 11'er ay hapis cezası ile cezalandırılmalarına, ayrıca sanıklar ... ve ... hakkında 765 sayılı TCK'nun 339/1,80,59 maddelerinin birer kez daha uygulanarak sanıkların 2'şer yıl 11'er hapis cezası ile birer kez daha cezalandırılmalarına
+
+Bozmaya uyularak, toplanan deliller karar yerinde incelenip, sanıklara yüklenen memurun resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfının tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7. ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanıklar müdafiilerinin eksik inceleme yapıldığına ve delilerin yetersiz olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasa uygun bulunan hükümlerin istem gibi ONANMASINA, 21.12.2011 gününde oybirliğiyle karar verildi.
