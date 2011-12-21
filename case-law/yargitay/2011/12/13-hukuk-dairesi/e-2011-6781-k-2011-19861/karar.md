@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2011/6781 E. , 2011/19861 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, davalı abonenin işlettiği “Marco Polo Tatil Köyünde” kullanılan kuyu atıksu bedelinin ödenmediğini, toplam 344.454.44.TL alacağın tahsili için başlattığı icra takibine davalının haksız itiraz ettiğini belirterek vaki itirazın iptaline karar verilmesini istemiştir.
+Davalı, kanalizasyon bağlantısı olmadığını, kendi kuyusundan çıkan su ile bahçe suladığını belirterek davanın reddine karar verilmesini dilemiştir.
+Mahkemenin, davanın ve davalının tazminat isteminin reddine dair 28.10.2004 tarih ve 2004/128 Esas 2004/589 Karar sayılı kararının taraflarca temyizi üzerine “...Davacı Birlik, yasa ile kurulmuş mahalli bir kamu tüzel kişisidir. Gatabın davalı şirket ile sözleşme yapması, yasadan doğan bir yetki kullanımıdır. Davacı Birlik, yasa ve tüzük gereği tarifeler yönetmeliği hazırlamıştır. Atıksu bedeli istemekte haklıdır. Taraf delilleri toplanmak suretiyle Yargıtay ve taraf denetimine elverişli bilirkişi incelemesi yapılarak, yasa ve yönetmelik hükümleri gözetilerek hasıl olacak sonuca uygun bir karar verilmesi” gerektiğinden bahisle Dairemizce davacı yararına bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulü ile 10.551.00.TL üzerinden takibin devamına ve bu miktar üzerinden %40 icra inkar tazminatının davalıdan tahsiline karar verilmiş; hüküm, taraflarca temyiz edilmiştir
+1-Mahkemenin 28.10.2004 tarih ve 2004/128 Esas 2004/589 Karar sayılı ilk kararında davanın reddine ilişkin kurulan hükmün taraflarca temyizi üzerine Dairemizin 26.01.2006 tarih ve 2005/16164 Esas 2006/741 Karar sayılı ilamı ile davalının temyiz itirazlarının reddine, atıksu bedeli talep edilebileceği yönünde davacı yararına hükmün bozulması üzerine, mahkemece bozma ilamına uyulmasına karar verilmiştir. Bu husus davacı yararına usulü kazanılmış hak niteliğindedir. Hal böyle olunca temyize konu kararda, yasa ve yönetmelik hükümlerine göre istenebilecek atıksu bedeli hesaplanarak sonuca uygun bir karar verilmesi gerekirken, usulü kazanılmış hak ilkesi gözardı ederek bahçe sulamada kullanılan su hariç tutularak kuyu suyundan kanalizyona bağlandığı tespit edilen ve yüzme havuzunda kullanılan kısım yönünden davanın kısmen kabulü ile 10.551.00.TL' nın davalıdan tahsiline karar vermiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle hükmün davacı yararına BOZULMASINA, 2.bent gereğince tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, 26.12.2011 gününde oybirliğiyle karar verildi.
