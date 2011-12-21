@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/17857 E. , 2011/23813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Yasasına Muhalefet
+HÜKÜM : 1- Sahte belge kullanmak suçundan; 213 sayılı Yasanın 359/b-1 ve 5237 sayılı TCK.nun 62/1. maddesi gereğince 15 ay hapis cezasının TCK.nun 51/1 maddesine göre ertelenmesine (ayrıca TCK.nun 53. maddesi)
+2- Defter ve belgeleri ibraz etmemek suçundan; 213 sayılı Yasanın 359/a-2 ve 5237 sayılı TCK.nun 62/1. maddesi gereğince 5 ay hapis cezasının TCK.nun 51/1. maddesine göre ertelenmesine
+
+Ceza Genel Kurulunun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere 2005 yılında birden fazla sahte fatura düzenleyen sanık hakkında anılan yıldaki filleri nedeniyle teselsül hükümlerinin uygulanması ve zararın ağırlığı, fatura sayısı, suçun işlenmesindeki özellikler ile kastın yoğunluğu dikkate alınarak temel cezanın alt sınırdan ayrılarak belirlenmesi gerektiği gözetilmeden yazılı şekilde eksilk ceza tayini isabetsizlikleri aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen 2005 yılında sahte fatura düzenlemek ve defter ve belgeleri gizlemek suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 21.12.2011 gününde oybirliğiyle karar verildi.
