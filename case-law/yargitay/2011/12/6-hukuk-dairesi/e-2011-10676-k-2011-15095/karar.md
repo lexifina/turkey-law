@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/10676 E. , 2011/15095 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığın giderilmesine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar ..., ..., ... ve ... vekili tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. Davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımızda; Dava konusu ve satışına karar verilen taşınmazın paydaşı ... mirasçıları ..., ... ve ... davada taraf değildir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK.nun 27. Maddesi hükmüne göre davanın tarafları, müdahiller kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Mahkemece duruşma gününden haberdar edilmek suretiyle bu hakkın ilgililere tanınması gerekir. Yargılamada asıl olan tarafların huzuru ile yargılamanın yürütülmesidir. Bu durumda adı geçen paydaşların yöntemine uygun şekilde davaya dahil edilmesi sağlanarak taraf teşkilinin sağlanması ve ondan sonra işin esasına girilerek bir karar verilmesi gerekirken, noksan taraf teşkili ile yazılı şekilde karar verilmesi doğru olmayıp, hüküm bu nedenle bozulmalıdır
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.12.2011 tarihinde oybirliğiyle karar verildi.
