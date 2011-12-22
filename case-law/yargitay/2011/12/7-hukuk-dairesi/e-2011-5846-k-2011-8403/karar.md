@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2011/5846 E. , 2011/8403 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Kural olarak tespit davasının dinlenebilmesi için genel dava şartlarından başka iki özel koşula daha ihtiyaç vardır. Özel koşulların ilki, tespit davasının konusunu ancak bir hukuki ilişkinin oluşturabileceğidir. Gerçekten tespit hükmü, hak ve alacakların doğduğu hukuki ilişkinin mevcut olup olmadığını tespit etmekte olup, miktarları hakkında bir şey içermez. Bu nedenle uygulamada, konusu yalnızca maddi vakıa ya da vakıalar olan tespit davalarının dinlenemeyeceği sonucuna varılmıştır. Kural olarak, maddi vakıa ya da vakıalar ancak hukuki bir ilişki ile birlikte tespit davasına konu olabilirler. İkinci koşul; davacının sözünü ettiği hukuki ilişkinin mevcut olup olmadığının hemen tespitinde hukuki bir yararı bulunmalıdır. Hukuki yarar koşulu, tespit davasını hükme bağlayan tüm yasalarda öğretide ve uygulamada kararlılıkla aranmaktadır.
+Öte yandan, bir hukuki ilişkinin hemen tespitinde, hukuki yararın varlığının kabul edilebilmesi için de şu üç koşulun birlikte olması zorunludur.
+a)Davacının bir ... veya hukuki durumunun halihazır bir tehlike ile ciddi biçimde tehdit edilmiş olması,
+b)Bu ciddi tehdit sebebiyle davacının hukuki durumunun tereddüt ya da belirsizlik içinde olması,
+c)Tespit hükmünün bu tehlikeyi ortadan kaldıracak nitelikte olması,
+
+Açıklanan nedenlerle davacının hukuki korunma (himaye) ihtiyacını başka bir vasıta ile tamamen tatmin edebilmesini mümkün olduğu hallerde, hukuki ilişkinin soyut tespitinde hukuki yararının bulunmadığı, bu nedenle tespit davası açamayacağı kuşkusuzdur.
+Kural olarak; eda davası açılmasının mümkün olduğu hallerde tespit davası açılmasında hukuki bir yararın bulunmadığı kabul edilmektedir. Sözü edilen kuralın ayrık hali olarak eda davası ile elde edilecek tespit hükmünün kapsamı, tespit davası ile elde edilecek tespit hükmünün kapsamından daha dar ise, eda davası açılması mümkün olmasına rağmen, eda davasından bağımsız olarak ayrı bir tespit davası açılabileceği de öğretide ve uygulamada kararlılık kazanmıştır.
+Az yukarıda genel dava şartlarından ayrık olmak üzere tespit davasına özgü koşulların mahkemece resen gözetilmesi zorunludur. Bu hukuksal olguların ışığı altında duraksamasız belirtmek gerekirse hukuki yarar dava koşuludur.
+Somut olaya gelince; Mersin ili Yenişehir ilçesi 5450 ada 11 parsel üzerinde bulunan evin davacı tarafından yapıldığını tespiti istenilmiştir. Dosya kapsamına göre bu yerlerle ilgili ortaklığın giderilmesi davası veya idare tarafından kamulaştırma davasının bulunmadığı anlaşılmaktadır.
+Hal böyle olunca; mahkemece hukuki yarar bulunmadığı gerekçesiyle davanın reddine karar verilmesi gerekriken, işin esası incelenerek yazılı şekilde hüküm kurulması isabetsiz, davalı ...'nın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de sair yönlerin incelemesine şimdilik yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 22.12.2011 gününde oybirliği ile karar verildi.
