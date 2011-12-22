@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6051 E. , 2011/23905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 355. md. 2 ay hapis ve 489 YTL A.P.C
+
+29.04.2006 gün ve 26153 sayılı Resimi Gazete'de yayımlanarak yürürlüğe giren 5490 sayılı Yasanın 67/1 maddesindeki “gerçeğe aykırı yerleşim yeri ve cüzdan talep belgesi veren köy veya mahalle muhtarları ile her hangi bir işlem sebebiyle nüfus müdürlüğüne gerçek dışı beyanda bulunanlar ve bunlara tanıklık edenler......cezalandırılır” şeklindeki hüküm karşısında tebliğnamedeki göreve ilişen bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “şahadetname niteliğindeki belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan 05.10.2006 mahkumiyet tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 22.12.2011 gününde oybirliğiyle karar verildi.
