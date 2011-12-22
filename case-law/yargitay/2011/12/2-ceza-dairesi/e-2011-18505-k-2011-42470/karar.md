@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2011/18505 E. , 2011/42470 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2009/246959
+MAHKEMESİ : Şarköy Sulh Ceza Mahkemesi
+TARİHİ : 21/05/2009
+NUMARASI : 2009/78 (E) ve 2009/139 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında hükmolunan cezanın miktarı itibariyle tebliğnamedeki red düşüncesine katılınmamış, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-) 5237 Sayılı TCK.nun 61/9.maddesinde belirtilen adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da, hapis cezasının üst sınırından fazla olamaz şeklindeki düzenlemenin suç tarihinden sonra 19.12.2006 tarihinde 5560 Sayılı kanunla yürürlüğe girdiği, suç tarihinde ise 5237 Sayılı TCK.nun 52/1.maddesi uyarınca temel adli para cezasının alt sınırının 5 gün olduğu gözetilmeden, hükmün gerekçe kısmında temel cezanın alt sınırdan verildiği belirtilmek suretiyle, seçimlik hapis cezasının alt sınırına eşit bir uygulama yapılmak suretiyle sanık hakkında fazla ceza tayini,
+2-) İddianamede sanığın katılana yönelik tek bir hakaret eyleminden söz edilerek dava açılmasına karşın 5237 sayılı TCK’nun 43. maddesi uyarınca ek savunma hakkı verilerek uygulama yapılması suretiyle 5271 sayılı CMK’nun 225. maddesine aykırı olarak yazılı şekilde hüküm kurulması,
+3-) Sanığın adli sicil kaydına göre sabıkasız olduğu dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir
+araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda katılanın tazminat istemi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen suçtan doğan ve hakimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231.maddesinin 6.fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “mağdurun zararının giderilmediği” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 22.12.2011 gününde oybirliğiyle karar verildi.
