@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/11764 E. , 2011/13962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava orman olduğu gerekçesi ile tapusu iptal edilen taşınmaz nedeniyle açılan tazminat istemine ilişkindir. Dava dosyası temyiz incelemesi için dairemize gönderilmişse de 2797 sayılı Yargıtay Yasası'nın 6110 sayılı Yasa'nın 8. maddesi ile değişik 14. maddesinin g fıkrasında Özel kanunlardan doğan ve ayın davası açılması imkanı bulunmayan durumlarda açılan tazminat davaları ile 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 186. maddesi hükmünden yararlanılmak suretiyle tazminata dönüştürülen davalara ilişkin olarak verilen hüküm ve kararların temyiz incelemesi ayın uyuşmazlığını inceleyecek dairece yapılacağının belirtildiği ve yine 6110 sayılı Yasa'nın geçici 1. maddesinin 2. fıkrası uyarınca, iş bölümüne ilişkin Yargıtay Büyük Genel Kurulu kararının Resmi Gazetede yayımlanmasını izleyen ay başı itibariyle, daha önce başka dairelerde görülmekte olupda dairesi değiştirilen dava dosyalarının mevcut halleriyle ilgili daireye gönderileceği hükme bağlanmakla temyiz inceleme görevi Yargıtay 20. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle karar düzeltme talebinin incelemesi için dosyanın Yargıtay 20. Hukuk Dairesi Başkanlığına gönderilmesine 22/12/2011 gününde oybirliğiyle karar verildi.
