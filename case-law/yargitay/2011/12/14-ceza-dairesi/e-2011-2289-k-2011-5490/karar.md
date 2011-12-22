@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/2289 E. , 2011/5490 K.
+
+"İçtihat Metni"
+
+Alenen hayasızca vaz'u harekette bulunma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Aydın 1. Asliye Ceza Mahkemesinden verilen 02.02.2006 gün ve 2004/896 Esas, 2006/95 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan alenen hayasızca vaz'u harekette bulunma suçunun 765 sayılı TCK.nun 419. maddesinde öngörülen cezasının üst sınırı itibarıyla lehe olan aynı Kanunun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımı süresine tâbi olduğu, sanığın mahkemece sorgusunun yapıldığı 06.09.2004 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 22.12.2011 tarihinde oybirliğiyle karar verildi.
