@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/4374 E. , 2011/7836 K.
+
+"İçtihat Metni"Davacı ... Gıda İnş.Petrol ve Tekstil Ürünleri San.Tic.A.Ş. ile davalılar 1-...2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... 13-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 03.10.2006 gün ve 2003/1379-2006/804 sayılı hükmü bozan Dairemizin 09.04.2009 gün ve 2008/6334-2009/2043 sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 5,90 TL red harcının karar düzeltme isteyen davalı ...'a yükletilmesine, 22.12.2011 gününde oybirliğiyle karar verildi.
