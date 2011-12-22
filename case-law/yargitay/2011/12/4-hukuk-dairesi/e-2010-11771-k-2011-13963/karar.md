@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/11771 E. , 2011/13963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... ve diğeri aleyhine 08/05/2003 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/06/2009 günlü kararın Yargıtay’ca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan davalı ...'ın temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı ...'ın temyiz itirazları reddedilmelidir.
+2-Davalı ...'nin temyiz itirazına gelince; HUMK'nun 5219 sayılı yasa ile değişik 427. maddesi uyarınca davanın ya da mahkemece kabul edilen bölümünün 1.400,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda, davalı ... aleyhine 500 TL manevi tazminata hükmedilmiş olmasına göre; temyiz incelemesi yapılmasına, hukuken olanak bulunmamaktadır. Şu durumda, davalının temyiz inceleme isteği reddedilmelidir.
+SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenlerle davalı ...'ın temyiz itirazlarının reddiyle hükmün ONANMASINA (2) sayılı bentte gösterilen nedenle, davalı ...'nin temyiz dilekçesinin reddine ve aşağıda yazılı onama harcının temyiz eden davalı ...'a yükletilmesine, peşin alınan harcın bundan mahsubuna ve davalı ...'den peşin alınan harcın istek halinde geri verilmesine 22/12/2011 gününde oybirliğiyle karar verildi.
