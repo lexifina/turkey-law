@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6129 E. , 2011/8366 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhtesatların aidiyetinin tespiti istemine ilişkindir.
+Dava konusu 143 ada 7 parsel sayılı taşınmazın sadece davalılar adına tapuda kayıtlı olduğu, davacıların tapuda paydaş olmadıkları gibi dava konusu taşınmaz hakkında açılmış ortaklığın giderilmesi davasının da bulunmadığı dikkate alındığında davacının bu davayı açmakta hukuki yararının olmadığı kuşkusuzdur. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 10,50 TL harcın istek halinde ilgililerine iadesine, 22.12.2011 gününde oybirliği ile karar verildi.
