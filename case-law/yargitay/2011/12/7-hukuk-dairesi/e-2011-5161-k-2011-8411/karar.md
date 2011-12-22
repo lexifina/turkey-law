@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/5161 E. , 2011/8411 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+Mahkemece yasal sürede açılmadığı gerekçesiyle davanın reddine karar verilmiş ise de varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+HUMK'un 567/2.maddesinde ön görülen on günlük dava açma süresi, ortaklığın giderilmesi davasına bakan mahkemenin açılacak tespit davasını bekletici mesele (ön sorun) yapıp yapmaması yönünden mahkemeyi bağlayıcı bir süredir. Taşınmaz üzerindeki muhdesatın kendisi tarafından meydana getirildiğini öne süren taşınmaz paydaşlarının ortaklığın giderilmesi davası sonuçlanıp kesin hükme bağlanıncaya kadar bu maddede öngörülen süre ile bağlı olmaksızın her zaman için dava açma ... mevcuttur. Hemen belirtmek gerekir ki, dava on günlük süreden sonra açılmış olsa dahi hakim, açılmış davayı bekletici mesele yapabilir.
+Hal böyle olunca, mahkemece davanın esasına girilmesi, taraflarca gösterilen ve gösterilecek tüm delillerin toplanarak sonucuna uygun bir karar verilmesi gerekirken yasada öngörülen sürenin niteliğinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 22.12.2011 gününde oybirliği ile karar verildi.
