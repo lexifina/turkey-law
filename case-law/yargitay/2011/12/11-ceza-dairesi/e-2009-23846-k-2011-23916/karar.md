@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/23846 E. , 2011/23916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların, 765 S.Y.nın 350/, 80. mad. göre 1 yıl 2 ay hapis cezası ile cezalandırılmalarına. 765 S.Y.nın 333, 80. maddelerine göre 1 yıl 2 ay hapis ve 252 YTL APC ile cezalandırılmalarına ve 765 S.Y.nın 71. Maddesine göre verilen cezalar toplanarak sanıkların 2 yıl 4 ay hapis ve 252 YTL APC ile cezalandırılmalarına.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen “ruhsatnamede ve mühürde sahtecilik” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 24/01/2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 22.12.2011 gününde oybirliği ile karar verildi.
