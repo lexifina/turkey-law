@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2010/6485 E. , 2011/14401 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 20.10.1984 tarihinde 1 gün süreli çalıştığının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davacı vekili ve davalılardan ... tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dosyadaki yazılara, toplanan delillere, kararın dayandığı kanuni gerektirici nedenlere ve özellikle Kurum kayıtlarına 26.10.1984 tarih ve 128135 kayıt numarası ile giren sigortalı işe giriş bildirgesine göre davacının "14788.61.01" sicil sayılı işyerinde 20.10.1984 tarihinde çalışmaya başladığı ve 20.10.1984-30.11.1984 tarihleri arasında geçen 30 günlük sigortalı çalışmasının dönem bordrosu ile Kuruma bildirilerek priminin ödendiği, davacının hizmet döküm cetvelinde sigortalılık başlangıç tarihinin 20.10.1984 olarak yeraldığı ve böylece davacının sigortalılık başlangıç tarihinin Kurum tarafından da 20.10.1984 olarak kabul edildiği, Kurumun 5.1.2009 gün ve 824 sayılı yazısı ile davacının yaşlılık aylığı talebini 20.10.1984 sigortalılık başlangıç tarihine göre 22.9.2008 tarihli yaşlılık aylığı yazılı istek tarihinde 25 yıl sigortalılık süresinin dolmadığı gerekçesiyle reddettiği, Kurumun yaşlılık aylığını red sebebinin sigortalılık başlangıç tarihinin 20.10.1984 olmadığına değil 25 yıllık sigortalılık süresinin dolmaması hukuksal nedenine dayalı olduğu ve böylece Kurumun sigortalılık başlangıç tarihine ilişkin bir uyuşmazlık çıkarmadığı, davacının sigortalılık başlangıç tarihinin tespitine yönelik dava açmakta hukuki yararının bulunmaması nedeniyle davanın reddi kararının sonuç itibariyle doğru olduğu anlaşılmasına göre, davacı ve davalı ...'in yerinde olmayan tüm temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, 22.12.2011 gününde oybirliğiyle karar verildi.
