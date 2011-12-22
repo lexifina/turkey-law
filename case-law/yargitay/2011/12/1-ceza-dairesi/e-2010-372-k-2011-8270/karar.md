@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/372 E. , 2011/8270 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/283805
+
+...'i kasten öldürmeye teşebbüsten, ...'ü de olası kastla yaralamaktan ve izinsiz silah taşımaktan sanık ..., ...'i kasten öldürmeye teşebbüs suçuna iştirakten sanık ...'un yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 15/04/2009 gün ve 315/97 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafiileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürmeye teşebbüs ve sanık ...'in kasten insan öldürmeye teşebbüse yardım suçlarında cezayı azaltıcı tahrik ve takdiri indirim sebebinin, sanık ...'in olası kastla yaralama, 6136 sayılı Yasaya muhalefet suçlarında cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin sübuta, suç vasfına, haksız tahrik nedeniyle yapılan indirimin az olduğuna, kısa süreli hapis cezasının paraya çevrilip ertelenmesi ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine vesaireye, sanık ... müdafiinin sübuta, haksız tahrik nedeniyle yapılan indirimin az olduğuna, Cumhuriyet Savcısının sanık ...'in öldürmeye teşebbüse yardım suçunda sübut bulunmadığına, sanık ...'in mağdur ...'a karşı kasten silahla yaralama suçundan hüküm kurulması gerektiğine yönelen ve yerinde görümeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22/12/2011 gününde oybirliği ile karar verildi.
