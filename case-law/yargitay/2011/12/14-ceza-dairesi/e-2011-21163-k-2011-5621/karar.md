@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/21163 E. , 2011/5621 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...'nun yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Manisa 4. Asliye Ceza Mahkemesinden verilen 25.05.2009 gün ve 2009/175 Esas, 2009/386 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hakim tarafından görülerek havale edilen 13.11.2009 tarihli dilekçeleriyle katılan ile vekili şikâyetten vazgeçmiş olduğundan hükümlerin BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davalarının, 5941 sayılı Çek Kanununun 6. ve CMK.nun 223/8. maddeleri gereğince DÜŞMESİNE, Hakimler ve Savcılar Yüksek Kurulunun 08.06.2010 gün ve 536 sayılı Kararı uyarınca Manisa 4. Asliye Ceza Mahkemesi kapatıldığından ve dosyaların diğer 3 mahkeme arasında eşit olarak dağıtılmasına karar verildiğinden dosyanın tevzii edileceği mahkemenin mahallinde belirlenmesine, bu sebeple dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.12.2011 tarihinde oybirliğiyle karar verildi.
