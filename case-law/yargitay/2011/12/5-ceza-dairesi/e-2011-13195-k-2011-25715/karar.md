@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13195 E. , 2011/25715 K.
+
+"İçtihat Metni"
+
+Banka zimmeti suçundan sanık ... ile Banka zimmetine ve Özel belgede sahteciliğe azmettirme suçlarından sanıklar ... ile ...’in yapılan yargılanmaları sonunda; sanık ...’nin atılı suçtan mahkümiyetine, diğer sanıkların ise atılı suçlardan beraetlerine dair, Muğla 2. Ağır Ceza Mahkemesinden verilen 24/12/2009 gün ve 2009/46 Esas, 2009/381 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili ile sanıklardan ... müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamelerin içeriğine, sevklere, suç tarihine, Yargıtay Ceza Genel Kurulu’nun 08/02/2005 gün ve 2004/5-146 Esas, 2005/7 Karar, 31/05/2005 gün ve 2004/11-158 Esas, 2005/58 Karar, 04/05/2010 gün ve 2009/7-223 Esas, 2010/104 sayılı Kararlarına, temyizlerin kapsamına ve Ceza Dairelerinin görevlerinin tayininde davadaki tavsif esas alınacağı hükmünü amir Yargıtay Kanunu’nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 7. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22/12/2011 tarihinde oybirliğiyle karar verildi.
