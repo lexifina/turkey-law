@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/14019 E. , 2011/13939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret mah.sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 12/07/2011 gün ve 2010/7540-2011/8240 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili ve davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında, özellikle dava konusu alt yapı katılım payı kısmen 10/11/2008 sonrasına ilişkin olsa da imar planının o tarihte henüz kesinleşmemiş olmasına göre tarafların Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 185,00'er TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 38,20 TL'sinin davacıya, 38,20 TL'sinin de davalıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 22/12/2011 gününde oybirliğiyle karar verildi.
