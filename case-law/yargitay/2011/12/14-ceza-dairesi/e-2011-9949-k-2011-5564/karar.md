@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9949 E. , 2011/5564 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ... ile zimmete sebebiyet verme suçundan sanıklar ..., ... ve ...'ün yapılan yargılamaları sonunda; sanık ...'ın atılı suçtan mahkûmiyetine, diğer sanıklar haklarındaki kamu davalarının zamanaşımı nedeniyle ortadan kaldırılmasına dair Karşıyaka 1. Ağır Ceza Mahkemesinden verilen 26.01.2009 gün ve 2003/497 Esas, 2009/24 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianeme içeriğine, sevke, temyizin kapsamına ve Yargıtay Başkanlar Kurulu tarafından hazırlanan ve Yargıtay Büyük Genel Kurulunca onaylanıp 02.06.2011 tarih ve 27652 sayılı Resmi Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren iş bölümü kararına ve Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.12.2011 tarihinde oybirliğiyle karar verildi.
