@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/19409 E. , 2011/5512 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ... ve tüzel kişi ... Bilgisayar San. ve Ltd. Şti'nin yapılan yargılamaları sonunda; tüzel kişi şirketin beraatine, sanık ...'nun atılı suçtan mahkûmiyetlerine dair Konya 9. Asliye Ceza Mahkemesinden verilen 31.12.2008 gün ve 2008/463 Esas, 2008/1260 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... tüzel kişi yetkilisi tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ...'nun tüzel kişi yetkilisi olarak tüzel kişi hakkında verilen kararı temyizde hukuki yararı olmadığı gibi hükmün gerekçesine yönelik bir temyizi de bulunmadığından, bu karara yönelik temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddeleri uyarınca reddiyle, incelemenin sanık ...'nun kendisi hakkında verilen hükme ilişkin temyizi ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.12.2011 tarihinde oybirliğiyle karar verildi.
