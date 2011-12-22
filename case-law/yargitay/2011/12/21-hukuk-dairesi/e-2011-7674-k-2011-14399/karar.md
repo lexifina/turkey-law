@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2011/7674 E. , 2011/14399 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+KARAR
+Gerekçeli kararın, davalılardan ...'ye 7201 sayılı Yasa'nın 35.maddesine göre tebliğ edildiği belirtilerek dava dosyası temyiz incelemesi yapılmak üzere Dairemize gönderilmiş ise de gerekçeli kararın davalıya yöntemince tebliğ edilmediği anlaşılmaktadır.
+11.01.2011 tarih ve 6099 Sayılı Yasa'nın 9.maddesi ile değişik 7201 Sayılı Yasa'nın 35.maddesine göre kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimsenin adresini değiştirmesine rağmen yenisini hemen tebliği yaptırmış olan kaza merciine bildirmemesi nedeniyle eski adrese çıkarılan tebliğlerin muhataba yapılmış sayabilmesi için, tebligat çıkarılan adreste daha önce kanunun gösterdiği usullere göre tebliğ yapılmış olması ve adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi gerekir.
+Davalı ...'ye bu aşamaya değin yöntemince tebliğ yapılmadığı gibi 35.maddeye göre tebliğ yapılan adres, adres kayıt sisteminde yer alan adres olmadığından tebligatın yöntemince yapıldığı söylenemez. Öte yandan, rücuan tazminat istemine ilişkin ... İş Mahkemesinin 2010/591-908 E.K. sayılı gerekçeli kararı da davalıya ilanen tebliğ edilmiştir.
+Bu nedenlerle, davalı ...'in ( TC-... ) adres kayıt sisteminde yerleşim yeri adresinin olup olmadığı araştırılarak bulunduğu takdirde tespit edilecek bu yeni adrese, bulunmadığı takdirde dosyada yer alan "Batıkent Mah.Karacan Sokak No:38/3 ...", "... Köyü Merkez / ...", "... Mah.... Cad.No:20 ...", " Alt İş Merkezi 3.Kat Ekşi İnşaat Söke/...", " İstiklal Mah.... Sk.Özer İşhanı No.21 ( 5/220) ", "... İkizdere Bayırköy" adreslerinden tebligata yarar adresi belirlenerek bu bu adrese, bulunamadığı takdirde gerekçeli karar davalı ...'ye ilanen tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere,
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.12.2011 gününde oybirliğiyle karar verildi.
