@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/7672 E. , 2011/23882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 1) 2002 takvim yılındaki eylemi nedeniyle; 213 sayılı Yasanın 359/b-1, 5237 sayılı TCK.nun 62. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+2) 2003 takvim yılındaki eylemi nedeniyle; 213 sayılı Yasanın 359/b-1, 5237 sayılı TCK.nun 62. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair
+
+Yasal koşulları bulunmadığından sanık müdafiinin vaki duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi gereğince reddine karar verilerek, yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “2002 ve 2003 takvim yıllarında sahte fatura kullanmak” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 2002 takvim yılındaki suç için 01.05.2003, 2003 takvim yılındaki suç için 26.01.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye
+dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki anılan suçlardan açılan kamu davalarının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 22.12.2011 gününde oybirliği ile karar verildi.
