@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2011/11114 E. , 2011/15480 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalılar ... ve ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... beldesi 281 ada 1 nolu parselin kesinleşen oman sınırları içerisinde kaldığı ve fiilen orman sayılan yerlerden olduğu iddiasıyla tapusunun iptali ile orman niteliğiyle Hazine adına tapuya tescilini ve davalıların elatmalarının önlenmesini istemiştir. Mahkemece; davanın kısmen kabulüne ve dava konusu taşınmazın 03.01.2011 günlü bilirkişi raporunda (A) ile işaretli 408,87 m²'lik kısmı ile (B2) ile işaretli 96,24 m²'lik alanların davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, bu kısımlara davalıların yapmış olduğu el atmalarının önlenmesine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi ile davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan ve fiilen orman olan taşınmazın tapu kaydının iptali ve tescili ile el atmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 20.02.2002 - 20.08.2002 tarihleri arasında ilanı yapılarak kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+1) İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu bölümünün orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacı ... Yönetiminin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA,
+2) Mahkeme hükmü, davalılar ... ve ... vekiline 10.05.2011 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 432. maddesinde öngörülen (15) günlük yasal süre geçirildikten sonra davalılar ... ve ... vekili tarafından 30.05.2011 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İnançları Birleştirme Kararı uyarınca Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: 1) Yukarıda 1. bentte açıklanan nedenlerle; davacı ... Yönetiminin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz eden Orman Yönetimine yükletilmesine,
+2) 2. bentte açıklanan nedenlerle; davalılar ... ve ...’in temyiz dilekçesinin süre yönünden REDDİNE, peşin alınan temyiz harcının istek halinde yatıranlara iadesine 22.12.2011 günü oybirliği ile karar verildi.
