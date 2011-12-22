@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/5630 E. , 2011/23865 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Sarıyer 1. As. C. Mahkemesi )
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 S.K 350/1-3, 59/2, 36/2, 40.mad. uyarınca 10 ay hapis, tutukluluğun mahsubu, müsadere.
+
+1-Kolluk görevlileri tarafından tanzim edilen 25.11.2005 tarihli tutanak kapsamından hakkında başka bir suç nedeniyle yakalama kararı bulunan sanığın, kaldığı mahalle sakinlerine ve bakkala kendisini ... olarak tanıttığı, bu isme düzenlenmiş kimlik belgesi taşıdığı ve kullandığının tespit edildiği, ayrıca belirtilen adrese gidilerek yapılan kimlik kontrolü sonucu suça konu sahte nüfus cüzdanına ulaşıldığının belirtilmiş olması karşısında, 25.11.2005 tarihli tutanağı tanzim eden görevlilerin tanık olarak ayrıntılı beyanları alınarak, suça konu belgeyi sanığın görevlilere ibraz ederek kullanıp kullanmadığının yada belgenin yapılan arama sonucu görevliler tarafından ele geçirilip geçirilmediğinin tespit edilmesi, tanıkların beyanlarına göre suçun işlenme tarihinin kesin ve doğru bir şekilde tespitinin yapılmasından sonra, sanığın eyleminin 25.11.2005 tarihinde yürürlükte olan 5237 sayılı TCK'nun 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturup oluşturmayacağı da değerlendirilerek oluşacak kanaate göre karar verilmesi yerine eksik soruşturma neticesinde 25.11.2005 tarihinde yürürlükte olmayan 765 sayılı TCK'nun 350/1-3. maddesi uyarınca sahte nüfus cüzdanı düzenlemek suçundan mahkumiyetine karar verilmesi ,
+2-Suça konu sahte olarak düzenlenmiş nüfus cüzdanının dosyada delil olarak muhafazası yerine, müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına 22.12.2011 gününde oybirliğiyle karar verildi.
