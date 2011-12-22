@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/2948 E. , 2011/8248 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/09/37406
+
+...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ... ile ...'ün üzerlerine atılı suçtan beraatlerine ilişkin (SİNOP) Ağır Ceza Mahkemesinden verilen 22.10.2008 gün ve 85/105 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Katılanların 6136 sayılı Yasaya aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, katılanlar vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve 6136 Sayılı Yasaya Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar ... ve ...'a atılı eylemlerin suç oluşturmadığı gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya, suç vasfına, tahrikin derecesine vesaireye; katılanlar vekilinin suçun tasarlanarak işlendiğine, tahrik bulunmadığına, takdiri indirim uygulanmaması gerektiğine, sanıklar ... ve ...'un atılı suçlardan cezalandırılmaları gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22.12.2011 gününde oybirliği ile karar verildi.
