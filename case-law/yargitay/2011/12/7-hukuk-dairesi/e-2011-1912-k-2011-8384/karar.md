@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1912 E. , 2011/8384 K.
+
+"İçtihat Metni" Temyiz eden davalılar vekili Av....'ın, ...'e ait vekaletnamesinin dosyada bulunmadığı anlaşılmakla adı geçen vekilin davalı ...'e ait vekaletnamesinin varsa dosyaya konulması, vekaleti bulunmadığının belirlendiği taktirde davalı ...'e 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.12.2011 gününde oybirliği ile karar verildi.
