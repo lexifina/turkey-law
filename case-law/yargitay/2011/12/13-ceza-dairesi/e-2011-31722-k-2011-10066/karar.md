@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/31722 E. , 2011/10066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜLER : ..., ...
+SUÇ : İtimadı suistimal sonucu hırsızlık, hırsızlık malı satın alma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A)Hükümlüler ... ve ... bakımından yapılan incelemede;
+Sanık ...'nin mahkemenin 11.03.2004 tarihli yüze karşı verdiği kararına karşı yöneltmiş olduğu temyiz itirazının, müdafisi tarafından 03.05.2004 tarihinde yapıldığı, sanık ...'ın ise mahkemenin 11.03.2004 tarihli kararının kendisine 11.08.2004'te tebliğ edilmesine rağmen temyiz isteminde bulunmadığı anlaşılarak yapılan incelemede;
+Hükümlüler ... ve ... hakkında kurulan Hendek Asliye Ceza Mahkemesinin 11.03.2004 günlü, 2001/39-2004/73 sayılı önceki hükmün ... müdafi tarafından süresinden sonra temyiz edildiğinden ve ... tarafından temyiz edilmediğinden kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere, adı geçen hükümlüler hakkındaki kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep halinde yada resen uyarlama yargılamasına konu edilmesinin mümkün olduğu, hükümlüler hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanıklar ..., ..., ..., ... ve ... tarafından temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'nın 22.12.2005 günlü yazısı ile lehe Yasa değerlendirmesi yapılmak üzere mahalline iade edildiği, bozma sonrasında dosyanın yeniden ele alınıp hükümlüler ... ve ... hakkında yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, hükümlüler ... ve ... bakımından yeniden kurulan hükme yönelik temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlüler hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE,
+B) Sanıklar ..., ... ve ... bakımından yapılan incelemede ;
+Sanıkların üzerine atılı hırsızlık ve suç eşyasını kabul etmek suçları için öngörülen cezanın türü ve üst sınırına göre, 765 sayılı Yasanın 102/4 ve 104/2 maddelerinde belirtilen 7 yıl 6 aylık uzatılmış zamanaşımının, suç tarihi olan 25.12.2000 tarihinden inceleme tarihine kadar geçmiş bulunması;
+Bozmayı gerektirmiş, sanıklar savunmanlarının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 22.12.2011 tarihinde oybirliğiyle karar verildi.
