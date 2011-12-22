@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2011/17996 E. , 2011/17501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şekilde silahla ateş etme
+HÜKÜM : Hükmün açıklanmasının geri bırakılması ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+5271 sayılı CMK.nun 231/12. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararlar itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından; müsadere kararı verilmesinin de hükme temyiz kabiliyeti kazandırmayacağından malen sorumlunun temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), mercide yanılma nedeniyle CMK.nun 264. maddesi gözetilerek malen so- rumlu ...'nın isteminin itiraz olarak kabulü ile gereğinin mahallinde yerine ge- tirilmesi için dosyanın Yargıtay C.Başsavcılığına tevddine, 22.12.2011 gününde oybir- liğiyle karar verildi.
