@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/4452 E. , 2011/7827 K.
+
+"İçtihat Metni"Davacı ... Mimarlık Müh. Tur. İnş. San. Tic. A.Ş. ile davalı ... Konut Yapı Kooperatifi arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 16.12.2005 tarih ve 2001/9-2005/434 sayılı hüküm duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+K A R A R -
+... Cumhuriyet Başsavcılığı'nın 08.03.2002 tarih 2000/5520 Hz- 2002/699 Esas- 2002/47 iddianame sayılı iddianamesiyle davalı kooperatifin eski yöneticileri olan ..., ... ve ... hakkında ihtilasen zimmet, evrakta sahtecilik ve görevi kötüye kullanmak suçlarından dolayı ... Ağır Ceza Mehkesince dava açılmış olduğundan, anılan dava dosyasının mahkemesinden istenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.12.2011 gününde oybirliğiyle karar verildi.
