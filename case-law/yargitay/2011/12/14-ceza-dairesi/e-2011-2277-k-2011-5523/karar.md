@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/2277 E. , 2011/5523 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli CD satmak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çorlu Sulh Ceza Mahkemesinden verilen 18.04.2006 gün ve 2004/1267 Esas, 2006/369 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenen müstehcen içerikli CD satmak suçunun 765 sayılı TCK.nın 426/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4. maddesine göre 5 yıllık asli zamanaşımına tâbi olduğu, sanığın mahkûmiyetine dair 18.04.2006 tarihli hükümden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 22.12.2011 tarihinde oybirliğiyle karar verildi.
