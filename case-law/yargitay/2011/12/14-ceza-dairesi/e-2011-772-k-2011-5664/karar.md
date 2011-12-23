@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/772 E. , 2011/5664 K.
+
+"İçtihat Metni"
+
+Zorla kaçırıp alıkoyma ve mesken masuniyetini ihlal suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bursa 5. Ağır Ceza Mahkemesinden verilen 30.12.2005 gün ve 2003/215 Esas, 2004/125 Ek Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan zorla kaçırıp alıkoyma suçundan kurulan hükmün ONANMASINA,
+Sanık hakkında mesken masuniyetini ihlal suçundan kurulan hükmün temyiz incelemesine gelince;
+Sanığa isnat edilen mesken masuniyetini ihlal suçunun kanun maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tabi olduğu, hüküm tarihi olan 30.12.2005 ile inceleme tarihi arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 23.12.2011 tarihinde oybirliğiyle karar verildi.
