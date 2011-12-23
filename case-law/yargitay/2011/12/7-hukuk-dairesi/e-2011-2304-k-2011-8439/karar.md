@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/2304 E. , 2011/8439 K.
+
+"İçtihat Metni" Dava konusu taşınmaza komşu olan Bintosun(Berdav) Köyü 200 ve 203 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2011 gününde oybirliği ile karar verildi.
