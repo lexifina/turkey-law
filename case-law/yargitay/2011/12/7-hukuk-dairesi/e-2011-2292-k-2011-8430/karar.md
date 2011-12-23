@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2292 E. , 2011/8430 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... mirasçıları ile davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Davalı ...'nin 21.04.2005 günlü hükmü temyiz etmediği, mahkemece oluşturulan 20.12.2010 günlü hükümle de Hazine aleyhinde hukuksal bir durum yaratılmadığı anlaşılmıştır. Açıklanan nedenlerle hükmü temyizde hukuksal yararı bulunmayan davalı ...'nin temyiz inceleme isteğinin REDDİNE,
+2-Davalılar ... ... mirasçılarının temyiz itirazlarına gelince ;
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ... ... mirasçılarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 23.12.2011 gününde oybirliği ile karar verildi.
