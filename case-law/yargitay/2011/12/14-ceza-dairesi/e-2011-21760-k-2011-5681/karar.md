@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/21760 E. , 2011/5681 K.
+
+"İçtihat Metni"
+
+Resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ile ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Durağan Sulh Ceza Mahkemesinden verilen 31.05.2007 gün ve 2007/13 Esas, 2007/53 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 06.10.2009 gün ve 2009/4-169 Esas, 2009/223 Karar sayılı ilâmında ayrıntılı olarak açıklandığı üzere 5237 sayılı TCY.nın 230/5. maddesinde düzenlenen resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçunun Anayasa'nın 174. maddesi kapsamında bulunduğu ve bu suçtan kurulan mahkûmiyet hükümlerinin CMK.nın 231. maddesinin 5728 sayılı kanunla değişik 14. fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına konu olamayacağından tebliğnamedeki sanıklar hakkındaki hükümlerin açıklanmalarının geri bırakılıp bırakılmayacağının değerlendirilmesi için bozulmasını isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma , duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıkların temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23.12.2011 tarihinde oybirliği ile karar verildi.
