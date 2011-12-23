@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2008/12169 E. , 2011/24013 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1- 0246198 numaralı çekteki sahtecilik suçundan:TCK.nun 223/2. maddesi gereğince; beraatine.
+2- 02332616 numaralı çekteki sahtecilik suçundan: TCK.nun 204/1, 62, 53/1-a,b,d,e maddeleri gereğince; 1 yıl 8 ay hapis ve yasada sayılı haklardan yoksun bırakılmasına.
+
+1- Beraat kararı verilen 246198 nolu çekle ilgili katılan vekilinin yaptığı itiraza ilişkin yapılan temyiz incelenmesinde;
+Elde edilen ve toplanan delillere, mahkemenin kanaat ve takdire göre katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Yapı Kredi Bankası Cebeci şubesinin 18.04.2003 tarihli Konya 6. İcra Müdürlüğüne gönderdiği yazıya göre, ...'un çekleri imza konusunda ...'a vekalet verdiğine dair şube kayıtlarının bulunmadığının belirtildiği, aynı banka şubesinin 07/07/2005 tarihinde mahkemeye gönderdiği yazıda ise, çek keşide edilmesi için ...'un talimatının bulunduğunun belirtildiği 11/04/2006 tarihli yazıda da, 07/03/2002 tarihinden itibaren ...'un ... tarafından verilen talimat gereğince çek keşide ettiğinin belirtilmesi kaşısında; bankanın ilk yazısı ile sonraki yazıları arasında çelişki doğduğu dikkate alınıp bu çelişki giderilerek, ...'un ... adına çek keşide etmeye yetkili olup olmadığının sorulması, yetki verdiği belirtilen ... isimli kişinin olayla ilgili olarak tanık sıfatıyla dinlenerek, kardeşi ...'a yetki verip vermediği, vermiş ise, hangi çeklerle ilgili yetki verdiği husularının sorulduktan sonra sonucuna göre hukuki durumun takdiri gerektiği gözetilmeden, eksik inceleme ve oluşa uygun olmayan gerekçelerle beraat kararı verilmesi, yasaya aykırı,
+2- Mahkumiyet kararı verilen 232616 nolu çekle ilgili olarak sanık müdafiinin yaptığı itiraza ilişkin olarak yapılan temyiz incelenmesinde;
+Sanığın sabıka kaydındaki mahkumiyet ilamları getirtilerek silinme koşulları oluşup oluşmadığının araştırılması, sonucuna göre, sanık hakkında hükümden sonra 08.02.2008 tarihli Resmi Gazete'de yayımlanarak aynı gün yürülüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi uyarınca; hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, mahkumiyet kararı verilen hükümle ilgili sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.12.2011 gününde oybirliği ile karar verildi.
