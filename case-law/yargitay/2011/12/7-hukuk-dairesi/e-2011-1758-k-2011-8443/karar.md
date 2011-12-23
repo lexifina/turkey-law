@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1758 E. , 2011/8443 K.
+
+"İçtihat Metni" 1-Dava konusu Balıkalan Köyü (Emirler) 296 parsel sayılı taşınmazın tutanak aslı ve dayanağı belgelerin Tapu Sicil Müdürlüğünden davalı ise dava dosyasının getirtilerek dosyaya konulması,
+2-İncelenmesine gerek görülen Asliye Hukuk Mahkemesi’nin 1964/12 Esas, 1968/496 Esas, 1968/198 Esas, 1980/174 Esas sayılı dava dosyaların (görevsizlik kararı ile başka mahkemeleri gitmiş ise gittiği mahkemeden istenerek) getirtilerek dosya arasına konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2011 gününde oybirliği ile karar verildi.
