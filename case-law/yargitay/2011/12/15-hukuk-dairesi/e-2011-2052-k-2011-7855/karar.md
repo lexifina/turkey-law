@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/2052 E. , 2011/7855 K.
+
+"İçtihat Metni"Davacı-k.davalılar 1-... İnş.San.ve Tic.Ltd.Şti. 2-... ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 03.04.2009 gün ve 2002/269-2009/163 sayılı hükmü onayan Dairemizin 15.12.2010 gün ve 2009/5290-2010/6955 sayılı ilamı aleyhinde davalı-k.davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle birleştirilen davada hüküm altına alınan 14.287,00 TL’nin fer’ileriyle birlikte ödenmesi kaydıyla tapu iptâli tescil hükmünün infaz edileceğinin tabi olmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davalı-k.davacıya yükletilmesine, 23.12.2011 gününde oybirliğiyle karar verildi.
