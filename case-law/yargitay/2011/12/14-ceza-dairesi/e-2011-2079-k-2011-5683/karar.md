@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/2079 E. , 2011/5683 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Balıkesir 1. Sulh Ceza Mahkemesinden verilen 15.11.2006 gün ve 2004/1528 Esas, 2006/547 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ...'in Mahkemece verilen 15.11.2006 günlü hükme yönelik 21.12.2006 tarihli temyiz isteminin, süresinde olmadığından bahisle 10.01.2007 gün ve 2004/1528 Esas, 2006/547 Karar sayılı kararı ile reddedildiği ve bu red kararına yönelik herhangi bir temyizinin bulunmadığı anlaşıldığından, incelemenin sanık ...'nın temyiziyle sınırlı olarak yapılmasına karar verilerek gereği düşünüldü:
+Oluş ve kabule göre, suçun kanunda öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nın 102/4. maddesine göre 5 yıllık asli zamanaşımına tâbi olduğu, sanığın mahkumiyetine karar verilen 15.11.2006 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 23.12.2011 tarihinde oybirliğiyle karar verildi.
