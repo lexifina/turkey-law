@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/20751 E. , 2011/9492 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Çek defterini geri vermeme
+Hüküm : Beraat
+
+Çek defterini geri vermeme suçundan sanık ... hakkında Gaziantep 4. Sulh Ceza Mahkemesince 21.09.2007 tarihinde 2007/406 esas ve 2007/550 karar sayı ile 3167 sayılı Kanunun 13/1 ve 5237 sayılı TCK'nın 52. maddeleri uyarınca mahkumiyet kararı verildiği; kararın itiraz edilmeden kesinleştiği; sanık müdafinin iade-i muhakeme talebi üzerine Gaziantep 4. Sulh Ceza Mahkemesince duruşmasız olarak yapılan inceleme sonucu, 25.11.2008 tarihinde, 2008/1080 esas ve 2008/1170 karar sayılı ek kararla yargılamanın yenilenmesine ve sanığın müsnet suçtan beraatine karar verildiği; ek kararın sanık müdafii tarafından temyiz edildiği; Yargıtay Cumhuriyet Başsavcılığınca temyiz isteminin reddi isteğiyle dava dosyasının tebliğname ekinde 25.10.2011 tarihinde Dairemize gönderildiği anlaşılmakla, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayımlanan 23.07.2009 gün ve 2006/65 esas, 2009/114 karar sayılı iptal hükmünün yayımından bir yıl sonra 07.10.2010 tarihinde yürürlüğe girmesinin öngörülmesi karşısında; hükümden önce 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK'un 305. maddesinin 2. bendi gereğince yukarı sınırı 10.000 TL'ye kadar para cezasını gerektiren suçlardan dolayı verilen beraat hükümleri kesin olduğundan, sanık müdafii tarafından yapılan temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE, 23.12.2011 tarihinde oybirliğiyle karar verildi.
