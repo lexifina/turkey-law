@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/2086 E. , 2011/7856 K.
+
+"İçtihat Metni" Davacı-k.davalı ... ile davalı-k.davacılar 1-... 2-... 3-... 4-... 5-... Müdahiller 1-... 2-... 3-... arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 24.11.2008 gün ve 2007/385-2008/553 sayılı hükmü onayan Dairemizin 27.10.2010 gün ve 2009/4021-2010/5786 sayılı ilamı aleyhinde davacı-k.davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle 07.08.1996 tarihli kat karşılığı inşaat sözleşmesinin 10. maddesinde yüklenici ...'ın kooperatife sözleşmeyi devretmesi halinde sorumluluğunun devam edeceğinin kararlaştırılmış olmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacı-k.davalı ...'a yükletilmesine, 23.12.2011 gününde oybirliğiyle karar verildi.
