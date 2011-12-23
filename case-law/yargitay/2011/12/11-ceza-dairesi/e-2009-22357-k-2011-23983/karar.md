@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/22357 E. , 2011/23983 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : ... : Beraat,
+...: 5237 sayılı TCK.nun 158/1-f, 62, 52, 53 maddeleri gereğince 1 yıl 8 ay hapis ve 2.000.00 YTL adli para cezası, belirtilen sürelerde belirtilen haklardan yoksun bırakılma
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, son kesici işlem olan sanık ...'in savunmasının alındığı 05.05.2004, sanık Salim Karaot açısından ise 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımının suç tarihi olan 29.03.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ... müdafii ile O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle sanık ... hakkında TCK.nun 102/4, sanık ... hakkında ise 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 23.12.2011 gününde oybirliği ile karar verildi.
