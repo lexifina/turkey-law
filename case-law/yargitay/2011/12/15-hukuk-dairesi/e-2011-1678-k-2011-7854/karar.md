@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/1678 E. , 2011/7854 K.
+
+"İçtihat Metni"Davacı... ile davalılar 1-..., 2-..., 3-..., 4-..., 5-... Dahili davalılar ... Mirasçıları 6-..., 7-... (... ), 8-..., 9-... Birleşen 2005/437 Esas sayılı davada davacı ... ile davalı ... Birleşen 2006/50 Esas sayılı davada davacı ... ile davalı ... Birleşen 2005/1680 Esas sayılı davada davacı ... ile davalı ... arasındaki davadan dolayı ... 23. Asliye Hukuk Hakimliğince verilen 17.03.2009 gün ve 2005/396-2009/62 sayılı hükmü onayan Dairemizin 15.12.2010 gün ve 2009/5178-2010/6956 sayılı ilâmı aleyhinde davacı-k.davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacı-k.davalı ... 'ye yükletilmesine, 23.12.2011 gününde oybirliğiyle karar verildi.
