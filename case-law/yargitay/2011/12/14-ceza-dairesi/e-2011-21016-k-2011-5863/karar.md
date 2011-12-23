@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/21016 E. , 2011/5863 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ... ve tüzel kişi ... Ltd. Şirketinin yapılan yargılamaları sonunda; sanık ...'nın atılı suçtan mahkûmiyetine, tüzel kişi hakkında ceza verilmesine yer olmadığına dair Bursa 1. Asliye Ceza Mahkemesinden verilen 14.04.2009 gün ve 2009/14 Esas, 2009/475 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi tüzel kişi yetkilisi ve sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Tüzel kişi ... Tekstil Sanayi ve Ticaret Limited Şirketi hakkında verilen ceza verilmesine yer olmadığına dair karara yönelik hükmü temyizde hukuki yararı bulunmadığından tüzel kişi yetkilisinin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca reddiyle, incelemenin diğer sanık hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.12.2011 tarihinde oybirliğiyle karar verildi.
