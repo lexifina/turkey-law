@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/2540 E. , 2011/8414 K.
+
+"İçtihat Metni" Dava konusu 109 ada 161, 133 ada 534 parsel sayılı taşınmazların tutanak asıllarının Tapu Sicil Müdürlüğünden davalı iseler dava dosyalarının mahkemesinden getirtilerek dosya arasına konulması dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2011 gününde oybirliği ile karar verildi.
