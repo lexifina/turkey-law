@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1591 E. , 2011/9781 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 77, 115, 196, 239, 103 ada 156, 104 ada 2, 39, 106 ada 28, 107 ada 3, 110 ada 81, 111 ada 51 ve 112 ada 107 parsel sayılı sırası ile 8864.13 m2, 442.32 m2, 1424.41 m2, 935.30 m2, 1880.47 m2, 6268.41 m2, 8503.68 m2, 1910.20 m2, 6226.45 m2, 2515.85 m2, 6780.16 m2 ve 15801.51 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ...; miras yolu ile gelen hak ve paylaşma nedeniyle taşınmazların kendisine ait olan 1/2 payının adına tescili istemi ile dava açmıştır. Mahkemece 101 ada 239 ve 110 ada 81 parseller ile 112 ada 107 parsel sayılı taşınmazın teknik bilirkişi tarafından düzenlenen raporda (A) harfi ile gösterilen bölümüne yönelik davanın feragat nedeniyle reddine ve bu taşınmazların tespit gibi tesciline; 112 ada 107 parsel sayılı taşınmazın (B) harfi ile gösterilen bölümü ile, 101 ada 77, 115, 196, 103 ada 156, 104 ada 2, 39, 106 ada 28, 107 ada 3 ve 111 ada 51 parsel sayılı taşınmazlar hakkındaki davanın kısmen kabulüne, bu taşınmazların 2/3 payının davalı ..., 1/3 payının ise davacı ... adlarına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.12.2011 gününde oybirliği ile karar verildi.
