@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1747 E. , 2011/8468 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ..., ... ve ... ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanununun 3156 sayılı kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden davalı ...'a hükmün tebliğ edildiği 06.12.2010 günü ile temyiz dilekçesinin mahkemeye verildiği 21.01.2011 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davacı ...'ın süre yönünden temyiz isteminin REDDİNE,
+2-Davalılar ... ... ve ... ...'ın temyiz itirazlarına gelince;
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalılar ... ... ve ... ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 26.12.2011 gününde oybirliği ile karar verildi.
