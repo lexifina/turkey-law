@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2011/10674 E. , 2011/15785 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar ... ve ... tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere ve hükmün dayandığı gerekçelere göre, temyiz eden davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Olayımıza gelince; ortaklığının giderilmesi istenen taşınmaza ait tapunun beyanlar hanesinde A, B, C harfli evlerin paydaşlardan ...'a ait olduğu yazılıdır. Tapuda paydaş olmayan kişilerin dava konusu taşınmaz üzerinde bulunan bütünleyici parçaları yönünden bu kişilere satış bedelinden pay verilemez ve dava dışı işgalci konumundaki şahıslara ait binaların satış bedelinden tenziline şeklinde hüküm kurulamaz. Bu nedenle mahkemece sadece davalılardan ...'a ait olduğu kesin olan taşınmazlar için myukarıda belirtildiği şekilde oran kurularak açıklanan yöntemde satış kararı verilmesi gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ;Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.12.2011 tarihinde oybirliğiyle karar verildi.
