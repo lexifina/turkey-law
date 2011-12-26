@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/21365 E. , 2011/5949 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Eskişehir 3. Asliye Ceza Mahkemesinden verilen 28.04.2009 gün ve 2008/836 Esas, 2009/357 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin Eskişehir 3. Asliye Ceza Mahkemesinden verilen 21.05.2009 gün ve 2008/836 Esas, 2009/357 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükümde, 5271 sayılı CMK.nun 34/2 ve 232/6. maddeleri uyarınca kanun yolu mercii ve başvuru süresinin başlangıcının açıkça belirtilmediği, bu nedenle sanığın temyiz talebinin öğrenme üzerine ve süresinde yapılmış olduğunun kabulü ile Yerel Mahkemenin sanığın temyiz talebinin reddine ilişkin 21.05.2009 gün ve 2008/836 Esas, 2009/357 sayılı Ek Kararı kaldırılarak yapılan inceleme neticesinde gereği düşünüldü:
+Hükümden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.12.2011 tarihinde oybirliğiyle karar verildi.
