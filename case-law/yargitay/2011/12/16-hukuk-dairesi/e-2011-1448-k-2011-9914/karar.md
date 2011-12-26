@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1448 E. , 2011/9914 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememeleri suçundan sanık ...'ın İİK'nun 345/a maddesi gereğince 2 ay hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık müdafii tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179. ve TTK’nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenmesini müteakip şirketin iflasının istenmesi şartlarının doğup doğmadığı saptanmalıdır. Mahkemece borçlu şirkete ait tüm ticari defterler, kayıtlar, bilançolar ve banka hesapları üzerinde birlikte bilirkişi incelemesine tabi tutulmalı, asıl dava dosyası ile birleştirilen dava dosyalarının dayanağını oluşturan icra takiplerindeki borç miktarlarının da yapılacak bilirkişi incelemesinde pasifler hanesine eklenerek şikayet tarihine göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespiti gerekmektedir. Şirketin aktif ve pasif durumunu belirlemekten uzak ve denetime elverişli olmayan yetersiz bilirkişi raporu dayanak yapılarak sanığın cezalandırılmasına karar verilmesi,
+Kabule göre de;
+1- Mahkemece 4.5.2010 tarihli celsede Yargıtay bozma ilamına uyulduğu halde, asıl dava dosyası ile birleştirilen dava dosyalarının dayanağını oluşturan icra takip dosyalarının aslının veya onaylı örneklerinin dosya içinde bulundurulmayarak, temyiz incelemesinin olanaksız kılınması,
+2- Asıl dava dosyası ile birleştirilen davalardaki müştekilerin ad ve soyadları ile, sanığın açık kimliğinin gerekçeli kararda gösterilmeyerek CMK'nun 232/2-b maddesine aykırı davranılması,
+İsabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 26.12.2011 gününde oybirliğiyle karar verildi.
