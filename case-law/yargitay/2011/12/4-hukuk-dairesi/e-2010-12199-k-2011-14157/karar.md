@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/12199 E. , 2011/14157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vdl. aleyhine 08/07/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/07/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... ve davalı ... vekilleri tarafından istenilmekle süresinde olduğu anlaşılan davalı ...' ın temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalı ...'a gerekçeli kararın 02/09/2011 tarihinde tebliğ edildiği, temyiz dilekçesinin 20/09/2011 tarihinde havale edilip harcının yatırıldığı, HUMK'nun 432/1. maddesinde yazılı onbeş günlük süre geçirildikten sonra temyiz ettiğine göre; bu davalının temyiz dilekçesi reddedilmelidir.
+2-Davalı ...'ın temyiz itirazına gelince; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) sayılı bentte gösterilen nedenle davalı ...'ın temyiz dilekçesinin süre yönünden reddine; (2) sayılı bentte gösterilen nedenle davalı ...'ın temyiz itirazlarının reddi ile kararın ONANMASINA ve aşağıda yazılı onama harcının davalılardan ...'a yükletilmesine ve temyiz eden davalılardan ...'dan peşin alınan harcın istek halinde geri verilmesine 26/12/2011 gününde oybirliğiyle karar verildi.
