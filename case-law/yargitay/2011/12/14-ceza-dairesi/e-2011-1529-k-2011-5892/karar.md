@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/1529 E. , 2011/5892 K.
+
+"İçtihat Metni"
+
+Sarkıntılık ve şartlı tehdit suçlarından sanık ... Uzuntepe'nin yapılan yargılaması sonunda; atılı suçlardan beraatine dair Çankırı 1. Asliye Ceza Mahkemesinden verilen 11.04.2006 gün ve 2005/98 Esas, 2006/171 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık ve şartlı tehdit suçlarının 765 sayılı TCK.nun 421/2. cümle ve 188/1. maddelerinde öngörülen cezalarının üst sınırları itibariyle aynı Kanunun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tâbi oldukları zamanaşımını kesen son usûli işlem olan sanığın sorgusunun yapıldığı 22.09.2005 tarihiyle inceleme tarihleri arasında bu sürelerin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 26.12.2011 tarihinde oybirliğiyle karar verildi.
