@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2011/14264 E. , 2011/16057 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+Dava, sözleşmeden kaynaklanan tazminat isteğine ilişkin olup mahkemece de bu yönde hüküm kurulmuştur.
+Davanın açıklanan bu niteliğine göre, Yargıtay Büyük Genel Kurulunun 12.05.2011 tarihli ve 1 sayılı Kararı ile kabul edilen Hukuk Dairelerine ilişkin işbölümü uyarınca temyiz incelemesi Yargıtay 13.Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden Yargıtay 13.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 26.12.2011 tarihinde oybirliğiyle karar verildi.
