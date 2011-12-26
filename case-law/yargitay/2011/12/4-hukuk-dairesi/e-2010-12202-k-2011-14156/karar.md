@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/12202 E. , 2011/14156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 10/04/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/07/2010 günlü kararın Yargıtay’ca incelenmesi davalılar ve ihbar edilen ... Sigorta A.Ş vekilleri tarafından istenilmekle süresinde olduğu anlaşılan davalıların temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dava ihbar olunan ... Sigorta A.Ş'nin davada taraf sıfatının bulunmaması ve aleyhine sonuç doğuracak şekilde hüküm kurulmaması nedeniyle temyiz dilekçesi reddedilmelidir.
+2-Davalılar ... ve ... ... Taşıma Turizm İth.İhr. AŞ.'nin temyiz itirazlarına gelince; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) sayılı bentte gösterilen nedenle ihbar olunan ... Sigorta A.Ş'nin temyiz dilekçesinin reddine; (2) sayılı bentte gösterilen nedenle davalılar ... ve ... ... Taşıma Turizm İth.İhr. AŞ.'nin temyiz itirazlarının reddi ile kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine ve ihbar olunandan peşin alınan harcın istek halinde geri verilmesine 26/12/2011 gününde oybirliğiyle karar verildi.
