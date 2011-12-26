@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6926 E. , 2011/9942 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülmekte olan tenkis davası sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ :
+Yargıtay bozma ilamında özetle; "davacıların miras bırakanı ... ’ın çekişmeli taşınmazı 14.5.1980 tarihinde ikinci eşi davalı ...’a satış yapmak suretiyle devrettiği, miras bırakan ile davalının 14.5.1980 tarihinde evlendikleri, temlikin bedelsiz gerçekleştiği ancak miras bırakanın mirasçılardan mal kaçırmak için değil, davalı ile evlenebilmek amacıyla hareket ettiği, bu nedenle muris muvazaasından bahsedilemeyeceği, ne var ki davacıların tenkis isteğinde de bulundukları belirtilerek tapu iptali ve tescil davasının reddine, tenkis talebinin değerlendirilmesi" gereğine işaret edilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne, davacı ... için 2232.55 TL, ... .ız için 2232.55 TL, ... ... için 744.18 TL, .... için 744.18 TL,... için 744.18 TL tenkis alacağının 11.5.2010 tercih tarihinden itibaren yasal faizi ile birlikte davalı ... mirasçıları dahili davalılardan tahsili ile davacılara verilmesine, tapu iptali ve tescil davasının reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Mahkemece tenkis davası hakkında verilen hüküm,davacılar tarafından temyiz edilmiş ise de hükmün temyiz edilmesinden sonra 23.11.2011 tarihinde davacılar davalarından feragat ettiklerinden söz konusu feragat gereğince karar verilmek üzere hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 26.12.2011 gününde oybirliğiyle karar verildi.
