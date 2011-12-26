@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/14172 E. , 2011/24074 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1, 59/2. maddeleri gereğince 1 yıl 8 ay hapis cezası
+
+Sanık müdafiinin yasal şartları oluşmayan duruşmalı temyiz inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin sair temyiz itirazlarının reddine, ancak:
+Dosya içerisindeki adli sicil kaydında yer alan sabıkalarının silinme koşullarının oluşup oluşmadığı araştırılıp hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231 ve TCK’nun 7/2. maddeleri gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılması” kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 26.12.2011 gününde oybirliğiyle karar verildi.
