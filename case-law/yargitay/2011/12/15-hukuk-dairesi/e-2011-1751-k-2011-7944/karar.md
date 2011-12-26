@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/1751 E. , 2011/7944 K.
+
+"İçtihat Metni"Davacı ... İş Mak. Oto İnş. San. Tic. Ltd. Şti. (Yeni Ünvanı ...İş Mak. Oto İnş. San. Tic. Ltd. Şti.) ile davalılar 1-T.C.... Eğitim ve Araştırma Hastanesi Başhekimliği, 2-T.C. ... arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 30.04.2010 gün ve 2010/173-2010/208 sayılı hükmü onayan Dairemizin 27.10.2010 gün ve 2010/4354-2010/5791 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 26.12.2011 gününde oybirliğiyle karar verildi.
