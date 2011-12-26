@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/5827 E. , 2011/17671 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kocaeli 1.Asliye Ticaret Mahkemesi’nce verilen 24.12.2009 tarih ve 2006/122 - 2009/521 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin donatanı olduğu Ortaköy-1 adlı geminin Tüpraş'a ait petrolün taşıması işini yaptığını, şirkete müdür olarak atanan davalıların, 30.10.2005 tarihinde ortaklar kurulu ya da yönetim kurulu kararı olmaksızın, deniz hukukunun öngördüğü yükümlülükleri yerine getirmeden ve izin almadan gemiye yeni bir boru hattı döşemek istediklerini, akaryakıt tankerinin oksijenle kesilmesi sırasında borunun alev alması nedeniyle çıkan yangında hem geminin zarar gördüğünü, hem de geminin denize elverişliliğini kaybetmesi sonucu kazanç kaybına uğradıklarını ileri sürerek, şimdilik 225.000 TL'nın olay tarihinden itibaren ticari faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılardan ... vekili, yetki itirazında bulunmuş, tankta kalan artıkların temizlenmesine yönelik işlemin büyük hissedar ...'nin bilgi ve talimatı ile yapıldığını, kusurunun bulunmadığı, istenen tazminatın da fahiş olduğunu savunarak, davanın reddini istemiştir.
+Diğer davalı, usulüne uygun davetiye tebliğine rağmen davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, gemide yapılacak tüm tamirat ve tadilatların gemi kaptanı tarafından acentasına veya donatanına bildirilerek onay alınması gerektiği, davalıların tamirat işleminin yapılmasını emrettiklerine dair bilgi ve belge bulunmadığı, davalıların kusurlarının bulunduğuna dair yeterli delil bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,25 TL temyiz ilam harcının temyiz edenden alınmasına, 26.12.2011 tarihinde oybirliğiyle karar verildi.
