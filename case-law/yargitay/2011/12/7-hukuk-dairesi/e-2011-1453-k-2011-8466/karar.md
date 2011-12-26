@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/1453 E. , 2011/8466 K.
+
+"İçtihat Metni" Dava ve temyize konu 104 ada 49 parsel sayılı taşınmaza ait tutanak aslının bulunduğu Kadastro Mahkemesinin 2008/352 Esas sayılı dava dosyasının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.12.2011 gününde oybirliği ile karar verildi.
