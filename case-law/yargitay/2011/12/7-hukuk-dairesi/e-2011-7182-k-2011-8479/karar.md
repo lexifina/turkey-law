@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/7182 E. , 2011/8479 K.
+
+"İçtihat Metni" Davacı ... ile katılan davacı ...'un ortak miras bırakanı ... ...'un mirasçısı olan ...'un adresi belirlenerek 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.12.2011 gününde oybirliği ile karar verildi.
