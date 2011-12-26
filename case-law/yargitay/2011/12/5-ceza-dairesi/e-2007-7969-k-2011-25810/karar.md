@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2007/7969 E. , 2011/25810 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ... 'ın bozmaya uyularak yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğu ve bu suçunda dava zamanaşımı dolduğu kabul edilerek kamu davasının ortadan kaldırılmasına dair, Ünye Ağır Ceza Mahkemesinden verilen 13.12.2005 gün ve 2004/256 Esas, 2005/437 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Kamu davasının karar tarihi itibariyle yürürlükte olan CMK.nun 223/8. maddesine göre zamanaşamı nedeniyle dürüşülmesi yerine 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanan 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan sanık hakkında açılan kamu davasının "765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre zamanaşımı sebebi ile ortadan kaldırılmasına" ibaresinin hükümden çıkarılıp yerine "sanık hakkında açılan kamu davasının CMK.nun 223/8. maddesi uyarınca DÜŞMESİNE" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.12.2011 tarihinde oybirliğiyle karar verildi.
