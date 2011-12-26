@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2011/6929 E. , 2011/7934 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm davacı-k.davalılar ile davalı-k.davacı Kooperatif vekillerince temyiz edilmiş, davalı-k.davacı Kooperatif vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı ... vekili Avukat ... ile davalı-k.davacı Kooperatif vekili Avukat ... geldi. Diğer davacılar ve davalılar vekilleri gelmedi. Davalı-k.davacı Kooperatif'in temyiz dilekçesinin süresi içinde, davacı-k.davalıların temyiz dilekçesinin süresi dışında verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+K A R A R -
+Davacı ve birleşen 1999/1346 Esas sayılı dosyada davalılar ... mirasçıları ve arkadaşları vekili Av. ... yerel mahkeme kararının düzeltilerek onanmasını talep etmiş ise de; dilekçesinin temyiz defterine kaydı olmadığı gibi temyiz harcı da yatırılmadığı ve bu arada da temyiz süresi de geçmiş olduğundan ... mirasçıları ile ... ve ...'ın temyiz istemlerinin süre yönünden REDDİNE, Davalı birleşen dosya davalısı Kooperatifin temyiz itirazlarına gelince;
+Yerel mahkemenin 23.09.2011 gün 2007/462 E-2010/142 K. sayılı davalı ve birleşen 1999/1346 Esas sayılı dosya davacısı ...'nin temyizden vazgeçmiş sayılmasına ve temyiz talebinin reddine ilişkin ek kararı usul ve yasaya uygun bulunduğundan temyiz itirazlarının reddi ile kararın ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalı-k.davacı Kooperatife geri verilmesine, 26.12.2011 gününde oybirliğiyle karar verildi.
