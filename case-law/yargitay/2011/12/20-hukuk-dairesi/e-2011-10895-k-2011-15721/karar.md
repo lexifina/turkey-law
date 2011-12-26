@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2011/10895 E. , 2011/15721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli 6 pafta 370 parsel sayılı taşınmazın bulunduğu Hacıkadem köyünde 11 nolu Orman Kadastro Komisyonu tarafından 1970 yılında yapılıp, 18.108.1972 tarihinde ilan edilen ilk orman tahdidine ilişkin işe başlama, çalışma (özellikle çalışma tutanaklarının Bölük Devlet Ormanının tahdidine ilişkin 85-86-87-88-89-90-91-92-93-94-95-96-98-99 ve 100 OTS noktalarının açı ve ölçü değerlerini ve anlatımını içeren bölümlerinin), işi bitirme ve askı ilan tutanağı ile tahdit haritasının orjinalinden çekilmiş okunaklı, renkli fotokopi örneğinin, bundan ayrı olarak 1744 sayılı Yasa hükümlerine göre yapılmışsa aplikasyon tutanakları ile 1996 yılında 39 nolu Orman Kadastro Komisyonu tarafından yapılan orman kadastrosu ve 2/B madde uygulama tutanaklarına ilişkin işe başlama, çalışma, işi bitirme ve askı ilan tutanağının ve 2/B haritasının orjinalinden çekilmiş onaylı-renkli fotokopi örneğinin tamamının çıkartılarak dosyaya konulması,
+2) Hacıkadem köyünde 1965 yılında 766 sayılı Yasaya göre yapılan genel arazi kadastrosu sonucunda oluşturulan paftanın orjinalinden çekilmiş onaylı ozalit fotokopi örneğinin (çekişmel 6 pafta 370 parsel ve komşuları 366, 367, 368, 369, 371, 372, 373, 374, 375, 216, 217, 218, 219, 220, 221, 230 231, 232, 233, 234, 235, 236, 237, 238, 239, 249, 250, 251, 252, 253, 254, 255 ve 256 parseller ve geniş çevrelerini gösterecek şekilde),
+3) Dava dosyasının 16.02.2009 tarihli raporu düzenleyen ... bilirkişisi M.... ... ile orman bilirkişisi ...'e birlikte verilerek;
+A) Keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi,
+B) Yine değişik açı ve uzaklıklarda olan, 85 ila 100 OTS ve 150 ila 157 OTS noktaları görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+Ayrıca, dava dosyasının da 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 26.12.2011 gününde oybirliği ile karar verildi.
