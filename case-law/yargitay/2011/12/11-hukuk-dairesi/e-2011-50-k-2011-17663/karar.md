@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2011/50 E. , 2011/17663 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki uyuşmazlık, elektrik dağıtım sözleşmesinden kaynaklanan alacak istemine ilişkindir.
+Davacı vekili taraflar arasında yapılan sözleşme gereğince elektrik dağıtım bedellerinin davalı tarafından fazladan tahsil edildiğini ileri sürerek söz konusu bedelin iadesini talep etmiş olup ayrıca Dairemize verdiği dilekçe ile de aynı tür uyuşmazlıklarla ilgili temyiz incelemesinin Yargıtay Yüksek 19. Hukuk Dairesi tarafından yapıldığını bildirerek içtihat birliğinin sağlanması yönünden eldeki dava dosyasının da Yüksek 19. Hukuk Dairesine gönderilmesini talep etmiştir. Nitekim taraflar arasındaki temel ilişki incelendiğinde de davacının elektrik üreticisi olması nedeniyle satım akdine yönelik olduğu ayrıca emsal nitelikteki dava dosyalarının ( 19 HD. 2010/11835 E - 2011/7822 K, 2011/2299 E - 2011/10879 K ) temyiz incelemesinin de Yüksek 19. Hukuk Dairesi tarafından sonuçlandırıldığı anlaşıldığından uyuşmazlığın açıklanan niteliğine göre, temyiz inceleme görevi Yargıtay Yüksek 19. Hukuk Dairesi'ne ait olup, dosya içinde Yüksek 19. Hukuk Dairesinin gönderme kararı bulunmasına göre, görevli Daire'nin belirlenmesi amacıyla dosyanın Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine karar vermek gerekmiştir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın Hukuk Daireleri Başkanlar Kurulu'na sunulmak üzere Yargıtay Birinci Başkanlığı'na GÖNDERİLMESİNE, 26.12.2011 tarihinde oybirliğiyle karar verildi.
