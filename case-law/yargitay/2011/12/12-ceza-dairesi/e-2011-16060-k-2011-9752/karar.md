@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/16060 E. , 2011/9752 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle yangına neden olma
+Hüküm : sanıklar hakkında Taksirle yangın sonucu ölüme neden olmak suçundan beraat ve 5237 sayılı TCK' nın 171/1-a, 62. maddeleri uyarınca mahkumiyet,
+
+Taksirle yangına neden olma suçundan sanıkların mahkumiyet ve beraatlerine ilişkin hüküm sanıklar müdafileri, katılanlar Libra Medikal LMD Şirketi, Ankara Valiliği, ..., Alianz Sigorta A.Ş., Kerimoğlu LMD Şirketi, ....vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay 9. Ceza Dairesinin 10.03.2009 tarihli bozma ilamına uyan ve dosya içeriğine uygun düşen mahkemenin kabulüne göre,
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 383/1-2. maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 24.12.2003 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanıklar müdafileri, katılanlar Libra Medikal LMD Şirketi, Ankara Valiliği, ..., Alianz Sigorta A.Ş., Kerimoğlu LMD Şirketi, Tümay Gündoğan, ..., Tuncer Taşdan Cemalettin Açıl vekilleri temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 26.12.2011 tarihinde oybirliğiyle karar verildi.
