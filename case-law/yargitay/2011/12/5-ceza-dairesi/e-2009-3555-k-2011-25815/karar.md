@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/3555 E. , 2011/25815 K.
+
+"İçtihat Metni"
+
+Müteselsilen nitelikli zimmet ve resmi belgede sahtecilik suçlarından sanık ...'nun yapılan yargılanması sonunda; eylemlerinin müteselsilen banka zimmeti suçunu oluşturduğunun kabulü ile mahkümiyetine dair, Ankara 2. Ağır Ceza Mahkemesinden verilen 23.10.2007 gün ve 2005/68 Esas, 2007/318 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili ile sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamelerin ve hükmün içeriğine, suç tarihlerine, Yargıtay Ceza Genel Kurulu'nun 08.02.2005 gün ve 2004/5-146 Esas, 2005/7 Karar, 31.05.2005 gün ve 2004/11-158 Esas, 2005/58 Karar, 04.05.2010 gün ve 2009/7-223 Esas, 2010/104 sayılı Kararlarına, temyizlerin kapsamına ve Ceza Dairelerinin görevlerinin tayininde davadaki tavsif esas alınacağı hükmünü amir Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 7. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 26.12.2011 tarihinde oybirliğiyle karar verildi.
