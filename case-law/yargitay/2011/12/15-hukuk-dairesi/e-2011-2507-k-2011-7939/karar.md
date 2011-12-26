@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/2507 E. , 2011/7939 K.
+
+"İçtihat Metni"Davacı ... İl Özel İdaresi (Köy Hiz. Genel Müdürlüğü) ile davalılar 1-..., 2-..., 3-..., 4-... arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 09.04.2008 gün ve 1999/277-2008/162 sayılı hükmü onayan Dairemizin 24.12.2009 gün ve 2008/7007-2009/7108 sayılı ilâmı aleyhinde davalılar ..., ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00'er TL para cezasının karar düzeltme isteyen davalılar ... ve ...'e yükletilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalılar ... ve ...'e geri verilmesine, 26.12.2011 gününde oybirliğiyle karar verildi.
