@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/16171 E. , 2011/5972 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etme suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İstanbul 14. Asliye Ceza Mahkemesinden verilen 18.05.2009 gün 2009/259 Esas, 2009/514 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 22.11.2005 tarih ve 2005/10/140-143 sayılı Kararında da açıklandığı üzere; sanığın keşide ettiği çek nedeniyle verilen 2.000 TL adli para cezası miktar itibariyle 1412 sayılı CMK.nun 5219 sayılı Kanunla değişik 305. maddesi uyarınca kesinlik sınırı içinde ise de, aynı hükümle 3167 sayılı Kanunun 16. maddesinin 3. fıkrası uyarınca sanığın 1 yıl süre ile çek hesabı açtırmasının yasaklanmasına da karar verilmesi nedeniyle hüküm kesinlik kapsamı dışında kaldığı anlaşılmakla gereği düşünüldü:
+Hükümden sonra, 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.12.2011 tarihinde oybirliğiyle karar verildi.
