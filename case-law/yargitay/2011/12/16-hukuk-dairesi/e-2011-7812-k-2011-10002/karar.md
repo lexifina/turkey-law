@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7812 E. , 2011/10002 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 12. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ... beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içerisinde bulunan ... 2. Bölge Tapu Sicil Müdürlüğü'nün 26.02.2010 tarihli cevabi yazısına göre 27501 ada 1 sayılı parselin sanığın murisi ... adına kayıtlı olup, söz konusu taşınmaz üzerinde ... 21. Asliye Hukuk Mahkemesinin 10.08.2006 tarih ve 2006/344 sayılı kararı ile ihtiyati tedbir kararının bulunduğu, ... 21. Asliye Hukuk Mahkemesince davanın kabulüne karar verilmesi nedeniyle, bu dosyadaki alacağın tahsili amacıyla yapılan icra takibinde taşınmaz üzerine haciz konulduğu, taşınmaz üzerinde sanığın hissesine düşen miktarın ilgili takip dosyasındaki takip borcunu karşılamaya yeterli olduğunun anlaşılması nedeniyle müştekinin alacağını alamadığını ispat edemediğinin kabulünün gerekmesi karşısında, müşteki vekilinin temyiz itirazlarının reddiyle, usul ve yasaya uygun bulunan hükmün isteme uygun olarak ONANMASINA, 27.12.2011 gününde oybirliğiyle karar verildi.
