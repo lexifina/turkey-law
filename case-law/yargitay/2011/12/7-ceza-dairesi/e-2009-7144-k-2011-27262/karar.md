@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/7144 E. , 2011/27262 K.
+
+"İçtihat Metni"
+Bakaya kalmak suçundan sanık ...'ün, 1632 sayılı Askeri Ceza Kanununun, 63/1-A, 5237 sayılı Türk Ceza Kanununun 62/1, 52/2.maddeleri gereğince 1.500 yeni Türk lirası adli para cezası ile cezalandırılmasına dair Eleşkirt Sulh Ceza Mahkemesinin 24.03.2008 tarihli ve 2007/9 Esas, 2008/27 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 03.03.2009 gün ve 12845 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.04.2009 gün ve KYB. 2009-64931 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; 27.02.2006-24.05.2006 olan suç tarihi itibarıyla 5271 sayılı Ceza Muhakemesi Kanununun 231.maddesi gereğince hükmün açıklanmasının geri bırakılmasının gerekip gerekmeyeceği tartışılmadan karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+26.10.1932 gün ve 29/12 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere kanun yararına bozmaya konu olabilecek yasaya aykırılık halleri uygulamadaki esaslı yanlışlıklar ile esasa etkili usul hatalarıdır. Buna göre, maddi ceza yasaları ile yargılama yasası kurallarına aykırılık hallerinde bu yola başvurulması mümkün olmakla birlikte hakimin takdir, tercih ve değerlendirmesine ilişkin sorunlar bakımından anılan yola gitme olanaksızdır.
+Mahkeme tarafından delil takdiri yapılarak verilen karar aleyhine kanun yararına bozma yoluna gidilemeyeceği cihetle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin REDDİNE, 27.12.2011 günü oybirliğiyle karar verildi.
