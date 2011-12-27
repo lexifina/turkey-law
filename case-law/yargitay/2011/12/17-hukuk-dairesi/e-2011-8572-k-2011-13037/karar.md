@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2011/8572 E. , 2011/13037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak 4.870 TL geçici iş göremezlik ve tedavi gideri ile 10.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... şirketi ile Murat İsmail vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 4.870 TL maddi ve 4.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen (davalı ... şirketi sadece maddi tazminattan poliçe limiti dahilinde sorumlu olarak) tahsiline karar verilmiş; hüküm, davalı ... şirketi vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... şirketi vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dahilinde tazminatı ödemekle yükümlü olup bu sürenin sonunda ödeme yapılmadığı takdirde temerrüdün gerçekleşeceği öngörülmüştür.
+O halde, davalı ... şirketine davacı tarafından dava tarihinden önce yapılmış bir ihbar bulunmadığından dava tarihinde temerrüde düşürülmüş olduğunun kabulü gerekirken yazılı olduğu şekilde kaza tarihinden itibaren işleyecek yasal faizden sorumlu tutulması doğru değil bozma nedeni ise de; bu yanılgıların giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK.nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... şirketi vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı ... şirketi vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendinin sonuna “davalı ... şirketinin 23.06.2008 dava tarihinden itibaren işleyecek yasal faizden sorumlu tutulmasına” ibarelerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 27.12.2011 gününde oybirliğiyle karar verildi.
