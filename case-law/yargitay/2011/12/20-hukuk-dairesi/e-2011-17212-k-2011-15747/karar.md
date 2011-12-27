@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/17212 E. , 2011/15747 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+5831 sayılı Yasanın 8. maddesi ile değişik 3402 sayılı Yasanın ek 4. maddesi gereğince yapılan kadastro sırasında Teke köyü 105 ada 1 parsel sayılı 842,48 m² yüzölçümündeki 2/B parselinin kadastro tutanağının beyanlar hanesine ... oğlu ...'in kullanımında olduğuna ilişkin şerh verilmiştir. 105 ada 2 parsel sayılı 1239,12 m² yüzölçümündeki taşınmaz ise ağaçlık niteliği ile hazine adına orman sınırı dışına çıkarılan alanda kaldığı beyanlar hanesine şerh edilerek Hazine adına tesbit edilmiştir. Davacı, kendisi tarafından kullanılan 105 ada 1 parsel sayılı taşınmazın 2700 m² olması gerektiğini belirterek tespite itiraz etmiştir. Mahkemece, davanın kısmen kabul kısmen reddine, 105 ada 1 ve 2 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile, 105 ada 2 parsel sayılı taşınmazın ... bilirkişisi raporunda (A) harfi ile gösterilen 730,45 m² miktarındaki kısmının ifrazı ile 105 ada 1 parsel sayılı taşınmaza ilave edilerek 105 ada 1 parsel sayılı taşınmazın 1572,93 m² yüzölçümü ile fındık bahçesi niteliği ile Hazine adına tesciline, beyanlar hanesine 2/B parseli olarak orman sınırları dışına çıkarıldığı ve ... oğlu ...'in kullanımında olduğunun yazılmasına, 105 ada 2 parsel sayılı taşınmazın 508,67 m² miktar ile ağaçlık niteliği ile Hazine adına tesciline, davacının fazlaya ilişkin talebinin reddine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 27/12/2011 gününde oybirliği ile karar verildi.
