@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/13563 E. , 2011/15831 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı Yasanın Ek 4. maddesi uyarınca yapılan kadastro sırasında, ... ilçesi, Değirmenli köyü, 129 ada 1774, 1777 ve 1781 parsel sayılı sırasıyla 335,21 m², 1176,86 m² ve 1103,29 m² yüzölçümündeki taşınmazlar, 6831 sayılı Yasanın 2/B maddesi gereği orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden oldukları gerekçesiyle, tutanaklarının beyanlar hanesine 2/B madde ve 129 ada 1774 ve 1777 sayılı parsellere ayrıca kullanım şerhi verilerek, 129 ada 1781 parsele ise kullanıcı şerhi verilmeden, 129 ada 1774 ve 1777 parseller tarla, 129 ada 1781 parsel ise hali arazi niteliğiyle Hazine adına tespit edilmişlerdir. Davacılar, dava konusu taşınmazların lehine kullanım şerhi verilen davalı kişi ile ortak murislerinden intikal etmesine rağmen sadece davalı kişi lehine kullanım şerhi verildiği iddiasıyla dava açmışlardır. Mahkemece, davacıların davasının reddine ve dava konusu Değirmenli köyü, 129 ada 1774, 1777, 1781 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş, hüküm davacı gerçek kişiler vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Yasanın ek 4. maddesine göre yapılan kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 1970 yılında yapılan orman kadastrosu bulunmaktadır. Daha sonra evvelce sınırlaması yapılmış ormanlarda 6831 sayılı Yasanın 3302 sayılı Yasa ile değişik 2/B madde uygulaması 02/09/1994 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 27/12/2011 günü oybirliği ile karar verildi.
