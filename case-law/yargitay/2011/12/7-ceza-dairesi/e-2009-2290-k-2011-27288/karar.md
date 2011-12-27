@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/2290 E. , 2011/27288 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 Sayılı Yasaya Aykırılık
+HÜKÜM : Sanıkların beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Daha önce incelenen dosyalarda mevcut olan Iğdır Cumhuriyet Başsavcılığının 21.02.2003 tarih ve 2003/1812 sayılı hazırlık dosyası üzerinden verilen 21.02.2003 tarihli Yetkisizlik kararına göre Iğdır'da bulunan ... Tek Gıda Akar Limited Şirketi ...'in de içinde bulunduğu şirketlerin, gerçekte Türkiye'nin diğer bölgelerinden yurda sokulan kaçak akaryakıtın sınır ticareti kapsamında Nahçıvan'dan Iğdır'a getirilen akaryakıtmış gibi gösterilerek yasal statü kazandırılması amacıyla sahte fatura, irsaliye ve TSE uygunluk belgeleri düzenledikleri, bu şirketlerin bir kısmının Iğdır Valiliğince verilen Mazot Alım Satım Belgesinin bulunmadığı, suç yerinin motorinin satıldığı veya tüketildiği yer olması, ayrıca sahte olarak düzenlenen fatura ve evrakın kullanılmasında da suçun bu belgelerin kullanılmasıyla tamamlanacağı gerekçesiyle anılan şirketlerin Türkiye'nin 80 İlinde bulunan şirket ve kişilere düzenledikleri belge ve akaryakıt kaçakçılığı yönünden 80 İl Cumhuriyet Başsavcılığına yetkisizlik kararları verildiği belirtilmektedir.
+Buna göre sanıklara akaryakıt satan ..... Tek Gıda Akar Limited Şirketi ...hakkında başkaca açılan dava veya davaların araştırılıp gerekirse birleştirilmeleri, suçun sübutu halinde teşekkül halinde kaçakçılık suçunun oluşup oluşmayacağı da düşünülerek sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 27.12.2011 günü oybirliğiyle karar verildi.
