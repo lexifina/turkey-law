@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/4769 E. , 2011/9834 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62, 50/1-a, 50/4, 52/2-4,53/6,63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında adli para cezasına çevrilmeden önce hükmolunan sonuç hapis cezasının süresinin 2 yıldan fazla olması ve 5271 sayılı CMK'nın 231/5. maddesinin ilk cümlesinde yazılı “ Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir.” düzenlemesi karşısında, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşılmakla, tebliğnamedeki 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanıp uygulanmayacağının değerlendirilmesi istemiyle bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna, katılanlar vekilinin sair sebeplere ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine;ancak,
+Sanığın trafik kurallarını dikkate almayarak, ışık kontrollü dört yönlü kavşakta hız kesmeyip, kırmızı ışıkta geçmek suretiyle iki kişinin ölümüne, iki kişinin yaralanmasına sebebiyet vermesi şeklinde gelişen eyleminde, bilinçli taksir koşullarının oluştuğu, tayin olunan cezasından bu nedenle 5237 sayılı TCK'nın 22/3 maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak sanık hakkında eksik ceza tayini,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 27.12.2011 tarihinde oybirliğiyle karar verildi.
