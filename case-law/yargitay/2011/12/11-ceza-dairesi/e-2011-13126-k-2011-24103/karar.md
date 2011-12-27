@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/13126 E. , 2011/24103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : TCY.nın 503/1, 350/2-3, 333/1, 522, 59/2, 81/1, 72. maddeleri gereğince; 3 yıl 20 gün hapis ve 13.890.00 YTL adli para cezası.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik, dolandırıcılık ve mühürde sahtecilik” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık dava zamanaşımının, kesici son işlem olan 30.03.2006 mahkumiyet karar tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27/12/2011 gününde oybirliğiyle karar verildi.
