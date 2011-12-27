@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2011/23239 E. , 2011/25333 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yargıtay Cumhuriyet Başsavcılığının 13.02.2011 tarih ve 2011/39261 sayılı yazısıyla "tehdit suçundan sanık ... hakkında Dairemizce verilen 04.10.2011 tarih ve 2009/11418 E. 2011/16871 K. sayılı kararının yapılan incelemesi sonunda, ilamın karar başlığı altındaki bölümünde yerel mahkemenin Germencik Sulh Ceza Mahkemesi yerine Gercüş Sulh Ceza Mahkemesi olarak yazıldığı bu hususun maddi yazım hatası olduğu belirtilerek 5320 sayılı Yasanın 8.maddesinin 1.fıkrasının ikinci cümlesi uyarınca Dairemizin 04.10.2011 gün ve 2009/11418-2011/16871 sayılı ilamındaki yazıma ilişkin maddi hatanın düzeltilmesi talep olunmuştur. 5320 sayılı CYY. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1.maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir" hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 15.04.2009 tarih ve 2007/106223 sayılı tebliğnamesiyle Dairemize gönderilen Germencik Sulh Ceza Mahkemesinin 08.02.2007 tarih, 2006/284 E. 2007/85 K. sayılı dosyasıyla ilgili Dairemizin 04/10/2011 tarih ve 2009/1418-2011/16871 sayılı kararın başlığında yerel mahkeme adının yanılgı sonucu Gercüş Sulh Ceza Mahkemesi olarak yazıldığı anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğname yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Dairemizin 04/10/2011 tarih ve 2009/1418-2011/16871 sayılı kararın başlığında yer alan mahkeme adına ilişkin yazım yanılgısının, Gercüş Sulh Ceza Mahkemesi yerine "Germencik Sulh Ceza Mahkemesi" olarak DÜZELTİLMESİNE, 27.12.2011 tarihinde oybirliğiyle karar verildi.
