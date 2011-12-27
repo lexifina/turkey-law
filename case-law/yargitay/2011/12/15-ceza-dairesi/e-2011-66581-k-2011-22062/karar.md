@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2011/66581 E. , 2011/22062 K.
+
+"İçtihat Metni"
+
+Kamu kurum ve kuruluşlarının zararına olarak nitelikli dolandırıcılık suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda ... Ağır Ceza Mahkemesinin 22.03.2010 tarih ve 2010/17 iddianame değerlendirme sayılı kararı aleyhine kanun yararına bozma istemiyle gönderilen dosya Dairemizin 14.09.2011 gün ve 2011-10013 Esas, 2011/417 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay C.Başsavcılığının 2010/139650 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 14.09.2011 gün ve 2011-10013 Esas, 2011/417 Karar sayılı ilamında dosya numarası yanlış yazılmak suretiyle maddi hata yapıldığı anlaşılmakla 5560 sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince düzeltilmesi uygun görüldüğünden; incelenen dosya içeriğine göre, ilamda geçen “... Ağır Ceza Mahkemesinin 22.03.2010 tarih ve 2007/275 iddianame değerlendirme sayılı” ibaresinin “... Ağır Ceza Mahkemesinin 22.03.2010 tarih ve 2010/17 iddianame değerlendirme sayılı” olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.12.2011 tarihinde oybirliğiyle karar verildi.
