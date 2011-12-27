@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12772 E. , 2011/15833 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı Yasanın Ek 4. maddesi uyarınca yapılan kadastro sırasında, ... ilçesi, ... köyü, 104 ada 1267 parsel sayılı 561,42 m² yüzölçümündeki taşınmaz, 6831 sayılı Yasanın 2/B maddesi gereği orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden olduğu gerekçesiyle, tutanağın beyanlar hanesine 2/B madde şerhi verilerek Hazine adına çalılık niteliğiyle tespit edilmiştir. Davacı, taşınmazın fiilen kendi kullanımında olmasına rağmen taşınmazın beyanlar hanesine lehine kullanım şerhi verilmediği iddiasıyla dava açmıştır. Mahkemece, davalı ... Yönetimi aleyhine açılan davanın husumet nedeniyle reddine, davalı Hazine aleyhine açılan davanın ise kabulüne ve dava konusu 104 ada 1267 parsel sayılı taşınmazın çalılık olan niteliğinin tarla olarak yazılarak beyanlar hanesine ... oğlu ...'ın kullanımında olduğu ve üzerindeki zeytin ağaçlarının kendisine ait olduğu şeklinde şerh düşülmesine ve taşınmazın bu haliyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Yasanın ek 4. maddesine göre yapılan kadastro tespitine itiraza ilişkindir..
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1970 yılında yapılan orman kadastrosu bulunmaktadır. Daha sonra evvelce sınırlaması yapılmış ormanlarda 6831 sayılı Yasanın 3302 sayılı Yasa ile değişik 2/B madde uygulaması 02/09/1994 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 27/12/2011 gününde oybirliği ile karar verildi.
