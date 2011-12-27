@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/10497 E. , 2011/15699 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, önalım hakkına konu edilen payın iptali ile davacı adına tesciline ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalının hükmün esasına yönelik temyiz itirazları yerinde değildir.
+2- Yargılama giderlerine ilişkin temyiz itirazlarına gelince; yargılama sırasında mahkemece dava konusu edilen payın ilişkin bulunduğu 3378 ada 2 No’lu parsel üzerinde keşif yapılmış, keşif giderlerinin 3168 sayılı 270 TL bedelli ve 852 sayılı 129,20 TL bedelli makbuzlarla davalı tarafından karşılanmıştır. Ancak mahkemece davanın kabulüne karar verilirken hükmün yargılama giderlerine ilişkin dördüncü bendinde, anılan keşif giderinin de davacı tarafından yapılmış gibi davalıdan tahsiline hükmedilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasındaki yargılama giderine ilişkin kısmın çıkarılarak yerine “Davacı tarafça yapılan 50.85 TL ilk dava harcı, iki davetiye gideri 10.00 TL, olmak üzere toplam 60,85 TL yargılama giderinin davalıdan alınarak davacıya verilmesine” ibaresinin eklenerek 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 27.12.2011 tarihinde oybirliğiyle karar verildi.
