@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/17213 E. , 2011/15757 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+5831 sayılı Yasanın 8. maddesi ile değişik 3402 sayılı Yasanın ek 4. maddesi gereğince yapılan kadastro sırasında ... köyü 125 ada 6 parsel sayılı 13597,22 m² yüzölçümündeki taşınmaz, fındık bahçesi niteliği ile 6831 sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan alanda kaldığı ve ... oğlu ...'un kullanımında olduğu beyanlar hanesine şerh edilerek Hazine adına tesbit edilmiştir. Davacılar, taşınmazın kendileri ve davalı tarafından kullanıldığının tespiti istemiyle dava açmışlardır. Mahkemece, ... davaya dahil edilerek yapılan yargılama sonunda davanın kabulüne ve taşınmazın beyanlar hanesindeki kullanıma ilişkin şerhin iptali ile ... oğlu ..., ... oğlu ... ve ... oğlu ...'un kullanıımında olduğunun yazılmasına ve fındık bahçesi niteliği ile ... adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre davanın kabulü yolunda hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, 3402 sayılı Yasa hükümleri uyarınca kadastro hakimleri infaza elverişli doğru sicil oluşturmakla görevli ve yetkilidir. Somut olayda; dava konusu taşınmaz 2/B’lik alanda kaldığı halde, bu konuda tapunun beyanlar hanesine şerh verilmemesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 3. paragrafının sonuna “Dava konusu taşınmazın 2/B’lik alanda kaldığının tapunun beyanlar hanesine şerh verilmesine” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasa’nın 3. maddesi göndermesiyle H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27.12.2011 günü oybirliği ile karar verildi.
