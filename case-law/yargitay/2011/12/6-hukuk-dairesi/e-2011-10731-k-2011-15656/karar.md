@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/10731 E. , 2011/15656 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, 1 parsel No’lu taşınmazın paydaşlığının giderilmesine ilişkindir. Mahkemece davanın kabulü ile dava konusu edilen taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilmesi üzerine hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya kapsamına,toplanan delillere,mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir usulsüzlük bulunmamasına , taşınmaza satış aşamasında yeniden değer takdir edilebileceğine göre temyiz eden davalı ... vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir.Ancak 492 Sayılı Harçlar Yasası’nın 13 / j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında yarar görülmediğinden hüküm fıkrasından harçla ilgili kısmın kaldırılarak yerine “ satış bedeli üzerinden alınacak % 09.9 harcın davalı hazine hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payları oranında paydaşlardan alınmasına” ibaresinin eklenmesi suretiyle hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HMUK’nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA, 27.12.2011 tarihinde oybirliğiyle karar verildi.
