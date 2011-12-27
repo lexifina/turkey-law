@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/11586 E. , 2011/15865 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... ve ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılar ..., ..., ...'a çıkarılan gerekçeli kararın tebliğine ilişkin evrakın, Tebligat Kanununun 21.maddesine ve Tüzüğün 28.maddesine aykırı olarak komşu imzasını veya imzadan imtina ettiğine ilişkin açıklamayı içermediği bu haliyle usulsüz olduğu anlaşılmaktadır. Davalılar ..., ..., ...'a kararın usulünce tebliğ edilip temyiz süreleri beklenerek tebligat evrakının dosyaya eklenmesi ve 1399, 1400, 1406, 1407, 1408, 1402 nolu parsellere ait kadastro tutanaklarının ve paydaşlarından ... oğlu ...'in varsa kimlik bilgilerinin ilgili tapu sicil müdürlüğünden getirtilerek dosyaya eklenmesi, veraset ilamı ibraz edilen tarafların miras bırakanı ... ile tapu paydaşı ...'in soyisimleri arasındaki çelişkinin sebebinin ve bu çelişkinin giderilmesine ilişkin varsa tapuda ya da nüfusta isim tashihine ilişkin belgelerin ilgilisinden temin edilmesi ile 8.3.2969 tarihli miras anlaşma senedi başlıklı senedin eki olarak bahsedilen parsel listesinin aslının dosyaya eklenmesi ve bundan sonra temyiz incelemesine gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.12.2011 tarihinde oybirliğiyle karar verildi.
