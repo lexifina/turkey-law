@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2011/13266 E. , 2011/30859 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/04/2011
+NUMARASI : 2011/103-2011/282
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 27/12/2011 gününde oybirliğiyle karar verildi.
