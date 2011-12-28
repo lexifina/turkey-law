@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2010/6808 E. , 2011/42972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik enerjisi hırsızlığı
+HÜKÜM : Mahkumiyet,
+Dosya incelenerek gereği düşünüldü;
+Avukatlık Asgari Ücret Tarifesinin 13/1.maddesi uyarınca, kamu davasına katılma üzerine mahkumiyete karar verilmiş ise vekili bulunan katılan lehine, vekil duruşmalara katılmamış olsa dahi, tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücretinin sanığa yükletileceği gözetilmeden dilekçe yazım ücretine hükmedilmesi ve adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında yasal şartları oluştuğu halde, 5237 sayılı TCK.nun 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Kısa süreli hapis cezasına seçenek yaptırımları düzenleyen 5237 sayılı TCK’nun 50/1-f. maddesi uyarınca, sanık hakkında belirlenen kısa süreli hapis cezasının kamuya yararlı bir işte çalıştırılmaya çevrilmesine karar verilmesi ile yetinilmesi gerekirken, infazı kısıtlar şekilde yazılı şekilde sanığın temizlik hizmet kolunda kamuya yararlı bir işte çalıştırılma seçenek yaptırımına çevrilmesine karar verilmesi,
+Bozmayı gerektirmiş sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 Sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+Sanık hakkında elektrik enerjisi hırsızlığı suçundan kurulan hükümde, sanığın 8 ay süreyle temizlik hizmet kolunda kamuya yararlı bir işte çalıştırılmasına ilişkin kısmın hüküm bölümünden çıkarılmasına ve sanık hakkında belirlenen kısa süreli hapis cezasının, 8 ay süreyle kamuya yararlı bir işte çalıştırılma seçenek yaptırımına çevrilmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.12.2011 tarihinde oybirliğiyle karar verildi.
