@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/12177 E. , 2011/14271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğeri vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 02/11/2006 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/07/2010 günlü kararın Yargıtay’ca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı ka­nıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle dava dışı sigorta şirketinin davacı tarafa ödediği tazminatın, davacılar yararına hesap edilen destek tazminatından güncellenmeden mahsup edilmesi doğru değil ise de mahkemece hüküm altına alınan destek tazminatı miktarı gözetildiğinde esasa etkili olmayacağına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/12/2011 gününde oybirliğiyle karar verildi.
