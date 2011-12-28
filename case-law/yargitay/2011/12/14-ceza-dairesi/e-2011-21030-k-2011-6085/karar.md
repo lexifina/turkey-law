@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/21030 E. , 2011/6085 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 3. Asliye Ceza Mahkemesinden verilen 02.12.2008 gün ve 2008/189 Esas, 2008/993 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle esası incelenmeyen hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.07.2011 gün ve 1364 sayılı kararı ile ... İlçesi adli teşkilatı kapatıldığından dosyanın İstanbul 42. Asliye Ceza Mahkemesine gönderilmesi üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.12.2011 tarihinde oybirliğiyle karar verildi.
