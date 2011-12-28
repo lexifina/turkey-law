@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/7157 E. , 2011/24184 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi ihmal, resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 230/2, 59/2, 647 sayılı Yasanın 4, 5, 6. maddeleri gereğince 3.300.00 TL adli para cezasıyla cezalandırılmalarına, ertelenmesine ilişkin.
+
+Şırnak İl Tarım müdürü, şube müdürü, vekili ve çalışanı olan sanıkların tarımsal kalkınma projesi kapsamında S.S.Ballı ve Işıkveren Köyleri Kalkınma Kooperatifleri tarafından 50 adet ağılın yapımı tamamlanmadığı halde yapımı tamamlanmış gibi yerinde sahte tutanak düzenleyerek resmi belgede sahtecilik ve görevi kötüye kullanma suçlarını işlediklerinin iddia olunması karşısında; kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan şikayetçi Şırnak Valiliği’ne (İl Muhakemat Müdürlüğü) duruşma günü usulen bildirilip, davaya katılma olanağı sağlanmadan tensip ara kararı gereği 17.06.2008 günlü duruşma gününün menfaat çatışması olan ve haklarında dava açılan sanıkların müdürlüğünü yaptığı İl Tarım Müdürlüğü’ne bildirilmesi suretiyle yargılamaya devamla yazılı şekilde hüküm kurularak 5271 sayılı CMK.nun 234/1-b maddesine aykırı davranılması,
+Yasaya aykırı, şikayetçi Tarım ve Köyişleri Bakanlığı adına Hazine vekili ile sanıklar ...,... müdafii, sanık ..., sanık ... ve sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.12.2011 gününde oybirliğiyle karar verildi.
