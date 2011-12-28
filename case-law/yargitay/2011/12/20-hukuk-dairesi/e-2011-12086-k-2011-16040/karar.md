@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12086 E. , 2011/16040 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ve davalılardan Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan çalışmalarda, 102 ada 1 sayılı parselin orman niteliği ile sınırlandırılıp, Hazine adına tespit tutanağı düzenlenerek, 30 günlük kısmi ilana çıkartıldığını, bu orman parseline bitişik ve ekli haritada gösterilen alanın da orman sayılan yerlerden olduğu halde, orman alanı dışında bırakıldığını ileri sürerek bu alanın orman sınırları içine alınarak orman niteliği ile Hazine adına tapuya tescilini istemiş, davaya konu yer hakkında 146 ada 5 parsel numarası verilerek ve kadastro mahkemesinde orman kadastrosuna itiraz davasına konu olduklarından söz edilerek malik hanesi açık bırakılıp kadastro tespit tutanağı düzenlenerek 3402 sayılı Yasanın 5. maddesi gereğince mahkemeye gönderilmiş, tespit malikleri de davaya dahil edilerek davaya devam edilmiş ve mahkemece açılan davanın reddine, 146 ada 5 sayılı parselin ... ... ve arkadaşları adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili ve davalılardan Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, çekişmeli 146 ada 5 parsen numaralı taşınmazın Şubat 1955 tarih 307 sıra nolu tapu kaydı kapsamında kaldığı, memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 28/12/2011 gününde oybirliği ile karar verildi.
