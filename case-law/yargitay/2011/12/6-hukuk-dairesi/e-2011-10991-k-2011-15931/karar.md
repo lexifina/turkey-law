@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/10991 E. , 2011/15931 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+11.01.2011 tarihinde kabul edilen 6099 sayılı Kanun ile adres kayıt sistemi esas alınarak 7201 sayılı Tebligat Kanununda bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9.maddesi ile değiştirilen 7201 sayılı Tebligat Kanununun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." Bu düzenleme uyarınca davalılar ... ve ...'nun adres kayıt sistemindeki adresi araştırılmalı, tespit edildiği takdirde hükmün öncelikle bu adreste tebliği, tespit edilemediği takdirde ise Yasa maddesinde belirtildiği şekilde işlem yapılması gerekir.
+Ayrıca 475 parsel nolu taşınmazın paydaşlarında ...'e hüküm tebliğine ilişkin tebligat parçasına dosya arasında rastlanılmamıştır. Adı geçen davalıya hüküm tebliğ edilerek tebligat parçasının ,ölmüş ise mirasçılık belgesinin ilgililerden temini ve hükmün mirasçılarına tebliği ile evraka eklenmesi ve dava konusu 475 parsel nolu taşınmazın en son tarihli tapu kaydının ilgili tapu sicil müdürlüğünden temini ile evraka eklenmesi ve dosyanın ondan sonra gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 28.12.2011 gününde oy birliğiyle karar verildi.
