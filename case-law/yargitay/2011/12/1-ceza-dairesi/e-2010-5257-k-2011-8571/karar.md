@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/5257 E. , 2011/8571 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/174558
+
+...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (DÜZCE) Ağır Ceza Mahkemesinden verilen 15/10/2009 gün ve 200/237 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş sanık duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız, müdahillerin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçunun sübutunun kabulünde ve suç niteliğinin tayininde bir isabetsizlik bulunmamış ise de; suç tarihi olan 22.12.2003 tarihi de dikkate alındığında, 765 sayılı TCK.nun 102/4 ve 104/2. maddesine göre belirlenen 7 yıl 6 ay olan genel dava zamanaşımı süresinin temyiz incelemesinden önce dolduğu anlaşıldığından, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün BOZULMASINA, ancak bozma nedeni yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesi gereğince, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan açılan kamu davasının gerçekleşen ZAMANAŞIMI NEDENİYLE 765 sayılı TCK.nun 102/4 ve 104/2 ile 5271 sayılı CMK.nun 223/8. maddesi uyarınca DÜŞMESİNE,
+2) Toplanan deliller karar yerinde incelenip, sanık ...'in maktül ...'i kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta vesaireye, müdahiller vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 28.12.2011 gününde oybirliği ile karar verildi.
