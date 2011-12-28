@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/8368 E. , 2011/17752 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak açılan davada İstanbul 5.Asliye Ticaret Mahkemesi’nce verilen 26.05.2010 tarih ve 2008/571 - 2010/286 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin Gaziosmanpaşa Arnavutköy adresinde bulunan işyerinde 11.07.2008 tarihinde meydana gelen yangın sırasında ticari defterler, çek ve senetlerin zayi olduğunu ileri sürerek zayi belgesi verilmesini talep etmiştir.
+Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, 2008, 2009 yıllarına ait ticari defterlerin tasdikine rastlanmadığı, ticari defter ve faturaların yandığına ilişkin şirket temsilcisinin beyanı dışında hiçbir delil elde edilemediğinden davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, yangının 11.07.2008 tarihinde meydana gelmesine ve bu itibarla 2009 yılı defterlerinin yangın nedeniyle zayi olmasının mümkün bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar verilmesi gerekmiştir.
+2-Ancak, her ne kadar mahkemece yargılama sırasında Bakırköy 12.Noterliği'nin defterlerin tasdiki bulunmadığını bildirdiği ve bu nedenle bu yıl defterlerinin zayi olduğunun kanıtlanamadığı gerekçesiyle 2008 yılı ticari defterleri ile ilgili talebinde reddine karar verilmiş ise de; temyiz dilekçesi ekinde sunulan Bakırköy 12.Noterliği'nin belgelerinde belirtilen defterlerin tasdikinin yapıldığı belirtilmiş olduğundan mahkemece bu çelişki nedeniyle defterlerin tasdik edilip edilmediği ilgili noterlikten tekrar sorularak neticesine göre bir karar verilmek üzere yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 28.12.2011 tarihinde oybirliğiyle karar verildi.
