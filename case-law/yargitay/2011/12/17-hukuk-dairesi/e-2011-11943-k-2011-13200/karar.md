@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2011/11943 E. , 2011/13200 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki itirazın iptaline ilişkin davada Eskişehir 2.Asliye Hukuk ve 1. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, ödenmeyen genel gider ve aidat alacağının tahsili amacıyla bağımsız bölüm maliki tarafından yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Asliye Hukuk Mahkemesince, alışveriş merkezinde faaliyet gösteren davalının ortak gider alacağını ödememiş olması nedeniyle meydana gelen uyuşmazlığın çözümü kat mülkiyeti kanunu kapsamında kaldığından ve bu kanun kapsamında kalan davalara sulh hukuk mahkemesinde bakılacağı gerekçesiyle görevsizlik kararı verilmiştir.
+Sulh Hukuk Mahkemesi ise,kat mülkiyetinin 20.05.2009 tarihinde kurulduğunu dava konusu alacağın kat mülkiyeti ya da kat irtifakı ile ilgisi olmadığını belirterek, dava değerine göre görevsizlik yönünde hüküm kurmuştur.
+634 sayılı Kat Mülkiyeti Kanunununn 20. maddesine göre kat maliklerinden her biri aralarında başka türlü anlaşma olmadıkça anataşınmazın bütün ortak yerlerinin bakım, koruma, güçlendirme ve onarım giderleri ile yönetici aylığı gibi diğer giderlere, ortak tesislerin işletme giderlerine ve toplanacak avansa kendi arsa payları oranında katılmakla yükümlüdürler.
+Dava,Karapınar mahallesi,3087 ada 4 nolu parselde bulunan, ... City AVM de ki ,15.05.2009 tarihli yönetim planı ile 20.05.2009 tarihinde kat mülkiyeti kurulan bağımsız 5 nolu bölüm malikinin, genel gider ve aidat borcundan kaynaklanan alacak isteminden kaynaklanmaktadır.634 Sayılı Kat Mülkiyeti Kanununun ek 1. maddesi hükmü uyarınca bu Kanunun uygulanmasından doğan her türlü anlaşmazlığın Sulh Hukuk Mahkemesinde çözümleneceğini hüküm altına aldığından uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK.'nun 21 ve 22.(1086 sayılı HUMK.’nun 25 ve 26.) maddeleri gereğince Eskişehir 1.Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 28.12.2011 gününde oybirliğiyle karar verildi
