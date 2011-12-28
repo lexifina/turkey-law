@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2011/6823 E. , 2011/13207 K.
+
+"İçtihat Metni"Davacı ... Hazinesi ile davalılar... İnşaat Turizm Otomotiv Özel Eğitim Hayvancılık Gıda ve Dayanıklı Tüketim Malları Sanayi Ticaret A.Ş, ..., ..., ..., ..., ... ve ... aralarındaki dava hakkında Karşıyaka 3. Asliye Hukuk Mahkemesinden verilen 27.10.2009 gün ve 2007/069-2009/256 sayılı hükmün Dairenin 9.12.2010 gün ve 2010/3089-2010/10820 sayılı kararı ile kısmen onanmasına ve kısmen bozulmasına karar verilmişti. Süresi içinde davacı vekili ile davalı ... İnşaat Turizm Otomotiv Özel Eğitim Hayvancılık Gıda ve Dayanıklı Tüketim Malları Sanayi Ticaret A.Ş tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00.-TL para cezasının davacı ile davalı ... İnşaat Turizm Otomotiv Özel Eğitim Hayvancılık Gıda ve Dayanıklı Tüketim Malları Sanayi Ticaret A.Ş'den alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna, 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 28.12.2011 tarihinde oybirliğiyle karar verildi.
+
+----------
