@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2011/1036 E. , 2011/8031 K.
+
+"İçtihat Metni"Davacı-k.davalı ... İnş.Tur.Tic.San.Ltd.Şti. ile davalı-k.davacı ... Turizm Tic.Ltd.Şti. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 09.03.2009 gün ve 2009/175-2010/580 sayılı hükmün Yargıtayca incelenmesi davalı-k.davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Hüküm, davalı birleşen davanın davacısı vekilince temyiz edilmiş ise de, davalı vekili Avukat ..., 16.12.2011 tarihli dilekçe ile temyizden feragat ettiği, dosyada mevcut ...4. Noterliği'nin 13.12.2011 tarih ve 27486 yevmiye sayılı vekâletnameden Avukat ... feragata yetkili olduğu anlaşılmış olmakla, temyiz dilekçesinin reddi gerekmiştir.SONUÇ:Yukarıda açıklandığı üzere feragat nedeniyle davalı birleşen davanın davacısı vekilinin temyiz dilekçesinin REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harcının istek halinde temyiz eden davalı-davacıya geri verilmesine, 28.12.2011 gününde oybirliğiyle karar verildi.
