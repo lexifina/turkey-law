@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9637 E. , 2011/6089 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair Küçükçekmece 2. Asliye Ceza Mahkemesinden verilen 26.12.2008 gün ve 2006/485 Esas, 2008/1015 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun 765 sayılı TCK.nun 421/2. maddesinde öngörülen cezasının üst sınırı itibariyle, lehe olan aynı Kanunun 102/4 maddesinde belirlenen 5 yıllık asli zamanaşımı süresine tâbi olduğu, sanığın mahkemece sorgusunun yapıldığı 07.10.2004 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 28.12.2011 tarihinde oybirliğiyle karar verildi.
