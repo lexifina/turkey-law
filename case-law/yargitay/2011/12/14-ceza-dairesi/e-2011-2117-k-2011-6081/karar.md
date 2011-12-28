@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/2117 E. , 2011/6081 K.
+
+"İçtihat Metni"
+
+Söz atma ve hakaret suçlarından sanıklar ... ile ...’in yapılan yargılamaları sonunda; sanık ...'in söz atma suçundan, sanık ...'nin hakaret suçundan mahkûmiyetlerine dair Akseki Sulh Ceza Mahkemesinden verilen 06.02.2006 gün ve 2005/114 Esas, 2006/20 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında hakaret suçundan verilen mahkûmiyet hükmünün 21.7.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219/3-B sayılı Kanun ile değişik CMUK.nun 305. maddesi uyarınca kesin olup temyizi kabil olmadığından, Üst Cumhuriyet Savcısının bu hükme ilişkin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE,
+Sanık ... hakkında söz atma suçundan verilen mahkûmiyet hükmüne yönelik temyize gelince;
+Sanığa isnat olunan suçun kanun maddesinde öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tâbi olduğu, karar tarihi olan 06.02.2006'dan inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 28.12.2011 tarihinde oybirliğiyle karar verildi.
