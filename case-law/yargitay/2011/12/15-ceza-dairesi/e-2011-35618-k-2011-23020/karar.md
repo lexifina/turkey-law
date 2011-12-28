@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2011/35618 E. , 2011/23020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 3167 sayılı kanuna muhalefet
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık müdafii olarak hükmü temyiz eden Avukat ...'in dosya içerisinde vekaletnamesinin bulunmadığı anlaşılmakla, Avukat ...'in sanık müdafii olduğuna ilişkin vekaletnamesini ibraz ettikten sonra temyiz incelenmesi yapılmak üzere dosyanın mahalline iadesinin sağlanması için dosyanın Yargıtay C.Başsavcılığına GÖNDERİLMESİNE 28.12.2011 tarihinde oy birliğiyle karar verildi.
