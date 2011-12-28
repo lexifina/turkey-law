@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/13903 E. , 2011/15925 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Kiralananın Tahliyesi(icra)
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından süresi içinde itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece verilen itirazın kaldırılması ve tahliyeye ilişkin kararın davalı borçlu tarafından temyiz edilmesi üzerine mahkemece karar kesin olduğundan temyiz talebinin reddine karar verilmesi üzerine davalı borçlu tarafından temyiz isteminin reddine ilişkin ek karar süresi içinde temyiz edilmiştir.
+Mahkemece davalı borçlunun temyiz istemi takip değerinin miktar itibariyle kesin olduğundan söz edilerek reddedilmiş ise de, davacı alacaklı tarafından tahliye istekli olarak başlatılan icra takibi neticesinde mahkemece itirazın kaldırılması ve tahliyeye karar verilmiş olması karşısında kararın temyizi kabil olması nedeniyle yerel mahkemenin 24.1.2011 tarih ve 2010/747-1040 sayılı ek kararının bozularak kaldırılmasına oy birliği ile karar verilip, dosyadaki bütün kağıtlar okundu, gereği görüşülüp düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan karardaki yazılı gerekçelere göre yerinde bulunmayan temyiz itirazının reddi ile usul ve yasaya uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 28.12.2011 tarihinde oybirliğiyle karar verildi.
