@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/14130 E. , 2011/25827 K.
+
+"İçtihat Metni"
+
+Kanuna aykırı toplantı ve gösteri yürüyüşleri düzenleme yönetme bunların hareketlerine katılma suçlarından sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında ... 1. Asliye Ceza Mahkemesiyle Diyarbakır 6. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+... 1. Asliye Ceza Mahkemesi tarafından verilen 07.06.2011 gün ve 2011/971 E. 2011/509 K. sayılı görevsizlik kararına sanıklar müdafii tarafından süresinde itiraz edildiği, itirazla ilgili bir karar verilmek üzere dilekçenin itiraz merciine gönderilmediği, CMK.nun 5/2. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen görevsizlik kararlarının itirazı kabil kararlardan olması ve itiraz konusundan merciince bir karar verilmemiş olması nedeniyle ... 1. Asliye Ceza Mahkemesinin görevsizlik kararının henüz kesinleşmediği, anlaşıldığından, mahkemeler arasında görev uyuşmazlığı henüz oluşmadığından dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.12.2011 tarihinde oybirliğiyle karar verildi.
