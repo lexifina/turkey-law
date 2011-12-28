@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2011/2521 E. , 2011/8008 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 14. Asliye Hukuk Hakimliğince verilen 25.03.2010 gün ve 2007/70-2010/99 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Heyetçe incelenmesine gerek görüldüğü ve karar ve temyiz dilekçesinin tebliğinde usulsüzlükler bulunduğundan;
+1-Yamin Tıraş'ın tüm mirasçılarını gösterir veraset ilâmının,
+2-Cebrail Tıraş'ın tüm mirasçılarını gösterir veraset ilâmının davacı vekiline ibraz ettirilmesi,
+3-Mahkeme kararı ve davacı vekilinin temyiz dilekçesi ... vekili olarak Avukat ...'a tebliğ edilmiş ise de; adı geçen avukatın ... vekili olduğuna dair dosyada vekâletnamesi bulunmadığı ve bu davalı 12.04.2007 tarihinde mahkemeye verdiği dilekçesinde “... Sok.No:5/2 .../...”'yı adres olarak gösterdiğinden mahkeme kararı ve davacının temyiz dilekçesinin davalı ...'in bildirdiği adresine usulüne uygun biçimde tebliğ ettirilmesi,
+4-Yamin Tıraş mirasçılarndan Solmaz Tıraş ve ...'ın yurtdışında ikâmet etmekte olup yurtdışı adresleri bilindiği ve adı geçen davalılar dava dilekçesini Türkiye'de geçiçi olarak kaldıkları adresi göstererek tebellüğ ettikleri ve bunların halen yurtdışında oldukları anlaşıldığından mahkeme kararı ile davacı vekilinin temyiz dilekçesinin bu davalıların yurtdışı adresine usulüne uygun biçimde tebliğ ettirilmesi,
+5-Solmaz Tıraş dışındaki Yamin Tıraş mirasçılarına yapılan karar ve temyiz dilekçesinin tebliğ işlemleri binanın yıkılması nedeniyle usulsüz olduğundan bu davalıların adreslerinin zabıta, muhtarlık ve ilgili Nüfus Müdürlüklerinden sorularak tespit edilen adreslerine mahkeme karar ve temyiz dileçesinin usulüne uygun olarak tebliğ ettirilmesi,
+6-Birleşen dosya davalısı ...'a Tebligat Yasası'nın 35. maddesine göre karar tebliği yapılmış ise de; bu davalıya yargılama sırasında hiç tebligat yapılamamış olması sebebiyle 35. maddeye göre yapılan tebligat geçersiz olduğundan adı geçen adresinin de zabıta, muhtarlık ve ilgili Nüfus Müdürlüğü'nden araştırılarak tespit edilecek adresine mahkeme kararı ve davacı vekilinin temyiz dilekçesinin ulusüne uygun olarak tebliğ ettirilerek, 3, 4, 5 ve 6. bentlerdeki tebliğ işlemlerinden sonra temyiz için gerekli sürenin geçmesi beklenerek ve temyiz halinde gerekli işlemler tamamlanarak dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 25.12.2011 gününde oybirliğiyle karar verildi.
