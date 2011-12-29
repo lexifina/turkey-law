@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/6121 E. , 2011/8075 K.
+
+"İçtihat Metni"Davacı ... İnş.Turz.San. ve Tic.Ltd.Şti. ile davalı ...İnş. Turizm San.ve Tic.Ltd.Şti.vs. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 17.12.2009 gün ve 2006/783-2009/865 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davalı ... İnş. ve Yapı Malzemeleri San.ve Tic. Ltd.Şti’nin vekili olan Av...., Av...., Av...., Av...., Av...., Av.... ve Av....müştereken verdikleri 11.03.2008 havale tarihli dilekçeyle adı geçen şirketin vekilliğinden istifa ettiklerini bildirmişlerdir. Davalı şirket vekillerinin istifasından sonra davalı şirket başka bir vekille kendisini temsil ettirmediğinden mahkeme kararının davalı ... İnş. ve Yapı Malz.San.ve Tic. Ltd. Şti’ne usulen tebliği ile temyiz süresinin dolması da beklenerek, temyiz incelemesi için dosyanın yeniden Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 29.12.2011 gününde oybirliğiyle karar verildi.
