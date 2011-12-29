@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/21463 E. , 2011/6277 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Şişli 10. Asliye Ceza Mahkemesinden verilen 19.09.2008 gün ve 2008/124 Esas, 2008/994 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Ceza Genel Kurulunun 07.11.2006 gün ve 2006/213-229 sayılı kararında ayrıntısı açıklandığı üzere CMK.nun 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak kanun yolu süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde aynı Kanununun 40. maddesi uyarınca eski hale getirme nedenlerinin olaşacağı, 19.19.2008 günlü kararda ise başvuru süresi başlangıcının açıkça gösterilmeyerek usul hükümlerine aykırı davranıldığı, bu itibarla 11.05.2009 havale günlü temyiz isteminin süresinde olduğunun kabulü ile, 15.05.2009 tarihli temiyiz talebinin reddine ilişkin Ek Kararın kaldırılmasına işin esasının incelenmesine karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 20.12.2009 tarihli Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile 3167 sayılı "Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun" yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri gözetilerek, sanığın hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 gün ve 233 sayılı kararı ile Şişli ilçesi adli teşkilatı kapatıldığından dosyanın İstanbul 33. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+
+29.12.2011 tarihinde oybirliğiyle karar verildi.
