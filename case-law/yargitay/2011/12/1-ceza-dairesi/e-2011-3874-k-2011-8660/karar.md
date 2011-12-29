@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/3874 E. , 2011/8660 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/84703
+
+... 'ı kasten öldürmekten sanıklar ..., ..., ..., ..., ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 22/09/2010 gün ve 381/246 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, sanıklar ... ..., ..., ... ve ... yönünden cezayı azaltıcı takdiri indirim sebebinin niteliği, sanık ... yönünden cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin sübuta, eksik incelemeye, haksız tahrik bulunduğuna, takdiri indirim nedeniyle cezadan indirim yapılması gerektiğine vesaireye yönelen, sanık ... ve müdafiinin sübuta vesaireye ilişen, sanık ... ve müdafiinin bir sebebe dayanmayan, sanık ... ve müdafiinin sübuta, eksik incelemeye vesaireye yönelen, sanık ... ve müdafiinin sübuta, lehe hükümlerin uygulanmadığına vesaireye ilişen, sanık ... müdafiinin sübuta, suçu sadece diğer sanıkların işlediğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçe süreye göre sanıklar ..., ..., ..., ... ve ...'ın tahliye istemlerinin reddine, 29/12/2011 gününde oy birliği ile karar verildi.
