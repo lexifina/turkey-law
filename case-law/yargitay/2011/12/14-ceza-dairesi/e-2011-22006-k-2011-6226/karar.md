@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/22006 E. , 2011/6226 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etme suçundan sanıklar ... ile ...'nun yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Elazığ 2. Asliye Ceza Mahkemesinden verilen 26.02.2009 gün ve 2008/778 Esas, 2009/131 Karar sayılı hükümler ve 22.04.2009 gün ve 2008/778 Esas, 2009/131 sayılı temyiz isteminin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece verilen 26.02.2009 gün ve 2008/778 Esas, 2009/131 Karar sayılı sayılı hükmün son fıkrasında Anayasa'nın 40/2 ve CMK.nun 34/2, 231/2 ve 232/6. maddeleri gereğince başvurulabilecek kanun yolu, süresi, mercii ve şekillerinin açık şekilde gösterildiği ve sanıkların yokluklarında verilen hükümlere karşı tebliğden itibaren işleyen kanuni süreyi geçirdikten sonra sanıklar müdafiin anılan hükümleri temyiz ettiği anlaşıldığından, vâki temyiz itirazlarının reddiyle, usul ve kanuna uygun olan temyiz isteminin reddine dair Ek Kararın ONANMASINA, 29.12.2011 tarihinde oybirliği ile karar verildi.
