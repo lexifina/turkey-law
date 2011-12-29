@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2814 E. , 2011/10148 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazların tespitlerinin dayanağı olan 11.10.1968 tarih 10, 12.05.1970 tarih 11, Ocak 1953 tarih 68, Ocak 1956 tarih 9 numaralı tapu kayıtlarının iktisap nedenleri belirtilecek şekilde tesisinden itibaren (birbirini okur ve okunaklı şekilde) tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Tapu Arşiv Dairesi Başkanlığından getirtilerek dosyasına konulması ve Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.12.2011 gününde oybirliğiyle karar verildi.
