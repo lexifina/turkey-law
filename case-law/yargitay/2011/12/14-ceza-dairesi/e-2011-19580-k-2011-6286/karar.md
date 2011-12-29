@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/19580 E. , 2011/6286 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılaması sonunda; beraatine dair İstanbul 8. Asliye Ceza Mahkemesinden verilen 28.02.2008 gün 2007/585 Esas, 2008/79 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+1136 sayılı Avukatlık Kanunun 164 ve 168. maddeleri ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olmakla bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu aykırılığın yeniden yargılamayı gerektiren bir hal teşkil etmemesi nedeni ile CMUK.nun 322. maddesi uyarınca hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşılmakla hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi esas alınarak 575 TL. maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi sureti ile sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 29.12.2011 tarihinde oybirliğiyle karar verildi.
