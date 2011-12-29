@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/11675 E. , 2011/25889 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, 22/12/2008 günlü hükme karşı sanık müdafiin vaki temyiz talebinin reddine ilişkin Adana 7. Asliye Ceza Mahkemesinden verilen 03/02/2009 gün ve 2007/879 Esas, 2008/1021 sayılı Ek Kararın süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin 07.10.2009 tarih ve 27369 Resmi Gazete'de yayımlanan 23.07.2009 gün ve 2006/65 Esas, 2009/114 Karar sayılı, iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK.nun 305. maddesinin değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararının 07.10.2010 tarihi itibariyle yürürlüğe girmiş olmasına, Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 21.06.2005 gün ve 61/82 sayılı kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğine göre;
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle red kararının ONANMASINA, 29/12/2011 tarihinde oybirliğiyle karar verildi.
