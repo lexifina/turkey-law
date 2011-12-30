@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/7859 E. , 2011/8704 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/146134
+
+...'ı kasten öldürmekten sanıklar ... ile ..., işbu suça azmettirmekten sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine, diğer sanık ...'ın üzerine atılı suçtan beraatine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 29/12/2010 gün ve 259/331 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ...'in adam öldürmeye azmettirme, ... ... ve ...'in adam öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozma kararı sonrası verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve ... müdafiinin bir sebebe dayanmayan, müdahiller vekilinin beraat eden sanık yönünden sübuta, diğer sanıklar için tahrikin bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ...'in adam öldürmeye azmettirme, ... ... ve ...'in adam öldürme suçlarından kurulan mahkumiyet ile sanık .... hakkında kurulan beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, sanıklar ... ... ve ... hakkında hükmonulan ceza miktarı ve tutuklulukta geçen süreye göre sanıkların tahliye isteminin REDDİNE, 30/12/2011 gününde oybirliği ile karar verildi.
