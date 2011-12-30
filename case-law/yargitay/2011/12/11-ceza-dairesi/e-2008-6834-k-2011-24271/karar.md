@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/6834 E. , 2011/24271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 Sayılı Yasaya Muhalefet, Sahtecilik
+HÜKÜM : 6136 sayılı Yasanın 13/son, 59, 81/1, 647/4 maddeleri gereğince 698 YTL adli para cezası, 765 sayılı TCK nun 350/3, 59, 51/2, 647/4 maddeleri gereğince 3.498 YTL adli para cezası, TCK.nun 36, müsadere
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen "hüviyet cüzdanında sahtecilik ve 6136 sayılı Yasa'ya muhalefet" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihi olan 23.06.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 30.12.2011 gününde oybirliği ile karar verildi.
