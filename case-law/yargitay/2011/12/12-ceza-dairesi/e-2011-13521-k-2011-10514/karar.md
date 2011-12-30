@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/13521 E. , 2011/10514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız çek keşide etme
+HÜKÜM : Mahkumiyet
+
+Karşılıksız çek keşide etme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- 3167 sayılı Kanunun 4814 sayılı Kanunla değişik 3. maddesinin 2. fıkrası ile 5. maddesinin 1 ve 2. fıkralarına, ayrıca Türkiye Cumhuriyet Merkez Bankası'nca hazırlanarak 09.04.2003 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 2003/1 sayılı Tebliğin geçici 2. maddesine göre; 4814 sayılı Kanunun yürürlüğe girdiği 08.03.2003 tarihinden önce veya sözü edilen tebliğin yayımını izleyen üçüncü ayın sonu olan 31.07.2003 tarihine kadar düzenlenmiş çeklere vergi kimlik numarasının yazılmamış olmasının "çekin geçerliliğini etkilemeyeceği", 31.03.2003 tarihinden sonra düzenlenen çeklere vergi kimlik numarasının yazılmamış olması durumunda ise "çekin geçerli olmayacağı" kabul edildiğinden; keşide tarihi 17.11.2007 olan ve üzerinde vergi kimlik numarası bulunmayan çekin, belirtilen dönemde ileri tarihli olarak düzenlenip düzenlenmediği ve muhatap banka tarafından hesap sahibinin elindeki çek defterinin yenisi ile değiştirilip değiştirilmediği araştırılarak, sonucuna göre hukuki durumun belirlenmesi gerekirken, eksik araştırma ile mahkumiyet kararı verilmesi,
+2- 20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün isteme uygun olarak BOZULMASINA, 30.12.2011 tarihinde oybirliğiyle karar verildi.
