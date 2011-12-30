@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/7671 E. , 2011/8203 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Çimento San ve Tic. A.Ş. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 22.06.2011 gün ve 2010/673-2011/301 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davalı şirket ile dava dışı ... A.Ş. arasındaki ilişki hizmet sözleşmesine dayanmaktadır. Davacı tarafından terkini istenilen ipotek de bu sözleşme nedeniyle verildiğinden dosyanın temyiz incelemesini yapma görevi Yargıtay Yüksek 13. Hukuk Dairesi'ne aittir: Ancak anılan Yüksek Daire tarafından da gönderme kararı verildiğinden, temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.SONUÇ:Yukarıda açıklanan nedenlerle temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 30.12.2011 gününde oybirliğiyle karar verildi.
