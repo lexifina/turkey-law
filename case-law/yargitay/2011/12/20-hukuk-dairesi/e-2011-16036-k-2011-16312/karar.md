@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/16036 E. , 2011/16312 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., ... köyü, 1590 parsel sayılı 3800 m² yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 123 numaralı Orman Kadastro Komisyonu tarafından 2006 yılında 6831 sayılı Yasa gereği Orman Kadastrosu ve 2/B uygulama çalışması yapıldığını, çekişmeli taşınmazın 2006 yılında yapılan ve 2007 yılında kesinleşen orman kadastrosu ve 2/B alanı içinde kaldığını belirterek davalılar adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece, davanın kısmen kabulüne ve Amasya merkez ... köyü Körkova mevkii Cilt: 17 Sayfa: 1590 Cinsi: Tarla olan 3800 m² yüzölçümündeki davalılar adına kayıtlı 1590 parsel sayılı taşınmazın bilirkişi raporunda (A) harfi ile gösterilen 1874,01 m² yüzölçümündeki bölümünün tapusunun iptali ile tarla vasfı ile Hazine adına tesciline, 6831 sayılı Yasa’nın 2/B maddesi gereğince orman sınırları dışına çırakıldığının şerh verilmesine ve karar kesinleşinceye kadar davalının dava konusu taşınmaza vaki müdahalesinin men'ine karar verilmiş, hüküm davacı ... vekili tarafından taşınmazın (B) bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 15/02/2007 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 30/12/2011 gününde oybirliği ile karar verildi.
