@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/6499 E. , 2011/8504 K.
+
+"İçtihat Metni" Tespit maliki ... ve ... oğlu, 1313 doğumlu ... ...’ın verasete esas aile nüfus kayıt örneğinin İlçe Nüfus Müdürlüğünden getirtilerek mirasçılarının belirlenmesi, daha sonra ... ... mirasçılarına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.12.2011 gününde oybirliği ile karar verildi.
