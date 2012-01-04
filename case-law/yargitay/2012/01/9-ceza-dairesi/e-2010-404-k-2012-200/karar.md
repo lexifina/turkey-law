@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2010/404 E. , 2012/200 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Mala zarar verme
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan temsilcisinin yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükmün ONANMASINA, 04.01.2012 tarihinde oybirliğiyle karar verildi.
