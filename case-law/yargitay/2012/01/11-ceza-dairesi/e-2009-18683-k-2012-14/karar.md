@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18683 E. , 2012/14 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Sarıyer 1. AslCM)
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 53/2-3 maddeleri gereğince 2 yıl hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluğa dair kararın temyizine dair talebin 25/01/2008 gün ve 2008/24 sayılı ek karar ile reddi
+
+Yargıtay Ceza Genel Kurulunun 20.02.2007 gün 5/46-39 sayılı kararında da açıklandığı üzere, mahkemece 5271 sayılı CMUK'nun 232/6. maddesi uyarınca başvurulması olanaklı yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin hiçbir kuşkuya yer vermeyecek şekilde açıkça gösterilmesi zorunlu olup; mahkemenin 28.01.2008 tarih ve 2008/24 değişik iş numaralı temyiz talebinin reddine ilişkin kararında başvuru süresi, başlangıç ile başvuru yönteminin gösterilmemesi nedeniyle temyiz süresinin dolduğundan söz edilemeyeceği cihetle, sanığın temyizinin süresinde yapıldığının kabulü ile yapılan incelemede,
+Sanığın yokluğunda verilip 26.12.2007 tarihinde usulüne uygun olarak tebliğ olunan hükmü, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra 04.01.2008 havale tarihli dilekçesi ile müdafii aracılığıyla temyiz ettiği anlaşılmakla mahkemece temyiz isteminin süre yönünden reddi gerektiği dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle mahkemenin usul ve yasaya uygun bulunan temyiz isteminin süre yönünden reddine dair 25.01.2008 tarih ve 2008/24 değişik iş numaralı kararının istem gibi ONANMASINA, 09.01.2012 gününde oybirliğiyle karar verildi.
