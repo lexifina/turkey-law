@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2009/18731 E. , 2012/7 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, görevi kötüye kulllanma, görevi ihmal
+HÜKÜM : 765 sayılı TCY. 230/1, 59/2, 240/1, 59/2, 647 SY. 4-5, 5237 sayılı TCK.nun 158/1-i, 62, 53. maddeleri gereğince mağdur ...'e yönelik görevi ihmalden 630.00 YTL. adli para cezası, mağdur .....'ya yönelik görevi kötüye kulanmadan 1980.00 YTL apli para cezası, katılan ...'yi dolandırmaktan 1 yıl 8 ay hapis, 5237 sayılı Yasanın 53/1. maddesinin a, b, d, e bentlerinde sayılan haklardan cezanın infazı tamamlanıncaya kadar, ( c ) bendinde yer alan hakkı koşullu salıverilmeye kadar kullanmaktan yoksun bırakılması, 80.00 YTL apc, ...'ye yönelik, görevi ihmal suçundan sanık hakkında ceza verilmesine yer olmadığına,
+Sanığa yüklenen “görevi kötüye kullanma” suçundan doğrudan doğruya zarar görüp, duruşmalardan haberdar edilmeyen ve 5271 sayılı CMK’nun 260/1. maddesi gereğince temyiz yoluna başvurma hakkı bulunan mağdure .....’ya gerekçeli kararın tebliğine ilişkin belgelere dosyada rastlanmadığından varsa eklenmesi aksi halde tebliği, verilmesi halinde temyiz dilekçelerinin eklenerek iadesi ve bu dilekçelerle ilgili olarak ek tebliğname düzenlenmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.01.2012 gününde oybirliğiyle karar verildi.
