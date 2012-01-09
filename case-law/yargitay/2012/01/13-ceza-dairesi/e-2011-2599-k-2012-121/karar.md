@@ -1,0 +1,21 @@
+(Kapatılan)13. Ceza Dairesi 2011/2599 E. , 2012/121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK’nın 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5237 sayılı TCK'nın 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu; sanığın eyleminin, 5237 sayılı TCK'nın 142/1-b maddesinin yanında, aynı yasada düzenlenen 116/4,119/1-c ve 151/1.maddelerine uyan konut dokunulmazlığını bozma ve mala zarar verme suçlarını da oluşturduğu gözetilerek, bu suçlarla ilgili bir uygulama yapılmaması ve sanığın üç arkadaşı ile birlikte aldıkları ortak suç işleme kararı kapsamında, suça doğrudan katıldığı gözetilmeden, hakkında 5237 sayılı TCK'nın 37/1. maddesi yerine 39/1. maddesi uyarınca uygulama yapılması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre sanık ... müdafiin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışındaki yönleri usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanık ... hakkında temel ceza tayin edilirken kısa kararda yanlış gösterilen kanun maddesinin TCK’nın 493/1 maddesi olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu; sanığın eyleminin, 5237 sayılı TCK'nın 142/1-b maddesinin yanında, aynı yasada düzenlenen 116/4,119/1-c ve 151/1.maddelerine uyan konut dokunulmazlığını bozma ve mala zarar verme suçlarını da oluşturduğu gözetilerek, bu suçlarla ilgili bir uygulama yapılmaması,
+Kabule göre de;
+1-Sanığın üç arkadaşı ile birlikte aldıkları ortak suç işleme kararı kapsamında, suça doğrudan katıldığı gözetilmeden, hakkında 765 sayılı TCK'nın 64/1. maddesi yerine 65/3. maddesi uyarınca uygulama yapılması,
+2-Sanığın eylemini ikiden fazla kişi ile birlikte ve doğrudan katılarak işlediğinin anlaşılması karşısında; 765 sayılı TCK'nın 493/son maddesinin gözetilmemesi,
+3-Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK’nın 231.maddesi uyarınca ve bu maddenin 6.fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7.maddesi ile eklenen cümle de gözetilerek; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, ceza süresi bakımından 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 Sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hakkının gözetilmesine, 09.01.2012 gününde oybirliğiyle karar verildi.
