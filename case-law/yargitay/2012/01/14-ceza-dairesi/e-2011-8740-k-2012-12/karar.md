@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8740 E. , 2012/12 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çanakkale 1. Sulh Ceza Mahkemesinden verilen 21.10.2008 gün ve 2008/464 Esas, 2008/938 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içerisinde bulunan Ankara Cumhuriyet Başsavcılığı İlâmat İnfaz Bürosunun 08.08.2008 günlü, 1999/2-480 İlm sayılı cevabi yazısı ile sanığın tekerrüre esas Ankara 10. Asliye Ceza Mahkemesince verilen hapis cezasının 13.01.2006 tarihinde infaz edildiğinin bildirilmesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükmünün tebliğname gibi ONANMASINA, 09.01.2012 tarihinde oybirliğiyle karar verildi.
