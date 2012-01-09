@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/13532 E. , 2012/12 K.
+
+"İçtihat Metni"
+
+Mühür bozma suçundan sanık ...'ın yapılan yargılanması sonunda; kamu davasının zamanaşımı nedeniyle düşürülmesine dair, ... 1. Asliye Ceza Mahkemesinden verilen 21.11.2006 gün ve 2005/1082 Esas, 2006/590 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesi'nden gönderme kararı ile daireye verilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre mühür bozma suçu yönünden 765 sayılı TCK. lehe kabul edilip, bu suç için öngörülen cezaların üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2 maddelerinde belirlenen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, belirlenen suç tarihi ile hüküm tarihi arasında bu sürenin gerçekleştiğinden açılan kamu davasının zamanaşımı nedeniyle düşmesine dair hüküm usul ve kanuna uygun olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.01.2012 tarihinde oybirliği ile karar verildi.
