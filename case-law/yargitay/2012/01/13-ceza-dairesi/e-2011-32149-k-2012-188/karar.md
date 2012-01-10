@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2011/32149 E. , 2012/188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık ... tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Araçta takılı plakaların ve bu plakalar adına düzenlenmiş olan trafik ve tescil belgelerinin sahte olduğunun belirlenmesi, sanığın şüphe üzerine yapılan kontrol sonucu sahte plaka ve belgelerle aracı kullanırken yakalanması karşısında; otomobili var olup olmadığı, böyle bir kimse var ise kim olduğu dahi belli olmayan “... ve ...” isimli kişilerden sanığın satın aldığı yönündeki muğlak, çalınmadan önceki bir tarihte satın alınması mümkün olmadığından hayatın olağan akışına aykırı ve suçtan doğan cezai sorumluluktan kurtulmaya yönelik savunmaya itibar edilmeyerek; sanığın eyleminin hırsızlık suçunu oluşturduğu gözetilerek öncelikle; aracın kapı ve camlarının orijinal olup olmadığı, çalınmadan önce kapılarını kilitledikten sonra park edip etmediği ve kapı kilitlerinin sağlam olup olmadığı konusunda müştekinin beyanı bulunmadığı gibi yakalama ve teslim tutanağında da belirtilen hususlarda bir açıklamaya yer verilmediğinden müştekinin ayrıntılı beyanının alınması, gerektiğinde araç üzerinde keşif yapılıp uzman bilirkişiden otomobilin cam ve kapılarının sağlam ve dayanıklı olup olmadığı hususunda görüş alındıktan sonra, kanıtların bir bütün halinde değerlendirilerek sonucuna göre sanığın hukuki durumunun takdiri gerekirken, suçun nitelendirilmesinde yanılgıya düşülerek, yazılı şekilde suç eşyasının kabul edilmesi suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 10.01.2012 tarihinde oybirliğiyle karar verildi.
