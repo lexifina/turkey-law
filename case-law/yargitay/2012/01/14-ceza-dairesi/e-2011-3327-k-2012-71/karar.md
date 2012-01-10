@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/3327 E. , 2012/71 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda: atılı suçtan mahkûmiyetlerine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 20.07.2006 gün ve 2006/231 Esas, 2006/361 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosyada mevcut adli sicil kaydından sanık ...'ın daha önce kasıtlı bir suçtan mahkûm olduğu anlaşıldığından, 08.02.2008 tarihinde yayımlananak yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231. maddesinden istifade edemeyeceğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.01.2012 tarihinde oybirliğiyle karar verildi.
