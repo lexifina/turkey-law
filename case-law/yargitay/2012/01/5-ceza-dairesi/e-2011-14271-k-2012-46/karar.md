@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/14271 E. , 2012/46 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanıklar ..., ..., ... ve ...’nın yapılan yargılanmaları sonunda; sanık ...’nın atılı suçtan beraetine ve diğer sanıklar ..., ... ve ...’nın eylemlerinin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkumiyetlerine dair, Zonguldak 1. Ağır Ceza Mahkemesinden verilen 02.02.2007 gün ve 2006/80 Esas, 2007/15 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı ve sanıklar ..., ve ... müdafileri ile suçtan zarar gören Maliye Hazinesi vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 19.04.2011 tarihli tevdi kararından sonra suçtan zarar gören Maliye Hazinesi vekilince de sanıklar hakkındaki hükümler temyiz edildiği halde, tebliğnamede bu konuda görüş bildirilmemiş olmakla; ek tebliğname düzenlenmek üzere incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 10.01.2012 tarihinde oybirliğiyle karar verildi.
