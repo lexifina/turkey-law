@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2008/96 E. , 2012/31 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : 5237 Sayılı TCK nun 247/1, 43/1, 62/1, 5 yıl 2 ay 15 gün hapis, 53/1-2
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Yasası'nın 14. maddesinde, “Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir”. hükmü yer almaktadır. Ayrıca “tavsif”'in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulu'nun 15.07.2009 gün, 2009/7-7, 15.07.2009 gün 2009/8-8, 25.12.2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli Dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianamelerin içeriğine göre özetle “T.Halk Bankası Balçova Şubesinde şef yardımcısı ve gişe yetkilisi olarak görev yapan sanığın 13/08/1997-15/09/1999 tarihleri arasında mudilerin yerine imza atmak suretiyle hesaplarından belli tutarları zimmetine geçirdiği” iddia edilmiş ve sevk maddesi olarak 765 sayılı TCK.nun 202/2-4-5, 80 ve 219. maddeleri gösterilmiş ise de, niteleme ve anlatımın bankaya karşı işlenen zimmet suçu olduğu, Yargıtay Kanunu'nun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli Dairenin
+belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan bankaya yönelik zimmet suçunun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10/01/2012 tarihinde oybirliğiyle karar verildi.
