@@ -1,0 +1,18 @@
+(Kapatılan)13. Ceza Dairesi 2011/20109 E. , 2012/208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, cürüm eşyasını almak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... Hakkında kurulan hükmün icelenmesinde;
+Sanık ... hakkında kurulan 20/04/2005 gün ve 2003/1075 E ve 2005/485 K sayılı hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulunun 18.9.2007 gün ve 2007/125-2007/186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm ancak, suç tarihinden sonra yürürülüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Sanık hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ...'ye ilişkin ilk hükmün, adı geçen sanık müdafii tarafından temyiz edilmesi ve Yargıtay Cumhuriyet Başsavcılığınca 5320 Sayılı Yasa'nın 8/2 maddesinin verdiği yetkiye dayanılarak iadesi üzerine, hakkında hüküm kesinleşmiş olan ...'in tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır.Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenle ... hakkında yeniden kurulan 2. hükme yönelik, Sanık ... müdafiinin konusu bulunmayan temyiz itirazının 5320 Sayılı Yasanın 8/1 maddesi yollamasıyla 1412 Sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE, 5252 Sayılı Kanunun 9/3 maddesine göre, gereğinin takdiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II-Sanık ... hakkındaki hükmün incelenmesinde;
+Sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanmaması karşı temyiz bulunmadığından , ayrıca; 5237 sayılı TCK.'nun 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de; hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+III-Sanık ... hakkındaki hükmün incelenmesinde ;
+Sanık ... hakkında kurulan 20/04/2005 gün ve 2003/1075 E ve 2005/485 K sayılı hükmün usulüne uygun olarak tebliğ edilmediği ve bu nedenle kesinleşmemiş olduğu anlaşılarak yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK.nun 512/1, 522/1, 102/4,104/2. maddeleriyle, 5237 sayılı TCK.nun aynı suça uyan 165/1, 66/1-e, 67/4 maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı Yasa hükümlerinin sanık yararına olması ve aynı Yasanın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının suç tarihi olan 09/02/2002 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 10/01/2012 tarihinde oybirliğiyle karar verildi.
