@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/12783 E. , 2012/64 K.
+
+"İçtihat Metni"
+Müteselsilen nitelikli zimmet suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; zincirleme surette basit zimmet suçundan mahkümiyetine dair, ... 2. Ağır Ceza Mahkemesinden verilen 08.07.2009 gün ve 2006/250 Esas, 2009/205 Karar sayılı hükmün Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Oluşa uygun olarak sanığın işlediği kabul edilen basit zimmet suçuna 765 sayılı Yasanın 202/1. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/3 ve 104/2 maddelerinde belirlenen onbeş yıllık asli ve ilave zamanaşamına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2 maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle DÜŞMESİNE, 11.01.2012 tarihinde oybirliğiyle karar verildi.
