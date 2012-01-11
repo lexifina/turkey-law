@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/5858 E. , 2012/184 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK.nun 342/1 ve 80. maddeleri uyarınca 2 yıl 4 ay hapis cezasına ilişkin
+
+Yargıtay Cumhuriyet Başsavcılığının iade işlemi; temyiz sürecini sonlandıran, yerel mahkeme kararını ortadan kaldıran, mahkemece uyulması zorunlu olan, kendine özgü bir işlem olup dosyanın iadesi ile temyiz edilen karar ortadan kalkmakla, yeniden kurulan hükmün Türkiye Cumhuriyeti Anayasasının 141, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanununun 34, 230 ve 289/1-g maddeleri uyarınca, Yargıtay denetimine olanak sağlayacak biçimde açık olması ve Yargıtay’ın bu işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması ve CMK’nun 232. maddesinde yazılı hususları kapsaması gerekirken, bu ilkelere uyulmadan gerekçeden yoksun olarak ve dosya içerisinde bulunup başka bir soruşturma evrakından alındığı anlaşılan onaysız olan bir kısım soruşturma evraklarına dayanılarak yargılamaya devamla hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11.01.2012 gününde oybirliği ile karar verildi.
