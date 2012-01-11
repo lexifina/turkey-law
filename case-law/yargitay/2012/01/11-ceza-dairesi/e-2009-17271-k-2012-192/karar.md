@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/17271 E. , 2012/192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK.nun 504/3, 80, 522, 59/2. maddelerince 1 yıl 5 ay 15 gün hapis ve 720 YTL apc
+
+Daha önce kasıtlı suçtan mahkumiyetleri bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, sanıklara yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri taktir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. nun hükümleri olaylara uygulanarak lehe yasa belirlendikten sonra karar verilmiş ve verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sanığın suça katılmadığına, iştirak iradesinin bulunmadığına, sanık ... müdafiinin sübutun bulunmadığına, 647 sayılı yasanın 4 ve 6. maddelerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine ancak:
+765 sayılı TCK.nun 71. madde hükmü gereği hapis cezalarının içtimaen 1 yıl 17 ay 5 gün yerine yazılı şekilde hatalı belirlenmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; "Sanıklar hakkında hükmolunan aynı neviden hürriyeti bağlayıcı cezaların 765 sayılı TCK.nun 71. maddesi uyarınca toplanılarak neticeten 1 yıl 17 ay 5 gün olarak belirlenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin istem gibi DÜZELTİLEREK ONANMASINA, 11.01.2012 gününde oybirliğiyle karar verildi.
