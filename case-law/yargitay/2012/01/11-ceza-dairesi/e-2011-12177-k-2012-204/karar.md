@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/12177 E. , 2012/204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 5728 sayılı Yasa ile değişik 359/a-2 ve 5237 sayılı TCK'nun 62, 49/2, 50/1-a, 52/1-2, 52/4. maddeleri gereği 6000 TL adli para cezası ile cezalandırılmasına ve taksitlendirmeye ilişkin
+
+Bozmadan önceki hükmolunan para cezasının toplamı ve ödenmesi gereken aylık tutarı nazara alındığında bozma üzerine tayin olunan sonuç ve ödenmesi gereken aylık para cezası miktarı gözetilerek taksit sayısının yeniden belirlenmesinde bir isabetsizlik görülmediğinden tebliğnamedeki düşünceye iştirak edilmemiş, gerekçeli karar başlığındaki suç tarihinin 11.08.2004 olarak mahkemesince düzeltilmesi mümkün görülmüştür.
+Bozma üzerine toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 sayılı TCK ile olaya uygulanması gereken 5728 sayılı Yasa ile değişik 213 sayılı Kanunun 359/a-2 ve 5237 sayılı TCK.nun hükümlerinin denetime olanak verecek şekilde olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenip sonucuna göre hüküm kurulmuş, CMK.nun 231. maddesinin uygulanmama nedenleri gösterilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın savunma hakkının kısıtlandığına, CMK.nun 231. maddesinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.01.2012 gününde oybirliğiyle karar verildi.
