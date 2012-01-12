@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22421 E. , 2012/198 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat isteminden bulanan ...'ın talebinin kısmen kabulüne kısmen reddine dair Manavgat Ağır Ceza Mahkemesinden verilen 25.12.2009 gün ve 2009/139 Esas, 2009/292 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı hazine vekili ve davacı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Talebin niteliği dosya ve hüküm içeriğine göre, Resmî Gazete'nin 02.06.2011 gün 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.01.2012 tarihinde oybirliğiyle karar verildi.
