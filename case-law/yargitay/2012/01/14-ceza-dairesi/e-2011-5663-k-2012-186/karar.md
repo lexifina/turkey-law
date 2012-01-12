@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5663 E. , 2012/186 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çatalca Sulh Ceza Mahkemesinden verilen 07.12.2007 gün ve 2007/387 Esas, 2007/468 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısı tarafından verilen temyiz dilekçesinde hakim havalesi bulunmadığı ve yazı işleri müdürünün kaydında da tarih olmadığı anlaşılmakla, temyiz talebinin temyiz defterine hangi gün kaydedildiği tespit edilerek, defterin ilgili sayfasının tasdikli bir suretinin dosyaya eklendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.01.2012 tarihinde oybirliğiyle karar verildi.
