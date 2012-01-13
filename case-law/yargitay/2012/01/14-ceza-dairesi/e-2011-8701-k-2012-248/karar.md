@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/8701 E. , 2012/248 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 3. Çocuk Mahkemesinden verilen 20.01.2009 gün ve 2008/90 Esas, 2009/17 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA, 13.01.2012 tarihinde oybirliğiyle karar verildi.
