@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/2816 E. , 2012/268 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bilecik Ağır Ceza Mahkemesinden verilen 05.05.2006 gün ve 2005/137 Esas, 2006/106 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Koşulları bulunduğu halde sanıklar hakkında 765 sayılı TCK.nın 31. maddesi uygulanmamış ise de, mahkûmiyetin doğal sonucu olup bu konuda infaz aşamasında karar alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 13.01.2012 tarihinde oybirliğiyle karar verildi.
