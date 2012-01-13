@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/1104 E. , 2012/180 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+13. Hukuk Dairesi
+
+Divriği Sulh Hukuk Mahkemesi
+
+KARAR
+Dava, ödünç sözleşmesinden kaynaklanmakta olup, Sulh Hukuk Mahkemesince karar verildiğinden 3. Hukuk Dairesi görevlidir. Ne var ki, anılan dairece de görevsizlik kararı verildiğinden, görev uyuşmazlığının çözümü için dosyanın Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 13.1.2012 gününde oybirliğiyle karar verildi.
