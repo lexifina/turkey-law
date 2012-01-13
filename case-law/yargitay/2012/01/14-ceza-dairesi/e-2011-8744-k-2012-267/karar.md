@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/8744 E. , 2012/267 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyduğu mağdureyi şehevi harekette bulunmaksızın serbest bırakma suçundan sanıklar ... ve ...'ün yapılan yargılamaları sonunda; kamu davalarının zamanaşımı nedeniyle ortadan kaldırılmasını dair Hendek Asliye Ceza Mahkemesinden verilen 05.06.2008 gün ve 2007/180 Esas, 2008/179 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Kamu davalarının zamanaşımı nedeniyle 5271 sayılı CMK.nın 223/8. maddesi uyarınca düşmesi yerine ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden, CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak hükümlerde yer alan “ORTADAN KALDIRILMASINA” ibaresinin çıkartılıp, yerine “DÜŞMESİNE” yazılmak suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 13.01.2012 tarihinde oybirliğiyle karar verildi.
