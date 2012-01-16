@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2011/11579 E. , 2012/100 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmesi üzerine, hüküm bir kısım davalılar tarafından temyiz edilmiştir.,
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Davaya konu taşınmazda paydaş olan ... kızı ...'in ölü olması, nüfus kayıt bilgilerine uluşılamaması sebepleriyle, Bayburt Sulh Hukuk Mahkemesince ... kızı ...'e ... kayyım olarak atanmış ve yargılama bu kayyım huzurunda görülmüştür.
+Açık kimliği bilinmeyen ya da gaip olan kişilerin mal varlıkları üzerinde hazine yararının daha iyi korunmasını sağlamak üzere, mahallin en büyük mal memurunun kayyım atanması hususu 3561 sayılı Mal Memurlarına Kayyım Tayin Edilmesine Dair Kanun'da düzenlenmiş olup gerek Medeni Kanunun 427. maddesi ve gerekse 3561 sayılı kanun gereğince kayyım atanması gerekir. Bu durumda mahkemece davacı tarafa adı geçen paydaşlara 3561 sayılı yasa uyarınca kayyım atanmasını sağlamak için dava açmak üzere süre verilmesi alınacak kayyım tayini kararı gereğince kayyımın davaya dahil ettirilerek taraf teşkilinin sağlanması ve ondan sonra işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olmuştur.
+SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.01.2012 tarihinde oybirliğiyle karar verildi.
