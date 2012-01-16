@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/5979 E. , 2012/263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı ... avukatınca duruşmalı diğer davalı avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... vekili avukat ... geldi, davacı adına gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı taraftan satın aldığı araçta boya hatası bulunduğunu ve gizli ayıplı olduğunu ileri sürerek, ödediği bedel olan 29.000 TL'nin tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı taraftan satın aldığı aracın bazı yerlerinde boyanın pul attığını bu nedenle gizli ayıplı olduğunu ileri sürerek, bedel iadesi talepli bu davayı açmıştır. Hükme esas alınan raporu, ... Üniversitesi otomotiv bölümünden makine mühendisi olan bilirkişi vermiştir. Davalılar, kimya mühendisi bilirkişiden rapor alınması gerekçesiyle, bu rapora itiraz etmişlerdir. Davalıların itirazı haklı olup, aralarında kimya mühendisi de bulunan ve üniversitelerden seçilecek bilirkişi heyetinden rapor alınarak, boya hatasının imalat hatası olup olmadığı ve aracın bu nedenle gizli ayıplı olup olmadığı incelenerek sonucuna uygun bir karar verilmesi gerekirken; Mahkemece, otomotiv konusunda uzman tek bilirkişinin verdiği rapora dayanılarak hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalılar yararına BOZULMASINA, 900,00 TL duruşma avukatlık parasının davacıdan alınarak davalı ...'ye ödenmesine, peşin alınan harcın istek halinde iadesine, 16.01.2012 gününde oybirliğiyle karar verildi.
