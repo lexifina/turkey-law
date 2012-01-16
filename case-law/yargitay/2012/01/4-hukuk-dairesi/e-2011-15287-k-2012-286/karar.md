@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/15287 E. , 2012/286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 18/03/2010 gününde verilen dilekçe ile İİK'nun 89.maddesine dayalı menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın hak düşürücü süre nedeniyle reddine dair verilen 24/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 16/11/2011 günlü kararında, temyiz incelemesi için gerekli bulunan dava konusu olaya ilişkin ... 1.İcra Müdürlüğü'nün 2008/2541 esas sayılı icra dosyasının eklenerek gönderilmesi istenmiş ve yerel mahkemece de bu icra dosyası gönderilmişse de, gönderilen icra dosyasının, dava konusu olayla ilgisinin bulunmadığı, tarafların farklı olduğu görülmüştür. Dava dosyası içindeki bilgi, belge ve açıklamalardan; dava konusu edilen icra dosyasının esas numarasının 2008/2541 olmayıp 2009/2541 olduğu anlaşıldığından ... 1.İcra Müdürlüğü'nün 2009/2541 esas sayılı icra dosyasının eklenerek gönderilmesi için dosyanın tekrar mahkemesine geri çevrilmesine 16/01/2012 gününde oybirliğiyle karar verildi.
