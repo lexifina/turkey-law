@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/17483 E. , 2012/672 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 17.430,00 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü ve kısmen reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı tarafın ise sair temyiz itirazları yerinde değildir.Ancak, HUMK’un 388/son maddesi düzenlemesi gereğince hüküm fıkrası infaza elverişli olarak düzenlenmelidir. Mahkemece verilen hükümde, her ne kadar kademeli faize hükmedilmiş ise de tahakkuk tarihleri gösterilmediğinden infazda tereddüt meydana gelecektir.Bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden; hüküm fıkrasının 1. bendinde yer alan ecrimisilin ifadesinden sonra gelmek üzere“… 6 000,00 TL sine 30.06.2006 tarihinden; 6 703,20 TL'sine 30.06.2007 tarihinden, 1773,36 TL'sine ise 30.09.2007 tarihinden itibaren yasal oranda" ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 193,85 TL fazla alınan temyiz harcının istek halinde temyiz edene iadesine, 16.01.2012 tarihinde oybirliği ile karar verildi.
