@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/20187 E. , 2012/221 K.
+
+"İçtihat Metni"
+
+... Elektrik Dağıtım A.Ş. Şanlıurfa İl Müdürlüğünün ... sayılı elektrik abonesi ile ilgili düzenlenen 03.03.2009 tarihli, ... seri nolu Kaçak Usülsüz Elektrik Tespit Tutanağı üzerine, Ayınzeliha Bilen hakkında tahakkuk ettirilen toplam 1.368,90 Türk Lirası kaçak elektrik tüketim bedeline itirazın kabulü ile tahakkukun iptaline ve ödenen miktarın iadesine dair ŞANLIURFA 2.Sulh Ceza Mahkemesinin 23.06.2009 tarihli ve 2009/1000-1000 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 04.11.2009 gün ve 62078 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 07.12.2009 gün ve KYB. 2009-259595 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre muterizin kaçak elektrik kullandığından bahisle ... Elektrik Dağıtım A.Ş. Şanlıurfa İl Müdürlüğü tarafından tahakkuk ettirilen bedelle ilgili davanın hukuki mahiyette bulunduğu, 5326 sayılı Kabahatler Kanunu kapsamında idari yaptırım gerektiren bir eylemden söz edilemeyeceği gözetilmeksizin yazılı şekilde hüküm kurulmasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden ve hukuk mahkemesinde dava açılabileceği gözetilerek Şanlıurfa 2.Sulh Ceza Mahkemesinin 23.06.2009 gün ve 2009/1000 değişik iş sayılı kararının CMK.nun 309.maddesi uyarınca BOZULMASINA, 16.01.2012 gününde oybirliğiyle karar verildi.
