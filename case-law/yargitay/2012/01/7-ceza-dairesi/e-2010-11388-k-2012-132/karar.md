@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/11388 E. , 2012/132 K.
+
+"İçtihat Metni"
+2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na muhalefet suçundan sanık ...'ın, 2863 sayılı Kanun'un 74/2, 5237 sayılı Türk Ceza Kanunu'nun 50/1, 52/1-2. maddeleri uyarınca 1.800,00 Türk lirası adli para cezası ile cezalandırılmasına dair Kars 1. Asliye Ceza Mahkemesinin 08.06.2010 tarihli ve 2009/509 esas, 2010/310 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17.09.2010 gün ve 56447 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 04.10.2010 gün ve KYB. 2010-234012 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre,
+1-Kayden 14.02/1991 doğumlu olan sanığın suçun işlendiği 16.06.2008 tarihinde 18 yaşını ikmal etmediğinin anlaşılması karşısında, sanık hakkında belirlenen cezadan, 5237 sayılı Kanun'un 31/3. maddesi uyarınca indirim yapılması gerekirken, indirim yapılmaksızın fazla cezaya hükmedilmesinde,
+2-5728 sayılı Temel Ceza Kanunlarına Uyum Amacıyla Çeşitli Kanunlarda ve Diğer Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunla değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılması gerekip gerekmediği hususunun tartışılmamasında, isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Kanun yararına bozulması talep edilen kararın konusuna göre inceleme görevi Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulunun 12.05.2011 tarih ve 2011/1 sayılı kararına göre Yargıtay Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.01.2012 tarihinde oybirliğiyle karar verildi.
