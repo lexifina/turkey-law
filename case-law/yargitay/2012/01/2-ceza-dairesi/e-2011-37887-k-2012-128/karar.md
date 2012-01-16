@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2011/37887 E. , 2012/128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, memura hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kasten yaralama suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK’nun 305/1.maddesi gereğince hüküm tarihine göre temyizi mümkün olmadığından sanık müdafiinin temyiz isteğinin aynı kanunun 317.maddesi gereğince istem gibi REDDİNE,
+2-Sanıklar hakkında memura hakaret suçundan kurulan mahkumiyet hükmüne yönelik sanıklar müdafiinin temyiz isteminin incelenmesinde,
+Sanıklara atılı memura hakaret suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre hesaplanan yedi yıl altı aylık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 16/01/2012 gününde oybirliğiyle karar verildi.
