@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/11389 E. , 2012/152 K.
+
+"İçtihat Metni"
+
+Bakaya kalmak suçundan sanık ...'in, 1632 sayılı Askeri Ceza Kanunu'nun 63/1-A, 5237 sayılı Türk Ceza Kanunuu'nun 62, 50/1-a maddeleri gereğince 500,00 Türk lirası adli para cezası ile cezalandırılmasına dair Baykan Sulh Ceza Mahkemesinin 30/03/2010 tarihli ve 2010/3 esas, 2010/7 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17.09.2010 gün ve 56512 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 04.10.2010 gün ve KYB. 2010-234014 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre, sanığın üzerine atılı suçun sırf askeri suç olmaması ve uygulanan kanun maddesi nazara alındığında, 5237 sayılı Kanun'un 75.maddesi kasamına girip ön ödemeye tabi bulunduğu ve Cumhuriyet Başsavcılığınca usulüne uygun ön ödeme ihtira yapılmadan kamu davası açılmış olunduğu cihetle, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre karar verilmesi gerektiğinin gözetilmemesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Baykan Sulh Ceza Mahkemesinin 30.03.2010 gün ve 2010/3 esas 2010/7 karar sayılı karanının, CMK.nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 16.01.2012 günü oybirliğiyle karar verildi.
