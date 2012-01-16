@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2009/20195 E. , 2012/148 K.
+
+"İçtihat Metni"
+1608 sayılı ... Belediyeye Müteallik Ahkamı Cezaiye Hakkında 16 Nisan 1340 Tarih ve 486 numaralı Kanunun Bazı Maddelerini Muaddil Kanuna aykırı davranmaktan ... Taşımacılık Ltd. Şti. hakkında, aynı Kanunun 1. maddesi uyarınca 140,00 Türk lirası idari para cezası uygulanmasına dair Aydın Belediye Encümeninin 28.01.2009 tarihli ve 18 sayılı kararına itirazın kabulü ile idari yaptırım kararının kaldırılmasına ilişkin Aydın 1. Sulh Ceza Mahkemesinin 16.04.2009 tarihli ve 2009/110 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 13.11.2009 gün ve 64229 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 08.12.2009 gün ve KYB. 2009-272048 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Kabahatli hakkındaki idari yaptırımın 1608 sayılı kanun hükmü uyarınca verildiği gözetilerek itirazın reddi yerine yazılı şekilde hüküm kurulmasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Aydın 1. Sulh Ceza Mahkemesinin 16.04.2009 gün ve 2009/110 D. İş sayılı kararının, CMK.nun 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 16.01.2012 gününde oybirliğiyle karar verildi.
