@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2011/7798 E. , 2012/81 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+
+Yargıtay 8. Hukuk Dairesi'nin 03.10.2011 tarih, 2011/97 Esas, 2011/4804 Karar sayılı yazısı ile davacının dayandığı 21.07.1937 tarih 228 tahrir nolu vergi kaydının kadastro sırasında herhangi bir parsele revizyon görüp görmediğinin Kadastro Müdürlüğünden sorulması ve 182 ada 96 sayılı mer'a parseli içerisinde yer alan aynı ada 71 nolu kadastro parseline ait kadastro tutanağı ve ekleri ile kadastro sırasında bu parsele revizyon gören tapu ve vergi kaydının bulundukları yerlerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın mahal mahkemesine gönderilmesine karar verilmiş, yerel Mahkemece 21.07.1937 tarih 228 tahrir nolu vergi kaydının kadastro sırasında herhangi bir parsele revizyon görüp görmediği Kadastro Müdürlüğü'nden sorularak gelen yazı cevabı dosya arasına konulmuş, ancak, 71 nolu kadastro parseline ait kadastro tutanağı ve ekleri ile kadastro sırasında bu parsele revizyon gören tapu ve vergi kaydının bulundukları yerlerden getirtilerek dosya arasına konulmadan temyiz incelemesi için dosya Yargıtay'a iade edilmiştir.
+Bu kez evrak içeriğinin dikkatli bir şekilde okunarak, 3. bir yazışmaya sebebiyet verilmeyecek şekilde işlem yapılabilmesi için, bizzat Hakim denetimi sağlanmak suretiyle 182 ada 96 sayılı mer'a parseli içerisinde yer alan aynı ada 71 nolu kadastro parseline ait tapu kaydı, kadastro tutanağı ve ekleri ile kadastro sırasında bu parsele revizyon gören tapu ve vergi kaydının bulundukları yerlerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 16.01.2012 tarihinde oybirliğiyle karar verildi.
