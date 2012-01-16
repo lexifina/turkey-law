@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2008/16789 E. , 2012/309 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Lehe olduğu değerlendirilerek 5237 sayılı TCK'nun 204/1-3, 43/1, 62/1, 53/1-a-b-c-d-e, 63. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmasına, cezanın infazı tamamlanıncaya kadar maddedeki hakları kullanmaktan yoksun bırakılmasına, sanığın koşullu salıverilmesi halinde 53/3. maddesi uyarınca 1/c maddesindeki hakları kullanmadaki yoksunluğun sona ermesine, mahsup Hükmolunan ceza miktarı itibariyle 5271 sayılı CMK'nun 231/5. maddesinin uygulanma koşulları bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 16.01.2012 gününde oybirliği ile karar verildi.
