@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/1865 E. , 2012/15 K.
+
+"İçtihat Metni"
+
+Yoklama kaçağı olup 7 gün içinde kendiliğinden gelmek suçundan sanık ...'in, 1632 sayılı Askerî Ceza Kanunu'nun 63/1-a, 5237 sayılı Türk Ceza Kanunu'nun 62/1, 50/1-a. maddeleri uyarınca 500,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Kızıltepe Sulh Ceza Mahkemesinin 13/10/2009 tarihli ve 2009/231-290 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 27.01.2010 gün ve 4286 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 15.02.2010 gün ve KYB. 2010-23308 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, sanığın üzerine atılı suçun sırf askerî suç olmaması ve uygulanan kanun maddesi nazara alındığında, 5237 sayılı Kanun'un 75. maddesi kapsamına girip ön ödemeye tâbi bulunduğu ve Cumhuriyet Başsavcılığınca usulüne uygun ön ödeme ihtarı yapılmadan kamu davası açılmış olunduğu cihetle, Sulh Ceza Mahkemesince sanığa usulüne uygun şekilde ön ödeme İhtarı yapılıp sonucuna göre karar verilmesi gerektiğinin gözetilmemesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden , Kızıltepe Sulh Ceza Mahkemesi`nin 13.10.2009 gün ve 2009/231 Esas, 2009/290 Karar sayılı kararının CMK`nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına 16.01.2012 gününde oybirliğiyle karar verildi.
