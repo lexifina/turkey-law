@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10359 E. , 2012/248 K.
+
+"İçtihat Metni"....adına.... ile 1..... 2-.... adlarına Av. ... 3-.... adına .... 4-... 5-... ve İhbar edilen..... adına ....arasındaki dava hakkında .... 1. İş Mahkemesinden verilen 28.04.2010 günlü ve 1277/310 sayılı hükmün, davacılar ve bir kısım davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+506 sayılı Yasanın 26.maddesine ilişkin işbu davada, Kayseri 1.İş Mahkemesi'nin 2005/453 Esas, 2009/1247 Karar sayılı tazminat dosyasının ve.....Mahkemesi'nin 2003/26 Esas sayılı ve..... Ceza Mahkemesi'nin 2004/207 ve 2002/490 Esas sayılı dosyalarının kesinleşme şerhini de içerir vaziyette celbi ile dosyasına eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, tarafların temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.01.2012 gününde oybirliğiyle karar verildi.
