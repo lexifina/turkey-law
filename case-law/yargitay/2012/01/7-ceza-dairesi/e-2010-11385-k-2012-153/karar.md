@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2010/11385 E. , 2012/153 K.
+
+"İçtihat Metni"
+Bakaya kalıp 7 günden sonra 3 ay içinde gelmek suçundan sanık ...'nun, 1632 sayılı Askeri Ceza Kanunu'nun 63/1-a, 5237 sayılı Türk Ceza Kanunu'nun 62/1, 50/1-a, 52/2. maddeleri gereğince 1.500,00 Türk lirası adli para cezası ile cezalandırılmasına dair, Gönen Sulh Ceza Mahkemesinin 23/03/2010 tarihli ve 2010/90-116 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17.09.2010 gün ve 56376 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 01.10.2010 gün ve KYB. 2010-230364 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, Aralık-2009 celp döneminde yedek subay adayı olan sanığın, Gönen Devlet Hastanesi Başhekimliğinden almış olduğu iş görmezlik raporlarına göre, 01/12/2009 ila 28/12/2009 tarihleri arasında raporlu olduğu, bu durumun ise 1632 sayılı Kanun'un 63/1-a maddesi kapsamında geçerli bir mazeret sayılacağının gözetilmemesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Gönen Sulh Ceza Mahkemesinin 23.03.2010 gün ve 2010/90 esas 2010/116 karar sayılı kararının CMK.nun 309/4-d maddesi uyarınca BOZULMASINA, Cezanın kaldırılmasına 16.01.2012 günü oybirliğiyle karar verildi.
