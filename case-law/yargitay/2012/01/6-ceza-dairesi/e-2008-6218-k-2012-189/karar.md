@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2008/6218 E. , 2012/189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Kasıtlı suçtan hükümlülükleri bulunan sanık hakkında, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK’nun 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulama olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+
+5237 sayılı TCK.nun 7/2 ve 5252 sayılı Yasanın 9/3. maddeleri uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK.nun 493/1-son maddesinde yer alan suçun öğelerinin farklı olduğu; sanığın eyleminin, 5237 sayılı TCK.nun 142/1-b, maddesine uyan hırsızlığın yanı sıra, aynı Yasanın 116/1-4, 119/1-c maddelerine uyan geceleyin işyeri dokunulmazlığını bozma ve 151/1 maddesine uyan mala zarar verme suçlarını da oluşturduğu gözetilerek, bu suçlarla ilgili bir uygulama yapılmaması; 5237 sayılı TCK.nun 145. maddesindeki “malın değerinin azlığı” kavramının 765 sayılı Yasanın 522/1. maddesindeki hafif ve pek hafif ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliğinin bulunmadığı, “değerin azlığı”nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, bunun daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar ve değer olarak da az olan şeyi alma durumunda olayın özelliği ve sanığın özgülenen kastı da değerlendirilip yasal ve yeterli gerekçeleri de gösterilerek uygulanabileceği gözetilmeden, değer az kabul edilerek aynı Yasanın 145. maddesi gereğince 2/3 oranda indirim yapılmasına karar verilmesi ve uygulamaya göre de TCK 145. maddesi ile indirim yapılırken 3 ay 16 gün hapis cezası yerine hesap hatası yapılarak 3 ay 15 gün hapis cezasına karar verilmesi karşı temyiz olmadığından; 5237 sayılı TCY’nın 61/4 ve 5. fıkralarına aykırı olarak, aynı Yasanın 35/2. maddesinin, 143/1. ve 145. maddelerinden önce uygulanması ise sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve yasaya uygun olan hükmün istem gibi ONANMASINA, 16.01.2012 tarihinde oybirliği ile karar verildi.
