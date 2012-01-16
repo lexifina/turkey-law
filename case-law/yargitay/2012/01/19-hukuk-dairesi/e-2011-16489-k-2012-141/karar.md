@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/16489 E. , 2012/141 K.
+
+"İçtihat Metni"Davacı ...Ş vek.Av.... ile davalı ... Dış Tic.ve Pazal. A.Ş (Eski Ünvan ... Dış Tic.ve Paz.Ltd.Şti.)vek.Av.... aralarındaki Emtianın iadesi davası hakkında İstanbul 2. Asliye Ticaret Mahkemesinden verilen 30.12.2009 gün ve 380-859 sayılı hükmün davalı vekili tarafından duruşmalı olarak temyiz edilmiş ise de, 06.01.2012 tarihli dilekçesi ile temyizden feragat ettiğinin bildirilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Hükmü temyiz eden davalı vekili 06.01.2012 tarihli dilekçe ile temyiz isteğinden vazgeçtiğini bildirdiği ve vekaletnamesinden temyizden feragatla yetkili olduğu anlaşıldığından temyiz isteminin vazgeçme nedeniyle reddi gerekmektedir.
+SONUÇ:Yukarıda değinilen feragat nedeniyle temyiz isteminin REDDİNE, peşin harcın istek halinde iadesine, 16.01.2012 gününde oybirliğiyle karar verildi.
