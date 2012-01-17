@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/11500 E. , 2012/177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava önalıma konu payın iptali ve davacı adına tescili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalılar vekilinin aşağıdaki bendin dışında kalan temyiz itirazları yerinde değildir.
+2-Davalının fiili taksimine ilişkin temyiz itirazlarına gelince; Davacı vekili, müvekkilinin davaya konu 164 nolu parselin paydaşı olduğunu, taşınmazın diğer paydaşlarından ...’ın payını değişik tarihlerde davalılara satarak temlik ettiğini belirterek süresinde açtığı işbu dava ile önalım hakkının tanınmasını istemiştir. Davalılar vekili ise gerçek satış bedelinin tapuda gösterilen değerin çok üzerinde olduğunu, ayrıca taşınmazın fiili taksim neticesinde bölünerek kullanılmakta olduğunu belirterek davanın reddini savunmuştur. Mahkemece önalıma konu payların iptali ile davacı adına tesciline karar verilmiştir
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması T.M.K.nun 2.maddesinde yer alan dürüstlük kuralı ile bağdaşmaz. Kötü niyet iddiası 14.2.1951 gün ve 17/1 sayılı İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir.
+Olayımızda; davalı fiili taksim savunmasında bulunmuş, Mahkemece bu yön üzerinde durulmamıştır. Yukarıda açıklandığı üzere fiili taksim savunması davanın her aşamasında iler sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Davalı fiili taksime dayandığına göre bu konuda taraf vekillerine tanık dahil tüm delillerini bildirmeleri için süre verilmeli, keşif dahil bildirilecek deliller toplanıp değerlendirmeli ve oluşacak sonuca göre bir karar verilmesi gerekirken bu konuda inceleme ve araştırma yapılmadan yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 2 nolu bentte yazılı nedenlerle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 17.01.2012 tarihinde oybirliğiyle karar verildi.
