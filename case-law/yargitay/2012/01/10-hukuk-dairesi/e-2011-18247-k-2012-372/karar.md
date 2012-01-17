@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2011/18247 E. , 2012/372 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, talep tarihinde Türk vatandaşı olma şartı aranmaksızın Türk vatandaşı olduğu dönemde geçen ev hanımlığı ile çalışma sürelerini borçlanabileceği ve talep tarihindeki prim bedeli üzerinden borçlanmanın geçerli olduğunun tespiti istemine ilişkindir.
+Mahkemece ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, borçlanma bedelinin belirlenmesinde, 3201 sayılı, Yurtdışında bulunan Türk Vatandaşlarının Yurt Dışında Geçen Sürelerinin, .... Hakkında Kanun'un, 5754 sayılı Kanunun 79. maddesi ile değişik 4. madesi gereğince, "Borçlanılacak her bir gün için tahakkuk ettirilecek borç tutarı, başvuru tarihindeki 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 82 nci maddesinde belirtilen prime esas asgari ve azamî günlük kazanç arasında seçilecek günlük kazancın % 32'sidir..." şeklindeki yasanın belirlediği yöntemin uygulanmasının yasal zorunluluk bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 17.01.2012 gününde oybirliğiyle karar verildi.
