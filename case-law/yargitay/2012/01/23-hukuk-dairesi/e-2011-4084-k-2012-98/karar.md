@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2011/4084 E. , 2012/98 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif genel kurul kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Davacılar vekili, davalı kooperatifin 28.06.2009 günü yapılan genel kurul toplantısında inşaat bitirme maliyet bedelleri ile ilgili alınan kararların usule, yasaya, hakkaniyete, iyiniyet ve eşitlik kurallarına aykırı ve batıl olduğunu, bakiye imalat bedelinin tahsili için tayin edilen aylık aidat miktarlarının yüksek olup, tayin edilen sürenin kısa olduğunu, aidatını ödemeyen kooperatif ortağından aylık %5 gecikme faizi alınmasının iyi niyet kuralları ile bağdaşmadığını, genel kurul çağrısının usule uygun olmadığını, gündemin gereği gibi ilan ve tebliğ edilmediğini, karara muhalif olanların muhalefet şerhlerinin zapta geçirilmediğini, toplantıya katılma yetkisi olmayan kimselerin oy kullandığını, kullanılan vekaletnamelerin usulsüz olduğunu ileri sürerek, 28,06.2009 günü yapılan genel kurul toplantısında alınan, inşaat bitirme maliyet hesabı, ödeme planı, gecikme faizi, bilanço, kurulların ibrası ve yasalara aykırı tüm kararların butlanının tespitiyle iptalini talep ve dava etmiştir.
+Davalı vekili, davanın süresinde açılmadığın, alınan kararlarda davacıların muhalefetlerinin bulunmadığını, iddiaların yersiz olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve hükme esas alınan bilirkişi raporuna göre, davacıların iptalini talep ettikleri genel kurula katıldıkları halde alınan kararlara muhalefet şerhi yazdırmadıklarından dava açma haklarının bulunmadığı, muhalefet şerhinin yazdırılmadığı iddiasını kanıtlayamadıkları, genel kurul toplantısında alınan kararların yasa, anasözleşme ve iyiniyet kurallarına uygun oldukları, iptali istenen genel kurul toplantısında alınan kararlara yokluk ve butlan hükümlerinin uygulanmasının mümkün görülmediği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 17.01.2012 tarihinde oybirliğiyle karar verildi.
