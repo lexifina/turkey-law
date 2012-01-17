@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10376 E. , 2012/462 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Ölen sigortalının hesabından yersiz olarak çekilen aylıkların, davalı ile aralarındaki sözleşme hükmü gözetilerek, tahsili istemine ilişkin iş bu dava, iş mahkemesi sıfatıyla açılmış ise de; aynı Mahkemenin 2006/311 Esas sayılı dosyasında mirasçılara karşı açılıp, önce iş bu dava ile birleştirilip, sonradan ayırma kararı verildiği; ayırma kararının gerekçesinde, davalı banka ile ilgili uyuşmazlığın sosyal güvenlik yasalarından değil, genel hükümlerden kaynaklandığı belirtilerek genel mahkemenin görevli olduğu belirtilip, genel mahkeme olarak karar verildiği; buna göre uyuşmazlık, taraflar arasındaki sözleşmeden kaynaklanmakta olup, genel mahkemede verilen kararın incelenmesi için dosyanın Yargıtay 13.Hukuk Dairesine GÖNDERİLMESİNE, 17.01.2012 gününde oybirliğiyle karar verildi.
