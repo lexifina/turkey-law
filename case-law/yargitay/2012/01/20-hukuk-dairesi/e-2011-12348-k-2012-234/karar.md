@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2011/12348 E. , 2012/234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı 29.06.2006 tarihli dilekçesiyle Mamak ilçesi İmrohor köyü 358 sayılı parselin kendisine ait olduğunu, taşınmazın orman ile ilgisi olmadığı halde davalı ... Yönetimi tarafından 2000 yılında yapılıp, 27.04.2001 ila 27.10.2001 tarihlerinde ilan edilen orman kadastrosunda ... Devlet Ormanı olarak sınırlandırıldığını, yasaya aykırı bu işlemin iptalini istemiştir. Kadastro mahkemesi sıfatıyla Ankara 1. Asliye Hukuk Mahkemesi 28.09.2006 gün ve 2007/27-48 sayılı karar ile davada görevsizliğe hükmetmiş, asliye hukuk mahkemesince davanın kabulüne 81 numaralı Orman Kadastro Komisyonunun 27.04.2001 günlü kararının davalı taşınmaz yönünden iptaline, Ankara ili Mamak ilçesi 358 sayılı 1320 m2 yüzölçümündeki taşınmazın orman sınırları dışına çıkarılmasına karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava tapuda tapuya dayanılarak, 10 yıllık süre içinde açılan orman kadastrosuna itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli memleket haritası amenajman planı ve hava fotoğraflarının uygulanmasına dayalı araştırma inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin 1950 yılında yapılan kadastroda davacı gerçek kişi adına tesbiti itirazsız kesinleşerek tapuya kayıt edildiği, orman sayılmayan yerlerden olduğu halde, tapu malikinin rızası dışında ağaçlandırıldığı ve itiraza konu işlemle orman olarak sınırlandırıldığı belirlenerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı ... Yönetiminin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden Orman Yönetimi üzerinde bırakılmasına, 17/01/2011 günü oybirliği ile karar verildi.
