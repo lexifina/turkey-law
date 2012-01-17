@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2011/12004 E. , 2012/345 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...'nun yapılan yargılaması sonunda; beraatine dair Kastamonu Sulh Ceza Mahkemesinden verilen 30.12.2009 gün ve 2004/693 Esas, 2009/987 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçuna ilişkin 765 sayılı TCK.nın 421/2. maddesinde öngörülen cezanın üst sınırı itibarıyla aynı Kanunun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tâbi olduğu, sanık hakkında ihzar müzekkeresinin çıkartılmasına karar verilen 16.03.2006 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürelerin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Kanunun 322. ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 17.01.2012 tarihinde oybirliğiyle karar verildi.
