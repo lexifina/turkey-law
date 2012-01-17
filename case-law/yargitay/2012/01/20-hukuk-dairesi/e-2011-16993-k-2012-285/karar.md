@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2011/16993 E. , 2012/285 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 03/03/2010 gün ve 2009/19720 - 2612 sayılı bozma kararında özetle; "Çekişmeli ... köyü 145 ada 1 parsel (10285 m2) hakkında açılan davanın reddine karar verilmişse de, mahkemece kesinleşmiş orman kadastrosuna göre karar verildiği, oysa eski tarihli resmi belgelerde taşınmazın kısmen veya tamamen yeşil renkli bölümde işaretlendiği, fındıklık olarak kullanıldığı belirtilmişse de fındık ağaçlarının yaşının, sayısının, taşınmazdaki dağılımının belirlenmediği, memleket haritasında fındık rumuzunun da bulunmadığı, Hazine tarafından, taşınmazın öncesi itibarıyla orman olması nedeniyle zilyedlikle kazanılamayacağı iddia edildiğine göre, 4999 sayılı Yasanın 7. maddesine göre herhangi bir nedenle orman sınırı dışında kalmış orman olup olmadığının eski ve yeni tarihli resmi belgeler karşılaştırılmak suretiyle incelenmesi ve orman olmadığı saptanırsa, bu kez 3402 sayılı Yasanın 14 - 17. madde koşullarının gerçekleşip gerçekleşmediğinin araştırılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Yasaya göre 1948 yılında seri bazda yapılıp kesinleşen orman kadastro çalışmaları ile 1975 yılında 1744 sayılı Yasaya göre yapılıp, dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 17/01/2012 günü oybirliği ile karar verildi.
