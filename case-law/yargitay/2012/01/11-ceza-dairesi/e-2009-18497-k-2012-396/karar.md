@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/18497 E. , 2012/396 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1. mad göre 2 yıl 6 ay hp, 5237 sayılı Kanunun 157/1, 52, 63. mad göre 1 yıl 3 ay hp ve 7200.00 YTL apc, 24 taksitte tahsili
+
+1- Sanık müdafiinin resmi belgede sahtecilik suçuna yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan ceza miktarı nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığa yüklenen "resmi belgede sahtecilik" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık müdafiinin dolandırıcılık suçuna yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte olan ve sanık lehine olan mülga 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, son kesici işlem olan 16/11/2006 karar tarihinden temyiz inceleme tarihine kadar dolduğu anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle mülga 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 17.01.2012 gününde oybirliğiyle karar verildi.
