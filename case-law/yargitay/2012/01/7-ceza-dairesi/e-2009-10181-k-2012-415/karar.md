@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/10181 E. , 2012/415 K.
+
+"İçtihat Metni"
+
+Ehliyetsiz araç kullanmaktan ...'nun 2918 sayılı Karayolları Trafik Kanunu'nun 36/3, 5237 sayılı Türk Ceza Kanunu'nun 52, 5326 sayılı Kabahatler Kanunu'nun 17/7. maddeleri gereğince 760 yeni Türk lirası idarî para cezası ile cezalandırılmasına dair Nazilli Cumhuriyet Başsavcılığınca düzenlenen 11/09/2008 tarihli ve 2008/579-579 sayılı idarî yaptırım kararına karşı yapılan itirazın reddine ilişkin Nazilli 1. Sulh Ceza Mahkemesinin 02/01/2009 tarihli ve 2008/685 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 16.04.2009 gün ve 23331 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 20.05.2009 gün ve KYB. 2009-107075 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, kayden 07/11/1994 doğumlu olup, eylemin gerçekleştirildiği 03/09/2008 tarihinde 15 yaşını ikmal etmediği anlaşılan kabahatli çocuk hakkında 5326 sayılı Kanun'un 11/1. maddesi gereğince idarî para cezası uygulanamayacağı gözetilmeden itirazın kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Nazilli 1.Sulh Ceza Mahkemesinin 02.01.2009 gün ve 2008/685 Değişik İş sayılı kararının CMK.nın 309/4-d maddesi uyarınca, BOZULMASINA, cezanın kaldırılmasına 17.01.2012 günü oybirliğiyle karar verildi.
