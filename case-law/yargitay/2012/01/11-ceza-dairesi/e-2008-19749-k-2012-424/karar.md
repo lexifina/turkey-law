@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/19749 E. , 2012/424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanığın 5237 sayılı Yasanın 204/1, 62/1 ve 53. maddelerine göre 4 yıl 8 ay hapis cezası ile cezalandırılmasına
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin suça konu belge üzerinde bilirkişi incelemesi yaptırılmadan hüküm kurulmasına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- İki sınır arasında ceza tayini, hakimin takdir ve değerlendirme yetkisinin içerisinde ise de, bu yetkinin kullanılmasında, adalet ve hakkaniyet kurallarına bağlı kalınması, suçun işleniş biçimi, suçun işlenmesinde kullanılan araç, suç konusunun özellikleri, zararın ve tehlikenin ağırlığı, kastın veya taksirin yoğunluğu, suç sebepleri ve saikleri, failin amacı, fiilden sonraki durumu gibi unsurların göz önünde bulundurulması, cezanın adil ölçüler içinde tayini ve dosya içeriğine uygun olması gerekmektedir. Somut olayımızda, başka bir suç şüphesi ile yakalanan sanığın, kardeşi ... adına düzenlenmiş fakat kendisine ait fotoğrafın bulunduğu nüfus cüzdanını kullanmak suretiyle resmi belgede sahtecilik suçundan sanığa “suçun vasıf ve mahiyeti ile suçun işleniş biçimi, sanığın şahsi sosyal ve sabıka ve ekonomik durumu” göz önüne alınarak en üst sınırdan ceza tayin edilmiş ise de; bu gerekçelerin cezanın asgari haddin üzerinde makul bir düzeyde arttırılması için yeterli olmasına karşın, en üst sınırdan belirlenmesi açısından dosya içeriğine uygun ve adil olmadığının gözetilmemesi suretiyle yazılı şekilde hak ve nesafet kurallarına aykırı davranılması,
+2- Sanığın tutuklu kaldığı sürenin 5237 sayılı TCK'nun 63. maddesi gereğince hükmolunan hapis cezasından mahsubuna karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.01.2012 gününde oybirliği ile karar verildi.
