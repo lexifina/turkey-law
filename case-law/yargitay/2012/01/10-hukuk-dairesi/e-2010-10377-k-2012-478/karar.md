@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2010/10377 E. , 2012/478 K.
+
+"İçtihat Metni"Dava, iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan sürekli işgöremezlik geliri nedeniyle uğranılan Kurum zararının rücuan tahsili istemine ilişkindir.
+Mahkeme, ilamında belirtilen gerekçe ile, davanın kabulüne karar vermiştir.
+Hükmün, tarafların avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve ..... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Uyuşmazlık konusu dönemde yürürlükte bulunan 506 sayılı Yasa’nın 92. maddesine göre, malullük, yaşlılık ve ölüm sigortaları ile iş kazalariyle meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazası ve meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortasından bağlanan aylığın da yarısı verilir.
+Dosya kapsamından, davaya konu iş kazası sonucu ölen sigortalının hak sahiplerine iş kazası nedeniyle gelir bağlandığı gibi, ayrıca, ölüm aylığının da bağlandığı anlaşılmakta olup; Mahkemece, 506 sayılı Yasa’nın 92. maddesinin gelire mi yoksa aylığa mı uygulandığı araştırılıp, gelire uygulandığının anlaşılması durumunda, gelirin ilk peşin değeri buna göre belirlenip, sonucuna göre karar verilmesi gerekirken, bu yönde eksik araştırma ile karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ :Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek hâlinde davalıya iadesine, 17.01.2012 gününde oybirliğiyle karar verildi.
