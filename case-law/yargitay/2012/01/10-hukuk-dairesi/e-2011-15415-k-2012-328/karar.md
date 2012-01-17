@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/15415 E. , 2012/328 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Davacı, murisin davalılardan işverene ait işyerinde 05.06.1979 tarihinden itibaren 5 ay süre ile hizmet akdine dayalı olarak geçen çalışmaların tespitine karar verilmesini istemiştir.
+Mahkemece, bozmaya uyularak, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan .... Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın, 5510 sayılı ....bendi kapsamındaki sigortalılara ilişkin olduğu ancak, geçiş hükümlerini içeren aynı yasanın Geçici 7. maddesi gereğince mülga 506 sayılı Kanun hükümlerinin uygulanması gerektiğinden, söz konusu mevzuat hükümleri gereği yapılan inceleme sonucunda;
+Hukuk Muhakemeleri Kanunun 326/1. maddesine göre yargılama harç ve giderlerinde davada haksız çıkan yani aleyhine hüküm kurulan taraf sorumlu ise de 5502 sayılı Kanunun 36. maddesine göre .... harçtan bağışık olduğu gözetilmeksizin harçların, yargılama giderlerine dahil edilerek davalıdan tahsiline karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün fıkrasının (5) numaralı bendi içeriğinin silinerek, yerine, ”Davacı tarafından yapılan 116,50 TL tebligat ve posta giderinin davalılardan müştereken ve müteselsilen, harç masrafı 31,35 TL’nin davalı ... Başkanlığından alınarak davacıya verilmesine” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA,17.01.2012 gününde oybirliği ile karar verildi.
