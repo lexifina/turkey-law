@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/10502 E. , 2012/167 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık 3107-3108 ve 3110 parsel No’lu taşınmazların ortaklığının giderilmesine ilişkindir. Mahkemece davanın kabulü ile taşınmazların satışı suretiyle ortaklığın giderilmesine karar verilmesi üzerine hüküm davalı ... ve davalı ... tarafından ayrı ayrı temyiz edilmiştir.
+1-Hüküm temyiz isteminde bulunan davalı ...’a 15.6.2011 tarihinde tebliğ olunmuş, temyiz dilekçesi sekiz günlük yasal süre geçirildikten sonra 24.6.2011 tarihinde verilmiş olduğundan HUMK’nun 432 / 4 maddesi ve 1.6.1990 gün 1989 / 3, 1990 / 4 sayılı İçtihadı Birleştirme Kararı gereğince davalı ...’ın temyiz isteminin REDDİNE,
+2-Davalı ... ’ın temyiz itirazlarına gelince ;
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve dava konusu edilen taşınmazların ortaklarından ...’ın 19.10.2009 tarihinde verilen karardan sonra 31.12.2009 tarihinde vefat edip sunulan mirasçılık belgesi gereğince mirasçıları ... ve ...’a karar tebliğinin sağlanması karşısında taraf teşkilinde, dava konusu edilen taşınmazların cinsi, yüzölçümleri, ortak sayıları, pay oranları ve imar durumları itibariyle aynen bölünerek paylaştırılmalarına olanak bulunmamasına nazaran satışları suretiyle ortaklığın giderilmesine karar verilmesinde bir usulsüzlük olmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 17.1.2012 tarihinde oybirliğiyle karar verildi.
