@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/13987 E. , 2012/509 K.
+
+"İçtihat Metni"1-....adına .....2-... 3-... adlarına ...., 4-..., 5-...., 6-..., 7-... adına ..... arasındaki dava hakkında, .... 1. Asliye Hukuk (İş) Mahkemesi tarafından verilen 12.05.2011 günlü ve 561/169 sayılı hükmün temyizen incelenmesi davalılardan .... Başkanlığı ile ... ve ... vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün, davalılar ..., ....., ... ve ... adına ......’na tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.01.2012 gününde oybirliğiyle karar verildi.
