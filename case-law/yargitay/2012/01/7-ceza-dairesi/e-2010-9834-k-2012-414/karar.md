@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/9834 E. , 2012/414 K.
+
+"İçtihat Metni"
+
+Yoklama kaçağı olup 3 aydan sonra kendiliğinden gelmek suçundan sanık ... , 1632 Askerî Ceza Kanunu'nun 63/1-A, 5237 sayılı Türk Ceza Kanunu'nun 62. maddeleri uyarınca 3 ay 10 gün hapis cezası ile cezalandırılmasına, 1632 sayılı Kanun'un 47/a. maddesi gereğince cezanın ertelenmesine yer olmadığına, ek 8/2. maddesine göre cezanın seçenek tedbirlere çevrilmesine yer olmadığına dair Ömerli Sulh Ceza Mahkemesinin 04/03/2010 tarihli ve 2010/18 esas, 2010/23 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 20.07.2010 gün ve 48066 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 11.08.2010 gün ve KYB. 2010-186867 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, yoklama kaçağı suçunun, yalnız 1632 sayılı Kanun'da yer almakla beraber, bu suçun faili suç ve ceza yönünden asker sayılamayacağından sırf askerî suç niteliğinde olmaması ve aynı Kanun'un Üçüncü Babının Dördüncü Faslında yazılı suçlardan bulunmaması karsısında, sanık hakkında verilen kararın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilebileceğinin nazara alınmamasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Ömerli Sulh Ceza Mahkemesinin 04.03.2010 gün ve 2010/18 esas, 2010/23 karar sayılı kararının CMK.nın 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince düşünülmesine 17.01.2012 günü oybirliğiyle karar verildi.
