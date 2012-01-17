@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2010/10992 E. , 2012/460 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davalılardan işverenlere ait işyerinde geçen sigortalı çalışma sürelerinin tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın reddine karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; davalılardan, işverenlere ait işyerinden, 15.11.1986 tarihinden başlayarak, işten çıkış ve yeniden girişler ile, arada davadışı işverenlere ait işyerlerinden de bildirimler olan, en son olarak, davalılardan ...’na ait işyerinden 01.11.1996 tarihinde işten çıkışı bildirilen davacının, önceki veya en son işten çıkış tarihleri gözetildiğinde; işten ayrıldığı yılların sonundan başlayarak, 5 yıl geçtikten sonra 20.06.2005 tarihinde iş bu davayı açtığı; buna göre, 01.06.1981 – 15.11.1981 tarihleri arasındaki sürenin tespitine ilişkin olan iş bu davanın, hak düşürücü süre yerine, işin esasına girilerek reddine karar verilmiş olmasının sonuca etkili bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 17.01.2012 gününde oybirliğiyle karar verildi.
