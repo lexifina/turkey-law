@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/10224 E. , 2012/431 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Yargıtay 10. Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde Yargıtay Kanununun 14. maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Kanunlardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, Kuruma teslim edilen ilaç bedellerinden dolayı uğranılan kurum zararının ferileriyle birlikte tahsili isteminin reddine ilişkin olup, ihtilaf niteliği itibarıyla 506 sayılı Kanun kapsamında bulunmakla birlikte, özellikle davaya Asliye Hukuk Mahkemesi sıfatıyla bakılmış olması karşısında, belirgin biçimde 14. maddenin kapsamı dışında kalmaktadır. Temyize konu dosya Yargıtay 17. Hukuk Dairesinin 06.07.2010 gün ... karar sayılı ilamıyla, temyiz merciinin Yargıtay 10. Hukuk Dairesine ait olduğu belirtilerek Dairemize gönderilmiş olmakla, görevli Dairenin belirlenmesi için dava dosyasının Başkanlar Kuruluna gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Başkanlar Kuruluna verilmek üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 17.01.2012 gününde oybirliğiyle karar verildi.
