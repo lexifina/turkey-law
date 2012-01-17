@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/18338 E. , 2012/457 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik.
+HÜKÜM : 5237 syl.Yasanın 204/1,53 mad gereğince 2 yıl hapis cezası.
+
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin sair temyiz itirazlarının reddine; Ancak;
+01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun 7/2 ve 252 sayılı Yasanın 9/3. maddeleri hükmü karşısında; 765 sayılı TCK'nun 342/1. maddesi ile 5237 sayılı TCK'nun 204/1. maddesi gereğince alt sınırdan hükmolunacak sonuç cezaların eşit olması halinde 5237 sayılı TCK'nun uygulanması durumunda hükümde gösterilmese bile infaz aşamasında hapis cezasına mahkumiyetin doğal sonucu olarak anılan yasanın 53. maddesindeki hak yoksunluğunun da uygulanması gerekeceğinden 5237 sayılı TCK'nun sanığın aleyhine olduğu gözetilmeksizin yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen yukarıda yazılı hususunun 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında kurulan hüküm fıkrasından " 5237 sayılı TCK’nun 204/1, 62 ve 51” ibarelerinin çıkartılıp yerine “ 765 sayılı TCK’nun 342/1, 59/2 ve 647 sayılı Yasanın 6. ” ibareleri yazılarak, yine sanık hakkında 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölüm tamamen çıkartılmak suretiyle usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.01.2012 gününde oybirliğiyle karar verildi.
