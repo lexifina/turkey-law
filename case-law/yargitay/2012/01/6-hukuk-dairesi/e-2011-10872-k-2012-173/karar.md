@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/10872 E. , 2012/173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : itirazın iptali-Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali-alacak davasına dair karar, davalı-karşı davacı tarafından duruşmalı olarak temyiz edilmiş ancak duruşma tebligat masrafları yatırılmadığından duruşma isteğinin reddine karar verildikten sonra, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, elektrik paralarının tahsiline yönelik icra takiplerine yapılan itirazların iptali ve icra inkar tazminatına ve davalı-karşı davacı kiracı tarafından açılan ve asıl dava ile birleştirilen dava ile de fazla ödenen 30.000 TL kira parası ve 1.000 TL tazminatın tahsiline ilişkindir. Mahkemece davacı-karşı davalı kiralayan tarafından açılan itirazın iptali davalarının kabulü ile itirazın iptaline, takibin devamına, davalı-karşı davacının % 40 icra inkar tazminatına mahkum edilmesine, davalı-karşı davacı kiracı tarafından açılan davanın kısmen kabulü ile 1.000 TL tazminatın davacı-karşı davalı kiralayandan tahsiline, fazla ödenen kira parasının tahsili isteminin reddine karar verilmesi üzerine hüküm davalı-karşı davacı vekili tarafından temyiz edilmiştir.
+Hüküm temyiz isteminde bulunan davalı-karşı davacı vekiline 14.6.2011 tarihinde tebliğ olunmuş, temyiz dilekçesi onbeş günlük yasal süre geçirildikten sonra 30.6.2011 tarihinde verilmiş olduğundan HUMK’nun 432 / 4 maddesi ve 1.6.1990 gün 1989 / 3, 1990 / 4 sayılı İçtihadı Birleştirme Kararı gereğince davalı-karşı davacı vekilinin temyiz isteminin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.1.2012 tarihinde oybirliğiyle karar verildi.
