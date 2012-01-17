@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/16789 E. , 2012/400 K.
+
+"İçtihat Metni"
+
+Hız ölçen teknik cihaz veya çeşitli teknik usullerle yapılan tespit sonucu hız sınırlarını yüzde otuzdan fazla aşmak eyleminden ... plakalı araç sürücüsü ...'nin, 2918 sayılı Karayolları Trafik Kanunu'nun 51.maddesinin 2.fıkrasının 2.cümlesi gereğince 115 yeni Türk lirası idarî para cezası ile cezalandırılmasına dair Çeşme Emniyet Müdürlüğü Trafik Denetleme Büro Amirliğinin 17/07/2008 tarihli, 503720 sıra numaralı trafik idari para cezası karar tutanağına karşı başvurunun reddine ilişkin ÇEŞME Sulh Ceza Mahkemesinin 21/01/2009 tarihli ve 2008/56 müteferrik esas, 2009/2 müteferrik sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 25.08.2009 gün ve 47066 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 25.09.2009 gün ve KYB. 2009-205451 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Tüm dosya kapsamına göre, başvuranın ... plakalı aracıyla 55 kilometre/saat hızla gittiğinin ve 85 kilometre/saat hızla gidenin başka araç olduğunun bilirkişi raporu ve radar kayıtlarıyla sabit olması karşısında, başvurunun kabulü yerine yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Çeşme Sulh Ceza Mahkemesinin 21.01.2009 gün ve 2008/56 Müteferrik karar sayılı kararının CMK.nun 309/4-d maddesi uyarınca BOZULMASINA, cezanın kaldırılmasına 17.01.2012 günü oybirliğiyle karar verildi.
