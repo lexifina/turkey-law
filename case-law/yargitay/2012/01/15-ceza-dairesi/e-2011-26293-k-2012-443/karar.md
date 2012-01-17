@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2011/26293 E. , 2012/443 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ... hakkında yapılan yargılama sonunda beraatine dair Nazilli 2. Asliye Ceza Mahkemesinin 12.03.2010 tarihli ve 2009/960 esas, 2010/244 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 21.01.2011 gün ve 2010/975/5375 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07.03.2011 gün ve 2011/63010 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5271 sayılı Ceza Muhakemesi Kanununun 225/1.maddesinde "Hüküm, iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir" şeklinde yer alan düzenlemeye rağmen, 15.02.2009 keşide tarihli, 312412 nolu 3.750,00 Türk lirası bedelli çekle ilgili olarak dava açıldığı halde, unsurları gösterilmeyen ve Nazilli 1. Asliye Ceza Mahkemesine kamu davası açılan 11.04.2009 keşide tarihli ve 312727 nolu 1.700,00 Türk lirası bedelli çek esas alınarak yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Nazilli 2. Asliye Ceza Mahkemesinden verilen 12.03.2010 gün ve 2009/960 esas 2010/244 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 17.01.2012 gününde oybirliğiyle karar verildi.
