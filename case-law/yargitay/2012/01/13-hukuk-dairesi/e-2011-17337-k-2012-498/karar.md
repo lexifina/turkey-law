@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/17337 E. , 2012/498 K.
+
+"İçtihat Metni"1-..., 2-..., 3-..., 4-..., 5-... vekili avukat ... ile 1-..., 2-... vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 27.7.2010 tarih ve 239-241 sayılı hükmün Dairenin 27.6.2011 tarih ve 1959-10177 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşuldu.
+KARAR
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacılardan ...'in isminin mahkeme kararının karar başlığında gösterilmemiş olması maddi hataya dayalı olup, mahallinde her zaman bu hatanın düzeltilebileceğinin anlaşılmasına göre usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan her iki tarafın karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 203,00 (ikiyüzüç) TL para cezası ile aşağıda dökümü yazılı 5.70 TL.nın karar düzeltme isteyene yükletilmesine, 18.1.2012 gününde oybirliğiyle karar verildi.
