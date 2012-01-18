@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/17862 E. , 2012/451 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... San. A.Ş. vekili avukat ..., Asli Müdahil ... San. Tic. A.Ş. vekili avukat ..., Müdahale takibinde bulunan, ... Paz. San. Ltd. Şti. vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 7.7.2010 tarih ve 137-305 sayılı hükmün Dairenin 2.6.2011 tarih ve 584-8721 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı ... müdahale talebinde bulunan ... Ltd. Şti. avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 203.00 (ikiyüzüç) Lira para cezası ile aşağıda dökümü yazılı 5.70 TL. kalan harcın davalı ile müdahale talebinde bulunana yükletilmesine, 18.1.2012 gününde oybirliğiyle karar verildi.
