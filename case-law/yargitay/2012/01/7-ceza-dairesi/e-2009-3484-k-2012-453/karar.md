@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/3484 E. , 2012/453 K.
+
+"İçtihat Metni"
+
+Gördes Orman İşletme Müdürlüğünün, 2918 sayılı Karayolları Trafik Kanunu'nun 65/5.maddesi gereğince 2.253 yeni Türk lirası idari para cezası ile cezalandırılmasına dair İzmir Ulaştırma Bölge Müdürlüğünce düzenlenen 04/10/2007 tarihli ve EK 994108 sayılı ceza tutanağına karşı yapılan başvurunun reddine ilişkin İzmir 2. Sulh Ceza Mahkemesinin 11/02/2008 tarihli ve 2007/220, 2008/6 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 23.01.2009 gün ve 3905 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 12.02.2009 gün ve KYB. 2009-27535 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, benzer bir olay sebebiyle verilen Yargıtay 7. Ceza Dairesinin 05.05.2000 tarihli ve 2000/4592-6695 sayılı ilamında da belirtiği üzere, nakil edilen orman emvalinin 04/10/2007 tarihli nakliye tezkeresi ile malı alan Osman Alpak'a teslim edilmekle muteriz Orman İşletmesinin elinden çıktığı ve sorumluluğun da bu tarihten sonra nakli gerçekleştiren mal sahibine ait olduğu gözetilmeden itirazın kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İzmir 2. Ağır Ceza Mahkemesinin 29.09.2008 tarihli ve 2008/890 müteferrik sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, ... hakkındaki 2.253 YTL idari para cezasının KALDIRILMASINA, 19.01.2012 günü oybirliğiyle karar verildi.
