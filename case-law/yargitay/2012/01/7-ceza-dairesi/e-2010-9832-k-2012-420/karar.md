@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/9832 E. , 2012/420 K.
+
+"İçtihat Metni"
+
+Mahkeme kararını kanunî süresi içinde bildirmemek eyleminden dolayı ... hakkında, 5490 sayılı Nüfus Hizmetleri Kanunu'nun 68. maddesi uyarınca 30,00 Türk lirası idarî para cezası uygulanmasına dair, Uzunköprü Nüfus Müdürlüğünün 20/10/2009 tarihli ve 1705/2009/549 sayılı idarî yaptırım kararına karşı yapılan başvurunun reddine ilişkin, UZUNKÖPRÜ Sulh Ceza Mahkemesinin 22/01/2010 tarihli ve 2009/364 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 21.07.2010 gün ve 48294 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 11.08.2010 gün ve KYB. 2010-186864 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Uzunköprü Sulh Ceza Mahkemesinin 22/01/2010 tarihli kararını müteakip verilen 05/02/2010 tarihli ek kararın hukuken yok hükmünde bulunduğu değerlendirilerek yapılan incelemede;
+Dosya kapsamına göre, idarî yaptırım kararma konu olan Uzunköprü Asliye Hukuk Mahkemesinin 27/05/2009 tarihli ve 2009/119-170 sayılı kararının 29/06/2009 tarihinde kesinleşmesi, kesinleşme şerhinin 20/08/2009 tarihinde hâkim tarafından onaylanması üzerine aynı tarihte anılan ilâmın 10 günlük kanunî süresi içerisinde 20/08/2009 tarihinde Uzunköprü Nüfus Müdürlüğünce teslim alındığının anlaşılması karşısında, başvurunun kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Uzunköprü Sulh Ceza Mahkemesi'nin 22.01.2010 gün ve 2009/364 D.İş sayılı kararının CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, ... adına tahakkuk ettirilen idari para cezasının kaldırılmasına, 18.01.2012 günü oybirliğiyle karar verildi.
