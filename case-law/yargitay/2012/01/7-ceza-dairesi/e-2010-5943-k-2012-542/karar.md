@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2010/5943 E. , 2012/542 K.
+
+"İçtihat Metni"
+
+Bakaya kalmak suçundan sanık ...'ın, 1632 sayılı Askeri Ceza Kanunu'nun 63/1-A (iki kez), 5237 sayılı Türk Ceza Kanunu'nun 62,50/1a, 52. maddeleri gereğince 2.000,00 (iki kez) yeni Türk lirası adli para cezası ile cezalandırılmasına dair Akhisar 1. Sulh Ceza Mahkemesinin 11/09/2008 tarihli ve 2008/37 esas, 2008/487 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 23/04/2010 gün ve 26423 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 10.05.2010 gün ve KYB. 2010-107538 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre,
+1- Bakaya kalmak suçunun temadi eden suçlardan olduğu, temadinin sanığın kendiliğinden askerlik şubesine başvurması veya yakalanması ile sona erdiği gözetilmeden her celp dönemi için ayrı suç kabul edilerek iki kez mahkumiyet hükmü kurulmasında,
+2- Suç tarihlerinin 30/03/2007 ve 30/07/2007 olduğu, 26/02/2008 tarih ve 5739 sayılı Kanun'la eklenen 1632 sayılı Askeri Ceza Kanunu'nun ek 10.maddesinde bu Kanun'dan kaynaklanan suçlarda 5271 sayılı Ceza Muhakemesi Kanunu'nun 231.maddesinde öngörülen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmayacağının öngörüldüğü, ancak bu hükmün yürürlük tarihinden sonra işlenen suçlarda uygulanabileceği geriye yürütülmesinin mümkün bulunmadığı, sanığın işlediği suçun tarihlerinin anılan maddenin yürürlüğe girmesinden önce olması karşısında sanık hakkındaki hükmün açıklanmasının geri bırakılıp bırakılmayacağı konusunda değerlendirme yapılmamasında, isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Akhisar 1. Sulh Ceza Mahkemesinin 11/09/2008 gün ve 2008/37 Esas 2008/487 Karar sayılı kararının 5271 sayılı CMK'nn 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına 18/01/2012 günü oybirliğiyle karar verildi.
