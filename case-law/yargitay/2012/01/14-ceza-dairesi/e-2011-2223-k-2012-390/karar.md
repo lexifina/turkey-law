@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/2223 E. , 2012/390 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma ve geceleyin mesken masuniyetini ihlal suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bursa 4. Ağır Ceza Mahkemesinden verilen 05.06.2007 gün ve 2005/167 Esas, 2007/204 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin tebliğname gibi ONANMASINA, 18.01.2012 tarihinde oybirliğiyle karar verildi.
