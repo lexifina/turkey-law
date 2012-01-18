@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/7350 E. , 2012/455 K.
+
+"İçtihat Metni"
+
+Birinci kez alkollü araç kullanmak eyleminden ... hakkında, 2918 sayılı Karayolları Trafik Kanunu'nun 48/5. maddesi gereğince 537 Türk lirası idarî para cezası uygulanmasına, sürücü belgesinin 6 ay süre ile geri alınmasına dair Kocaeli Trafik Tescil Denetleme Şube Müdürlüğünün 29/09/2009 tarihli ve 874708 sayılı ceza tutanağına vaki başvurunun kabulü ile anılan trafik ceza tutanağının iptaline ilişkin Kocaeli 1. Sulh Ceza Mahkemesinin 12/11/2009 tarihli ve 2009/1139-1139 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 12.05.2010 gün ve 30390 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.06.2010 gün ve KYB. 2010-133352 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, alkollü araç kullanmak eylemini bir ve ikinci defa işleyen sürücülerin belgelerinin geçici olarak geri alınması işlemlerine trafik görevlileri yetkili kılındığı gözetilerek itirazı inceleme yetkisinin idarî yargı yerine ait olması sebebiyle görevsizlik kararı verilmesi yerine yazılı şekilde hüküm kurulmasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Kocaeli 1.Sulh Ceza Mahkemesinin 12.11.2009 gün ve 2009/1139 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 19.01.2012 günü oybirliğiyle karar verildi.
