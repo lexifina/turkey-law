@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/3939 E. , 2012/511 K.
+
+"İçtihat Metni"... ile ... San. A.Ş. vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 14.10.2010 gün ve 325-802 sayılı hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... geldi, davacı adına gelen olmadığından ve davalı avukatı ... duruşmadan feragat ettiğini bildirdiğinden incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosya kapsamına göre kararı temyiz eden davalının peşin temyiz harcını yatırmadığı anlaşılmaktadır. Tüketici Kanununa göre davalı tüketici olmadığından harç yatırması gerekir. Bu durumda davalıya harcı ikmal etmesi için HUMK.nun 434.maddesi uyarınca mehil verilmesi, harç süresi içinde ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 8.01.2012 gününde oybirliğiyle karar verildi.
