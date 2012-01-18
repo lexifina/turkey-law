@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/17959 E. , 2012/1070 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kadastro tutanağındaki isimlerinin nüfustaki doğum tarihlerine göre tespiti istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava dilekçesinde; davacılar ... ilçesi ... beldesi ...mevkii 3582 nolu parselin sahipleri olduklarını, doğum tarihlerinin söz konusu parselin kadastro tutanağında yanlış yazıldığını, söz konusu müvekkilleri ile gerçek doğum tarihli olan müvekkillerinin aynı şahıslar olduğunun tesbiti istenilmiştir.Mahkemece; davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Mamelek hukukundan doğan davalar dışında kalan davalarda Asliye Hukuk Mahkemesinin görevi asil Sulh Hukuk Mahkemesinin Görevi istisna olduğundan, özel bir kanun hükmü ile Sulh Hukuk Mahkemesinde bakılacağı bildirilmeyen ve konusu para ile ölçülemeyen bir şey olan bütün dava ve işler Asliye Hukuk Mahkemesinde görülür. O halde; mahkemece, davaya Asliye Hukuk Mahkemesinde bakılmak üzere görevsizlik kararı verilmesi gerekirken, davanın esası hakkında hüküm tesisi doğru olmayıp, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 18.01.2012 tarihinde oybirliğiyle karar verildi.
