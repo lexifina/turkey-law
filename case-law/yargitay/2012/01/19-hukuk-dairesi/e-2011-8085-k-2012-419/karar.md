@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8085 E. , 2012/419 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, icra takip dosyasına konu 10.000 TL. bedelli çek nedeniyle davalıya borçlu olunmadığının tespiti ile davalının %40 kötüniyet tazminatına mahkum edilmesini talep ve dava etmiştir.
+Davalı vekili, derdestlik ve kesin hüküm itirazlarında bulunarak davanın reddi ile davacının %40 tazminata mahkum edilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere göre; davalının icra takibine ve davaya konu çeki 2008/13220 sayılı dosyada takibe koyduğu davacının "ciro imzasının araya sıkıştırılmak suretiyle yazıldığı" şikayetinde bulunması üzerine takipten vazgeçerek çeki geri aldığı daha sonra çeki kendi cirosu ve ondan önceki ciroyu çizmek suretiyle son hale getirdiği, TTK’nın çekler hakkında da uygulanan 639. maddesi uyarınca, çeki ödeyen şahsın kendi cirosunu veya kendisinden sonraki ciroları çizebileceği, davalı tarafından yapılmış bir ödemeden söz edilmediği gibi ortada çekin son ciranta ... A.Ş. tarafından bankaya ibraz edilmesinden sonra alacağın temliki sayılabilecek bir işlemden de bahsedilmediği, akdi ilişkiye dayanan bir alacaktan da bahsedilmediği gerekçesiyle haklı görülen davanın kabulüne, davalının takibinde kötüniyetli olduğu iddia ve ispat edilemediğinden davacının tazminat talebinin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.01.2012 gününde oybirliğiyle karar verildi.
