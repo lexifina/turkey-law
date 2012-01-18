@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/12560 E. , 2012/405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 05/11/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/06/2010 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılar vekili, duruşmasız olarak incelenmesi de davacılar vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne ve davalılar vekilinin 11/11/2011 günlü dilekçe ile duruşma isteminden vazgeçtiğinden istemin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacılara,238,00 TL'sinin de davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 18/01/2012 gününde oybirliğiyle karar verildi.
