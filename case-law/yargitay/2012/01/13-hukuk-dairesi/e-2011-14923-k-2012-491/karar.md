@@ -1,0 +1,19 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/14923 E. , 2012/491 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı ..., davalı akaryakıt şirketinden 1998'de 1999 model ... marka araç satın aldıklarını, aracın rampada hararetinin çabuk yükselip çekişinin düştüğünü, bu durumu hem satıcıya hem de servise ilettiklerini ileri sürerek, dava konusu aracın aynı özellikteki yeni modeli ile değiştirilmesine, arızalandığı tarihten beri kullanılmayan araç nedeniyle uğradıkları 10.000,00 TL zararın dava tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini istemiştir.
+Davalılar, ... Otomotiv Aş ve Ab Otomotiv Aş davanın reddini dilemişler, diğer davalı davaya cevap vermemiştir.
+Mahkemece, davacı belediyenin 4077 SK kapsamında olduğu gerekçesiyle davanın kısmen kabulüne, 1999 model ... marka aracın aynı özelikteki yeni bir modelinin davalılardan alınarak davacı kuruma teslimine, aracın kullanılamamasından dolayı 6000 TL zararın dava tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş, hüküm davacı, davalılar ... Otomotiv Aş ve ...Otomotiv Aş tarafından temyiz edilmiştir.
+1-03.12.2010 günlü ilam, temyiz eden davacı tarafa 26.01.2011 tarihinde tebliğ edilmiş ve temyiz dilekçesi 11.02.2011 tarihinde verilmiştir. 3156 sayılı Yasanın 20. maddesiyle değiştirilen HUMK.nun 432/1. maddesi uyarınca yasanın yürürlüğe girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresi 15 gündür. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3, karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca, temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+
+2-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Davacı ... olup, bu durumda davacı tüketici olmadığı gibi, sözleşmenin de Tüketici Yasası kapsamında kalmadığı, bu haliyle taraflar arasındaki davanın tüketici mahkemesinde görülmesi doğru olmayıp, genel mahkeme görevlidir. Öyle olunca, mahkemece Genel Mahkeme sıfatıyla ve genel hükümlere göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+3-Bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle davacının temyiz dilekçesinin reddine, 2. bentte gösterilen nedenle kararın davalılar yararına BOZULMASINA, 3. bentte gösterilen nedenle davalıların diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan harcın istek halinde iadesine, 23.01.2012 gününde oybirliğiyle karar verildi.
