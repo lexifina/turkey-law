@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/2185 E. , 2012/30 K.
+
+"İçtihat Metni"
+
+4922 sayılı Denizde Can ve Mal Koruma Hakkında Kanun'a aykırılık eyleminden kabahatli ...'ın, anılan Kanun'un 5790 sayılı Kanun'la değişik 20/A maddesi gereğince 666 Türk lirası idarî para cezası ile cezalandırılmasına dair Gölcük Sulh Ceza Mahkemesinin 12/06/2009 tarihli ve 2006/521 esas, 2009/474 sayılı kararına itirazın reddine ilişkin KOCAELİ 2.Ağır Ceza Mahkemesinin 02/09/2009 tarihli ve 2009/900 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 08.02.2010 gün ve 7189 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 17.02.2010 gün ve KYB. 2010-30976 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, eylem tarihinin 14/10/2006 olduğu, 5326 sayılı Kabahatler Kanunu'nun 20.maddesinin 06/12/2006 tarihli ve 5560 sayılı Çeşitli Kanunlarda Değişiklik Yapılmasına ilişkin Kanun'la değiştirilmesinden önce aynı maddenin d bendi uyarınca yirmibin Türk lirasına kadar idarî yaptırım gerektiren kabahatlerde zamanaşımı süresinin 2 yıl olduğu gözetilerek itirazın kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Kocaeli 2.Ağır Ceza Mahkemesinin 02.09.2009 gün 2009/900 değişik iş sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, idari para cezasının kaldırılmasına, 18.01.2012 günü oybirliğiyle karar verildi.
