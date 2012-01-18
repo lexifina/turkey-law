@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/1068 E. , 2012/435 K.
+
+"İçtihat Metni"
+
+4817 sayılı Yabancıların Çalışma İzinleri Hakkında Kanun'a aykırı davranmaktan Mattew Furman Clayton hakkında Çalışma ve Sosyal Güvenlik Bakanlığı Adana Bölge Müdürlüğünün 19/02/2008 tarihli ve 3604 sayılı yazısı ile uygulanan 1.810,00 yeni Türk lirası idarî para cezasına yönelik başvurunun reddine ilişkin, Adana 1. Sulh Ceza Mahkemesinin 30/06/2008 tarihli ve 2008/595 değişik işsayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 02.01.2009 gün ve 63817 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 23.01.2009 gün ve KYB. 2009-7121 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; Çalışma ve Sosyal Güvenlik Bakanlığı Adana Bölge Müdürlüğünün kendisini vekille temsil ettirmediği gözetilmeden vekalet ücretine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Adana 1.Sulh Ceza Mahkemesinin 30.06.2008 tarihli ve 2008/595 Değişik iş sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, hüküm fıkrasının " İdare kendisini vekil tarafından düzenlenen dilekçe ile temsil ettirdiğinden 120 TL vekalet ücretinin başvurandan tahsili ile idareye verilmesine" kısmın hükümden çıkartılmasına, hükmün diğer yönlerinin aynen bırakılmasına, 18.01.2012 günü oybirliğiyle karar verildi.
