@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2011/3902 E. , 2012/210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin merkezi...'da bulunan davalı kooperatifin üyesi olduğunu, kur'a çekiminde A Blok 16 nolu dairenin müvekkiline isabet ettiğini, bu dairenin davalı kooperatifin borcundan dolayı icra yoluyla satıldığını ileri sürerek, müvekkiline kur'ada isabet eden dairenin yerine muadil bir dairenin verilmesine, bu mümkün olmaz ise ödemiş olduğu aidatların ödeme gününden itibaren işleyecek en yüksek mevduat faiz oranı ile ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının haksız ve kötüniyetli olduğunu savunarak, davanın reddini talep etmiştir.
+Mahkemece, iddia ve savunma ve tüm dosya kapsamına göre, davalı kooperatif üyesi olan davacının çekilen kur'a ile hak ettiği dairenin kendi rızası olmaksızın icra kanalı ile kooperatif borcundan dolayı satıldığı, davacının üyeliği ve aidat bedellerinin yatırılmasına ilişkin herhangi bir ihtilaf olmadığı, taşınmaz tapu kayıtlarında davacıya verilebilecek daire kalmadığı için dava tarihi itibariyle dairenin bedelinin tespit edildiği ve ıslah tarihi itibariyle faize hükmetmek gerektiği gerekçesiyle, davanın kabulüne, 30.600,00 TL tazminatın ıslah tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Karar, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Davanın daha önce açıldığı ... 3. Asliye Hukuk Mahkemesi'nce yetkisizlik kararı verilmiş ise de, anılan karar temyiz edilmeden kesinleştiğinden dosyanın gönderildiği mahkemece tekrar yetkisizlik kararı verilmesini engellemeyecektir. HMK'nun 14./2 maddesi gereğince, tüzel kişi olan kooperatifle üyeler arasındaki davaların kooperatifin ikametgahı mahal mahkemesinde görülmesi gerekir. HMK'nun 14/2. maddesi, kamu düzeni ile ilgili olup, mahkemece kamu düzenine ilişkin ve kesin yetki sorunu çözümlenmeden hüküm kurulması doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harçların istek halinde taraflara iadesine, 19.01.2012 tarihinde oybirliğiyle karar verildi.
