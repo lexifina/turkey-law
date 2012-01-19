@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/19756 E. , 2012/563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Suçun unsurları oluşmadığından sanıkların beraatlerine.
+
+İstenen defter ve belgeleri tüm aramalara rağmen bulamadıklarını söyleyen sanıkların işyerinde vergi incelemesi yapılması zorunluluğu bulunmadığı, 213 sayılı Kanunun 139/2. maddesindeki istisnai şartların varlığının kabulü gerekeceği, defter ve belgelerin bulunamadığı ileri sürülerek ibrazından kaçınılması durumunda, süreklilik gösteren dairemiz kararları ve Ceza Genel Kurulunun 23.11.1999 gün ve 1999/11-273/288 sayılı içtihadında açıklandığı üzere mükellefe usulüne uygun tebligat yapılmasının aranmayacağı, aynı Kanunun 253. maddesine göre ilgili bulundukları yılı takip eden yıldan başlayarak beş yıl süre ile muhafaza edilmesi mecburiyeti bulunan defter ve belgelerin 13. maddede düzenlenen mücbir sebep kapsamında düşünülmesi mümkün olmayan nedenlerden dolayı ibraz edilmediklerinin ve sanıkların ayrı vergi mükellefleri olup birlikteliklerinin adi ortaklık şeklinde olduğunun anlaşılması karşısında; aralarında iş bölümü yapıp yapmadıkları, anılan defter ve belgeleri saklama yükümlülüğünün kime ait olduğu araştırılıp sonucuna göre sanıkların hukuki durumlarının taktir ve tayini yerine yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.01.2012 gününde oybirliğiyle karar verildi.
