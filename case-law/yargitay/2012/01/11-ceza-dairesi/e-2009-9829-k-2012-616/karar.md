@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/9829 E. , 2012/616 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1, 80, 31. maddeleri uyarınca 3 yıl 6 ay hapis cezasıyla cezalandırılmasına, 3 yıl süre ile kamu hizmetlerinden yasaklanmasına dair.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 342/1. ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 204/1. maddesinde öngörülen "memur olmayan kimsenin resmi belgede sahteciliği" suçunu oluşturacağı, bu suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, inceleme tarihinde yürürlükte bulunan ve sanık lehine olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suçun işlendiği 15.01.1997 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.01.2012 gününde oybirliğiyle karar verildi.
