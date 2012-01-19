@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/7079 E. , 2012/550 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıklar ..., ..., ..., ... ve ...'nın lehe olduğu değerlendirilen 765 sayılı TCK'nun 342/1, 59/2. maddeleri gereğince 2'şer yıl 1'er ay hapis cezası ile cezalandırılmalarına.
+
+Sanık ... müdafiinin, yasal koşulları oluşmayan duruşmalı inceleme isteminin, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken, 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip, dosya incelenerek, gereği görüşüldü:
+Ceza süresi itibariyle 5728 sayılı Yasayla değişik CMUK’nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin, sübutun bulunmadığına, suçun yasal unsurları itibariyle oluşmadığına, soruşturmanın eksik yapıldığına, suç vasfının belirlenmesinde hataya düşüldüğüne, lehe hükümlerin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 19.01.2012 gününde oybirliğiyle karar verildi.
