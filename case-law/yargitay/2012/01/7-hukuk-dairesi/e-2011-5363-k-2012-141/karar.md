@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5363 E. , 2012/141 K.
+
+"İçtihat Metni"
+Davalıların temyiz dilekçesine cevap ile temyiz isteminde bulunan davacıların bu talepleri temyiz defterine kaydedilip kaydedilmediği belli olmadığı gibi harcın yatırıldığına dair makbuza da rastlanmamıştır.
+21.05.1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HMUK'nun 434/3.maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla davacılar tarafından verilen temyiz dilekçesinin temyiz defterine kaydedilip kaydedilmediğinin araştırılması, temyiz defterine süresinde kaydedilip harç yatırılmış ise makbuzun dosyaya konulması, aksi takdirde belirtilen işlem yapılmak suretiyle harcın ikmali, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.01.2012 tarihinde oybirliği ile karar verildi.
