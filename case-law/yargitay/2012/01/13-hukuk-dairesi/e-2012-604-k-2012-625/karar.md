@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/604 E. , 2012/625 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+13. Hukuk Dairesi
+
+... 5. Sulh Hukuk Mahkemesi
+
+KARAR
+
+Dava, kredi sözleşmesinden kaynaklanmakta olup, Sulh Hukuk Mahkemesince karar verildiğinden 3. Hukuk Dairesi görevlidir. Ne var ki, anılan dairece de görevsizlik kararı verildiğinden, görev uyuşmazlığının çözümü için dosyanın Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 19.1.2012 gününde oybirliğiyle karar verildi.
