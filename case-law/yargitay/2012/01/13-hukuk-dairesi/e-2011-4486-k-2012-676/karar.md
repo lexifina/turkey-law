@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/4486 E. , 2012/676 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı Toki ile ... ... Alt gelir gurubu konut projesi kapsamında Gayrimenkul satış sözleşmesi imzalandığını, teslimin sözleşme tarihinden itibaren 24 ay olarak kararlaştırıldığını, ancak halen dahi dairenin teslim edilmediğini ileri sürerek geç teslim nedeniyle fazlaya ilişkin haklarını saklı tutarak şimdilik 1.000.00 TL tazminatın dava tarihinden itibaren yasal faizi ile tahsiline karar verilmesini istemiş, ıslah ile talebini 1.665.00 TL ye çıkarmıştır.
+Davalı, idarece sözleşme eki Yapım işleri şartnamesinin 30.maddesi gereğince Başkanlık oluru ile yükleniciye süre uzatımı yetkisi verildiğini, konutların teslim edilmemesinde idarenin bir kusurunun bulunmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 1.000.00 TL nin dava tarihinden, 665.00 TL nin ıslah tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; Hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalıdan satın aldığı dairenin sözleşmede kararlaştırılan süre içerisinde teslim edilmemesi nedeniyle tazminat isteğinde bulunmuş, davalı geç teslimin söz konusu olmadığını beyanla davanın reddini istemiş ve mahkemece geç teslim nedeniyle bilirkişi raporuyla belirlenen miktarın tahsiline karar verilmiştir. Taraflar arasında düzenlenen Başvuru ve satın alma taahhütnamesi, davalı tarafından düzenlenen kampanyalı satışa davet niteliğinde olup dairenin
+teslim tarihine ilişkin bir kararlaştırma yapılmamıştır. Daha sonra düzenlenen 27.1.2009 tarihli sözleşmede ise dairenin 24 ay içerisinde teslim edileceği kararlaştırılmıştır. Dava tarihi itibariyle sözleşmede kararlaştırılan 24 aylık teslim süresi henüz gerçekleşmemiştir. Davalının ... bankasına yazdığı yazıda teslimin mayıs 2009 olduğu belirtilmiş ise de bunun bir iç yazışma olduğu, dolayısı ile bu iç yazışma nedeniyle davalıyı davacıya karşı geç teslim nedeniyle sorumlu tutmaya olanak yoktur. Kaldı ki taraflar arasında düzenlenen başvuru ve satın alma taahhütnamesi, daha sonra düzenlenen satış sözleşmesi ve tüm dosya kapsamından taraflar arasındaki satışın kampanyalı satış olup dar gelirli aileleri ev sahibi yapmak amacına yönelik olduğu, taksitlerinde dairelerin tesliminden itibaren başlayacağı anlaşılmaktadır. Bu durumda dairenin alıcı davacıya geç tesliminden söz edilemez. Öyle ise mahkemece davanın reddine karar verilmesi gerekirken aksine düşüncelerle ve yazılı şekilde davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı lehine BOZULMASINA, peşin alınan 98.90 TL. temyiz harcının istek halinde iadesine, 19.1.2012 gününde oybirliğiyle karar verildi.
