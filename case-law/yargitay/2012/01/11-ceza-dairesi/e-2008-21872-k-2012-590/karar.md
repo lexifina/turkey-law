@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21872 E. , 2012/590 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 s.TCK'nun 342/1. maddesi gereğince 2 yıl hapis cezası
+
+Sanık hakkındaki kamu davasının ayrılmasına karar verilen aynı mahkemenin 2002/334 Esas sayılı dosyasının 18.12.2002 günlü oturumunda hakkında yakalama kararı çıkarılan sanığın, yeni duruşma günü olan 04.10.2007 tarihinden önce, İzmir Cumhuriyet Başsavcılığı Yakalama Bürosu tarafından bir başka suçtan tutuklu bulunduğu Buca Cezaevinden getirilerek 28.09.2007 günü celse açılıp sorgusunun yapıldığı ve yeni duruşma günün kendisine bildirildiği anlaşılmış ise de, dosyada mevcut İzmir 3. Ağır Ceza Mahkemesinin sanık hakkındaki 28.09.2007 tarih 2004/10 esas sayılı tutuklama müzekkeresinden sanığın karar tarihinde bir başka suçtan tutuklu olarak ceza infaz kurumunda kaldığının anlaşılmış olması karşısında, duruşmada hazır bulunmaktan bağışık tutulmasına dair alınmış bir karar da olmayan sanığın, kendiliğinden davayı takip etme olanağı bulunmadığı gözetilerek, Yargıtay Ceza Genel Kurulu'nun 10.06.2008 gün, 148/169 sayılı Kararında da açıklandığı üzere oturumlarda hazır bulundurulması ve savunma imkanı sağlandıktan sonra hüküm kurulması gerekirken, yokluğunda yargılama yapılarak mahkumiyetine hükmolunması suretiyle 5271 sayılı CMK’ nun 196. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 19.01.2012 gününde oybirliğiyle karar verildi.
