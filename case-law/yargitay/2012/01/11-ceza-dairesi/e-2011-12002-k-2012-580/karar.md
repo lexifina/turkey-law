@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/12002 E. , 2012/580 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1. delaletiyle 347, 80, 647 SK.nun 4. mad göre 385'er YTL apc, vekalet ücreti
+
+Bozmaya uyularak yapılan duruşma neticesi toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, cezayı azaltıcı sebebin uygulanmama gerekçesi gösterilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece suç tarihinde yürürlükte olan 765 sayılı TCK ile 5237 sayılı Türk Ceza Kanununun somut olaya ilişkin ilgili bütün hükümleri ayrı ayrı tatbik olunarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş, erteleme ve hükmün açıklanmasının geri bırakılmasının uygulanmama nedenleri gerekçeleri ile gösterilmiş incelenen dosyaya göre sanık ... müdafiinin; erteleme ve hükmün açıklanmasının geri bırakılmasına karar verilmesi, sanık ... müdafiinin; hükmün açıklanmasının geri bırakılmasına karar verilmesi, katılan vekilinin; eksik araştırma yapıldığına, sanıklar ile katılan arasında hukuki bir ilişki bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 19.01.2012 gününde oybirliğiyle karar verildi.
