@@ -1,0 +1,16 @@
+(Kapatılan)13. Ceza Dairesi 2011/12672 E. , 2012/1105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : Yusufu Göngördü
+SUÇ : Hırsızlığa teşebbüs
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Hükümlü ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde:
+Hükümlü ... hakkında kurulan 08.04.2004 tarihli ilk hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü. 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Hükümlü hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ...'a ilişkin ilk hükmün, ... tarafından temyiz edilmesi ve Yargıtay Cumhuriyet Başsavcılığının 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için iadesi üzerine; hakkında hüküm kesinleşmiş olan ...'nün uyarlama yargılamasının ayrı olarak ele alınması gerekirken tekrar yargılama sürecine dahil edilerek. 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle, ... hakkında yeniden kurulan 2. hükme yönelik, hükümlü müdafiinin konusu bulunmayan temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE.
+II-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde:
+Sanığın, önceden kasıtlı suçtan hükümlülükleri bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK"nın 231 .maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5237 sayılı TCY'nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eylemlerinin 142/1-b. maddesinde düzenlenen hırsızlık suçunun yanında, aynı Yasanın 116/2-4,119/1 -c. maddesinde tanımlanan birden fazla kişi ile birlikte geceleyin işyeri dokunulmazlığını bozmak ve şikayet bulunduğu için aynı Yasanın 151/1.maddesinde tanımlanan mala zarar vermek suçunu da oluşturduğunun gözetilmemesi; suçun işleniş şekli ve kalkışma durumuna göre şartlan oluşmadığı halde, sanık hakkında 5237 sayılı TCK'nın 145. maddesi uyarınca indirim yapılması.karşı temyiz bulunmadığından ve 5237 sayılı TCK.nun 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de. hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden; bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara. gerekçeye ve hâkimin takdirine göre sanık ... müdafinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun hükmün istem gibi ONANMASINA, 19.01.2012 tarihinde oybirliğiyle karar verildi.
