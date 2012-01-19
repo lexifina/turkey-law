@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1150 E. , 2012/168 K.
+
+"İçtihat Metni"
+1-Dava konusu 137 ada 2 ve 147 ada 13 parsel sayılı taşınmazların davalı olduğu ve derdest dosya ile birleştiği belirtilen Kadastro Mahkemesinin 2002/66 ve 2002/112 esas sayılı dosyalarının getirtilerek dosyaya konulması,
+2-4753 ve 5618 sayılı Yasalar kapsamında oluştuğu belirlenen 54, 391 ve 134 tevzii parsellerine ait Toprak Tevzi Komisyonu tarafından düzenlenen onaylı belirtmelik tutanak örneği ve haritalarının İl Özel İdare Müdürlüğünden getirtilerek dosyaya konulması,
+3-Dava konusu 133 ada 20, 137 ada 2 ve 147 ada 13 parsel sayılı taşınmazların çevrelerindeki dere ve yol ile komşu köy çalışma alanlarında kalan taşınmazlar da dahil tüm komşu parsellere ait taşınmazların onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.01.2012 gününde oybirliği ile karar verildi.
