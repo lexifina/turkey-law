@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/13878 E. , 2012/615 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 1- ...: Beraat kararı,
+2- ...: 765 sayılı TCK.nun 342/1, 80, 59/2. maddeleri, 647 sayılı Yasanın 6. Maddesi gereğince 1 yıl 11 ay 10 gün hapis cezası ile cezalandırma ve erteleme.
+
+Sanıklardan ... adına gerçekte 21.11.1997 tarihinden sonra edindiği Mercedes marka otomobili belirtilen tarihten önce edinmiş gibi sahte sahiplik belgesi ile bedelsiz ithalat rejiminden yararlanarak Türkiye’ye ithal ettikleri iddiası ile sanıklar hakkında resmi belgede sahtecilik suçundan açılan kamu davasında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından öncelikle davaya dayanak Motorlu Taşıt Tescil(Ruhsatname) Belgesi’nin gerçek olup olmadığı ve suça konu aracın sanık ... tarafından hangi tarihte satın alındığı, sanıktan önceki malik ya da maliklerinin kimler olduğunun Azerbaycan Devleti’nin yetkili makamlarından sorulması, sanıklar hakkında kaçakçılık suçundan açılan Ankara 1. Asliye Ceza Mahkemesinin 2003/417 sayılı dosyasının akıbeti araştırılıp, kesinleşmiş ise bu dosya içerisine konulması aksi halde davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ve Gümrük Müşteşarlığı müfettiş raporu da getirtilerek, 20.02.2000 tarihli Resmi Gazete'de yayınlanan bedelsiz ithalatla ilgili değişiklikleri de kapsayan mevzuat gözönünde bulundurulmak suretiyle toplanan bütün deliller değerlendirildikten sonra sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık ... müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.01.2012 gününde oybirliğiyle karar verildi.
