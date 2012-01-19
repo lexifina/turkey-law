@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10557 E. , 2012/668 K.
+
+"İçtihat Metni"... adına Av. ... ile ...adına ... aralarındaki dava hakkında .... Mahkemesince verilen 11.02.2010 günlü ve 2009/370 Esas ve 2010/90 Karar sayılı hükmün temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Kurum tarafından 29.06.2009 tarihinde fiilen haczedilen davacı şirkete ait....marka ayakkabı taban enjekte makinesinin hangi takip dosyaları kapsamında haczedildiği ve buna ilişkin tüm icra takip dosyaları ve bu takipler kapsamında davacı şirkete gönderilen tüm ödeme emirleri ve tebliğine ilişkin tüm belgeler Kurumdan celbedilerek dosya içine konulduktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 19.01.2012 gününde oybirliğiyle karar verildi.
