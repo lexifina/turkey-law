@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/12104 E. , 2012/422 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kırklareli Ağır Ceza Mahkemesinden verilen 04.06.2009 gün ve 2008/138 Esas, 2009/126 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere ve hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.01.2012 tarihinde oybirliğiyle karar verildi.
