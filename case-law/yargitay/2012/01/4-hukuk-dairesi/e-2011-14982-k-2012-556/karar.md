@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/14982 E. , 2012/556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 01/09/2006 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/02/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Destekten yoksun kalma tazminatı yönünden hükme esas alınan 23/01/2009 havale tarihli bilirkişi raporunda sigorta şirketi tarafından davacılara ödenen 3344,82 TL hesaplanan tazminattan miras payları oranında indirilerek davacılara net olarak ödenmesi gereken miktar bildirilmiştir. Mahkemece bilirkişi tarafından belirlenen bu miktara hükmedilmesi gerekirken , sigorta şirketi tarafından ödenen miktar yeniden mahsup edilerek eksik tazminata hükmedilmesi usul ve yasaya uygun görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentle gösterilen nedenlerle BOZULMASINA, öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 19/01/2012 gününde oybirliğiyle karar verildi.
