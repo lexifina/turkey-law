@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5075 E. , 2012/79 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 10 ve 17 parsel sayılı 16721,74 ve 13329,35 metrekare yüzölçümündeki taşınmazlar, toprak tevzii komisyonunca oluşturulmuş Hazine'ye ait tapu kaydı kapsamında kaldığı, Metin ve ...'ın işgalinde olduğu belirtilerek davalı Hazine adına tespit edilmiştir. Davacılar ... ve ..., satın almaya, miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 114 ada 10 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacılar adına eşit paylarla tesciline, 114 ada 17 parsel sayılı taşınmazın kadastro tespitinin iptali ile fen bilirkişisi rapor ve krokisinde (B) harfi ile gösterilen 9187,48 metrekarelik bölümün eşit paylarla davacılar adına tesciline, aynı rapor ve krokide (A) harfi ile gösterilen bölümün ise tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.01.2012 gününde oybirliği ile karar verildi.
