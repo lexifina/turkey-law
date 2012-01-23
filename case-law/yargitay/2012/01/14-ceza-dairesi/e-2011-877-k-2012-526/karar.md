@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/877 E. , 2012/526 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...’ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ankara 2. Ağır Ceza Mahkemesinden verilen 25.01.2006 gün ve 2005/427 Esas, 2006/13 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar müdafiin duruşmalı inceleme talebinin, sanıklara tayin olunan cezaların miktarı nazara alınarak 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Deliller, iddia ve savunma ile duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23.01.2012 tarihinde oybirliğiyle karar verildi.
