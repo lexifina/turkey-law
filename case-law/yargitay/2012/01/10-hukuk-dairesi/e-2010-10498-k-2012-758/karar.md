@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/10498 E. , 2012/758 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... Başkanlığı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre, davalılardan .... Başkanlığı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı, 5510 sayılı Sosyal Sigortalar Ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi kapsamında uygulama alanı bulan 506 sayılı Sosyal Sigortalar Kanununun 79/10. maddesidir. Anılan madde hükmü göre, “Yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalıştıkları Kurumca tespit edilemeyen sigortalılar, çalıştıklarını hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde mahkemeye başvurarak alacakları ilam ile ispatlayabilirlerse, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayıları nazara alınır.” Mahkemece, davacının davalı işyerinde 21,05.2002 – 22.12.2006 tarihleri arasında 299 günlük eksik bildirilen hizmetlerinin tespitine karar verilmesi yerinde ise de, Hukuk Muhakemeleri Kanununun 388 ve 389.maddelerine (6100 sayılı Hukuk Muhameleri Kanununun 297.maddesi) aykırı olarak, tespitine karar verilen süredeki prime esas kazancın hükümde belirtilmemiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; anılan aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 436. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hükmün ikinci paragrafında (dördüncü satırda) “sigortasız” kelimesinden sonra gelmek üzere “olarak asgari ücretle” ibaresinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 23.01.2012 gününde oybirliğiyle karar verildi.
