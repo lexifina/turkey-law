@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2011/14734 E. , 2012/1147 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Elmadağ İcra Hukuk Mahkemesi
+TARİHİ : 19/04/2011
+NUMARASI : 2011/3-2011/23
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+1-Şikayetçiler temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcının mahsubuna bakiye 2,75 TL harcın temyiz edenlerden alınmasına,
+2-Şikayetçi n temyiz itirazının incelenmesinde;
+İİK. nun 134/2.maddesi uyarınca “ihalenin feshini, Borçlar Kanununun 226 ncı maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler.” Aynı maddenin 6.fıkrasına göre ise; “ satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahara vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez.”
+Somut olayda, ihalenin 23.12.2010 tarihinde yapıldığı, borçlu Hamit Akbıyık vekilinin ise İİK. nun 134/2.maddesinde öngörülen yasal 7 günlük süreden sonra 04.01.2011 tarihinde İcra Mahkemesine başvurarak, ihalenin feshini istediği anlaşılmıştır. Alacaklı vekilinin şikayeti İİK. nun 134/2.maddesinde öngörülen yasal 7 günlük süreden sonra olduğu gibi, başvuru aynı maddenin 6.fıkrası kapsamında da kabul edilemeyeceğinden mahkemece istemin süre aşımı nedeniyle reddi yerine esasının incelenmesi doğru değil ise de sonuçta istem reddedildiğinden karar sonucu itibari ile doğrudur. Bu nedenle borçlu Hamit Akbıyık vekilinin sair temyiz itirazları yerinde değil ise de;
+İİK. nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde davacının para cezasına hükmedilemeyeceği öngörülmektedir. Bu durumda adı geçen borçlunun ihalenin feshi istemi süre aşımı nedeniyle ve işin esasına girilmeden reddedileceğinden aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, Mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Borçlu Hamit Akbıyık'ın temyiz itirazlarının kısmen kabulü ile Elmadağ İcra Hukuk Mahkemesi 'nin 19.04.2011 tarih ve 2011/3 esas - 23 sayılı kararının hüküm bölümünün para cezasına ilişkin (2) nolu bendinin tamamen silinerek karar metninden çıkarılmasına, mahkeme kararının düzeltilmiş bu şekliyle İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA), 23/01/2012 gününde oybirliğiyle karar verildi.
