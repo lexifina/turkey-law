@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2012/417 E. , 2012/595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.02.2010 gününde verilen dilekçe ile mera tespit komisyonu kararının iptali istenmesi üzerine yapılan duruşma sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 02.12.2010 günlü hükmün Yargıtayca incelenmesi davacı ... vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne duruşma isteminin dava değeri yönünden reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Davacı, paylı malik bulunduğu 04.06.1976 tarih 8 nolu tarla cinsli tapuda kayıtlı taşınmazının mera komisyonu çalışması sırasında mera kaynakları kapsamına alındığını ileri sürerek 16.03.2007 tarih ve 2007/10 sayılı mera tespit komisyonu kararının iptalini istemiştir.
+Davalı Hazine vekili davanın reddini savunmuştur.
+Mahkemece, dava konusu taşınmazla ilgili olarak gerekli ilanlar 02.01.2008 tarihinde tamamlanmış olup 4342 sayılı Mera Yasasının 13/5 maddesi gereğince komisyon kararına karşı 30 günlük askı ilan süresi içersinde davanın açılmadığından zamanaşımı nedeniyle davanın reddine karar verilmiştir.
+Hümü davacı vekili temyiz etmiştir.
+4342 sayılı Mera Kanununun 13/5 maddesi hükmü uyarınca, komisyon kararlarına karşı 30 günlük askı ilan süresi ve tebligatı gerektiren hallerde tebliğden itibaren 30 günlük süre içinde asliye hukuk mahkemesine, kadastro yapılan yerlerde ise kadastro mahkemesine dava açılabilir. Aynı yasanın 21/2 maddesinde ise tahsis kararlarında belirtilen haklara tahsislerin kesinleştiği tarihten itibaren 5 yıl geçtikten sonra tespitlerden önceki hukuki sebeplere dayanılarak itiraz edilemeyeceği ve bunlara karşı dava açılamayacağı hüküm altına alınmıştır.
+Mera Kanununun 13/5 ve 21/2 maddeleri birlikte değerlendirildiğinde, kanun koyucunun 3402 sayılı Kadastro Kanununun hak düşürücü süreye ilişkin hükümleri arasında paralellik sağlamayı amaçladığı görülecektir. Gerçekten, 3402 sayılı Kadastro Kanununun 12/1 maddesi hükmü gereğince 30 günlük ilan süresi geçtikten sonra, dava açılmayan kadastro tutanaklarına ait sınırlandırma ve tespitler kesinleşir ve kadastro mahkemesinde dava açma olanağı kalmaz. Ne var ki, aynı yasanın 12/3 maddesi gereğince kadastro tutanaklarında yapılan hak ve tespitlere karşı 10 yıl içinde genel mahkemelerde dava açılması mümkündür. Görüldüğü gibi, 30 günlük dava açma süresi Mera Kanunu ve Kadastro Kanununda benzer amaçlarla düzenlenmiş olup bu düzenleme ile dava açma süresi ile birlikte görevli mahkeme de belirlenmiştir.
+Hal böyle olunca, mera komisyonu kararlarına karşı 4342 sayılı Mera Kanununun 13/5 maddesi uyarınca 30 günlük sürede açılan davaların asliye hukuk mahkemesinde, kadastro yapılan yerlerde ise kadastro mahkemesinde açılması gerekir. Bu süre geçtikten sonra tespitten önceki hukuki sebeplere dayanılarak 21/2 madde uyarınca 5 yıllık süre içinde açılan davaların ise asliye hukuk mahkemesinde görülmesi gerekir.
+Bu genel açıklamalardan sonra somut olaya gelince;
+... İl Mera Komisyonu tarafından alınan 16.03.2007 tarih ve 2010/10 sayılı kararı, 03.12.2007 ve 02.01.2008 tarihleri arasında askıya çıkarılıp ilan edilmiş olup, dava 12.02.2010 tarihinde açılmıştır. Dava tarihine göre 5 yıllık dava açma süresi henüz geçmediğinden davacı süresinde dava açmıştır. Bu durumda mahkemece işin esası incelenerek bir karar verilmesi gerekirken dava açma süresinin geçtiğinden bahisle davanın reddine karar verilmesi doğru görülmemiştir. Karar bu nedenle bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin harcın istek halinde yatırana geri verilmesine, 23.01.2012 tarihinde oybirliği ile karar verildi.
