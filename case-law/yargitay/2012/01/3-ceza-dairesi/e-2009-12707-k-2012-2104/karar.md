@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2009/12707 E. , 2012/2104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın eylemi sonucu katılanın yaşamsal tehlike geçirmekle birlikte vücudunda kemik kırığı da meydana gelmiş olmasına göre, 5237 sayılı TCK'nun 44. maddesi gereğince daha ağır cezayı gerektiren yaşamsal tehlike geçirecek şekilde yaralama eyleminden ceza hükmü tesisi ile yetinilmesi gerekirken yazılı şekilde tayin olunan cezada meydana gelen kemik kırığından dolayı ayrıca 5237 sayılı TCK'nun 87/3. maddesi ile artırıma gidilmiş olması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.01.2012 tarihinde oybirliğiyle karar verildi.
