@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2011/4600 E. , 2012/773 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalılar avukatınca duruşmalı davacılar avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılar vekili avukat ... ile davacı vekili avukat Umut Metin'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına karar başlığından davalı ... Özel Sağlık Tesisleri A.Ş. yerine işletmekte olduğu ... ünvanının yazılmış olması mahallinde düzeltilmesi mümkün olan maddi hataya dayalı olmasına göre yerinde olmayan her iki tarafın bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 900.00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, aşağıda dökümü yazılan 891.00 TL kalan harcın davalılardan alınmasına, peşin alınan harcın istek halinde davacılara iadesine, 23.1.2012 gününde oybirliğiyle karar verildi.
