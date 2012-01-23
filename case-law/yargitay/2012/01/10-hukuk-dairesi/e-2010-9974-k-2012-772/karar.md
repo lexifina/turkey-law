@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2010/9974 E. , 2012/772 K.
+
+"İçtihat Metni"Dava, iş kazası sonucu ölen sigortalının haksahiplerine bağlanan gelirin 506 sayılı Yasanın 26. maddesi uyarınca davalılardan rücuan tazmini istemine ilişkindir.
+Mahkemece, davanın “kabul” nedeniyle kabulüne karar verilmiştir.
+Hükmün, taraflar vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve ....... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir. Davanın, davalı tarafından delillerin toplanmasından önce, ilk celse kabul edilmesi nedeniyle, Avukatlık Asgari Ücret Tarifesinin 6.maddesi hükmü gözetilerek avukatlık ücretinin yarısına hükmedilmesi gerekirken, tamamına hükmedilmesi, ayrıca birden fazla davalının bulunması nedeniyle infazda tereddüt yaratacak şekilde vekalet ücreti ve yargılama giderlerinin davalıdan tahsiline şeklinde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının (5) nolu bendinde yer alan, “3.822,14 TL”nin silinerek, yerine, “1.911,06 TL” yazılmasına ve yine 3,4,5 nolu bentlerin içeriğinde yer alan “davalıdan” sözcüğünün silinerek, yerine, “davalılardan müteselsilen” sözcüklerinin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 23.01.2012 gününde oybirliğiyle karar verildi.
