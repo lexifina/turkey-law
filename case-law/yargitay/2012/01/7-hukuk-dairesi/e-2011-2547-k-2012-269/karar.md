@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/2547 E. , 2012/269 K.
+
+"İçtihat Metni"
+Dava konusu 107 ada 113 ve 109 ada 3 parsel sayılı taşınmazlara ait tutanakların onaylı suretleri dosyada bulunmamaktadır.
+1-Dava konusu edilen 107 ada 113 ve 109 ada 3 parsel sayılı taşınmazlar ile dava dışı 107 ada 109 parsel sayılı taşınmazın tutanaklarının onaylı suretleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının merciinden veya Devlet Arşivleri Genel Müdürlüğünden, 107 ada 109 parsel sayılı taşınmazın davalı ise dava dosyasının mahkemesinden getirtilerek dosyaya konulması,
+2-Dava ve temyize konu 107 ada 113 ve 109 ada 3 parsel sayılı taşınmazların kadastro sonrası oluşan tapu kayıtlarının en son maliklerini gösterecek şekilde tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğünden getirtilmesi,
+3-Dava ve temyize konu 107 ada 113 parsel sayılı taşınmaza komşu 107 ada 110 ve 114 parsel sayılı taşınmazlara ait tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden istenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.01.2012 gününde oybirliği ile karar verildi.
