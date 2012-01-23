@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2618 E. , 2012/255 K.
+
+"İçtihat Metni"
+1-Dava konusu 107 ada 13 parsel sayılı taşınmaza komşu aynı ada 32, 34, 35, 40, 41 ve 42 parsel sayılı taşınmazlara ait tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Dava konusu 107 ada 13 parsel sayılı taşınmazın Toprak Tevzii Komisyonunca 53 parsel sayılı taşınmaz olarak belirlenip, daha sonra 84 ve 85 parsel sayılı taşınmazlara ifraz edildiği anlaşıldığından 84 ve 85 parsel sayılı parsellerle ilgili ölçekli haritasının İl Özel İdare Müdürlüğünden,
+3-Toprak Tevzii Komisyonu çalışması sonrası oluşan 84 parselin kadastro tespiti sırasında hangi parsellere uygulandığı hususunda fen bilirkişisinden ek rapor alınarak bu parsellere ait tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.01.2012 gününde oybirliği ile karar verildi.
