@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7157 E. , 2012/50 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1 - Çekişmeli taşınmazların komşu taşınmazları ile birlikte gösteren geniş sınırlı pafta örneğinin getirtilerek dosya içine konulması;
+2 - Çekişmeli taşınmazlara komşu olan 203 ada 4, 14, 20, 21, 23, 25, 26 ve 28; 208 ada 8, 9, 10 ve 11; 210 ada 1, 2, 3, 4, 5, 6, ve 7; 211 ada 1, 212 ada 1, 213 ada 1 ve 2; 214 ada 1, 2, 3 ve 4; 215 ada 1, 2, 3, 4 ve 5 parsel sayılı taşınmazlar ile 220 ada 1 parsel sayılı taşınmaza ait onaylı kadastro tutanağı örneklerinin; varsa oluşum belgeleri ile oluşumlarından itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının; kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıtlarının getirtilerek dosya içine konulması;
+3 - Darende Asliye Hukuk Mahkemesi'nin 07.11.1956 tarihli ve 1956/14-215 sayılı tescil ilamı ile oluşmuş tapu kayıtlarının oluşumlarından itibaren tüm tedavülleri ile tapu sicil müdürlüğünce yeniden düzenlenecek okunaklı örneklerinin; bu tapu kayıtlarının kadastro çalışmaları sırasında herhangi bir taşınmaza uygulanıp uygulanmadıkları tapu sicil ve kadastro müdürlüklerinden sorulup saptanarak, uygulanmışlarsa uygulandıkları taşınmazlara ait onaylı kadastro tutanağı örnekleri ile kadastro tespitleri sonucunda oluşmuş sicil kayıtlarının getirtilerek dosya içine konulması;
+4 - Anılan tescil ilamında geçen 1936 yılı (697) tahrir numaralı vergi kaydının getirtilerek dosya içine konulması;
+5 - Anılan tescil ilamıyla oluşmuş 12.03.1957 tarih (12), (13) ve (14) ile varsa diğer tapu kaydı maliklerinin; anne ve babaları ile tüm kardeşlerini gösteren nüfus kayıtlarının getirtilerek dosya içine konulması;
+6 - Çekişmeli taşınmazların bulunduğu bölgede Devlet Su İşleri Genel Müdürlüğü tarafından yapılan kamulaştırma sonucunda; 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 240 ve 257 parsel sayılı kamulaştırma parselleri hakkında kimlere kamulaştırma bedellerinin ödendiğinin sorulup saptanarak alınacak cevabın dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.01.2012 gününde oybirliği ile karar verildi.
