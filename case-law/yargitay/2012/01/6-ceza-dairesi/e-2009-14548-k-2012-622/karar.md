@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2009/14548 E. , 2012/622 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanununun 157/1, 168/1, 62/1, 52/2. maddeleri gereğince 4 ay 5 gün hapis ve 660,00 yeni Türk lirası adlî para cezası ile cezalandırılmasına dair, ELAZIĞ 1. Ağır Ceza Mahkemesinin 23/11/2007 tarihli ve 2007/404 esas, 2007/437 sayılı kararına karşı Adalet Bakanlığının 30.06.2008 gün ve 2008/37387 sayılı kanun yararına bozma istemine dayalı Yargıtay C.Başsavcılığının 23.07.2008 gün ve KYB/2008/148297 sayılı ihbar yazısı ve Yargıtay 11.Ceza Dairesinin 05.06.2009 tarihli görevsizlik kararı ile infaz dosyası 29.06.2009 tarihinde Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+(Dosya kapsamına göre, sanığın dolandırıcılık olarak belirlenen eyleminden dolayı 5237 sayılı Türk Ceza Kanunu'nun 157/1. maddesi uyarınca hakkında tayin olunan 1 yıl hapis cezasından, anılan Kanunu'nun 168/1. maddesi uyarınca 2/3 oranında yapılan indirim sonucunda 4 ay hapis cezası yerine, 5 ay hapis cezasına ve 62/1. maddeye göre 1/6 oranında yapılan indirim neticesinde de 3 ay 10 gün hapis cezası yerine, yazılı şekilde 4 ay 5 gün hapis cezasına hükmedilmek suretiyle fazla ceza tayininde isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nun 309.maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı’nın gönderme yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile dolandırıcılık suçundan sanık ... hakkında Elazığ 1.Ağır Ceza Mahkemesi’nden verilip kesinleşen 23.11.2007 tarih ve 2007/404 esas, 2007/437 sayılı kararın 5271 sayılı CMK’nın 309. maddesi gereğince BOZULMASINA, anılan Yasanın 309/4-d maddesinin verdiği yetkiye dayanılarak, sanık hakkında 5237 sayılı TCK’nın 157/1.maddesi gereğince hükmedilen 1 yıl hapis ve 120 gün adli para cezasından 168/1. maddesi gereğince 2/3 oranında indirilerek sanığın 4 ay hapis ve 40 gün adli para cezası ile cezalandırılmasına, anılan Yasanın 62/1. maddesi ile cezasından 1/6 oranında indirim yapılarak 3 ay 10 gün hapis ve 33 gün adli para cezası ile cezalandırılmasına, 52/2. maddesi gereğince 33 gün adli para cezasının 1 gün karşılığı 20 Türk Lirasından paraya çevrilerek sanığın neticeten 3 ay 10 gün hapis ve 660 Türk Lirası adli para cezası ile cezalandırılmasına, karardaki diğer hususların korunmasına, 23.01.2012 tarihinde oybirliğiyle karar verildi.
