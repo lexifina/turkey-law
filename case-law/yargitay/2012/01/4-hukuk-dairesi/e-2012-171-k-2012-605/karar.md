@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/171 E. , 2012/605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Ağaç Doğrama Akaryakıt Gıda San. Tic. Ltd. Şti. vekili Avukat ... tarafından, davalı ... aleyhine 06/04/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 18/05/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, istihkak iddiasına dayalı iade veya tazmin istemine ilişkindir. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Davacı, menkul eşya niteliğindeki mazotun aynen iadesi veya bedelinin ödetilmesi isteminde bulunmuştur. Mahkemece, BK'nun 66. maddesinde ön görülen zamanaşımı süresinin dolduğu gerekçesiyle ret kararı verilmiştir. Davacının istemi, TMK'nun 683. maddesi hükmünden kaynaklanan mülkiyet hakkına ilişkindir ve istihkak savı niteliğindedir. Ayni bir hak ileri sürülmektedir ve kural olarak, zamanaşımı da söz konusu değildir. Diğer yandan, dava konusu misli eşya niteliğindedir. Bu nedenle, yitirilmesi durumunda yerine yenisinin konulması da her zaman mümkündür. Açıklanan nedenler karşısında, davanın esası hakkında bir karar verilmesi gerekir. Mahkemece yasanın uygulanmasındaki açık yanılgıya dayalı olarak, zamanaşımı nedeniyle davanın reddine karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/01/2012 gününde oybirliğiyle karar verildi.
