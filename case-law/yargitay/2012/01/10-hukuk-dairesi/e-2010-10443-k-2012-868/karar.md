@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10443 E. , 2012/868 K.
+
+"İçtihat Metni"... adına Av. ... ile ..... adına Av. ... ve İhbar Olunan.... adına Av. ...arasındaki dava hakkında ... verilen 07.06.2010 günlü ve 587/283 sayılı hükmün, davacı ve davalı Kurum avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu inşaat işiyle ilgili olup, üçüncü kişiler tarafından davacı adına düzenlendiği belirtilerek bilirkişi raporunda asgari işçilik miktarının hesabında gözetilen malzemeli işçilik veya salt işçiliğe ilişkin fatura asılları ile bunların işlendiği onaylı ticari defterler ilgili yerden celbedilip, (dosyada anılan fatura ve defterler bulunamamıştır) dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 24.01.2012 gününde oybirliğiyle karar verildi.
