@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/17505 E. , 2012/945 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafileri ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafilerinin hükmolunan hapis cezasının ertelenmemesine, katılanlar vekilinin sanığa verilen cezada takdiri indirime gidilmemesi gerektiğine ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Dosya kapsamına göre, sanık ...'nın yönetimindeki otomobille, gece vakti aydınlatmanın bulunmadığı iki yönlü hafif virajlı ve hafif eğimli yolda, Akhisar istikametinden Balıkesir istikametine seyir ederken, yolun ortasında bulunan sollama yapılamayacağını gösterir devamlı çizgiyi dikkate almadan ve karşı yön taşıt trafiğini de kontrol etmeden, önündeki aracı sollamak üzere hatalı ve tehlikeli bir biçimde yolun karşı yön bölümüne girerek, karşı istikametten kendi şeridinde ilerleyen ... yönetimindeki otomobilin ön orta kısmına aracının sağ yan kısmıyla çarpması şeklinde gelişen eyleminde, bilinçli taksir koşullarının oluştuğu, tayin olunan cezasında bu nedenle 5237 sayılı TCK'nın 22/3 maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak sanık hakkında eksik ceza tayini,
+Kabul ve uygulamaya göre:
+İki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, asli ve tam kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölümüne ve dört kişinin yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmolunması,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 24.01.2012 tarihinde oybirliğiyle karar verildi.
