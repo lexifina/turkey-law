@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/19340 E. , 2012/853 K.
+
+"İçtihat Metni"....adına.....arasındaki dava hakkında.... verilen 10.05.2011 günlü ve 263/173 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin, geri çevirmeye ilişkin önceki kararında, davacı sigortalının 2926 sayılı Yasa kapsamındaki şahsi dosyasının getirtilmesi istenildiği halde, 1479 sayılı Yasa kapsamındaki şahsi dosyasının getirtildiği görülmüştür. Mahkemece, yeniden geri çevrilmeye mahal verilmeyecek şekilde, davacı sigortalının ...... sigorta sicil numaralı olduğu anlaşılan 2926 sayılı Yasa kapsamındaki şahsi sigorta dosyası Kurum’dan getirtilip eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 24.01.2012 gününde oybirliğiyle karar verildi.
