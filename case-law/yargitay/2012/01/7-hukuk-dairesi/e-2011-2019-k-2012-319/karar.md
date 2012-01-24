@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/2019 E. , 2012/319 K.
+
+"İçtihat Metni"
+Davacı şirket hakkında düzenlenen dava konusu 27.11.2006 günlü ve 11.12.2006 son ödeme tarihli 22.222,70 TL bedelli “Kaçak Elektrik Faturası”nın davacı tarafından hangi tarihte ödendiğinin ve buna ilişkin varsa müracaat dilekçesi, anlaşma tutanağı, taksitlendirme sözleşmesi ve sair bilgi ve belgelerin aslı ya da onaylı örneklerinin taraflardan temini ile dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.01.2012 gününde oybirliği ile karar verildi.
