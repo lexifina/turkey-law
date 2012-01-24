@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2012/255 E. , 2012/734 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafından, davalılar aleyhine 09.12.2010 gününde verilen dilekçe ile geçit hakkı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.07.2011 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, 919 sayılı parsel lehine 19,20 ve 12 sayılı parseller üzerinden geçit irtifakı kurulmasına karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi geçit davalarının nedenidir. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır. Geçit hakkı kurulması davalarında amaç genel yola bağlantısı olmayan taşınmazların yolla bağlantısının sağlanmasıdır. Bundan dolayı geçit kurulurken ihtiyaç içinde olan parsel kesintisiz olarak genel yola bağlanmalıdır. Buna uygulamada “kesintisizlik ilkesi” denilir.
+Öncelikle belirtilmelidir ki, mahkemece kurulan geçitte bu ilke zedelenmiş, davacı parseli arazide mevcut dereler nedeniyle genel yola kesintili bağlanmıştır. Dereler Devletin hüküm ve tasarrufu altındaki yerlerdendir. Somut olayda, geçit tesis edilen güzergahta genel yola ulaşmak için iki dere geçilmektedir. Mahkemenin seçtiği güzergah geçit için uygun değildir.
+O halde davacının geçit ihtiyacı dava dışı parseller üzerinde aranmalı, geçit için uygun görülen güzergahta bulunan taşınmaz malikleri hakkında dava açılıp eldeki dava ile birleştirilip sonucu doğrultusunda bir hüküm kurulmalıdır.
+Eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...’in temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine, 24.01.2012 gününde oybirliği ile karar verildi.
