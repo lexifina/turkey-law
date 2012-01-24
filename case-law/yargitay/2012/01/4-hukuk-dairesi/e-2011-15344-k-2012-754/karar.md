@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/15344 E. , 2012/754 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve dahili davalı ... Enerji Elektrik Üretim San. ve Ticaret Ltd. Şirketi aleyhine 17/12/2008 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı ve dahili davalı vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle ... Enerji Elektrik Üretim San. ve Tic. Ltd. şirketinin dahili dava yoluyla davaya dahil edilmesi doğru değil ise de (taraf sıfatı kazanmadığından) karar sonucu itibariyle doğru olduğuna göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL' sinin davacıya, 21,15 TL' sinin de dahili davalıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 24/01/2012 gününde oybirliğiyle karar verildi.
