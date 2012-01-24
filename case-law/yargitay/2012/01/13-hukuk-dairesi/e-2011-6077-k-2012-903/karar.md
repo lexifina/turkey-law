@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/6077 E. , 2012/903 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı davalılar avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı ... A.Ş. vekili avukat ... ve davalı ... vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle taraflar arasındaki sözleşmenin geçerli olmasına, her ne kadar ... Büyükşehir Belediye Meclisi tarafından Çukurambar Kentsel Dönüşüm ve Gelişim Proje Alanının genişletilmesine yönelik alınan kararlar idari yargıda iptal edilmiş ise de, 17.06.2010 tarihinde yürürlüğe giren 5998 sayılı yasa uyarınca 5393 sayılı Belediye Kanunun 73.maddesinin değiştirilmesi suretiyle doğan hukuki ayıbın ortadan kaldırılmış olmasına ve Anayasa Mahkemesi'nce verilecek kararların geçmişe etkili olmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 900,00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, aşağıda dökümü yazılan 2.75 TL kalan harcın davalı ... Bankası A.Ş'den alınmasına, peşin alınan harcın istek halinde davalı ... İnş. San. Tic. A.Ş.'ye iadesine, 24.01.2012 gününde oybirliğiyle karar verildi.
