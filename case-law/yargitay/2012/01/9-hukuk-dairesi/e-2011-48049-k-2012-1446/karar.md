@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2011/48049 E. , 2012/1446 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı işçi, davalı ... ait ... iş yerinde ağır işçi vasfında ...-söküm işlerinde çalıştığını, iş akdinin fesih edildiği tarihe kadar aralıksız olarak çalıştığını, yasal haklarının ödenmediğini belirterek, kıdem, ihbar, fazla mesai, ulusal bayram, yıllık ücretli izin ve ücret alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+
+B) Davalı Cevabının Özeti:
+Davalı işveren, davacının kurumun kadrolu işçisi olamadığını, fazla mesai yapmadığını, dini ve milli bayramlarda çalışma olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının davalı işverene ait iş yerinde ve eklentilerinde ..., , ve istifleme işini üstlenen müteahhit işçisi olarak çalıştığı, davalı ... Genel Müdürlüğünün asıl işveren olarak kabul edi1mesi gerektiği ve 4857 sayılı yasanın 2. maddesi gereğince davacının bu yasadan kaynaklanan hak ve alacaklarından asıl işveren olarak sorumlu olduğu belirtilmiş, iş sözleşmesinin feshinde tazminata hak kazanamayacak suretle feshin işverence kanıtlanamadığı gerekçesiyle ihbar ve kıdem tazminatı ile bir kısım işçilik alacaklarının kabulüne karar verilmiştir.
+
+D) Temyiz:
+Kararı yasal süresi içinde davalı vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+
+2- Davacının davaya konu işçilik hak ve alacaklarına esas hizmet süresi konusunda taraflar arasında uyuşmazlık bulunmaktadır. Davacı işçi işyerinde aralıksız çalıştığını ileri sürmüş, davalı işveren ise Sosyal Güvenlik Kurumu ve işyeri kayıtlarına dayanarak aralıklı çalışma yönünde savunmada bulunmuştur.
+
+Hükme esas bilirkişi raporunda, tanık beyanlarına göre işe giriş ve çıkışlar arasında mesailerin tam süreli olduğundan söz edilerek belli dönemler halinde çalışma sürelerinin ayrı ayrı gösterildiği belirtilerek hesaplamaya gidilmiştir. Davalı vekili rapora itirazında hizmet sürelerinin hatalı olarak hesaplandığını belirtmiş, seri dosyalar bakımından fazla hesaplanan hizmet sürelerini tablo halinde açıklamıştır.
+
+Mahkemece davalının sözü edilen itirazları bir değerlendirmeye tabi tutulmaksızın sonuca gidilmiştir. Esasen hesap raporu hizmet süreleri bakımından denetlemeye elverişli değildir. Belli dönemler halinde hesaplanan hizmet süreleri hizmet dökümü cetveli ile uyumlu olmadığı gibi alt işverene verilen işin süresi ya da dosyada bir kısmı bulunan işe giriş bildirgeleri ile de uyumlu değildir. İlk bilirkişi raporu ile hükme esas alınan bilirkişi raporu arasında da hizmet süreleriyle ilgili değerlendirmeler bakımından farklılık bulunmaktadır.
+
+Mahkemece davalı tarafın hizmet süresine yönelik itirazları dikkate alınarak, gerekirse HMK 266 vd maddelerine göre usulüne uygun denetime elverişli hesap raporu alınmalı ve Sosyal Güvenlik Kurumu kayıtları, işveren puantaj belgeleri ve aylık ücret bordroları değerlendirilerek hizmet süresi belirlenmelidir. Kayıtlara dayandığı belirtilen her iki rapor arasında farklılığın nedeni açıklığa kavuşturulmalıdır. Alınacak olan rapor, dosya içeriğine göre mahkemece yeniden bir değerlendirmeye tabi tutularak karar verilmelidir. Davacının hizmet süreleriyle ilgili olarak eksik incelemeyle karar verilmesi hatalıdır.
+
+F) Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 24.01.2012 gününde oybirliğiyle karar verildi.
