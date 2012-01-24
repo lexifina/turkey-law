@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/11985 E. , 2012/852 K.
+
+"İçtihat Metni"Dava, ...... sigorta sicil numaralarının davacıya ait olduğunun tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve......tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 4/1-a bendi kapsamındaki sigortalılara ilişkin olduğu ancak, geçiş hükümlerini içeren aynı yasanın Geçici 7. maddesi gereğince mülga 506 sayılı Kanun hükümlerinin uygulanması gerektiğinden, söz konusu mevzuat hükümleri gereği yapılan inceleme sonucunda;
+Hukuk Muhakemeleri Kanunun 326/1. maddesine göre yargılama harç ve giderlerinde davada haksız çıkan yani aleyhine hüküm kurulan taraf sorumlu ise de 5502 sayılı Kanunun 36. maddesine göre Sosyal Güvenlik Kurumunun harçtan bağışık olduğu gözetilmeksizin, harçların davalı Kurumdan tahsiline karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. Maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün fıkrasının harca ilişkin (2) numaralı bendi içeriğinin silinerek, yerine, ”Peşin olarak yatırılan harcın kararın kesinleşmesin müteakip istek halinde davacıya iadesine” ibaresinin yazılmasına,
+Yargılama giderlerine ilişkin (3) numaralı bendi içeriğinin silinerek, yerine, “Davacı tarafından yapılan 2,50 TL posta, 10,00 TL tebligat gideri olmak üzere toplam 12,50 TL yargılama giderinin davalıdan alınarak davacıya verilmesine” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 24.01.2012 gününde oybirliği ile karar verildi.
