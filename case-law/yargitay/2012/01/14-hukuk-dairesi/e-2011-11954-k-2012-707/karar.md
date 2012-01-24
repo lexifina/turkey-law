@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/11954 E. , 2012/707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-davalılar vekili tarafından, davalılar-davacı aleyhine 29.04.2005 gününde verilen dilekçeler ile tapu iptali ve tescil ve birleşen dava ile tazminat; diğer birleşen dava ile de sözleşmenin iptali istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil ile tazminat isteminin reddine; sözleşmenin iptali istemli davanın ise HUMK 409.maddesi uyarıca işlemden kaldırılmasına dair verilen 18.05.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-davalı ... vekili tarafından istenilmekle, tayin olunan 24.01.2012 günü için yapılan tebligat üzerine temyiz eden davacı davalı ... vekili Av. ... ile karşı taraftan davalı-davacı ... vekili Av. ... ve davalı ... vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 900 TL Yargıtay vekalet ücretinin davacı ...'den alınarak davalılara verilmesine aşağıda yazılı onama harcının temyiz edene yükletilmesine 24.01.2012 tarihinde oybirliği ile karar verildi.
