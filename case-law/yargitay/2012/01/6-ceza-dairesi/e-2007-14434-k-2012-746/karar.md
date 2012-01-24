@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2007/14434 E. , 2012/746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık hakkında uygulanan yasa maddelerinin, etkin pişmanlık nedeniyle indirim uygulanırken 168 yerine 161 ve seçenek yaptırım uygulanmasına yer olmadığına karar verilirken 50 yerine 57 olarak gösterilmesi, yerinde düzeltilebilir yazım hatası kabul edilmiş; 5237 sayılı TCY’nın 145. maddesindeki “malın değerinin azlığı” kavramının 765 sayılı Yasanın 522/1. maddesindeki hafif ve pek hafif ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliğinin bulunmadığı, “değerin azlığı”nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye düzenleniş amacı dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamış;5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında, tekerrüre esas alınan ilamların hüküm fıkrasında gösterilmesi gerektiği gözetilmemiş ise de, adli sicil kaydı içeriği ve dosyada bulunan ilam içeriğine göre kasten yaralama suçundan verilen Giresun Asliye Ceza Mahkemesinin 17.01.2003 günlü, 2002/789 esas ve 27 karar sayısı ile verilen 282.906.000 TL APC'nın tekerrüre esas alınması olanaklı görülmüştür.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve yasaya uygun bulunan hükmün ONANMASINA, 24.01.2012 tarihinde oybirliğiyle karar verildi.
