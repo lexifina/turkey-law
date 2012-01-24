@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/10339 E. , 2012/879 K.
+
+"İçtihat Metni"..... adına Av. ... ile 1-... ... 2-....3-... 4-... 5-.... 6-... 7-... adına ....aralarındaki dava hakkında ....Mahkemesi'nden verilen 10.03.2010 günlü ve 42/70 sayılı hükmün temyizen incelenmesi davacı Kurum ile davalılardan ... ve ... vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1-Davalılardan ..... ile ilgili gıyabi hükmün, aralarında menfaat çatışması bulunduğu gözetildiğinde, davalılardan ...’ye;
+2-Davalılardan ... ile ilgili gıyabi hükmün, aralarında menfaat çatışması bulunduğu gözetildiğinde, davalılardan ...’ye tebliği usulsüz olup; gıyabi hükmün anılan davalılara usulüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 24.01.2012 gününde oybirliğiyle karar verildi.
