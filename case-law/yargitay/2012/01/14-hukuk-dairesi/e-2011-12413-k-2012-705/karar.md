@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/12413 E. , 2012/705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 10.06.2009 gününde verilen dilekçe ile tapu iptali ve tescil ile intifa hakkı şerhinin yazılması istenmesi üzerine yapılan muhakeme sonunda; davanın kısmen kabulüne dair verilen 27.01.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ve davalı ... vekili ile duruşmasız olarak davalı ... vekili tarafından istenilmekle, tayin olunan 24.01.2012 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile davalı ... vekili ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 900 TL Yargıtay duruşma vekalet ücretinin davacı vekilinden alınarak davacı ...'a verilmesine, Yargıtay 900 TL duruşma vekalet ücretinin davalı ...'dan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 24.01.2012 tarihinde oybirliği ile karar verildi.
