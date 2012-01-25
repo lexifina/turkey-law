@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2011/12890 E. , 2012/553 K.
+
+"İçtihat Metni"Davacı ... ve Koçbank AŞ.( İflas Eden Davalı ... Yağ ve Yem San. Tic. A.Ş temsilen İflas İdaresi) ile davalı ... Pamuk San ve Tic. Ltd. Şti arasındaki dava hakkında İzmir Asliye 4.Ticaret Mahkemesinden verilen 20/03/2008 gün ve 2005/094 E. ve 2000/080 K. sayılı hükmün Dairenin 21/04/2011 gün ve 2010/12863 Esas ve 2011/3803 Karar sayılı ilamı ile kısmen onanmasına kısmen bozulmasına karar verilmişti. Süresi içinde davalı ... Pamuk San ve Tic. Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, Dairemiz bozma ilamında faizin başlangıç tarihine yönelik bir açıklama olmamasına ve dava konusu edilen 760 ton nötr pamuk yağının devir bedeline ilişkin kısmı bozulmuş olduğundan tazminatın ferilerinden olan faiz başlangıç tarihine ilişkin olan kısımlarının da bozma kapsamında kaldığının açık bulunmasına göre 6100 sayılı HMK.nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00 TL para cezasının davalı ... Pamuk San. Tic. AŞ'den alınarak Hazineye gelir kaydettirilmesine, aşağıda dökümü yazılı 5,70 TL kalan red harcının karar düzeltme isteyen davalı ... Pamuk San. Tic. AŞ'den alınmasına 25.1.2012 tarihinde oybirliğiyle karar verildi.
