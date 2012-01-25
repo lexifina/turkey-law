@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/12079 E. , 2012/632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59/2. maddelerinin uygulanarak sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına
+
+Sanık hakkında bozmaya uyularak yapılan duruşmada toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin bulunmadığı ve cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece suç tarihinde yürürlükte olan 765 sayılı TCK ile 5237 sayılı Türk Ceza Kanununun somut olaya ilişkin ilgili bütün hükümleri ayrı ayrı tatbik olunarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş, erteleme ve hükmün açıklanmasına karar verilmeme gerekçeleri gösterilmiş, incelenen dosyaya göre sanık müdafiinin suçun yasal unsurlarının oluşmadığına, sanık hakkında erteleme ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 25.01.2012 gününde oybirliğiyle karar verildi.
