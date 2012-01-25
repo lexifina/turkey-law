@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1316 E. , 2012/328 K.
+
+"İçtihat Metni"
+Davaya konu 111 ada 23 parsel sayılı taşınmazın batı sınırındaki Tilkihüyük Köyü çalışma alanında kalan komşularını gösterecek şekilde çap örneği Kadastro Müdürlüğünden getirtilerek ada ve parsel numaraları belirlenecek taşınmazlara ait kadastro tespit tutanağı örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, davalı ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.01.2012 gününde oybirliği ile karar verildi.
