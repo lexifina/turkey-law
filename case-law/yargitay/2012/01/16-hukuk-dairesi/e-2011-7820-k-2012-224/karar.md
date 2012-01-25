@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7820 E. , 2012/224 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 4. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...'in beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma- düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın şikayete konu 6115, 6117 ve 6211 parsel sayılı taşınmazları 07.02.2007 tarihinde satmasına rağmen, İİK'nun 347. maddesinde öngörülen bir yıllık süre geçtikten sonra, 27.02.2008 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatine" kısmı çıkarılarak, yerine "....İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi gereğince hükmün istem gibi düzeltilerek ONANMASINA, 25.01.2012 gününde oybirliğiyle karar verildi.
