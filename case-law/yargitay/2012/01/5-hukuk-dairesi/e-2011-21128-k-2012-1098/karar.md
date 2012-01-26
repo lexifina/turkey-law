@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2011/21128 E. , 2012/1098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz ve el atmadan arta kalan kısmın değer düşüklüğü bedelinin tahsili ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz ve el atmadan arta kalan kısmın değer düşüklüğü bedelinin tahsili ile ecrimisil istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılarak çayır niteliğindeki taşınmaza gelir metoduna göre değer biçilmesinde ve alınan rapor uyarınca taşınmazın ve 2007-2008-2009-2010 yıllarına ait ecrimisil bedelinin takdir edilip tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Dava tarihi itibariyle 2011 yılında ot geliri elde edilemeyeceği dikkate alınarak 2011 yılı için ecrimisil bedelinin tespit edilmesi doğru değil ise de, taleple bağlı kalınarak hüküm kurulduğundan bu husus bozma nedeni yapılmamıştır.
+Ancak;
+Mahkemece, taşınmazın tapu kaydının iptali ile Hazine adına tescili yerine terkinine karar verilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Mahkemenin gerekçeli kararının hüküm fıkrasının 2.nolu bendindeki (Terkini ) kelimesinin çıkartılmasına, yerine (iptali ile Hazine adına tesciline) kelimelerinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, 26.01.2012 gününde oybirliğiyle karar verildi.
