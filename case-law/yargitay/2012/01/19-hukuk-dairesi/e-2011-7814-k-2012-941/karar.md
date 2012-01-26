@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7814 E. , 2012/941 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalı MSL Tekstil San. ve Dış Tic. Ltd. Şti. arasında akdedilen genel kredi ve teminat sözleşmesine diğer davalılar Mesel Tekstil San. ve Dış Tic. Ltd. Şti, Gevsel Tekstil San. ve Tic. Ltd. Şti., Gesse Tekstil San. ve Tic. Ltd. Şti., ESC Tekstil San. ve Tic. Ltd. Şti. ... ve ...'nin müşterek borçlu ve müteselsil kefil sıfatı ile imza attıklarını, kullandırılan kredi geri ödemelerinin aksaması üzerine hesabın kat edilerek noter kanalı ile davalılara tebliğ edildiğini, borcun ödenmemesi üzerine davalılar aleyhine girişilen icra takibinin itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve % 40 tan aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, müvekkillerinin davacı bankaya dava konusu miktar kadar borcu bulunmadığını, talep edilen faiz oranının fahiş olduğunu belirterek davanın reddine ve % 40 icra inkar tazminatına karar verilmesini istemiştir.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kısmen kabulüne, davalıların takibe vaki itirazının 198.340.01 TL asıl alacak, 38.874.46 TL işlemiş temerrüt faizi, 18.760.62 TL muacceliyete kadar işlemiş akdi faiz, 2.392.51 TL BSMV ve 961.58 TL masraf olmak üzere toplam 259.329.36 TL üzerinden iptali ile asıl alacağa takip tarihinden itibaren % 126 temerrüt faizi ve bu faizin % 5 BSMV uygulanmak üzere takibin devamına, fazlaya ilişkin istemin reddine ve icra inkar tazminatına karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dava değeri 268.305,07 TL'dir. Mahkemece dava kısmen kabul edilerek davalıların takibe vaki itirazlarının 259.329,36 TL üzerinden iptaline karar verildiğine ve böylece davanın kabul edilen bölümü 259.329,36 TL olup reddedilen bölümü 8.975,71 TL olduğuna göre yargılama gideri ve vekalet ücretinin belirlenmesinde davanın kabul ve reddedilen bu oranlarının gözetilmesi gerekirken yanılgılı değerlendirmeyle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 26.01.2012 gününde oybirliğiyle karar verildi.
