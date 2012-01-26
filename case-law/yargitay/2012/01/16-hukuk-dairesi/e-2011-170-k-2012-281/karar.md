@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/170 E. , 2012/281 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 123 ada 134, 141, 145, 146 parsel sayılı 2.348,36, 6.525,22, 2.272.123,89, 231.690,81 metrekare yüzölçümündeki taşınmazlardan, 123 ada 145 sayılı parsel kadim kullanım nedeniyle mera olarak sınırlandırılmak suretiyle ve 123 ada 134, 141 ve 146 sayılı parseller ise devletin hüküm ve tasarrufu altındaki yerlerden olmaları nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., 123 ada 145 ve 146 sayılı parsellere, davacı ... ise 123 ada 134, 141 ve 146 sayılı parsellere kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 123 ada 145 sayılı parselin mera olarak sınırlandırılmasına, 123 ada 134, 141 ve 146 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacılar ... ile ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.01.2012 gününde oybirliği ile karar verildi.
