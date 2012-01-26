@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2009/7872 E. , 2012/2984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Nevşehir Sulh Ceza Mahkemesinin 22.05 2010 tarihli ilk celsesinde sanığa 58.madde uygulanmasına binaen ek savunma hakkı tanıdığı görülmekle,tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yargıtay Ceza Genel Kurulu'nun dairemizce benimsenen 17.04.2007 tarih ve 2007/10-71 esas 2007/98 karar sayılı ilamında belirtildiği üzere, sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken hangi mahkûmiyetin tekerrüre esas alındığı, tekerrür koşullarının bulunup bulunmadığı ve hükümlü hakkında kaçıncı kez tekerrür hükümlerinin uygulandığı ve tekerrür nedeniyle hükümlünün cezaevinde kalacağı süreye eklenecek sürenin belirlenmesi için mahkûmiyet hükmünde açıkça hangi hüküm nedeniyle kişinin mükerrir sayıldığı ve hangi mahkûmiyetin tekerrüre esas alındığının belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesi gereğince, sanık hakkında TCK.nun 58. maddesinin uygulanmasına ilişkin paragrafın hükümden çıkartılması ve “sanığın adli sicil kaydında yer ... en ağır nitelikli mahkumiyeti içeren Nevşehir 1.Asliye Ceza Mahkemesinin 22/12/2005 tarih ve 2005/331 esas 2005/523 karar sayılı ilamı ile mahkum olduğu hapis cezasının tekerrüre esas olması sebebi ile sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbiri uygulanmasına” ilişkin paragrafın eklenmesi sureti ile hükmün DÜZELTİLEREK ONANMASINA, 26/01/2012 gününde oybirliğiyle karar verildi.
