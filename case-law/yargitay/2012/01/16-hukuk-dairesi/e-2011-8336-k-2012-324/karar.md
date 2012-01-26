@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8336 E. , 2012/324 K.
+
+"İçtihat Metni"MAHKEMESİ : KARTAL 3. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... hakkında İİK'nun 349/6. maddesi gereğince şikayetçi vekilinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiye dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekili 01.12.2010 tarihli duruşmaya mazeretsiz olarak katılmaması nedeniyle, Mahkemece İİK'nun 349/6. maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmesi yerine şikayetçi vekilinin şikayet hakkının düşürülmesine karar verilmesi isabetsiz olup hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "...şikayetçi vekilinin şikayet hakkının düşürülmesine" kısmı çıkarılarak, yerine "...İİK'nun 349/6. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün istem gibi düzeltilerek ONANMASINA, 26.01.2012 gününde oybirliğiyle karar verildi.
