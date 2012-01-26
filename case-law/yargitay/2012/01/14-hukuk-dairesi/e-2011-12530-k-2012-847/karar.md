@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/12530 E. , 2012/847 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.12.2004 gününde verilen dilekçe ile yüklenicinin temlikine dayalı tapu iptali ve tescil olmazsa tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin davalılar ... İnş. Ltd. Şti., ..., ... ve ... yönünden kabulüne dair verilen 15.04.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile duruşmasız temyizi davalılar ... ve ... vekili tarafından istenilmekle, tayin olunan 24.01.2012 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf davalı ... vekili Av. ... geldi, başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 4077 sayılı Yasanın 23/II maddesi uyarınca davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 900 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ... Uğurluya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 26.01.2012 tarihinde oybirliği ile karar verildi.
