@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/15749 E. , 2012/908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 19/04/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/02/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla hakaret nedeniyle açılan manevi tazminat istemine ilişkindir. Yerel mahkemece davanın reddine karar verilmiş; karar, davacı vekili tarafından temyiz olunmuştur.
+Davalılar hakkında dava konusu eylem nedeni ile basın yoluyla hakaret suçundan ... 2. Asliye Ceza Mahkemesi'nin 2006/569 Esas sayılı dosyasında yargılama yapıldığı, henüz karar verilmediği anlaşılmaktadır. Ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonucu ve kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/01/2012 gününde oybirliğiyle karar verildi.
