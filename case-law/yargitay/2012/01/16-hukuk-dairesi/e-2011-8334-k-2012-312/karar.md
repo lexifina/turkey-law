@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8334 E. , 2012/312 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 6. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkında müştekinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ :
+Müşteki vekilinin şikayet dilekçesinde, sanığın ... Mahallesi 57 pafta 97 ada 58 sayılı parselde kayıtlı A Blok, 2. kat 6 numaralı bağımsız bölümdeki hissesini 25.09.2008 tarihinde devralıp, aynı gün alacaklılarını zarara sokmak kastı ile satarak devrettiğini ileri sürerek 20.07.2009 tarihli dilekçe ile şikayette bulunmasına ve icra dosyası içeriğinden, satış işlemini daha önce öğrendiğine dair bir bilgi bulunmaması nedeniyle şikayetin İİK'nun 347. madesinde öngörülen her halde bir yıllık süre içerisinde yapıldığı gözetilmeden, şikayete konu olmayan bir başka taşınmazın satış tarihi esas alınarak şikayetin süresinde olmadığı gerekçesiyle yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 26.01.2012 gününde oybirliğiyle karar verildi.
