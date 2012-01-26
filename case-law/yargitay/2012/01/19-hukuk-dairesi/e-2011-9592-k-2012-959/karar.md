@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9592 E. , 2012/959 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili bankanın kredi kartından kaynaklanan alacağının tahsili için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu kartın seyyar olarak dağıtılmaktayken alındığını, dağıtan kişinin sözleşme olarak her sayfasını imzalattığını, ancak müvekkiline sözleşmenin bir suretinin verilmediğini, kartın dönem borçlarının gününde ve tam olarak ödendiğini, ancak Mart 2009'dan itibaren fahiş oranlarda faiz istendiğini, uzun süredir müvekkiline ekstre göndermediğini, faize faiz yürütüldüğünü, müvekkiline ihtarname tebliğ edilmediğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının talebinde kısmen haklı olduğu gerekçesiyle davanın kısmen kabulüne, davalının itirazının 9.608,68 TL. asıl alacak, 1.184,95 TL. işlemiş faiz ve 59.25 TL.'si gider vergisi olmak üzere 10.852,88 TL. üzerinden iptaline takibin bu tutarlar üzerinden asıl alacağa %43.92 temerrüt faizi ve 01.04.2010'dan itibaren ... Bankasınca üçer aylık dönemlerde belirlenecek değişik oranlarda faiz yürütülmek suretiyle devamına ve davalının %40 oranında icra inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.01.2012 gününde oybirliğiyle karar verildi.
