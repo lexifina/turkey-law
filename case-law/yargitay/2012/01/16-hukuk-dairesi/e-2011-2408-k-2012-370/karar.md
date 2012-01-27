@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2408 E. , 2012/370 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 45 parsel sayılı 5.746,76 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacının davasının reddine, müdahil davacı Hazinenin davasının kabulüne ve çekişmeli parselin mera vasfı ile sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin kamu orta malı niteliğinde mer'a olduğu mahallinde yapılan keşif ve uygulama ile belirlendiğine, 3402 sayılı Kadastro Kanunu'nun 18/2.maddesi uyarınca mer'aların zilyetlikle iktisabı mümkün bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.01.2012 gününde oybirliği ile karar verildi.
