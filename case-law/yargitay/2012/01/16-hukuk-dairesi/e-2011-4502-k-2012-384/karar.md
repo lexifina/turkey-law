@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2011/4502 E. , 2012/384 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Davacı Hazine, kadastro sonucu 08.08.1983 tarih ve 8 sıra numaralı tapu kaydı nedeniyle adına tespit ve tescil edilen 131 ada 14 parsel sayılı taşınmazın yüzölçümünün eksik tespit edildiğini belirterek komşu taşınmazlar hakkında tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 131 ada 15 sayılı parsele ait tapu kaydının teknik bilirkişinin 31.01.2011 tarihli rapor ve krokisinde (A) harfi ile gösterilen 113.69 m2'lik kısmının iptaline ve iptal edilen kısmın bu parselden ayrılarak çekişme konusu 131 ada 14 parsele ilave edilmesine, 131 ada 16 nolu parsele ait tapu kaydının teknik bilirkişinin 31.01.2011 tarihli rapor ve krokisinde (C) harfi ile gösterilen 103.20 m2'lik kısmının iptaline ve iptal edilen kısmın bu parselden ayrılarak çekişme konusu 131 ada 14 parsele ilave edilmesine, 131 ada 13 nolu parsele ait tapu kaydının teknik bilirkişinin 31.01.2011 tarihli rapor ve krokisinde (B) harfi ile gösterilen 156.14 m2'lik kısmının iptaline ve iptal edilen kısmın bu parselden ayrılarak çekişme konusu 131 ada 14 parsele ilave edilmesine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.01.2012 gününde oybirliği ile karar verildi.
