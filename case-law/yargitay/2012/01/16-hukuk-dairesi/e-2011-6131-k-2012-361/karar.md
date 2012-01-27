@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6131 E. , 2012/361 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 4 parsel sayılı 7308,98 m2 ve 201 ada 3 parsel sayılı 2503,22 m2 yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli 201 ada 3 parsel sayılı taşınmazın toplam 4 hisse üzerinden 1'er hisse ile Kerim evlatları ..., ..., ..., ... adlarına, 130 ada 4 parsel sayılı taşınmazın 6 hisse üzerinden birer hisse ile Kerim evlatları ..., ..., ..., ..., ..., ... adlarına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.01.2012 gününde oybirliği ile karar verildi.
