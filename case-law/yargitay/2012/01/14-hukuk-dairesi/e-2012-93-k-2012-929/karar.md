@@ -1,0 +1,22 @@
+(Kapatılan)14. Hukuk Dairesi 2012/93 E. , 2012/929 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar, arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 26.09.2011 gün ve 2011/8625-10954 sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalı, zamanaşımı savunmasında bulunmuş, davanın reddini savunmuştur.
+Mahkemece, dava zamanaşımı gerçekleştiğinden söz edilerek reddedilmiştir.
+Hükmü, davacı temyiz etmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir mülkiyet veya alacak hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolaylı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 5.2.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delille kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Açıklanan nitelikte bir yazılı delil bulunmasa da, yanlar arasındaki uyuşmazlığın tümünü kanıtlamaya yeterli sayılmamakla beraber bunun vukuuna delalet edecek karşı tarafın elinden çıkmış (inanılan tarafından el ile yazılmış fakat imzalanmamış olan bir senet veya mektup, daktilo veya bilgisayarla yazılmış olmakla birlikte inanılanın parafını taşıyan belge, usulüne uygun onanmamış parmak izli veya mühürlü senetler gibi) yazılı delil başlangıcı niteliğinde bir belge varsa 6100 sayılı HMK’nun 202.maddesi uyarınca inanç sözleşmesi “tanık” dahil her türlü delille ispat edilebilir.
+Yazılı delille veya yazılı delil başlangıcı yoksa inanç sözleşmesinin ikrar (HMK m.188) yemin (HMK m.225 vd) gibi kesin delillerle de ispat edilmesi olanaklıdır. Davacının yemin deliline dayanması halinde mahkemenin davacıya bu hakkını hatırlatması gerekir.
+İnanç sözleşmesinden doğan davalar için özel bir zamanaşımı süresi öngörülmediğinden Borçlar Kanununun 125. maddesi hükmü gereğince inanç sözleşmesinden kaynaklanan davalarda zamanaşımı süresi on yıl olarak kabul edilmektedir. Burada zamanaşımı başlangıcı Borçlar Kanununun 128.maddesi uyarınca alacağın istenebilir hale geldiği tarih, başka bir deyişle de iddiada bulunanın ferağ umudunu yitirdiği tarihten başlar. Davacı, ferağ umudunu davalının gönderdiği 02.04.2010 tarihli ihtarnameye muttali olduğu tarihte yitirdiğinden ve eldeki dava 10.05.2010 tarihinde açıldığından, zamanaşımı süresi dolmamıştır.
+Mahkemece, çekişmenin esasının incelenerek hüküm kurulması yerine istemin zamanaşımının varlığı sebebiyle reddi ve bu kararı yanılgılı değerlendirmeyle onayan Dairemiz ilamı yerinde değildir.
+Davacının karar düzeltme istemi açıklanan nedenle kabul edilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme isteminin kabulüyle onamaya ilişkin Dairemizin 26.09.2011 tarih 2011/8625-13954 sayılı ilamının KALDIRILMASINA, hükmün belirtilen nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 27.01.2012 tarihinde oybirliğiyle karar verildi.
