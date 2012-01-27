@@ -1,0 +1,25 @@
+11. Hukuk Dairesi 2011/15736 E. , 2012/895 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Denizcilik İhtisas Mahkemesi
+VEKİLİ : Av. ...
+VEKİLİ : Av. ...
+
+Taraflar arasında görülen davada İstanbul 1. Denizcilik İhtisas Mahkemesi’nce verilen 17/03/2009 tarih ve 2006/219-2009/95 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının, müvekkili gibi bir kamu tüzel kişisi iken, Özelleştirme Yüksek Kurulu'nun 03/03/2000 tarihli kararı ile hisse devri suretiyle tamamen özelleştirildiğini, davalının özelleştirme sürecinin başlamış olması nedeni ile müvekkilinin tersanelerinde inşa edilmekte olan M/V BAKÜ, M/V AŞKAABAT ve M/V TAŞKENT isimli gemilerin tamamlama sözleşmelerinin karşılıklı olarak imzalanan 16/11/1999 tarihli protokol ile feshedildiğini, 29/11/1999 tarihli ibraname ile tarafların birbirlerini protokolde belirlenen edimler dışında ibra ettiklerini, bu protokol ve ibranamenin 14/01/2000 tarihinde yürürlüğe girdiğini, protokolde anılan gemilerin ve gemilere ait malzemelerin davalı şirketçe teslim alındığını, gemilerin davalı şirket tarafından başka tersanelerde tamamlattırıldığını, davalının müvekkilinin protokol ekindeki hak ediş tablosunda bulunan alacağını ödemediğini ileri sürerek, M/V BAKÜ, M/V AŞKAABAT ve M/V TAŞKENT isimli gemilerin inşaatlarından doğmuş olup, 16/11/1999 tarihli protokol eki hakediş tablosunda 3.596.500 USD olarak belirlenen alacağın 08/02/2001 tarihinden itibaren işlemiş ve işleyecek protokolde belirlenen %15 döviz faizi ile birlikte fiili ödeme günlü TCMB efektif satış kuru karşılığı TL olarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, gemi inşaatlarındaki gecikme ve kötü performansın 16/11/1999 tarihli protokoldeki yükümlülüklerin yerine getirilmesini etkilediğini, 14/01/2000 tarihinde yürürlüğe giren protokol gereğince 14/05/2000 tarihinde teslim edilmesi gereken gemiler ile en geç bu tarihe kadar teslim edilmesi gereken malzemelerin zamanında ve tam olarak teslim edilmediğini, bu nedenle davacının protokolden kaynaklanan edimlerinin tamamını ifasına bağlı muacceliyet şartının gerçekleşmediğini savunarak davanın reddini, şayet davacı alacağının muaccel olduğu sonucuna varılır ise, gemilerin geç tesliminden kaynaklı ticari kayıpların, gemilerin inşalarının gecikmesi nedeni ile uğranılan ticari kayıpların, eksik ve bozuk malzeme bedelleri ile yarattığı gecikmenin ticari kaybının hesap edilerek takas ve mahsubunu istemiştir.
+.../...
+2011/15736
+2012/895
+S.2
+
+Mahkemece, taraflar arasındaki önceki davada, bahse konu üç gemi ile ilgili alacağın ayrı ayrı değerlendirilemeyeceği, bu alacağın muaccel hale gelmesinin davacının protokolde yer alan edimlerini tamamen yerine getirmesi şartına bağlı olduğu ancak bunun yerine getirilmemesi nedeni ile davanın reddine karar verildiği, bu davadan sonra taraflar lehine ve aleyhine delil durumunda bir değişiklik olmamasına rağmen bu davanın açıldığı gerekçesi ile davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava alacak istemine ilişkin olup, davacı ile davalı arasında yapılan protokol bir tasfiye protokoludür. Taraflarca inşa halinde bulunan gemileri inşaatını tamamlamadan teslimi öngörülmüş ve inşanın tamamlanmasını teminen de gerekli olan plan, proje v.s yanı sıra bir kısım malzemelerinde teslimi kararlaştırılmış ve hak edilen inşa bedelinin ödenmesi de belirtilen hususların teslimi koşuluna bağlanmış ve ilk açılan davada da anılan belge ve projelerin teslim edilmemesi nedeniyle davanın reddine karar verilerek bu karar kesinleşmiş ise de; daha sonra söz konusu gemilerin inşaları tamamlanmış ve aradan geçen bunca süreye rağmen protokolde öngörülen malzemelerin teslimi sağlanamadığı gibi, bundan sonra da teslim edilemeyeceği anlaşılmıştır.
+Kaldı ki davalı vekili de diğer savunmalarının yanı sıra zararlarının mahsubu suretiyle karar verilmesi gerektiğini belirtmiştir.
+Taraflar arasındaki sözleşmede yukarıda belirtildiği üzere ödeme bir kısım şartlara bağlanmış ve bu dava tarihi itibariyle dahi bu şartların gerçekleşmediği anlaşılmakta ise de M.K. 2. maddesi gereğince herkes haklarını kullanırken ve borçlarını ifa ederken iyiniyet kurallarına uygun hareket etme zorunda olduğundan davalının muacceliyet koşulunun gerçekleşmediğini ileri sürmesi taraflarca imzalanan protokol amaçlarına da aykırıdır.
+Bu itibarla mahkemece davacının teslim edemediği malzemenin bedelinin dışında kalan bakiye bedeli isteyebileceği nazara alınıp neticesine göre bir karar vermek gerekirken yazılı olduğu gibi karar verilmesi doğru olmamış, kararın davacı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 27/01/2012 tarihinde oybirliğiyle karar verildi.
+
+30/01/2012 KLY
