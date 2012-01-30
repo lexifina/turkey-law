@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/19590 E. , 2012/681 K.
+
+"İçtihat Metni"
+
+Şirketlerin sözleşmeli avukat bulundurmaması eyleminden dolayı Yenigün Enerji A.Ş. hakkında 1136 sayılı Avukatlık Kanunu'nun 35/3.maddesine aykırılıktan dolayı 11.249 yeni Türk Lirası idari para cezası uygulanmasına dair Ankara Cumhuriyet Başsavcılığınca düzenlenen 19.12.2008 tarihli ve 2008/9377 kabahat, 2008/6822 sayılı idari yaptırım kararına yapılan itirazın reddine ilişkin Ankara 9.Sulh Ceza Mahkemesinin 01.06.2009 tarihli ve 2009/156 müteferrik sayılı kararına yapılan itirazın keza reddine dair ANKARA 2.Ağır CEza Mahkemesinin 17.07.2009 tarihli ve 2009/622 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 23.10.2009 gün ve 59938 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 20.11.2009 gün ve KYB. 2009-254892 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, Yenigün Enerji A.Ş.'nin Avukat Ebru Yenigün ile imzalanmış 01.05.2008 tarihli sözleşmenin bulunması karşısında itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Ankara 2.Ağır Ceza Mahkemesi'nin 17.07.2009 gün ve 2009/622 D.İş sayılı kararının CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, cezanın kaldırılmasına, 30.01.2012 gününde oybirliğiyle karar verildi.
