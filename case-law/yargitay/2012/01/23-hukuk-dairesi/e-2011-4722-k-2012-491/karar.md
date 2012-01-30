@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2011/4722 E. , 2012/491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+1 ) 5219 Sayılı Kanun ile yapılan değişiklik sonucu Hukuk Muhakemeleri Usulü Kanunu'nun (HUMK) 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanunun 19 uncu maddesiyle HUMK’a eklenen Ek-Madde 4’te öngörülen yeniden değerleme oranı da dikkate alındığında 2008 yılı için 1.250,00 TL’dir.
+HUMK.nun, 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/4 ncü madde hükmüne göre alacağın tamamının dava edilmiş olması halinde, asıl istemin kabul edilmeyen bölümü, anılan kesinlik sınırını geçmeyen davacı tarafın, temyiz hakkı bulunmamakta ise de, davalı tarafça, kesinlik sınırı üzerinde kalan miktara yönelik temyiz yoluna başvurulması halinde, davacı tarafın, katılma yolu ile temyiz hakkı saklıdır. Somut olayda, dava dilekçesinde, 1.225,50 TL nin tahsili istenilmiş olup, mahkemece, 911,51 TL sinin tahsiline dair verilen karar, reddedilen miktar yönünden davacı vekilince temyiz edilmiştir. İstemin reddedilen kısmı, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı gibi, temyize katılma yolu ile temyiz de olmamasına göre, davacı vekilinin temyiz isteminin reddine karar verilmesi gerekmiştir.
+2) Mahkeme hükmü davalı vekiline, TK 35 maddesine göre 25.01.2010 tarihinde tebliğ edilmiş ve hüküm HUMK’nun 432. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra 01.11.2010 tarihinde davalı tarafından temyiz edilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 esas,1990/4 karar sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden, süresinden sonra yapılan ve (1) numaralı bentte belirtilen miktara göre kesin olan kararın temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin, (2) numaralı bentte açıklanan nedenlerle davalının, temyiz isteminin mahkeme hükmünün kesin olması nedeniyle REDDİNE, peşin harcın istek halinde iadesine, 30.01.2012 tarihinde oybirliğiyle karar verildi.
