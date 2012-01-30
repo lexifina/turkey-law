@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2011/6321 E. , 2012/655 K.
+
+"İçtihat Metni"
+
+5682 sayılı Pasaport Kanunu'na aykırı davranmak suçundan sanıklar ..., ... , ... haklarında yapılan yargılama sonunda, sanıkların gerçek kimliklerinin belirgin ve sabit olmadığı gerekçesiyle kovuşturmanın durmasına dair İzmir 10. Sulh Ceza Mahkemesinin 20/10/2010 tarihli ve 2010/1857 esas, 2010/1285 sayılı kararına itirazın reddine ilişkin İzmir 23. Asliye Ceza Mahkemesinin 25/10/2010 tarihli ve 2010/404 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06.04.2011 gün ve 18035 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 24.05.2011 gün ve KYB. 2011-169471 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddesi gereğince durma kararı verilebilmesi için, kovuşturma veya soruşturmanın şarta bağlı tutulup şartın gerçekleşmemesinin anlaşılması gerektiği, somut olayda kimliği belli sanıkların yabancı uyruklu olması sebebiyle nüfus kaydının temin edilemediğinden bahisle durma kararı verilemeyeceği gözetilerek itirazın kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İzmir 23.Asliye Ceza Mahkemesinin 25.10.2010 gün ve 2010/404 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına 30.01.2012 günü oybirliğiyle karar ve rildi.
