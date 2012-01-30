@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2596 E. , 2012/418 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi katılan ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davanın kapsamı, nitelik ve içeriği dikkate alındığında yerel mahkemece oluşturulan 13.01.2010 gün, 2007/3-2010/2 E.K. sayılı kısa kararla gerekçeli kararın çelişkili olduğu dosya kapsamı ile belirlenmiştir. Konuya ilişkin 10.4.1992 gün ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olmasının başlı başına bozma sebebi sayılacağı öte yandan yerel mahkemenin bozmadan sonra, önceki karara bağlı olmaksızın çelişikliği (tenakuzu) gidermek kaydı ile vicdani kanaatine göre hüküm oluşturacağı vurgulanmıştır. Bu olgular dikkate alındığında kısa kararla uyumlu olmak üzere (çelişkisiz) gerekçeli kararın oluşturulması zorunludur. Katılan davacı ...'ın temyiz itirazı bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 30.01.2012 gününde oybirliği ile karar verildi.
