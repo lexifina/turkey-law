@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4449 E. , 2012/417 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Ekim 1954 tarih 272, 273, 274, 279, 276, 277, 278 ila 287 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin tüm oluşum belgeleri ve varsa haritaları ile birlikte kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin, tüm tapu kayıtlarının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile tapu kayıtlarının uygulandığı taşınmazlar bir bütün olarak kabul edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa kadastro tespitlerinin dayanağını oluşturan kayıtlar getirtilerek dosyasına konulması,
+2- ... mirasçıları adına belgesiz araştırması yapılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2012 gününde oybirliğiyle karar verildi.
