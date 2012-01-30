@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/311 E. , 2012/668 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, banyodan gelen su sızıntısının önlenmesi için davalı tarafça tadilatın yaptırılması ve 431,10 TL'nin davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Zararın tazminiyle ilgili hüküm yönünden:
+Temyize konu miktar 1.540 TL'sını geçmemektedir.
+HUMK'nun 5219 sayılı Yasa ile değişik 427.maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.540 TL'yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE,
+2-Onarım ile ilgili hüküm yönünden:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 30.01.2012 gününde oybirliğiyle karar verildi.
