@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/13515 E. , 2012/703 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği, nitelikli dolandırıcılık, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahkumiyete ilişkin kararlar hakkında 5271 sayılı CMK'nun 231. maddesi uygulandığından bu kararlara yönelik temyiz istemlerinin itiraz niteliğinde görülerek itiraz merciince değerlendirilmesinde bir isabetsizlik görülmemiştir.
+Gerekçeli karar başlığındaki suç tarihinin suça konu son hakedişin düzenlendiği 06.02.2001 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1- Sanıklar ..., ..., ..., ... hakkında "memurun resmi belgede sahteciliği" suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar hakkındaki hükümlerin istem gibi ONANMASINA,
+2- Sanıklar ..., ..., ..., ..., ..., ..., ..., ... hakkında "nitelikli dolandırıcılık" ve sanıklar ..., ..., ..., ... hakkında "görevi kötüye kullanmak" suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "nitelikli dolandırıcılık ve görevi kötüye kullanmak" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 06.02.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.01.2012 gününde oybirliği ile karar verildi.
