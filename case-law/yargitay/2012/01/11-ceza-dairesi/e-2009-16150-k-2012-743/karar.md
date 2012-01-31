@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/16150 E. , 2012/743 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bankayı vasıta olarak kullanmak suretiyle dolandırıcılığa eksik teşebbüs
+HÜKÜM : 765 sayılı TCK'nun 504/3, 61/1, 522/1. maddeleri gereğince 1 yıl 3 ay hapis ve 21 YTL adli para cezasına ilişkin
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “bankayı vasıta olarak kullanmak suretiyle dolandırıcılığa eksik teşebbüs” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 25.01.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.01.2012 gününde oybirliğiyle karar verildi.
