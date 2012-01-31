@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2010/6548 E. , 2012/422 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı şirket yetkilisi... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı şirket yetkilisi...ve davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, sözleşmenin davalı belediyenin haksız ve tek taraflı eylemi sonucu feshedildiğinin ve ilişkinin 03.07.2004 tarihinde sona erdiğinin tespiti, muarazanın giderilmesi, teminat mektuplarının iadesi, ... ve vergi dairesine davalı ... tarafından gerekli yazıların yazılmasının temini istemiyle açılmış, mahkemece davanın kabulüne karar verilmiş, karar davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı belediyenin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı vekili dava dilekçesinde ...’ya ve vergi dairesine davalı ... tarafından gerekli yazıların yazılmasına karar verilmesini istemiş, mahkemece bu istek kabul edilmiştir. Davalı ... tarafından ...’ya ve vergi dairesine yazıların yazılması idari işlem niteliğindedir. Adli yargı mahkemelerinin idareyi belli bir şekilde davranmaya zorlama yetkileri bulunmamaktadır. Mahkemece bu konuda yanılgıyla düşülerek ...’ya ve vergi dairesine davalı belediyeyi yazı yazmaya zorlayıcı şekilde hüküm kurulması doğru olmamıştır.
+Kararın bu nedenle bozulması gerekirse de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HMK’nın geçici 3. maddesi yollaması ile HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı belediyenin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın hüküm fıkrası 3 numaralı bendinin karardan tamamen çıkarılmasına, yerine “Davacı vekilinin ...’ya ve vergi dairesine davalı ... tarafından yazı yazılmasına ilişkin isteminin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, 900,00TL vekâlet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olanan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 31.01.2012 gününde oybirliğiyle karar verildi.
