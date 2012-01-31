@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2011/9639 E. , 2012/530 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli CD satmak suçundan sanık ...'nın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 3. Asliye Ceza Mahkemesinden verilen 25.09.2008 gün ve 2008/642 Esas, 2008/907 Karar sayılı hükmün temyizi üzerine 23.02.2009 tarihli temyizin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.11.2006 gün ve 2006/213-229 sayılı Kararında ayrıntısı açıklandığı üzere CMK.nın 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak kanun yolu, süresi, mercii ve başvuru şeklinin açıkca gösterilmesi gerektiği, aksi halde aynı Kanunun 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, 25.09.2008 günlü kararda ise başvuru mercii ve başvuru şeklinin açıkca gösterilmeyerek usul hükümlerine aykırılık yapıldığı, bu itibarla 19.02.2009 günlü temyiz isteminin süresinde olduğunun kabulü ile 23.02.2009 tarihli temyiz talebinin reddine dair Ek Kararın kaldırılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 31.01.2012 tarihinde oybirliğiyle karar verildi.
