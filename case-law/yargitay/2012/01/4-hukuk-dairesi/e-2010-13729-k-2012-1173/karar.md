@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2010/13729 E. , 2012/1173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 13/02/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 24/02/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 31/01/2012 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, trafik kazası nedeni ile yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı ... ve ... tarafından temyiz olunmuştur.
+Davacı, davalı sürücü ...’ın kullandığı aracın kusuru ile yolcu olarak bulunduğu motosiklete çarpması sonucu yaralandığını ileri sürerek uğradığı maddi ve manevi zararın ödetilmesini istemiştir.
+Davalılar, kusur ve sorumlulukları olmadığını savunarak davanın reddini istemişlerdir.
+Yerel mahkemece, davacının ... Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi’nden aldığı özürlü sağlık kurulu raporu uyarınca %47 oranında malul kaldığı benimsenerek uğradığı maddi ve manevi zararın ödetilmesine karar verilmiştir.
+2659 sayılı Adli Tıp Kurumu Kanununun 16/2 maddesinin c bendi uyarınca Adli Tıp Kurumu Üçüncü İhtisas Kurulu “meslekte kazanma gücü kaybı” hususunda bilimsel ve teknik görüşlerini mahkemeye bildirmekle görevli kılınmıştır. Anılan bu hükme göre davacının yaşı ve meslek grubu dikkate alınarak maluliyet raporu ... Adli Tıp Kurumu Üçüncü İhtisas Kurulundan SSK Sağlık İşlemleri Tüzüğüne uygun olarak alınmalıdır.
+Şu durumda davacı, tüm tedavi evrakları ile birlikte Adli Tıp Kurumuna sevk edilerek, muayenesi sağlanmalı, hazırlanacak heyet raporundan sonra sonuca göre maddi ve manevi zararı belirlenmelidir. Anılan yasa hükmü gözetilmeden özürlüler için düzenlenen sağlık kurulu raporu hükme esas alınarak karar verilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA, davalıların öteki temyiz itirazlarının (1) sayılı bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 31/01/2012 gününde oybirliğiyle karar verildi.
