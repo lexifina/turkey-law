@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/11806 E. , 2012/771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 2003 yılına ait sahte fatura kullanmak suçundan; 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 59/2. maddeleri uyarınca 15 ay hapis cezası, CMK.nun 231. maddesinin uygulanmasına yer olmadığına,
+2004 yılına ait sahte fatura kullanmak suçundan; 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80, 59/2. maddeleri uyarınca 17 ay 15 gün hapis cezası, CMK.nun 231. maddesinin uyulanmasına yer olmadığına
+
+1-2003 yılında sahte fatura kullanmak suçundan kurulan hükmün temyizinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; yüklenen “2003 yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 01.04.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+2-2004 yılında sahte fatura kullanmak suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı ve artırıcı sebeplerin nitelik ve derecesi takdir kılınmış, 5252 sayılı Yasanın 9/3. maddesine göre lehe yasa isabetli olarak belirlenmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 31.01.2012 gününde oybirliği ile karar verildi.
