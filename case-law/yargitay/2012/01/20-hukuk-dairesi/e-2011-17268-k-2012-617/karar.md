@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/17268 E. , 2012/617 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü 183 ada 23 parsel sayılı 6181,77 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle 1/2 pay oranıyla ... ve ... adlarına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın Hazine arazisi olduğu iddiasıyla davalı gerçek kişi ve davalı köy tüzelkişiliğine husumet yönelterek dava açmıştır. Ayrı ayrı açılan davalar birleştirildikten sonra husumet ...'ya yaygınlaştırılmış ve dava Orman Yönetimine ihbar olunmuştur. Mahkemece, birleşen dosyada köy tüzelkişiliğine karşı açılan davanın husumet nedeniyle REDDİNE, asıl dosyada Hazine ve Orman Yönetiminin davalarının kazandırıcı zamanaşımı zilyetliği koşullarının davalılar yararına oluştuğu nedeniyle REDDİNE ve dava konusu parselin tespit gibi tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 sayılı Yasayla değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+1) İhbar olunan Orman Yönetiminin temyiz istemi yönünden; Orman Yönetiminin usulüne uygun bir katılımı veya usulünce açılmış bir davası bulunmadığına göre Orman Yönetiminin temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine,
+2) Davacı Hazinenin temyiz istemine gelince; incelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla 1086 sayılı H.Y.U.Y.'nın 438. maddesi gereğince ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 31/01/2012 günü oybirliği ile karar verildi.
