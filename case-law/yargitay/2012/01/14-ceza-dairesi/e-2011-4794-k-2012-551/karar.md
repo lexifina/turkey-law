@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4794 E. , 2012/551 K.
+
+"İçtihat Metni"466 sayılı Kanun uyarınca tazminat talebinde bulunan ...'ın tazminat talebinin reddine dair Burhaniye Ağır Ceza Mahkemesinden verilen 15.07.2008 gün ve 2008/154 Esas, 2008/220 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.01.2012 tarihinde oybirliğiyle karar verildi.
