@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22981 E. , 2012/571 K.
+
+"İçtihat Metni"İrtikap suçundan sanık ...'ün yapılan yargılaması sonunda; eylemin rüşvet almaya teşebbüs suçunu oluşturduğunun kabulüyle bu suçtan mahkûmiyetine dair Tekirdağ 2. Ağır Ceza Mahkemesinden verilen 12.11.2009 gün ve 2009/163 Esas, 2009/198 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.01.2012 tarihinde oybirliğiyle karar verildi.
