@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2011/2142 E. , 2012/442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil ve alacak
+
+KARAR
+
+Davalı ..., 17/09/2008 tarihli duruşmada, ikamet adresi olarak '' Mah b.Yeşil Saha Yapı Koop. F Blok Kat: 3 Milas / Muğla '' adresini bildirdiği daha önce usulüne uygun tebliğ yapılmadığı halde '' Cumhuriyet İlköğretim Okulu Öğretmenevi Milas/Muğla '' adresine tebliğe çıkartılmış ve tebligatın bila tebliğ iadesi üzerine, bu kez aynı adrese Tebligat Kanununun 35.maddesine göre tebliğ yapılmıştır. 7201 sayılı Tebligat Kanununun 11.01.2011 tarih ve 6099 sayılı Yasayla değişik 35.maddesinin 2.fıkrasına göre: adresini değiştiren kimsenin yenisini bildirmediği veya adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi halinde tebliğ olunacak evrakın bir nüshasının eski adrese 35.maddeye göre tebliğ olunacağı hükme bağlanmıştır. Mahkemece; hükmün, davalı ...'ın mahkemeye bildirmiş olduğu adrese veya ikamet adresi olarak adres kayıt sisteminden belirlenecek adrese tebliğ yapılmadan, kendisine daha önce usulüne uygun tebliğ yapılmayan adrese Tebligat Kanununun 35. maddesine göre tebliğ edilmesi ve yine; davalılar ... ve ...'e yapılan hükmün tebliğine ilişkin tebligat parçaları üzerine 7201 sayılı Tebligat Kanunu'nun 20, 21 ve 23. maddeleri kapsamında gerekli açıklamaların yazılmamış olması karşısında; davalılar ..., ... ve ...'e yapılan hükmün tebliğleri usul ve yasaya aykırı bulunmaktadır.
+Bu nedenlerle;davalılar ..., ... ve ...'e hükmün 7201 sayılı Tebligat Kanununun ilgili hükümleri uyarınca usule uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi, geri çevirme kararının gereğinin yerine getirilmesi hususunun mahkeme hakimi tarafından denetlenmesi, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın geri çevrilmek suretiyle mahal mahkemesine İADESİNE, 31.01.2012 tarihinde oybirliğiyle karar verildi.
