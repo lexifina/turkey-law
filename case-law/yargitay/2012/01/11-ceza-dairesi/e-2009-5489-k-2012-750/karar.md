@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/5489 E. , 2012/750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık, Banka aracı kılınmak suretiyle dolandırıcılık
+HÜKÜM : 1-Hırsızlık suçundan, lehe olduğu değerlendirilerek, 765 sayılı TCK'nun 491/3, 522/1, 81/1-3. maddeleri uyarınca, 8 ay 3 gün hapis cezası ile cezalandırılmasına,
+2-Dolandırıcılık suçundan, lehe olduğu değerlendirilerek, 765 sayılı TCK'nun 504/3, 522/1, 81/1-3. maddeleri uyarınca 1 yıl 3 gün hapis, 36 YTL adli para cezası ile cezalandırılmasına,
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanığa yüklenen "hırsızlık ve bankayı vasıta kılmak suretiyle dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 12.05.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.01.2012 gününde oybirliğiyle karar verildi.
