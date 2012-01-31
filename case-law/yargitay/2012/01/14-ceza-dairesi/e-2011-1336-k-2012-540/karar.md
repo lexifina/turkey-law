@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2011/1336 E. , 2012/540 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın bozma üzerine yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair Bursa 1. Ağır Ceza Mahkemesinden verilen 27.12.2006 gün ve 2006/360 Esas, 2006/544 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sanık müdafiin sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK.nın 53/1. maddesinde (a), (b), (d), (e) bentlerinde belirtilen hak yoksunluklarının mahkûm olunan hapis cezasının infazı tamamlanıncaya kadar, (c) bendindeki hak yoksunluğunun koşullu salıverilmeye kadar kullanılamayacağının kararda gösterilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “Sanığın 5237 sayılı TCK.nın 53. maddesi uyarınca 53/1-2. maddelerinin uygulanmasına” ibaresinin “Sanığın 5237 sayılı TCK.nın 53/1. maddesi uyarınca kasten işlemiş olduğu bu suçtan dolayı hapis cezasına mahkûmiyetinin kanuni sonucu olarak (a), (b), (d), (e) bentlerindeki haklarından hapis cezasının infazı tamamlanıncaya kadar, (c) bendindeki hak yoksunluğundan koşullu salıverilmeye kadar yoksun bırakılmasına” şeklinde değiştirilmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 31.01.2012 tarihinde oybirliğiyle karar verildi.
