@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4645 E. , 2012/548 K.
+
+"İçtihat Metni"5271 sayılı CMK.nın 141. maddesi kapsamında tazminat talebinde bulunan ...'un tazminat talebinin kısmen kabulüne kısmen reddine dair Tokat Ağır Ceza Mahkemesinden verilen 27.06.2007 gün ve 2007/21 Esas, 2007/142 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.01.2012 tarihinde oybirliğiyle karar verildi.
