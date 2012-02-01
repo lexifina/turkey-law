@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/13567 E. , 2012/1224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/06/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/06/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eyleme dayalı olarak alacağın faizine hükmedilmesi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı idare tarafından temyiz edilmiştir.
+Davacı, malulen emekli edilmesine yönelik işlemin iptali sonucu 60 ay maaş alamadığını, daha sonra maaşının faizsiz olarak ödendiği belirterek emekli maaşının faizinin hesaplanarak hüküm altına alınmasını, ayrıca manevi tazminata hükmedilmesini istemiştir.
+Dava konusu uyuşmazlık, davacı kurum tarafından kanuna aykırı olarak yapılmayan ödemelerden kaynaklanmaktadır. Görev sorunu, öncelikle irdelenmelidir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 16/06/2006 tarihinde yayımlanmıştır. Kanun'un 101. maddesinde: "Bu Kanun'da aksine hüküm bulunmayan hallerde, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıklar iş mahkemelerinde görülür." biçiminde düzenleme yapılmış olup; Kanun hükümlerinin yürürlük konusu ise, 108. maddede gösterilmiştir. Buna göre, göreve ilişkin hüküm 2008 yılının Ekim ayı başında yürürlüğe girmiş bulunmaktadır. Şu durumda, davaya iş mahkemesi tarafından bakılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, görevsizlik kararı verilmesi yerine işin esasının incelenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 01/02/2012 gününde oybirliğiyle karar verildi.
