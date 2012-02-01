@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/11210 E. , 2012/860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Sanıkların 5237 sayılı yasanın 7/2. maddesi gereği 213 sayılı yasanın 359/b-1, 765 sayılı TCK'nun 59. maddeleri gereği 15 ay hapis cezası ile cezalandırılmalarına ilişkin.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen 2003-2004 yıllarında sahte faturalar kullanmak suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 26.11.2003 ile 21.06.2004 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 01.02.2012 gününde oybirliğiyle karar verildi.
