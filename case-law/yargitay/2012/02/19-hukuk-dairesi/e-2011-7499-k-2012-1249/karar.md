@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7499 E. , 2012/1249 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki kapsamında faturalar içeriğindeki malların müvekkilince satılarak davalıya teslim edilmiş ise de bakiye borcun ödenmediğini aleyhine girişilen takibe davalı borçlunun itirazı sonucu takibin durduğunu belirterek, itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, sözleşmenin 4, 2 ve 4, 4 maddeleri uyarınca satışı olmayan ürünlerin iadesine dair müvekkili tarafından davacı satıcıya ihbarda bulunularak iade alması istendiği halde buna uyulmadığı ve davaya konu malların mülkiyetinin müvekkiline geçtiğini bildirerek davanın reddi gerektiğini savunmuş ve %40 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda yanlar arasında akdedilen sözleşmenin 4, 2 ve 4, 4 maddeleri gereğince davalı yanın satılamayan ve az satılan ürünlerin davacıya iadesine dair hakkını kullandığı halde davacı tarafından ürünlerin teslim alınmaması sonucunda mülkiyetinin davalıya geçtiği ve böylece davacının davalıdan bir alacağı bulunmadığının saptandığı gerekçesiyle davanın ve koşulları oluşmadığından bahisle davalı yanın tazminat isteminin ayrı ayrı reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.02.2012 gününde oybirliğiyle karar verildi.
