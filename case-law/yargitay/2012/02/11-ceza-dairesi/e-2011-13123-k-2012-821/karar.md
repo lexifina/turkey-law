@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13123 E. , 2012/821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik, dolandırıcılık
+HÜKÜM : Sanığın 765 sayılı TCK.nun 350/1-3; 333/1, 503/1, 522, 71, 72, 95/2. maddeleri gereği 6 yıl 8 ay hapis ve 24.440.00 YTL apc ile cezalandırılmasına ve aynen infaza dair
+
+Sanığın ...’a ait çalıntı 34 VL 5128 plakalı aracın motor şase numarasını çenç yöntemiyle değiştirip bu aracı kamu kurumlarından olan Emniyet Müdürlüğü Trafik Tescil Büro Amirliğinin maddi varlıklarından sayılan 34 BF 3728 sahte plaka, sahte motorlu araç tescil trafik belgesi ile hakkında beraat hükmü kurulan sanık ...’e 42.000 TL.na satarak dolandırdığının ve plakada ve ruhsatta sahtecilik suçlarını da işlediğinin iddia ve kabul olunması karşısında; dolandırıcılık suçu yönünden eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-d maddelerinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına 01.02.2012 gününde oybirliğiyle karar verildi.
