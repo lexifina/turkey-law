@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/1416 E. , 2012/640 K.
+
+"İçtihat Metni"KARAR
+
+Çocuğun...nitelikli...cinsel...istismarı...ve...kişiyi...hürriyetinden...yoksun...kılma...suçlarından...sanık ...'ın...yapılan...yargılaması...sonunda; atılı...kişiyi...hürriyetinden...yoksun...kılma...suçundan...beraatine, çocuğun...nitelikli...cinsel...itismarı...suçunun...reşit...olmayanla...cinsel...ilişki...suçunu...oluşturduğunun...kabulüyle...şikâyetten...vazgeçme...nedeniyle...davanın...düşmesine...dair...Boyabat...Ağır...Ceza...Mahkemesinden...verilen...11...10...2006...gün...ve...2006...30...Esas, 2006...56...Karar...sayılı...hükümlerin...süresi...içinde...Yargıtayca...incelenmesi...katılan...mağdure...vekili...tarafından...istenilmiş...olduğundan...dava...evrakı...Yargıtay...Cumhuriyet...Başsavcılığından...tebliğname...ile...Daireye...gönderilmekle...incelenerek...gereği...düşünüldü:
+24...05...2006...tarihli...ara...kararın...... no...lu...bendinde...mağdure...ve...vekilinin...davaya...katılma...talepleri...konusunda...karar...verildiği...anlaşılmakla, tebliğnamede...bu...konuda...bozma...isteyen...düşünceye...iştirak...edilmemiştir.
+Delilleri...takdir...ve...gerekçeleri...gösterilmek...suretiyle...verilen...beraat...ve...düşme...hükümleri...usul...ve...kanuna...uygun...olduğundan, yerinde...görülmeyen...katılan...mağdure...vekilinin...temyiz...itirazlarının...reddiyle...hükümlerin...ONANMASINA, 01...02...2012...tarihinde...oybirliğiyle...karar...verildi.
