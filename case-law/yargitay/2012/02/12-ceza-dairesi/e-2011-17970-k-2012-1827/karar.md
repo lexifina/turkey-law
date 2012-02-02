@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/17970 E. , 2012/1827 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 51/1, 51/3, 53/6. maddeleri gereğincemahkumiyet.
+
+Taksirle yaralama suçundan sanık hakkında kurulan mahkumiyet hükmü sanık ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında, karar tarihi itibariyle yürürlükte bulunan 5560 sayılı Kanunun 23. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesindeki hükmün açıklanmasının geri bırakılmasına ilişkin düzenlemenin uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de; dosya içeriğine göre, sanık ile katılanlar arasında uzlaşmanın gerçekleşmeyip sanığın katılanların zararını gidermediği anlaşılmakla, tebliğnamedeki 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesindeki hükmün açıklanmasının geri bırakılmasına ilişkin düzenlemenin uygulanıp uygulanmayacağının değerlendirilmesi nedeniyle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ehliyetinin geri alınmaması gerektiğine ve sair nedenlere; katılanlar vekilinin de sanığa tayin olunan cezanın miktarına ilişkin diğer temyiz itirazlarının reddine, ancak;
+Kendilerini vekille temsil ettiren katılanlar yararına karar tarihindeki tarife hükümlerine göre avukatlık ücretine hükmedilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına, "Katılanlar kendilerini vekil ile temsil ettirdiklerinden hüküm tarihinde yürürlükte bulunan tarife hükümlerine göre hesaplanan 450,00 TL avukatlık ücretinin sanıktan alınarak katılanlara verilmesine," ibaresinin eklenmesine, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 02.02.2012 tarihinde oybirliğiyle karar verildi.
