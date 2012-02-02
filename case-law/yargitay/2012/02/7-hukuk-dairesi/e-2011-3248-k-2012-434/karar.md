@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3248 E. , 2012/434 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 03.11.2010 gün ve 2009/8476-2010/6370 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Taraflar arasında görülmekte olan dava sonucunda yerel mahkemesinden verilen hükmün dairemizce duruşmasız olarak yapılan incelenmesi sonunda onanmasına karar verilmiş ise de, dosyanın duruşmasız yapılmasına ilişkin kararın yeniden incelenmesi davacı tarafından istenilmekle ve duruşma için gereken masrafların davacılar tarafından mahkemeye verilmesine rağmen yerel mahkemece dosyaya eklenerek Yargıtaya gönderilmemesi nedeniyle sehven duruşma isteminin reddine karar verildiği, bu nedenle davacı tarafın savunma hakkının kısıtlandığı anlaşılmakla, davacının bu yöndeki isteminin kabulüyle, Dairemizin 03.11.2010 gün 2009/8476-2010/6370 E.K. sayılı ilamının ORTADAN KALDIRILMASINA, dosyanın duruşmaya alınmasına, kararının bir örneğinin duruşma günü ile birlikte taraflara tebliğine, 02.02.2012 gününde oybirliği ile karar verildi.
