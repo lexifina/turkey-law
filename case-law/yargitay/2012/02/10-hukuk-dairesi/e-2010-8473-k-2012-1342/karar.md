@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2010/8473 E. , 2012/1342 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davacının eşinin tedavisinde kullanılan tıbbi malzeme bedelinin davalıdan tahsili istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, davacının,.... Hastanesinde yapılan ameliyatında kullanılan 6 adet .... bedelinin ...’dan rayiç bedellerinin tespit edilerek gönderilmesi istenmiş, gelen cevap üzerine bilirkişiden alınan rapora uyarak davanın kabulüne karar verilmiştir.
+5510 sayılı Yasanın 63. maddesinde yer alan “Kurum, finansmanı sağlanacak sağlık hizmetlerinin teşhis ve tedavi yöntemleri ile (f) bendinde belirtilen sağlık hizmetlerinin türlerini, miktarlarını ve kullanım sürelerini, ödeme usûl ve esaslarını .... görüşünü alarak belirlemeye yetkilidir. Kurum, bu amaçla komisyonlar kurabilir, ulusal ve uluslararası tüzel kişilerle işbirliği yapabilir. Komisyonların çalışma usûl ve esasları .... görüşü alınarak Kurumca belirlenir.” düzenlemesi ile, ....Yönetmeliği'nin 22. maddesindeki, “Kurum, finansmanı sağlanan ortez, protez, tıbbî araç ve gereç, kişi kullanımına mahsus tıbbî cihaz, tıbbî sarf, iyileştirici nitelikteki tıbbî sarf malzemelerini ve bu malzemelerin temini, garanti süresi sonrası bakımı, onarılması ve yenilenmesi hizmetleri ile ödeme usul ve esasları .... görüşünü alarak belirlemeye yetkilidir.” hükmü gözetilerek; kullanılan malzeme
+bedelinin ... tarafından yukarıda sıralanan düzenlemeler çerçevesinde belirlenmesinin sağlanması, fiyat tespitinin makul süre içerisinde ...tarafından gerçekleştirilmemesi halinde ise, konu hakkında teknik ve mali bilgiye sahip eczacı bilirkişiden, piyasa değerleri ve ilgili kuruluşların görüşü ışığında fiyat tespitine ilişkin rapor alınarak, tüm kanıtlar ışığında yapılacak değerlendirmeyle bir sonuca varılmalıdır.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 02.02.2012 gününde oybirliğiyle karar verildi.
