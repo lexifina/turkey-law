@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/12010 E. , 2012/1321 K.
+
+"İçtihat Metni"... (devredilen ...) adına Av. ... ile 1.... adına Av. ... 2-... 3)... arasındaki dava hakkında ... (İş) Mahkemesi'nden verilen 21.06.2010 günlü ve 113/272 sayılı hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Kanunun 11’nci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekil yerine davalı tüzel kişi asile tebliği usulsüz olduğundan; gıyabi hükmün davalı. .... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.02.2012 gününde oybirliği ile karar verildi.
