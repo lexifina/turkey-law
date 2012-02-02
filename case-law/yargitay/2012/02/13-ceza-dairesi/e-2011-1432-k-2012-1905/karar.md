@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/1432 E. , 2012/1905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCY’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1 maddesinde yer alan suçun öğelerinin farklı olduğu, sanığın eyleminin, 142/1-b .maddesinde düzenlenen hırsızlık suçunun yanında aynı Yasanın 116/2-4. maddesinde düzenlenen geceleyin işyeri dokunulmazlığını bozma ve şikayet bulunduğu için 151/1.maddesine uyan mala zarar verme suçlarını da oluşturduğunun gözetilmemesi,çalınan eşyanın 8500 TL olan ekonomik değeri nedeniyle alt sınırdan uzaklaşılması gerektiğinin düşünülmemesi, karşı temyiz bulunmadığından; özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanık hakkında 5237 sayılı Yasanın 53. maddesi ile uygulama yapılmamış ise de, infaz aşamasında gözetilmesi olanaklı görüldüğünden; bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı Yasanın 2. maddesiyle 29/6/2005 tarihinde 5237 sayılı TCK'nın 7/3. maddesinde yapılan değişiklik uyarınca, 1.6.2005 tarihinden önce işlenen suçlar yönünden, 5237 sayılı Yasanın lehe olduğu kabul edilerek yapılan uygulamalarda, aynı Yasanın 58. maddesinde düzenlenen mükerrirlere özgü infaz rejimi hükümlerinin uygulanamayacağının gözetilmemesi,
+2-Kabule göre de; denetim süresinin belirlenmesinin infaza yönelik bir işlem olduğu gözetilerek, 5237 sayılı Yasanın 58/6-7 maddesi gereğince mükerrer olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesiyle yetinilmesi yerine, 5275 sayılı Yasanın 108/4. maddesine dayanılarak denetimli serbestlik süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320
+sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki cezanın 5237 sayılı Yasanın 58/6.maddesine göre mükerrirlere özgü infaz rejimine göre çektirilmesine ve denetilmli serbeslik tedbiri uygulanmasına ilişkin bölümlerin karardan çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.02.2012 tarihinde oybirliğiyle karar verildi.
