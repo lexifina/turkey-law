@@ -1,0 +1,78 @@
+9. Hukuk Dairesi 2009/38847 E. , 2012/2895 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, kıdem tazminatı, yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı, davalı ya ait işyerinde 1977 yılından haksız olarak çıkartıldığı 2004 yılı Aralık ayına kadar çalıştığını, 1996 yılında emekliliğe hak kazandığını emeklilik işlemlerinin yapıldığını, çalıştığı döneme ilişkin destek priminin yatırılmadığını ileri sürerek kıdem tazminatı, yıllık izin ücreti, alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, zamanaşımı olduğunu, 1990-1996 yılları içinde kendisine toplam 340.000.000 TL. kıdem tazminatı ile 7.366.000 TL. izin ücreti ödendiğini savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının 1.9.1977-6.11.1996 dönemi emeklilik nedeni ile kendisine 3 ayrı tarihte toplam 340 TL ödeme yapıldığı, emeklilik öncesi dönem için kıdem tazminatı alacağı olmadığı, izin ücretleri zamanaşımına uğradığı gibi makbuzlarla ödendiği, bu dönem için isteklerin yerinde olmadığı, emeklilik sonrası 08.11.1996-31.12.2003 tarihleri arasındaki hizmetleri karşılı kıdem tazminatı ve izin ücreti alacaklarını olduğu gerekçesi ile bilirkişi raporundaki miktarlara göre, son dönem için isteklerin kabulüne karar verilmiştir
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının tüm, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Kıdem tazminatına esas alınması gereken süre konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+İşverene ait bir ya da birkaç işyerinde belli bir süre çalışmış bir işçinin, işini kaybetmesi halinde, işinde yıpranması, yeni bir iş edinmede karşılaşacağı güçlükler ve işyerine sağladığı katkı göz önüne alınarak, geçmiş hizmetlerine karşılık işveren tarafından işçiye kanuni esaslar dahilinde verilen toplu paraya “kıdem tazminatı” denilmektedir.
+Kıdem tazminatının koşulları, hesabı ve ödeme şekli doğrudan İş Kanunlarında düzenlenmiştir.
+Kıdem tazminatı, feshe bağlı haklardan olsa da, iş sözleşmesinin sona erdiği her durumda talep hakkı doğmamaktadır.
+4857 sayılı İş Kanununun 120 nci maddesi hükmüne göre, yürürlükte bırakılan 1475 sayılı Yasanın 14 üncü maddesinde, kıdem tazminatına hak kazanabilmek için işçinin işverene ait işyerinde en az bir yıl çalışması gerekir.
+Kıdem tazminatına hak kazanma noktasında en az bir yıllık çalışma koşulu, İş Kanunu sistemi içinde nispi emredici bir hüküm olarak değerlendirilmelidir. Buna göre, toplu ya da bireysel iş sözleşmeleriyle, en az bir yıl çalışma süresi işçi lehine azaltılabilecektir.
+İşçinin işyerinde fiilen çalışmaya başladığı tarih, bir yıllık sürenin başlangıcıdır.
+Tarafların iş ilişkisi kurulması yönünde vardıkları ön anlaşma bu süreyi başlatmaz.
+Yine iş sözleşmesinin imza tarihi yerine, fiilen iş ilişkisinin kurulduğu tarihin, kıdem tazminatına hak kazanma ve hesap yönünden dikkate alınması gerekir.
+İşçinin çıraklık ilişkisinde geçirdiği süreler de kıdem tazminatına esas alınmayacak, buna karşın deneme süresi kıdemine eklenecektir.
+İşçinin kıdem hakkı bakımından aranan en az bir yıllık süre, derhal fesihlerde feshin bildirildiği anda sona erer. Kural olarak fesih bildirimi muhataba ulaştığı anda sonuçlarını doğurur. Bildirimli fesihler yönünden ise ihbar öneli süreye dahil edilir.
+İşçinin işyerinde çalıştığı sırada aldığı istirahat raporlarının kıdem süresine eklenmesi gerekir. İşçinin çalıştığı sırada bir defada ihbar önelini altı hafta aşan istirahat raporu süresinin kıdem tazminatı hesabında dikkate alınamayacağı, kararlılık kazanmış Yargıtay uygulamasıdır.
+İşçinin iş sözleşmesinin askıda olduğu süreler de, kıdem süresinden sayılmamalıdır. Örneğin ücretsiz izinde geçen süreler kıdem tazminatına esas süre bakımından dikkate alınmaz.
+2822 sayılı Yasanın 42 nci maddesinin beşinci fıkrası uyarınca, grev ve lokavtta geçen süreler kıdem süresine eklenemez.
+Tutukluluk ve hükümlülükte geçen süreler de kıdem tazminatına esas sürede dikkate alınamaz.
+İşçinin en az bir yıllık çalışması aynı işverene ait işyeri ya da işyerlerinde geçmelidir.
+Kural olarak aynı guruba ya da holdinge bağlı farklı tüzel kişiliği haiz şirketlerde geçen hizmetlerin birleştirilmesi mümkün değildir.
+Ancak çalışma hayatında işçinin sigorta kayıtlarında yer alan işverenin dışında başka işverenlere hizmet verdiği, yine işçinin bilgisi dışında birbiri ile bağlantısı olan işverenler tarafından sürekli giriş çıkışlarının yapıldığı sıklıkla karşımıza çıkmaktadır. Bu gibi durumlar için Dairemizin önceki içtihatlarında “şirketler arasında organik bağ” dan söz edilerek kıdem tazminatına hak kazanma, hesap tarzı yönlerinden aralarında bağlantı bulunan bu işverenlerin birlikte sorumluluğuna gitmekteydi (Yargıtay 9.HD. 26.3.1999 gün 1999/18733 E, 1999/6672 K.). Ancak daha sonraki kararlarda organik bağdan söz edilerek sonuca gidilemeyeceği kabul edilmiştir (Yargıtay 9.HD. 28.11.2005 gün 2005/34442 E, 2005/37457 K.). Dairemizin bu yöndeki kararları son yıllarda istikrar kazanmış ve farklı işverenler nezdinde geçen sürelerin kıdem tazminatı hesabı noktasında birleştirilebilmesi için işyeri devri, hizmet akdi devri, asıl işveren alt işveren ilişkisi ve birlikte istihdam olgularının bulunup bulunmadığının araştırılması gerektiği çok sayıda kararda vurgulanmıştır (Yargıtay 9. HD. 22.10.2007 gün 2007/ 5762 E, 2007/ 30979 K.). Ancak, bu yöndeki yaklaşım işçilerin yasal haklarını karşılamada özellikle davaların uzaması göz önünde bulundurulduğunda yetersiz kalmıştır. Bu nedenle Dairemiz önceki içtihatlarına dönmüştür. Bu yolla kıdem tazminatının hesabında organik bağ çerçevesinde sonuca ulaşma hedeflenmiştir.
+İşçinin alt işverende geçen hizmet süresinin (işyeri devri ayrık olmak üzere), asıl işveren ait işyerinde geçmiş olarak değerlendirilmesi de mümkün değildir.
+1475 sayılı Yasanın 14/2 maddesi, işçinin aynı işverene bağlı olarak bir ya da değişik işyerlerinde çalıştığı sürelerin kıdem hesabı yönünden birleştirileceğini hükme bağlamıştır.
+O halde kıdem tazminatına hak kazanmaya dair bir yıllık sürenin hesabında, işçinin daha önceki fasılalı çalışmaları dikkate alınır.
+Bununla birlikte, her bir fesih şeklinin kıdem tazminatına hak kazanacak şekilde gerçekleşmesi, hizmet birleştirmesi için şarttır.
+İşçinin önceki çalışmaları sebebiyle kıdem tazminatı ödenmişse, aynı dönem için iki defa kıdem tazminatı ödenemeyeceğinden, tasfiye edilen dönemin kıdem tazminatı hesabında dikkate alınması mümkün olmaz. Yine, istifa etmek suretiyle işyerinden ayrılan işçi kıdem tazminatına hak kazanmayacağından, istifa yoluyla sona eren önceki dönem çalışmaları kıdem tazminatı hesabında dikkate alınmaz. Ancak aynı işverene ait bir ya da değişik işyerlerinde çalışılan süre için kıdem tazminatı ödenmemişse, bu süre aynı işverende geçen sonraki hizmet süresine eklenerek son ücret üzerinden kıdem tazminatı hesaplanmalıdır.
+Zamanaşımı definin ileri sürülmesi halinde, önceki çalışma sonrasında ara verilen dönem on yılı aşmışsa önceki hizmet bakımından kıdem tazminatı hesaplanması mümkün olmaz.
+İşçinin iş sözleşmesi feshedilmediği halde çeşitli nedenlerle kıdem tazminatı adı altında yapılan ödemler avans niteliğinde sayılmalıdır.
+İşçinin iş sözleşmesinin feshinde kıdem tazminatına hak kazanılması durumunda, işyeri ya da işyerlerinde geçen tüm hizmet sürelerine göre kıdem tazminatı hesaplanmalı, daha önce avans olarak ödenen miktar yasal faiziyle birlikte mahsup edilmelidir. Dairemizin kararlılık kazanmış olan uygulaması bu doğrultudadır (Yargıtay 9.HD. 2008/18826 E, 2008/14859 K).
+Yargıtay uygulaması, kamu kurum ve kuruluşlarından emeklilik sebebiyle ayrılan işçi yönünden borçlanılan askerlik süresinin de kıdem süresine ekleneceği şeklindedir.
+İşçinin ölümü halinde de mirasçıların talep edebileceği kıdem tazminatı hesabında borçlanılan askerlik süresinin dikkate alınması gerekir (Yargıtay HGK. 9.4.2004 gün 2004/9-339 E, 2004/357 K.).
+Somut olayda, davacı işçinin davalıya ait işyerinde 01.09.1977 tarihinde işe başlayıp 06.11.1996 tarihinde yaşlılık aylığı almak için emekli olduğu ancak çalışmasına devam ettiği tartışmasızdır.
+Davacıya emekli olduğu tarihte kıdem tazminatı ödenmeyip, 27.1.1998 tarihli belge ile 70.000.TL., 9.9.1999 tarihli belge ile 110.000.000.TL. , 30.12.1999 tarihli belge ile de 160.000.000.TL. kıdem tazminatına mahsuben ödeme yapılmıştır.
+Mahkemece söz konusu ödemelerin emeklilik öncesi dönem için kıdem tazminatı alacağı için ödendiği kabul edilmiştir.
+Ancak söz konusu ödemeler davacının emeklilik sonrası çalışmasına devam ettiği süre içinde yapılmıştır. Bu durumda, emeklilik tarihinde herhangi bir kıdem tazminatı ödemesi yapılmaması nedeni ile tasfiye edilen bir dönem olmadığından 01.09.1977-31.12.2003 arası tüm süre için kıdem tazminatı hesaplanarak, yapılan ödemeler avans olarak kabul edilip faizi ile birlikte mahsup edilerek hesaplama yapılması gerekirken hatalı değerlendirme ile davacının emeklilik öncesi dönemin hesaplamaya dahil edilmemesi hatalıdır
+3)Öte yandan taraflar arasında emeklilik öncesi dönem için yıllık izin ücretlerini zamanaşımına uğrayıp uğramadığı ve yapılan ödemeler hususunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 59 uncu maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır.
+Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada, sözleşmenin sona erme şeklinin ve haklı nedene dayanıp dayanmadığının önemi bulunmamaktadır.
+İşçinin işe iade davası açması durumunda, izin ücretinin talep edilip, edilemeyeceği davanın sonucuna göre belirlenmelidir.
+Gerçekten işçinin dava sonucu işe başlatılması durumunda, önceki fesih ortadan kalktığından ve iş ilişkisi devam ettiğinde 4857 sayılı Yasanın 59 uncu maddesi uyarınca izin ücreti istenemez.
+İşçinin işe başvurusuna rağmen yasal bir aylık işe başlatma süresi içinde işe alınmaması halinde ise, işe başlatmama anı fesih tarihi olarak kabul edildiğinden, izin alacağı bu tarihte muaccel olur.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir.
+İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır. Bu konuda ispat yükü üzerinde olan işveren, işçiye yemin teklif edebilir.
+Aktin feshi halinde kullanılmayan yıllık izin sürelerine ait ücret, işçinin kendisine veya hak sahiplerine ödenir. Böylece, iş sözleşmesinin feshinde kullanılmayan yıllık ücretli izin hakkı izin alacağına dönüşür. Bu nedenle zamanaşımı da iş sözleşmesinin feshinden itibaren işlemeye başlar.
+4857 sayılı Kanunun 54 üncü maddesinde, yıllık ücretli izine hak kazanmak için gerekli sürenin hesabında, işçinin aynı işverenin bir veya çeşitli işyerlerinde çalıştığı sürelerin birleştirilerek göz önüne alınacağı hükme bağlanmıştır.
+Bu durumda, işçinin daha önce aynı işverenin bir ya da değişik işyerlerinde geçen hizmetlerinin yıllık izne hak kazanma ve izin süreleri hesabı yönlerinden dikkate alınması gerekir. Kamu kurum ve kuruluşlarında geçen hizmetlerin de aynı gerekçeyle izin hesabı yönünden birleştirilmesi zorunludur.
+Bununla birlikte, işçiye önceki feshe bağlı olarak kullanmadığı izin ücretleri tam olarak ödenmişse, bu dönemin sonraki çalışma sürelerine eklenerek izin hesabı mümkün değildir.
+Önceki çalışma döneminde izin kullandırılmak veya fesihte karşılığı ödenmek suretiyle tasfiye edilmeyen çalışma süreleri, aynı işverenin bir ya da değişik işyerlerindeki çalışmalara eklenir. İşçinin aralıklı olarak aynı işverene ait işyerinde çalışması halinde, önceki dönemin kıdem tazminatı ödenerek feshedilmesi, izin yönünden sürelerin birleştirilmesine engel oluşturmaz.
+Yine, önceki çalışılan sürede bir yılı doldurmadığı için izne hak kazanılmayan süreler de, işçinin aynı işverene ait işyeri ya da işyerlerindeki sonraki çalışmalarına eklenerek yıllık izin hakkı belirlenmelidir. Yıllık izin, özde bir dinlenme hakkı olup, aralıklı çalışmalarda önceki dönem zamanaşımına uğramaz.
+İş sözleşmesinin işverence feshedilmesi halinde, 4857 sayılı Kanunun 17 nci maddesinde belirtilen yasal ya da arttırılmış bildirim önelleri ile 27 nci madde uyarınca işçiye verilmesi gereken iş arama izinleri, yıllık ücretli izin süreleri ile iç içe giremez.
+Kanundaki bu düzenleme karşısında, işçi tarafından ihbar önelli fesih halinde bildirim öneli ile yıllık izin süresinin iç içe girebileceği kabul edilmelidir.
+Kanunda, iş sözleşmesinin feshinde ödenmesi gereken izin ücreti için kesin bir ödeme günü belirlenmemiştir.
+Yasada, sözleşmenin feshi anı yıllık ücretli izin hakkının ücrete dönüşmesi, bir başka anlatımla izin ücretine hak kazanma zamanı olarak kabul edilmiştir.
+İzin ücreti iş sözleşmesinin feshedildiği tarihte muaccel olur, ancak faiz başlangıcı açısından işverenin ayrıca temerrüde düşürülmesi gerekir.
+Dairemizce, iş sözleşmesinin feshinde ödenmesi gereken izin ücreti, geniş anlamda ücret içinde değerlendirilmemiş ve İş Kanununun 34 üncü maddesinde sözü edilen bankalarca mevduata uygulanan en yüksek faize karar verilemeyeceği kabul edilmiştir (Yargıtay 9.HD. 24.10.2008 gün 2007/30158 E, 2008/28418 K.). Bu itibarla, izin ücreti için yasal faiz uygulanmalıdır.
+Sözleşmenin feshi üzerine ödenmesi gereken izin ücretinden taktiri indirim yapılması yasal değildir.
+İşe iade davası sonunda işçinin işe başlatılmadığı tarihte iş sözleşmesi feshedilmiş sayıldığından, izin ücreti hesabında işçinin işe başlatılmadığı tarihte alması gereken ücret dikkate alınmalıdır.
+İşverenin işçiyi işe başlatması durumunda, iş ilişkisi kesintisiz devam ettiğinden, kullandırılmayan izin ücretine de hak kazanılması söz konusu olmaz.
+Daha önce işçiye kullandırılmayan izinler karşılığı olarak ödenen izin ücretleri de işverence geri istenebilir. 4857 sayılı Yasanın 53 üncü maddesinde işçinin yıllık ücretli izin hakkından vazgeçemeyeceği kurala bağlandığına göre, işçinin daha önce ödenen izin ücretinin, işe iade sonunda işçinin işe başlaması halinde işçinin kullanmadığı izin hakkına sayılması da doğru olmaz.
+Yıllık izin hakkı Anayasal temeli olan bir dinlenme hakkı olup, işçinin iş sözleşmesinin devamı sırasında ücrete dönüşmez ve bu haktan vazgeçilemez. İşçinin iş sözleşmesinin devamı süresinde kullanmadığı yıllık izinlere ait ücreti istemesi mümkün değildir. Bu nedenle, işçinin iş sözleşmesinin devamı sırasında izin hakkının bulunduğunun tespitini istemesinde hukuki menfaati vardır.
+Somut olayda, davacının emeklilik öncesi çalışma dönemi tasfiye edilmediği, hizmet süresi kesintisiz devam ettiğinden yıllık izin ücretleri için zamanaşımının başlangıcı fesih tarihi olan 31.12.2003 olmasına rağmen 06.11.1996 olarak kabulü hatalıdır. Fesih tarihi dikkate alındığında yıllık izin ücreti bakımından zamanaşımı süresi dolmamıştır. Daha önce yapılan izin ücretine ilişkin ödemelerin ise avans olarak kabulü gerekmektedir.
+Mahkemece davacının emeklilik öncesi çalışma süresinin de sonraki döneme eklenmesi ile belirlenecek tüm süre üzerinden izin ücreti hesaplanıp, yapılan ödemeler mahsup edildikten sonra belirlenecek yıllık izin ücreti alacağının kabulü gerekirken hatalı değerlendirme ile karar verilmesi bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 02.02.2012 tarihinde oybirliğiyle karar verildi.
