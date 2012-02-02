@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2011/4767 E. , 2012/2726 K.
+
+"İçtihat Metni" Silah ruhsat süresi dolan ve bu sürede ruhsatını yeniletmeyen sanık ...'e ait silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle yapılan yargılama sonunda; müsadereye dair (İKİZCE) Asliye Ceza Mahkemesinden verilen 18.02.2009 gün ve 2008/15 D.iş sayılı hükmün süresi içinde Yargıtay'ca incelenmesi o yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 07.04.2011 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Ceza Genel Kurulunun 06.11.2007 gün, 2007/3-167 esas, 2007/222 sayılı kararında belirtildiği üzere, Cumhuriyet Savcılarının o yerde bulunan asliye ceza mah- kemesi kararlarına yönelik temyiz süresi; 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun kıyasen uygulanan 310/1. maddesine göre tefhimden itibaren bir hafta olup, Cumhuriyet Savcısının 18.02.2009 günü verilen hükme yasal süre geçtikten sonra vaki 03.04.2009 tarihli temyiz isteminin CMUK.nun 317. maddesi gereğince (REDDİNE), 02.02.2012 gününde oybirliğiyle karar verildi.
