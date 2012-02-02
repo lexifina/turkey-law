@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2010/7012 E. , 2012/513 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra incelemenin evrak üzerinden yapılmasına karar verilmiş olmakla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 19.12.2002 tarihli sözleşme konusu işle dava konusu sözleşmede yapımı kararlaştırılan işler farklı olup, 19.12.2002 tarihli sözleşmenin 8. maddesinin somut olayda uygulanmasının mümkün bulunmamasına göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İİK’nın 67/II. maddesi gereğince itirazın iptâli davalarında icra inkâr tazminatına hükmedilebilmesi için alacağın likit ve borçlunun itirazında haksız olması gerekir. Davacı tarafça 69.064,46 TL için icra takibinde bulunulmuş olup, yapılan yargılama sonucu davacının 13.812,89 TL alacaklı olduğu saptandığından alacak likit ve davalı itirazında tamamen haksız değildir. Bu durumda koşulları oluşmayan icra inkâr tazminatı isteminin reddi yerine kabulü doğru olmamıştır. Hüküm bu sebeple bozulmalıdır. Ne var ki yapılan hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 1. madde III. fıkrasındaki “İİK’nın 67/2. maddesine göre hesaplanan 5.525,16 TL icra inkâr tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin karar metninden
+çıkartılarak, yerine “koşulları oluşmadığından davacının icra inkâr tazminatı isteminin reddi” cümlesinin yazılmasına ve kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil olunmayan davalı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 02.02.2012 gününde oybirliğiyle karar verildi.
