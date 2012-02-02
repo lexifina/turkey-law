@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/4897 E. , 2012/951 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1, 59, 647 sayılı Kanunun 6. maddeleri uyarınca 1 yıl 8 ay hapis erteleme, vekalet ücreti
+
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre karar verilmiş , 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine ancak;
+Suça konu adli emanette kayıtlı çekin geçerli olduğu gözetilerek lehtarı ... Hazır Yemek A.Ş'ye iadesi yerine yazılı şekilde dosyada delil olarak saklanmasına karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "emanetin 2002/1229 sırasında kayıtlı bulunan çek aslının dosyada delil olarak saklanmasına” ilişkin bölümün çıkartılarak, “ emanetin 2002/1229 sırasında kayıtlı bulunan çek aslının lehtarı ... Hazır Yemek A.Ş'ye iadesine” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.02.2012 gününde oybirliği ile karar verildi.
