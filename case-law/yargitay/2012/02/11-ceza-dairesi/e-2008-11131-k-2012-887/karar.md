@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/11131 E. , 2012/887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80 maddeleri gereğince 2 yıl 11 ay hapis cezası ile cezalandırılmasına.
+
+Sahte olarak düzenlenen noter vekâletnamesinin, kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olduğu gözetilmeden yazılı şekilde uygulama yaparak eksik ceza tayini isabetsizliği, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Ceza süresi itibariyle 5728 sayılı Yasayla değişik CMUK'nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin soruşturmanın eksik yapıldığına, cezanın teşdiden belirlenmesinin ve lehe hükümlerin uygulanmamasının yasaya aykırı olduğuna, cezanın paraya çevrilmesi ve ertelenmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 02.02.2012 gününde oybirliğiyle karar verildi.
