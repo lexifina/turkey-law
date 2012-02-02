@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/2643 E. , 2012/1213 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davalı işverene ait işyerinde geçen çalışmalar yönünden itibari hizmet süresinin ve anılan sürenin sigortalılık süresine eklenmesi gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılardan ... Başkanlığı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) Davanın yasal dayanağı 506 sayılı Kanunun ek 5-6. maddeleri olup, 20.05.2006 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 5502 sayılı .... maddesi hükmüne göre; ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilâmların harçlardan bağışık olduğu göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu davalı Kurumun harç tutarından sorumluluğu yönünde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3'üncü maddesi dikkate alınarak 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün beşinci paragrafında yer alan sözcüklerin çıkartılarak, yerine, “Davacı tarafından karşılanan; 6 adet tebligat tutarı 30,00 TL. ve 4 adet yazışma tutarı 8,00 TL. olmak üzere toplam 38,00 TL. yargılama giderinin davalılardan müştereken ve müteselsilen, 30,30 TL. harç tutarının ise davalı ... alınarak davacıya verilmesine,” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 02.02.2012 gününde oybirliğiyle karar verildi.
