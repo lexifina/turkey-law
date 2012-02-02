@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/21644 E. , 2012/2320 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kat malikleri kurulu kararının iptali istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacı birden fazla parsel üzerinde kurulu bulunan sitede yönetici seçimine ilişkin kat malikleri kurulunun kararının iptali ile yeni bir yönetici atanmasına karar verilmesini istemiştir.
+Mahkemece, davanın kabulüne karar verilerek, yönetici seçimine ilişkin 12.05.2009 tarihli kat malikleri kurulunun kararının iptali ile yeni yönetici atanmasına karar verilmiş olup, hükmü davalı vekili temyiz etmektedir.Davaya konu birden fazla parsel üzerinde kurulu sitede, 5711 sayılı yasa ile değişik 634 sayılı Kat Mülkiyeti Kanunu’na göre Toplu Yapı Yönetimine geçilmemiş olunmakla, davacının talebi 634 sayılı yasa kapsamında değerlendirilemeyeceğinden, davanın para alacağı dışındaki taleplerle ilgili olması ve bu tür davaların Sulh Hukuk Mahkemesi’nin görevleri arasında sayılmaması nedeniyle, genel hükümlere göre asıl görevli mahkeme olan Asliye Hukuk Mahkemesi’nde bakılmak üzere dava dilekçesinin görevsizlik nedeniyle reddi gerekirken, esasa ilişkin hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 02.02.2012 tarihinde oybirliği ile karar verildi.
