@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/17772 E. , 2012/1948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile davalının kızına özel ders verilmesi konusunda anlaştıklarını işbu anlaşma gereği 07 eylül 2007 ile 12 haziran 2008 tarihleri arasında türkçe sosyal ve matematik derslerinin öğrenciye verildiğini ancak bu derslerin karşılığının ödenmediğini, bunun sonucunda ... 12.icra müdürlüğünün 2009/29164 E.sayılı dosyasıyla takibe geçilerek davalıya ödeme emri tebliğ edildiğini, davalının borca itiraz ettiğini bu nedenle yapılan itirazın iptaline, takibin devamına %40 dan aşağı olmamak kaydıyla icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya
+2011/17772-2012/1948
+yararlanan gerçek yada tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta ,davacının vermiş olduğu hizmet mesleki ve ticari amaçlı olup, davalıda tüketicidir.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz.Mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde esasa girilerek hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın davalı yararına BOZULMASINA, 2. bentte gösterilen nedenle davalının diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan 191.75 TL. temyiz harcının istek halinde iadesine, 3.2.2012 gününde oybirliğiyle karar verildi.
