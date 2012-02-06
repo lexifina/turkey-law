@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/17875 E. , 2012/1064 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM: Beraat kararına ilişkin
+
+1- Katılan vekilinin sanık ... hakkında verilen "ölüm nedeniyle kamu davasının düşürülmesi" kararına yönelik temyiz itirazlarının incelenmesinde;
+Celbedilen nüfus kaydına göre 16.01.2005 tarihinde vefat ettiği anlaşılan sanık ... hakkındaki kamu davasının 5237 sayılı Yasanın 64. maddesi gereğince düşürülmesi gerektiği dosya içeriğine uygun şekilde gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Katılan vekilinin sanıklar ..., ... ve ... hakkında "resmi belgede sahtecilik" suçundan verilen beraat kararlarına yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıkların üzerine atılı sahte gümrük çıkış beyannamesi düzenlemek eyleminin 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK'nun 204/1. maddesinde yazılı "resmi belgede sahtecilik" suçunu oluşturduğu, bu suçun cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
