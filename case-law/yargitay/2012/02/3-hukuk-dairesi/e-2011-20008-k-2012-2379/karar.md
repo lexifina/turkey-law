@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/20008 E. , 2012/2379 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde tapu kayıt maliki ile davacının aynı kişi olduklarının tespiti istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, ...İli ... ilçesi ...Köyünde kâin 7700 parsel sayılı taşınmazın malik hanesinde belirtilen kişi ile davacının aynı kişi olduğunun tespiti istenilmiştir. Mahkemece, davanın reddi cihetine gidilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.Dava, tapu kayıt maliki ile davacının aynı kişi olduğunun tespitine ilişkindir.Mamelek Hukukundan doğan davalar dışında kalan davalarda; Asliye Hukuk Mahkemesinin görevi asıl, Sulh Hukuk Mahkemesinin görevi ise istisnadır. Özel bir kanun hükmü ile açıkça Sulh Hukuk Mahkemesinde bakılacağı bildirilmeyen ve konusu para ile ölçülemeyen bir şey olan bütün dava ve işler Asliye Hukuk Mahkemesinde görülür.
+O halde, mahkemece; davanın Asliye Hukuk Mahkemesinin görevine girdiği gerekçesi ile, dava dilekçesinin görev yönünden reddine karar verilmesi gerekirken, işin esası hakkında hüküm verilmiş olması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile HUMK. nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 06.02.2012 gününde oybirliğiyle karar verildi.
