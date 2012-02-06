@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/19408 E. , 2012/1475 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... ve 2-....adına Av. ... arasındaki dava hakkında ...tarafından verilen 06.10.2011 günlü ve .../... sayılı hükmün temyizen incelenmesi davalıların vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davalı işverene yazılan ve 19.10.2001 tarihli keşif tarihi sonrasında fabrikanın fiziki konum ve çalışma koşullarında bir değişiklik bulunup bulunmadığının sorulmasına dair müzekkere cevabının dosya içerisinde bulunmadığı anlaşılmakla, anılan müzekkere cevabının varlığı halinde dava dosyasına eklenerek, bulunamadığı takdirde, bu konuda davalı işverenden celp edilecek evrakın iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 06/02/2012 gününde oybirliğiyle karar verildi.
