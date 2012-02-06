@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10048 E. , 2012/1445 K.
+
+"İçtihat Metni"... adına Av. ... ile ... arasındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesinden verilen 26.05.2010 günlü ve 454/348 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, 7201 sayılı Tebligat Kanununda düzenlenen tebliğ yollarına başvurularak, davalıya usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanununun 426/E ve F maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
