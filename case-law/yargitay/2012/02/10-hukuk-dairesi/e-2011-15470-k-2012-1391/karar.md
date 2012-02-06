@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/15470 E. , 2012/1391 K.
+
+"İçtihat Metni".... adına ... ile 1-... adına ... 2-... 3-....adına ....4-... 5-... 6-... 7-... adına Av. Yasemin İnceoğlu arasındaki dava hakkında ...Mahkemesinden verilen 24.02.2011 günlü ve 16/91 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün davalılar ...., ..., ...'a tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
