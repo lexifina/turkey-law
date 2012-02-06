@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2011/8521 E. , 2012/1116 K.
+
+"İçtihat Metni"İNCELENEN KARARIN
+MAHKEMESİ : ... İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 01/05/1981 tarihinde işe girerek l gün çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+2-Dava, davacının sigortalılık başlangıç tarihinin 1.5.1981 olduğunun tespiti istemine ilişkindir.
+Mahkeme, davacının 1.5.1981-2.5.1981 tarihleri arasında 1 gün süreyle ve asgari ücretle davalı işyerinde çalıştığının tespitine karar vermiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 108.maddesinin 1.fıkrasına göre " Malullük, yaşlılık ve ölüm sigortalarının uygulanmasında nazara alınacak sigortalılık süresinin başlangıcı, sigortalının, yürürlükten kaldırılmış 5417 ve 6900 sayılı kanunlara veya bu kanuna tabi olarak ilk defa çalışmaya başladığı tarihdir. "
+Yaşlılık aylığından yararlanma şartlarını düzenleyen 506 sayılı Yasa'nın 60/G maddesine göre "Bu maddenin uygulanmasında; 18 yaşından önce Malullük, Yaşlılık ve Ölüm Sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir." Yasanın geçici 54.maddesine göre " 01/04/1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescil edilmiş olanlar hakkında 60 ıncı maddenin (G) fıkrası hükmü uygulanmaz."
+Somut olayda, davacı Ö.. G..'in 15.2.1964 doğumlu olması nedeniyle sigortalılık başlangıç tarihi 18 yaşını ikmal ettiği 15.2.1982 tarihi olup 506 sayılı Yasa'nın 60/G ve Geçici 54.maddelerine göre sigortalı işe giriş bildirgesinde yazılı olan 1.5.1981 tarihinin 506 sayılı Yasa'nın 108.maddesine göre sigortalılık başlangıç tarihi olarak kabulü mümkün olmadığından mahkemece davacının sigortalılık başlangıç tarihin 15.2.1982 olduğunun ve bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primlerinin yalnızca prim ödeme gün sayılarının hesabına dahil edilmesi gerektiğinin tespitine karar verilmesi gerekirken davacının sigortalılık başlangıç tarihinin 1.5.1981 olarak kabulü sonucunu doğrucak biçimde 1.5.1981-2.5.1981 tarihleri arasında 1 gün süreyle ve asgari ücretle davalı işyerinde çalıştığının tespitine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı, düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının (1.) bendinin tümüyle silinerek yerine " Davanın KABULÜ ile, 506 sayılı Yasa'nın 108.maddesine göre davacının sigortalılık başlangıç tarihinin 15.2.1982 olduğunun TESPİTİ ile Yasa'nın 60/G maddesine göre bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayılarının hesabına dahil edilmesine " rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 06/02/2012 gününde oybirliğiyle ile karar verildi.
