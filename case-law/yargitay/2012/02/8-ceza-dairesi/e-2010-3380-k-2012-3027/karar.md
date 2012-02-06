@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2010/3380 E. , 2012/3027 K.
+
+"İçtihat Metni" Silah ruhsat süresi dolan ve bu sürede ruhsatını yeniletmeyen ...'ya ait silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle yapılan yargılama sonunda; müsadereye dair (DERİNKUYU) Asliye Ceza Mahkemesinden verilen 20.03.2008 gün ve 2008/19 esas, 2008/29 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi eşya sahibi tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 04.03.2010 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bulundurma ruhsatlı silahın müsaderesine ilişkin davaya bakma görevinin 5271 sayılı CMK.nun 256/1 ve 5235 sayılı Kanunun 10. maddesi uyarınca, asıl davaya bakmakla görevli sulh ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, görevsiz asliye ceza mahkemesinde yargılamaya devamla yazılı şekilde müsadere kararı verilmesi,
+Yasaya aykırı, eşya sahibinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 06.02.2012 gününde oybirliğiyle karar verildi.
