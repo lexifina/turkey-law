@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/10942 E. , 2012/1382 K.
+
+"İçtihat Metni"... adına ...ile .... arasındaki dava hakkında ... Mahkemesinden verilen 16.04.2009 günlü ve 197/112 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan .... gıyabi hükmün eldeki dosyada daha önce usulüne uygun olarak yapılmış bir tebligat bulunmadığı halde; davalının başka bir dosyada bildirdiği belirtilen adresine 7201 sayılı Kanunun 35. maddesine göre tebligat yapıldığı anlaşılmakla; bu şekilde yapılan tebligat geçersizdir.
+Mahkemece, gıyabi hükmün; davalılardan ... ilgili ticaret sicilinden tespit edilecek adresine tebliği, bu adrese tebligat yapılamadığı taktirde ticaret sicilinin bildirdiği adrese 7201 sayılı Kanunun 35. maddesi uyarınca tebligat yapılması, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten ve tebliğe ilişkin evraklar eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
