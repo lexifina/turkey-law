@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2010/5627 E. , 2012/1086 K.
+
+"İçtihat Metni"İNCELENEN KARARIN
+MAHKEMESİ : ... 6. İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan ... Helva San.ve Tic.A.Ş. vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava iş kazası sonucu %6.20 oranında sürekli iş göremezliğe uğrayan davacının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece ;davalı ... aleyhine açılan davaların reddine, ... Helva San.Tic.A.Ş aleyhine acılan davaların kısmen kabulü ile13.928,05TL maddi 10.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmiştir.
+Dosya içerisindeki kayıt ve belgelerden;davacının geçirdiği iş kazası nedeniyle %6.20 oranında sürekli iş göremezliğe uğradığı,iş kazası sonrasında başlatılan tahkikat neticesinde Çalışma ve Sosyal Güvenlik Bakanlığı müfettişlerinin meydana gelen kazada %70 oranında davalı işveren ... Helva San.Tic.A.Ş'nin,%30 oranında ise kazalı davcının kusurunun bulunduğunu belirttikleri,bu kusur durumu dağılımını belirten rapor ile 2.3.2009 tarihli kusur raporunun benzer içerikte olduğu ve davacının %6.20 oranındaki sürekli iş gücü kaybına ve %30 oranındaki kusur tenziline göre yapılan hesaplamada iş kazası nedeniyle karşılanmamış maddi kaybının 14.661.11 TL olarak hesaplandığı anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile sigortalıya verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği de söz götürmez.
+Bu ilkeler ve özellikle davacının meydana gelen iş kazasındaki kusur ve maluliyet oranı gözetildiğinde davacı yararına takdir edilen manevi tazminat miktarı “fazladır”.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve daha uygun bir manevi tazminat miktarına hükmedilmek üzere karar bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Helva San. Ve Tic.A.Ş.'ne iadesine, aşağıda yazılı temyiz harcının temyiz edenelerden davacıya yükletilmesine, 06/02/2012 gününde oybirliğiyle karar verildi.
