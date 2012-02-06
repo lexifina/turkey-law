@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10293 E. , 2012/1434 K.
+
+"İçtihat Metni"...adına Av. ... ile 1... 2-... 3-... adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 26.05.2010 günlü ve 63/645 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı ... vekiline, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.02.2012 gününde oybirliğiyle karar verildi.
