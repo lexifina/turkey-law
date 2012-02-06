@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2011/12992 E. , 2012/1403 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hüküm davalılardan ... (...) ve ...’na Tebligat Kanununun 35. madde uyarınca tebliğ edilmiş ise de usulsüzdür.
+Davalı ...’a dava dilekçesi ... Mahallesi ... Evleri ... Blok No: ... Merter/İstanbul adresinde kendi imzasına tebliğ edildiği halde hüküm tebliği için çıkartılan tebligat, aynı adreste tanınmadığından bahisle iade edilmiştir. Mahkemece bu davalıya daha önce dava dilekçesinin usulüne uygun olarak tebliğ edildiği adres yerine ... Mahallesi ... yolu ... Apt. No: ... D:... .../... adresinde TK 35. maddeye göre tebliğ edilmiştir.
+Diğer davalı ...’na da dava dilekçesi ... Organize Sanayi Bölgesi ... Cad. ... adresinde ... imzasına tebliğ edilmiş, hükmün tebliği için çıkarılan tebligatın bila tebliğ iade olunması üzerine hüküm davalıya aynı adrese TK. 35. maddesine göre tebligat yapılması doğru değildir.
+11.01.2011 tarihinde kabul edilen 6099 sayılı Kanun ile adres kayıt sistemi esas alınarak 7201 sayılı Tebligat Kanununda bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9. maddesi ile değiştirilen 7201 sayılı Tebligat Kanunu'nun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." bu düzenleme uyarınca davalılar ... (...) ve ...’nun adres kayıt sistemindeki adresleri araştırılmalı, tespit edildiği takdirde hükmün öncelikle bu adreste tebliği, tespit edilmediği takdirde ise yasa maddesinde belirtildiği şekilde işlem yapıldıktan sonra hükmün adı geçen davalılara yöntemine uygun tebliği ile temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.02.2012 tarihinde oybirliğiyle karar verildi.
