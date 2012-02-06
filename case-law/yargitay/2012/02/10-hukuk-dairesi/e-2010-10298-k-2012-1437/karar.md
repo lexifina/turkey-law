@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/10298 E. , 2012/1437 K.
+
+"İçtihat Metni"... adına Av. ... ile 1... adına Av. ... 2-... adına .... 4-... adına .... 5-... 6-... 7-....arasındaki dava hakkında... Mahkemesinden verilen 28.04.2010 günlü ve 767/167 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalılardan ..., ..., ... bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı HMK’nın geçici 3. maddesinin 2. fıkrası gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten,
+2-.... Mahkemesinin 2007/860 Esas sayılı dava dosyası celp edilip eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.02.2012 gününde oybirliğiyle karar verildi.
