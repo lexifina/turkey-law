@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2010/5724 E. , 2012/1091 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası meslek hastalığı sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekillerince temyiz edilmesi davalılardan ... Turizm Makina İnşaat Gıda San. Ve Tic. Ltd. Şti. vekilincede duruşmalı temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 435/2. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere göre davalıların aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava iş kazası sonucu %14.20 oranında sürekli iş göremezliğe uğrayan davacının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile 3.253,01 TL maddi 20.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
+Dosya içerisindeki kayıt ve belgelerden; SGK başkanlığının geçirdiği iş kazası nedeniyle yaralanan davacıya uğradığı %14.20 oranındaki sürekli iş göremezliğe göre gelir bağladığı,iş kazası sonrasında alınan ve birbiri ile uyumlu 22.5.2008 tarihli rapor ile 24.12.2008 tarihli rapor sonucunda davacı kusurunun %30 oranında kabul edildiği davacının %14.20 oranındaki sürekli iş gücü kaybına ve %30 oranındaki kusur tenziline göre yapılan hesaplamada iş kazası nedeniyle karşılanmamış maddi kaybının kendisine yapılan tahsisin peşin sermaye değeri düşüldükten sonra 4.158,00 TL olarak hesaplandığı anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile sigortalıya verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği de söz götürmez.
+Bu ilkeler ve özellikle davacının meydana gelen iş kazasındaki kusur oranı gözetildiğinde davacı yararına takdir edilen manevi tazminat miktarı “biraz fazladır”.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve daha uygun bir manevi tazminat miktarına hükmedilmek üzere karar bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden ilgilisine iadesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 06.02.2012 gününde oybirliğiyle karar verildi.
