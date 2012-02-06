@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/15472 E. , 2012/1390 K.
+
+"İçtihat Metni".... adına...ile 1-..... adına.... 2-... adına ... 3-.... adına .... arasındaki dava hakkında .... 8. İş Mahkemesi'nden verilen 16.06.2011 günlü ve 79/428 sayılı hükmün, davacı Kurum ve davalılardan .... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün davalılardan..... ile ... vekillerine tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
