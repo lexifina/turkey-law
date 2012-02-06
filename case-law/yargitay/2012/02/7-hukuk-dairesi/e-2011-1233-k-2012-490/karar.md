@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1233 E. , 2012/490 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Vakıflar Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 891 parsel sayılı 7317,16 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak tutanağın beyanlar hanesine Mihrişah Valide Sultan Vakfı ibaresi eklenmek suretiyle davacı ... adına tespit edilmiştir. Davacı ... beyanlar hanesindeki şerhin terkini için dava açmıştır. Mahkemece davanın kabulüne dava konusu taşınmaz üzerindeki vakıf şerhinin terkinine karar verilmiş; hüküm, davalı Vakıflar Genel Müdürlüğü tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı Vakıflar Genel Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 116,80 TL harcın davalı Vakıflar Genel Müdürlüğü'nden alınmasına, 06.02.2012 gününde oybirliği ile karar verildi.
