@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/20006 E. , 2012/2378 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2.435.77 TL alacağın tahsili için başlatılan takibe vaki itirazın iptali ile icra inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+İİK. nun 67. maddesinin ikinci fıkrası gereğince alacaklının inkâr tazminatına mahkûm edilebilmesi için, icra takibinde haksız olmasının yanında kötüniyetli olması da gereklidir. Dava konusu olayda, davasını ispat edemeyen davacının, takipte kötüniyetli olduğu, sırf davalıyı zarara uğratmak kastıyla hareket ettiği ispat edilemediğine göre davalının inkâr tazminatı talebinin reddine karar verilmesi gerekirken, yazılı şekilde davacının inkâr tazminatına mahkûm edilmiş olması usul ve yasaya aykırıdır.Ne var ki bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hüküm fıkrasının 2. bendi çıkartılarak yerine “2- Davacının takipte kötüniyetli olduğu ispat edilemediğinden icra inkâr tazminatı talebinin reddine” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 2.75 TL bakiye temyiz harcının temyiz edene yükletilmesine, 06.02.2012 gününde oybirliği ile karar verildi.
