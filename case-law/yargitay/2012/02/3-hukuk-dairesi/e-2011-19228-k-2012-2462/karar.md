@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/19228 E. , 2012/2462 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 3.333,56 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı tarafın sair temyiz itirazları yerinde değildir.Dava nedensiz zenginleşmeye dayanan iade davasıdır. BK. nun 101. maddesi uyarınca davalının dava tarihinden önce temerrüde düşürüldüğü iddia ve ispat edilmediğinden, nedensiz zenginleşmeden kaynaklanan alacağa dava tarihinden itibaren faize hükmedilmesi gerekirken, alacağın ödendiği tarihten itibaren faize hükmedilmesi doğru görülmemiştir.Ancak, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hükmün 1. fıkrasının çıkartılarak yerine “1- Davanın kısmen kabulüne, 2.726,78 TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 57,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, 06.02.2012 gününde oybirliğiyle karar verildi.
