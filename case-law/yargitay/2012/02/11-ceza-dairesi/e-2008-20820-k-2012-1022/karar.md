@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/20820 E. , 2012/1022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1 ve 62/1. maddelerince 1 yıl 8 ay H.C.nın TCK.nun 51/1. maddesince ertelenmesine
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+1-) Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK.nun 342/1. maddesinde 2 yıldan 8 yıla kadar hapis, 5237 sayılı TCK.nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde, 5237 sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması ve 647 sayılı yasanın 6 ve TCK.nun 95. maddeleri uyarınca deneme süresi içerisinde suç işlenmemesi halinde mahkumiyetin vaki olmamış sayılmasına karar verilmesi gerekeceği cihetle 5237 sayılı TCK.nun sanık aleyhine sonuç doğuracağı gözetilmeden, erteleme hükmü uygulandığında deneme süresinin daha az olması nedeniyle 5237 sayılı TCK.nun lehe olduğunun kabulüyle yazılı şekilde karar verilmesi yasaya aykırı,
+2-)Sanığın adli sicil kaydındaki mahkumiyetlerine ilişkin karar örnekleri getirtilip incelenerek, silinme koşullarının oluşup oluşmadığı değerlendirilip, silinme koşullarının oluştuğunun anlaşılması halinde hükümden önce 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik CMK.nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.02.2012 gününde oybirliğiyle karar verildi.
