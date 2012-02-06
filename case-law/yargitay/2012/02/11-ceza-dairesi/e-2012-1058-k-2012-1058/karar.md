@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1058 E. , 2012/1058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK'nun 525/b-2, 61. maddeleri gereğince 4 ay hapis ve 165174 TL ağır para cezası
+
+Sanık ... müdafiinin yasal şartları oluşmayan duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen ‘bilgileri otomatik işleme tabi tutmuş bir sistemi kullanarak hukuka aykırı yarar sağlama’ suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 20.04.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafiinin ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.02.2012 gününde oybirliğiyle karar verildi.
