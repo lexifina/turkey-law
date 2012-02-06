@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/5904 E. , 2012/479 K.
+
+"İçtihat Metni"
+1-Dava konusu Diyarbakır İli Merkez Mermeri Köyü 126 parsel sayılı taşınmaza ait onaylı tutanak örneği, varsa komisyon kararı, komisyon kararının tebliğine ilişkin belgeler, başka dosyada dava konusu olmuş ve sonuçlanmış ise dava dosyası ile kadastro sonucu oluşan tapu kaydının Tapu Sicil Müdürlüğünden,
+2-Dava konusu 126 parsel sayılı taşınmaza komşu Mermeri Köyü 128 parsel sayılı taşınmaza ait onaylı tutanak örneği, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Dava konusu 126 parsel sayılı taşınmaza komşu Sivritep Köyü hudutlarında kalan 262 ve 269 parsel sayılı taşınmazlara ait tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+4-Katılan ... ve paydaşlarının miras bırakanı Hasan Kahya’nın bütün mirasçıları belirlenerek adlarına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorularak gelecek cevabi yazıların dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.02.2012 gününde oybirliği ile karar verildi.
