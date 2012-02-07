@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2010/12998 E. , 2012/1557 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, davacının fahri imam olarak, 12.02.1955 tarihinden itibaren geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan .... Başkanlığı vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Kamu tüzel kişiliklerinin başında Devlet bulunur, Anayasamıza göre ancak Kanunla veya Kanunun açıkca verdiği yetkiye dayanarak kurulurlar. Bakanlıklar ise, Devlet kamu tüzel kişiliğinin bir organı olarak davalarda taraf ehliyetine sahip olurlar. Bunun dışında, bazı genel müdürlüklerin, il özel idarelerinin, köylerin ve belediyelerin ve kamu iktisadi teşebbüsler ile bunlara bağlı müesseselerin tüzel kişilikleri vardır.
+Somut olayımızda, davanın konusu dikkate alındığında, mahkemece yapılacak iş, Hukuk Muhakemeleri Kanununun "Hakimin davayı aydınlatma ödevi" başlıklı 31. maddesi ile 144. maddesi kapsamında, davacı tarafı dinleyip, davaya konu çalışmanın müftülük nezdinde mi, yoksa köy tüzel kişiliği işverenliğinde mi geçtiğinin belirlenmesi, buna göre husumetin ... mı, yoksa ilgili Köy tüzel kişiliğine mi yöneltilmesi gerektiğinin saptanmasıdır. Yapılacak saptama sonrasında ise, Hukuk Muhakemeleri Kanununun, "Tarafta iradi değişiklik" başlıklı
+124. maddesinin 4. fıkrasında, "Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hakim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir..." şeklinde açıklandığı üzere, ilgili taraf aleyhine de davayı teşmil etmek, davalı olarak katılımı sağlanıp göstereceği deliller de dikkate alınarak varılacak sonuca göre hüküm tesis etmektir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak elde edilecek sonuca göre karar vermesi gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan ... Başkanlığı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve sair hususlar incelenmeksizin hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 07.02.2012 gününde oybirliğiyle karar verildi.
