@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2010/12070 E. , 2012/1542 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davalılardan işverene ait işyerinde 01.09.2007-07.07.2009 tarihleri arasında geçen çalışma sürelerinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan ... Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılardan .... Başkanlığı vekilinin sair temyiz itirazlarının reddine;
+2-Dava hukuki nitelikçe hizmet tespiti istemine ilişkin olup, yasal dayanağı 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesi gereğince mülga 506 sayılı Kanunun 79/10. maddesidir.
+Kararın Hukuk Muhakemeleri Kanunun 297. Maddesinde tanımlanan unsurları taşıması ve “taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi” yönündeki hükmün, kararın yazımında dikkate alınmayarak, hükmün infazında tereddüt yaratacak şekilde, davacının 17.11.2008-05.12.2008 tarihleri arasında başka yerde geçen çalışma süreleri belirtilmeksizin 01.11.2007 - 07.07.2009 tarihleri arasında aralıklı olarak çalıştığının tespitine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, hükmü temyiz etmeyenler yönünden davacı Kurum yararına oluşan usuli kazanılmış hak durumu hukuksal gerçeği de gözetilerek, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1 numaralı bendinde yer alan “01.11.2007-07.07.2009” tarihlerinin silinerek, yerine, “01.11.2007-16.11.2008, 23.12.2008-07.07.2009” tarihlerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 07.02.2012 gününde oybirliğiyle karar verildi.
