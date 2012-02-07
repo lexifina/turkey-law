@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/11119 E. , 2012/1528 K.
+
+"İçtihat Metni"... adına Av. ... ile davalılar, ... Mirasçıları; 1-....3-... 4-... 5-... 6-... 7-... adlarına.... 8-... arasındaki dava hakkında .... 3. İş Mahkemesinden verilen 14.04.2010 günlü ve 949/147 sayılı hükmün, davacı ..... Başkanlığı ve davalılardan ... Mirasçıları avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Trafik kazası sonucu vefat eden sigortalı .... ait şahsi sicil dosyası ile hak sahiplerine aylık bağlanmasına ilişkin tahsis dosyası davacı Kurumdan incelenmek üzere celbedilip eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekili ile davalı ... Mirasçıları vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 07.02.2012 gününde oybirliğiyle karar verildi.
