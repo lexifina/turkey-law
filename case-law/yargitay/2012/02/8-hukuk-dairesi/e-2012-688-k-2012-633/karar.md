@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/688 E. , 2012/633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Dava 3402 sayılı Kadastro Kanununun 14.maddesinde öngörülen belgesizden edinilen taşınmaz miktarının 100 dönümü aşması nedeniyle reddine karar verilmiştir. Ne var ki Aşkale Tapu Sicil Müdürlüğünün 25.11.2011 gün, 641,01/894 sayılı karşılık yazılarında 101 ada 9, 20; 102 ada 218, 103 ada 218, 103 ada 2, 5, 10; 104 ada 25, 31, 38, 39, 90, 91, 165, 192, 263, 292, 309; 106 ada 49, 50, 54, 55, 59, 63, 84, 96, 159, 187, 417; 107 ada 74, 164, 166; 108 ada 49; 109 ada 73, 109, 118 ve 124 sayılı parseller hakkında Aşkale Kadastro Mahkemesinde davanın açıldığı açıklanmıştır. Kesinleşen kadastro tutanaklarına göre ise, davacının hüküm tarihi itibariyle belgesizden edindiği taşınmaz miktarı 14.701 m2 olup henüz 100 dönümü doldurduğu söylenemez. Bu nedenle yukarıda ada ve parsel numaraları bildirilen haklarında Kadastro Mahkemesinde dava açılan parsellere ilişkin Kadastro Mahkemesi dosyasının akıbetinin araştırılması, davacı adına tespit edilen taşınmazlarla ilgili davanın bitip bitmediği, bitmiş ise parseller hakkında tapu kayıtlarının oluşup oluşmadığı saptandıktan sonra hüküm kurulmuş ve kesinleşmiş ise, parsellere ait tapu kayıtları getirtilerek dosya arasına konulması, henüz dava devam etmekte ise anılan dosyanın sonuçlanıp kesinleşmesinin beklenmesi, yukarıda açıklandığı biçimde dava dosyasıyla kesinleşen hükme göre oluşan parsellere ait tapu kayıtlarının miktar sınırlamaları yönünden gözönünde tutulması için getirtilerek dosyaya eklenmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 07.02.2012 tarihinde oybirliğiyle karar verildi.
