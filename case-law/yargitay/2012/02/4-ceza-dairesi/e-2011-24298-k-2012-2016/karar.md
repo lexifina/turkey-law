@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2011/24298 E. , 2012/2016 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Talep Yazısında "tehdit ve etkili eylem suçundan sanık ... hakkında verilen Yargıtay 4. Ceza Dairesinin 15.11.2011 tarih ve 2009/19431 E. 2011/21153 K. sayılı kararının yapılan incelemesi sonunda, ilamın başlığında incelenen karar mahkemesi bölümüne Sarıyer Sulh Ceza Mahkemesi yerine Sarıyahşı (kapatılan) Sulh Ceza Mahkemesi yazıldığı anlaşılmış olup, bu yanlışlığın maddi yazım hatası olduğu belirlenmiştir. 5320 sayılı yasanın 8. maddesinin 1. fıkrasının ikinci cümlesi uyarınca Yüksek Dairenizin 15.11.2011 tarih ve 2009/19431 -. 2011/21153 sayılı ilamındaki yazıma ilişkin anılan maddi hatanın düzeltilmesi talep olunur" denilmektedir.
+5320 sayılı CYY. yürürlük ve uygulama şekli hakkında kanunun 8/1 .maddesine 5560 sayılı yasa ile eklenen son cümlede "Yargıtay Ceza Daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya ceza genel kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 07.07.2009 tarih ve 2007/165751 sayılı tebliğnamesiyle, Dairemize gönderilen Sarıyer Asliye Ceza Mahkemesinin 15.03.2007 tarih ve 2006/112 esas ve 2007/119 karar sayılı kararının temyizi sonucunda yaralama suçundan verilen ret kararının onanmasına ve tehdit suçundan verilen beraat kararının bozulmasına karar verildiği, ancak anılan ilamının karar başlığında yerel mahkeme adının Sarıyer Asliye Ceza Mahkemesi yerine yanılgı sonucu Sarıyahşı(kapatılan) Sulh Ceza Mahkemesi olarak yazıldığı anlaşılmaktadır.
+Yargıtay Cumhuriyet Başsavcılığının talep yazısındaki düşünce yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Dairemizin 15.11.2011 tarih ve 2009/19431 -. 2011/21153 sayılı karar başlığında yer alan mahkeme adına ilişkin yazım yanılgısının, Sarıyahşı(kapatılan)" Sulh Ceza Mahkemesi yerine " Sarıyer Asliye Ceza Mahkemesi " olarak DÜZELTİLMESİNE, 07.02.2011 tarihinde oybirliğiyle karar verildi.
