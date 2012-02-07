@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7530 E. , 2012/539 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 12.07.2011 gün ve 2011/3177-4820 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Davacı hakkında verilen ilk haciz işleminin kaldırılmasına ilişkin hükmün karar düzeltmeye konu edilmesinin ve ikinci haciz işleminin süre yönünden düşmesine ilişkin merci kararı hakkında kanun yararına bozma istenilmesinin hacizlerin düşmüş olması nedeniyle sonuca etkili olmamasına, kaldı ki yargılama ve temyiz aşamasında ileri sürülmeyen hususların karar düzeltme nedeni olarak ileri sürülememesine göre dairemiz onama kararında bir isabetsizlik bulunmamaktadır.
+Karar düzeltme nedeni olarak ileri sürülen sair yönler ise daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezası ile peşin alınan ret harcının mahsubu ile geriye kalan 5,70 TL harcın karar düzeltme isteğinde bulunan davalıdan alınmasına, 07.02.2012 gününde oybirliği ile karar verildi.
