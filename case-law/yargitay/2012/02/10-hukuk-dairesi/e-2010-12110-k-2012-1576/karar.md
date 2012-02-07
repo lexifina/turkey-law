@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2010/12110 E. , 2012/1576 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, iş kazasında sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile diğer giderlerin 506 sayılı Kanunun 10 ve 26. maddesi uyarınca tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ... vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, somut olayda 10. madde koşullarının gerçekleştiğinin, olayın meydana gelmesinde davalılardan işveren konumundaki ... ve ...'ın toplam %74, üçüncü kişi konumundaki ...'nın %1 oranında kusurlu bulunduklarının, mahkemece tazminine hükmedilen miktar itibariyle, davalı işverenlerin 10. madde kapsamındaki % 100 sorumluluklarının sınırının, sigortalının %25 kusurunun % 50’sinden az olmayacak şekilde Borçlar Kanunu 43 ve 44. maddeleri uyarınca indirim yapılmak suretiyle ileride açılacak davalarda belirlenmesinin mümkün bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan, ...'dan alınmasına, 07.02.2012 gününde oybirliğiyle karar verildi.
