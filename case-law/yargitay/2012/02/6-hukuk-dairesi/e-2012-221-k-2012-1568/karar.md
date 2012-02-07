@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/221 E. , 2012/1568 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, 15.2.2009 başlangıç tarihli kira sözleşmesi ile kiracı olan davalının kiralananın 20.7.2010 tarihinde cebri icra yolu ile davalıya satılmasından önce sözleşme gereği Nisan-Mayıs-Haziran 2009 ayları kira paralarını ve yine sözleşmenin özel şartlar bölümü 18. maddesine göre muaccel hale gelen Ocak 2010 ayına kadar olan kira paralarını 21.7.2009 tarihinde tebliğ edilen temerrüt ihtarnamesinde verilen yasal otuz günlük süre içinde ödememesi üzerine temerrüt hukuksal nedenine dayalı tahliye davası açılmasına davalının sebebiyet vermesi karşısında davacı yararına Avukatlık Asgari Ücret Tarifesi’nin 6.maddesi gereğince vekalet ücreti takdir edilmemesinin ve yargılama giderlerinin davalıdan tahsil edilmemesinin temyiz edenin sıfatı itibariyle bozma sebebi yapılmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 07.02.2012 tarihinde oybirliğiyle karar verildi.
