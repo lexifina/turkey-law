@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/17024 E. , 2012/1156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı 342/3, 59/2, 647 sayılı Yasanın 4. maddesi 4.380 YTL. APC.
+
+1- Sanığın mağdur kurum Özel Atılım Eğitim ve Öğretim Tesisleri A.Ş. nin yemek ve taşıma işini yaptığı ve alacağına karşılık söz konusu kurumdan suça konu 16.04.2004 keşide tarihli 50.000 TL bedelli çeki aldığı, bu çek üzerinde tahrifat yaparak 150.000 TL ye çıkarıp çeki tahsil etmek amacı ile Güven Finans isimli firmaya verdiği, bu firmanın çekin güvenirliği konusunda yaptığı araştırmada mağdur kuruma çeki faksladığı ve konunun açığa çıkması üzerine sanığın çekteki miktar kısmını okunamayacak şekilde karalayıp çek aslını mağdur kuruma iade ederek alacağını alması ve mağdurun kurumun da şikayetinden vazgeçmesinden ibaret olayda; sanığın yasa gereği bulunması gereken unsurları taşıyan çeki karalamak suretiyle resmi belge niteliğini kaybettirmesi karşısında; eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 348. maddesi delaleti ile 342/1. (5237 sayılı TCK.nun 205) maddesine uyan suçu oluşturduğu gözetilmeyerek, suç vasfında yanılgı sonucu yazılı şekilde hüküm kurularak fazla ceza tayini, yasaya aykırı,
+2--Kabüle ve uygulamaya göre de; hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik CMK.nun 231. maddesi uyarınca sanık hakkında hükmün açıklanmasının geri bırakılmasının takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 07.02.2012 gününde oybirliği ile karar verildi.
