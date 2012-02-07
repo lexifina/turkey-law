@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7141 E. , 2012/529 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 31.01.2012 günü belirlenen saatte temyiz eden ... vekili Av.... ve aleyhine temyiz istenilen ... ve arkadaşları vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespiti ve tapu kaydına tescili, tescil mümkün olmadığı taktirde muhdesat bedelinin tahsili istemine ilişkindir.
+Dava konusu 101 ada 8 parsel sayılı taşınmaz üzerinde bulunan muhdesatların davacı tarafından tek başına meydana getirilmediği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 16,25 TL harcın temyiz eden davacıdan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davalı taraf yararına taktir ve tespit olunan 900,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, 07.02.2012 gününde oybirliği ile karar verildi.
