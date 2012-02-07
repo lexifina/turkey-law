@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/21260 E. , 2012/3639 K.
+
+"İçtihat Metni"
+Hırsızlık ve mala zarar verme suçlarından sanık ...'ün 5237 sayılı Türk Ceza Kanunu'nun 142/1-e, 143, 62, 151/1, 52/2. maddeleri gereğince 2 yıl 1 ay hapis ve 2.400 yeni Türk lirası adlî para cezası ile cezalandırılmasına, hapis cezası yönünden, sanık hakkında 5237 sayılı Kanun'un 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına dair Tekirdağ 2. Asliye Ceza Mahkemesinin 24/04/2007 tarihli ve 2007/295-184 sayılı kararına karşı Adalet Bakanlığı’nın 15.02.2010 tarih ve 2010/1410/9071 sayılı Kanun Yararına Bozma isteminde bulunulduğundan bu işe ait dava dosyasının Yargıtay Cumhuriyet Başsavcılığı’nın 25.02.2010 tarih ve 2010/35980 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre, hırsızlık suçunun konusu olan aracı çalmak amacıyla araca verilen zararların, ayrıca mala zarar verme suçunu oluşturmayacağı gözetilmeden yazılı şekilde hüküm kurulmasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı’nın ihbar yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile hırsızlık suçundan hükümlü ... hakkında, Tekirdağ 2. Asliye Ceza Mahkemesi’nden verilip kesinleşen 24.07.2007 gün ve 2007/295-184 sayılı kararının mala zarar verme suçu yönünden 5271 sayılı CMK’nın 309/4-d maddesi uyarınca BOZULMASINA, hükümlünün bu suçtan beraatine, verilen cezanın çektirilmemesine, 07.02.2012 gününde oybirliğiyle karar verildi.
