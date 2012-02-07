@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2011/16607 E. , 2012/1358 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi dava dilekçesi ile; ... köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmi ilana çıkartıldığını, ... köyü sınırları içinde bulunan, dilekçeye ekli paftada 48 nolu kırmızı ile işaretli alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını belirterek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmaz, kadastro müdürlüğünce tespit edilerek tutanağı mahkemeye gönderildikten sonra yapılan yargılama sonunda mahkemece; Hazine ve köy tüzelkişiliği aleyhine açılan davanın reddine, bu davalılar yönünden yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, Hazine zorunlu hasım olduğundan lehine vekalet ücreti takdirine yer olmadığına, dahili davalı aleyhine açılan davanın ise reddine ve 254 ada 1 nolu parselin dahili davalı ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından esasa, davalı Hazine tarafından da esas ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalı ... yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğuna, bu tür davalarda Hazine yasal hasım olduğundan yararına vekalet ücreti takdirine yer olmadığına karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 07/02/2012 gününde oybirliği ile karar verildi.
