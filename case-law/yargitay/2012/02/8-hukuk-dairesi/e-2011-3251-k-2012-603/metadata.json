@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Hukuk Dairesi",
+  "chamber_as_listed": "8. Hukuk Dairesi",
+  "esas_no": "2011/3251",
+  "karar_no": "2012/603",
+  "decision_date": "2012-02-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=522944800",
+  "source_id": "522944800",
+  "source_sha256": "417c41f11fbd1ef5b4cc59beb00c9db8a87295a01181a4c465cc3f27a683231e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:522944800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
