@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2011/1122 E. , 2012/2355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK’nun 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5271 sayılı CMK.nın 06.12.2006 tarih ve 5560 sayılı Yasa ile değişik 150/3 ve 26.12.2006 tarihli Ceza Genel Kurulu'nun 2006/8-317 E. ve 2006/319 sayılı kararına göre, daha önce üst sınırı en az 5 yıl hapis cezasını gerektiren suçlarda sanıklar için zorunlu müdafii atanması öngörülmüş iken, değişiklikten sonra bu zorunluluk, alt sınırı 5 yıl ve daha fazla ceza gerektiren suçlardan yargılanan sanıklarla sınırlandırıldığı anlaşıldığından tebliğnamedeki bu yönden bozma isteyen düşünce benimsenmemiştir.
+Sanığın sabit olan eylemi 5237 sayılı TCK'ının 142/1-b maddesine uyduğu halde aynı yasanın 141/1-e maddesi ile uygulama yapılması sonuca etkili olmadığından , bozma nedeni yapılmamıştır.
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.04.2008 gün ve 2008/1-157 Esas, 2008/74 Karar sayılı ilamında açıklandığı üzere; tekerrür uygulamasına esas alınacak hükümlülüklerin ve sonraki suç tarihinin 01.06.2005 tarihinden önce olması halinde; 5237 sayılı TCK.nun lehe kabulü ile yapılan uygulamalarda aynı Kanunun 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağının , gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki cezanın 5237 sayılı Yasanın 58/6.maddesine göre mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin bölümün karardan çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 07/02/2012 tarihinde oybirliği ile karar verildi.
