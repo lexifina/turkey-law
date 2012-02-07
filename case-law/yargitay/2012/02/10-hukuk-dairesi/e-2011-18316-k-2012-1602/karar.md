@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/18316 E. , 2012/1602 K.
+
+"İçtihat Metni"... (devredilen ...) adına ... ile 1-.... adına ..., 2-..., 3-... aralarındaki dava hakkında... Mahkemesi'nden verilen 03.11.2011 günlü ve 122/364 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı ile davalılar ... ve ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ....’ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatı ile davalılar ... ve ...’ın temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 07.02.2012 gününde oybirliğiyle karar verildi.
