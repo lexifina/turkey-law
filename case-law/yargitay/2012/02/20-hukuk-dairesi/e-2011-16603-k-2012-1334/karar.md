@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2011/16603 E. , 2012/1334 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, dava dilekçesi ile ... köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmi ilana çıkartıldığını, ... sınırları içinde bulunan, dilekçeye ekli paftada 7 nolu kırmızı ile işaretli alanın orman sayılan yerlerden olduğu halde, orman sınırları dışında bırakıldığını belirterek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmaz kadastro müdürlüğünce tespit edilerek tutanağı mahkemeye gönderildikten sonra yapılan yargılama sonunda mahkemece; Hazine ve köy tüzelkişiliği aleyhine açılan davanın reddine, bu davalılar yönünden yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, Hazine zorunlu hasım olduğıundan lehine vekalet ücreti takdirine yer olmadığına, davalı aleyhine açılan davanın ise kabulüne ve 109 ada 1 nolu parselin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından esasa ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğuna ve bu tür davalarda Hazine yasal hasım olduğundan yararına vekalet ücreti takdirine yer olmadığına karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 07/02/2012 gününde oybirliği ile karar verildi.
