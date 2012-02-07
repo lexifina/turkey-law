@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/48 E. , 2012/1128 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Hırsızlık
+HÜKÜM : Sanığın 765 sayılı Yasanın 491/3, 81/2. maddelerine göre 1 yıl 2 ay hapis cezası ile cezalandırılmasına
+765 sayılı Yasanın 504/3, 81/2. maddelerine göre 2 yıl 4 ay hapis ve 440 YTL adli para cezası ile cezalandırılmasına, verilen cezalar 765 sayılı Yasanın nın 71. maddesine göre toplanarak sanığın 3 yıl 6 ay hapis ve 513 YTL adli para cezası ile cezalandırılmasına
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "banka ve kredi kurumları aracı kılınarak dolandırıcılık ve hırsızlık" suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan mahkumiyet kararının verildiği 09.06.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 07.02.2012 gününde oybirliğiyle karar verildi.
