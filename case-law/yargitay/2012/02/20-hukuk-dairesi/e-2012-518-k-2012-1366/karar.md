@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2012/518 E. , 2012/1366 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi dava dilekçesi ile; ... köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmi ilana çıkartıldığını, ... köyü sınırları içinde bulunan, dilekçeye ekli paftada 48 nolu kırmızı ile işaretli alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını belirterek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmaz kadastro müdürlüğünce tespit edilerek tutanağı mahkemeye gönderildikten sonra yapılan yargılama sırasında fen bilirkişi raporuna ekli krokide (D) ile gösterilen bölüm hakkında tefrik kararı verilerek ayrı bir esasa kaydedildikten sonra yapılan yargılama sonunda kadastro mahkemesince; bilirkişi krokisinde (D) ile gösterilen ve kadastro sırasında paftasında yol olarak gösterilen yer hakkında kadastro tutanağı düzenlenmediğinden davanın görev yönünden reddi ile dosyanın görevli Salihli Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, kararın kesinleşmesi ile talep üzerine Salihli Sulh Hukuk Mahkemesinde devam olunan yargılama sonunda mahkemece; davanın kabulüne ve dava konusu bilirkişi raporuna ekli krokide (D) ile gösterilen 1473,76 m2 yüzölçümlü bölümün orman vasfıyla Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+Uzman orman bilirkişi raporuna göre dava konusu olan, paftasında yol olarak bırakılan krokide (D) harfi ile gösterilen taşınmaz, 1951 tarihli memleket haritasında yeşil alanda gözüküyor ise de, memleket haritasının düzenlendiği 1949 çekim tarihli hava fotoğraflarında açık alan olarak gözüktüğü, üzerinde orman ağaç ve ağaçcıkları ile toprağı orman toprağı niteliğinde olmayan orman içi açıklığı niteliğinde bulunmayıp, sonuçta orman sayılmayan yerlerden olduğu anlaşıldığından, davacı ... Yönetiminin davasının reddine karar verilmesi gerekirken, aksine düşüncelerle yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 07/02/2012 günü oybirliği ile karar verildi.
