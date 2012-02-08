@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/11507 E. , 2012/1175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : Sanıkların lehine olduğu değerlendirilerek, 765 sayılı TCK'nun 525/b, 62. maddeleri uyarınca, 2'şer yıl 6'şar ay hapis cezası ile cezalandırılmasına,
+
+Sanıkların önceden hazırladıkları tertibatla ATM'de işlem yapmaya gelen kişilere ait bankamatik kartının ATM’ye sıkışmasını sağlayıp cihazın yanlış işlemesi sonucu menfaat elde etmeye kalkışmalarından ibaret eylemlerinin suç tarihinde yürürlükte ve lehe olan 765 sayılı TCK'nun 525/b-2. maddesinde öngörülen bilişim suçuna teşebbüs suçunu oluşturduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen değişen vasfına göre “bilişim ” suçunun yasada gerektirdiği cezanın türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli zamanaşımının, kesici son usuli işlem olan mahkumiyet kararının verildiği 09.11.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 08.02.2012 gününde oybirliği ile karar verildi.
