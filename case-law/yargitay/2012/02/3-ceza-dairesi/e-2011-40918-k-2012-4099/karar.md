@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/40918 E. , 2012/4099 K.
+
+"İçtihat Metni"
+Kasten yaralamaya teşebbüs suçundan sanık ... ...'un;5237 sayılı Türk Ceza Kanununun 86/2-3-e-son,35,62/1,52/2.(üçer kez) maddeleri gereğince üç kez 740 Türk Lirası adli para cezası ile cezalandırılmasına dair Niğde 2.Asliye Ceza Mahkemesinin 29.06.2011 tarihli ve 2011/64-396 sayılı kararına karşı Adalet Bakanlığı'nın 03.10.2011 tarih ve 2011/12246-50395 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 23.11.2011 tarih ve 2011/345983 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Kayden 02.12.1992 doğumlu olup,suçun işlendiği 24.08.2010 tarihinde 18 yaşını ikmal etmediği anlaşılan sanık hakkında tayin olunan cezalardan,5237 sayılı Türk Ceza Kanununun 31/3.maddesi gereğince indirim yapılmamış bulunulmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nun 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden Niğde 2.Asliye Ceza Mahkemesinin 29.06.2011 tarih ve 2011/64-396 sayılı kararının 5271 sayılı CMK'nun 309. maddesinin 4. fıkrasının (d) bendi uyarınca BOZULMASINA, sanık hakkında 5237 sayılı Türk Ceza Kanununun 31/3.maddesi gereğince cezasından 1/3 oranında indirim yapılarak sonuç olarak ayrı ayrı 3 kez 500 Türk Lirası adli para cezası ile cezalandırılmasına;hükmün diğer bölümlerinin AYNEN KORUNMASINA, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.02.2012 gününde oybirliğiyle karar verildi.
