@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2011/6202 E. , 2012/1298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Davalı ...’a gerekçeli karar 7201 sayılı Tebligat Yasasının karar tarihi itibari ile yürürlükte bulunan 35. maddesine göre tebliğ edilmiş ise de bu tebligat usulüne uygun değildir. Zira sözü edilen maddede "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve yeni adres tebliğ memurunca da tespit edilemediği takdirde tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi, tebliğ tarihi sayılır. Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır" hükmünü içermektedir. Oysa adı geçen davalıya dava dilekçesine dair tebligatın şahsın adresten ayrıldığından bahisle iade edilmesi üzerine Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmış ise de adres araştırması yapılmadan tebligat çıkarılmıştır. Bu nedenle adı geçen davalının adresinin 6099 sayılı kanun ile Tebligat Kanunu'nda yapılan değişiklikler dikkate alınmak suretiyle usulüne uygun şekilde araştırılarak gerekçeli kararın tebliği ile temyiz süresinin beklenilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.02.2012 gününde oybirliğiyle karar verildi.
