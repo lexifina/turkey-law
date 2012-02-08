@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/10877 E. , 2012/1239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Sanık ... hakında; 213 sayılı VUK'nun 359/b-1, TCK.nun 62/1, 51-3, 53 (15 ay hapis cezası, erteleme, 1 yıl 3 ay denetim süresi, hak yoksunluğu)
+Sanık ... hakkında; 213 sayılı VUK'nun 359/b-1, TCK.nun 53 (18 ay hapis, hak yoksunluğu)
+
+İstinabe yoluyla savunması alınan sanık ...'e sorgusundan önce, ifadesini esas mahkemesi huzurunda vermek isteyip istemediği sorulmamış ise de, savunma öncesi yasal hakları anlatılan sanığın “savunmamı şimdi yapacağım” şeklindeki beyanı, sanık ... hakkında kurulan hükme yönelen bir temyiz talebinin bulunmaması, sanıkların ticari bir faaliyetlerinin bulunmadığının belirlenmiş olması, kullanmanın suçun unsuru olmaması, Vergi Suçu Raporu ve Vergi Tekniği Raporunda suça konu faturaların incelenerek özetinin tutanağa geçirilmesi ve yasal şartları taşıdığının belirtilmesi karşısında; tebliğnamenin 2, 3 ve 4. bentlerindeki bozma düşüncelerine iştirak edilmemiş, sanıklar hakkında iddianamede belirtilen defter ve belgeleri gizlemek suçundan açılan dava hakkında mahkemesince bir hüküm kurulması mümkün görülmüştür.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar ... ve ...'in yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Adli Emanetin 2006/1211 sırasında kayıtlı suça konu 410 adet sahte belgenin dosyada delil olarak saklanması yerine TCK’nun 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK’nun 54. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine “Adli Emanetin 2006/1211 sırasında kayıtlı suça konu 410 adet sahte belgenin dosyada delil olarak saklanmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.02.2012 gününde oybirliği ile karar verildi.
