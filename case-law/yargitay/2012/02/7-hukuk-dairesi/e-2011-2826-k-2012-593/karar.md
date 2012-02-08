@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2826 E. , 2012/593 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 2424 parsel sayılı 4400 m2 yüzölçümündeki taşınmaz malikinin kim olduğu bilinemediğinden dolayı davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve paydaşları tapu kaydına ve kazardırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... mirasçıları ve paydaşları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava konusu 2424 parsel sayılı taşınmazın davacılar ... ve paydaşlarının tutunduğu, Teşrisani 933 tarih 173 sayılı sicilden gelen 18.10.1949 tarih 62 sayılı tapu kaydı kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08.02.2012 gününde oybirliği ile karar verildi.
