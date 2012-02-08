@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2011/14490 E. , 2012/1468 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 07/04/2010 gün ve 2010/4061-4602 sayılı bozma kararında özetle: “Eksik araştırmaya dayalı hüküm kurulamaz. Bu nedenle; öncelikle çekişmeli taşınmazın bulunduğu yerde orman kadastrosu yapılıp yapılmadığı sorularak yapılmış ise bu orman kadastrosuna ilişkin tutanak ve haritalar ile komşu parsellerin tesbit tutanakları ve var ise dayanağı olan tapu ve vergi kayıtları, en eski tarihli memleket haritaları, hava fotoğrafları ve Amenajman planları getirtilmeli, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek bir mühendis ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmesi; zilyetlik tanıkları dinlenip, taşınmazın öncesi itibariyle niteliğinin ne olduğu, kime ait olduğu, zilyetliğin nasıl başladığı, ne kadar süre ile ne şekilde devam ettiği, ekonomik amaca uygun olup olmadığı tanıkların bilgi ve görgülerinin hangi eylemli olaylara dayandığı belirlenmeli ve oluşacak sonuç çerçevesinde bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın REDDİNE, çekişmeli ... köyü 142 ada 94 parsel sayılı taşınmazın tesbit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir..
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/02/2012 gününde oybirliği ile karar verildi.
