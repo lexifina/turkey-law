@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2011/17436 E. , 2012/1524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza yönelik el atmanın önlenmesi ve kal, birleşen karşı dava ise 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaza yönelik el atmanın önlenmesi ve kal, birleşen karşı dava ise 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece el atmanın önlenmesi ve kal davasının kabulüne, kamulaştırma bedelinin tespiti ve tescile ilişkin davanın ise konusuz kalması nedeniyle bu dava hakkında hüküm kurulmasına yer olmadığına karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki kanıt ve belgelere, kararın dayandığı gerekçelere göre el atmanın önlenmesi ve kal davasının kabulüne, kamulaştırma bedelinin tespiti ve tescile ilişkin dava hakkında hüküm kurulmasına yer olmadığına, karar verilmesinde bir isabetsizlik görülmemiştir.Bu nedenle davalı idare vekilinin temyiz itirazları yerinde değildir.Ancak;
+İdare tarafından açılan kamulaştırma bedelinin tespiti ve tescile ilişkin dava hakkında idarenin kamulaştırma işleminden vazgeçmesi sebebiyle konusuz kaldığı gerekçesiyle hüküm kurulmasına yer olmadığına karar verilmesine rağmen kendisini vekille temsil ettiren davacı-karşı davalı ... lehine bu davalar kapsamında vekalet ücretine hükmedilmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının sonuna ayrı bir bent olarak (Davacı-karşı davalı) ... kendisini vekille temsil ettirmiş olduğundan kamulaştırma bedelinin tespiti ve tescile ilişkin dava yönünden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1100-TL vekalet ücretinin idareden alınarak davacı-karşı davalıya verilmesine,) ibaresinin yazılmasına
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine, davalı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 08.02.2012 gününde oybirliğiyle karar verildi.
