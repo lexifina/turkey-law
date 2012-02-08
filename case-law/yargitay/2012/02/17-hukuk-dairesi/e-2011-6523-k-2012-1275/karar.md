@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2011/6523 E. , 2012/1275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin yetkisizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan bozma ilamında, davanın ...prim alacaklarının tahsilini sağlamaya yönelik olarak yapılmış takipler sonucu açılan 6183 sayılı Yasanın 24 ve devamı maddelerine ilişkin tasarrufun iptaline ilişkin olduğu, 506 sayılı ...nun 80/7 maddesi uyarınca S.S.K. prim ve diğer alacaklarının tahsili için 6183 sayılı kanuna göre borçlular hakkında yapılan takipler nedeniyle S.S.K tarafından açılan tasarrufun iptali davalarına alacaklı sigorta müdürlüğünün bulunduğu yer (il) iş mahkemesinde bakılması gerektiği, Mahkemece, bu davalara bakmakla görevli mahkemenin iş mahkemesi olduğu nazara alınarak görevsizlik kararı verilmesi gerekirken yazılı şekilde karar verilmesinin doğru olmadığına değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda mahkemenin görevsizliğine ve yetkisizliğine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, alacaklı sigorta müdürlüğünün Yalova İlinde bulunmasına, tasarrufun iptali davalarında taşınmazın bulunduğu yer mahkemesinin kesin yetkisinden bahsedilemeyeceğine ve kararda yazılı diğer gerekçelere göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 8.2.2012 gününde oybirliğiyle karar verildi.
