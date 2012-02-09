@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/16774 E. , 2012/2836 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 19. İcra Hukuk Mahkemesi
+TARİHİ : 23/02/2011
+NUMARASI : 2010/1966-2011/270
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Şikayetçi borçlu adına çıkartılan satış ilanı tebliğ işleminin 7201 Sayılı Tebligat Kanunu'nun 21. maddesine göre yapıldığı yazılı olmasına rağmen Tebligat Tüzüğünün 28. maddesinin uygulanmadığı görülmüştür. Tüzüğün anılan maddesine göre, adresinde neden bulunmadığı tevziat saatinden sonra adrese dönüp dönmeyeceği hususu komşu, kapıcı, yönetici, zabıta amir ve memurları vs. gibi kimselerden sorulmalı, tevziat saatinden sonra adrese gelindiğinin tespit edilmesi ve bunun tebligat parçasına yazılıp ilgilisine imza ettirilerek belgelendirilmesi halinde 21. maddeye göre tebligat yapılabilir.
+Borçluya satış ilanının tebliğine ilişkin işlemde muhtara isim, mühür ve imzasıyla teslim edilen evrak, tebliğ memurunun imzası ile tevsik edilmişse de, borçlunun nerede olduğunun kimden soruşturularak tespit edildiği ve bu kişinin açık kimliğinin ne olduğu tebliğ mazbatasında açıklanmamıştır. Yine adı geçenin bunu onaylayan imzası da alınmamıştır. Böylece bu yönler onamsız kalmıştır. Dolayısıyla, tebliğ memurunun gerçekten muhatabın adresine gittiği ve fakat bulamadığı belgelenmemiş, yapılan işlem tebliğ memurunun soyut beyanından ibaret kalmıştır. Bu durumda, borçlu adresine çıkarılan ödeme emrinin usulüne uygun şekilde tebliğ edilmiş olduğunun kabulüne olanak yoktur. ( Hukuk Genel Kurulu'nun 18.4.2001 tarih, 2001/6-386 esas, 2001/389 karar sayılı ve 22.12.2004 tarih 2004/12-765 E, 2004/730 K. sayılı kararları)
+Somut olayda komşunun ismi tesbit ve tevsik edilerek imzası alınmadığı gibi, imzadan imtina ettiğine dair bir şerh de bulunmadığından anılan tebligat bu haliyle usulsüzdür. İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Dairemiz süregelen içtihatlarında da belirtildiği üzere satış ilanının borçluya hiç tebliğ edilmemesi veya usulsüz tebliğ edildiğinin tesbiti durumu başlı başına ihalenin feshi nedeni sayılacağından şikayetin kabulü ile ihalenin feshi yerine yazılı şekilde istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 09/02/2012 gününde oybirliğiyle karar verildi.
