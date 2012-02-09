@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/3980 E. , 2012/1303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 350/3- son maddesine göre 1 yıl hapis cezası ve tutukluluğun mahsubuna, belgenin dosyada delil olarak saklanmasına dair.
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin suça konu pasaportun kullanıldığı Aralık 2004 olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle hakkında 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulama koşulları bulunmayan sanık hakkında; toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebebin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece suç tarihinde yürürlükte olan 765 sayılı TCK ile 5237 sayılı Türk Ceza Kanununun somut olaya ilişkin ilgili bütün hükümleri ayrı ayrı tatbik olunarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş, sanık hakkında erteleme ve seçenek yaptırımların uygulanmama gerekçeleri gösterilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 09.02.2012 gününde oybirliğiyle karar verildi.
