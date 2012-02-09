@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5005 E. , 2012/611 K.
+
+"İçtihat Metni"
+Bilirkişi incelemesinden sonra geri alındığı anlaşılan davalı derneğe ait tüzük ile derneğin defter ve belgelerinin, üyeliğine son verilen kişilerin yönetim kurulu kararına itirazları söz konusu ise itiraz dilekçelerinin 15.11.2009 günü genel kurul toplantısına ilişkin genel kurul kararı ve çağrı belgeleri, hazurun cetveli ile toplantı tutanağının tamamının davalı dernekten getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.02.2012 tarihinde oybirliğiyle karar verildi.
