@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13336 E. , 2012/1270 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 350/1-son, 59, 647 sayılı Kanunun 6. mad. göre 10 ay hpc ve erteleme
+
+Hükme dayanak yapılan ve birçok sayfası dosya içinde bulunmayan 16.11.2005 tarihli ekspertiz raporunun 161. sayfasındaki değerlendirme de üzerlerinde inceleme yapılan birçok araç ruhsatları ile ilgili olarak arka yüzlerinde “T.C. İÇİŞLERİ BAK. EMNİYET GN. MÜDÜRLÜĞÜ” içerikli mühür izi basılı ruhsatlar ve arka yüzlerinde sadece metal bir para veya başka bir cisimle oluşturulmuş ruhsatların görevlilerin yapacakları kontrollerde basılı bulunan mühür izlerinin sahteliğinin ilk nazarda ve kolaylıkla dikkati çekeceğinden iğfal kabiliyetine haiz olmayacakları diğer ruhsatlarda ise mühür izi taklidi ve imza sahteciliği yoluyla yapılan sahteciliklerin iğfal kabiliyetine haiz olduğunun belirtilmesi ve suça konu belgenin ise hangi değerlendirme kapsamında olduğunun da açıkça gösterilmemesi karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdir ve tayini hakime ait olup suça konu ruhsatname aslı celp edilerek belgede bu konuda gözlemde bulunulmadan, aldatma yeteneğinin ne şekilde oluştuğu karar yerinde de açıklanıp tartışılmadan ve denetime olanak sağlayacak şekilde aslı dosya içinde bulundurulmadan eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 09.02.2012 gününde oybirliğiyle karar verildi.
