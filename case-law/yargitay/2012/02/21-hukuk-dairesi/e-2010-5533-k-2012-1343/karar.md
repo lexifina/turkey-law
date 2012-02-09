@@ -1,0 +1,15 @@
+(Kapatılan)21. Hukuk Dairesi 2010/5533 E. , 2012/1343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, meslek hastalığı sonucu ölümünden doğan manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, meslek hastalığı sonucu öldüğü iddia edilen sigortalının hak sahipleri olan davacıların manevi tazminat istemine ilişkindir.
+Mahkemece, 10/12/1991 tarihinde meslek hastalığı nedeniyle malül kaldığı anlaşılmasına rağmen murisin 10 yıllık zamanaşımı süresi içerisinde davalı aleyhine manevi tazminat davası açmadığı, meslek hastalığı sonucu ölüm nedeniyle açılacak manevi tazminat davalarında zamanaşımı süresi ölüm tarihinden itibaren işlemeye başlayacak ise de, dava konusu somut olayda davacıların murisinin meslek hastalığını ve iş gücü kaybı oranını öğrendiği tarihten itibaren 10 yıllık süre içerisinde bu hakkını kullanmadığı gerekçesi ile zamanaşımı nedeniyle davanın reddine karar verilmiştir.
+Hak sahibi olan davacıların manevi tazminat talebi, sigortalının meslek hastalığından kaynaklanan maluliyetine değil, meslek hastalığı nedeniyle ölümüne dayanmaktadır. Bu nedenle somut olayda zamanaşımı gerçekleşmemiştir. ... Meslek Hastalıkları Hastanesi'nin 10.12.1991 tarihli raporuna göre sigortalının rapor tarihi itibariyle meslek hastalığı nedeniyle maluliyet oranı % 20.39 ise de, davacıların murisi olan sigortalı Ahmet Baki Çakıryıldız'ın ölüm nedeninin meslek hastalığı olup olmadığı mahkemece yeterince araştırılmamış ve tartışılmamış, sonuç itibariyle zamanaşımının geçmesi nedeniyle davanın reddine karar verilmiştir.
+Bu yönüyle davanın yasal dayanağı 5510 sayılı Yasa'nın 95. maddesidir. Anılan madde gereğince sigortalının meslek hastalığı nedeniyle vefat edip etmediği yönünde Yüksek Sağlık Kurulu’ndan rapor alınmalı, alınan rapor Sosyal Güvenlik Kurumu’nu bağlayıcı nitelikte ise de, diğer ilgililer yönünden bir bağlayıcılığı olmadığından Yüksek Sağlık Kurulu Kararına itiraz edilmesi halinde inceleme Adli Tıp Kurumu aracılığıyla yaptırılmalıdır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28.06.1976 günlü, 1976/6-4 sayılı Kararı da bu yöndedir.
+Yapılacak iş, sigortalının ölümünün meslek hastalığı sonucu meydana gelip gelmediği konusunda, Yüksek Sağlık Kurulu'ndan, bu rapora itiraz edilmesi halinde Adli Tıp Kurumu’ndan rapor alınarak sonuca gitmektir. Davacı tarafın itirazları dikkate alınmadan ve yasal prosedür işletilmeden, yanılgılı değerlendirme ve eksik araştırma ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, 09/02/2012 gününde oybirliğiyle karar verildi.
