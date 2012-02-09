@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/21 E. , 2012/375 K.
+
+"İçtihat Metni"
+
+Örgüte bilerek yardım etme ve gizliliğin ihlali suçundan sanık ...'un yapılan yargılanması sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanığı ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 5. Asliye Ceza Mahkemesinin 2010/448 Esas sayılı dava dosyası ile ... 4. Ağır Ceza Mahkemesinin 2011/150 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak ... Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 4. Ağır Ceza Mahkemesi yerine kurulan ... 21. Ağır Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/02/2012 tarihinde oybirliğiyle karar verildi.
