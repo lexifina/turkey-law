@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/2632 E. , 2012/1691 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+İnceleme konusu karar, Vergi Dairesi Müdürlüğü hakkında 6183 sayılı Yasanın 79. maddesine dayalı olarak açılan ve Asliye Hukuk Mahkemesince verilen menfi tespit isteğine ilişkin olup; Yargıtay Kanununun 14.maddesi uyarınca, davanın temyiz incelemesi Yargıtay 4.Hukuk Dairesinin işbölümü alanı içine girmektedir. Ancak, dosyanın Yargıtay 4. ve 17. Hukuk Daireleri tarafından davaya ilişkin temyiz incelemesinin işbölümü alanlarına girmediği yönündeki karar üzerine Dairemize gönderildiği; 27.01.2011 tarih ve 2 sayılı Yargıtay Başkanlar Kurulu kararının ise, dairelerce görevsizlik kararı verildiğinde, üçüncü dairece başka bir daireye gönderme kararı verilmeden, dosyanın doğrudan Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gereğini öngördüğü gözetilerek; görevli Dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Hukuk Daireleri Başkanlar Kurulu'na verilmek üzere Yargıtay Yüksek Birinci Başkanlığına GÖNDERİLMESİNE, 09.02.2012 gününde oybirliğiyle karar verildi.
