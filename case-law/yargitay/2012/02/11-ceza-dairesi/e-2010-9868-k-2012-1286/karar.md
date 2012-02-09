@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/9868 E. , 2012/1286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunmak
+HÜKÜM : 765 sayılı TCK'nun 343/2, 80. maddeleri gereğince 10 ay hapis cezası,
+
+Gerekçeli karar başlığında hatalı gösterilen suç tarihinin, sanığın sahte kimlikle cezaevinden tahliye olduğu 09.09.2004 tarihine kadar başkasının kimlik bilgilerini kullanması nedeniyle suçun en son olarak işlendiği kabul edilen 09.09.2004 olarak mahkemesince düzeltilmesi olanaklı görülmüştür.
+Daha önce kasıtlı suçtan mahkûmiyeti bulunan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi ile azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın takdiri indirim nedeninin uygulanması gerektiğine, cezanın paraya çevrilip ertelenmemesinin yasaya aykırı olduğuna, lehe yasanın usule uygun biçimde belirlenmediğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.02.2012 gününde oybirliğiyle karar verildi.
