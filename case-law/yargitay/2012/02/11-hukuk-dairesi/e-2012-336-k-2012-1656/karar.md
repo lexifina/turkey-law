@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/336 E. , 2012/1656 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy 2. Asliye Ticaret Mahkemesi’nce verilen 04.11.2009 gün ve 2007/374-2009/850 sayılı kararı onayan Daire’nin 16.11.2011 gün ve 2010/3437-2011/15233 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı Yapı Kredi Bankasının Pendik E-5 Şubesindeki hesabından internet yoluyla her seferinde 5.800 TL olmak üzere toplam 29.000 TL nakit çekildiğini, bu paranın 25.891 TL'nin çeşitli hesaplara aktarıldığnı, kalan 3.109 TL' nin müvekkilinin hesabına tekrar yatırıldığını ileri sürerek, bu meblağın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu olayda müvekkili bankanın bir kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, kural koyucu ve üstün taraf olan davalı bankanın güncel teknoloji ile internet yoluyla dolandırıcılık olaylarına engel olunabilecek tek kullanımlık şifre uygulamasını zorunlu tutarak bu uygulamaya geçmemesinden dolayı kusurlu olduğu gerekçesiyle davanın kısmen kabulüne dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 16.11.2011 tarihli kararı ile onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 09.02.2012 tarihinde oybirliğiyle karar verildi.
