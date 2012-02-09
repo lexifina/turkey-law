@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2010/13220 E. , 2012/1828 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, Kurum’a prim borcu bulunmadığının tespiti istemiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, sigortalı olarak bildirilenler dışında çalışan olmadığı halde, Kurum tarafından, çalıştığı bildirilmeyenlerin varlığı esas alınarak, 2006 yılı, 2 ila 9. aylar için çıkarılan eksik prim nedeniyle borçlu olmadığının tespitini istemiş; Mahkemece, Kurum işlemine esas tutanağın yasaya uygun olmadığı gerekçesi ile, davanın kabulüne karar vermiştir.
+Uyuşmazlık konusu dönemde yürürlükte bulunan 506 sayılı Yasanın 79. maddesinde, “Fiilen veya iş yeri kayıtlarından tespit edilecek her türlü bilgiden ya da kamu kuruluşları tarafından düzenlenen belge veya alınan bilgilerden çalıştığı tespit edilen sigortalılara ait olup, bu Kanun uyarınca Kuruma verilmesi gereken belgelerin yapılan tebligata rağmen bir ay içinde verilmemesi veya noksan verilmesi halinde, bu belgeler Kurumca re’sen düzenlenir ve muhteviyatı sigorta primleri Kurumca tespit edilerek işverene tebliğ edilir.
+İşveren, tebliğ edilen prim borcuna karşı tebliğ tarihinden itibaren bir ay içinde ilgili Kurum ünitesine itiraz edebilir. İtiraz tahsilatı, durdurur. İtirazın reddi halinde, işveren kararın tebliğ tarihinden itibaren bir ay içerisinde yetkili mahkemeye başvurabilir.” düzenlemesine yer verilmiştir.
+Davaya konu somut olayda; Jandarma Komutanlığı tarafından işyerinde çalıştığı halde sigorta bildirimi yapılmadığı belirtilen ondört kişi için düzenlenen 06.11.2006 tarihli tutanak esas alınarak, Kurum tarafından prim borcu çıkarılıp, davacıya tebliğ edildiği; davacının, süresinde yaptığı itirazın, Kurum komisyonu tarafından reddine ilişkin kararın, davacıya 01.03.2010 tarihinde tebliğ edildiği, davacının süresinde işbu davayı açtığı görülmüştür.
+Mahkemece, Jandarma Komutanlığı'nın denetim yetkisi bulunmadığı ve sözü edilen denetime istinaden tahakkuk ettirilen idari para cezalarının idare mahkemesince iptal edilmiş olması, sigortalıların da tutanakta imzasının bulunmaması nedeniyle davanın kabulüne karar verilmişse de; verilen hüküm eksik inceleme ve araştırmaya dayalıdır.
+Mahkemece, tutanağı tanzim eden görevlilerin ve sigortalı olarak çalıştığı belirtilen şahıslardan tespit edilebilenlerin beyanlarına başvurulmalı, denetimin ne şekilde gerçekleştirildiği..... sorulmalı, tüm deliller toplandıktan sonra hasıl olacak neticeye göre karar verilmelidir.
+Mahkemece, eksik inceleme ve araştırma neticesi karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09.02.2012 gününde oybirliğiyle karar verildi.
