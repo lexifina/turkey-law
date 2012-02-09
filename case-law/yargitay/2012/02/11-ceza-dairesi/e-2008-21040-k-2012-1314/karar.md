@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21040 E. , 2012/1314 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1 ve 59/2. maddeleri gereğince 1 yıl 8 ay hapis cezası
+
+Sanık ... ile kardeşi ...'ın ortak olup münferiden temsile yetkili oldukları Birmaş Limited Şirketi'ne peynir satan mağdurun, satış bedeli olarak aldığı çekin kendisinin huzurunda sanık tarafından, kardeşi ...'in şahsi çek hesabından onun adına keşide edildiğini bildiği, hatta sebebini sorduğunda sanığın kardeşi adına çek düzenleme yetkisinin bulunduğunu bildirmesiyle çeki bu haliyle kabul ettiği, sanığın suça konu çeki keşide ettikten sonra ortağı ve yetkilisi olduğu Birmaş Limited Şirketi adına ciro da yaparak mağdura verdiği, yargılama sırasında tanık sıfatıyla ifadesi alınan ...'ın da kendisinin şahsi çek hesabından çek keşide edebilmesi hususunda daha önceden kardeşi sanığa sözlü olarak yetki verdiğini, şirketlerine ait çek bulunmadığı zaman sanığın kendisinin çek hesabından benzer şekilde çekler tanzim ettiğini, alışveriş yaptıkları esnafın da bu durumu bildiğini belirtmesi karşısında, yüklenen "resmi evrakta sahtecilik suçunun" yasal unsurlarının ne şekilde oluştuğu karar yerinde tartışılıp açıklanmadan yetersiz gerekçeyle yazılı şekilde mahkumiyet hükmü tesis edilmesi;
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.02.2012 gününde oybirliği ile karar verildi.
