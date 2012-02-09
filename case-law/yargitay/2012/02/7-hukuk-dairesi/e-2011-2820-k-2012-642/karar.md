@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2820 E. , 2012/642 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 169 ada 106 parsel sayılı 52.96 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davalılar ... ve ... adlarına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 169 ada 106 parsel sayılı taşınmaz üzerinde tespit gününde davacı ... yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen ekonomik amacına uygun ve iktisap sağlayan süreye ulaşan kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,75 TL harcın davacı ...'dan alınmasına, 09.02.2012 gününde oybirliği ile karar verildi.
