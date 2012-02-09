@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/12320 E. , 2012/1843 K.
+
+"İçtihat Metni".... adına Av. ... ile 1..... adına Av. ... 2-... adına Av. ... İhbar Olunanlar; 1-.... adına Av. ... 2-... 3-.... 4-... aralarındaki dava hakkında .... verilen 22.04.2010 günlü ve 1320/139 sayılı hükmün, temyizen incelenmesi .... Başkanlığı ve davalılardan..... avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Trafik kazasına karışan .... plakalı araca ait aracı sigortalayan sigorta şirketinin ve poliçe numarasının, aracın kayıtlı olduğu ...., araç maliki ...ve .... sorularak, tespit edilen numaraya göre, poliçe sigorta şirketinden celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın dosyanın mahalline GERİ ÇEVRİLMESİNE, taraf vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 09.02.2012 gününde oybirliğiyle karar verildi.
