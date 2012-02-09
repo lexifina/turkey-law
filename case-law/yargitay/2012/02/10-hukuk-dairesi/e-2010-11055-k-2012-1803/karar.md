@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/11055 E. , 2012/1803 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... adına Av.... aralarındaki dava hakkında ... 2. İş Mahkemesince verilen 25.06.2010 günlü ve 209/472 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, 6100 sayılı Hukuk Muhakemeleri Kanunun 297. maddesindeki (Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 388. maddesindeki) unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.02.2012 gününde oybirliğiyle karar verildi.
