@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2012/1887 E. , 2012/1771 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava rücuan tazminat istemine ilişkindir.
+Mahkeme, isteğin bir kısmını hüküm altına almıştır.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya yapılan sosyal sigorta yardımları sonucu uğranılan Kurum zararının tahsili istemine ilişkin olup; Mahkemece, hükme esas alınan kusur raporunda; davalı işveren ve sigortalının kusur oranlarının oluşa ve iş güvenliği mevzuatına uygun olarak saptandığı anlaşılmış ise de, davalı işverenin sorumluluğunu gerektiren ilk peşin değer belirlenirken sosyal yardım zammının dahil edilmemiş olması isabetsiz bulunmuştur.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyize dair hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hükmün fıkrasının silinerek, yerine, “Davacının davasının kısmen KABULÜ ile 1-)5.415,25 TL gelirin onay tarihinden itibaren, 1,15 TLtedavi giderinin sarf tarihinden itibaren Yasal faiziyle davalıdan alınarak davacıya verilmesine, 2-)Kendisini vekille temsil ettiren davacı lehine 1.000 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, 3-)Harçlar Kanunu uyarınca alınması gerekli 292,48 TL karar ve ilam harcının davalıdan tahsili ile hazineye irat kaydına, 4-)Bu dava nedeniyle yapılan 40,50 TL yargılama giderinin 17,63 TL'sinin davalıdan alınarak davacıya verilmesine” yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 09.02.2012 tarihinde oybirliğiyle karar verildi.
