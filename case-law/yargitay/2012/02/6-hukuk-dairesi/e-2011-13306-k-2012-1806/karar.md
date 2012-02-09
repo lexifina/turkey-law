@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2011/13306 E. , 2012/1806 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacaklı tarafından İ.İ.K.nun 121. maddesi uyarınca icra mahkemesi tarafından verilen yetki belgesine dayalı olarak açılmış bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece, satış yoluyla ortaklığın giderilmesine karar verilmesi üzerine hüküm, davalılardan Kazım Koyuncu tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, delillerin taktirinde bir isabetsizlik bulunmamasına ve satışın umum arasında açık artırma yoluyla yapılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir
+Ancak mahkemece satış bedelinden borçlu ortak hissesine düşecek miktarın icra dosyasına gönderilmesine ve satış işlemlerinde borçlu ortak ...'nun kayyım tarafından temsil edilmesine karar verilmesi doğru değilse de, bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasından satış bedelinden borçlu ortak hissesine düşecek miktarın icra dosyasına gönderilmesi ile ilgili 4. bendin ve satış işlemlerinde borçlu ortak ...'nun kayyım tarafından temsil edilmesi ile ilgili 7.bendin kaldırılarak hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 09.02.2012 tarihinde oybirliğiyle karar verildi.
