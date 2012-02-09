@@ -1,0 +1,22 @@
+(Kapatılan)21. Hukuk Dairesi 2010/6602 E. , 2012/1320 K.
+
+"İçtihat Metni"İNCELENEN KARARIN
+MAHKEMESİ : .... 2. İş Mahkemesi
+
+Davacı, davalı Kurum tarafından gönderilen ödeme emrinin zamanaşımına uğraması nedeniyle iptali gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi .. tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının üst düzey yönetici olduğundan bahisle gönderilen prim ve gecikme zammına dayalı bulunan ödeme emirlerinin iptali istemine ilişkindir.
+Yerel mahkemece, davanın 6183 sayılı Kanun'un 102. maddesine göre 5 yıllık zamanaşımı süresi dolduğundan davanın kabulü ile çıkartılan ödeme emirlerinin iptaline karar verilmiştir.
+Davanın yasal dayanağını 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 58. maddesi oluşturmaktadır. Anılan madde ile Kurum alacakları için 6183 sayılı Kanun'un 55. maddesi hükmü uyarınca düzenlenip tebliğ edilen ödeme emirlerine karşı 7 gün içerisinde dava açabilme olanağı bulunmaktadır.
+Ödeme emrinin iptali istemine ilişkin olarak anılan maddeye dayalı açılacak dava “menfi tespit” niteliğinde olup, “böyle bir borcu olmadığı” veya “kısmen ödendiği” veya “zamanaşımına uğradığı” iddiaları dışında başka bir itiraz nedeni ileri sürülemeyecektir.
+İtiraz davası için öngörülen 7 günlük sürenin hak düşürücü nitelikte olduğu konusunda kuşku bulunmamaktadır (Yargıtay Hukuk Genel Kurulunun 10.4.2001 gün ve 2002/21-201-297, 24.3.2004 gün ve 2004/10164-170 sayılı kararları). Hak düşürücü süre, niteliği itibariyle bir itiraz olup sonuçlarını kendiliğinden meydana getirir, re'sen göz önünde tutulmalıdır.
+Kamu alacağına ilişkin olarak anılan madde kapsamında öngörülen menfi tespit davası dışında, yeni ve ayrı bir menfi tespit davası açılmasına anılan kanun hükümleri cevaz vermemektedir. Zira, tahsil edilmesi istenen alacak, kamu alacağı niteliğinde imtiyazlı olup sürüncemede kalması önlenerek, hızla tahsili sağlanmak istenmektedir. 6183 sayılı Kanun'da, İcra ve İflas Kanunu'nun 72. maddesine koşut bir hükme yer verilmemiş bulunması karşısında, yasada öngörülen 7 günlük itiraz süresini geçiren kamu alacağı borçlusu, aynı konuda yeni bir menfi tespit, istirdat davası açamayacaktır (Yargıtay Hukuk Genel Kurulunun 26.04.2006 gün ve 2006/21-198 Esas, 249 Karar sayılı Kararı).
+6183 sayılı Kanun ile menfi tespit davasına, “Üçüncü şahıslardaki menkul malların, alacak ve hakların haczini” düzenleyen 6183 sayılı Kanun'un 5479 sayılı Kanun ile değişik 79. maddesinde üçüncü şahıslar yönünden yer verilmiş ise de, bu olanak, kamu alacağı borçluları yönünden tanınmamıştır.
+Yukarıda açıklanan maddi ve yasal olgular dikkate alındığında; ödeme emrinin iptaline yönelik eldeki davanın hak düşürücü süre içerisinde açılıp açılmadığının öncelikle belirlenmesi, hak düşürücü sürede açılmadığının saptanması halinde esasa yönelik inceleme yapılmaksızın davanın anılan nedenle reddine karar verilmesi, hak düşürücü süre içerisinde olduğunun belirlenmesi halinde ise 6183 sayılı Kanun'un 58. maddesinde belirtilen sınırlı itiraz nedenleri dikkate alınarak yapılacak inceleme ve değerlendirme sonucunda karar verilmesi gerekmektedir.
+Somut olayda davacının dava konusu yaptığı 2009/18 ve 2009/19 takip sayılı ve 16/09/2009 tarihli ödeme emirlerinin 25/09/2009 tarihinde usulüne uygun biçimde davacıya tebliğ edildiği dosya içerisindeki tebligat parçasından anlaşılmaktadır. Dava ise 08/03/2010 tarihinde açılmıştır. Bu duruma göre 6183 sayılı Yasa'nın 58. maddesindeki hak düşürücü sürenin geçirilmesinden sonra davanın açıldığı anlaşıldığından 2009/18 ve 2009/19 sayılı takip dosyasından gönderilen ödeme emrine yönelik davanın hak düşürücü süre yönünden reddi gerekirken yazılı gerekçeyle kabulüne karar verilmesi usul ve yasaya aykırı olmuştur.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 09/02/2012 gününde oybirliğiyle karar verildi.
