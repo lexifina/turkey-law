@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/1357 E. , 2012/361 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ..., ..., ..., ..., ... , ..., ..., ... , ..., ..., ..., ..., ..., ..., ..., ... , ..., ... ve ... haklarında kasten adam öldürme ve bu suça iştirak, kasten adam öldürmeye teşebbüs, nitelikli yaralama, suç delillerini yok etme, gizleme veya değiştirme ve suçluyu kayırma suçlarından ... Ağır Ceza Mahkemesinde görülmekte olan 2012/1 Esas sayılı kamu davasının CMK.nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 01.02.2012 günlü ve B.03.0.CİG.0.00.00.07-104-0061-2012/199/3996 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 07.02.2012 günlü ve ND/2012-39630 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK.nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2012/1 Esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 09.02.2012 tarihinde oybirliğiyle karar verildi.
