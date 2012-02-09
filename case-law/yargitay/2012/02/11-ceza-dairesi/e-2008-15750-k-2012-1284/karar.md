@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/15750 E. , 2012/1284 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1 ve 59/2. maddelerine göre 2 yıl 6 ay hapis cezası.
+
+Ceza süresi itibariyle 5728 sayılı Yasayla değişik CMUK'nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı bir sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübutun bulunmadığına, suçun unsurları yönünden oluşmadığına, soruşturmanın eksik yapıldığına, cezanın teşdiden hükmolunmasının isabetsiz olduğuna, lehe yasanın hatalı tespit edildiğine, tecil ve paraya çevirme hükümlerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.02.2012 gününde oybirliğiyle karar verildi.
