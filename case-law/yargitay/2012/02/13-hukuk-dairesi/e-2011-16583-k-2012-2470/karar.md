@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/16583 E. , 2012/2470 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... İnş. Taah. Mah. Güv. Tem. Hiz. ve Gıda Mad. Tabilot Orman Tarım Hayvan San. Tic. Ltd. Şti. vekili avukat ... ... aralarındaki dava hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 22.6.2010 gün ve 34-217 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Yargıtay ilamı ve davacının karar düzeltme dilekçesi davalı asile Tebligat Kanununun 35.maddesine göre tebliğ edilmiştir.Tebligat Kanununun 11/1. maddesinin 1.cümlesinde “Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır.” hükmü düzenlenmiştir.Dosyada davalı şirketin vekili bulunduğu halde davalı asile yapılan tebligat usul ve yasaya aykırıdır.Mahkemece Yargıtay ilamı ve davacının karar düzeltme dilekçesinin davalı şirketin vekili olan Av.... ...’a Tebligat Yasası hükümlerine uygun olarak tebliğinin yapılması ve yasal süreler geçirildikten sonra dosyanın iadesi gerekmektedir.
+SONUÇ:Yukarda açıklanan şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE ve ondan sonra temyiz incelemesi yapılmak üzere dosyanın Yargıtaya iade edilmesine, 09.02.2012 gününde oybirliğiyle karar verildi.
