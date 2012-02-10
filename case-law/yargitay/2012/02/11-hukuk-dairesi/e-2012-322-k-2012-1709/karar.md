@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/322 E. , 2012/1709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bodrum 3. Asliye Hukuk Mahkemesi’nce verilen 07/07/2009 gün ve 2008/339-2009/278 sayılı kararı onayan Daire’nin 22/09/2011 gün ve 2009/13352-2011/10730 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin Fenba Ltd. Şti.' deki %37.5 hissesini 07/01/2005 tarihinde düzenlenlenen adi yazılı hisse devir sözleşmesi ile davalıya devir ettiğini, aynı gün Bodrum 1.Noterliğinin 07/01/2005 tarih 179 yevmiye numaralı Hisse Devir Sözleşmesini de yaptıklarını, devir bedelinin sözleşmenin 5-a maddesine göre 4 taksitle ve engeç 31.10.2006 tarihine kadar ödenmesi gerekirken müvekkilinin tüm ihtarlarına rağmen ödenmediğini, Bodrum 1. İcra Müdürlüğünün 2008/2424 esas sayılı dosyasıyla takibe geçtiklerini, davalının takibe haksız olarak itiraz ettiğini ileri sürerek davalının itirazının iptali ile takibin devamına, 216.797,26 TL alacağın faiziyle birlikte tahsiline, icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2009/13352 E, 2011/10730 K sayılı ilamıyla onanmıştır.
+Davalı vekili bu defa karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 05,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 10/02/2012 tarihinde oybirliğiyle karar verildi.
