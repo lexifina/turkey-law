@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/17297 E. , 2012/1175 K.
+
+"İçtihat Metni"KARAR
+
+Zorla kaçırıp alıkoyma ve mesken masuniyetini ihlal suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 7. Ağır Ceza Mahkemesinden verilen 21.07.2009 gün ve 2009/210 Esas, 2009/264 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında zorla kaçırıp alıkoyma suçundan kurulan hükmün incelenmesinde;
+Mağdurenin nüfus kayıt örneği temin edilmeden hüküm kurulmuş olması, Ulusal Yargı Ağı Bilişim Sistemi(UYAP) üzerinden nüfus kaydı alındığından ve mağdurenin alınan nüfus kaydı içeriğinden 15.05.1996 tarihinde evlendikten sonra 05.10.2008 tarihine kadar evli kaldığının anlaşılması karşısında, sanığın eyleminin 765 sayılı TCK.nın 429/2. maddesinde düzenlenen suçu oluştuğu gözetilmeden, TCK.nın 429/1. maddesiyle cezalandırılmasına karar verilmiş olması da karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA,
+Sanık hakkında mesken masuniyetini ihlal suçundan kurulan hükmün incelenmesine gelince;
+Sanığa isnat olunan suçun kanunda öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nın 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 17.06.2004 ile inceleme tarihi arasında bu sürenin geçtiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 10.02.2012 tarihinde oybirliği ile karar verildi.
