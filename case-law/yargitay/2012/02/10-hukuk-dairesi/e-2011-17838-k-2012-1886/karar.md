@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2011/17838 E. , 2012/1886 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, sigortalılık süresi başlangıcının 01.11.1974 tarihi olduğunun ve yaşlılık aylığı bağlanması gerektiğinin tespiti kararı verilmesi istemine ilişkindir.
+Mahkemenin, davanın kabulüne dair verdiği 17.07.2008 günlü kararı, Dairemizin 08.02.2010 tarih ve 2008/17302 Esas 2010/1190 Karar sayılı ilamı ile “davacının tahsis koşullarının 4759 sayılı ile değişik 506 sayılı Kanunun 60’ıncı maddesi hükmü kapsamında ele alınması gerektiği” gerekçesiyle bozulmasına karar verilmiş, yerel mahkemenin bozulan kararda direnmesi üzerine Hukuk Genel Kurulu’nun 2011/10-7 Esas ve 2011/228 Karar sayılı ilamı ile direnme kararı uygun bulunmakla; yaşlılık aylığı tahsis koşullarının gerçekleşip gerçekleşmediği ve diğer temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün dayandığı yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usûl ve yasaya uygun olan hükmün ONANMASINA, 13.02.2012 gününde oybirliğiyle karar verildi.
