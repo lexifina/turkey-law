@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/33444 E. , 2012/4620 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 13.02.2012 gününde oybirliğiyle karar verildi.
+
+.
