@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7813 E. , 2012/731 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda, 135 ada 15, 16, 17, 19, 21, 23, 24, 34, 35, 126 ada 6 ve 7, 133 ada 14, 15, 17, 19, 130 ada 9, 134 ada 21, 22, 23, 31, 123 ada 6 ve 33 parsel sayılı taşınmazlarla ilgili hükmün ONANMASINA ilişkin olarak daireden verilen 20.09.2011 gün ve 2010/6133-2011/5268 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının ve peşin alınan ret harcının mahsubu ile geriye kalan 5,70 TL harcın karar düzeltme isteğinde bulunan davacıdan alınmasına, 13.02.2012 gününde oybirliği ile karar verildi.
