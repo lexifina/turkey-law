@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7598 E. , 2012/1976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalı vek.Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasında para alışverişi olduğunu borcun ödenmesi konusunda taraflar arasında 05.10.1998 tarihli bir protokol yapıldığını ve cezai şart olarak 112.000 USD’lik başka bir bono verildiğini, protokol ile üzerlerine düşen edimi yerine getirmelerine rağmen, davalının bonoyu icra takibine koyduğunu iddia ederek, borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı vekili savunmasında, davacının 05.10.1998 tarihli protokoldeki edimini zamanında yerine getirmediğini bu nedenle cezai şart alacağı olan bonoyu icra takibine koyduklarını beyan ederek, davanın reddini istemiştir.
+Mahkemece, 05.10.1998 tarihli gayrimenkul satış sözleşmesinin resmi şekilde yapılmadığı için geçersiz olduğu ve buna bağlı olarak da cezai şartın geçersiz bulunduğu ayrıca taşınmazın tapuda devri sırasında hakların saklı tutulmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, resmi şekilde yapılmayan gayrimenkul satış sözleşmesinin geçersiz olduğu dikkate alınarak hüküm kurulmuş olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kununa uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılan onama harcının temyiz edenden alınmasına, 13.02.2012 gününde oybirliğiyle karar verildi.
