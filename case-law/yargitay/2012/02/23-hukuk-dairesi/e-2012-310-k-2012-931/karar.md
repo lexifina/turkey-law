@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/310 E. , 2012/931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün onanmasına ilişkin olarak Yargıtay 11. Hukuk Dairesi'nin 28.06.2011 tarih, 2009/4469 E. 2011/7785 K. sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkilinin davalı kooperatifin önceki ortağı ...’dan iki ortaklığı devir aldığını, bu kapsamda davalı kooperatif ile 16.06.2003 tarihli protokol imzalanarak devrin hüküm altına alındığını, ortaklık senetlerinin tanzim edildiğini, genel kurullara çağrıldığını, inşaatların tamamlanarak tasfiye sürecine girdiğini, müvekkiline tahsis edilen konutların tapularının başkalarına verildiğini, en son diğer davalılar adına tapuda tescil edildiklerini, konutların verilmesi isteminin kabul edilmediğini, yöneticiler hakkında suç duyurusunda bulunduklarını, müvekkilinin hak sahibi olduğunu ileri sürerek, tapuların iptaline, müvekkili adına tesciline, olmadığı takdirde hüküm tarihindeki değerlerinin faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı kooperatif vekili ve diğer davalılar, davanın reddini istemişlerdir.
+Mahkemece, davacı ile davalı kooperatif yönetimi arasındaki protokolün peşin ödemeli ortaklık statüsü tanıdığı, ancak bu yönde genel kurul kararının olmadığı, davacı ve onun devir aldığı kişinin aidat yükümlülüğünün devam ettiği, davacının bir ödemesinin olduğunun iddia edilerek kanıtlanmadığı, bu ortaklığın öncesinin Barter sözleşmesine dayandığı, ortaklık bakımından bu sözleşmenin geçerli olmadığı, sözleşmeye göre kesinleşmiş alacağının bulunmadığı, davacının ve devir aldığı kişinin ödemesi olmadığından tazminat da talep edemeyeceği gerekçesiyle, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Yargıtay 11. Hukuk Dairesi'nin 28.06.2011 tarih, 2009/4469 E. 2011/7785 K. sayılı ilamıyla onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 5,70 TL harç ve takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 13.02.2012 tarihinde oybirliğiyle karar verildi.
