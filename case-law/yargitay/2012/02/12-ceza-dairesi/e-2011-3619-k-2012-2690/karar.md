@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/3619 E. , 2012/2690 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Uygulama : TCK'nın 85/2, 63, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sair temyiz itirazları yerinde görülmediğinden reddine, ancak;
+Bir kişinin öldüğü, beş kişinin yaralandığı olayda, mağdurların şikayetlerinden vazgeçmiş olmaları nedeni ile, bilinçli taksir hükümlerinin de uygulanma olanağı bulunmadığı olayda yerleşik Yargıtay içtihatları uyarınca sanığın eyleminin TCK'nın 85/1. maddesinde düzenlenen suçu oluşturacağı, sanığın hukuki durumunun buna göre takdir ve tayin edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 13/02/2012 tarihinde oybirliğiyle karar verildi.
