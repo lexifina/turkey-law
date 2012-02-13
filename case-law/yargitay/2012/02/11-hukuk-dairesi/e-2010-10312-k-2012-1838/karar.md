@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/10312 E. , 2012/1838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bafra 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 06.04.2010 tarih ve 2010/169 - 2010/213 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin murisinin davalı ... şirketine sigortalı araç ile kaza yapıp vefat ettiğini, müvekkillerinin destekten yoksun kaldığını ileri sürerek, fazlaya dair haklar saklı kalmak kaydıyla ... için 3.000 TL, ... için 2.000 TL, ...için 1.000 TL'nin faizi ile davalıdan tahsilini talep ve dava etmiş, 18.05.2007 tarihli dilekçesi ile talep ettiği miktarı ... için 50.531,84 TL, ...için 2.471,59 TL, ... için 4.496,57 TL olarak ıslah etmiştir.
+Davalı vekili, davacının kazada tam kusurlu olduğunu, zararın teminat kapsamı dışında kaldığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, sigortalı aracın devrilmesi sonucu meydana gelen kazada araç sürücüsü olan davacıların murisinin vefat ettiği, murisin kazada tam kusurlu olduğu, bu hale göre dava konusu olayda davacıların murisinin kullandığı araçla tam kusurlu olarak tek taraflı kaza sonucu ölümü nedeniyle davacıların talep ettikleri destekten yoksun kalma tazminatından işletenin, dolayısıyla onun sorumluluğunu üstlenmiş Zorunlu Mali Sorumluluk Sigortacısının sorumlu tutulmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 04,00 TL temyiz ilam harcının temyiz edenden alınmasına, 13.02.2012 tarihinde oybirliğiyle karar verildi.
