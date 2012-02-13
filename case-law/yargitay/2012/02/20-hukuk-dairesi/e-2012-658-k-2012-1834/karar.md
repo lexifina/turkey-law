@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/658 E. , 2012/1834 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... ilçesi ... beldesi 354 ada 1 parsel sayılı 866,60 m² yüzölçümlü taşınmaz, 3402 sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında çalılık niteliğiyle, beyanlar hanesinde kullanıcı adı belirtilmeden Hazine adına tespit edilmiştir. Davacılar vekili, 28.06.2010 havale tarihli dilekçesi ile dava konusu taşınmazın müvekkillerinin kullanımında olduğundan beyanlar hanesine müvekkilleri gerçek kişilerin kullanımında olduğunun şerh verilmesini talep etmiştir. Mahkemece davanın KABULÜNE ve dava konusu taşınmazın beyanlar hanesine eşit hisseli olarak ... çocukları ... ve ...'un kullanımında olduğu belirtmeliğinin gösterilerek Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece yazılı şekilde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu taşınmazın 6831 sayılı Yasanın 2/B maddesi uyarınca orman nitelik yitirmesi nedeniyle orman sınırları dışına çıkarıldığı saptanan taşınmazın bu niteliğiyle Hazine adına tesciline karar verilmesi gerekirken, hüküm yerinde bu hususun belirtilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan “... adına tapuya tesciline” cümlesinden sonra gelmek üzere “6831 sayılı Yasanın 2/B maddesi gereğince orman dışına çıkarılan yerlerden olduğunun beyanlar hanesine şerh verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 13/02/2012 günü oybirliği ile karar verildi.
