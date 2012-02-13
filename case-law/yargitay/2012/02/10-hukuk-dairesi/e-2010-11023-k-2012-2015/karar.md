@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/11023 E. , 2012/2015 K.
+
+"İçtihat Metni"...adına Av. ... ile ... adına Av. ... arasındaki dava hakkında...Mahkemesi sıfatıyla verilen 24.03.2010 günlü ve 127/196 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu zararlandırıcı sigorta olayında yaralanan ve %21 oranında sürekli iş göremez duruma giren sigortalının, 01.12.2008 tarihinde kontrol muayene kaydının sonucunun ve sürekli iş göremezlik oranının kesinleşip kesinleşmediğinin davacı Kurumdan sorularak, değişti ise değişen ve kesinleşen iş göremezlik oranına göre ilk peşin değerli gelir miktarı da sorularak, verilecek cevabın eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 13.02.2012 gününde oybirliğiyle karar verildi.
