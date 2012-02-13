@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2011/12325 E. , 2012/1385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM :1-2002 takvim yılında işlediği suç nedeniyle, 213 sayılı Yasanın 359/b-1. maddesi gereğince 18 ay hc
+
+I)Sanık müdafiinin “2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanığa yüklenen “2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabul ile 31.12.2002 ve 31.12.2003 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçlandan açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+II)Sanık müdafiinin “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre sanık müdafiinin yerinde görülmeyen sair itirazlarının reddine; ancak;
+1)Sahte faturaların ele geçirilememiş olması ve sanığın yetkilisi bulunduğu şirket tarafından vergi dairesine, en son 2005 yılı Mart ayında beyanname verilmiş olması karşısında; 2005 takvim yılına ilişkin en son faturanın mart ayında düzenlendiğini kabulde zorunluluk bulunduğu, bu nedenle 2004 takvim yılı ve 2005 yılı Mart ayında sahte fatura düzenlemek suçlarına ilişkin olarak suç tarihlerinde yürürlükte bulunan 765 sayılı TCK.nun lehe olduğu gözetilmeden ve lehe yasanın belirlenmesi için denetime olanak sağlanacak şekilde uygulamalı karşılaştırma da yapılmadan, yazılı şekilde uygulama yapılması,
+2)Kabule göre de;
+Sanığın vergi borçlarını ödemediğinden bahisle yasal ve yeterli olmayan gerekçeyle TCK.nun 51. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,13.02.2012 gününde oybirliğiyle karar verildi.
