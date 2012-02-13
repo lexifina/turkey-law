@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/17705 E. , 2012/2780 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, murisinin sağlığında davalı bankadan 2006 ve 2007 yıllarında iki ayrı tüketici kredisi kullandığını, sözleşme düzenlenirken hayat sigortası yapılmasına ilişkin bölümün olumlu veya olumsuz olarak işaretlenmediğini, murisinin olumlu veya olumsuz beyanı alınmamakla bankanın kusurlu olduğunu, bu nedenle onun ölümü ile kalan taksitleri ödemek zorunda kaldığını belirterek; Ödenen kredi taksit bedelleri toplamı olan 15.514,20 TL'nin davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın kabulüne karar verilmiş,hüküm davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı yasanın amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Yine 10. maddesinde, “Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacıyla kredi verenden nakit olarak aldıkları kredidir” hükmü Getirilmiştir. Aynı yasanın 23. maddesinin 1. fıkrasında ise “ bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Somut uyuşmazlığın davacının murisi ile davalı banka arasında yapılan tüketici kredisi sözleşmesinden kaynaklandığı, dolayısıyla davanın da 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığı anlaşıldığına göre davaya bakmaya tüketici mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Bu konuda kazanılmış hak da söz konusu olmaz. O halde mahkemece ayrı bir tüketici mahkemesi var ise görevsizlik kararı verilmesi yok ise ara kararıyla tüketici mahkemesi sıfatıyla karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 230,50 TL. temyiz harcının istek halinde iadesine, 13.2.2012 gününde oybirliğiyle karar verildi.
