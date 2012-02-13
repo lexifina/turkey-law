@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17421 E. , 2012/1535 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan beraatine dair Bozüyük Asliye Ceza Mahkemesinden verilen 22.10.2009 gün ve 2009/145 Esas, 2009/350 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet savcısı tarafından istenilmiş olguğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek geregi düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun 765 sayılı TCK.nın 421/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4. maddesine göre 5 yıllık asli zamanaşımına tâbi olduğu, sanık hakkında en son mahkumiyet hükümlerinin verildiği 03.07.2006 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK. nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 13.02.2012 tarihinde oybilriğiyle karar verildi.
