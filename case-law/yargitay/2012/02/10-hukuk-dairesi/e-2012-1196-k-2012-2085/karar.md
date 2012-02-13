@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/1196 E. , 2012/2085 K.
+
+"İçtihat Metni"... adına ....ile 1-... 2-...adına Av. ... arasındaki dava hakkında, ... tarafından verilen 07.05.2009 günlü ve 403/435 sayılı hükmün temyizen incelenmesi davacı Kurum ile davalılardan ...vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün ....İflas İdaresine tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince ....flas İdaresine tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.02.2012 gününde oy birliğiyle karar verildi.
