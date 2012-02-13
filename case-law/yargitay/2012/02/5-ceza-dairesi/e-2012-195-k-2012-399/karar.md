@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/195 E. , 2012/399 K.
+
+"İçtihat Metni"
+
+Yağma, tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 3. Ağır Ceza Mahkemesinin 11/05/2011 günlü 2008/90 E. 2011/200 K. sayılı BİRLEŞTİRME kararının KALDIRILMASINA, ... 3. Ağır Ceza Mahkemesinin 11/05/2011 gün ve 2008/90 Esas ve 2011/200 Karar sayılı dava dosyası ile ... 1. Ağır Ceza Mahkemesinin 2004/246 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 3. Ağır Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2012 tarihinde oybirliğiyle karar verildi.
