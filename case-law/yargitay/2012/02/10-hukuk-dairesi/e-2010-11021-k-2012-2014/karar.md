@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/11021 E. , 2012/2014 K.
+
+"İçtihat Metni".... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 31.05.2010 günlü ve 608/419 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Dava konusu zararlandırıcı sigorta olayında yaralanan ve %25 oranında sürekli iş göremez duruma giren sigrtalının, 01.02.2011 tarihinde kontrol muayene kaydının sonucunun ve sürekli iş göremezlik oranının kesinleşip kesinleşmediğinin davacı Kurumdan sorularak, değişti ise değişen ve kesinleşen iş göremezlik oranına göre ilk peşin değerli gelir miktarı da sorularak, verilecek cevabın eklenmesinden,
+2-Ayrıca, .... 1. İş Mahkemesinin .../... Esas sayılı, sigortalı tarafından açılan tazminat istemine ilişkin dava dosyasının celp edilip eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, taraf vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 13.02.2012 gününde oybirliğiyle karar verildi.
