@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/15250 E. , 2012/1402 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK nun 204/1, 43/1, 62/1, 53, 63. maddeleri gereğince 2 yıl 7 ay 7 gün hapis cezası ile cezalandırılmasına, hak yoksunluğuna dair.
+
+Sanık hakkında “resmi belgede sahtecilik” suçundan kurulan hükümde 765 sayılı TCK ile 5237 sayılı TCK'nun lehe yasa karşılaştırmasında alt sınırlar esas alınmadığından tebliğnamedeki 5237 sayılı TCK'nun 53. maddesi uygulamasının aleyhe olduğuna yönelen düşünceye iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Vergi dairesince konulmuş haciz şerhlerini kaldırmak amacıyla sahte oluşturulmuş suça konu 08.11.2001 tarih ve 9542 ve 9547 sayılı iki adet belgenin sanık tarafından aynı anda tapu sicil müdürlüğüne verilmesi karşısında; 5237 sayılı TCK'nun 43. maddesinde, 765 sayılı TCK'nun 80. maddesinden farklı olarak "değişik zamanlarda" denilmesi karşısında aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerinin uygulanma olanağı bulunmadığından, 5252 sayılı Kanunun 9/3. maddesi uyarınca 5237 sayılı Yasanın 204/1, 43/1, 62. maddeleri ile hüküm kurulması yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 43. maddenin uygulanmasına ilişkin kısım çıkartılarak; sonuç cezanın “ 2 yıl 1 ay” denilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.02.2012 gününde oybirliğiyle karar verildi.
