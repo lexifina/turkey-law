@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/3227 E. , 2012/2688 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Uygulama : 765 sayılı TCK'nın 455/2-son, 59/2, 72, 40, 647/4, 6, 2918 sayılı Kanunun 118/5. maddeleri gereğince mahkumiyet - erteleme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin yerinde görülmeyen sair itirazlarının reddine, ancak;
+Yargıtay 9. Ceza Dairesinin 20/12/2004 tarihli bozma kararından önceki 08/01/2003 tarihli ilk karar ve Yargıtay Cumhuriyet Başsavcılığının 13/06/2006 tarihli iadesinden önceki 25/05/2005 tarihli ikinci karar yalnızca sanık müdafii tarafından temyiz edildiği, bu suretle belirtilen her iki kararda sanık ... hakkında hükmolunan sonuç adli para cezasının 647 sayılı yasanın 5. maddesi uyarınca 10 eşit taksitte alınmasına; ayrıca 25/05/2005 tarihli ikinci kararda da sanığın sürücü belgesinin geri alınmasına yer olmadığına şeklinde verilen hükümlerin sanık yönünden kazanılmış hak teşkil ettiği nazara alınmadan, 24/06/2009 tarihli son kararda sanık hakkında hükmolunan sonuç adli para cezasının taksitlendirilmesine yer verilmeyerek ve sanığın sürücü belgesinin 1 yıl süre ile geri alınmasına hükmedilmesi suretiyle CMUK'un 326. maddesine muhalefet edilmesi,
+Kanuna aykırı olup hükmün bu nedenlerle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, sanığın sürücü belgesinin geri alınmasına ilişkin fıkranın hükümden çıkartımasına, “hükmolunan sonuç adli para cezasının 647 sayılı yasanın 5. maddesi uyarınca 10 eşit taksitte alınmasına” şeklinde yeni bir fıkranın hükme eklenmesi suretiyle, sair yönleri usül ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13/02/2012 tarihinde oybirliğiyle karar verildi.
