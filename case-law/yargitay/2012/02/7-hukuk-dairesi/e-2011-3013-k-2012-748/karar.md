@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3013 E. , 2012/748 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve davalı ...Ş. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... ve davalı ...Ş.'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 445,90 TL harcın davalı ...Ş.'den alınmasına, peşin alınan harcın mahsubu ile fazla alınan 124.65 TL harcın istek halinde davacı Özer Tekstil Sanayi ve Ticaret Limited Şirketine iadesine, 14.02.2012 gününde oybirliği ile karar verildi.
