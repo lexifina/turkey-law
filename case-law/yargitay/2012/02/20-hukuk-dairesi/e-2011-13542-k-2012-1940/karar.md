@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2011/13542 E. , 2012/1940 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraza ilişkin davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve dahili davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... ili, ... köyü, ... mevki 128 ada 36 parsel sayılı 2460,21 m2 yüzölçümündeki taşınmaz tarla niteliği ile kazandırıcı zamanaşımı hükümlerine göre ... adına ve beyanlar hanesine “... ... ölüdür” şerhi ile tespit edilmiştir. Davacı Hazine, taşınmaz hakkında kazandırıcı zamanaşımı hükümlerinin oluşmadığı savı ile tespitin iptali istemiyle dava açmıştır. Yargılama sırasında, Orman Yönetimi davaya katılma isteminde bulunmuş, katılma talebi kabul edilerek yapılan yargılama sonucunda davanın reddine, ... ili, Merkez ilçesi, ... köyü 128 ada 36 nolu parselin ölü davalı ... ...'ın dosyadaki nüfus kaydına göre hesaplanan verasete esas toplam payının 90 pay kabul edilerek, 79/90 payı ... oğlu ..., 6/90 payı ... ve ... oğlu ..., 1/90 payı ... ... oğlu ..., 1/90 payı ... ... oğlu ..., 1/90 payı ... ... kızı ..., 1/90 payı ... ... kızı ... (Bozuyla), 1/90 payı ... ... kızı ... adlarına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine ve dahili davacı ... Yönetimi vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesine göre yapılmış, dava konusu taşınmaz orman sınırı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/02/2012 gününde oybirliği ile karar verildi.
