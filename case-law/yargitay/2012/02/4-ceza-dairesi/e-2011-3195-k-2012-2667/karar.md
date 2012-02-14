@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2011/3195 E. , 2012/2667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+Suç tarihinde katılanın üç yaşındaki oğlu Fahri Zorlu'nun rahatsızlanarak gece 24:00 sularında Adana Devlet hastanesi acil servisine getirildiği, icapçı nöbetçi doktor ile telefonda görüşülerek tedavi uygulandığı ,ilerleyen saatlerde çocuğun durumunun kötüleşmesi üzerine hastanede çocuk yoğun bakım servisi olmaması nedeniyle çocuk servisinde görevli hemşire tarafından genel yoğun bakım servisine götürüldüğü ancak burada boş yer olmaması nedeniyle tekrar çocuk servisine getirildiği ,çocuğun solunumunun durması üzerine sabahleyin tekrar aranan sanığın hastaneye gelerek çocuğu Adana Numune ve Araştırma Hastanesine sevk ettiği menenjit teşhisi konulan çocuğun sevk edildiği hastanede hayatını kaybettiği ve Adli Tıp Kurumu raporuna göre tedaviyi evinden yönlendirmesinin görev gereğine aykırılık teşkil etmekle birlikte zamanında otopsi yapılmamış olduğundan eyleminin ölümle illiyet bağının olup olmadığının saptanamayacağının da belirtildiği olayda;
+Devlet Hastanesinde Çocuk Sağlığı ve Hastalıkları uzmanı olarak görev yapan ve olay tarihinde icapçı hekim olan sanığın, acil servise getirilen ağır hasta çocuğun durumunun kendisine bildirilmesi üzerine hastaneye gelip hastayı görerek değerlendirmesi ve tedavisini düzenlemesi, gerekirse başka hastaneye şevkini sağlaması gerekirken evinden telefonla talimat vererek görevin gereklerine aykırı davranmak suretiyle mağduriyete sebebiyet verme eyleminin ihmali davranışla görevi kötüye kullanma suçunu oluşturduğu gözetilmeden, ölüme neden olma suçunun oluşumunda aranması gereken "ölüm ile failin davranışı arasındaki illiyet bağının" bulunmadığı ve "eylemin disiplin cezasını gerektirdiği" biçimindeki yasal ve yerinde olmayan gerekçeyle beraat kararı verilmesi,
+Yasaya aykırı katılan ... Zorlu vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14.02.2012 tarihinde oybirliğiyle karar verildi.
