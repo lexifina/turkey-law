@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/19140 E. , 2012/1475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Beyoğlu 1. Asliye Ceza Mahkemesi)
+SUÇ : Sahtecilik
+HÜKÜM : TCK 204/1, 62, 53/1. maddeleri gereğince; 1 yıl 8 ay hapis ve yasada sayılı haklardan yoksun bırakılmasına, suça konu emanetteki eşyaların delil olarak dosyada saklanmasına.
+
+Kamu davasının konusunu oluşturan Beyoğlu Cumhuriyet Başsavcılığının 12.10.2005 günlü iddianamesi ile sanık hakkında sahtecilik suçundan dava açıldığı anlaşıldığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, dosya içeriğine göre sanık işlemiş olduğu bir suç nedeniyle yakalandığında kimliğini gerçek kişi olan Bünyamin Kaya olarak söyleyip bu isimle hakkında soruşturmaya başlandığından hakkında 5237 sayılı TCK'nun 268/1. maddesi yollamasıyla aynı Yasanın 267/1. maddesindeki iftira suçu nedeniyle işlem yapılması olanaklı görülmüş, kasıtlı suçtan tekerrüre esas geçmiş hükümlülüğü bulunan sanık hakkında anılan Yasanın 58/6-7. maddesi ile uygulama yapılmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Daha önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 14/02/2012 gününde oybirliğiyle karar verildi
