@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/10202 E. , 2012/2397 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Kamu davasının TCK.nun 73 ve CMUK.nun 223/8. maddeleri gereğince düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Komşu Hak Sahibi Müzik Yapımcıları Meslek Birliği 5846 sayılı yasaya göre kurulmuş olup, 03.03.2001 gün ve 24335 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 4630 sayılı yasayla 5846 sayılı yasanın 42/son madde fıkrasında yapılan değişiklikle Kültür Bakanlığı Telif Hakları ve Sinema Genel Müdürlüğünce faaliyet izni uygun görülerek onay verilmek suretiyle meslek birliği olarak kabul edildiği ve fonogram yapımcılarının ... Komşu Hak Sahipleri Müzik Yapımcıları Meslek Birliği üye listesinde yeralması ayrıca fonogram yapımcılarının eser işletme belgelerinin de bulunması halinde, ...'ın şikayet ve davayı takip hakkının olacağı gözetildiğinden, dosyada bulunan 19.12.2001 günlü tutanağa göre sanıklardan toplam 1724 adet kaset ele geçtiği ancak sadece sanık ...'da yakalanan 205 adet kasette yeralan eserlerin, eser adı, firma adı ve sanatçı isminin yeraldığı bir tutanağın bulunduğu diğer sanıklar yönünden yakalanan eserlerle ilgili bulunmadığı anlaşılmakla denetime elverişli olacak şekilde, 25.12.2001 günlü iddianamede ayrıntıları ile açıklanan diğer sanıklarda yakalanan kasetlere ilişkin, mağdur şirketlerin de gösterildiği tutanakların eklenerek gönderilmesi amacıyla dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.02.2012 günü oybirliğiyle karar verildi.
