@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1072 E. , 2012/1198 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Ödeme şartını ihlal suçundan sanık ... hakkında yapılan yargılama sonucunda beraatine dair, ... 2. İcra Ceza Mahkemesinin 21/04/2011 tarihli ve 2011/75 esas, 2011/112 sayılı kararına yönelik itirazın kabulü ile sanığın 2004 sayılı İcra ve İflâs Kanununun 340. maddesi uyarınca 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin, ... 3. İcra Ceza Mahkemesinin 20/05/2011 tarihli ve 2011/17 değişik iş sayılı kararını kapsayan dosya aleyhine, Adalet Bakanlığından verilen 26.11.2011 gün ve 2011/13553-55408 sayılı kanun yararına bozma talebini içeren Yargıtay C.Başsavcılığının 19.01.2012 gün ve K.Y.B. 2011/375359 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle dosya incelendi.
+Tebliğnamede dosya kapsamına göre, ... 2. icra Ceza Mahkemesince yapılan yargılama sırasında sanığa çıkarılan duruşmaya çağrı kağıdının tebliğ edilemeden iade olunması karsısında, sanığın hakkında yapılan yargılamadan haberdar olmadığı anlatılmakla, savunma hakkı kısıtlanmak suretiyle ... 3. İcra Ceza Mahkemesince dosya üzerinden yazılı şekilde mahkûmiyet kararı verilmesi isabetsiz olduğundan anılan hükmün 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması gereğine işaret edilmiştir.
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya kapsamına göre, ... 2.İcra Mahkemesince borçluya çıkarılan açıklamalı duruşma davetiyesinin tebliğ edilemeden iadesi üzerine devam eden yargılama sırasında Tebligat Kanunu hükümleri uyarınca duruşma gününü bildirir açıklamalı duruşma davetiyesi tebliğ edilmeden beraatine karar verildiği gözetilmeden, itiraz merciince evrak üzerinde yapılan inceleme sonunda itirazın kabulü ile sanığın savunma hakkı kısıtlanmak cezalandırılmasına karar verilmesi isabetsizdir.
+Açıklanan nedenlerle Yargıtay C.Başsavcılığının kanun yararına bozma istemine atfen düzenlediği tebliğname yerinde görülmekle ... 3. İcra Ceza Mahkemesinin 20/05/2011 tarihli ve 2011/17 değişik iş sayılı kararının, 5271 sayılı CMK’nun 309/4-b maddesi uyarınca BOZULMASINA, sair işlemlerin mahallinde yapılmasına, dosyanın mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 14.02.2012 gününde oybirliğiyle karar verildi.
