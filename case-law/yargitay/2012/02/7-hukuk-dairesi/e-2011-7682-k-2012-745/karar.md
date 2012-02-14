@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7682 E. , 2012/745 K.
+
+"İçtihat Metni"1-Dava konusu muhdesatların üzerinde yer aldığı 6246, 6247 ve 6248 parsel sayılı taşınmazların ifraz öncesini oluşturan 815 sayılı parselin tüm tedavüllerini gösterir şekilde tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilmesi,
+2-İfraz gören 815 parsel sayılı taşınmazın kadastro tespit tutanağının kesinleşme tarihinin ilgili Tapu Sicil Müdürlüğünden sorularak tutanak örneğinin evraka eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.02.2012 tarihinde oybirliğiyle karar verildi.
