@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1075 E. , 2012/1197 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Ödeme şartını ihlal suçundan sanık ... hakkında yapılan yargılama sonucunda beraatine dair ... 2. İcra Ceza Mahkemesinin 21/04/2011 tarihli ve 2011/72-106 sayılı kararına yönelik İtirazın kabulü ile sanığın 2004 sayılı İcra ve İflas Kanununun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin ... 3. İcra Ceza Mahkemesinin 06/07/2011 tarihli ve 2011/32 değişik iş sayılı kararını kapsayan dosya aleyhine, Adalet Bakanlığından verilen 25.10.2011 gün ve 2011/13471-55066 sayılı kanun yararına bozma talebini içeren Yargıtay C.Başsavcılığının 19.01.2012 gün ve K.Y.B. 2011/375647 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle dosya incelendi.
+Tebliğnamede dosya kapsamına göre, ... 2. İcra Ceza Mahkemesince yapılan yargılama sırasında sanığa çıkarılan duruşmaya çağrı kağıdının tebliğ edilemeden iade olunması karşısında, sanığın hakkında yapılan yargılamadan haberdar olmadığı anlaşılmakla, savunma hakkı kısıtlanmak suretiyle ... 3. İcra Ceza Mahkemesince dosya üzerinden mahkumiyet kararı verilmesi isabetsiz olduğundan anılan hükmün 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca bozulması gereğine işaret edilmiştir.
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya kapsamına göre, ... 2.İcra Mahkemesince borçluya çıkarılan açıklamalı duruşma davetiyesinin tebliğ edilemeden iadesi üzerine devam eden yargılama sırasında, Tebligat Kanunu hükümleri uyarınca duruşma gününü bildirir açıklamalı duruşma davetiyesi tebliğ edilmeden beraatine karar verildiği gözetilmeden, itiraz merciince evrak üzerinde yapılan inceleme sonunda itirazın kabulü ile sanığın savunma hakkı kısıtlanmak suretiyle cezalandırılmasına karar verilmesi isabetsizdir.
+Açıklanan nedenlerle Yargıtay C.Başsavcılığının kanun yararına bozma istemine atfen düzenlediği tebliğname yerinde görülmekle ... 3. İcra Ceza Mahkemesinin 06/07/2011 tarihli ve 2011/32 değişik iş sayılı kararının, 5271 sayılı CMK’nun 309/4-b maddesi uyarınca BOZULMASINA, sair işlemlerin mahallinde yapılmasına, dosyanın mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 14.02.2012 gününde oybirliğiyle karar verildi.
