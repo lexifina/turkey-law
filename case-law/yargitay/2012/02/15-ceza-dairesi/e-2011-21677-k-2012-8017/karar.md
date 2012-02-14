@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/21677 E. , 2012/8017 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik - Dolandırıcılık
+HÜKÜM : Beraat - Ortadan Kaldırma
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... müdafiinin, beraat kararının gerekçesine yönelik olmayan hükmü temyiz etmekte hukuki yararı bulunmadığı gibi, yüzüne karşı tefhim olunan 31.03.2008 tarihli mahkumiyet hükmüne yönelik, sanık müdafiinin yasal süresi geçtikten sonra yaptığı, 17.11.2008 günlü temyiz inceleme başvurusunun, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 317.maddesi uyarınca REDDİNE,
+2-Katılan vekilinin temyiz itirazlarının incelenmesinde;
+a)Sanıklar ..., ... ve ... haklarında resmi belgede sahtecilik suçundan kurulan hükümlere yönelik olarak;
+Sanıklar hakkında vasfı değişen 7201 sayılı kanuna muhalefet suçundan zamanaşımı nedeniyle kamu davasının düşürülmesine karar verilmesi gerekirken yazılı şekilde Ortadan Kaldırılmasına karar verilmesi bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak; bu aykırılığın aynı kanunun 322.maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden "sanıklar hakkında açılan kamu davasının ortadan kaldırılmasına" dair kısmın çıkartılarak yerine "sanıklar hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8 maddesi uyarınca düşmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA,
+b)Sanıklar ... ve ... haklarında dolandırıcılık ve resmi belgede sahtecilik suçlarından kurulan hükümlere yönelik olarak;
+Sanıklara yüklenen dolandırıcılık suçunun gerektirdiği cezasının miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK'un 102/4.maddesine göre hesaplanan beş yıllık asli dava zamanaşımının; sanıkların sorgusunun yapıldığı 07.10.2005 tarihinden temyiz inceleme gününe kadar gerçekleştiği, resmi belgede sahtecilik suçunun ise işlendiği tarih olan 24.03.1997 tarihinden temyiz inceleme gününe kadar 5237 sayılı TCK'un 66/1-E ve 67/4 maddelerinde öngörülen 12 yıllık dava zamanaşımının dolduğu anlaşılmakla; 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkında kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'un 223/8.maddesi uyarınca DÜŞMESİNE, 14.02.2012 tarihinde oybirliğiyle karar verildi.
