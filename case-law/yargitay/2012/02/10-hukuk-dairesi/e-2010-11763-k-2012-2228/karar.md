@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/11763 E. , 2012/2228 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... arasındaki dava hakkında ... verilen 26.03.2010 günlü ve 137/55 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün, davalı ...'a Açık Ceza İnfaz Kurumu adresinde tebliğ edildiği anlaşılmıştır.
+Türk Medeni Kanun’un 407. maddesi gereği bir yıl ve daha fazla hürriyeti bağlayıcı cezaya mahkum olan her ergine vasi tayini gerekir. Davalının hükümlülük süresi, şartla ve bihakkın tahliye tarihleri araştırılarak, davalıya vasi tayini gerekli olup olmadığı saptanarak, vasi tayininin gerekli olduğunun belirlenmesi halinde, gerekçeli kararın vasisine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçiçi 3. maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanunun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.02.2012 gününde oybirliğiyle karar verildi.
