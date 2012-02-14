@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/860 E. , 2012/1838 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... mahallesi, 1346 ada 20 parsel sayılı 6308,98 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı gerçek kişi adına tesbit edilmiştir. Davacı ..., dava konusu taşınmazın Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davacı Hazinenin davasının kısmen kabulüne ve dava konusu ... mahallesi, 1346 ada 20 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın fen bilirkişi krokisinde (A) ile gösterilen 4165,32 m² bölümünün tespit gibi davalı gerçek kişi adına, aynı krokide (B) ile gösterilen 2143,66 m² bölümün ise son parsel sayısıyla ham toprak vasfıyla davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... tarafından taşınmazın fen bilirkişi krokisinde (A) ile gösterilen 4165,32 m² bölüme yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 23/05/1990 ila 23/11/1990 tarihleri arasında ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır. Daha sonra 09/07/2010 tarihinde ilan edilen 4999 sayılı Yasaya göre yapılan fenni hataların düzeltilmesi işlemi vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalı yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 14/02/2012 gününde oybirliği ile karar verildi.
