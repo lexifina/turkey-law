@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/16113 E. , 2012/1484 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Resmi belgede sahtecilik suçundan; TCK'nun 204/1, 53/1, 58/9. maddeleri uyarınca 2 yıl hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığı, iftira suçundan; TCK'nun 268. maddesi delaletiyle 267/1, 53/1 ve 58/9. maddeleri uyarınca 2 yıl hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Sanığın kardeşinin kimlik bilgilerini içerir ancak üzerinde kendi fotoğrafı yapıştırılmış içeriği itibariyle sahte ikametgah ilmuhaberini muhtarlıktan alarak bu belge ile ilçe emniyet müdürlüğüne başvurarak sahte ehliyet aldığının anlaşılmasına göre, eylemin teselsül eden sahtecilik suçunu oluşturduğunun gözetilmemesi karşı temyiz bulunmadığından, mükerrirlik uygulamasına esas geçmiş hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK'nun 58/6-7. maddesi yerine aynı Yasa ve maddesinin 9. fıkrası ile uygulama yapılması da sonuca etkili bulunmadığından bozma nedeni yapılmamış, sürücü belgesinin ilçe emniyet müdürlüğünce verilmesi ve şekli bir sahteciliğin bulunmaması nedeniyle tebliğnamedeki bozma isteyen düşünce benimsenmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.02.2012 gününde oybirliği ile karar verildi.
