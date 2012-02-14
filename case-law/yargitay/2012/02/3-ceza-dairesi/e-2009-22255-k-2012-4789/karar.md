@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2009/22255 E. , 2012/4789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın, mağdur ...'i silahtan sayılan bıçakla yaşamını tehlikeye sokacak şekilde yaralama eyleminden dolayı, 5237 sayılı TCK'nun 86/1, 86/3-e, 87/1-d-son maddeleri gereğince ceza tayini yerine yazılı şekilde 87/1-son maddesi ile uygulama yapılmaksızın sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Ancak doğru uygulama yapılsaydı 5237 sayılı TCK'nun 86/1, 86/3.e, 87/1-d-son maddeleri gereğince tayin olunacak 5 yıl hapis cezasından TCK'nun 29 ve 62. maddeleri gereğince yapılacak indirimlerden sonra sonuç ceza 3 yıl 1 ay 15 ... hapis cezası olacaktı. Doğru uygulama yapılması halinde olayda 5271 sayılı yasanın 231. maddesinin uygulanma ihtimali bulunmamaktadır. Konuya ilişkin olarak Yüksek Yargıtay Ceza Genel Kurulunun 04.03.2008 ... ve 2008/6-47 esas, 2008/43 sayılı kararındaki “ sanığın önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasını sağlayacak, sanığa daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacaktır. Benzer konuda Yargıtay CGK’nun 17.11.1988 ... ve 282-348 sayılı kararı ile 23.03.2004 ... ve 41-70 sayılı kararında da aynı sonuca ulaşılmıştır” şeklindeki açıklamalar ışığında somut olayımıza ilişkin olarak değerlendirme yapıldığında sanık hakkında 5728 sayılı yasa ile değişik 5271 sayılı CMK’nun 231. maddesinin uygulanma imkan ve kabiliyeti bulunmadığından bozma yoluna gidilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.02.2012 gününde oybirliğiyle karar verildi.
