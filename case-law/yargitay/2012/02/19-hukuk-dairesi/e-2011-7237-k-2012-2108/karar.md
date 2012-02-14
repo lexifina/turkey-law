@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7237 E. , 2012/2108 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının kullandığı kaçak elektrik bedelini ödemediği için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilince ... 1.Asliye Hukuk Mahkemesinin 2005/259 Esas sayılı dosyasında menfi tespit davası açıldığını, bu dosyada verilen karardan da anlaşılacağı üzere müvekkilinin 2.000,00 TL dışında borcunun bulunmadığını belirterek, davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde, ... 1.Asliye Hukuk Mahkemesinin 2005/259 Esas sayılı dosyada alınan rapor bu dosyada verilen kararın Yargıtay denetiminden geçerek kesinleşmesi nedeniyle yeterli görülmüş ve davanın kısmen kabulüne, davalının icra takibine yönelik itirazının 4.038,52 TL asıl alacak 316,21 TL işlemiş faiz olmak üzere toplam 4.354,73 TL üzerinden iptali ile asıl alacağa menfi tespit dosyasında raporun verildiği tarihten sonraki gün olan 25.06.2007 tarihinden itibaren değişen oranlarda reeskont faizi uygulanmak suretiyle takibin devamına, fazlaya ilişkin istemin reddine, %40 inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, fazla yatırılan peşin harcın istek halinde iadesine, 14.02.2012 gününde oybirliğiyle karar verildi.
