@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/14128 E. , 2012/2059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/01/2004 gününde verilen dilekçe ile trafik kazası nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/11/2009 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazına gelince; dava, haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Yerel mahkemece maddi ve manevi tazminat isteminin kısmen kabulüne karar verilmiş; karar davalı tarafından temyiz edilmiştir.
+Dava dilekçesinde; davacı, maddi ve manevi istemlerini açıklamış ancak faiz talebinde bulunmamıştır. Davacının usulüne uygun olarak yapmış olduğu faiz istemi bulunmamasına rağmen maddi ve manevi tazminata dava tarihinden itibaren yasal faiz uygulanması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hükmün 2. bendinden "dava tarihinden yasal faizi ile birlikte" ifadelerinin çıkarılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/02/2012 gününde oybirliğiyle karar verildi.
