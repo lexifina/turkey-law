@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/416 E. , 2012/1879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+BİRLEŞEN DAVA : Hekimhan Asliye Hukuk Mahkemesinin 2009/63 Esas
+
+Taraflar arasında görülen davada Hekimhan Asliye Hukuk Mahkemesi’nce verilen 06/06/2011 tarih ve 2009/62-2011/100 sayılı kararın Yargıtayca incelenmesi asıl ve birleşen davada davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait kayısı ağaçlarının davalı tarafından sigortalandığını, don olayının yaşanması nedeni ile ağaçlarda meydana gelen zararın davalı tarafından karşılanmadığını ileri sürerek asıl davada 40,352 TL, birleşen davada 40.346 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, işbölümü itirazında bulunarak dosyanın Malatya Ticaret Mahkemesi'ne gönderilmesini, iddia edilen tarihte don olayının yaşanmadığını, ürünlerin daha önceden don zararına maruz kaldığını, bu nedenle zararın teminat dışı olduğunu, davacı tarafça yaptırılan tespitin de don olayının meydana geldiğinin iddia edildiği tarihten 18 gün sonra yapılmış olması nedeni ile de zarara donun sebep olup olmadığının tespitinin mümkün olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının ağaçlarının her türlü doğal afete karşı sigortalı olduğu, poliçedeki özel şartlardan dolayı muafiyet indirimi de yapılarak ağaçların don nedeni ile gördüğü zararın asıl davada 24.211,32 TL'sinin ve birleşen davada 24.207,87 TL'sinin davalı tarafından karşılanması gerektiği gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, asıl ve birleşen davada davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl ve birleşen davada davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.157,00 TL temyiz ilam harcının temyiz edenden alınmasına, 14/02/2012 tarihinde oybirliğiyle karar verildi.
