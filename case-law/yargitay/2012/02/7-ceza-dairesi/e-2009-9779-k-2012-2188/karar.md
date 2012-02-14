@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/9779 E. , 2012/2188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık ve 1705 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi itibariyle temyiz inceleme gününde, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımı tamamlanmış bulunduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, bilirkişi raporlarında "dava konusu eşyanın motorin veya benzin olmadığı,fuel-oil benzeri madde olup, kalorifer yakıtı olarak kullanılabilecek türden olduğu ve standartlara uygun olmadığının" belirtildiğine nazaran, suça konu eşya için sanık tarafından ibraz edilen motorin faturasınında eşyayı temsil etmediği bu hali ile suça konu standartlara uygun olmayan yakıtın kaçağa kaldığı anlaşıldığından dava konusu eşyanın 5015 sayılı yasanın ek 5.maddesi uyarınca müsaderesine, müsadere gerçekleştiği takdirde yakıt için yatırılan teminatın iadesine, müsadere gerçekleşmediği takdirde teminatın yakıt bedeli kadar kısmının hazineye irat olarak kaydedilmesine, nakil aracı ve aracın iadesi için alınmış teminat mektubunun sahibine iadesine, nakil aracının trafik kaydı üzerine konulmuş tedbirin kaldırılmasına, 14.02.2012 günü oybirliğiyle karar verildi.
