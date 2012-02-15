@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/7639 E. , 2012/782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye kalkışma
+HÜKÜM : TCK.nun 81/1, 35/2, 62, CMK.nun 307/4, 53/1-3, 63 maddeleri uyarınca 2 yıl 8 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin ve müdahilin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, mahkemenin 07.12.2006 tarih ve 2004/276-402 sayılı kararı ile sanığın "2 sene 2 ay 20 gün hapis cezası ile cezalandırılmasına" karar verildiği, bu kararın sanık müdafii tarafından temyiz edildiği ve 1412 sayılı CMUK.nun 326. Maddesinin yürürlükte bulunduğu gözetilerek, hüküm fıkrasında, "5271 sayılı CMK.nun 307/4. maddesi gözönüne alınarak sanığın 2 sene 8 ay hapis cezası ile cezalandırılmasına" karar verilmesi bozmayı gerektirmekte ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının "1412 sayılı CMUK.nun 326/son maddesi uyarınca sanığın 2 sene 2 ay 20 gün hapis cezası ile cezalandırılmasına" şeklinde değiştirilmesine karar verilmek suretiyle CMUK.nun 322.maddesi ile tanınan yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 15.02.2012 gününde oybirliği ile karar verildi.
