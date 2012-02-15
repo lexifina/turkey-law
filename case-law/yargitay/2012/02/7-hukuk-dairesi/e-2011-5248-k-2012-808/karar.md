@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5248 E. , 2012/808 K.
+
+"İçtihat Metni"
+Davalı ... mirasçıları vekili Av....'ın ... mirasçılarından ... kızı ...'dan alınmış vekaletnamesi dosyada bulunmamaktadır. Av....'ın bu davalıdan alınmış vekaletnamesi varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek aleyhindeki mahkeme hükmünün ve onama ilamının davalı...'a 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2012 gününde oybirliği ile karar verildi.
