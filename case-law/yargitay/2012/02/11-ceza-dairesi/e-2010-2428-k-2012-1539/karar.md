@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/2428 E. , 2012/1539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1- Yargıtay Ceza Genel Kurulu'nun 27.11.2007 gün ve 248-251 ve benzeri kararları ile uyum gösteren Genel Kurul ve Daire kararlarında açıklandığı üzere, Ceza Yargılama Yasasında mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 5271 sayılı CMK'nun 193/2. maddesinin dosya kapsamına göre ilk bakışta mahkumiyet dışında bir hüküm kurulması gerektiğinin anlaşılması hali ile sınırlı olarak uygulama yerinin mevcut olduğu, sanığın sorgusu yapılmadan mevcut kanıtlar tartışılarak delil takdiri suretiyle beraat kararı verilmesinin mümkün bulunmadığı gözetilmeden, sorgusu yapılmayan sanık hakkında delil takdirine girilmek suretiyle beraatına karar verilmesi,
+2- Sanığın sahte Danimarka pasaportu ve Danimarka sürücü belgesini kullandığının iddia edilmesi, alınan ekspertiz ve bilirkişi raporlarında iğfal kabiliyetinin belirlenebilmesi açısından mukayese yapılabilecek şekilde belgelerin hakiki örneğinin bulunmadığının belirtilmesi karşısında, sahtecilik suçlarında aldatıcılık özelliğinin tespitinin hakime ait olduğu cihetle, suça konu belgelerin mukayeseye elverişli orijinal örneği getirtilerek duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan sonra iğfal kabiliyeti bulunup bulunmadığının tespit edilmesi, gerektiğinde uzman bilirkişiden görüş alınması sonrasında sanığın hukuki durumun değerlendirilmesi gerekirken çelişkili bilirkişi raporlarına dayanarak eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, O yer Cumhuriyet savcısının temyiz talebi bu itibarla yerinde görülmekle hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.02.2
