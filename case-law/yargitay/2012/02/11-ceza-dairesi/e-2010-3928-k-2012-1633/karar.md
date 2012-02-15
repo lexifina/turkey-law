@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/3928 E. , 2012/1633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : 765 sayılı Kanunun 525/b-2, 522/1, 72; 647 sayılı Kanunun 4, 5. maddeleri gereğince 1466 YTL adli para cezası
+
+Sanık hakkında açılan kamu davasına, usulüne uygun şekilde katılma isteminde bulunup bu sıfatı kazanmayan şikayetçinin temyize yetkisi bulunmadığından, vekilin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca istem gibi REDDİ ile sanık müdafiinin temyizine göre yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.02.2012 gününde oybirliğiyle karar verildi.
