@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1733 E. , 2012/810 K.
+
+"İçtihat Metni"
+Davaya konu 109 parsel sayılı taşınmaz ile ilgili olarak 16.10.2008 tarihinde yapıldığı belirtilen toplulaştırma işlemine göre; toplulaştırma işleminin kesinleşip kesinleşmediği, kesinleşmiş ise davaya konu 109 parsel sayılı taşınmazın toplulaştırma sonucunda hangi parsel numarasını aldığı, yeni oluşan parsellere ait kayıt ve belgeler ile tanzim edilen şuyulandırma çizelgesinin merciinden getirtilerek dosya içerisine konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2012 gününde oybirliği ile karar verildi.
