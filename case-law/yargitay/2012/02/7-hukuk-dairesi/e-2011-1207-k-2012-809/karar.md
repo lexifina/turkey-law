@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1207 E. , 2012/809 K.
+
+"İçtihat Metni"
+Davalılardan ... ve Yeter'den olma 15.08.1929 doğumlu ...'ya aleyhindeki mahkeme hükmü Tebligat Kanununun 35. maddesine göre tebliğ edilmiş ise de tebligatın yapıldığı adresin adı geçene yargılama sırasında dava dilekçesinin usulüne uygun olarak tebliğ edildiği adres olmadığı anlaşıldığından yapılan tebligat geçersizdir. Bu nedenle davalıya aleyhindeki mahkeme hükmünün, gerektiğinde mernis siteminde kayıtlı bulunan adresi de araştıralarak 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2012 gününde oybirliği ile karar verildi.
