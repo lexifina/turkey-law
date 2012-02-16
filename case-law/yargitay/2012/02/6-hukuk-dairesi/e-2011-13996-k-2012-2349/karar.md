@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/13996 E. , 2012/2349 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece itirazın kaldırılması isteminin reddine karar verilmiş, hüküm davacı ve davalı vekilince temyiz edilmiştir.
+Asıl olan duruşma tutanağına yazılıp taraflara tefhim olunan karardır. Sonradan yazılan gerekçeli kararın kısa karara uygun olması zorunludur. 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar sayılı İçtihadı Birleştirme Kararında, tefhim edilen kısa kararla gerekçeli kararın uyum içinde olması gerektiği öngörülmüştür. İçtihadı Birleştirme Kararında; çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir
+Mahkemece tefhim edilen 28.9.2011 tarihli kısa kararda, “davanın reddine” denilmişken, gerekçeli kararda ilave olarak davalı yararına icra tazminatına karar verilmesi ile kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Kararın aslını oluşturan kısa kararda bu hususta bir karar yok iken gerekçeli kararda kısa karara aykırı biçimde icra tazminatına hükmedilmesi açık bir çelişki olup mahkemece bozmadan önceki kararla bağlı olmaksızın çelişkiyi kaldırmak suretiyle vicdani kanaatine göre yeniden karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 16.02.2012 tarihinde oybirliğiyle karar verildi.
