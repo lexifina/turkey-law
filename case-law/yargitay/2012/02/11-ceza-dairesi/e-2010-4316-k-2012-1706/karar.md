@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/4316 E. , 2012/1706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 35/2-son ve 80. maddesince 1 yıl 2 ay hapis cezası (ayrıca TCK'nun 40. maddesi)
+
+Hükümlü ...'in mahkumiyetine ilişkin 01.07.2004 gün ve 2003/717 esas, 2004/993 karar sayılı hükmün süresi içerisinde temyiz edilmemesi nedeniyle kesinleştiği ve hükümlü sıfatını aldığı, kararın sanık ... müdafii tarafından temyiz edildiği, hükmün bu sanık açısından Dairemizin 06.02.2006 tarih ve 2005/11945 esas 2006/473 karar sayılı ilamı ile lehe yasa değerlendirmesi yapılması lüzumu nedeniyle bozulduğu, bozma üzerine mahkemece hakkındaki karar kesinleşmiş olan sanıklar dahil tüm sanıklar hakkında hüküm bozulmuş gibi yeniden yargılama yapıldığı, hükümlü ... yönünden farklı bir yargılama usulü olan uyarlama yargılamasının yapılması gerektiği ve Yargıtay Ceza Genel Kurulunun 18.09.2007 gün 125-186 sayılı kararında da açıklandığı üzere, sanık ile hükümlünün bir arada yargılanamayacağı gözetilmeden, hükümlü ...'in de sanık olarak kabulüyle yargılamaya devam olunarak yeniden mahkûmiyet hükmü kurulması yok hükmünde olup, bu kararın temyiz olanağı bulunmadığından hükümlü ... müdafiinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE, 16.02.2012 gününde oybirliğiyle karar verildi.
