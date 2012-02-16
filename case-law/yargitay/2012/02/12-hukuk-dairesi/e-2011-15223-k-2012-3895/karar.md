@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/15223 E. , 2012/3895 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Siirt İcra Hukuk Mahkemesi
+TARİHİ : 17/03/2011
+NUMARASI : 2010/62-2011/21
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/a maddesi gereğince, icra mahkemesi, müddetinde yapılan şikayet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal eder. Borçlunun İİK.nun 168.maddesinde yazılı yasal 5 günlük sürede borca yada imzaya itiraz etmesi veya zamanaşımı itirazında bulunması durumunda, takip konusu belgenin kambiyo senedi vasfını haiz olmadığının veya alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunmadığının tespit edilmesi halinde, diğer itiraz nedenleri incelenmeksizin İİK.nun 170/a maddesi uyarınca re'sen takibin iptaline karar verilmesi gerekir.
+TTK'nun 688/6. maddesinde bonoda tanzim yerinin yazılı olması gerektiği, aynı Kanun'un 689/son maddesinde ise, tanzim edildiği yer gösterilmeyen bir bononun tanzim edenin adı ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılacağı hüküm altına alınmıştır. Tanzim yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazımı yeterli olup, ayrıca adres gösterilmesi zorunlu değildir. Somut olayda, takip dayanağı bonolarda tanzim yeri gösterilmediği gibi, tanzim edenin adı ve soyadı yanında yazılı olan ",, Mah. .. Cad. No:.." adresinde da idari birim yazılı değildir. Tanzim yerinin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde açıkça gösterilmesi gerekir. Borçlunun İİK'nun 170/a-son maddesi anlamında, borcu kısmen veya tamamen kabulü de bulunmadığına göre takibin İİK.nun 170/a maddesi uyarınca iptali yerine, işin esası incelenerek karar verilmiş ise de, sonuçta takibin iptaline karar verilmesi nedeniyle anılan hatalı gerekçe bozma nedeni yapılmayarak sonucu bakımından doğru kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı alındığından mahsubuna bakiye, 2,75 TL harcın temyiz edenden alınmasına, 16/02/2012 gününde oybirliğiyle karar verildi.
