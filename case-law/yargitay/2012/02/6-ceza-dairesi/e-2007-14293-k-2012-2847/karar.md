@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2007/14293 E. , 2012/2847 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Yakınan ...'a yönelik yağma suçunun işyerinde, yakınan ... ...'a yönelik yağma suçunun silahla, geceleyin ve işyerinde işlendiğinin anlaşılması karşısında :sanık hakkında yakınan ...'e yönelik eylemde 5237 sayılı TCY'nın 149. Maddesinin 1.fıkrasının (d), yakınan ...'e yönelik eylemde 149. maddenin 1.fıkrasını (a ) (h) (d) bentleriyle uygulanma yapılması gerektiğinin gözetilmemesi ve 5237 sayılı Yasanın 150/2. Maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. Maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği ile sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye düzenleniş amacının dışında yorumlar getirilerek somut olayda uygulanma olanağı bulunmadığı gözetilmeden, sanık hakkında 5237 sayılı TCY’nın 150/2. maddesi uyarınca değer azlığı nedeniyle indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamış ve anılan maddeler uygulanmak suretiyle belirlenen eksik ceza esas alınarak ve kasıtlı suçtan hükümlülüğü bulunan sanık hakkında 8.2.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nin 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması olanağı bulunmadığı anlaşılmakla yapılan incelemede :
+
+Dosya ve duruşma tutanakları içeriğine,toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre sanık ... savunmanının temyiz itirazı yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğname gibi ONANMASINA, 16/02/2012 tarihinde oybirliğiyle karar verildi.
