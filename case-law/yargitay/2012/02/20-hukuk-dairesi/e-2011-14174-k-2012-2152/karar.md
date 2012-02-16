@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/14174 E. , 2012/2152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli ... köyü 617 parsel sayılı 5900.00 m2 yüzölçümündeki taşınmaz, yörede 1970 yılında yapılan genel arazi kadastrosu sırasında tarla niteliği ile Temmuz 1954 tarih, 283 numaralı tapu kaydına dayalı olarak ...adına tespit görmüş, mülkiyet ve pay düzeltimi nedeniyle ... adına tapuya tescil edilmiştir. Orman Yönetimi, çekişmeli parselin kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek tapusunun iptali ile orman niteliğinde Hazine adına tapuya tescilini istemiştir. Mahkemece davanın kabulüne, çekişmeli parselin bilirkişi krokisinde (A) harfi ile işaretli 2246.00 m2'lik bölümüne ait tapunun iptali ile orman niteliğinde Hazine adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 2007 yılında 6831 sayılı Yasaya göre orman kadastrosu ve 2/B madde uygulamaları yapılmış, sonuçları 26/10/2007 tarihinde ilan edilerek kesinleşmiştir.
+Yapılan incelemede; yerel mahkemenin yargılamayı sonuçlandırdığı son oturumda oluşturulan kısa kararda, (Davacının davasının kabulü ile davalı adına ... İlçesi ... Köyü ... mevkii, 617 parselde kayıtlı bulunan taşınmazın tapusunun fen bilirkişinin 07/ 04/ 2011 tarihli krokili raporu ile orman bilirkişisinin 09/04/2011 tarihli raporları doğrultusunda iptali ile orman vasfı ile Hazine adına son parsel numarası verilerek tapuya kayıt ve tesciline ) dendiği halde, gerekçeli kararda (Davalı adına kayıtlı ... ilçesi ... köyü ... mevkii 698 parsel sayılı taşınmazın orman mühendisi bilirkişinin mahkememize sunmuş olduğu 09/04/2011 tarihli rapor ile birlikte kadastro teknisyeni bilirkişinin mahkememize sunmuş olduğu ve krokisinde (A) harfi ile gösterilip yeşile boyalı olan 2446 m2 kısmının kesinleşmiş orman sınırları içinde bulunduğu anlaşılmakla tapunun iptali ile birlikte orman vasfı ile Hazine adına son parsel numarası verilerek tapuya kayıt ve tesciline) denmiştir. Oysa, kısa kararla gerekçeli kararın çelişik olması mutlak bozma nedeni oluşturur (İ.B.B.G.K. 10.04.1992 t, 1991/7 E. – 1992/4 K.).
+SONUÇ. Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kabulü ile hükmün BOZULMASIN, peşin alınan temyiz harcının yatırana iadesine 16/02/2012 günü oybirliği ile karar verildi.
