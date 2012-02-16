@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7054 E. , 2012/835 K.
+
+"İçtihat Metni"
+Dairemizce 23.3.2009 tarihli Bozma ilamında da açıkça belirtildiği üzere davalılardan... ve... ... 'ın İstanbul Deftardarı tarafından bu davada temsile yetkisinin bulunmadığı açıklanmış olup mahkeme kararının İstanbul Deftardar'ına tebliğinin yapıldığı ve İstanbul Defterdarı tarafından da kararın temyiz edildiği anlaşılmıştır. Mahkemece davalıların aleyhlerindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde ilanen tebliği, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.02.2012 gününde oybirliği ile karar verildi.
