@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/10038 E. , 2012/1682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 350/1-son, 59/2, 647 sayılı Yasanın 4. maddeleri gereğince 3.300 YTL adli para cezası ile cezalandırılması, 5. maddesi uyarınca taksit uygulaması, 765 sayılı TCK.nun 36. maddesi gereğince zoralım
+
+Silinme koşulları oluşmakla birlikte kasıtlı birden çok suçtan sabıkası bulunan, ileride suç işlemekten çekineceğine dair olumlu kanaat oluşmadığı gerekçesi ile cezası ertelenmeyen sanık hakkında mahkemenin diğer yasal koşullara da işaret edilerek “sanığın kasıtlı suçtan sabıkasının bulunduğu ve diğer yasal koşullar oluşmadığı” gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığı kararında bir isabetsizlik bulunmadığından tebliğnamedeki (1) numaralı bozma düşüncesine iştirak olunmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin Adli Tıp Kurumundan da rapor alınması gerektiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suçun konusunu oluşturan sahte ehliyetin dosyada delil olarak saklanması yerine yazılı şekilde zoralımına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “Emanetin 2005/1220 sırasında kayıtlı bulunan bir adet sürücü belgesinin 765 sayılı TCY.nın 36. maddesi uyarınca zoralımına” ibaresi çıkartılarak yerine “Emanetin 2005/1220 sırasında kayıtlı suça konu sahte sürücü belgesinin dosyada delil olarak saklanmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.02.2012 gününde oybirliğiyle karar verildi.
