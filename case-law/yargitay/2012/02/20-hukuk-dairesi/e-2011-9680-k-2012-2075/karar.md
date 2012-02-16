@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2011/9680 E. , 2012/2075 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca incelenmesine gerek görülen;
+1) Temyize konu dosyanın ayrıldığı 2008/2 esas sayılı ana dosyada Orman Yönetimi, Hazineyi taraf göstererek dava açtığı ve taşınmazın malik hanesi açık olduğu halde ayrılan tüm dosyalarda Hazineye duruşma gününü bildirir davetiyenin tebliğ edilmediği, karar başlığında gösterilmediği, gerekçeli kararın tebliğ edilmediği anlaşıldığından gerekçeli karar Hazineye tebliğ edilerek temyiz için yasal 15 günlük süre beklenmeli,
+2) Davalı ile eklemeli zilyedi olan babası adlarına Karayonca köyü çalışma alanında senetsiz ve belgesizden taşınmaz mal tespit ve tescil edilip edilmediğinin tapu sicil ve kadastro müdürlüklerinden ayrı ayrı sorularak,
+3) Hükme dayanak yapılan orman bilirkişi tarafından düzenlenen rapor ekindeki aplikeli memleket haritasında rumuzlar net olarak gözükmediği gibi, 1/25000 ölçekli memleket haritasında ve 1/35000 ölçekli hava fotoğrafında çekişmeli taşınmaz bazında aplike yapıldığından orman raporu denetlenememektedir. Diğer taraftan; çekişmeli taşınmazın malik hanesi açık olduğundan dava tarihinden 15-20 yıl öncesine ait memleket haritası ve hava fotoğrafları uygulanarak taşınmazın o tarihlerdeki niteliği belirlenmiştir. Bu sebeplerle ... köyüne ilişkin 1953 uçuş tarihli ve 1980 ila 1985 yıllarına ait hava fotoğrafları ile bu hava fotoğraflarına dayanılarak üretilen memleket haritaları bulundukları yerlerden getirtildikten sonra getirtilen memleket haritaları ve hava fotoğrafları ile dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritalarının ve hava fotoğraflarının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterecekleri, ayrıca hava fotoğrafları kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, çekişmeli taşınmazın üzerinde neler gözüktüğünü belirtir şekilde müşterek imzalı rapor kendilerinden alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının da 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 16/02/2012 gününde oybirliği ile karar verildi.
