@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/1133 E. , 2012/2211 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda paydaşlığın giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle paydaşlığın giderilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekâlet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Dosya kapsamına toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre, davalının işin esasına yönelik temyiz itirazları yerinde değildir.
+Ancak, paydaşlığın giderilmesi davalarında kendilerini vekil ile temsil ettiren paydaşlar yararına Avukatlık Asgari Ücret Tarifesi gereğince takdir edilen vekalet ücretinin taraflardan payları oranında alınması gerekirken, satış bedeli üzerinden alınarak taraflara verilmesi doğru değil ise de, bu nedenle hükmün bozularak yeniden yargılama yapılması usul ekonomisi yönünden yerinde görülmediğinden, vekalet ücretine ilişkin hüküm kısmından “satış bedeli” ibaresinin çıkartılarak yerine “tarafların payları oranında “ibaresinin eklenmesine hükmün bu şekliyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK’un 438/son maddesi gereğince düzeltilerek ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40'ar TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 16.02.2012 tarihinde oybirliğiyle karar verildi.
