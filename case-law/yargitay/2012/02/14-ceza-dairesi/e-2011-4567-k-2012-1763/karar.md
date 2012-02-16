@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4567 E. , 2012/1763 K.
+
+"İçtihat Metni" Sarkıntılık suçundan sanık ...'ın yapılan yargılaması sonunda; beraatine dair Mut Sulh Ceza Mahkemesinden verilen 04.04.2007 gün ve 2004/398 Esas, 2007/302 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın katılan ...'yı telefonla arayarak ve mesaj göndererek cinsel ilişki teklif etmesi ve telefon kayıtlarında da sanık tarafından katılanın bir çok defa arandığı tespit edilmesine rağmen, katılanın sanığı yakalatmak için araması hatalı değerlendirilerek mahkûmiyet yerine yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.02.2012 tarihinde oybirliğiyle karar verildi.
