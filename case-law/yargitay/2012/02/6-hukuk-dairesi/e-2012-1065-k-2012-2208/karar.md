@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2012/1065 E. , 2012/2208 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazın değerinin satış aşamasında yeniden belirleneceğinin anlaşılmasına, mahkemece satış bedelinin tapu kaydı, veraset ilamı ve bunlara uygun olarak düzenlenen bilirkişi raporundaki pay oranlarına göre taraflara aidiyetine karar verildiğinden paydaş ...'ın mirasçısı olmayan ...'ın lehine ya da aleyhine herhangi bir karar verilmediğinden, davalı olarak gösterilmesinin sonuca etkili olmadığının anlaşılmasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 16.02.2012 tarihinde oybirliğiyle karar verildi.
