@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/13990 E. , 2012/2332 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece, davanın kabulüne, ortaklığın satılarak giderilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davalı vekilinin hükmün sair yönlerine ilişkin temyiz itirazları yerinde değildir. Ancak,Harçlar Yasasının 13/j maddesi gereğince, hazine harçtan muaf olduğu halde hükümde bu hususun belirtilmemiş olması ve ortaklığın giderilmesi davalarının çift taraflı davalar olması nedeniyle yargılama giderlerinden tarafların birlikte sorumlu oldukları gözetilmeyerek yargılama giderlerinin sadece davalılardan tahsiline hükmedilmiş olması doğru değil ise de; bu yanlışlıkların düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasının 2. bendine son cümle olarak ''Hazine harçtan muaf olduğundan, Hazine haricindeki diğer paydaşlardan payları oranında tahsiline'' ibaresinin eklenmesine ve hükmün 5. bendine "davacıların payına düşen kısmın kendi üzerlerinde bırakılarak'' tümcesinin eklenerek hükmün HUMK.nun 438. maddesi uyarınca DÜZELTİLEREK ONANMASINA, 16.02.2012 tarihinde oybirliğiyle karar verildi.
