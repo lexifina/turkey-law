@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/19365 E. , 2012/1650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 339/1, 80, 31. maddelerine göre 3'er yıl 6'ar ay hapis cezası, 3 yıl süre ile kamu hizmetlerinden yasaklama..,
+
+Toplanıp karar yerinde gösterilen delillere, sanıklara yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+25.01.2005 tarihli katılma dilekçesinde tazminat talebi bulunmayan katılan idare lehine tazminata, nisbi harç ve vekalet ücretine hükmolunması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından idare zararı olarak hükmedilen tazminat ve nisbi harçlara ilişkin bölümler ile “161,43 YTL nisbi vekalet ücretinin sanık ...’dan, 10.42 YTL nisbi vekalet ücretinin ise sanık ...’dan” ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 16.02.2012 gününde oybirliğiyle karar verildi.
