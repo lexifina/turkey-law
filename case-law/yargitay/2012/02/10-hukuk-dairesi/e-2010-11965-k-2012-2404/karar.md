@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/11965 E. , 2012/2404 K.
+
+"İçtihat Metni"... adına Av. ... ile ... arasındaki dava hakkında .... verilen 20.10.2009 günlü ve 293 / 595 sayılı hükmün, temyizen incelenmesi davacı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamındaki ölüm belgesi, nüfus kayıt örneği ve veraset ilamından davalı ...’nın yargılamanın devamı sırasında 26.08.2009 tarihinde vefat ettiği açıkça anlaşıldığı halde; gıyabi hükmün müteveffa ...’ya 7201 sayılı Tebligat Kanunu’nun 35’inci maddesi uyarınca tebliğ edildiği anlaşılmaktadır.
+Bu nedenle hükmün, davalı ...’nın mirasçılarına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3’üncü maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.02.2012 gününde oybirliğiyle karar verildi.
