@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/1933 E. , 2012/2417 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... (devredilen ... adına Av. ...; 2-... adına Av. ...; 3-...; 4-... aralarındaki dava hakkında ... verilen 05.10.2011 günlü ve .../... sayılı hükmün, temyizen incelenmesi davalılardan ... Başkanlığı avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhimi yetersiz olup; gerekçeli kararın, davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.02.2012 gününde oybirliğiyle karar verildi.
