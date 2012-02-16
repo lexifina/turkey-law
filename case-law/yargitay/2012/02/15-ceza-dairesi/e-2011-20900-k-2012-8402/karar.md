@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2011/20900 E. , 2012/8402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 28.12.2004 gün ve 2004/173 E, 228 K. sayılı ilamında açıklandığı üzere; Sanığın dolandırıcılık suçunu bankanın maddi varlığı olan çeki kullanmak suretiyle işlediğinin iddia edilmesi ve anlaşılmış olması karşısında, eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3. ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-f maddelerinde yazılı dolandırıcılık suçunu oluşturacağı, bu konudaki delilleri değerlendirme yetkisinin üst dereceli ağır Ceza Mahkemesine ait olduğunun belirtilmiş olması; Ayrıca iddianame ile dolandırıcılık suçundan kamu davası açıldığı halde, bu suçun izahı sırasında sahtecilikten bahsedilmiş olmasının sahtecilik suçundan dava açıldığı anlamına gelmeyeceği, bu nedenle dava konusu edilmeyen sahtecilik suçundan suçundan mahkumiyet hükmü kurulmuş olması bozmayı gerektirmiş ise de;
+Sanığa yüklenen bu şekildeki nitelikli dolandırıcılık suçunun öngördüğü cezanın miktar ve nev’i itibariyle suç tarihi olan 15.04.2002'den itibaren inceleme tarihine kadar sanık lehine olan 765 sayılı TCK’un 102/4. ve 104/2 maddelerinde belirtilen 7 yıl 6 aylık dava zamanaşımının gerçekleşmiş olması nedeniyle, sanık müdafiinin temyiz itirazlarının kabulüyle 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’ un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’ un 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 07.02.2012 tarihinde oybirliğiyle karar verildi.
