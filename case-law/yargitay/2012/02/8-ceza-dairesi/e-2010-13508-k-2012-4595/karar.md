@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2010/13508 E. , 2012/4595 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İnsan ticareti
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Tayin edilen adli para cezasının miktarı ve infazda Cumhuriyet savcılı- ğının taksitlendirme yetkisinin bulunması karşısında, tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahke- menin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre, Sınıraşan Örgütlü Suçlara Karşı Birleşmiş Milletler Sözleşmesi ile Sınıraşan Örgütlü Suçlara Karşı Birleşmiş Milletler Sözleşmesine Ek İnsan Ticaretinin, Özellikle Kadın ve Çocuk Ticaretinin Önlenmesine, Durdurulmasına Ve Cezalandırılmasına İlişkin Protokolün 3. maddesinin (c) bendinde yer alan "Bu maddenin (a) bendinde öngörülen yöntemlerden herhangi birini içermese bile çocuğun istismar amaçlı temini, bir yerden bir yere taşınması, devredilmesi, barındırılması veya teslim alınmasını "insan ticareti" olarak kabul edilecektir" hükmünün 30.01.2003 tarih 4804 sayılı Sınıraşan Örgütlü Suçlara Karşı Birleşmiş Milletler Sözleşmesine Ek İnsan Ticaretinin, Özellikle Kadın ve Çocuk Ticaretinin Önlenmesine, Durdurulmasına ve Cezalandırılmasına İlişkin Protokolün Onaylanmasının Uygun Bulunduğuna Dair Kanun hükümleri gözetilerek olay tarihinde 12 yaşında olan mağdurenin sanık baba ... tarafından nüfuzu kötüye kullanılarak çalıştırılmak amacıyla Samsun ili Çarşamba ilçesinden sanık ...'in Sapanca'daki evine nakleden sanıkların yazılı şekilde cezalandırılmalarında isabetsizlik görülmediğinden, sanıklar müdafiilerinin suçun unsurlarının oluşmadığı, delillerin değerlendirilmesinde hata yapıldığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 16.02.2012 gününde oybirliğiyle karar verildi.
