@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/6288 E. , 2012/1688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanığın, 5237 sayılı TCK.nun 204/1 ve 53. maddelerine göre 2 yıl hapis cezası ile cezalandırılmasına.
+
+Sanığın 765 sayılı TCK.nun 81/1. maddesi kapsamında tekerrüre esas sabıkasının bulunduğu anlaşılmakla, alt sınırdan ceza tayin olunmasına göre 5237 sayılı TCK.nun sonuç ceza miktarı itibariyle lehe olduğundan 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca lehe Yasanın belirlenmesi sırasında uygulamalı karşılaştırma yapılmaması sonuca etkili bulunmadığından bozma nedeni yapılmamış, gerekçeli karar başlığında yanlış gösterilen suç tarihinin suça konu sahte senedin kullanılıp icra takibine konulduğu 10.06.2003 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Suç tarihinden önce kasıtlı suçtan kesinleşmiş mahkumiyeti bulunması nedeniyle karar tarihinden sonra 08.02.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunma inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturma sonucu karar verildiği, yeniden imza incelemesi yapılması gerektiği, lehe hükümlerinin yasal olmayan gerekçelerle uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 16.02.2012 gününde oybirliğiyle karar verildi.
