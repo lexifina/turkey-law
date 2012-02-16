@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/22701 E. , 2012/3786 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2.841,00 TL asıl alacağa yönelik takibe yapılan itirazın iptali ile %40 icra inkar tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, dava geçici tartı fişlerinden kaynaklanan alacak için itirazın iptaline ilişkin olup, alacağın varlığı ve miktarı, yargılama sonucunda toplanan deliller ile saptanmış olmakla, alacak likit kabul edilemeyeceğinden İİK.nun 67. maddesi uyarınca davacı lehine icra inkar tazminatına hükmedilmesi doğru değilse de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 3. fıkrasından “Alacak likit olduğundan takibe konu 2841 TL asıl alacağın % 40‘ı miktarındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine” sözleri çıkartılarak yerine “Alacak likit kabul edilemeyeceğinden icra inkar tazminatı talebinin reddine” cümlesinin ilave edilmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 150,35 TL bakiye temyiz harcının temyiz edene yükletilmesine, 16.02.2012 tarihinde oybirliği ile karar verildi.
