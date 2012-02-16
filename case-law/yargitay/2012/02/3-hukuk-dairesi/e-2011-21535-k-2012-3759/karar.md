@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/21535 E. , 2012/3759 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde davaya konu taşınmazın mülkiyetinin hazineye ait olduğunun tespiti ve tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava dilekçesinde, davaya konu taşınmazın mülkiyetinin hazineye ait olduğunun tespiti ve tazminat talep edilmiştir. Asliye Hukuk Mahkemesinin görevi asıl, Sulh Hukuk Mahkemesinin görevi ise istisna olduğundan, konusu para olmayan veya para ile değerlendirilemeyen davalar ile yasanın açık biçimde Sulh Mahkemesini görevlendirmediği tüm davalar Asliye Hukuk Mahkemesinde görülür. Dava Sulh Hukuk Mahkemesinin yasa gereği bakacağı işlerden değildir. Mahkemeler arasındaki görev ilişkisi kamu düzeni ile ilgili olduğundan ötürü, dava sonuçlanıncaya kadar re'sen dikkate alınır. O halde, mahkemece dava dilekçesinin görevsizlik nedeniyle reddine karar verilmesi gerektiği düşünülmeksizin esasa ilişkin hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, 16.02.2012 tarihinde oybirliğiyle karar verildi.
