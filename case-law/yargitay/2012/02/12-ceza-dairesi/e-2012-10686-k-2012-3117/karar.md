@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/10686 E. , 2012/3117 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : Eski hale getirme talebi ile birlikte temyiz talebinde bulunduğundan mahkemece karar verilmesine yer olmadığına
+
+Hükümlü ... hakkında Konya 1.Ağır Ceza Mahkemesince 20.04.2006 tarih ve 2005/191 Esas, 2006/157 Karar sayılı karar ile sanığın (hükümlünün) 765 sayılı TCK'nın 455/1, 19, 45/3, 81/2, 81/3, 40, 2918 sayılı Kanunun 118/5.maddesi gereğince 4 yıl 3 gün hapis ve 683 TL adli para cezası ile cezalandırılmasına karar verildiği, verilen bu kararın temyiz edildiği, Yargıtay 9. Ceza Dairesinin 12.07.2010 tarih ve 2008/18734 E., 2010/8202 K., sayılı kararı ile sanığın (hükümlünün) hapis cezasının 4 yıl 2 güne indirilmesi suretiyle düzeltilerek onanmasına karar verildiği, kesinleşen ilamın infaza verildiği ve hükümlünün cezası halen infaz edilmekte iken 07.01.2011 tarihli dilekçesi ile Yargıtay kararının kendisine tebliğ edilmediğini,bu nedenle kararı temyiz edemediğini belirttiği, Konya 1.Ağır Ceza Mahkemesinin bu taleple ilgili 11.01.2011 tarihli ek kararında ''hükümlünün eski hale getirme talebi ile birlikte temyiz talebinde de bulunulduğu CMK'nın 42/1. maddesi gereğince talebin Yargıtay tarafından değerlendirilmesi gerektiği'' gerekçesiyle, karar verilmesine yer olmadığına dair karar verildiği anlaşılmakla,
+Hükümlünün 07.01.2011 tarihli dilekçesinde belirttiği hususlarının CMK'nın 308. maddesine göre itiraz niteliğinde değerlendirilip değerlendirilmeyeceğinin takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.02.2012 tarihinde oybirliğiyle karar verildi.
