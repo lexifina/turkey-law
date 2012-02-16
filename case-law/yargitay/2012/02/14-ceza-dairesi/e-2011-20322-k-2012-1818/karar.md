@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20322 E. , 2012/1818 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...’nin bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Giresun 1. Asliye Ceza Mahkemesinden verilen 15.10.2009 gün ve 2009/280 Esas, 2009/295 Karar sayılı hükmün Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikâyetçinin usulüne uygun katılan sıfatını almaması nedeniyle 18 yaşını ikmal ettikten sonra istemi aranmaksızın baroca atanan vekilin hükmü temyize ... bulunmadığından, müşteki vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 16.02.2012 tarihinde oybirliğiyle karar verildi.
