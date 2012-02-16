@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/13819 E. , 2012/2490 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı aavukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1136 sayılı Avukatlık Kanunu’nun 168. maddesinde, “Türkiye Barolar Birliği Yönetim Kurulunca, baro yönetim kurullarının teklifleri de göz önüne alınmak suretiyle uygulanacak tarife o yılın Ekim ayı sonuna kadar hazırlanarak ... Bakanlığına gönderilir. (Ek cümle:16.06.2009 - 5904 S.K./35.mad) Şu kadar ki hazırlanan tarifede; genel bütçeye, il özel idareleri, belediye ve köylere ait vergi, resim, harç ve benzeri mali yükümlülükler ve bunların zam ve cezaları ile tarifelere ilişkin davalar ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktuolarak belirlenir.
+Avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.” düzenlemesi yer almakta olup; açık yasal düzenleme karşısında, 6183 sayılı Yasanın uygulanmasından kaynaklanan davada, mahkeme için, öngörülen maktu vekalet ücretine hükmedilmesi gereğinin gözetilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan Mülga 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+S O N U Ç :Hüküm fıkrasının davalı lehine vekalet ücretine ilişkin 6. satırındaki ''5.846,64'' rakamlarının silinerek, yerine, ''1.000'' rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 16.02.2012 gününde oybirliğiyle karar verildi.
