@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5445 E. , 2012/1792 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Eskişehir 3. Sulh Ceza Mahkemesinden verilen 30.10.2007 gün ve 2005/436 Esas, 2007/590 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığının müstehcen içerikli CD satmak suçundan doğrudan zarar görmesi söz konusu olmadığından ve anılan Bakanlığın suçtan zarar gördüğünden bahisle müdahilliğine karar verilmesi hükmü temyiz ... vermeyeceğinden, katılan vekilinin temyiz isteğinin CMUK.nın 317. maddesi uyarınca REDDİNE, 16.02.2012 tarihinde oybirliğiyle karar verildi.
