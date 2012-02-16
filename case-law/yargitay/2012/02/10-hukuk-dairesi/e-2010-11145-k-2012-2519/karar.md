@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2010/11145 E. , 2012/2519 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... ve dahili davalılar; 1-... 2-... 3-... 4-... 5-... 6-... adlarına Av. ... 7-... arasındaki dava hakkında ... verilen 02.06.2010 günlü ve ... sayılı hükmün, davacı ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece verilen karar davalı ... vekili tarafından yasal süre içinde temyiz edilmiş ise de davalı bankadan temyiz harcı alınmadığı anlaşılmaktadır.Oysa hüküm tarihi itibariyle yürürlükte bulunan 5230 sayılı....Devri ve Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun’un 11. maddesi uyarınca 4603 sayılı Kanun’a tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalarda yargı harcından muafiyet getirilmiş olup, 4603 sayılı Kanun kapsamındaki bankalardan olan ... anılan yasa maddesi uyarınca mahkemeler nezdinde aleyhine açılmış veya açılacak davalarda yargı harçlarından muafiyeti bulunmamaktadır.
+Yine dava konusu uyuşmazlık davalı banka tarafından verilmiş bir kredi sözleşmesinden de kaynaklanmadığından 492 sayılı Harçlar Kanunu’nun 123. maddesinde ... sayılı Kanun ile yapılan değişiklik de somut uyuşmazlığa uygulanamaz.
+Bu durum karşısında mahkemece davalı ... temyiz harcı alındıktan sonra gönderilmesi için dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 16.02.2012 tarihinde oybirliğiyle karar verildi.
