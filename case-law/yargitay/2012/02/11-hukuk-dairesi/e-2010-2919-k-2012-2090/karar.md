@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/2919 E. , 2012/2090 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 22/12/2009 tarih ve 2008/422-2009/830 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olmakla, duruşma için belirlenen 14/02/2012 gününde davacı vekili Av. ... ile davalı Ziraat Bankası A.Ş. vekili Av. ...geldiler, davetiye tebliğine rağmen fer'i müdahil gelmedi, duruşmada hazır bulunan taraflar dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakılmış olup, Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 3813 SK. ile milli takım hakkında her türlü düzenlemeyi yapmak, bu çerçevede marka, renk, logo v.b hakların kullanımının sponsorluk sözleşmeleri ile devretmek hakkına sahip olduğunu, davalının ise müvekkilinden izin almadan özellikle milli maçlarda yayımladığı dava konusu reklamları ile milli takım öğelerini kullanarak sponsorluk algısı yarattığını ileri sürerek, davalının eyleminin haksız rekabet oluşturduğunun tespitine, hüküm özetinin ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının davacının sponsoru olmadığı halde iltibas suretiyle haksız rekabet oluşturacak şekilde reklamlarında milli takımın tanıtıcı öğelerini kullandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 900,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, alınmadığı anlaşılan 67,20 TL temyiz başvuru ve 21,15TL temyiz ilam harcının temyiz eden Ziraat Bankası A.Ş.'den alınmasına, 16/02/2012 tarihinde oybirliğiyle karar verildi.
