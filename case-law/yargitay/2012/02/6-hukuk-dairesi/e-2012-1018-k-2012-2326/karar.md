@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/1018 E. , 2012/2326 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacaklı tarafından yetki belgesine dayalı olarak açılmış üç adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece, satış yoluyla ortaklığın giderilmesine karar verilmesi üzerine hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, delillerin taktirinde bir isabetsizlik bulunmamasına ve satışın umum arasında açık artırma yoluyla yapılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak mahkemece satış bedelinden harç ve masraflar çıktıktan sonra arta kalan kısmın dosya içinde yer alan veraset belgesindeki payları oranında borçlunun icra borcu mahsup edilerek taraflara paylaştırılmasına karar verilmesi doğru değil ise de, bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasından satış bedelinin taraflara paylaştırılması ile ilgili 5. bentin kaldırılarak yerine '' satış bedelinin tapu kaydındaki ve veraset ilamındaki payları oranında paydaşlara dağıtılmasına'' ibaresi eklenerek hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 16.02.2012 tarihinde oybirliğiyle karar verildi.
