@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6842 E. , 2012/1843 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Gaziantep 2. Ağır Ceza Mahkemesinden verilen 27.11.2007 gün ve 2005/15 Esas, 2007/384 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosyanın incelenmesinde, sanık ...'un savunmasının alındığı 27.04.2007 tarihli duruşma zaptında zabıt katibinin imzası olmadığı anlaşıldığından, zabıt katibinin imzasının tamamlanarak iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.02.2012 tarihinde oybirliğiyle karar verildi.
