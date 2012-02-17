@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15879 E. , 2012/1841 K.
+
+"İçtihat Metni"Kişi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; beraatine dair Yatağan Asliye Ceza Mahkemesinden verilen 19.06.2008 gün ve 2007/16 Esas, 2008/291 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+19.06.2008 tarihli duruşmada sanığın cezalandırılmasını talep eden mağdur ... vekiline CMUK.nın 238/2. maddesi gereğince davaya katılmak isteyip istemediği sorularak talebi halinde bu konuda bir karar verilmesi gerektiği gözetilmemiş ise de;
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen onaylı nüfus kayıt örneğine göre, sanığın hükümden sonra 29.10.2008 tarihinde öldüğü anlaşıldığından, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 322. maddesinin verdiği yetkiye istinaden 5237 sayılı TCK.nın 64 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davanın DÜŞMESİNE, 17.02.2012 tarihinde oybirliğiyle karar verildi.
