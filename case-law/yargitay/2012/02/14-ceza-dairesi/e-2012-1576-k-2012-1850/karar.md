@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1576 E. , 2012/1850 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'nin yapılan yargılaması sonunda; beraatine dair Seydişehir Ağır Ceza Mahkemesinden verilen 05.02.2010 gün ve 2009/42 Esas, 2010/12 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, temyizin kapsamına ve Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yargıtay 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.02.2012 tarihinde oybirliğiyle karar verildi.
