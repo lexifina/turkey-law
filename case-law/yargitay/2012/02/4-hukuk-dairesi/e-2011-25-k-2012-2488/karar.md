@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/25 E. , 2012/2488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 06/12/2007 gününde verilen dilekçe ile orman yangını nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davacı ... ve .. İnş. Elektrik Tic. Ltd. Şti.hakkındaki davanın reddine, davalı ... hakkındaki davanın kabulüne dair verilen 15/04/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalılardan TEDAŞ ... Müsesese Müdürlüğü vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin temyiz eden davacıya, 61,557,00 TL'sinin temyiz eden davalıya yükletilmesine ve peşin alınan harcın bundan mahsubuna 20/02/2012 gününde oybirliğiyle karar verildi.
