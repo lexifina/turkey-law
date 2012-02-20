@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/1620 E. , 2012/1872 K.
+
+"İçtihat Metni"Kaçırma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 2. Ağır Ceza Mahkemesinden verilen 09.03.2007 gün ve 2005/77 Esas, 2007/64 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığa tayin olunan 4 yıl 2 ay hapis cezasının miktarı itibarıyla koşulları bulunmadığı halde 765 sayılı TCK.nın 33. maddesinin uygulanmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “sanık ...'ın 765 sayılı TCK.nın 33. maddesi gereğince 3 sene müddetle kanuni mahcuriyet halinde bulundurulmasına” ibaresinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 20.02.2012 tarihinde oybirliğiyle karar verildi.
