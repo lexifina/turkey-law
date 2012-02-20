@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12140 E. , 2012/2487 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili şirket ile davalı şirket arasında mevcut olan ticari ilişki ve düzenlenen sözleşmeye göre yapılan satışlar sonucunda ödenen satış bedelinin ödeme günündeki kur karşılığı dikkate alınarak oluşan kur farkının ayrıca alıcı firma tarafından ödenmesi gerektiğini, bu bağlamda müvekkili lehine oluşan 142.540 ... Yeni’nin ödeme tarihindeki kur üzerinden davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya süresinde cevap vermemiş, yargılama aşamasında; müvekkili şirket tarafından borcun tamamının ödendiğini, kur farkının talep edilebilmesi için davacı şirket tarafından fatura düzenlenmesi gerektiğini fatura düzenlenmediğine göre böyle bir alacağında doğmadığını ileri sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, taraflar arasında mevcut olan ticari ilişki ve taraflarca imzalanan ve inkar edilmeyen satış sözleşmesine göre bilirkişinin raporunda ayrıntılı ve gerekçeli olarak belirttiği üzere fiili ödeme tarihi dikkate alınarak yapılan ödemeler sonucunda kur farkı alacağı olarak davacı şirketin 113.490 ... Yeni alacağı bulunduğu, işbu alacağın ödendiğine ilişkin dosyaya herhangi bir delil sunulmadığı, kur farkı alacağının taraflar arasında düzenlenmiş olan satış sözleşmesinden kaynaklandığı, alacağın varlığı için ayrıca fatura düzenlenmesinin yasal zorunluluk arz etmediği, faturanın düzenlenip düzenlenmemesinin vergi mevzuatı açısından önem arz ettiği gerekçesiyle davanın kısmen kabulüne, 113.490 ... Yeni’nin fiili ödeme tarihindeki kur üzerinden hesaplanacak miktarının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 20.02.2012 gününde oybirliğiyle karar verildi.
