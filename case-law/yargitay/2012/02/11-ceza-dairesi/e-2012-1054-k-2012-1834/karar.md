@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1054 E. , 2012/1834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Kanuna muhalefet
+HÜKÜM : 23.06.2011 tarihli karar ile; 5237 sayılı TCK'nun 7/2. maddesi gözetilerek 213 sayılı Yasanın 359/b-1, 43/1, 53. maddeleri uyarınca 30 ay hapis cezası ile cezalandırılmasına ve hak yoksunluğuna ilişkin.
+24.10.2011 tarihli ek karar ile; Eski hale getirme ve temyiz talebinin reddi.
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde inceleme merciinin Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan mahkemenin 24.10.2011 gün ve 2009/1040-2011/486 Esas ve Karar sayılı sanık müdafilerinin eski hale getirme ve temyiz talebinin reddine ilişkin ek kararı kaldırılarak yapılan incelemede;
+22.09.2010 tarihli sorgusunda ve 27.09.2010 tarihli oturumda sanıkla birlikte duruşmalara katılan Av. ... ile sanığın yokluğunda verilen 23.06.2011 günlü hükmün 13.07.2011 tarihinde adı geçen müdafiie usulünce tebliğ edildiği, bilahare sanık tarafından 19.10.2011 tarihli vekaletname ile atanan müdafiler Av. ... ile Av. ...'un eski hale getirme talebi ile birlikte kararı 24.10.2011 tarihinde temyiz ettikleri ancak tebliğ tarihi itibariyle sanığın müdafii olan ve müdafilikten çekildiğine veya azledildiğine dair dosya içerisinde herhangi bir bilgi ve belge bulunmadığı anlaşılan Av. ...'e yapılan tebliğ tarihi gözetildiğinde, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra temyiz ettiklerinin anlaşılmış olması karşısında; hükümlü müdafiilerinin eski hale getirme talebi ile buna bağlı olarak vaki temyiz istemlerinin, aynı Yasanın 317. maddesi uyarınca istem gibi REDDİNE, 20.02.2012 gününde oybirliği ile karar verildi.
