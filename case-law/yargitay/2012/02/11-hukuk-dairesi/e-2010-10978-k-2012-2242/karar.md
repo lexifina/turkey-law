@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/10978 E. , 2012/2242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak açılan davada Kadıköy 1.Asliye Ticaret Mahkemesi’nce verilen 31.05.2010 tarih ve 2010/398 - 2010/352 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı şirket temsilcisi, ortağı ve müdürü olduğu şirket merkezinde yangın çıktığını, bunun sonucunda tüm evrakın yandığını ileri sürerek, 2000 ile 2009 yılları arasındaki tüm defter ve faturalar hakkında zayi belgesi verilmesini talep etmiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre, davacının başvurusu ile yangın olayı arasında 15 günlük hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+1-Dava, zayi belgesi istemine ilişkin olup, mahkemece yazılı gerekçe ile davanın reddine karar verilmiştir.
+Hukuk Usulü Muhakemeleri Kanunu'nun 73. maddesi ve Anayasanın 36.maddesi hükmü uyarınca, kanunun gösterdiği istisnalar dışında hakim, her iki tarafı dinlemedikçe veyahut sav ve savunmalarını bildirmeleri için yasal şekillere uygun olarak davet etmedikçe karar veremez. Hasımsız davalar bakımından aykırı bir durum söz konusu değildir. Yasanın bu açık hükmüne aykırı olarak mahkemece usulüne uygun duruşma günü tebligatı yapılmayarak, davacının ortaya koyacağı deliller toplanıp sav ve savunması çerçevesinde değerlendirme yapılarak, davacının söz konusu yangın nedeniyle davaya konu evrak ve defterlerin zayi olduğuna ilişkin ıttıla tarihi de belirlenmek suretiyle sonucuna göre karar verilmesi gerekirken, davanın, duruşma açılmaksızın davacının yokluğunda sonuçlandırılması usul ve yasaya aykırı görüldüğünden kararın bozulmasına karar vermek gerekmiştir.
+2-Bozma sebep ve şekline göre, davacının sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, (2) nolu bentte açıklanan nedenlerle sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 20.02.2012 tarihinde oybirliğiyle karar verildi.
