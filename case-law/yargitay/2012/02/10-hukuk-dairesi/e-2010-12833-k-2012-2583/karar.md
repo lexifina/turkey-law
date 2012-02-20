@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/12833 E. , 2012/2583 K.
+
+"İçtihat Metni".... adına Av. ... ile 1- ... adına...2-.... adına Av. ... 3- ... arasındaki dava hakkında ... verilen 23.01.2008 günlü ve 11/36 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun, Vekile ve Kanuni Mümessile Tebligat başlığını taşıyan 11. maddesindeki, "Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir..." hükmü gereğince, eldeki davada avukatla temsil edilmesine karşın, davalı ... yapılan gıyabi hüküm tebliği usulsüzdür.
+Hal böyle olunca, gıyabi hükmün davalı ... avukatına yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 20.02.2012 gününde oybirliğiyle karar verildi.
