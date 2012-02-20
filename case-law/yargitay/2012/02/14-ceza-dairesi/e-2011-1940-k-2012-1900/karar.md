@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/1940 E. , 2012/1900 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'ın yapılan yargılaması sonunda; reşit mağdureyi zorla kaçırıp alıkoyma suçundan mahkûmiyetine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 14.07.2005 gün ve 2004/426 Esas, 2005/268 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Oluşa göre, sanığın suç tarihi itibarıyla kanıtlanan eyleminin 765 sayılı TCK.nın 429/1. maddesinde tanımlanan suçu oluşturduğu, aynı Kanunun 432 ve 433. maddelerinin uygulanma koşullarının bulunup bulunmadığı da tartışılarak, 765 sayılı TCK.nın olaya tatbiki halinde bulunan ceza ile suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK.nın olaya ilişkin hükümlerinin uygulanması halinde verilecek cezanın birbiriyle mukayesesi sonucu lehe kanunun denetime olanak sağlayacak şekilde belirlenmesi ve buna göre uygulama yapılması gerekirken usulüne uygun kıyaslama ve belirleme yapılmadan yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanık hakkında lehe kabul edilerek 765 sayılı TCK.nın 429/1. maddesine göre hüküm kurulmasına rağmen, hak yoksunlukları ve tutuklulukta geçen sürelerin mahsubu bakımından 5237 sayılı TCK.nın 53 ve 63. maddeleri uygulanarak 5252 sayılı Kanunun 9/3. maddesine aykırı olarak karma uygulama yapılması,
+Kanuna aykırı, sanık ve müdafiin itirazları yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.02.2012 tarihinde oybirliğiyle karar verildi.
