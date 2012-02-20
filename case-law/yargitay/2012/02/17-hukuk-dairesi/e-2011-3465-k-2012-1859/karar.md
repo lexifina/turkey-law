@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2011/3465 E. , 2012/1859 K.
+
+"İçtihat Metni"Davacı ... ile davalı .... aralarındaki dava hakkında İzmir 1.Asliye Ticaret Mahkemesinden verilen 16.10.2009 gün ve 2009/362 Esas, 2009/457 Karar sayılı hükmün Dairenin 26.10.2010 gün ve 2010/1972 Esas, 2010/8862 Karar sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekilince kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın meydana gelen trafik kazası sonucu hasarlandığını, başvuruya rağmen davalı sigorta şirketinin ödeme yapmadığını, 53.233.00 TL’nın faiziyle birlikte tahsili için başlatılan ilâmsız icra takibinin davalının itirazı üzerine durduğunu belirterek, itirazın iptaliyle takibin devamına, %40 icra inkâr tazminatına karar verilmesini talep etmiştir.
+Davalı vekili, zamanaşımı def’inde bulunup, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre, 15.08.2004 tarihinde meydana gelen kaza nedeniyle 15.05.2006 tarihinde icra takibinin yapıldığı, BK.’nun 133. maddesi gereğince icra takibiyle kesilen iki yıllık zamanaşımı süresi dolduktan sonra 17.06.2009 tarihinde itirazın iptali davasının açıldığı anlaşılmakla davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı vekilinin temyizi üzerine Daire’nin 26.10.2010 tarih, 2010/1972 – 8862 Esas ve Karar sayılı ilâmı ile onanmış, bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere, BK.’nun 133. maddesi uyarınca zamanaşımının kesildiği 31.05.2006 itiraz tarihinden itibaren itirazın iptali davasının açıldığı 17.06.2009 tarihine kadar BK.’nun 136/2. maddesinde öngörülen ve zamanaşımının yeniden işlemeye başlamasını gerektiren takibe müteallik her hangi bir işlem yapılmamış bulunmasına göre, 6100 sayılı HMK.’nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK.’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE,
+aynı Yasanın 442. maddesi uyarınca 203,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine, aşağıda dökümü yazılı 5,70 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 20.2.2012 tarihinde oybirliğiyle karar verildi.
