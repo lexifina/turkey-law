@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/54 E. , 2012/1820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 53/1. maddeleri uyarınca (2 yıl hapis cezası-hak yoksunluğu)
+
+Sanığın yokluğunda verilen 24.07.2008 günlü kararın sorgusunda bildirdiği adresine Tebligat Kanununun 35.maddesine göre yapılan tebligatın, bu adrese adli mercilerce daha önce tebligat yapılmamış olması ve bu adresin 7201 sayılı Tebligat Kanununun 35/son maddesi kapsamında sayılan adreslerden olmaması, ayrıca bu adresin anılan Yasa maddesinde belirtilen adreslerden olduğuna ilişkin bir tespitin de bulunmaması nedeniyle TK.nun 35.maddesi uyarınca yapılan tebligatı geçersiz olduğu anlaşılmakla, sanığın 10.07.2009 tarihli dilekçe ile eski hale getirme talebiyle birlikte yaptığı temyiz isteminin süresinde olduğunun kabulü gerektiği, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken CMUK.nun 311.maddesi hükmüne göre, eski hale getirme talebiyle birlikte temyiz talebinde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olarak verilen 17.07.2009 günlü ek karar kaldırılarak 24.07.2008 gün ve 2007/359, 2008/577 E/K sayılı mahkumiyet hükmü incelenip gereği görüşüldü;
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı nedenlerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş CMK.nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.02.2012 gününde oybirliğiyle karar verildi.
