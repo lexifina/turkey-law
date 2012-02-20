@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/15656 E. , 2012/2625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin dava ve birleştirilen davadan dolayı yapılan yargılama sonunda: Asıl davanın kabulüne, birleştirilen davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, asıl davanın kabulüne, ... 3. Asliye Hukuk Mahkemesince birleştirilen dosyasının işlemden kaldırılmasına ve ... 4. Asliye Hukuk Mahkemesince birleştirilen davanın kısmen kabulüne karar verilmiş, hüküm; davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu alınan rapor uyarınca taşınmazların dere mutlak koruma alanında kalan bölümlerine dava tarihindeki değerlerinin biçilmesi ve bedellerinin davalı idareden tahsili ile el atılan taşınmazın davacılar üzerindeki tapularının iptali ve davalı idare adına tesciline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Gerekçeli kararın hüküm fıkrasında dava konusu taşınmazların dere mutlak koruma alanında kalan kısımlarının iptal edilecek ve davalı idare adına tescil edilecek yüzölçümlerinin hükme esas alınan fen bilirkişi raporuna göre, infazda tereddüt oluşturacak şekilde eksik ve karışık yazılması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 5 nolu bendinin "..." ibaresine kadar olan kısmının hükümden çıkarılmasına, yerine (... İlçesi ... Mahallesinde bulunan, fen bilirkişisi ... 16.02.2011 tarihli rapor ve krokisine göre; 6782 ada 1 parsel sayılı taşınmazın ... A harfi ile gösterilen 182,74 m2, 6783 ada 2 parsel sayılı taşınmazın ... B harfi ile işaretli 251,22 m2, 6783 ada 7 parsel sayılı taşınmazın ... C harfi ile işaretli 284,04 m2, 6784 ada 2 parsel sayılı taşınmazın ... D harfi ile işaretli 131,21 m2, 6784 ada 3 parsel sayılı taşınmazın ... E harfi ile işaretli 461,67 m2 kısımlarının) yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20.02.2012 gününde oybirliğiyle karar verildi.
