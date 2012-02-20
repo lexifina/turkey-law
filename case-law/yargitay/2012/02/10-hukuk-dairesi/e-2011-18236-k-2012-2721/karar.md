@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/18236 E. , 2012/2721 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ...tarafından verilen 04.11.2009 günlü ve .../... sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Celp edilen aylık ödeme listelerinin ihtilaf konusu dönemin tamamını kapsamadığı anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı Kurumdan, davacıya, kesinleşen mahkeme ilamı sonucu 01.01.2006 tarihinden itibaren ödenen aylıkların ödeme tarihleri ile birlikte ay be ay dökümünü içeren evrakın celbi ile, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 20.02.2012 gününde oybirliğiyle karar verildi.
