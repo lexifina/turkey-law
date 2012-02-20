@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7543 E. , 2012/931 K.
+
+"İçtihat Metni"
+Dairemizin 11.10.2011 tarihli eksik iade kararının gereği yerine getirilmemiştir.
+Davacı taraf adına tespiti yapılan 947, 1339, 1884 ve 1855 parsel sayılı taşınmazlara ait onaylı kadastro tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden, kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi halde görevi ihmal eylemi ile ilgili olarak hakim hakkında Hakimler ve Savcılar Yüksek Kurulu'na, personel hakkında o yer C.Başsavcılığı'na suç duyurusunda bulunulacağı hususunun bilinmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.02.2012 tarihinde oybirliğiyle karar verildi.
