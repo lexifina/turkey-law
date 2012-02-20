@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/14943 E. , 2012/2613 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin 506 sayılı Yasa'nın 26. maddesi uyarınca davalılardan tahsili istemine ilişkindir.
+Mahkemece, bozma üzerine, ilamında belirtildiği şekilde davalılardan ... hakkında husumet nedeniyle reddine, diğer davalı yönünden davanın kısmen kabulüne karar verilmiştir.
+Hükmün,davacı Kurum ve davalılardan ... avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Mahkemece, Dairemizin 05.11.2009 gün .... Karar sayılı bozma ilamına uyularak karar verilmiş ise de;iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin ilk peşin sermaye değeri ile, sosyal yardım zammı toplamının; tazmin sorumlularının kusuruna isabet eden miktarının hüküm altına alınması gerektiği gözetilmeksizin, yazılı şekilde hüküm tesisi,
+2-Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesinin birinci fıkrasında yer alan “...sigortalı ve hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” ibaresi, Anayasa Mahkemesi’nin 23.11.2006 gün ve 2003/10 Esas ve 2006/106 sayılı kararıyla, Anayasa’ya aykırı bulunarak iptal edilmiş oluşu karşısında, dava tarihindeki mevzuat ve içtihatlara uygun olarak açılan davanın, anılan iptal hükmü nedeniyle oluşan hukuksal durum gereğince kısmen reddine karar verilmesinde, tarafların sorumluluğu bulunmadığı halde, davacı Kurumun davada haksız çıkan taraf olarak nitelenip vekalet ücretiyle sorumluluğuna hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı kurum ve davalılardan ... avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan, .... iadesine, 20.02.2012 gününde oybirliğiyle karar verildi.
