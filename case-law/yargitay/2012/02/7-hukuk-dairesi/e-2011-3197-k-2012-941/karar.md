@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3197 E. , 2012/941 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 215 parsel sayılı 291,55 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davalılar İbrahim ve ... adına tespit edilmiştir. Davacı ... adına tespit edilen dava dışı 103 ada 216 parsel sayılı taşınmazın yüzölçümünün eksik olduğunu bu eksikliğin davalılar İbrahim ve ... adına tespit edilen 103 ada 215 parsel sayılı taşınmazdan tamamlanması için dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,75 TL harcın davacıdan alınmasına, 20.02.2012 gününde oybirliği ile karar verildi.
