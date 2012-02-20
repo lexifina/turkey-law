@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/17202 E. , 2012/2702 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına... arasındaki dava hakkında, ... 2. İş Mahkemesi tarafından verilen 05.10.2011 günlü ve 143/516 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün davacı ... vekiline tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.02.2012 gününde oybirliğiyle karar verildi.
