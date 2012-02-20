@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/12691 E. , 2012/2637 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... arasındaki dava hakkında ... Mahkemesinden verilen 30.06.2010 günlü ve 244/438 sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 297. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı ...’ye yöntemince tebliğ edilerek, temyiz süresi geçtikten (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalıların temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 20.02.2012 gününde oybirliğiyle karar verildi.
