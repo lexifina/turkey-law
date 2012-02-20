@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8764 E. , 2012/1564 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli parsellere ilişkin, 1963 tarihli 53 nolu Toprak Tevzi Komisyonunun Çatma (Susyan) Köyüne ait 28,29 MN paftası ve 69, 70, 71 ve 72 parsel numaralı belirtmelik parsellerine ilişkin belirtmelik tutanağının, dağıtım cetvelinin ve dağıtım haritasının,
+2- Belirtmelik tutanağının 69, 70, 71 ve 72 sayılı parsellerine uygulanan kayıtlar tespit edilerek bu kayıtların kadastro tespiti sırasında her hangi bir parsele revizyon görüp görmediği, Tapu Sicil ve Kadastro Müdürlüklerinden ayrı ayrı sorularak revizyon görmüş ise revizyon gördüğü parsellerin kadastro tespit tutanaklarının onaylı suretlerinin,
+3- Belirtmelik tutanağında uygulanan Nisan 315 tarih ve 31 sıra nolu, Eylül 318 tarih ve 4 sıra nolu, Ağustos 320 tarih ve 12 sıra nolu tapu kayıtları ile 1937 tarih ve 14 tahrir kaydının kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin, tapu kaydının uygulandığı taşınmazları ve komşu taşınmazları birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile tapu kaydının uygulandığı taşınmazlar bir bütün olarak kabul edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa kadastro tespitlerinin dayanağını oluşturan kayıtların,
+4- Hazinenin dayanağını oluşturan 08.11.1963 tarih ve 204-394 sıra numaralı tapu kaydı kadastro tespiti sırasında revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin,
+5- Fen bilirkişi rapor ve krokisinde Hazine tapu kaydının kapsadığı alan olarak gösterilen taşınmazlara komşu 108 ada 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 109 ada 185, 186, 187, 188, 190 ve 192 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanak kayıtlarının, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine, GERİ ÇEVRİLMESİNE, 20.02.2012 gününde oybirliğiyle karar verildi.
