@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2012/1527 E. , 2012/2431 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizce, daha önce incelenmesine gerek duyulan ve davalının 01.07.2009 tarihli Milli Emlak Müdürlüğüne yazdığı dilekçede ilgi tuttuğu ve ilgili kurum tarafından kendisine gönderildiğini belirttiği, kurum tarafından yazılan “27.04.2009 tarihli ve 38165 sayılı” yazının ilgilisinden temin edilerek dosya içerisine alınarak gönderilmesi yönünde karar verilmiş ise de, mahkemece davalı nezdinde araştırma yapılmakla yetinilerek yazının olmadığından bahisle eksiklik giderilmeden dosya dairemize gönderilmiştir. Söz konusu yazı resmi yazışma niteliğinde olduğundan, bir suretinin ilgili kurumda bulunması muhtemel olduğundan, evrak tarih ve sayısı belirtilerek ilgili kurumdan sorularak, temin edilmesi halinde, dosya içerisine alınması, Ayrıca Kadıköy 5. Sulh Hukuk Mahkemesinin 2010/799 E. sayılı dosyasının da mahkemesinden getirtilerek doysa içerisine konulması ve bundan sonra gönderilmesi için dosyanın mahal mahkemesine yeniden GERİ ÇEVRİLMESİNE, 20.02.2012 tarihinde oyirliği ile karar verildi.
