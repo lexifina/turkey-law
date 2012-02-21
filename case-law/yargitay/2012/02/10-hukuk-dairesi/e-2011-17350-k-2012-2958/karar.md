@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2011/17350 E. , 2012/2958 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, maluliyet oranının ve maluliyet aylığına hak kazandığının tespitine istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyizi üzerine; temyiz isteğinin süresinde olduğu anlaşılmış olup, Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki evraklar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi:
+Dava konusu somut olayda, davacının, malûllük sigortası hükümlerine göre davalı Kuruma 19.04.2004 tarihinde başvurarak aylık tahsis isteminde bulunduğu,davalı Kurumca, 05.07.2006, 08.12.2006 ve 11.12.2006 tarihli raporların değerlendirilmesi sonucunda, çalışma gücünün en az üçte ikisinin yitirilmediği gerekçesiyle reddedilmesinden sonra, işbu davanın açıldığı; yargılama aşamasında alınan ....raporunda, davacının, "07.12.2009 tarihinde yapılan muayenesi ve incelenen tetkikleri neticesinde mevcut rahatsızlıklarının kişinin beden çalışma gücünün 2/3'sini kaybettiği kaybetmiş olduğunun bildirilmesine göre; mahkemece, davacı hakkından maluliyet aylığı bağlanması hususunda yasal şartlar oluşmakla, ...rapor tarihini izleyen aybaşından itibaren maluliyet aylığına hak kazandığının tespitine karar verildiği anlaşılmaktadır.
+Mahkemece, davacı sigortalının malüliyet aylığına hak kazanıp kazanmadığı konusunda çelişkinin giderilmediği ve diğer taraftan ...raporunda da maluliyetin başlangıcına ilişkin bir açıklığın bulunmadığı anlaşılmaktadır.
+Mahkemece, yapılması gereken; ... 'nun .... tarihli kararı da gözetilerek, ... alınan raporla çelişki bulunduğu anlaşılmakla, ...rapor alınarak, davacının çalışma gücünü 2/3 oranında kaybedip kaybetmediğinin, çalışma gücünü 2/3 ünü kaybetmemekle birlikte, çalışma gücünü
+en az %60 oranında kaybedip-kaybetmediğinin ve maluliyetin başlangıç tarihinin tespit edilerek, 5510 sayılı Kanunun yürürlüğe girdiği tarih de gözetilerek, varılacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve hatalı yorum sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraflar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 21.02.2012 gününde oybirliğiyle karar verildi.
