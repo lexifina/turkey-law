@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/3963 E. , 2012/1942 K.
+
+"İçtihat Metni"Davacı ... vekilinin 466 sayılı Kanun uyarınca ikame ettiği maddi ve manevi tazminat davası sonunda; talebin kısmen kabulüne kısmen reddine dair Akhisar Ağır Ceza Mahkemesinden verilen 29.12.2006 gün ve 2006/130 Esas, 2006/398 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi Davalı Hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.02.2012 tarihinde oybirliğiyle karar verildi.
