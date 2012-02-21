@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3726 E. , 2012/1030 K.
+
+"İçtihat Metni"
+1-Dava konusu 119 ada 21 parsel sayılı taşınmaza ilişkin tapu kayıt örneği ile komisyon tutanağı örneği dosya içine getirtilmiş ancak kadastro tespit tutanağının örneği dosya içerisine getirtilmemiştir. Buna göre dava konusu 119 ada 21 parsel sayılı taşınmaza ilişkin kadastro tutanağının onaylı bir örneğinin Tapu Sicil Müdürlüğü'nden getirtilmesi,
+2-Hükmü temyiz eden davacılar vekili Av....'ın davacı ... dışındaki diğer davacılar ...,, ..., ... ve ...'a ilişkin vekaletnamesinin dosya içinde bulunmadığı anlaşılmakla adı geçen vekilin davacılar ...,, ..., ... ve ...'a ilişkin baro pulu yapıştırılmış, onaylandırılmış ve harçlandırılmış vekaletnamesinin temini ile dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.02.2012 tarihinde oybirliğiyle karar verildi
