@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2012/2630 E. , 2012/2941 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargıtay Hukuk Genel Kurulu’nun 28.05.2008 gün ve 10-370/410 sayılı Kararında da belirtildiği üzere, vekâlet ücreti de dâhil yargılama giderlerinin davada haksız çıkan, yani, aleyhe hüküm verilen tarafa yükletileceği yönündeki karar tarihinde yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 417’nci maddesi gözetilmeksizin, davanın kısmen kabulüne karar verildiği halde, davalı Kurum lehine vekalet ücretine hükmedilmemiş olması, Hukuk Usulü Muhakemeleri Kanununun 94 ve 418’inci maddelerinde öngörüldüğü gibi, özel bir sebep bulunmayan hallerde, yargılama giderlerinin, tarafların kısmen haklı çıkmalarına rağmen, haklı çıktıkları oranda paylaştırılmaması, usul ve yasaya aykırı olup, bozma sebebidir.
+Ne var ki, bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün, Hüküm fıkrasına “Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.000,00 TL. vekalet ücretinin davacıdan alınarak kendini vekille temsil ettiren davalı Kuruma verilmesine” cümlesinin yeni bir bent olarak eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 21.02.2012 gününde oybirliği ile karar verildi.
