@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/12734 E. , 2012/2785 K.
+
+"İçtihat Metni"... adına ...adına ...arasındaki dava hakkında ... verilen 01.06.2010 günlü ve .../... sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı vekilinin 03.6.2010 tarihli temyiz talebi üzerine temyiz masraflarının yatırılmasına ilişkin muhtıranın davalı vekiline 05.07.2010 tarihinde tebliğ edildiği, mahkemece, masrafların yatırılmamasından bahisle 03.9.2010 tarihinde temyiz edilmemiş sayılmasına dair ek karar verildiği anlaşılmakla;
+Ek kararın aleyhine hüküm kurulan davalı ... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.02.2012 gününde oybirliğiyle karar verildi.
