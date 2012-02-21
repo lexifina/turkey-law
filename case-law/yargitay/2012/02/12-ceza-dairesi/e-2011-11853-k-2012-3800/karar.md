@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/11853 E. , 2012/3800 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1-son,59,72; 647 sayılı Kanunun 4, 5 ve 6. Maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sanığın kusursuz olduğuna ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Yargıtay Ceza Genel Kurulunun 13.12.2005 tarih, 2005/8-155 esas, 2005/164 karar sayılı içtihatında belirtildiği üzere, suç tarihi 2005 yılı itibariyle 765 sayılı TCK'nın 455/1. maddesinde öngörülen adli para cezasının alt ve üst sınırının 5252 sayılı Kanunun 5. maddesi gereğince 450,00 TL'yi geçemeyeceği gözetilmeden “489 TL” olarak kabulü ile yazılı şekilde sanığa fazla adli para cezası tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hükmün 1. bendindeki sanığa 765 sayılı TCK'nın 455/1. maddesi gereğince hükmolunan “489 TL” temel adli para cezasının hükümden çıkartılarak yerine “450,00 TL”; hükmün 2. bendindeki “61,00 TL” ibaresinin hükümden çıkartılarak yerine “56,00 TL” , hükmün 3. bendindeki “50,00 TL” ibaresinin hükümden çıkartılarak yerine “ 46,00 TL”, hükmün 5. bendindeki “950,00 TL” ibaresinin hükümden çıkartılarak yerine “946,00 TL” yazılması, hükümdeki diğer hususların aynen bırakılması suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.02.2012 tarihinde oybirliğiyle karar verildi.
