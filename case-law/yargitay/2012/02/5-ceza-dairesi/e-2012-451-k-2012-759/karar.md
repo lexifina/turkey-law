@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2012/451 E. , 2012/759 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı maddeleri yurtiçinde ruhsatsız olarak satmak, nakletmek, satmak amacıyla bulundurmak ve uyuşturucu kullanmak suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'nın yargılanması sırasında; ... 1. Ağır Ceza Mahkemesi ile ... 6. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:.
+
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin (CMK'nın 250. maddesi ile görevli) 03/12/2010 gün ve 2010/313 E. 2010/419 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2012 tarihinde oybirliğiyle karar verildi.
