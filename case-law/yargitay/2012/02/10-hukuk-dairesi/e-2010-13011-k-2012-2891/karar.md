@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2010/13011 E. , 2012/2891 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkeme, davanın kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan, 506 sayılı Kanunun 26. maddesinin birinci fıkrasında yer alan “sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere” ibareleri, Anayasa Mahkemesi’nin 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayımlanan 23.11.2006 tarih ve 2003/10 Esas, 2006/106 Karar numaralı kararı ile iptal edilmiş olup, davanın açıldığı tarihteki mevzuat ve içtihatlara uygun olarak açılan davanın, anılan iptal hükmü nedeniyle oluşan hukuksal durum gereğince kısmen reddine karar verilmesinde tarafların sorumluluğu bulunmadığı halde davacı Kurumun davada haksız çıkan taraf olarak nitelenip avukatlık ücretinden sorumlu tutulmuş olması; usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 5. bendinde geçen "davalı vekili için red edilen miktar üzerinden hesaplanan 51,35 TL nispi vekalet ücretinin maktu vekalet ücretinden az olamayacağından 1.000,00 TL maktu vekalet ücretinin davacı kurumdan alınarak davalı tarafa verilmesine" ibaresinin silinerek, hükümden çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 21.02.2012 gününde oybirliğiyle karar verildi.
