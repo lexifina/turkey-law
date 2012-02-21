@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/4727 E. , 2012/1950 K.
+
+"İçtihat Metni"KARAR
+
+Zorla kaçırıp alıkoyduğu reşit mağdureyi şehevi harekette bulunmadan kendiliğinden serbest bırakma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Serik 1. Asliye Ceza Mahkemesinden verilen 27.02.2007 gün ve 2005/535 Esas, 2007/46 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... adına vekâletname ibraz ederek müdafileri olarak duruşmalara katılan ve sanık ... adına temyiz dilekçesi veren Av. ...,...'ın temyiz dilekçelerinde, temyiz edenler olarak sanık ...'la birlikte diğer sanık ...'in de adının yazılı olduğu, dosyada sanık ... adına vekâletname bulunmadığı anlaşıldığından, adı geçen avukatlardan sanık ... adına vekâletname veya temsil yetkisini gösteren belgelerinin bulunup bulunmadığı sorularak var ise dosyasına konulmasından sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.02.2012 tarihinde oybirliğiyle karar verildi.
