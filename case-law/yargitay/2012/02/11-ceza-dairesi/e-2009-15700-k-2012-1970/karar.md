@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/15700 E. , 2012/1970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 43, 62/1 ve 53. mad göre 2 yıl 1 ay hpc
+
+5237 sayılı TCK'nun 43. maddesi uyarınca; “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi” durumunda zincirleme suç hükümlerinin uygulanması mümkün olup, somut olayda sanığın suça konu aynı kişiye ait nüfus cüzdanı ve sürücü belgesini sahte olarak farklı zamanlarda aynı kast altında düzenleyip kullanması nedeniyle zincirleme şekilde resmi belgede sahtecilik suçu oluştuğundan tebliğnamedeki eylemlerin iki ayrı sahtecilik suçunu oluşturduğu yönündeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, Ancak;
+5237 sayılı Yasanın 53. maddesi 1.fıkrasının c bendinde yer alan hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm kurulması bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümden 5237 sayılı Yasanın 53. maddesinin uygulamasıyla ilgili paragrafın çıkartılarak yerine "5237 sayılı Yasanın 53. maddesi 1. fıkrasının c bendinde yer alan kendi alt soyu üzerindeki hakları kullanmaktan koşullu salıvermeye, 1. fıkradaki diğer haklardan hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" cümlesi eklenmek suretiyle diğer yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 21/02/2012 gününde oybirliğiyle karar verildi.
