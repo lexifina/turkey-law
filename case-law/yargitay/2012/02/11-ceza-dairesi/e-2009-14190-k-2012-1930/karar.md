@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/14190 E. , 2012/1930 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK'nun 204/2 ve 62. maddeleri uyarınca 2 yıl 6 ay hapis cezası
+
+Hakkında beraat kararı verilen sanık ...'un ''Manisa'da çalıştığı inşaatın şantiyesinde kaldığı, çalışmaya başladıktan 15 gün sonra iş kazasında yaralanması üzerine bir müddet Manisa'da hastanede tedavi gördüğü'' şeklindeki beyanı, Manisa Valiliği'nin 20.07.2006 tarihli ''...'un Denizli Acıpayam ilçesinde de yeşil kart verilmesi yönünde müracaatta bulunduğu ve yeşil kart verilmesi yönünde karar alındığının bildirilmesi nedeniyle adı geçenin Manisa İl Sağlık Müdürlüğüne yaptığı talebin değerlendirmeye alınmadığına'' dair yazısı ve sanık ... müdafiinin temyiz dilekçesi ekindeki 28.02.2007 tarihli ilmuhaberde ''...'un 2006 yılı Temmuz ayı içinde nakil almadan Manisa'ya çalışmaya gittiğinin'' belirtilmesi karşısında; ...'un çalışmak amacıyla bulunduğu Manisa'da geçici ikamet ettiği adresin sanık ...'un muhtarlık görevini yürüttüğü mahallenin sınırları içerisinde olup olmadığı araştırılarak sonucuna göre sanığın suç kastının bulunup bulunmadığının değerlendirilmesi, varlığının kabulü halinde eyleminin 5490 sayılı Nüfus Hizmetleri Kanunu'nun 67/1. maddesine uyup uymadığının tartışılması gerektiği gözetilmeden eksik araştırma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.02.2012 gününde oybirliğiyle karar verildi.
