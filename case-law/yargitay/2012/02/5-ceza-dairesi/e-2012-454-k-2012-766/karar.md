@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/454 E. , 2012/766 K.
+
+"İçtihat Metni"
+
+Görevi kötüye kullanma ve görevi ihmal suçlarından sanıklar, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; ... 11. Asliye Ceza Mahkemesi ile ... 10. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 11. Asliye Ceza Mahkemesine ve ... 10. Ağır Ceza Mahkemesine (CMK'nın 250. maddesi ile görevli) açılan davaların suç tarihleri ve olaylarının farklı olmasına, ... 10. Ağır Ceza Mahkemesinin gerekçesine göre, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 11. Asliye Ceza Mahkemesinin 07/04/2011 gün ve 2010/82 E. 2011/159 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2012 tarihinde oybirliğiyle karar verildi.
