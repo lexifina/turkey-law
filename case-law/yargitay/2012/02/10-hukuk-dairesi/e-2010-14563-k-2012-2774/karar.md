@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/14563 E. , 2012/2774 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına .... adına .... aralarındaki dava hakkında .... verilen 12.08.2010 günlü ve 591/684 sayılı hükmün, temyizen incelenmesi davalılardan ... Başkanlığı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay 10.Hukuk Dairesinin İş Bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde, 6110 sayılı Kanun ile değişik Yargıtay Kanununun 14. maddesi uyarınca, Yargıtay Başkanlar Kurulu'nun 11.04.2011 tarih ve 14 sayılı Kararı ile Yargıtay İşbölümü Karar Tasarısını görüşmek üzere toplanan Yargıtay Büyük Genel Kurulu'nun 12.05.2011 tarih ve 1 sayılı Kararı ile sınırlıdır. Anılan karar gereğince, dairemizin hasren 5510, 506, 1479, 2925, 2926, 2108, 2829, 2147, 3201, 6183, 5458 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, 3417 ve 4853 sayılı Kanunlar uyarınca açılan dava sonucu verildiğinden, belirgin şekilde işbölümünde dairemizin görev alanı dışında bulunmakta ve niteliği bakımından Yargıtay 22.Hukuk Dairesinin işbölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerden ötürü dava dosyasının Yargıtay 22.Hukuk Dairesine GÖNDERİLMESİNE, 21.02.2012 gününde oybirliğiyle karar verildi.
