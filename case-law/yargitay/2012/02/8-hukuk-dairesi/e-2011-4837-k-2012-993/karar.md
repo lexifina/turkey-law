@@ -1,0 +1,18 @@
+8. Hukuk Dairesi 2011/4837 E. , 2012/993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve müşterekleri ile Hazine aralarındaki tapu iptali ve tescil davaının kabulüne dair Darende Asliye Hukuk Mahkemesinden verilen 09.06.2009 gün ve 86/50 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili, 217 ada 6 parselin muristen intikal yoluyla yirmi yılı aşkın süre eklemeli zilyetlikten tapu kaydının iptaliyle muris Haydar Erol mirasçıları olan vekil edenleri adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, zilyetlikle kazanma koşullarının davacılar yararına oluştuğundan davanın kabulüne dava konusu 217 ada 6 nolu parselin davalı adına olan tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiştir
+Hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava konusu 217 ada 6 parsele ait kadastro tutanağından; 12.506,60 m2 yüzölçümünde ve "Ham Toprak" niteliğinde, senetsizden, Devletin hüküm ve tasarrufu altında bulunan ve tarım alanına dönüştürülmesi mümkün olan yerlerden olduğu muhtar ve bilirkişi beyanlarından anlaşılmakla 30.06.2006 tarihinde Hazine adına tespit edildiği, bu tespitin itiraz edilmeden 20.09.2006 tarihinde kesinleştiği anlaşılmaktadır.
+Mahkemece, kazanma koşullarının davacılar lehine gerçekleştiği açıklanarak davanın kabulüne karar verilmiş ise de; yapılan araştırma ve inceleme karar vermeye yeterli değildir. Mahkemece, taşınmazın bulunduğu yere ait hava fotoğrafları usulüne uygun olarak getirtilerek taşınmaz başında uygulanmamıştır.
+Bir arazinin kullanım süresi ve niteliğini en iyi belirleme yöntemi hava fotoğraflarıdır. Bu hava fotoğraflarının tespit tarihinden önceki yıllara ait en az iki ayrı zamana ilişkin olması gerekir. Bu konuda sağlıklı bir yargıya ulaşmak için 30.06.2006 olan tespit tarihine göre 20-30 yıl öncesine ait (1976-1986 yılları arası) stereoskopik hava fotoğraflarının dosyada yer almış olması ve bu fotoğrafların uzman bilirkişiler aracılığı ile usulüne uygun olarak stereoskopla incelenmesi gerekir. Ayrıca, stereoskopik çift hava fotoğrafı, bir stereoskop altında incelendiğinde arazinin üç boyutlu görülmesi, taşınmaz sınırlarının belirlenmesi, bu amaçla ekilemeyen bakir alanların net bir biçimde tespitinin yapılabilmesi mümkündür. Mahkemece, uyuşmazlığın net bir biçimde çözüme kavuşturulabilmesi için gerekli bulunan hava fotoğraflarından yararlanılmamıştır.
+Mahkemece; ziraat mühendisi, kadastro fen elemanı, jeodezi ve fotoğrametri mühendisinden oluşacak üç kişilik uzman bilirkişi kurulu marifetiyle tespit tarihine göre 20-30 yıl öncesine ait ve iki ayrı tarihte çekilmiş stereoskopik çift hava fotoğraflarının getirtilip stereoskop aletiyle yukarıdaki açıklamalar doğrultusunda inceleme yaptırılarak taşınmazın niteliği, kullanım süresinin, ne zaman kullanmaya başlandığının belirlenmesine çalışılması, tanık ve bilirkişi sözlerinin bilimsel esaslara göre hazırlanan bilirkişi raporlarıyla denetlenmesi, taşınmaz üzerinde tarımsal amaçlı zilyetlik başlangıç tarihi belirlendikten sonra iddia ve savunma çerçevesinde değerlendirilme yapılarak sonucuna göre bir karar verilmesi gerekmektedir. Mahkemece anılan araştırma ve incelemeler yapılmadan eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+Yukarıda açıklanan gerekçeler nedeniyle davalı Hazine temsilcisinin yerinde görülen temyiz itirazlarının kabulüyle hükmün 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddesi uyarınca BOZULMASINA, 21.02.2012 tarihinde oybirliğiyle karar verildi.
