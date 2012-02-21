@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/1843 E. , 2012/1947 K.
+
+"İçtihat Metni"Konut dokunulmazlığının ihlali ve müessir fiil suçlarından sanık ...’un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 9. Ağır Ceza Mahkemesinden verilen 23.05.2006 gün ve 2003/279 Esas, 2006/188 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 3. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.02.2012 tarihinde oybirliği ile karar verildi.
