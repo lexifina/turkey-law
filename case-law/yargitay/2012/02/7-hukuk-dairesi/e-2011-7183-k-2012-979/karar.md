@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7183 E. , 2012/979 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 14.02.2012 günü belirlenen saatte temyiz eden ...Holding A.Ş. vekili Av.... ve aleyhine temyiz istenilen ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,75 TL harcın davacı taraftan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davalı taraf yararına takdir ve tespit olunan 900,00 TL vekâlet ücretinin davacı taraftan alınarak davalı tarafa verilmesine, 21.02.2012 gününde oybirliği ile karar verildi.
