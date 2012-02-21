@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2011/9880 E. , 2012/2360 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1966 yılında yapılıp 11.10.1968 tarihinde ilan edilen ve 11.01.1969 tarihinde kesinleşen orman tahdidi, 1981 yılında yapılıp 13.05.1982 tarihinde ilan edilerek itirazsız yerlerde 13.05.1983, itirazlı yerlerde ise 30.07.1982 tarihinde ilan edilip, 30.07.1983 tarihinde kesinleşmiş, sınırlandırması yapılan ormanların aplikasyonu, orman kadastrosu ve 6831 sayılı Yasanın, 1744 sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında 3302 sayılı Yasa hükümlerine göre yapılan aplikasyon ve 6831 sayılı Yasanın 2/B madde uygulaması mevcuttur.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 6831 sayılı Yasanın 17/2. maddesi hükmüne göre etrafı sınırlaması itirazsız kesinleşmiş eylemli devlet ormanı ile çevrili orman içi açıklığı niteliğinde olduğu belirlenip, 15.07.2007 günlü Resmi Gazetede yayımlanan Orman Kadastrosunun Uygulanması Hakkındaki Yönetmeliğin 26/a maddesi gereğince orman olarak sınırlandırılmasının zorunlu bulunduğu, H.G.K.'nun 10.12.1997 gün 1997/20-830-1034, 17.12.1997 gün 1997/20-808-1039, 22.10.2003 gün 2003/20-665-614 ve 11.10.2004 gün 2004/7-531-581 sayılı kararlarında da açıklandığı gibi bu tür yerler kesinleşen orman kadastro sınırları dışında bulunsa bile özel mülkiyete konu teşkil edecek biçimde tapuya kayıt edilemeyeceği etrafındaki orman alanları ile bütünlük arz ettiği gözetilerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı Hazinenin temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 21/02/2012 günü oybirliği ile karar verildi.
