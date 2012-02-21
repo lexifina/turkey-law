@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13350 E. , 2012/2797 K.
+
+"İçtihat Metni"...adına Av. ... ile .... adına Av. ... aralarındaki dava hakkında... sıfatıyla verilen 02.03.2010 günlü ve ... sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı ile davalı işveren şirket avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum avukatı tarafından .... İş Mahkemesinin ... muhabere sayılı kaşesi ile anılan mahkeme aracılığı ile gönderilen temyiz dilekçesinin, temyiz defterine kayıt tarihinin söz konusu mahkemeden sorulup, temyiz defterinin ilgili kısmının bir örneğinin istenip eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatı ile davalı işveren şirket avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 21.02.2012 gününde oybirliğiyle karar verildi.
