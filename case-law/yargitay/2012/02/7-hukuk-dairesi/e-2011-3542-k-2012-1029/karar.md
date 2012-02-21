@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3542 E. , 2012/1029 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Bölge Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 240 ada 7 parsel sayılı 1387,50 m2 yüzölçümündeki taşınmaz 1948/236 Esas sayılı dosyada mülkiyetinin ihtilaflı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... Bölge Müdürlüğü dava konusu taşınmazın vakıf malı olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın davalı Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı ... Bölge Müdürlüğü tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Bölge Müdürlüğü'nün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 16,25 TL harcın hükmü temyiz eden davacıdan alınmasına, 21.02.2012 gününde oybirliği ile karar verildi.
