@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/14655 E. , 2012/2637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 18/08/2003 gününde verilen dilekçe ile basın yoluyla kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/07/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, basın yoluyla kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Davanın tarafları hakkında hükmedilecek vekalet ücreti, hüküm tarihinde yürürlükte bulunan AAÜT’nin 10 ve 12. maddelerinde düzenlenmiştir. Davacı yararına hüküm altına alınan manevi tazminat miktarı üzerinden yürürlükte bulunan tarifenin üçüncü kısmına göre ve maktu vekalet ücretine hükmedilmesi gerekirken daha yüksek miktarda vekalet ücretine hükmedilmesi doğru görülmemiştir. Ne var ki, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HUMK’nun 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ : Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle davalı yararına vekalet ücretine ilişkin hükmün 3 numaralı bendinde yer alan “3.600,00” sayısının çıkarılarak yerine “1.000,00” sayısının yazılmasına; diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/02/2012 gününde oybirliğiyle karar verildi.
