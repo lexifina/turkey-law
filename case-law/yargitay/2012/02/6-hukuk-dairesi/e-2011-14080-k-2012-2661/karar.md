@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/14080 E. , 2012/2661 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Karar davalı ...’a Tebligat Kanununun 35.maddesine göre tebliğ edilmiş ise de, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile adres kayıt sistemi esas alınarak 7201 sayılı Tebligat Kanununda bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9.maddesi ile değiştirilen 7201 sayılı Tebligat Kanununun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." Bu düzenleme uyarınca davalı ...’ın adres kayıt sistemindeki adresi araştırılmalı, tespit edildiği takdirde Tebligat Kanununun 21.maddesinde 6099 sayılı yasa ile yapılan değişiklik de göz önünde bulundurularak kararın öncelikle bu adreste tebliği, tespit edilemediği takdirde ise Yasa maddesinde belirtildiği şekilde işlem yapıldıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22.02.2012 tarihinde oybirliğiyle karar verildi.
