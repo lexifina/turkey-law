@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2010/869 E. , 2012/5363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Patlayıcı madde imal etme, patlatma ve taksirle yaralamaya neden olma
+HÜKÜM : Katılan-sanık ...'in patlayıcı madde imal etme ve patlatma suçundan; sanıklar ... ve ...'un patlayıcı madde imal etme, patlatma ve taksirle yaralamaya neden olma suçlarından hükümlülüklerine ve müsadereye
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanunu’nun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yük- lenen suçların yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi ol- duğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. mad- desinde belirlenen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanıkların mah- kumiyetine karar verildiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiileri ile katılan sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZUL- MASINA) ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜL- MESİNE), bizatihi suç teşkil etmeyen emanetin 2005/67 sırasında kayıtlı sodyumklorür torbasındaki madde, akü ve kablonun sahibine iadesine, 15.02.2012 gününde oybirliğiyle karar verildi.
