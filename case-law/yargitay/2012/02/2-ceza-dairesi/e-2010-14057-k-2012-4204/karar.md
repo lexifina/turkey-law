@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2010/14057 E. , 2012/4204 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2008/182270
+MAHKEMESİ : Ankara 9. Sulh Ceza Mahkemesi
+TARİHİ : 26/02/2008
+NUMARASI : 2007/864 (E) ve 2008/103 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’ nun 231. Maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, dosyada yer alan Ankara 7. Sulh Ceza Mahkemesinin 19.12 2006 tarih ve 2006/82-980 sayılı sanık hakkındaki mahkumiyet hükmünün karar ve kesinleşme tarihinin incelemeye tabi suç tarihinden daha sonra olduğu engel bir neden olarak kabul edilemeyeceği dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda katılanın tazminat istemi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen suçtan doğan ve hakimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanık hakkında 5271 sayılı CMK’ nun 231. Maddesinin 6. Fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “ gerekli şartlar oluşmadığı ” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 23.02.2012 gününde oybirliğiyle karar verildi.
