@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2008/13495 E. , 2012/3391 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık müdafiinin yasal süresinden sonra yaptığı duruşmalı inceleme isteğinin 5320 sayılı Yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 318.maddesi gereğince REDDİNE karar verilerek yapılan incelemede;
+Dairemizin 17.04.2006 gün ve 2006/1454 Esas, 2006/4455 Karar sayılı ilamı ile; "Hükümden sonra 01.11.2005 gün 25983 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5411 sayılı Bankacılık Kanununun 168.maddesinin A fıkrası ile "bu kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere 18.06.1999 tarihli ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri", 01.06.2005 tarihinde yürürlüğe giren 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 12.maddesinin b fıkrası ile de, "765 sayılı Türk Ceza Kanunu ve bütün ek ve değişiklikleri" yürürlükten kaldırılmış olup, aynı tarihte yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7.maddesi uyarınca lehe olan yasaların belirlenip sonucuna göre sanığın hukuki durumunun takdir ve değerlendirilmesinde zorunluluk bulunması.." nedeniyle 17.01.2005 tarihli hükmün bozulmasına karar verildiği, 4389 sayılı yasa ile sonradan yürürlüğe giren 5411 sayılı Bankacılık Kanunu karşılaştırılarak lehe yasa belirlendikten sonra sanığın hukuki durumunun tayini ve tesbiti gerekirken, olayda uygulama yeri bulunmayan ve kamu görevlilerine özgü zimmet suçunu düzenleyen 5237 sayılı TCK.nun 247.maddesinin tatbiki suretiyle yazılı şekilde hüküm tesisi,
+Yasaya aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 22.02.2012 günü oybirliğiyle karar verildi.
