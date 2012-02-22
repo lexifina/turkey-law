@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2012/5430 E. , 2012/3941 K.
+
+"İçtihat Metni"
+
+Elektrik hırsızlığı suçundan sanık ...'nin, 765 sayılı Türk Ceza Kanunu'nun 491/ilk, 522, 523 ve 647 Sayılı Cezaların İnfazı Hakkında Kanun'un -4. maddeleri gereğince 231.140.000 Türk lirası adli para cezası ile cezalandırılmasına dair Gaziantep 5. Asliye Ceza Mahkemesinin 21/04/2004 tarihli ve 2003/1153 esas, 2004/432 sayılı kararına ilişkin sabıka kaydının arşiv kaydından silinmesine dair Gaziantep 5. Asliye Ceza Mahkemesinin 06/09/2011 tarihli ve 2011/231 değişik is sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 16.12.2011 gün ve 2011-16303/64476 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22.02.2012 gün ve 2012/2665 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5352 sayılı Adlî Sicil Kanunu'nun geçici 2. maddesi 2. fıkrasında "Birinci fıkra gereğince işlem yapılarak arşive alınan kayıtlar hakkında, 3682 sayılı Kanun'un 8 inci maddesinde öngörülen sürelerin dolduğu veya ertelenmiş olan hükmün esasen vaki olmamış sayıldığı hallerde bu tarih esas alınarak, Anayasanın 76 ncı maddesi ve özel kanunlarda sayılan suç ve mahkûmiyetler dışındaki kayıtlar için İlgilinin, Cumhuriyet başsavcılığının veya Adlî Sicil ve istatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahkemesince arşiv kaydının silinmesine karar verilir." şeklindeki düzenleme nazara alındığında, sanığın eyleminin Anayasanın 76. maddesinde sayılan suçlardan olduğu anlaşıldığından, 5352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca mahkûmiyet hükmünün arşiv kaydından çıkarılmasının mümkün olmadığı gözetilmeden, yazılı şekilde karar verilmesinde 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+01.06.2005 tarihinden önce işlenen suçlara ilişkin mahkûmiyet bilgilerinin adlî sicilden silinmesi ve arşiv kaydından çıkartılması 5352 sayılı Yasanın Geçici 2. maddesinde düzenlenmiş, buna göre suç tarihi itibarıyla, yasanın yürürlük tarihinden önceki kayıtlar hakkında, 3682 sayılı Kanuna göre süre yönünden silinme koşulu oluşanların silinmesi mümkün olup, Anayasanın 76. maddesi ile özel kanun hükümleri saklı tutulmuştur. Aynı maddenin 2.fıkrasında arşive alınan kayıtlar yönünden, 3682 sayılı Kanunun 8 inci maddesinde öngörülen sürelerin dolduğu veya ertelenmiş olan hükmün esasen vaki olmamış sayıldığı hallerde bu tarihin esas alınacağı, Anayasanın 76 ncı maddesi ve özel kanunlarda sayılan suç
+
+T.C.
+YARGITAY
+2. Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+Y A R G I T A Y İ L A M I
+
+-2-
+ve mahkûmiyetler dışındaki kayıtlar için ilgilinin, Cumhuriyet Başsavcılığının veya Adlî Sicil ve İstatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahkemesince arşiv kaydının silinmesine karar verileceği hükme bağlanmıştır. 3682 sayılı Yasanın 8. maddesinde öngörülen süreler dolmuş veya ertelenmiş hükmün esasen vaki olmamış sayılması koşulları oluşmuş ise adlî sicil bilgilerinin arşivden silinmesine karar verilebilecektir. Ancak Anayasa’nın 76. maddesinde veya bazı özel yasalarda sayılan suç ve mahkûmiyetlerin adlî sicil arşivinden silinemeyecekleri kabul edilmiştir. Hırsızlık suçunun Anayasa'nın 76. maddesinde sayılan suçlardan olması nedeniyle bu suça ilişkin mahkûmiyet bilgilerinin adlî sicil arşivinden silinmesine yasal olanak bulunmayıp, kanun yararına bozma istemi yerinde görüldüğünden, (GAZİANTEP) 5.Asliye Ceza Mahkemesinden verilip kesinleşen, 06.09.2011 gün, 2011/231 D.İş sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 3.fıkrası uyarınca BOZULMASINA, aynı maddenin 4.fıkra (a) bendi uyarınca sonraki işlemlerin mahkemesince yerine getirilmesine, 22.02.2012 tarihinde oybirliğiyle karar verildi.
