@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/22537 E. , 2012/4417 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 01/01/2011 gününden başlayarak aylık net 8.000,00 TL olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava dilekçesinde; 01/01/2011 tarihinde başlayan dönemin aylık kira bedelinin net 8.000,00 TL olarak tespiti istenilmiş, mahkemece davanın kısmen kabulüyle aylık kiranın 3.800,00 TL olarak tespitine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddi gerekmiştir.Ancak, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 9/1 maddesi uyarınca kira tespiti davalarında vekalet ücretinin tespit edilen yıllık kira bedeli farkı üzerinden tarifenin üçüncü kısmı gereğince hesaplanarak hüküm altına alınması gerekmektedir. Mahkemece tarifede yazılı oranların yanlış uygulanması suretiyle davacı için az, davalı için ise tarifedeki oranlara göre daha fazla miktarda vekalet ücreti takdiri doğru olmayıp, bu husus bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 22.02.2012 tarihinde oybirliğiyle karar verildi.
