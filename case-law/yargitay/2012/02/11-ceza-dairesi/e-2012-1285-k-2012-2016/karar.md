@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1285 E. , 2012/2016 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1-5237 sayılı TCY'nın 157/1, 52. maddeleri uyarınca 2 yıl hapis ve 2.840 YTL. adli para cezası,
+2-5237 sayılı TCY'nın 157/1, 52. maddeleri uyarınca 2 yıl hapis ve 8.000 YTL. adli para cezası,
+
+Dosya içinde mevcut, Diyarbakır Cumhuriyet Başsavcılığı'nın 2005/13090 soruşturma numaralı 2006/67 Karar no.lu "ayırma kararı" uyarınca dolandırıcılık suçuna ilişkin evrakın ayrılıp 2006/10911 soruşturma numarası ile kayıt edildiği ve yapılan soruşturma sonucu görülmekte olan davanın açıldığı, resmi belgede sahtecilik suçuna dair soruşturmanın ise aynı evrakta devamına karar verilerek bu eylemle ilgili dava açılmadığının, dava açılma ihtimalinin bulunduğunun anlaşılması karşısında tebliğnamenin bu hususa ilişen bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihi 19.06.2003'den temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 22.02.2012 gününde oybirliğiyle karar verildi.
