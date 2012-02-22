@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/38573 E. , 2012/6416 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanıklar ... ve ...'in,5237 sayılı Türk Ceza Kanununun 86/2, 62/1,52/1-2.maddeleri uyarınca 2000 yeni Türk Lirası adli para cezası ile cezalandırılmalarına dair Bozyazı Sulh Ceza Mahkemesinin 24.04.2007 tarihli ve 2006/139 esas,2007/54 sayılı kararına karşı Adalet Bakanlığı'nın 15.06.2011 tarih ve 2011/7857-34252 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 28.06.2011 tarih ve 2011/233637 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre;
+1-Sanıkların üzerine atılı kasten yaralama suçundan ayrı ayrı 2000 yeni Türk Lirası adli para cezası cezalandırılmaları şeklinde hüküm kurulmuş ise de;kararın gerekçe ve hüküm kısmında asgari hadden cezalandırma yoluna gidildiğinin belirtilmesi karşısında,suçun işlendiği 27.05.2006 tarihi itibariyle 5560 sayılı Kanunun henüz yürürlüğe girmediği cihetle,para cezasının seçimi durumunda 5237 sayılı Türk Ceza Kanununun 52/2.maddesi uyarınca beş ... adli para cezası üzerinden hüküm kurulması gerektiğinin gözetilmemesinde,
+2-Sanık ...’in sabıka kaydında yer alan Bozyazı Asliye Ceza Mahkemesinin 21.01.2001 tarihli 1999/156 esas,2001/146 sayılı kararının tekerrüre esas olduğunun gözetilmemesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nun 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, sanık ...’in Bozyazı Asliye Ceza Mahkemesinin 21.01.2001 tarihli 1999/156 esas,2001/146 sayılı kararı ile mükerrir olması karşısında;hakkında 5237 sayılı Türk Ceza Kanununun 86/2.maddesinden uygulumu yapılırken hapis cezası yerine para cezasına hükmedilmesi karşısında; bu hususta ayrıca, kanun yararına bozma talebinde bulunulup bulunulmayacağının takdiri için, dosyanın Yüksek Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, bu hususun takdirinden sonra diğer kanun yararına bozma istemlerinin incelenmesine, 22.02.2012 tarihinde oybirliği ile karar verildi.
