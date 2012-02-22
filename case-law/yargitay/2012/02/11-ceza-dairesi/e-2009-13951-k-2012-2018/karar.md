@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/13951 E. , 2012/2018 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : Beraat kararı
+
+Tunceli Pertek Milli Eğitim Müdürlüğü tarafından gerçekte 13.8.2004 tarihli dilekçeye istinaden ve aynı tarihte 1972 tarihinde Toskoparan Köyü ilkokulundan mezun olduğuna dair diploma kayıt örneği belgesinin 13.07.2004 tarihinde düzenlenmiş şekilde trafik tescil şube müdürlüğüne ibraz ettiğinden bahisle 765 sayılı TCK. 345. madde gereğince hakkında kamu davası açılan sanık ...'un eylemi, hakkında açılan dava mükerrerlikten red olunup temyize gelmeyen ve sürücü kursu öğretmeni olup 625 sayılı Özel Öğretim Kurumları Yasasının 49. maddesi gereğince memur gibi cezalandırılması gereken sanık ...'ın "memurun resmi belgede sahtecilik" suçuna iştirak ise de dosya kapsamından evrak kaydının yani sanığın Tunceli Pertek İlçesi Toskoparan Köyü İlkokulundan pekiyi derece ile 11.05.1984 tarih ve 388 sayılı diploma ile mezun olduğu hususu sabit olup belgenin içeriği yönünden herhangi bir sahtecilik bulunmadığı belge örneğinin veriliş tarihinin değiştirilmiş olması asıl belgenin niteliğini etkilemeyeceği, yüklenen suçun kasıt unsuru itibariyle oluşmayacağı anlaşılmakla Cumhuriyet savcısının suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru bulunan hükmün istem gibi ONANMASINA, 22.02.2012 gününde oybirliğiyle karar verildi.
