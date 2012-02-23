@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/4095 E. , 2012/5702 K.
+
+"İçtihat Metni" Genel güvenliğin kasten tehlikeye sokulması suçundan sanık ...'nin, 5237 sayılı Türk Ceza Kanunu'nun 170/1-c, 62. maddeleri uyarınca 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına, aynı Kanun'un 53/1. maddesindeki haklardan yoksun bırakılmasına dair (BÜYÜKÇEKMECE) 2. Asliye Ceza Mahkemesi- nin 22/05/2008 tarihli ve 2007/1357 esas, 2008/738 sayılı kararını kapsayan dosyası ile ilgili olarak:
+5237 sayılı Türk Ceza Kanunu'nun 53. maddesinde yer alan hak yoksun- luklarının hapis cezasına mahkumiyetin sonucu olduğu gözetilmeden, sonuç olarak adli para cezasına mahkum edilen sanık hakkında aynı Kanun'un 53/1. maddesinde belirtilen hak yoksunluklarına hükmedilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Ba- kanlığı Ceza İşleri Genel Müdürlüğünün 28.10.2011 gün ve 55842 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 19.01.2012 gün ve KYB-2011/375634 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nun 53. maddesinde yer alan hak yoksunluklarının ka- sıtlı suçtan hapis cezasına mahkumiyetin sonucu olduğu, kısa süreli hapis cezası adli para cezasına çevrilen sanık hakkında 5237 sayılı TCK.nun 53/1. madde ve fıkrasında yeralan hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+
+Yasaya aykırı ve bu nedenle kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Büyükçekmece 2. Asliye Ceza Mahkemesinin temyiz edilmeksizin kesinleşen 22.05.2008 tarihli ve 2007/1357 esas, 2008/738 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), anılan hükmün 4/d fık- rası uyarınca hüküm fıkrasında yer alan "TCK.nun 53. maddesinin uygulanmasına ilişkin
+bölümün" hükümden çıkarılmasına, sair hususların aynen bırakılmasına, dosyanın Ada- let Bakanlığına gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 23.02.2012 gü- nünde oybirliğiyle karar verildi.
