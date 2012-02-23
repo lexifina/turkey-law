@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/3049 E. , 2012/5719 K.
+
+"İçtihat Metni"İhbarname No : KYB-2011/266772
+
+Resmî belgede sahtecilik suçundan hükümlü ...'in kasten veya neticesi sebebiyle ağırlaştırılmış yaralama eylemi sebebiyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin infazı Hakkında Kanun'un 44/3-e maddesine aykırı hareket etmekten 11 gün hücreye koyma cezası ile cezalandırılmasına dair, ... E Tipi Kapalı Ceza İnfaz Kurumu Disiplin Kurulu Başkanlığının 16.05.2011 tarihli ve 2011/485 sayılı kararına yönelik itirazın kabulüne, disiplin cezasının kaldırılmasına ilişkin, Üsküdar İnfaz Hakimliğinin 27.05.2011 tarihli ve 2011/104-106 sayılı kararına karşı yapılan itirazın reddine dair (ÜSKÜDAR) 2. Ağır Ceza Mahkemesinin 06.06.2011 tarihli ve 2011/804 değişik iş sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+Dosya kapsamına göre, hükümlünün Ceza İnfaz Kurumunda oda arkadaşı ... Tetik ile güreş tutmak istediği ve mağdurun kafasını kollarının arasına aldığı ve çelme atması sonucu birlikte düştükleri, hükümlünün mağdura göre iri yapılı olduğu ve yapmış olduğu güreş oyunu neticesi mağdurun boynunun kırılmasına sebebiyet verdiğinin hastane raporları ve tanık anlatımları ile anlaşılması karşısında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 44/3-e maddesine göre kasten veya neticesi sebebiyle ağırlaştırılmış yaralama eylemine sebep olmaktan dolayı cezaevi idaresince verilen hücreye koyma cezasının iptaline dair infaz hakimliği kararına karşı yapılan itirazın kabulü yerine yazılı şeklide reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.08.2011 gün ve 42385 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 27.09.2011 gün ve KYB-2011/266772 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+Yargıtay 3. Ceza Dairesinin 07.12.2011 tarih, 2011/17901-21527 sayılı görevsizlik kararı ile dosyanın Yargıtay 7. Ceza Dairesine gönderilmesine karar verildiği halde, dairemize sehven geldiği anlaşılmakla, dosyanın Yüksek 7. Ceza Dairesine
+gönderilmek üzere Yargıtay C.Başsavcılığına (İADESİNE), 23.02.2012 gününde oybirliğiyle karar verildi.
