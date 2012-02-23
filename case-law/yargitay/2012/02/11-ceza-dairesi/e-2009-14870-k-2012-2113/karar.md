@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/14870 E. , 2012/2113 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Kanunun 204/1, 204/3, 53/1. maddeleri uyarınca 3 yıl 9 ay hapis, hak yoksunluğu, 765 sayılı Kanunun 350/3, 81/2. maddeleri uyarınca 1 yıl 9 ay hapis
+
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması ve hükmolunan ceza miktarı bakımından 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece suç tarihinde yürürlükte olan 765 sayılı TCK ile 5237 sayılı Türk Ceza Kanununun somut olaya ilişkin ilgili bütün hükümleri ayrı ayrı tatbik olunarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş, ertelemeye karar verilmeme gerekçeleri gösterilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturma yapıldığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükümlerin istem gibi ONANMASINA, 23.02.2012 gününde oybirliğiyle karar verildi.
