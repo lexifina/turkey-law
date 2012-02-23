@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2011/22652 E. , 2012/4507 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kiracılık sıfatının devam ettiğinin tespiti istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü. Dava dilekçesinde, mülkiyeti Maliye Hazinesine ait taşınmazın 01.07.2009 tarihli kira sözleşmesi ile üç yıl süre ile kiralandığı, kira sözleşmesinin özel şartlar bölümünün 1.maddesi gereğince ve 2886 sayılı yasanın 62.maddesi uyarınca kira sözleşmesinin feshine karar verildiği ancak feshin usul ve yasaya aykırı olduğu gerekçesiyle kiracılık sıfatının devam ettiğinin tespitine karar verilmesi talep ve dava edilmiştir. Davalı, davacı taraf ile aralarında yapılan kira sözleşmesine davacının aykırı davranması nedeniyle kira sözleşmesinin feshedildiğini belirterek davanın reddini istemiştir.
+Mahkemece, davacının kira sözleşmesine aykırı davrandığı taraflar arasında çekişmesiz olduğundan taraflar arasında imzalanan kira sözleşmesinin eki durumundaki özel şartlar başlıklı metnin 2.maddesi gereğince davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, kiracılık sıfatının devam ettiğinin tespiti istemine ilişkindir. Dava dilekçesinde kiracılığın tesbitinin istenmesi karşısında görev yönü öncelikle incelenmelidir. Sulh Hukuk Mahkemelerinin görevli olduğu davalar HMUK.nun 8. maddesinde sayılmış olup kiracılığın tesbiti davası bu maddede yer almadığından böyle bir davanın yıllık kira bedeli de gözetildiğinde Asliye Hukuk Mahkemesinde görülmesi gerekmektedir. Mahkemece görev yönü gözetilmeden işin esasının incelenmesi bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 23.02.2012 tarihinde oybirliğiyle karar verildi.
