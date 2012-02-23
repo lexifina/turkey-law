@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/133 E. , 2012/2794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/03/2010 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 09/11/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz olunmuştur.
+Davacı vekili ; davalının müvekkiline hakaret ettiğini, müvekkilinin şikayeti üzerine ... Sulh Ceza Mahkemesince davalının mahkumiyetine karar verildiği, aynı olay nedeniyle ... Meslek Yüksekokulu Müdürlüğünce davalı hakkında idari soruşturma da açıldığı, gerek idari gerek adli soruşturmaların ilçe genelinde duyulmasının müvekkilini derinden üzdüğünü belirterek eldeki bu davayı açmıştır.
+Mahkemece ; davacının manevi zararı bulunduğuna dair yeterli delil sunamadığı, ceza mahkemesince sabit bulunan davacıya hakaret olayının kişileri üzeceği kuvvetle muhtemel olmakla birlikte; mahkemelerin olasılığa ve/veya tahmine dayalı kararlar ihdas edemeyeceği,davanın ispat edilemediği gerekçesiyle davanın reddine karar verilmiştir.
+Borçlar Yasası'nın 53. maddesi gereğince ,ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır.Davalının davacıya hakaret ettiği ... Sulh Ceza Mahkemesinin 2009/43 esas ve 2010/13 karar sayılı dosyası ile sabittir.Bu kapsamda davacının bu haksız eylem nedeniyle üzüldüğünü ispat etmesi gerekmez.Mahkemece uygun bir miktarda tazminata hükmedilmesi gerekirken istemin tümden reddine karar verilmesi usul ve yasaya uygun görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/02/2012 gününde oybirliğiyle karar verildi.
