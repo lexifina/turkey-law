@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/512 E. , 2012/3035 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından ayrı ayrı temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2- Yargıtay Hukuk Genel Kurulu’nun 28.05.2008 gün ve 10-370/410 sayılı kararında da belirtildiği üzere, vekâlet ücreti de dâhil yargılama giderlerinin davada haksız çıkan, yani aleyhe hüküm verilen tarafa yükletileceği yönündeki Hukuk Usulü Muhakemeleri Kanununun 417’nci (6100 sayılı Hukuk Muhakemeleri Kanunu’nun 326) maddesi gözetilmeksizin, davanın kısmen kabulüne karar verildiği halde, “konusu para veya para ile değerlendirilebilecek davalardaki” vekâlet ücretini düzenleyen Avukatlık Asgari Ücret Tarifesinin 12’nci maddesine yönelik ... İdari Dava Daireleri Kurulu’nun 30.06.2011 tarih ve 2011/321 sayılı yürütmeyi durdurma kararı, konusu para ile değerlendirilemeyecek eldeki hizmet tespiti davasında uygulanmak suretiyle davalılar lehine yarı oranında vekâlet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma sebebidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının davalılar lehine vekâlet ücreti takdirine ilişkin yedinci paragrafında yer alan “550,00” rakamı silinerek, yerine, “1.100,00” rakamı yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'ndan alınmasına, 23.02.2012 gününde oybirliğiyle karar verildi.
