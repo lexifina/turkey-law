@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/7706 E. , 2012/2155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1-...; Temyiz Talebinin REDDİNE dair.
+
+1- Sanık ...'in vekaletnameli müdafiinin 30.12.2008 tarihinde yüzüne karşı tefhim olunan hükmü 1412 sayılı CMUK.nun 310. maddesinde öngörülen bir haftalık yasal süresinden sonra 07.01.2009 havale tarihli dilekçe ile temyiz ettiği anlaşıldığından, yasal süresi geçtikten sonra vaki olan temyiz talebinin reddine dair mahkemenin 07.01.2009 gün ve 2006/892 esas, 2008/1235 karar sayılı ek kararında bir isabetsizlik görülmediğinden, sanık müdafiinin bu karara yönelik temyiz itirazlarının reddiyle kararın istem gibi ONANMASINA,
+2- Sanık ... hakkında kurulan mahkumiyet hükümlerine yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “2001 ve 2002 takvim yıllarında sahte fatura düzenlemek ve kullanmak” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 23.02.2012 gününde oybirliği ile karar verildi.
