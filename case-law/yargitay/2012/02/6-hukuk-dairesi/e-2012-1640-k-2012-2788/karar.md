@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2012/1640 E. , 2012/2788 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 01.12.2011 gün ve 8126-13512 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve 2010 Eylül ayı kirası 03.09.2010 tarihinde 4.316,40.-TL, 2010 Ekim ayından 12 günlük kira 1.531,62.-TL, 15.12.2010 tarihinde alacaklının hesabına ödendiği anlaşılmış olup, icra müdürlüğünce infazda dikkate alınacağının anlaşılmasına göre dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi karar düzeltme istemi 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiç birine de uymadığından İİK.nın 366.ve HUMK.nın 442.maddeleri uyarınca REDDİNE, takdiren 200.00.-TL para cezasının karar düzeltme isteyenden alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına 23.02.2012 tarihinde oybirliğiyle karar verildi.
