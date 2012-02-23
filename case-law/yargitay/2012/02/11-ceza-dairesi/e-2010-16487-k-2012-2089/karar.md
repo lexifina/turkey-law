@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16487 E. , 2012/2089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Vergi usul kanununa muhalefet
+HÜKÜM : Sanığın 213 sayılı TCK.nun 359/b-1, 765 sayılı TCK.nun 59/2. maddelerine göre 15 ay hapis cezası ile cezalandırılmasına.
+
+Yargıtay Ceza Genel Kurulu’nun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere; aynı takvim yılı içerisinde farklı dönemlerde birden çok sahte fatura kullandığı anlaşılan sanık hakkında faturaların adet ve tutarları, zarar miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi ve zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, sanığın faturalara konu malları düzenleyen firmalardan değil ... adlı bir kişiden satın aldığını, düzenleyen firmalarla arasında gerçek bir alış veriş bulunmadığını ikrar etmesi karşısında yargılamaya bir yenilik getirmeyeceğinden tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunma inandırıcı gerekçelerle reddedilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin faturaların gerçek olduğuna, sanığın suç kastının bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.02.2012 gününde oybirliğiyle karar verildi.
