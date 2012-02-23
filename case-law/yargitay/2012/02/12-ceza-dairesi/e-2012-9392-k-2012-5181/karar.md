@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/9392 E. , 2012/5181 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1-son, 59, 72, 647 sayılı Kanunun 4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- TOKİ tarafından Adıyaman Besni ilçesinde yaptırılmakta olan Toplu konutların yapım işinin ihale ile ... İnş Aş'ye verildiği, anılan şirketin de, inşaatın kaba işler işçiliğini YPU İnş Ltd Şirketine verdiği, iddianame içeriğine göre ölenin iskele devrilmesi neticesi, bilirkişi raporu içeriğine göre ise ölenin anılan taşeron firma çalışanı olarak olay günü K-5 blok 3.katında balkonda çalışırken balkonun göçmesi ile 7m yüksekten düşerek yaralanıp öldüğünün belirtildiği, sanığın ... İnş AŞ bünyesinde çalıştığını savunduğu ancak dosya içindeki mevcut yazışmaların bir kısmında ... Aş, bir kısmında da YPU Ltd Şirketi bünyesinde çalıştığının bildirildiği, ayrıca; aynı olay ile ilgili olarak ... İnş Anonim Şirketinin inşaattan sorumlu mühendisi Hakan Şahan hakkında aynı mahkemenin 2004/306 esas sayılı dava dosyası ile yargılama yapıldığı anlaşıldığından, olay yerinde işin düzen ve disiplin dahilinde yürütülmesini sağlayan denetim ve gözetimle görevli sorumluların bulunmasının gerekmesi, sorumluların müterafık kusurlu olacakları da dikkate alınıp, her iki sanık hakkında açılan davaların mümkünse birleştirilmesi aksi halde dava dosyası ile dosya içinde bulunmayan soruşturma evraklarının aslı veya onaylı suretinin dosyaya eklenip, sonucuna göre kusur tespitinin yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken yazılı şekilde hüküm tesisi,
+2- Kabule görede, sanık müdafinin sanık hakkında lehe hükümlerin uygulanması talebinin erteleme hükümlerini de kapsadığı dikkate alınmaksızın 647 sayılı Kanunun 6. maddesinin uygulanması hususunda olumlu veya olumsuz bir karar verilmemesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 23/02/2012 tarihinde oybirliğiyle karar verildi.
