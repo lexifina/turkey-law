@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/3047 E. , 2012/5701 K.
+
+"İçtihat Metni" "Ruhsatsız tabanca taşımak suçundan sanık ...'un, 6136 sayılı Kanunun 13/1, 765 sayılı TCK.nun 59/2, 647 sayılı Kanunun 4, TCK.nun 72. maddesi uyarınca 4.007 TL adli para cezası ile cezalandırılmasına ilişkin (AKHİSAR) 1. Asliye Ceza Mahkemesinin 24.01.2007 gün ve 2006/85 esas, 2007/14 sayılı kararının; sanık hakkında 15.03.2005 tarihinde işlenen suç nedeniyle 6136 sayılı Kanun'un 13/1. maddesi uyarınca temel adli para cezasının asgari hadden ayrılmayı gerektiren bir neden bulunmadığı belirtildiği halde 450 TL yerine yazılı şekilde 489 TL olarak belirlenmesi suretiyle sonuçta fazla cezaya hükmedilmesi,"
+Yasaya aykırı olduğundan, 5271 sayılı CMK.nun 309. maddesinin 3. fıkrası uyarınca bozulması, anılan maddenin 4. fıkrasının (d) bendi gereğince karar veril- mesi Yargıtay C.Başsavcılığının 18.01.2012 tarih, KYB-2011/392534 sayılı talepnamesi ile istenilmekle dosya incelendi;
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+6136 sayılı Yasanın 13/1 maddesi uyarınca sanığa hükmolunan adli para cezasının, 5252 sayılı Yasanın 5/2 maddesi gereğince suç tarihi itibarıyle 450 TL'den fazla olamayacağı gözetilmeden yazılı şekilde fazla ceza tayini,
+Yasaya aykırı ve bu nedenle kanun yararına bozma istemi yerinde görül- düğünden Akhisar 1. Asliye Ceza Mahkemesinin temyiz edilmeksizin kesinleşen 24.01.2007 tarihli ve 2006/85 esas, 2007/14 sayılı kararının CMK.nun 309. maddesi uya- rınca (BOZULMASINA), anılan hükmün 4/d fıkrası uyarınca; hüküm fıkrasında yer alan adli para cezasına ilişkin bölümler çıkarılarak 6136 sayılı Yasanın 13/1. maddesi uyarınca hapis cezası yanında sanığa tayin olunan 489 TL adli para cezasının 450 TL'ye, 765 sayılı TCK.nun 59 maddesi uygulanması sonucu belirlenen 407 TL'nin 375 TL adli para cezasına, TCK.nun 72. maddesine göre hapisten çevrilen adli para cezası toplanarak sonuç 4007 lira adli para cezasının 3.975 Türk Lirasına indirilmesine, kararda yer alan diğer hususların aynen muhafazasına ve kararın bu şekilde infazına, dosyanın Yargıtay C.Başsavcılığına tevdiine, 23.02.2012 gününde oybirliğiyle karar verildi.
