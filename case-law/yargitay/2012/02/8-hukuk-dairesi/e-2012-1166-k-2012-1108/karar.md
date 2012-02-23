@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/1166 E. , 2012/1108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Dairemizin 22.12.2011 tarih 2011/2726 Esas 7433 Karar sayılı geri çevirme kararında vekalet ücreti yönünden hükmü temyiz eden davacı vekiline "temyiz başvuru harcı" ile "temyiz karar harcı"nı yatırması için gerekli işlemin yapılarak dosyanın iadesi istenmiştir.
+Ancak yerel mahkeme geri çevirme kararındaki açıklamaları gereği gibi yerine getirmeyerek davacı tarafa sadece temyiz başvuru harcını yatırması için muhtıra çıkarmıştır. Davacı vekili tarafından temyiz karar harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle hükmü temyiz eden davacı vekiline temyiz karar harcını yatırmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, hiç temyiz karar harcı yatırılmamış ise HMK.nun 366.maddesi yollamasıyla aynı Kanunun 344. (HUMK.nun m.434/3.fıkrası) maddesi gereğince temyiz karar harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz karar harcı tamamlanmadığı takdirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme kararının kapsamının göz önünde bulundurulması, eksikliğin giderilmesi hususunda ilgililerce gerekli hassasiyetin gösterilerek ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın mahal mahkemesine GÖNDERİLMESİNE, 23.02.2012 tarihinde oybirliğiyle karar verildi.
