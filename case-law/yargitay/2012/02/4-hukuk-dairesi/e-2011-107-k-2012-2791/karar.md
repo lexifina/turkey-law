@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/107 E. , 2012/2791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/12/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 19/10/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, trafik kazası nedeniyle açılan maddi ve manevi tazminat istemine ilişkindir. Yerel mahkemece davanın reddine karar verilmiş; karar, davacı tarafından temyiz olunmuştur.
+Davalı hakkında dava konusu eylem nedeni ile taksirle yaralamaya sebep olmak suçundan ... 1. Sulh Ceza Mahkemesinin 2008/194 E sayılı dosyasında yargılamanın devam ettiği anlaşılmaktadır. Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonucu ve kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 23/02/2012 gününde oybirliğiyle karar verildi.
