@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2011/20433 E. , 2012/3003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 15.09.2011 gün ve 2011/3743 Esas - 2011/14092 Karar sayılı ilama karşı davalı idareler vekilleri yönünden verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada mahkemece verilen kabul kararı Dairemizce onanmış, davalı idareler vekillerince bu karara karşı karar düzeltme yoluna başvurulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalı ... vekilinin tüm, davalı ... vekilinin ise aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri H.U.M.K.'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Dava konusu taşınmazın cephesinin bulunduğu ... Caddesinin (... sokak) karar tarihinden önce 17.12.2009 tarih ve 2009/8-1 sayılı UKOME kararı ile ana arter listesinden çıkartıldığı, taşınmazın ... Caddesinde kalan bölümünün bakım ve onarım sorumluluğunun da ... Belediyesine ait olduğu gözetilerek, davalı ... Belediyesi aleyhine açılan davanın husumetten reddi yerine, kabulüne karar verildiği, bu kez yapılan incelemede anlaşılmakla davalı ... vekilinin karar düzeltme talebinin kabulüyle Dairemizin 15.09.2011 gün 2011/3743-14092 tarihli onama ilamının kaldırılmasına,
+Hükmün yukarıda açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, ... Büyükşehir Belediyesinden peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve ... Belediyesinden alınan temyiz, karar düzeltme ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, H.U.M.K’nun 442.maddesi gözönünde bulundurularak takdiren 203,00-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 23.02.2012 gününde oybirliğiyle karar verildi.
