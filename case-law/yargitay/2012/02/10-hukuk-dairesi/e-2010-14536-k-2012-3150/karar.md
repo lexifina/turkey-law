@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14536 E. , 2012/3150 K.
+
+"İçtihat Metni" ... ile 1-... adına Av. ... 2-... aralarındaki dava hakkında ... Mahkemesi'nden verilen 15.09.2010 günlü ve 717/613 sayılı hükmün, temyizen incelenmesi davalılardan .... Başkanlığı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ...yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum’un temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 23.02.2011 gününde oybirliğiyle karar verildi.
