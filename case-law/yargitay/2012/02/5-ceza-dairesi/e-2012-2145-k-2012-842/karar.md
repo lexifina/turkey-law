@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/2145 E. , 2012/842 K.
+
+"İçtihat Metni"
+
+Suç işlemek için örgüt kurmak, yağma, öldürme, tehdit ve kişiyi hürriyetinden yoksun kılmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 13. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi ile ... 15. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 13. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 2009/145 Esas sayılı dava dosyası ile ... 15. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 2011/43 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 13. Ağır Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/02/2012 tarihinde oybirliğiyle karar verildi.
