@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2207 E. , 2012/2189 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat isteminde bulunan davacılar ... ve ...'in tazminat taleplerinin kısmen kabulüne ve kısmen reddine dair Adana 3. Ağır Ceza Mahkemesinden verilen 09.12.2009 gün ve 2009/200 Esas, 2009/469 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyizin kapsamına, Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.02.2012 tarihinde oybirliğiyle karar verildi.
