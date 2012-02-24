@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13437 E. , 2012/2143 K.
+
+"İçtihat Metni"Konut dokunulmazlığının ihlali suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manisa 3. Asliye Ceza Mahkemesinden verilen 11.12.2009 gün ve 2009/404 Esas, 2009/855 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyizin kapsamına, Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yargıtay Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.02.2012 tarihinde oybirliğiyle karar verildi.
