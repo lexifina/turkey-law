@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17944 E. , 2012/2146 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan beraatine dair Ankara 10. Sulh Ceza Mahkemesinden verilen 15.04.2009 gün ve 2008/1444 Esas, 2009/384 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Soruşturma aşamasında bildirdiği adresine duruşma günü davetiyesi gönderilmesine karşın, 5271 sayılı CMK.nın 237/1. maddesi gereğince ilk derece mahkemesindeki kovuşturma evresinin sonuna (hüküm verilinceye) kadar kamu davasına katılmayıp katılan sıfatı almayan müştekinin hükmü temyiz ... olmadığından müşteki vekilinin temyiz isteminin 5320 sayılı Kanunun 8. maddesi gözetilerek CMUK.nın 317. maddesi gereğince REDDİNE, 24.02.2012 tarihinde oybirliğiyle karar verildi.
