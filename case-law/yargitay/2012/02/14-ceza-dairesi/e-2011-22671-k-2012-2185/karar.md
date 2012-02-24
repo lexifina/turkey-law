@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22671 E. , 2012/2185 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ...'ın yapılan yargılaması sonunda: atılı suçtan mahkûmiyetine dair Eskişehir 3. Sulh Ceza Mahkemesinden verilen 31.12.2009 gün ve 2009/262 Esas, 2009/1640 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 2. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.02.2012 tarihinde oybirliği ile karar verildi
