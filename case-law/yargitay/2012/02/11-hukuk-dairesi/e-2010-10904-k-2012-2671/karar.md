@@ -1,0 +1,25 @@
+11. Hukuk Dairesi 2010/10904 E. , 2012/2671 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Tatvan Asliye Hukuk Mahkemesi’nce verilen 16.04.2010 tarih ve 2008/131 - 2010/545 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın müşterisi olduğunu, davalı Banka'nın personeli olan Esat Şerefhanoğlu'nun intihar etmesinden sonra yapılan incelemede banka müşterilerinin hesaplarından bu çalışan tarafından usulsüz para çekildiğinin ve bir çok müşteri adına da bilgileri olmadan kredi kullanıldığının ortaya çıktığını, müvekkili hesabından da bilgisi dışında 33.040,00 TL paranın çekildiğini ve davalı Banka'nın personelinin verdiği bu zararı tazmin etmesinin gerektiğini ileri sürerek, şimdilik 7.000,00 TL’nın temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın hesabından para çekmesine ilişkin dekontta müşteri imzasının bulunduğunu, davacı tarafça imza karşılığı alınan paranın geri iadesini talep etmesinin hukuken kabul edilemeyeceğini, bir an için davacının boş dekontları imzaladığı kabul edilse bile boş dekontları imzalayan davacının meydana gelen zararda ağır kusur ve ihmalinin bulunduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalı Banka nezdinde bulunan davacıya ait hesaptan davalı Banka çalışanı Esat Şerefhanoğlu tarafından usulsüz para çekme ve yatırma işlemlerinin yapıldığı, tediye fişinde müşteri imzasının bulunmasının salt olarak işlemin usulüne uygun olduğu sonucunu doğurmayacağı, imzanın hile ve benzeri yollarla alınmamış olmasının gerektiği, somut olayda da bu imzanın hileyle alındığının anlaşıldığı, savcılık soruşturma dosyaları ve banka müfettiş raporlarından, banka görevlisi Esat Şerefhanoğlu'nun büyük çaplı usulsüz işlemler neticesinde zimmet fiilini işlediğinin sabit olduğu, görevlinin kasasında mudilere ait imzaları içeren boş tediye fişlerinin bulunduğu, davalı Banka'nın görevlisinin müşteriler ile iyi ilişkilerine dayanarak açığa imzalı tediye fişlerini kullanmak suretiyle hesaplarda usulsüz işlemler yaptığının sabit olduğu, davalı Banka'nın bir güven kurumu olması itibariyle çalıştırdığı yetkili kişilerin işlemlerinden kural olarak sorumlu olduğu, faaliyetlerinin mevzuata, iç düzenlemelerine ve
+
+./...
+2010/10904
+2012/2671
+
+S:2
+
+bankacılık teamüllerine uygun olarak yürütülmesini sürekli denetlenmesi gerektiğinden davacı zararından sorumlu olduğu gerekçesiyle davanın kabulüne, 7.000,00 TL'nın temerrüt faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, davacının iradesi dışında üçüncü kişi tarafından usulsüz işlemle çekildiği iddia olunan banka mevduatının davalı bankadan tahsili istemine ilişkindir.
+Davacı, davaya konu parasının hesaptan çekilme işlem tarihinden itibaren bankacılık işlemlerine uygulanan en yüksek faiziyle birlikte tahsilini talep etmiş, mahkemece de talep gibi alacağın işlem tarihinden itibaren bankacılık işlemlerine uygulanan en yüksek faiziyle tahsiline karar verilmiştir. Oysa dosya içeriğinden davalının dava tarihinden önce temerrüde düşürüldüğüne ilişkin bir kayda rastlanılmadığı gibi temerrüt sonrası dönem için avans faizi üzerinde bir faize hükmedilmesi de yerinde görülmemiştir.Bu durumda davacının temerrüt tarihine kadar akdi, sonrası için talep göz önüne alınarak mevduat faiz oranını geçmemek kaydıyla avans oranında temerrüt faizi isteyebileceği değerlendirilerek buna göre bir karar verilmesi gerektiğinden kararın bozulmasına karar vermek gerekmekte ise de, yapılan yanlışlık yeniden yargılama yapılmasını gerektirmediğinden HUMK’nun 438/7.maddesi uyarınca kararın düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile mahkeme kararının hüküm fıkrasının 1 numaralı bendinde yer alan “işlem tarihi olan 09.01.2007 tarihinden itibaren bankacılık işlemlerine uygulanan en yüksek faiziyle” ibaresinin karardan çıkartılarak yerine “ dava tarihi olan 01.07.2008 tarihine kadar akdi, sonrası için talep nazara alınarak mevduat faiz oranını geçmemek kaydıyla avans oranında temerrüt faiziyle” ibaresinin eklenmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, 24.02.2012 tarihinde oybirliğiyle karar verildi.
+
+06.03.2012 - HK
