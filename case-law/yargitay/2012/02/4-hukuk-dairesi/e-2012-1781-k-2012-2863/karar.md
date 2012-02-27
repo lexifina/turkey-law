@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/1781 E. , 2012/2863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... El. Dağ. A.Ş aleyhine 02/06/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/10/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışın kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, davacıya ait ineğin elektrik akımına kapılarak ölmesi nedeniyle uğranılan maddi zararın tazminine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+Davacı, inek bedeli yanında süt gelirinden yoksun kaldığı zararının da tazminini istemiştir. Bilirkişi, ölen hayvanın değerini belirlerken sağ olmaları durumundaki piyasa fiyatlarını esas almıştır. Ölen hayvan için belirlenen bu değerin içinde ileride onlardan doğabilecek yavrular ile sağlanabilecek sütten elde edilecek gelir de bulunmaktadır. Diğer bir anlatımla bir hayvanın alım-satım değeri (gerçek değeri); yaşı cinsi, doğurganlığı, süt verip vermediği gözönüne alınarak belirlendiğinden ölen hayvanların satış değeri için de ileride elde edilecek yararlarda bulunmaktadır. Ölen hayvanın piyasa değeri davacının zararı olarak kabul edilip, davacının gerçek zararına hükmedildiğine göre ileride elde edilebilecek süt miktarı dikkate alınarak bunun için de tazminata hükmedilmiş olması bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA, diğer temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/02/2012 gününde oybirliğiyle karar verildi.
