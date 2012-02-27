@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/16096 E. , 2012/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 61, 53/1. maddeleri uyarınca 2 yıl hapis cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına dair.
+
+Sanığın yokluğunda verilen ve sorgusunda beyan ettiği adrese çıkartılan 22.04.2008 tarihli kararın böyle bir adres bulunmadığından bahisle iade edildiği, Tebligat Tüzüğünün 28. maddesi uyarınca, adres araştırılması yapılmadan bu kez aynı adrese 7201 sayılı T.K.nun 35. maddesine göre tebligat yapıldığı ancak aynı gerekçe ile iade edildiği görülmüş, daha sonra karar bu adres dışında farklı bir adrese Tebligat Kanununun 35. maddesine göre tebliğ edilmiş ise de, bu adrese önceden çıkartılmış bir tebligat bulunmaması nedeniyle yapılan tebligatın usulsüz ve hukuken geçersiz olduğundan, temyizin öğrenme tarihine göre yasal süresi içinde olduğu kabul edilerek yapılan incelemede gereği görüşüldü:
+Adli sicil kaydına göre sanığın tekerrüre esas hükümlülüğün bulunduğu ve cezasını mükerrirlere özgü infaz rejimine göre çekmesi ve denetimli serbestlik tedbirlerinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesindeki isabetsizlik karşı temyiz olmadığından bozma nedeni olarak kabul edilmemiştir.
+Suç tarihinden önce kasıtlı suçtan dolayı kesinleşmiş mahkûmiyet hükümleri bulunması nedeniyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluş, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.02.2012 gününde oybirliği ile karar verildi.
