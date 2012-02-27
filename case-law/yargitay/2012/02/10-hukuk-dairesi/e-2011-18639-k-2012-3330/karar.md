@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/18639 E. , 2012/3330 K.
+
+"İçtihat Metni"... ile ...adına...l arasındaki dava hakkında,... tarafından verilen 05.10.2011 günlü ve 894/832 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün, davacı ...’a tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, ayrıca, davacının hizmet cetvelini de içerir sigorta sicil dosyasının Kurumdan celp edilerek iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.02.2012 gününde oybirliğiyle karar verildi.
