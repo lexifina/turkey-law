@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/13330 E. , 2012/2242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/a-2, 765 sayılı TCK.nun 59/1, 647 sayılı Yasanın 6. maddelerine göre 5 ay hapis cezasının ertelenmesine, hükmün açıklanmasının geri bırakılmasına
+
+Vergi Denetmeni ... ile sanıklar ... ve ... tarafından imzalanan 15.05.2007 tarihli "tutanak" başlıklı belgede, sanık ... ile ilgili olarak Hamitoğulları İşletmesinde 2004 yılı ortaklık döneminin 01.01/31.08.2004 olarak gösterilmesi ve sanık ...'in de savunmasında; 2004 yılının 6. ayında fiilen 8. ayında ise resmen işyerini ... ve ...'e devrettiğini beyan etmesi karşısında, bahsi geçen tutanakta ortaklık dönemi olarak gösterilen tarih aralığının neye göre belirlendiği Vergi Denetmenliğinden veya ilgili kurumdan sorularak, sanık ...'in 2004 yılının 8. ayında işyerini resmen diğer sanıklara devrettiğinin belirlenmesi durumunda, işyerini devrettikten sonra düzenlenen faturalardan sorumlu tutulamayacağı cihetle, bu tarihten önce düzenlenen ve muhteviyatı itibariyle yanıltıcı belge olduğu iddia edilen 28.07.2004 ve 22.07.2004 tarihli faturalar yönünden dava zamanaşımı hususu da dikkate alınarak, araştırma sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, sanığın işyerini devir tarihi kesin olarak belirlenmeden ve suça konu hangi faturalardan dolayı mahkumiyetine karar verildiği gösterilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27.02.2012 gününde oybirliğiyle karar verildi.
