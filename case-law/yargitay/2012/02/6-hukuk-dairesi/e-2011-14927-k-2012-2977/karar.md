@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/14927 E. , 2012/2977 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Gerekçeli karar, davalılardan kiracı ...'e Tebligat Yasasının 35.maddesine göre karar tebliğ edilmiş ise de, tebliğ belgesinde adresi Gaziantep E Tipi Kapalı Ceza İnfaz Kurumu olarak yazılıdır. Cezaevinde bulunan kişiye tebligatın bizzat imzasına tebliğ edilmesi gerekir. Bu sebeple yapılan tebligat usulüne uygun değildir. Tebligat Kanununda 6099 sayılı yasa ile değişikliğe gidildiğinden, aynı yasanın 21/2 maddesi gereğince tebliğ yapılacak şahsın adres kayıt sisteminde bulunan yerleşim yeri adresinde tebligat yapılacağından, yeni yasa hükümleri gözönünde bulundurularak, borçlu davalı ...'e gerekçeli kararın usulüne uygun olarak tebliği, cezaevinde bulunuyorsa bizzat tebliğ edilmesi gözönüne alınarak, yapılacak tebliğ belgesinin evraka eklenip temyiz süresi beklendikten sonra, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27.02.2012 tarihinde oybirliğiyle karar verildi.
