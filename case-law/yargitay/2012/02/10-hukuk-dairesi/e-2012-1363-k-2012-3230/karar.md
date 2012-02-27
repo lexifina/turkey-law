@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/1363 E. , 2012/3230 K.
+
+"İçtihat Metni"... adına ....ile 1-.... 2-....3.....adlarına Av. ... 4-...aralarındaki dava hakkında.... verilen 26.02.2009 günlü ve .../.... sayılı hükmün temyizen incelenmesi davacı Kurum ile davalılardan... ...vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+26.02.2009 gün 2008/546 Esas 2009/60 Karar sayılı gıyabi hükmün aleyhine hüküm kurulan davalı ...mirasçıcı .....öntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 27.02.2012 gününde oybirliğiyle karar verildi.
