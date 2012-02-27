@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7093 E. , 2012/1197 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda mahkemece verilen karar Yargıtay C.Başsavcılığınca kanun yararına bozulması istemiyle dairemize gönderilmiş olmakla gereği düşünüldü:
+1-Dosya kapsamına göre 121, 122, 123, 124, 125, 135 ve 147 parsel sayılı taşınmazların bu dosyada davalı olup olmadıkları anlaşılamamaktadır. Dosyada dava dilekçesi bulunmadığı gibi yukarıda parsel numaraları yazılı taşınmazların tapulama tutanakları ve eki belgeler de bulunmamaktadır. Bu nedenle 121, 122, 123, 124, 125, 135 ve 147 parsel sayılı taşınmazların tapulama tutanakları ile eki belgelerin, davalı iseler hangi dosyada davalı olduklarının tespit edilerek dava dosyasının akıbetinin araştırılarak, karara çıkmışsa dosyanın, dava devam ediyorsa; okunaklı ve tasdikli bir örneğinin getirtilerek dosyaya konulması,
+2-Dosya ile ilgisi bulunmayan ve zuhulen bu dosya arasına konulduğu belirlenen Oğuzeli Asliye Ceza Mahkemesinin 2010/369 esas sayılı dava dosyası ve eki 4 klasörün dosya arasından alınarak mahkemesine gönderilmesi gerekli görüldüğünden bu konulardaki eksikliklerin giderilmesi için dosyanın Yargıtay C.Başsavcılığına İADESİNE, 27.02.2012 gününde oybirliği ile karar verildi.
