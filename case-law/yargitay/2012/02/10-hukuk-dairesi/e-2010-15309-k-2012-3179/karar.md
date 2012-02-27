@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/15309 E. , 2012/3179 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-.... adına.... arasındaki dava hakkında...Mahkemesinden verilen 16.09.2010 günlü ve 458/401 sayılı hükmün, ... Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalı ... avukatına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3'üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahallîne geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27.02.2012 gününde oybirliğiyle karar verildi.
