@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/383 E. , 2012/1406 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet edilenler vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, müvekkilinin ilama bağlı alacağının tahsili amacıyla borçlu şikayet edilenler aleyhine başlatılan icra takibi sırasında, borçluların da şikayet eden aleyhine icra takibi başlattığını, şikayet edenin haczinin önce olduğunu, şikayet edenin malının satılmasından sonra düzenlenen sıra cetvelinde, tellaliye ve satış masraflarından sonra şikayet edilenlerin ilama bağlı 6.728,00 TL vekalet ücreti ile icra dosyası vekalet ücreti olan 8.878,00 TL vekalet ücretinin ödenmesine karar verildiğini, müvekkiline ise 279,75 TL isabet ettiğini, icra dosyası vekalet ücretinin takip masrafı olması nedeniyle bütün alacaklıları ilgilendiren masraflardan olmadığını ileri sürerek, sıra cetvelinin düzeltilmesine karar verilmesini talep etmiştir.
+Şikayet edilenler vekili, şikayetin reddine istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, İİK'nun 138. maddesi uyarınca, haczedilen şey satıldıktan sonra, satış bedelinden haciz, paraya çevirme ve paylaştırma masraflarının öncelikle çıkarılacağı, artan paranın kesin ve geçici haciz sahiplerine alacakları nispetinde paylaştırılacağı, akabinde artan paranın ise takip giderlerine ödeneceğinin belirtildiği, icra vekalet ücretinin takip giderlerinden olduğu, bu nedenle haciz alacaklısına ödenmesi gereken alacak ödendikten sonra değerlendirmeye alınması gerektiği belirtilerek, sıra cetveliyle şikayet edilenlere ödenmesi kararlaştırılan 8.878,00 TL icra vekalet ücreti alacağına ilişkin payın sıra cetvelinden çıkarılarak şikayet edene ödenmesine karar verilmiştir.
+Kararı, şikayet edilenler vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayet edilenler vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet edilenler vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 27.02.2012 tarihinde oybirliğiyle karar verildi.
