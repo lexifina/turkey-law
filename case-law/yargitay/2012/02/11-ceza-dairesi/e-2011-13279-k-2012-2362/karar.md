@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13279 E. , 2012/2362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 sayılı Yasanın TCK.nun 350/2, 59/1, 647 sayılı Yasanın 4. maddesi gereğince 3.300 TL apc
+
+Dosyada bulunan adli sicil kaydına göre sabıkasız görünen sanığın, bir başka suç nedeniyle arandığını biliyor olması nedeniyle sahte kimlik kullanması, kovuşturma aşamasında kesinleşmiş bir mahkumiyeti nedeniyle Alaşehir Kapalı Cezaevinde hükümlü olarak bulunması, çalıntı otomobili sahte belgelerle satmaya çalışırken yakalandığına dair 02.09.2004 tarihli “olay yakalama, üst arama ve zaptetme” tutanağı içeriği ile dosyaya yansıyan kişiliğine ve TCK.nun 59.maddesi ile 647 sayılı yasanın 4.maddesi uygulanırken gösterilen gerekçelerin, CMK.nun 231 ve 647 sayılı yasanın 6.maddesinin uygulanmama gerekçeleri ile çelişmemiş olmasına göre mahkemenin kabul ve takdirinde bir isabetsiz görülmediğinden tebliğnamedeki bozma düşüncesine iştirak olunmamış, adli emanette bulunan suça konu sahte nüfus cüzdanı hakkında her hangi bir karar verilmemiş ise de, mahkemece bu konuda her zaman karar verilmesi olanaklı görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “sahte nüfus cüzdanı kullanmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanığın, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.02.2012 gününde oybirliğiyle karar verildi.
