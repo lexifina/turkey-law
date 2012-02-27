@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/13304 E. , 2012/3282 K.
+
+"İçtihat Metni".... adına ... ile 1-...2-..... Arasındaki dava hakkında ..... Mahkemesinden verilen 26.04.2010 günlü ve 63-130/ sayılı hükmün, davacı ve davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalılardan .....dava dilekçesinde belirtilen ve dava dilekçesinin bila tebliğ iade edildiği anlaşılan adrese gönderildiği ve Tebligat Kanununun 35. maddesine göre tebliğ edildiği anlaşılmıştır. Oysa ki, sözü edilen şirketin ticaret sicil adresinin tesbiti ile gıyabi hükmün bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümleri de gözetilerek yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı ve davalı ....... temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 27.02.2012 gününde oybirliğiyle karar verildi.
