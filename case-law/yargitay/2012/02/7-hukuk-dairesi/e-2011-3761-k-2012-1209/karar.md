@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3761 E. , 2012/1209 K.
+
+"İçtihat Metni"
+Davaya konu 377 ve 163 parsel sayılı taşınmazın tespit tutanaklarının edinme sütununda belirtilen Karataş Tapulama Mahkemesinin 06.02.1985 tarih 1978/5-1979/23 E.K. sayılı dosyasının, bulunamadığı taktirde karar kartonundan onaylı karar örneğinin getirtilmesi mahkemede dosya ve ilam bulunamadığı taktirde varsa ilamın onaylı suretinin Tapu Sicil Müdürülüğünden getirtilerek dosyaya konulması dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.02.2012 gününde oybirliği ile karar verildi.
