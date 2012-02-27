@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/5107 E. , 2012/1182 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürmeye teşebbüs
+HÜKÜM : 5237 sayılı TCK.nun 82/1-a, 35/2, 62/1 maddeleri uyarınca 12 yıl 6 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+1- Oluşa, dosya kapsamına, mahkemenin kabul ve gerekçesine göre; yerel mahkemenin teşebbüs nedeniyle 13 ila 20 yıl hapis cezası öngören TCK.nun 35. maddesi uyarınca 15 yıl hapis cezası belirlemesinde isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın öldürme kastı bulunmadığına, suç niteliğine yönelen, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; sanık hakkında 5237 sayılı TCK.nun 53/3 maddesi uyarınca TCK.nun 53/1-c madde fıkrası bendinde yer alan haklardan kendi alt soyu üzerinde koşullu salıverme tarihine kadar yoksun bırakılmasına karar verilmesi gerekirken, "TCK.nun 53/1-c bendinde belirtilen hakları kullanmaktan koşullu salıverme süresine kadar yoksun bırakılmasına" karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden CMK.nun 322.maddesinin verdiği yetkiye
+dayanılarak, sanığın, "5237 sayılı TCK.nun 53/1-c madde fıkrasında yer alan hakları kendi alt soyu üzerinde kullanmaktan aynı yasanın 53/3 madde fıkrası uyarınca koşullu salıverilme tarihine kadar yoksun bırakılmasına" şeklinde DÜZELTİLEN ve re'sen de temyize tabi olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanığın tahliye isteminin reddine 27.02.2012 gününde oybirliği ile karar verildi.
