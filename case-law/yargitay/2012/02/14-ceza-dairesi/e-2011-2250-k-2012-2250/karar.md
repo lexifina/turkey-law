@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/2250 E. , 2012/2250 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat isteminde bulunan davacı ...'un tazminat talebinin kısmen kabul ve kısmen de reddine dair Erciş Ağır Ceza Mahkemesinden verilen 15.05.2006 gün ve 2003/88 Esas, 2006/129 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyizin kapsamına, Resmî Gazete'nin 02.06.2011 gün ve 27952 sayılı nüshasında yayımlanan Yargıtay Büyük Genel Kurulunun Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.02.2012 tarihinde oybirliğiyle karar verildi.
