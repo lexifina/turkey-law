@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4221 E. , 2012/1201 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 467 parsel sayılı 5500 m² yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalılar ... ve ..., 1336 parsel sayılı 12400 m² yüzölçümündeki taşınmaz ise 467 parselin miktar fazlası olarak davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı ... ve davalı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... ve davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan harcın mahsubu ile geriye kalan 96,45 TL harcın davacı ...'ten alınmasına, 27.02.2012 gününde oybirliği ile karar verildi.
