@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/1874 E. , 2012/2966 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması - Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlular hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın iptaline, takibin devamına ve kiralananın tahliyesine karar verilmesini istemiştir. Mahkemece görev yönünden davanın reddine karar verilmesi üzerine karar davalılar tarafından temyiz edilmiştir.
+Davacı ödenmeyen ayların kira parasının tahsili için icra takibi yapmıştır. Ödeme emrinin tebliği üzerine davalı borçlunun süresinde verdiği dilekçe ile takibe itiraz etmesi nedeni ile İİK.'nun 66. maddesi gereği takip durmuştur. Davacı alacaklı, bu durum karşısında dilerse İ.İ.K.'nun 68. maddesi uyarınca icra mahkemesine başvurarak itirazın kaldırılmasını ya da İ.İ.K. 67. maddesi gereğince genel mahkemeye başvurarak itirazın iptalini isteyebilir. Davacı itiraz üzerine icra mahkemesine başvurarak itirazın iptali isteminde bulunmuş ise de HUMK.'nun 76. maddesi uyarınca hukuki niteleme hakime ait olduğundan alacaklının bu isteğinin İ.İ.K.'nun 68. maddesine göre yapılmış "itirazın kaldırılması” isteği olarak kabul edilip mahkemece uyuşmazlığın esasının incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.02.2012 tarihinde oybirliğiyle karar verildi.
