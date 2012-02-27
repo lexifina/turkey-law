@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2010/9271 E. , 2012/5764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük ve erteleme
+
+Gereği görüşülüp düşünüldü:
+
+Dosyadaki bilgi ve belgelerden suça konu ... Yaylasının kullanı mının ... beldesi halkına ait olduğunun, herhangi bir köy ve belde adına tahsisinin de yapılmadığının anlaşılması karşısında, dava konusu yerin belediye sınırları içinde kalıp kalmadığı, köy tüzel kişiliğine ait veya köylünün ortak kullanımında olup olmadığı du raksamaya yer vermeyecek biçimde tespit edilip sonucuna göre hükümden sonra yürür lüğe giren 5841 sayılı Kanunun 1. maddesiyle değişik 5237 sayılı Türk Ceza Kanununun 154/1. madde ve fıkrası hükmü de gözetilerek sanığın hukuki durumunun yeniden değer lendirilmesi zorunluluğu,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 27.02.2012 gününde oybirliğiyle karar verildi.
