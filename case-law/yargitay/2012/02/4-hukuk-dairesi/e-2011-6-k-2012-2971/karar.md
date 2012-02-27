@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/6 E. , 2012/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 26/11/2007 gününde verilen dilekçe ile haksız şikayet nedenine dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/06/2009 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle her ne kadar karar başlığında "Aile Mahkemesi Sıfatıyla" yazılmış ise de davanın Asliye Hukuk Mahkemesi'ne açıldığı 25/06/2009 günlü oturumda da davaya bu sıfatla bakıldığı açıklandığına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacıya, 45,00 TL'sinin davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 27/02/2012 gününde oybirliğiyle karar verildi.
