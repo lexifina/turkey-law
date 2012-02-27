@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/14766 E. , 2012/3302 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-...adına Av. ... 2-... 3-... 4-... Lisesine İsafeten.... adına ....arasındaki dava hakkında... Mahkemesinden verilen 23.06.2010 günlü ve ... sayılı hükmün, davalılardan .... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içeriğinden, ...'nin 2004 yılında feshedilmiş olduğunun belirtildiği anlaşılmakla, derneğin tüzel kişiliğinin devam edip etmediğinin araştırılarak, tüzel kişiliğinin devam etmesi halinde gıyabi hükmün usulünce derneğe tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra,
+Derneğin tüzel kişiliğinin tasfiye ile sona ermesi halinde ise, derneğin malvarlığının ve hak ve yükümlülüklerinin .... geçip geçmediği hususunun araştırılarak, alınacak cevabi yazının dosyasına eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz eden davalılardan ... ve ....avukatlarının temyiz itirazlarının bu noksanlıklar giderildikten sonra incelenmesine, 27.02.2012 gününde oybirliğiyle karar verildi.
