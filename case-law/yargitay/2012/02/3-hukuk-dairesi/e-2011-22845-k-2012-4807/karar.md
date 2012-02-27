@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2011/22845 E. , 2012/4807 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde davalı tarafça tahakkuk ettirilen 4.455,75 TL atıksu bedeli nedeniyle borçlu bulunulmadığının tesbiti istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 4,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, 27/02/2012 günü oybirliğiyle karar verildi.
