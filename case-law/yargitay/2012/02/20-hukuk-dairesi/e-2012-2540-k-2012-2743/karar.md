@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/2540 E. , 2012/2743 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+3402 Sayılı Yasanın (5831 Sayılı Yasanın 8. maddesi ile eklenen) ek 4. maddesine göre yapılan kadastroda, ... köyü, 152 ada 53 parsel sayılı 15417,00 m2 yüzölçümündeki 2/B parselinin kadastro tutanağının beyanlar hanesine ... oğulları ... ve ...'ın müştereken kullanımında olduğu ve 1990 yılında dikilen bağ fidanlarının bu kişilere ait olduğu şerhi verilmiştir. Davacı ..., taşınmazın kendisinin kullandığını belirtmiş, beyanlar hanesindeki şerhin kendisinin kullanımında olduğu şeklinde değiştirilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne ve beyanlar hanesindeki şerhin iptali ile taşınmazda bulunan bağ fidanlarının ... oğlu ... tarafından dikildiği ve taşınmazın ... oğlu ...'ın kullanımında olduğu şerhinin yazılması suretiyle tespit ve tesciline karar verilmiş, hüküm davalılardan Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılıp kesinleşen orman kadastdrosu ve 2/B madde uygulaması bulunmaktadır. 2010 yılında yapılan kadastroda taşınmazın 2/B ve tarla niteliğiyle Hazine adına yapılan tespiti 18.05.2010 - 16.06.2010 tarihleri arasında ilan edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre mahkemece davanın KABULÜ yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, taşınmazla ilgili olarak hakimin doğru sicil oluşturması kuralı tam olarak yerine getirilmemiş ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm kısmının 1. bendine "Taşınmazın kadastro tespit tutanağındaki niteliği ve diğer şerhleri ile Hazine adına tespit ve tesciline" ibaresinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27/02/2012 günü oybirliğiyle karar verildi.
