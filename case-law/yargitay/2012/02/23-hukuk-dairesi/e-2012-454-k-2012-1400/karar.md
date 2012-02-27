@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/454 E. , 2012/1400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin dava dışı yüklenici ...’den olan alacağını tahsil etmek amacıyla başlattığı icra takibinden sonuç alamadığını, davalılar ile anılan yüklenici arasındaki kat karşılığı inşaat sözleşmesi gereğince, davalıların yükleniciye tapuda devretmeleri gereken 10 nolu dairenin devredilmediğini ileri sürerek, davalılar adına tapuda kayıtlı, ... 5. Bölge 27070 ada 5 parsel 10 nolu bağımsız bölümün yüklenici .... adına tesciline karar verilmesini talep ve dava etmiş, yargılama sırasında, davaya konu dairenin %38’inin yüklenici adına tescil edilmesini istemiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalıların, dava dışı yükleniciyle aralarındaki sözleşmeyi ileriye yönelik olarak feshetmişler ve eser sözleşmelerinde akdin feshi iradesinin karşı tarafa ulaşması ile fesih mümkünse de, kat karşılığı inşaat sözleşmesi, aynı zamanda tapuda pay devrini de içerdiğinden resmi şekilde düzenlenmesi zorunlu olduğu gibi, sona erdirilmesi için de tarafların karşılıklı iradelerinin birleşmesi veya mahkeme kararının varlığının zorunlu olduğu, bu davada sözleşmenin feshi konusunda tarafların karşılıklı iradelerinin birleşmesi veya mahkeme kararı bulunmadığı, bu nedenle de sözleşmenin varlığını koruduğu, sözleşme gereği yükleniciye özgülenen bağımsız bölümlerden davaya konu 10 numaralı bağımsız bölüm dışında satıldığı, 10 numaralı bağımsız bölümün ise iskan ruhsatı alım şartına bağlandığı, inşaatta eksik ve ayıplı imalatların bulunduğu, iskan ruhsatının alınmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 27.02.2012 tarihinde oybirliğiyle karar verildi.
