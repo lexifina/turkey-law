@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2010/8425 E. , 2012/5885 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkeme- nin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 27.02.2012 gününde oybirliğiyle karar verildi.
