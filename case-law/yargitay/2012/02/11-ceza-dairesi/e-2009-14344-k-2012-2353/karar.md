@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/14344 E. , 2012/2353 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1 62/1, 53/1, 63. maddeleri gereğince 1 yıl 8 ay hapis ve hapis cezasının kanuni sonucu olarak 53/1. maddede sayılan haklardan yoksun bırakılma, gözaltında geçirilen sürenin cezadan mahsubu.
+
+Sanığın kullandığı sahte sürücü belgesinin aldatma yeteneğinin bulunduğuna ilişkin mahkemenin kabulünde bir isabetsizlik bulunmadığından tebliğnamedeki aksi düşünceye iştirak edilmemiş, karar başlığında gösterilmeyen suçun işlendiği yer ve zaman diliminin mahallinde eklenmesi ile adli emanetin 2006/20 sırasında kayıtlı suça konu belge hakkında mahallinde karar verilmesi mümkün görülmüş, tekerrüre esas sabıkası bulunan sanık hakkında TCK'nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suç tarihinden önce kasıtlı suçtan kesinleşmiş mahkumiyeti bulunması nedeniyle karar tarihinden sonra 08.02.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebebin bulunmadığı azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebep içermeyen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.02.2012 gününde oybirliğiyle karar verildi.
