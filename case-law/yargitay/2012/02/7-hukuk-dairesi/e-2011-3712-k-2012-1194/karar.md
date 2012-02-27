@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3712 E. , 2012/1194 K.
+
+"İçtihat Metni"
+Dava konusu taşınmazın bulunduğu kadastro çalışma alanı içerisinde tespit maliki ... mirasçıları adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.02.2012 gününde oybirliği ile karar verildi.
