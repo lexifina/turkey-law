@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/14728 E. , 2012/2872 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan Maliye Hazinesi tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkeme satış suretiyle ortaklığın giderilmesine karar vermiş, hüküm davalılardan Maliye Hazinesi tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, karar başlığında davalı Maliye Hazinesinin yazılmamış olmasının mahallinde düzeltilebilecek maddi hata olmasına ve satış bedelinin tapu kaydı ve mirasçılık belgesindeki paylar oranında dağıtılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak Harçlar Yasasının 13/j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmının kaldırılarak yerine “satış bedeli üzerinden alınacak harcın davalı Hazine hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payları oranında paydaşlardan alınmasına” ibaresinin eklenmek sureti ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA, 27.02.2012 tarihinde oybirliğiyle karar verildi.
