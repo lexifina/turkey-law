@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/462 E. , 2012/1224 K.
+
+"İçtihat Metni"
+
+Tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme, kamu malına zarar verme, silahlı terör örgütüne üye olma suçlarından sanıklar ..., ..., ... ..., ..., ..., ..., ..., ... ve ...'nin yapılan yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle (CMK'nın 250. maddesi ile görevli) ... 13. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 14. Ağır Ceza Mahkemesinin (CMK'nın 250. maddesi ile görevli) 2011/140 Esas sayılı dava dosyası ile, ... 13. Ağır Ceza Mahkemesinin (CMK'nın 250 maddesi ile görevli) 2011/610 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 13. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/02/2012 tarihinde oybirliğiyle karar verildi.
