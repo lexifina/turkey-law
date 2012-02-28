@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/2718 E. , 2012/2421 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik, dolandırıcılık
+HÜKÜM : 765 sayılı Kanunun 350/1-son, 59. maddeleri uyarınca 10 ay hapis, 5237 sayılı Kanunun 158/1-f, 62, 53/1. maddeleri uyarınca 1 yıl 8 ay hapis ve 83 YTL apc, hak yoksunluğu, vekalet ücreti
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “Hüviyet cüzdanında sahtecilik ve dolandırıcılık” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları; olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının kesici son işlem mahkumiyet hükmünün kurulduğu 28.09.2006 tarihinden inceleme tarihine kadar gerçekleştiği anlaşılmış sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 28.02.2012 gününde oybirliğiyle karar verildi.
