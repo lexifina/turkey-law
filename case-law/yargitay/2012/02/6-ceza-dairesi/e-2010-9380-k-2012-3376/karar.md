@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2010/9380 E. , 2012/3376 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, iş ve çalışma hürriyetinin ihlali, hakaret ve yağma suçlarından sanıklar ... ..., ..., ... ve ... hakkında yapılan yargılama sonunda, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un 12, 5271 sayılı Ceza Muhakemesi Kanunu’nun 3, 4 ve 5. maddeleri uyarınca mahkemenin görevsizliğine, dosyanın görevli ve yetkili ANTALYA Ağır Ceza Mahkemesine gönderilmesine dair Antalya 12. Asliye Ceza Mahkemesinin 05/02/2009 tarihli ve 2008/156 esas, 2009/48 sayılı kararına karşı itirazın kabulü ile, Antalya 12. Asliye Ceza Mahkemesinin anılan görevsizlik kararının kaldırılmasına ilişkin Antalya 3. Ağır Ceza Mahkemesinin 04/03/2009 tarihli ve 2009/237 değişik işsayılı kararına karşı Adalet Bakanlığının 04/03/2010 gün ve 2010/2177/12848 sayılı kanun yararına bozma istemine dayalı Yargıtay C.Başsavcılığının 23/03/2010 gün ve KYB.2010/54467 sayılı ihbar yazısı ile infaz dosyası 29.03.2010 tarihinde Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+(Dosya kapsamına göre, Antalya 12. Asliye Ceza Mahkemesince yapılan yargılama sonunda, sanıkların eyleminin 5237 sayılı Türk Ceza Kanunu’nun 148/2. maddesi delaletiyle 148/1. maddesi kapsamında kalıp kalmadığının değerlendirmesini yapma görev ve yetkisinin üst dereceli Ağır Ceza Mahkemesine ait olduğundan bahisle mahkemenin görevsizliğine karar verildiği ve delillerin takdir ve değerlendirilmesinin üst dereceli mahkemeye ait olduğu dikkate alınmaksızın, Antalya 12. Asliye Ceza Mahkemesinin görevi dışında kalan suça ilişkin değerlendirme yapmasını gerektirecek biçimde, görevsizlik kararının kaldırılmasına karar verilmesinde isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nun 309.maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile özgürlüğü kısıtlama, iş ve çalışma hayatının ihlali, hakaret ve yağma suçlarından sanıklar ..., ..., ... ve ... hakkında Antalya 3.Ağır Ceza Mahkemesinin 04.03.2009 gün ve 2009/237 değişik iş sayılı kararının 5271 sayılı CMK.nun 309. maddesi gereğince BOZULMASINA, sonraki işlemlerin yerinde yapılmasına, 28.02.2012 gününde oybirliğiyle karar verildi.
