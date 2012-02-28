@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2010/4633 E. , 2012/4024 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Yaralama
+HÜKÜM : Hükümlülük
+
+Yargıtay Büyük Genel Kurulu'nca onaylanıp 01.07.2011 tarihinde yürürlüğe giren işbölümü kararı hükümleri uyarınca dosya incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+09.02.2011 tarih ve 6110 sayılı Kanunun 8.maddesi ile değişik 2797 sayılı Yargıtay Kanununun 14.maddesi ve Yargıtay Başkanlar Kurulu'nun 09.06.2011 tarih ve 15 sayılı kararı gereğince, Başkanlar Kurulu tarafından hazırlanıp Yargıtay Büyük Genel Kurulu'nun onayından geçen ve 02.06.2011 tarihli Resmi Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren iş bölümü kararında gösterilen ilkelere göre dosyanın incelenmek üzere Yargıtay 3. Ceza Dairesine GÖNDERİLMESİNE, 28.02.2012 gününde oybirliğiyle karar verildi.
