@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/12101 E. , 2012/5479 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında karar tarihinin 23/02/2010 yerine, 02/03/2010 olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin takdiren üst sınırdan ceza tayin edilmesinin hukuka ve usule aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 2 yıl 6 ay hapis cezasının TCK'nın 49. maddesi gereğince uzun süreli hapis cezası olduğundan, bu cezanın TCK.'nın 50/4 maddesi yollaması ile aynı maddenin 50/1-a fıkrası uyarınca adli para cezasına çevrilebileceği gözetilmeden, paraya çevirme işleminde sanığa verilen cezanın TCK'nın 49. maddesine göre kısa süreli hürriyeti bağlayıcı ceza olduğunun belirtilmesi ve TCK'nın 50. maddesinin 4. fıkrasının gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2- Taksirli suçlarda iştirak mümkün olmadığı halde, yargılama giderlerinin sanıklardan tahsili yerine, “müştereken ve müteselsilen” tahsiline karar verilmesi ,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'un 322. maddesi gereğince sanık hakkında kurulan hükmün 1. fıkrasının (3). paragrafında yer alan " Sanığa verilen ceza 5237 sayılı TCK'nın 49 maddesine göre kısa süreli hürriyeti bağlayıcı ceza olduğundan 5237 sayılı yasanın 50/1-a maddesi " bölümü hükümden çıkartılarak yerine " sanık hakkında hükmedilen 2 yıl 6 ay hapis cezasının TCK'nın 50/4. maddesi gereğince aynı maddenin 50/1-a fıkrası uyarınca'' yazılması ve hükmün yargılama giderlerine ilişkin cümlesinde yer alan "müteselsilen ve müştereken" sözcüklerinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 28/02/2012 tarihinde oybirliğiyle karar verildi.
