@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2011/14037 E. , 2012/2837 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ili, ... ilçesi, ... mahallesi 1320 ada 1 parsel sayılı taşınmaz, 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki 9 adet 2 katlı binanın tutanak ekinde yazılı kişilere ait olduğu belirtilerek Hazine adına tespit edilmiştir. Davacı, kadastro çalışmalarında soyadının yanlış yazıldığını belirterek düzeltilmesini istemiştir. Mahkemece davanın kabulü ile dava konusu 1320 ada 1 parsel sayılı taşınmazın kadastro tutanağının ekli beyanlar hanesinin (B) harfiyle gösterilen 2 katlı kagir bina ... kızı ... olan bölümünün "... kız..." olarak düzeltilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamı ile toplanan kanıtlara ve kararın dayandığı gerekçeye göre mahkemece davanın kabulü yolunda hüküm kurulmasında bir isabetsizlik bulunmamaktadır. 3402 sayılı Yasanın hükümleri gereğince kadastro hakimleri infaza elverişli doğru sicil oluşturmakla görevli ve yetkilidir. Bu davada 1320 ada 1 parsel sayılı taşınmazın beyanlar hanesindeki şerh dava edildiğine göre, kadastro parselinin tamamının itirazlı olacağı düşünülerek taşınmazın tespitte olduğu gibi Hazine adına tapuya tesciline karar verilmesi gerekirken sicil oluşturulmaması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına dava konusu 1320 ada 1 parsel sayılı taşınmazın tespitte olduğu gibi üzerindeki diğer şerhlerle birlikte 2/B niteliğiyle Hazine adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine, hükmün 6100 sayılı Yasanın 3. maddesi göndermesiyle H.Y.U.Y'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 28/02/2012 günü oybirliği ile karar verildi.
