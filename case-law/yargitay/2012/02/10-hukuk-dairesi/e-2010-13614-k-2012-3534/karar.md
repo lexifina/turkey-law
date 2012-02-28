@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13614 E. , 2012/3534 K.
+
+"İçtihat Metni"... adına Av. ... ile ....aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 03.08.2010 günlü ve ....sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı.... tasfiye halinde olması sebebiyle, tasfiye memuru olan .... tebliğ edilmesi gerekirken, hükmün tasfiye halinde olan şirkete Tebligat Kanunu'nun 35.maddesi uyarınca tebliğ edilmiş olması isabetsiz bulunduğundan, hükmün tasfiye memuru olan ....tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde HMK.'nın 366. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.02.2012 gününde oybirliğiyle karar verildi.
