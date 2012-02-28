@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11689 E. , 2012/3027 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Oto. Gıda San. ve Tic. Ltd. Şti. vek. Av. ... ... ile davalı ... Gıda San. ve Tic. Ltd. Şti. vek. Av. ... ... aralarındaki menfi tespit davası hakkında Kartal 3. Asliye Hukuk Mahkemesinden verilen 10.03.2011 gün ve 317/78 sayılı hükmün temyiz edilmemiş sayılmasına dair 27.06.2011 tarihli ek kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Davalı vekilince yerel mahkemenin "hükmün temyiz edilmemiş sayılmasına ilişkin" 27.06.2011 tarihli ek kararı süresinde temyiz edilmiş ise de temyiz harçları yatırılmamıştır. Her ne kadar temyiz dilekçesi ekinde 168.75 TL. miktarlı bir harç alındı belgesi sunulmuş ise de bu harcın daha önce mahkemece çıkarılan muhtıra da belirtilen hükmün esasına ilişkin temyiz talebi ile ilgili eksik harca ilişkin olduğu anlaşılmaktadır. Temyiz edilen ek kararla ilgili olarak temyiz isteminin incelenebilmesi için ayrıca temyiz harçlarının yatırılması gerektiğinden mahkemece bu noksanlığın giderilmesinden sonra yeniden gönderilmek üzere dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 28.02.2012 gününde oybirliğiyle karar verildi.
