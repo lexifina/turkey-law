@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/4163 E. , 2012/3454 K.
+
+"İçtihat Metni"... adına... ile 1-... adına Av. ... 2-.... adına Av. ... 3.... adına Av. ... 4-....adına Av. ... aralarındaki dava hakkında .... 2. İş Mahkemesi tarafından verilen 19.01.2010 günlü ve 2007/564-2010/5 sayılı hükmün Dairenin 11.10.2011 tarih ve 5653/13675 sayılı ilamı ile Onanmasına karar verilmiştir. Davalılardan... adına Av. ... tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşulup düşünüldü.
+1-Mahkemece, İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamayacağı gerekçesiyle, 12.01.2012 tarihli ek karar ile bu talebin reddine karar verildiği, ancak, ek kararın Hukuk Usulü Muhakemeleri Kanununun 440. maddesindeki düzenleme gereğince, Yargıtay kararlarına karşı karar düzeltme istenebileceği hususundaki prosedüre uyulmadan verildiği anlaşıldığından, karar düzeltme talebinin reddine ilişkin kararın BOZULMASINA,
+2-İşin esasına ilişkin karar düzeltme itirazlarının incelenmesine gelince;
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan, davalılardan ...adına Av. ...'nın karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ:Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 28.02.2012 gününde oybirliğiyle karar verildi.
