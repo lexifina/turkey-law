@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13358 E. , 2012/3355 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına Av. ... 2-... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 12.08.2010 günlü ve 116/330 sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabî hükmün, aleyhine hüküm kurulan davalılardan .... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.02.2012 gününde oybirliğiyle karar verildi.
