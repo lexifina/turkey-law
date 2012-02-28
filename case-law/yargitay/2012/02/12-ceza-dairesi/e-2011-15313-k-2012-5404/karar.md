@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/15313 E. , 2012/5404 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1,59,72; 647 sayılı Kanunun 4 ve 5; 2918 sayılı Kanunun 118/5; 5237 sayılı TCK'nın 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeyle hüküm kurulduğuna ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1-Yargıtay Ceza Genel Kurulunun 13.12.2005 tarih, 2005/8-155 esas, 2005/164 karar sayılı içtihatında belirtildiği üzere, suç tarihi 2004 yılı itibariyle 765 sayılı TCK'nın 455/1. maddesinde öngörülen adli para cezasının alt ve üst sınırının 440,00 TL'yi geçemeyeceği gözetilmeden “445 TL” olarak kabulü ile yazılı şekilde sanığa fazla adli para cezası tayin edilmesi,
+2- Sanığın tutuklulukta geçirdiği sürenin hükmolunan cezasından indirilmesine karar verilirken, sanık lehine sonuçlar doğurduğu kabul edilen 765 sayılı TCK'nın 40. maddesi yerine 5237 sayılı TCK'nın 63. maddesi uyarınca hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanığa 765 sayılı TCK'nın 455/1. maddesi gereğince hükmolunan temel cezanın 440,00 TL'ye, 765 sayılı TCK'nın 59. maddesi gereğince hükmolunan cezanın 366,00 TL'ye, sanık hakkında hapisten çevrilen ve doğrudan verilen adli para cezalarının 765 sayılı TCK'nın 72. maddesi gereğince toplandıktan sonra sonuç olarak verilen cezanın 8.836,00 TL'ye indirilmesi; hükmün 7. bendindeki “TCK'nın 63 maddesi” ibaresi hükümden çıkartılarak yerine “765 sayılı TCK'nın 40. maddesi” yazılması, hükümdeki diğer hususların aynen bırakılması suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2012 tarihinde oybirliğiyle karar verildi.
