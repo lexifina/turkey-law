@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/525 E. , 2012/1496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin davalı kooperatif birliğinin 15.12.2006 tarihli olağan genel kurul toplantısında davalı Tarım Kredi Kooperatifleri ... Bölge Birliği Yönetim Kurulu yedek üyeliğine seçildiğini, ancak davalının müvekkilinin sabıka kaydı bulunduğu gerekçesi ile 07.03.2007 tarih, 5 no'lu karar ile yönetim kurulu yedek üyeliği ve kooperatif üst birlik temsilciliği görevini sona erdirdiğini, anılan suçun Tarım Kredi Kooperatifleri Bölge Birliği anasözleşmesinin 27/d kapsamında sayılan suçlardan olmadığını ileri sürerek, davalı tarafından yönetim kurulu yedek üyeliği ve üstbirlik temsilciliğinden çıkarılmasına ilişkin kararların iptalini talep ve dava etmiştir.
+Davalı vekili, davacının adam öldürme suçundan sabıkalı olduğu hususunda Merkez Birliği ile aynı kanaatte olduklarını, davacının yönetim kurulu yedek üyeliği ve üstbirlik temsilciliği görevinin Tarım Kredi Kooperatifleri Merkez Birliği Yönetim Kurulunun 07.03.2007 tarihli talimatı ile sonlandırıldığını, sabıka kaydının sonradan silinmiş olmasının neticeyi değiştirmeyeceği savunarak, davanın reddini talep etmiştir.
+Mahkemece, Tarım Kredi Kooperatifi Birliği anasözleşmesinin 27. maddesinde adam öldürme suçunun yönetim kuruluna seçilmeye engel olarak gösterildiği, davacı hakkında ... Asliye Ceza Mahkemesinin kararında belirtilen adam öldürmenin kasten adam öldürme olmayıp, tedbirsizlik ve dikkatsizlik sonucu ölüme sebebiyet vermek olduğu, bu suçun yönetim kuruluna seçilmeye, engel teşkil etmediği, bu suç nedeniyle davalının anılan kararları alamayacağı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 28.02. 2012 tarihinde oybirliğiyle karar verildi.
