@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2011/13603 E. , 2012/2835 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ili ... ilçesi yavuzselim Mahallesi 1665 ada 21 parsel sayılı taşınmaz, 6831 sayılı Kanunun 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmaz tespit tutanağı ek beyanında isimleri bulunan kişilerin kullanımında olduğu belirtilerek Hazine adına tespit edilmiştir. Davacı adının ... olması gerekirken ... olarak yazıldığını belirterek,bu yanlışlığın düzeltilmesini istemiştir. Mahkemece dava konusu 1665 ada 21 parsel sayılı taşınmazın 2/B vasfıyla Hazine adına tapuya kayıt ve tesciline, davacının davasının bilirkişi raporu doğrultusunda kabulü ile ... ilçesi Yavuzselim mahallesi 1665 ada 21 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesine ekli edinme sebebi ve 1665 ada 21 nolu parselin ek beyanıdır başlıklı yazıda "İş bu taşınmaz bahçe olarak 6 yıldan beri... ...'e...'ın müştereken fiili kullanımında bulunduğu,üzerinde KROKİDE...19 NOLU KARGİR İKİ KATLI EV ..." ibarelerinin kaldırılarak,yerine""iş bu taşınmaz bahçe olarak 6 yıldan beri.... ... oğlu 1965 doğumlu ...'in ...'ın müştereken fiili kullanımında bulunduğu,üzerinde KROKİDE....19 NOLU KARGİR İKİ KATLI EV ...oğlu 1965 doğumlu ...'in.... kullanımında" şeklinde beyanlar hanesinin düzeltilmesine, beyanlar hanesinin diğer bölümlerinni aynen bırakılmasına, Kadastro Müdürlüğüne açılan davanın husumet nedeniyle reddine karar verilmiş, hüküm davalı ... Kadastro Müdürlüğü adına Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 28/02/2012 gününde oybirliği ile karar verildi.
