@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/14918 E. , 2012/3047 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçelere, tahliye taahhütnamesinin kiralananda oturulurken verildiğinin anlaşılmasına göre davalının itirazın kaldırılmasına yönelik temyiz itirazları yerinde görülmemiştir.
+2-Davacının temyiz itirazına gelince; İİK.nun 275.maddesi uyarınca tahliye emrine itiraz halinde kiralayan icra mahkemesinden itirazın kaldırılmasını isteyebilir. Kiracı, kiranın yenilendiğini veya uzatıldığını aynı maddede nitelikleri yazılı bir belge ile kanıtlayamadığı takdirde itirazın kaldırılmasına karar verilir. İcra mahkemesinin bundan ayrı olarak "tahliye kararı" vermesine gerek yoktur. Zira itirazın kaldırılması üzerine tahliye icra müdürlüğünce gerçekleştirilecek bir işlemdir. Mahkemece itirazın kaldırılmasına karar verilmekle birlikte "tahliye isteminin" reddine karar verilmek suretiyle infazda tereddüte yol açılması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden karar gerekçesinden ve hüküm kısmından "tahliye isteminin" reddine sözlerinin çıkarılmak suretiyle kararın HUMK.nun 438/son maddesi hükmü gereğince düzeltilmiş bu şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenlerden alınmasına, 28.02.2012 tarihinde oybirliğiyle karar verildi.
