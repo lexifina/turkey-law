@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/1966 E. , 2012/3543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Hükmün açıklanmasının geri bırakılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece verilen ceza ile ilgili olarak CMK.nun 231.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş olup bu karar itiraza tabi olduğundan, bu kararla birlikte verilen müsadere kararlarına karşı itiraz edilmesi mümkün olup, kararın temyizi kabil olmadığından dilekçe itiraz mahiyetinde kabul edilerek gereği mahallinde değerlendirilmek üzere dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28/02/2012 günü oybirliğiyle karar verildi.
