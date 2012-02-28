@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14791 E. , 2012/3505 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-....adına ... 2-... aralarındaki dava hakkında ... 4. İş Mahkemesi'nden verilen 01.07.2009 günlü ve 101/452 sayılı hükmün temyizen incelenmesi davalılardan ... Başkanlığı vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı şirketin Ticaret Sicil Gazetesinde kayıtlı adresine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3'üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan SGK Başkanlığı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.02.2012 gününde oybirliğiyle karar verildi.
