@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/13747 E. , 2012/3473 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava itirazın iptali istemine ilişkin olup; davacı Kurum vekili, 3.247,31 TL alacağın tahsiline ilişkin takibin, davalının %60 kusur karşılığı 1.983,41 TL’sine ilişkin itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiştir.
+Mahkemece, talebin kısmen kabulü ile icra takibinden davaya konu yapılan 1.888,95 TL’ye yönelik itirazın iptaline, şartları oluşmadığından icra inkar tazminatı isteğinin reddine karar verilmiş; 15.06.2010 günlü karar davacı Kurum vekili tarafından temyiz edilmiştir.
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2010 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427.maddesindeki temyiz (kesinlik) sınırını 1.430,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi hükmü gereğidir.
+Somut olayda yerel mahkemece, hüküm altına alınan miktar gözetildiğinde, hem takibe konu yapılıp, dava konusu yapılmayan alacağın bakiyesi 1358,36 TL; hem de davaya konu edilen alacaktan reddine karar verilen 94,46 TL gözetildiğinde, anılan karara karşı davacı Kurum tarafından temyiz yoluna baş vurulması miktarın kesinlik sınırında kalması nedeniyle mümkün değildir.
+Hal böyle olunca, davacı Kurum vekilinin temyiz dilekçesinin miktar itibariyle kesinliği nedeniyle reddi gerekir.
+S O N U Ç : Yukarıda açıklanan nedenle davacı Kurum vekilinin temyiz dilekçesinin REDDİNE, 28.02.2012 gününde oybirliği ile karar verildi .
