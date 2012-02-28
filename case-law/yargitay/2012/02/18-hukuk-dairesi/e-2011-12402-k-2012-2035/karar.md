@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/12402 E. , 2012/2035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalılar vekili Av.... geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Mahkemece bozmaya uyulmuş ise de, gereği tam olarak yerine getirilmemiştir.
+Şöyle ki;
+1-Bozma ilamının (2) nolu maddesinde dava konusu 8 parsel sayılı taşınmazın emlak vergisine esas asgari m² değerinin, emsal taşınmazın asgari m² değerinden fazla olması nedeniyle dava konusu taşınmaz daha değerli olduğu halde emsalin daha değerli olduğu belirtilerek değerlendirme yapan bilirkişi raporuna göre hüküm kurulmasının doğru olmadığı belirtilmiş olup, bozma sonrası alınan bilirkişi kurulu ek raporunda yine dava konusu taşınmaz emsalden daha değersiz kabul edilerek değerlendirme yapılıp bu rapora göre hüküm kurulmuştur.
+Mahkemece bozmaya uyulduğuna göre hakim bozma gereğini yerine getirmek zorunda olup, bilirkişilerin hakimin hükmüne uyduğu bozma ilamına direnir şekilde karşı çıkmaları da söz konusu olamayacağından ve vergi değerleri yönünden dava konusu taşınmaz emsalden daha değerli olduğundan dava konusu taşınmazı en fazla emsalle eşdeğer kabul ederek vergi değerlerine ters düşmeyecek şekilde değerlendirme yapılması gerektiğinin dikkate alınmaması,
+2-Bozma öncesi tespit edilen ve davalılar adına bankaya yatırılan bedel ile bozma sonrası hüküm altına alınan bedel arasındaki farkın "varsa işlemiş mevduat faiziyle davacı idareye iadesine" karar verilmek gerekirken bu farkın "yasal faiziyle" iadesine karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalılar yararına takdir edilen 900,00 TL. vekalet ücretinin davacıdan alınarak davalı taraflara verilmesine, temyiz peşin harcının istek halinde temyiz edene iadesine, 28.02.2012 gününde oybirliğiyle karar verildi.
