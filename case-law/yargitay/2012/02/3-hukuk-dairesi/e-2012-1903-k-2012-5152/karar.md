@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/1903 E. , 2012/5152 K.
+
+"İçtihat Metni"Davacı ..., Birleşen Davacılar, 1-..., 2-..., 3-... ile Davalılar, 1-..., 2-Türk Silahlı Kuvvetleri Mehmetçik Vakfı, 3-..., Birleşen Davalılar: 1-Kızılay Derneği Genel Müdürlüğü, 2-..., 3-Türk Silahlı Kuvvetleri, 4- Türk Hava Kuvvetleri, 5-... aralarındaki vasiyetin iptali davasına dair ... 22.Asliye Hukuk Mahkemesinden verilen 17/05/2011 günlü ve 2010/429 E.- 2011/95 K. Sayılı hükmün Onanması hakkında dairece verilen 15/11/2011 günlü ve 2011/17059 E.- 2011/17782 K. sayılı ilama karşı Sosyal Hizmetler Çocuk Esirgeme Kurumu ve Milli Savunma Bakanlığı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+İncelemesine gerek görülen ... 13.Sulh Hukuk Mahkemesinin 2010/765 E. sayılı vasiyetnamenin açılmasına ilişkin dava dosyası ile vasiyetnamenin aslı ya da okunaklı bir suretinin birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.02.2012 gününde oybirliğiyle karar verildi.
