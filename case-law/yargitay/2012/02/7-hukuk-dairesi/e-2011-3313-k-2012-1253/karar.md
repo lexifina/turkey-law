@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/3313 E. , 2012/1253 K.
+
+"İçtihat Metni"
+1-Mahkemece oluşturulan gerekçeli karar başlığında davalı ...'ın vekili olarak Av. ... ismi yazılmış ise de anılan vekilin davalı ...'a ilişkin vekaletnamesinin dosyada bulunmadığı anlaşılmakla adı geçen vekilin belirtilen davalıya ait vekaletnamesi var ise kendisinden sorularak dosyaya konulması, vekilin vekaletnamesi yok ise davalı ...'a mahkeme hükmü ile temyiz dilekçelerinin 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi,
+2-Tarafların kök murisi olduğu belirtilen ... Kibar'ın verasete esas açık kayıtlarının kapalı kayıt kalmayacak biçimde Nüfus Müdürlüğü'nden getirtilmesi,
+3-Mahkemece adına tescil kararı verilen davacılar ... ile ... adına aynı çalışma alanı içerisinde belgesizden ne kadar yer tespit edildiğinin Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ile Mahkemeler Yazı İşleri Müdürlüğü'nden sorularak tespiti, cevapların dosyaya konulması,
+4-Yargılama sırasında öldüğü belirtilen davalı ...'ın verasete esas açık nüfus kayıtlarının Nüfus Müdürlüğü'nden getirtilmesi,
+5-Ayrıca davacılar vekili tarafından Sulh Hukuk Mahkemesi'nin 2008/132 E. sırasında kayıtlı olduğu belirtilen miras bırakan ...'e ilişkin veraset ilamına dair davanın akıbeti araştırılarak, karar verilmiş ise gerekçeli karardan onaylı bir örneğin mahkemesinden getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.02.2012 gününde oybirliği ile karar verildi.
