@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2012/6128 E. , 2012/4714 K.
+
+"İçtihat Metni"
+
+Elektrik hırsızlığı ve mühür bozma suçlarından sanık ... hakkında yapılan yargılama sonucunda, 765 sayılı Türk Ceza Kanunu'nun 102/4 ve 104/2. maddelerinde belirtilen 7,5 yıllık dava zamanaşımı süresinin dolmuş olduğundan bahisle davanın düşürülmesine dair (BAKIRKÖY) 7. Asliye Ceza Mahkemesinin 18/05/2011 tarihli ve 2005/395 esas, 2010/436 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 18/01/2012 gün ve 2011/639/3075 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07.02.2012 gün ve 2012/28772 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Mahkumiyete konu suçun kanunda öngörülen cezasının nev'i ve süresine göre, suçun islendiği 18/10/2004 ile kararın verildiği 18/05/2011 tarihleri arasında 765 sayılı Türk Ceza Kanunu'nun 102/4 ve 104/2. maddelerinde belirtilen 7,5 yıllık dava zamanaşımı süresinin dolmamış bulunduğu gözetilmeden, yargılamaya devam edilerek sonucuna göre bir karar verilmesi yerine, yazılı şekilde hüküm kurulmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+765 sayılı Yasanın 102/4 ve 104/2.maddelerine göre hesaplanan 7 yıl 6 aylık zamanaşımı süresinin, suçun işlendiği 18.10.2004 tarihi ile hüküm tarihi arasında henüz dolmadığı gözetilmeden, kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi nedeniyle kanun yararına bozma istemi yerinde görüldüğünden, (BAKIRKÖY) 7.Asliye Ceza Mahkemesinden verilip kesinleşen 18.05.2011 gün ve 2005/395, 2010/436 sayılı ek kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (c) bendi uyarınca aleyhe sonuç doğurmamak ve yeniden yargılama yapılmamak üzere BOZULMASINA, 29.02.2012 tarihinde oybirliğiyle karar verildi.
