@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13798 E. , 2012/2518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : Temyiz talebinin süre yönünden reddi
+
+Sanığın yokluğunda verilen 10.10.2007 günlü hüküm sorgusunda bildirdiği adrese 7201 sayılı Tebligat Kanunu'nun 35. maddesi uyarınca 18.12.2007 tarihinde tebliğ edilmiş ise de, adli mercilerce daha önce bu adrese tebligat yapılmamış olması, söz konusu adresin, 7201 sayılı Tebligat Kanununun 35/son maddesi kapsamında sayılan adreslerden bulunmaması anılan yasa maddesinde belirtilen adreslerden olduğuna ilişkin bir tespitin de olmaması nedeniyle aynı Yasanın 35. maddesi uyarınca sanığa yapılan tebliğ geçersiz olduğu gibi ayrıntıları Yargıtay Ceza Genel Kurulunun 30.06.2009 gün, 5-81/196 sayılı kararında gösterildiği üzere, CMK’nun 232/6 ve 34/2. maddelerine uygun olarak kararda temyiz süresinin başlangıcının usulüne uygun olarak gösterilmemesi nedeniyle öğrenme üzerine 10.06.2009 havale tarihli dilekçe ile yapılan temyiz isteminin süresinde olduğu kabul edilerek, Mahkemenin 18.06.2009 gün, 2007/60- 2007/152 Karar sayılı “temyiz isteminin reddine” dair ek karar kaldırılarak yapılan incelemede gereği görüşüldü;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle mahkemenin 10.10.2007 gün, 2007/60 Esas, 2007/152 Karar sayılı hükmünün ONANMASINA, 29.02.2012 gününde oybirliğiyle karar verildi.
