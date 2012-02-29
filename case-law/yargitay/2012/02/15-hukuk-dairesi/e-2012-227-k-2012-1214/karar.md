@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2012/227 E. , 2012/1214 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Mirasçıları arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 29.12.2010 gün ve 2008/159-2010/335 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 21.09.2011 tarihli geri çevirme kararına rağmen davalı ... mirasçılarından ... (Koyuncu) ve ...'e karar ile davacı vekilinin temyiz dilekçesinin tebliğinin yapılmadığı, gönderme formunda tebligat yapıldığı işaretlenen Avukat ...'nun bu davalıların vekili olduğuna dair vekâletnamesi bulunmadığından karar ve davacı vekilinin temyiz dilekçesinin ... ve ...'e tebliğ edilip temyiz süresinin geçmesi beklendikten ve temyiz halinde gerekli işlemler yapıldıktan sonra, dosyanın Dairemize gönderilmesi için mahalline 2.kez GERİ ÇEVRİLMESİNE, 29.02.2012 gününde oybirliğiyle karar verildi.
