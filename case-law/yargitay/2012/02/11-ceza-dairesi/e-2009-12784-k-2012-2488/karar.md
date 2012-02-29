@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/12784 E. , 2012/2488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların 5237 sayılı TCK.nun 207/1-2. maddesi gereğince 2 yıl hapis cezası ile cezalandırılması, 53/a-b-c-d-e maddesinde sayılan hakları kullanmaktan hapis cezası süresince yoksun bırakılmaları
+
+Adli sicil kayıtları ve bu kayıtlara ilişkin ilgili mahkemelerden alınan kesinleşme şerhli ilam örneklerine göre, sanıkların tekerrüre esas hükümlülüklerinin bulunması nedeniyle cezalarını mükerrirlere özgü infaz rejimine göre çekmeleri ve haklarında denetimli serbestlik tedbirlerinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkumiyetleri bulunması nedeniyle haklarında 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıkların yerinde görülmeyen sair temyiz itirazlarının reddine; ancak :
+5237 sayılı TCK' nun 53. maddesinin 3. fıkrası uyarınca 1. fıkranın c bendindeki alt soyu üzerindeki hak yoksunluğunun şartla tahliye tarihine kadar, diğer hak yoksunluklarının ise hapis cezasının infazına kadar uygulanacağı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddelerinin uygulanmasına ilişkin bölümün çıkartılarak yerine “sanıkların 5237 sayılı TCK' nun 53. maddesinin 3. fıkrası uyarınca 1. fıkranın (c) bendinde yer alan alt soy üzerindeki haklarından koşullu salıverilme tarihine, 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmalarına” denilmek suretiyle sair yönleri usul ve Yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.02.2012 gününde oybirliği ile karar verildi.
