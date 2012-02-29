@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2011/22019 E. , 2012/5958 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİKnun 24. maddesi taşınır teslimine ilişkin olup, 24/4. madde hükmü taşınırın borçlu yedinde olmaması halini düzenlemektedir. Buna göre taşınır borçlu yedinde bulunmazsa ve taşınır malın değeri ilamda yazılı değilse veya çekişmeli ise, icra müdürü tarafından haczin yapıldığı tarihteki rayice göre takdir olunur. İİKnun 24/5. maddesine göre ise, hükmolunan taşınırın değeri, borsa veya ticaret odalarından, olmayan yerlerde icra müdürü tarafından seçilecek bilirkişiden sorulup alınacak cevaba göre tayin edilir.
+Somut olayda takibe konu ... 2.Tüketici Mahkemesi'nin 16/09/2008 tarih 2008/112 E-301 K sayılı ilamında "aracın ayıpsız misliyle değiştirilmesine, bunun mümkün olmaması halinde İİKnun 24. maddesi gereğince işlem yapılmasına" karar verilmiştir. Bu durumda aynen ifa mümkün değil ise, İİKnun 24. maddesine göre işlem yapılması gerekir.
+Borçlu vekilince icra müdürlüğüne başvurularak, ilama konu aracın mislinin ellerinde bulunmadığı ve İİK.nun 24. maddesinin uygulanarak aracın değerinin tespiti istendiğine göre icra müdürünce aynen ifa mümkün olmadığından İİK.nun 24/5. madde hükmü uyarınca ticaret odasından aracın değerinin sorularak belirlenmesi gerekirken doğrudan bilirkişi marifeti ile değer tespiti yapılması anılan yasa hükmüne uygun değildir.
+O halde mahkemece, şikayetin kabulü ile icra müdürlüğünün İİKnun 24/5. maddesi hükmüne aykırı işleminin iptaline ve anılan madde hükmü doğrultusunda işlem yapılmasına karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 29/02/2012 gününde oybirliğiyle karar verildi.
