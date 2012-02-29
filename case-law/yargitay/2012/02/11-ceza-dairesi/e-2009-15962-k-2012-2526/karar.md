@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/15962 E. , 2012/2526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 43/1, 62. maddeleri gereğince 2 yıl 1 ay hapis cezası ile cezalandırılması, 53/1. maddesinin uygulanması,
+
+Suç tarihinde sanıktan ele geçirilen üzerlerinde kendi fotoğrafı bulanan ancak Kubettin Kandemir adına düzenlenmiş sahte nüfus cüzdanı ve ... adına düzenlenmiş sahte nüfus cüzdanı bilgilerinin, Bitlis Nüfus Müdürlüğü'nden gönderilen onaylı nüfus cüzdanı kayıp ve değiştirme belgelerine göre gerçekte var olan kişilere ait olduğunun anlaşılması karşısında; sanığın eyleminin adına sahte belge düzenlenen kişi sayısınca 5237 sayılı Yasanın 204/1. maddesinde öngörülen iki ayrı bağımsız resmi belgede sahtecilik suçunu oluşturduğu gözetilmeden yazılı şekilde uygulama yapılarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmaşıştır.
+Hükmolunan ceza miktarı itibariyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın hükmolunan cezanın ertelenmesi ve denetimli serbestlik tedbiri uygulaması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 29.02.2012 gününde oybirliği ile karar verildi.
