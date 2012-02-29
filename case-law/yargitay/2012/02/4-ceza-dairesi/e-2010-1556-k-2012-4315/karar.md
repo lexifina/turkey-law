@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2010/1556 E. , 2012/4315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+1- Sanıkların, zabıtaların tartışma sırasında kendilerine itiraz eden sanık ...'e "konuşma lan orospu, kaldır diyorsak tezgahı kaldıracaksın" demeleri, sanık ...'in kafasına telsizle vurmaları ve oğulları olan ... ... ...'i tutup boğazına sarılarak yere yatırmaları üzerine kavganın başladığını savunmaları karşısında; sanıklar hakkında haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+2- Adli sicil kaydına göre hapis cezası mahkûmiyeti bulunmayan sanık ... hakkında hakaret suçundan hüküm kurulurken "sanığın geçmişi, fiilden sonraki ve yargılama sürecindeki davranışları" olumlu değerlendirilip hakkında TCY.nın 62. maddesine göre takdiri indirim yapılmasına karşın, aynı ölçütlerin olumsuzluğundan söz edilerek ve sanığın sabıkasının bulunması gerekçe gösterilerek TCY.nın 51. maddesinin uygulanmasına yer olmadığına karar verilmek suretiyle çelişkiye yol açılması,
+3- Sanıkların direnme suçunu birden fazla yakınana karşı tek bir fiille işlemeleri karşısında, sanıklar hakkında TCY.nın 43/2. maddesinin uygulanıp uygulanmayacağının tartışılmaması,
+4- Sanık ... hakkında kurulan hükümden sonra 08.02.2008 tarihinde yürürlüğe giren ve TCY.nın 7/2 madde ve fıkrası uyarınca sanık yararına olan 5728 sayılı Yasanın 562.maddesinin 1. fıkrası ile CYY.nın 231/5 madde ve fıkrasında öngörülen, hükmolunan cezanın geri bırakılması sınırının iki yıla çıkarılması ve söz konusu 562. maddesinin 2. fıkrası ile de CYY.nın 231/14 madde ve fıkrasındaki, suçun soruşturulması ve kovuşturulmasının şikayete bağlı olması koşulunun kaldırılması karşısında, sanığın adli sicil kaydında yer alan, 3167 sayılı Çek Yasasına aykırı davranma suçlarından verilen geçmiş hükümlülüklerinin anılan Yasayı yürürlükten kaldıran 5941 sayılı Yasa ve bu Yasada değişiklik yapan 6273 sayılı Yasa hükümleri de gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CYY.nın 326/son maddesi hükmünün gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 29.02.2012 tarihinde oybirliğiyle karar verildi.
