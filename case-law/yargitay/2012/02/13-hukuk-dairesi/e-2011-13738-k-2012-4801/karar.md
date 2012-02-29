@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/13738 E. , 2012/4801 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı şirketten bağımsız bölüm satın alıp bedelini ödediğini ancak dairenin sözleşmede belirtilen sürede teslim edilmediğini ileri sürerek cezai şart olarak 8.506.00.TL kira bedelinin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddinidilemiştir.
+Mahkemece, dava dilekçesinin görev nedeniyle reddine, dosyanın ... Tüketici Mahkemesine gönderilmesine karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+Mahkemece, davalı aleyhine açılan davanın görev yönünden reddinden dolayı kendisini davada vekil ile temsil ettiren davalı yararına karar tarihinde yürürlükte bulunan Avukatlık asgari ücret tarifesinin 7. maddesi gereğince 1.100.00.TL ücreti vekalete hükmedilmesi ayrıca yargılama harç ve giderleri yönünden hüküm kurulması gerekirken, harç ve masrafların görevli mahkemece dikkate alınmasına karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.’ nun 438/7 maddesi hükmü gereğidir.
+SONUÇ:Yukarıda açıklanan nedenlerle mahkeme kararının hüküm bölümünün 3.bendinin çıkarılarak yerine “Harçlar Kanunu gereğince alınması gerekli olan 18.40.TL harcın peşin olarak yatırılan 114.90.TL' dan tenzili ile bakiye 96.50.TL harcın talep halinde davacıya iadesine” cümlesinin yazılmasına, 2011/13738 2012/4801
+hüküm bölümüne 4. bent eklenerek “Davalı, bu davada kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık asgari ücret tarifesi üzerinden hesap ve takdir olunan 1.100.00.TL ücreti vekaletin davacıdan alınarak davalıya verilmesine” yazılmasına, hüküm bölümüne 5. bent eklenerek “Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına” yazılmasına, hüküm bölümüne 6. bent eklenerek “Davalı tarafından yapılan 18.00.TL (davetiye) yargılama giderinin davacıdan alınarak davalıya verilmesine” yazılmasına, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, 29.2.2012 gününde oybirliğiyle karar verildi.
