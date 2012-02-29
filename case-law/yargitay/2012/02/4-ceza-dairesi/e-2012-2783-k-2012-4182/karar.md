@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2012/2783 E. , 2012/4182 K.
+
+"İçtihat Metni"
+
+Yargıtay Cumhuriyet Başsavcılığının 2007/92945 sayı ve 09.01.2012 tarihli karar düzeltme talepli yazısıyla, Dairemizin 26.10.2011 tarih ve 2009/11314-2011/18238 sayılı ilamının yapılan incelemesi sonunda, ilamın karar başlığında ve sanık ... hakkında hakaret suçundan verilen düşme kararına ilişkin bölümde sanıklardan ...'in isminin yanılgı sonucu ... olarak yazıldığı, bu hususun maddi yazım hatası olduğu belirtilerek 5320 sayılı Yasanın 8.maddesinin 1. fıkrasının ikinci cümlesi uyarınca, anılan yazıma ilişkin maddi hatanın düzeltilmesi talep olunmuştur.
+5320 sayılı CYY.nın Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1.maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay Ceza Daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili Ceza Dairesi veya Ceza Genel Kuruluna başvurabilir" hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 13.04.2009 tarih ve 2007/92945 sayılı tebliğnamesiyle Dairemize gönderilen Mucur Sulh Ceza Mahkemesinin 26.02.2007 tarih ve 2006/36-2007/36 sayılı kararına ilişkin ilamının karar başlığında ve sanık ... hakkında hakaret suçundan verilen düşme kararına ilişkin bölümde sanık ...'in isminin yanılgı sonucu "..." olarak yazıldığı anlaşılmaktadır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği istem yazısı yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Dairemizin 26.10.2011 tarih ve 2009/11314-2011/18238 sayılı ilamının karar başlığı ve karar içeriğinde yer alan “...” isimlerinin “...” olarak DÜZELTİLMESİNE, 29.02.2012 tarihinde oybirliğiyle karar verildi.
