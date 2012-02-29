@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22664 E. , 2012/2345 K.
+
+"İçtihat Metni"Hayasızca harekette bulunma suçundan sanıklar ... ve ... 'in yapılan yargılamaları sonunda; beraatlerine dair Ayancık Sulh Ceza Mahkemesinden verilen 10.12.2009 gün ve 2008/102 Esas, 2009/137 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, 10.12.2009 günlü hükümleri, CMUK.nın 310. maddesinde öngörülen 1 aylık kanuni süreden sonra 12.01.2010 tarihinde temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 29.02.2012 tarihinde oybirliğiyle karar verildi.
