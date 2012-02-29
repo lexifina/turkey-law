@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/17608 E. , 2012/2491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : 5237 sayılı TCK.nun 245/1, 43/2, 62, 52/2-4, 63. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis ve 20.820 YTL adli para cezası ile cezalandırılmasına, para cezasının taksitlendirilmesine, mahsup
+
+Hükmolunan cezanın sonucu olarak 5237 sayılı TCK’nun 53. maddesindeki hak yoksunluklarının infazda göz önünde bulundurulması mümkün görülmüş, adli sicil kayıtlarına göre sanığın tekerrüre esas hükümlülüğünün bulunması nedeniyle cezasını mükerrirlere özgü infaz rejimine göre çekmesi ve hakkında denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+İki sınır arasında ceza tayini, hakimin takdir ve değerlendirme yetkisinin içerisinde ise de, bu yetkinin kullanılmasında, adalet ve hakkaniyet kurallarına bağlı kalınması, suçun işleniş biçimi, suçun işlenmesinde kullanılan araç, suç konusunun özellikleri, zararın ve tehlikenin ağırlığı, kastın veya taksirin yoğunluğu, suç sebepleri ve saikleri, failin amacı, fiilden sonraki durumu gibi unsurların göz önünde bulundurulması, cezanın adil ölçüler içinde tayini ve dosya içeriğine uygun olması gerekir. Olayımızda yukarıda belirtilen unsurlar gösterilmeden ve hapis cezası asgari hadden verildiği halde adli para cezasının makul olmayacak şekilde en üst hadden belirlenmesinin dosya içeriğine uygun ve adil olmadığının gözetilmemesi suretiyle yazılı şekilde hak ve nesafet kurallarına aykırı davranılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 29.02.2012 gününde oybirliğiyle karar verildi.
