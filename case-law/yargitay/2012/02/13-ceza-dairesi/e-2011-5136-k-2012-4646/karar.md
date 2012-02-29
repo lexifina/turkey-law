@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/5136 E. , 2012/4646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+...
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK'nun 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5252 sayılı Yasanın 9/3 maddesi uyarınca, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiğinin ve 5237 sayılı TCK'nun 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nun 493/1 maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı Yasanın 116/2. maddesine uyan işyeri dokunulmazlığını bozma ile 151/1. maddesine uyan mala zarar verme suçlarını da oluşturduğu gözetilmemiş, 5237 sayılı TCK'nun 145. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK'nun 522. maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı ve somut olayda koşulları bulunmadığı halde, TCK'nun 145. maddesine düzenleniş amacı dışında yorum getirilerek cezadan indirim yapılmış ise de, yapılan uygulamanın sanık lehine olması nedeniyle karşı temyiz olmadığından bozma nedeni yapılmamış ve sanığa TCK'nun 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de; anılan maddenin hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA, 29.02.2012 tarihinde oybirliğiyle karar verildi.
