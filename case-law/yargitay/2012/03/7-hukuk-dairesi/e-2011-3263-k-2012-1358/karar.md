@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3263 E. , 2012/1358 K.
+
+"İçtihat Metni"
+1-Dava konusu 273 ada 257 parsel sayılı taşınmazın komşu parselleri olan 273 ada 258, 264, 256 ve 255 parsel sayılı taşınmazlara ait onaylı tutanak örneği ile varsa tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilmesi,
+2-Davalı ...'e veya ... tarafından Hazine veya Köy Tüzel Kişiliği aleyhine 1960'lı yıllarda el atmanın önlenmesi davasının açılıp açılmadığının Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden sorulup saptanması, dava açıldığının belirlenmesi halinde dosyanın mahkemesinden getirtilmesi,
+3-Davalı ... adına müstakil ya da paylı kadastroca tespiti yapılan parsellerin Kadastro Müdürlüğü ile Tapu Sicil Müdürlüklerinden ayrı ayrı sorulup parsel numaralarının belirlenmesi ve bu parsellere ait kadastro tespit tutanak örnekleri ile dayanağı belgeler davalı iseler dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.03.2012 tarihinde oybirliğiyle karar verildi.
