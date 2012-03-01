@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14112 E. , 2012/3694 K.
+
+"İçtihat Metni"... adına Av. ... ile 1.... 2-... adlarına Av. ... 3-... arasındaki dava hakkında ... Mahkemesi'nden verilen 01.02.2008 günlü ve 1034/43 sayılı hükmün, davalılardan ... Başkanlığı ve ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ...'ya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi uyarınca, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 01.03.2012 gününde oybirliğiyle karar verildi.
