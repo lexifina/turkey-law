@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/21430 E. , 2012/5836 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Küçükçekmece 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/05/2011
+NUMARASI : 2011/223-2011/575
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Taşınır mal ihalelerini düzenleyen İİK'nun 112. ve devam maddelerinde açık düzenleme bulunmadığı için borçluya satış ilanının tebliği zorunlu değildir. Ancak satış kararında taraflara satış ilanının tebliğine karar verilmiş ise buna da uyulması gerekir.
+Somut olayda; satış kararının incelenmesinde, taraflara satış ilanının tebliğine karar verilmediğine göre, bu husus ihalenin feshi nedeni olarak ileri sürülemez. Şikayetçi borçlu, ihale sırasında hazır bulunmuş olup, fesih nedeni olarak gösterdiği satışın İİK'nun 115 ve 116. maddelerine uygun olarak yapılmadığı hususunu ihale tarihinden itibaren İİK'nun 134. maddesinde yazılı yasal yedi günlük sürede ileri sürmesi gerekirken, bu süre geçirilerek ihalenin feshi talebinde bulunulmuştur.
+Borçlunun ileri sürdüğü fesih nedenleri arasında, vasıfta hata veya ihalede fesada sonradan muttali olunduğu da gösterilmediğine göre anılan maddede yazılı bir yıllık sürenin de uygulanma imkanı bulunmamaktadır. Bu nedenle mahkemece istemin süre aşımı nedeniyle reddine karar verilmesi gerekirken esasının incelenmesi isabetsiz ise de, sonuçta istem reddedildiğinden anılan hata bozma nedeni yapılmayarak sonucu bakımından doğru red kararının onanmasına karar vermek gerekmiştir. Ancak bu halde ( süre yönünden redde) işin esasına girilmediğinden borçlunun %10 tazminatla sorumlu tutulması isabetsiz olup, açıklanan nedenle de kararın bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Küçükçekmece 1. İcra Hukuk Mahkemesi'nin 12.5.2011 tarih ve 2011/223-575 sayılı kararının hüküm fıkrasında yer alan %10 para cezası ile ilgili cümlenin tamamiyle silinerek karar metninden çıkarılmasına, sonucu doğru mahkeme kararının düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 01/03/2012 gününde oybirliğiyle karar verildi.
