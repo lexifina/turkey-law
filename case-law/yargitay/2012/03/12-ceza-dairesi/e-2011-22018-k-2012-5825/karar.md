@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/22018 E. , 2012/5825 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/3-a, 62/1, 51/1, 51/3, 53/son maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin sair temyiz itirazlarının reddine, ancak;
+Sanığın olay tarihinde saat 15:45 sıralarında sevk ve idaresindeki otomobili ile Meteoroloji Caddesi üzerinde seyri sırasında, gidiş istikametine göre yolun sağından karşıya geçmekte olan yaya ...'a çarpması sonucu mağdurun hayati tehlike geçirecek ve iyileşmesi olanağı bulunmayan bir hastalığa neden olacak şekilde yaralandığı, keşfe dayalı olarak hazırlanan 24.9.2007 tarihli bilirkişi raporunda, sanığın 2918 sayılı Kanunun 52/1-b maddesinde yer alan aracının hızını hava, yol ve trafik düzeninin gerektirdiği şartlara uydurmamak kusuru ile kazadan sonra olay mahallini terk ettiğinden 5/8 oranında; mağdurun ise yaya kurallarından olan yaklaşan araçlara ilk geçiş hakkını vermemek kusuru nedeniyle kazada 3/8 oranında kusurlu olduğunun belirtildiği, mahkemece, bilirkişi tarafından sanığa izafe edilen kusur oranı yeterli bulunmayıp yeni bir bilirkişi raporu aldırılmadan sanığın kazanın oluşumunda % 90 oranında kusurlu olduğunun kabul edilip sanığın bu kabul doğrultusunda cezalandırılmasına karar verildiği, oysa gerek bilirkişi gerekse mahkemece sanığa yüklenen kusurun oluşa ve dosya kapsamına uygun olmadığı, olayın oluş şekli itibariyle sanığın kusurunun bilimsel temellere dayalı ve oluşa uygun düşecek şekilde belirlenmesi için Adli Tıp Kurumu veya Üniversitelerin kara yolları kürsüsünde görevli öğretim üyelerinden alınacak bilirkişi raporu ile hüküm kurulması yerine eksik inceleme sonucu hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı isteme uygun olarak BOZULMASINA, 01.03.2012 tarihinde oybirliğiyle karar verildi.
