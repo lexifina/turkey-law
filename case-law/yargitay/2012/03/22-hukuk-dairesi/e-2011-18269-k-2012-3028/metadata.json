@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "22. Hukuk Dairesi",
+  "chamber_as_listed": "22. Hukuk Dairesi",
+  "esas_no": "2011/18269",
+  "karar_no": "2012/3028",
+  "decision_date": "2012-03-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=694243000",
+  "source_id": "694243000",
+  "source_sha256": "b29a2019af05188d8ef0e81c50671d7f6f9ca6bb09a4fac32749cce7136d1ad0",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:694243000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
