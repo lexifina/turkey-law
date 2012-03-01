@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9454 E. , 2012/3195 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalılardan ... vek.Av.... tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili bankanın davalıların müşterek borçlu ve müteselsil kefil oldukları genel kredi sözleşmesine istinaden dava dışı şirkete kredi kullandırdığını, borcun ödenmediğini, alacağın tahsili için girişilen icra takibine itiraz edildiğini, belirterek itirazın iptaline, takibin devamına, %40’tan az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, icra dosyası, bilirkişi raporu toplanan delillere göre, davalıların icra takibine itirazlarının 79.912,54 TL yönünden ve asıl alacak tutarı olan 79.231,52 TL’ye takip tarihinden itibaren yıllık %72 temerrüt faizi ve faizin %5’i gider vergisi uygulanmak suretiyle iptaline, takibin devamına, asıl alacak tutarının %40’ı oranında icra inkar tazminatının davalılardan tahsili ile davacıya verilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan ... vekilinin bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasınada hazır bulunan davacı yararına takdir olunan 900,00 TL duruşma vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.03.2012 gününde oybirliğiyle karar verildi.
