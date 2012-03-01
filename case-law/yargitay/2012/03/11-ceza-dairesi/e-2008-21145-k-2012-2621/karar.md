@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/21145 E. , 2012/2621 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahtekarlığı
+HÜKÜM : 765 sayılı TCK'nun 339, 80, CMUK'nun 326/son maddeleri gereğince 2 yıl 6 ay hapis cezasına ilişkin.
+
+Bozmaya uyularak yapılan yargılama sonucunda toplanıp karar yerinde gösterilen delillere göre sanıklara yüklenen memurun resmi belgede sahteciliği suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile azaltıcı sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçlar denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlendikten sonra, CMK’nın 231. maddesinin uygulanmama gerekçesi de gösterilerek karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanıklar ve müdafilerinin sübutun bulunmadığına, lehe yasanın hatalı tespit edildiğine, cezanın fahiş olup, takdiri indirim nedeninin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 01.03.2012 gününde oybirliğiyle karar verildi.
