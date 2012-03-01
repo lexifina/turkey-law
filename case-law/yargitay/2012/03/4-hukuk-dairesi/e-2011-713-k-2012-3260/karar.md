@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/713 E. , 2012/3260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/02/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 04/11/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince:
+Dava, haksız haciz nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 10/3. maddesi gereğince; manevi tazminat davasının tümden reddine karar verilmesinde, avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur. Yerel mahkemece dava tümden reddedildiğine göre Avukatlık Asgari Ücret Tarifesi’nin 10/3 maddesi gereğince maktu vekalet ücretine hükmedilmesi gerekirken nisbi vekalet ücretine hükmedilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 3. bendinde yer alan davalı yararına avukatlık ücreti takdirine ilişkin “1200 TL” rakamının silinerek yerine “1000 TL" rakamının yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 01/03/2012 gününde oybirliğiyle karar verildi.
