@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13563 E. , 2012/3727 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... adlarına Av. ... 3-... aralarındaki dava hakkında ... 4. İş Mahkemesi'nden verilen 31.03.2010 günlü ve 609/170 sayılı hükmün, temyizen incelenmesi davacı Kurum ve davalılardan ... vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan ... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) 1086 sayılı Yasanın 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum ve davalılardan ... vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01.03.2012 gününde oybirliğiyle karar verildi.
