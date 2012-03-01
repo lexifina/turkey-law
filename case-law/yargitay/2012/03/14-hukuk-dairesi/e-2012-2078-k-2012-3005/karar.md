@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2012/2078 E. , 2012/3005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 15.05.2009 gününde verilen dilekçe ile elatmanın önlenmesi ve eski hale getirme tazminatı istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 27.09.2011 günlü hükmün Yargıtayca incelenmesi davacı vekili, davalı ... oğlu ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 330 parsel sayılı meraya elatmanın önlenmesi, tazminat ve üzerindeki yapıların kal'i istemlerine ilişkindir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hükmü davacı Hazine vekili ile davalı ... oğlu ... vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacı vekilinin tüm, davalı ... oğlu ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İcra ve İflas Kanununun 30. maddesinde bir işin yapılmasına veya yapılmamasına dair ilamların İcra Müdürlüğünce nasıl infaz edileceği hükme bağlanmış ve anılan hükümde bir işin yapılmasına dair ilamlar sebebiyle sarf edilecek giderlerin, ya icra dairesinin tayin edeceği bilirkişinin bulduğu bedelin talepte bulunan tarafından ileride borçludan tahsil olunmak üzere ödeneceği veya icra dairesinin borçlunun haczedeceği malından karşılanmak üzere ilamın infaz edileceği belirtilmiştir. Açıkçası ilamın icrası için yapılacak giderler ancak mahkeme hükmünün kesinleşmesi ve icra müdürlüğünden infazının talep edilmesi halinde icra müdürünün belirleyeceği yöntemle tahsil edileceğinden bunun açılan davada peşinen istenme olanağı yoktur.
+Somut olayda; mahkemece anılan yasa hükmü gözden kaçırılarak elatılan kısımlardaki yapıların kal'i ile birlikte kal masraflarına da hükmedilmesi doğru görülmediğinden hükmün bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HUMK’nun 438/VII. maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalı ... oğlu ... vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalı ... oğlu ... vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 3 nolu bendinde davalı ... ile ilgili 3. paragrafında "1500,00 TL kal masrafının davalıdan alınarak davacıya verilmesine" rakam ve kelime dizisinin hükümden çıkartılmasına, hükmün DEĞİŞTİRİLMİŞ VE DÜZELTİLMİŞ bu şekli ile ONANMASINA, 01.03.2012 gününde oybirliği ile karar verildi.
