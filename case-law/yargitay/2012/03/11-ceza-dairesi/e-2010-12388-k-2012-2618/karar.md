@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/12388 E. , 2012/2618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilgileri otomatik işleme tabi tutulmuş sisteme zarar verme
+HÜKÜM : 5237 sayılı TCK.nun 244/2, 43/1, 50/1-a maddeleri gereğince 3.900.00 YTL adli para cezası, bu cezanın 1'er ay arayla 8 eşit taksitte tahsili
+
+5271 sayılı CMK.nun 231. maddesinin altıncı fıkrasının (b) bendi uyarınca sanığın kişilik özelliklerini değerlendirerek, hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar veren mahkemenin, katılanın zararı da giderilmediğinden sonucu itibariyle kabulünde bir isabetsizlik görülmediği cihetle tebliğnamenin ikinci bendindeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafii ve üst Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında hükmolunan 7 ay 15 gün hapis cezasının, 5237 sayılı TCK.nun 501-a maddesi uyarınca günlüğü 20 TL üzerinden adli paraya çevrilmesi sırasında hesap hatası sonucu 4.500 TL adli para cezası yerine 3.900 TL adli para cezasına hükmolunması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında verilen hürriyeti bağlayıcı cezanın paraya çevrilmesine ilişkin hükmün 5. fıkrasındaki "sanığa verilen ceza süresi sanığın sosyal ve ekonomik durumu adli sicil kaydı, göz önüne alınarak cezasının TCK.nun 50/1-a maddesi uyarınca günlüğü 20 TL. sinden 195 gün karşılığı 3900 TL adli para cezasına çevrilmesine" ilişkin bölümün hüküm fıkrasından çıkartılarak yerine "sanığa verilen hürriyeti bağlayıcı cezanın 5237 sayılı TCK.nun 50/1-a maddesi uyarınca günlüğü 20 TL üzerinden hesap edilerek 4.500 TL adli para cezasına çevrilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.03.2012 gününde oybirliğiyle karar verildi.
