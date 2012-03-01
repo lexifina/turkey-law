@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2011/3264 E. , 2012/1347 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 274 ada 4 parsel sayılı 291,64 m² yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Mahkemece davacı Hazine'nin tutunduğu tapu kaydına değer verilmeyerek davanın reddine karar verilmiş ise de varılan sonuç dosya içeriğine, yasal düzenlemelere uygun düşmemiştir.
+Dava konusu 274 ada 4 parsel sayılı taşınmazın 1960 yılında köy boşluğu iken idari yoldan davacı Hazine adına 27.7.1964 gün 34 sayılı tapu kaydının oluşturulduğu, taşınmazın Hazine tapusunun kapsamında kaldığı, Hazine tapusunun oluşturulduğu 27.7.1964 tarihine kadar davalı tarafın 20 yıllık iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Hazine'ye ait tapulu yerlerin kazandırıcı zamanaşımı zilyetliği ile kazanılması mümkün olmadığı gibi davalı tarafın Hazine tapusunun tesisine kadar iktisap sağlayan süreye ulaşan zilyetliği de bulunmamaktadır.
+Hal böyle olunca mahkemece davacı Hazine'nin davasının kabulüne, taşınmaz üzerindeki davalı tarafından meydana getirilen muhdesatların tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz davacı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 01.03.2012 gününde oybirliği karar verildi.
