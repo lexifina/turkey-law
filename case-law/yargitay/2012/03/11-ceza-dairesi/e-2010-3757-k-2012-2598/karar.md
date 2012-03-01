@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/3757 E. , 2012/2598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat kararına ilişkin
+
+Sanığın yetkilisi olduğu şirkette 01.06.2004 tarihinde çıkan yangın sonrasında Antalya 1.Asliye Ticaret Mahkemesi tarafından yapıldığı dosya kapsamından anlaşılan 16.06.2004 tarih ve 2004/1382 D.İş sayılı keşif dosyası getirtilip, tespit talebinin kapsamı ve zayi olduğu tespit edilen defter ve belgelerin içeriği ayrıntılı şekilde duruşma tutanağına geçirilmeden, işyerinde çıkan yangına ilişkin Antalya Cumhuriyet Başsavcılığınca yürütülen 2004/23332 hazırlık numaralı dosyası aslı incelenerek olaya ilişkin kolluk tarafından düzenlenen tutanaklar ve yangın raporları içeriği tespit edilmeden, Antalya 1. Asliye Ticaret Mahkemesinin 2004/1143 esas sayılı dava dosyası aslı getirtilip, sanık tarafından yetkilisi olduğu şirkete ait hangi defterler ile ilgili zayi talebinde bulunulduğu hususu araştırılıp davayı ilgilendiren belgelerin onaylı suretleri dosya arasına alınmadan, sadece Antalya 1.Ticaret Mahkemesinin 2004/1143 Esas 2005/490 Karar sayılı ilamının tasdikli suretinin incelenmesi ile yetinilerek suça konu defterin yanmadığının kesin olarak belirlenememesi nedeni ile oluşan şüpheye dayanılarak eksik soruşturma neticesinde yazılı şekilde karar verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 01.03.2012 gününde oybirliğiyle karar verildi.
