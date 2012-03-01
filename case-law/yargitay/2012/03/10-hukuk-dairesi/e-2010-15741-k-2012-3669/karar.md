@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/15741 E. , 2012/3669 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... adlarına Av. ... 3-... adına Av. ... aralarındaki dava hakkında... verilen 30.09.2010 günlü ve 252/448 sayılı hükmün, temyizen incelenmesi davalılardan ... ve ... vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Davalı işverenlere ait olduğu bildirilen ... ve .... numaralı işyerlerine ilişkin işyeri dosyalarının(bu işyerlerine ilişkin olarak düzenlenmiş tüm mahalli denetim tutanaklarını da içerecek şekilde) davalı Kurumdan celbi ile eklenmesi,
+2-Gıyabi hükmün, aleyhine hüküm kurulan davalı ...’na yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ... ve ... vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01.03.2011 gününde oybirliğiyle karar verildi.
