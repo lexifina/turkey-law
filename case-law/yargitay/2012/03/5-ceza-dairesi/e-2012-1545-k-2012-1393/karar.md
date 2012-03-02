@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/1545 E. , 2012/1393 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Beyoğlu 4. (İstanbul 21.) Ağır Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Beyoğlu 4. (İstanbul 21.) Ağır Ceza Mahkemesinin 2008/388 Esas sayılı dava dosyası ile, Gebze Ağır Ceza Mahkemesinin 2007/49 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Gebze Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2012 tarihinde oybirliğiyle karar verildi.
