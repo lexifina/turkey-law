@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/9822 E. , 2012/2532 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sonunda; atılı suçtan mahkûmiyetlerine dair Denizli 1. Sulh Ceza Mahkemesinden verilen 18.12.2008 gün ve 2007/483 Esas, 2008/1223 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Davaya konu CD'ler üzerinde inceleme yapıp rapor düzenleyen, bilirkişi listesinde yer aldığı belirtilmeyen Benhar Aydoğan isimli bilirkişinin kimliğinin tespiti ile yeminin yaptırılması gerektiği gözetilmeyerek, CMK.nın 64/6. maddesine muhalefet edilmesi,
+Kanuna aykırı, sanık müdafii temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.03.2012 tarihinde oybirliğiyle karar verildi.
