@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13010 E. , 2012/2519 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanık ...’nün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Uşak 2. Sulh Ceza Mahkemesinden verilen 19.03.2009 gün ve 2008/313 Esas, 2009/187 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen, sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.03.2012 tarihinde oybirliğiyle karar verildi.
