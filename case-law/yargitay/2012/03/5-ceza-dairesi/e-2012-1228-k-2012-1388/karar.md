@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1228 E. , 2012/1388 K.
+
+"İçtihat Metni"Sahte özel belgeyi kullanmak suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Kurtalan Asliye Ceza Mahkemesi ve ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kurtalan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 05/05/2011 gün ve 2011/403 E. 2011/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2012 tarihinde oybirliğiyle karar verildi.
