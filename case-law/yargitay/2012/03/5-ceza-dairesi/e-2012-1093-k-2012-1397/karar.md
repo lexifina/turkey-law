@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/1093 E. , 2012/1397 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bursa 1. Ağır Ceza Mahkemesi ile Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bursa 1. Ağır Ceza Mahkemesinin 2011/146 Esas sayılı dava dosyası ile, Bursa 3. Ağır Ceza Mahkemesinin 2011/34 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bursa 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2012 tarihinde oybirliğiyle karar verildi.
