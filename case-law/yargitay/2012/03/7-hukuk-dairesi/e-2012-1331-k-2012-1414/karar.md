@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1331 E. , 2012/1414 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece bozma kararına uyulmuştur. Kural olarak bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına kazanılmış hak aynı doğrultuda işlem yapılması yolunda yerel mahkeme için zorunluluk doğar. Öte yandan bozma dışında kalan yönler ise kesinleşir. Bozma kararı araştırmaya yöneliktir. Bozma sonrası yapılan keşifte dinlenen davacı, taşınmazın bağışlanmadığı geçici amaçla Hazine'ye verdiği iddiasını kanıtlayamamıştır. Keşifte dinlenilen kadastro tespit bilirkişileri beyanlarıyla, dava ve temyize konu taşınmaz üzerinde 1981 yılında boğa barınağı yapılıp, 2005 yılına kadar bu vasıfla davalı ... tarafından kullanıldığı belirlenmiştir.
+Hal böyle olunca taşınmazın bağış sureti ile Hazine'ye verildiğinin kabulü ile davanın reddine karar vermek gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davalı ...'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 05.03.2012 gününde oybirliği ile karar verildi.
