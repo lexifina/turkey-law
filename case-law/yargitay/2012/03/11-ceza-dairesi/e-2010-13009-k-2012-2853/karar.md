@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/13009 E. , 2012/2853 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte nüfus cüzdanı kullanmak
+HÜKÜM : 765 sayılı TCK'nun 350/1, 59. maddeleri uyarınca 1 yıl 8 ay hapis cezası
+
+Gerekçeli karar başlığında gösterilmeyen suç tarihinin, 07.10.2004 olarak mahallinde yazılması olanaklı görülmüş; adli sicil kaydındaki mahkumiyetlerine ilişkin kararların kesinleşme ve infaz tarihlerini içeren onaylı örnekleri getirtilip incelenerek tekerrür hükmünün uygulanmasının gerekip gerekmediğinin karar yerinde tartışılmaması karşı temyiz olmadığından bozma sebebi sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “sahte nüfus cüzdanı kullanmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca; 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK.nun olaya ilişkin hükümleri uygulanıp, cezalar kişiselleştirilerek sonuç cezalar gösterilmek suretiyle lehe yasanın denetime olanak verecek şekilde belirlendiği anlaşılmış, daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231/5. maddesinin uygulanamayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin soruşturma eksiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 05.03.2012 gününde oybirliğiyle karar verildi.
