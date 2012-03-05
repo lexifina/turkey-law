@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2300 E. , 2012/1491 K.
+
+"İçtihat Metni"
+Silahla terör örgütüne üye olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 17. Ağır Ceza (CMK'nın 250. maddesiyle görevli) Mahkemesiyle Ankara 12. Ağır Ceza (CMK'nın 250. maddesiyle görevli) Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza (CMK'nın 250. maddesiyle görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 17. Ağır Ceza (CMK'nın 250. maddesiyle görevli) Mahkemesinin 28/11/2011 gün ve 2011/48 E. 2011/12 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/03/2012 tarihinde oybirliğiyle karar verildi.
