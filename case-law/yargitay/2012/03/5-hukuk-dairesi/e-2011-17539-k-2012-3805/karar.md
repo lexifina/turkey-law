@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2011/17539 E. , 2012/3805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin tesbiti ve tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Bilirkişi raporlarında münavebe ürünü olarak alınan buğday ve kavunun, değerlendirme tarihi olan 2009 yılı hasat dönemindeki ortalama toptan kg. satış fiyatlarının ilgili resmi kuruluşlardan sorulmasından,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.03.2012 gününde oybirliğiyle karar verildi.
