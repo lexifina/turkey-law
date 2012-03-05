@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/181 E. , 2012/3411 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, icra takibine yapılan itirazın kaldırılmasına ilişkindir. Mahkeme davanın kısmen kabulüne karar vermiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava dilekçesi davalı şirkete, “yetkili olarak ...'a tebliğ edildi” şerhi ile tebliğ edilmiştir. Tebligatı alan ...'ın şirket yetkilisi olmadığı anlaşıldığından, tebligatın, şirkete yöntemine uygun şekilde tebliğ edildiğinden söz edilemez. Tüzel kişilere yapılacak tebligatın ne şekilde yapılacağı Tebligat Kanununun 12-13 ve Tebligat Tüzüğünün17-18.maddelerinde düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin selahiyetli mümessillerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebligatın tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir. Buna göre öncelikle tebligatın tüzel kişinin yetkili temsilcisine yapılması,bulunmama sebebi yazılmak suretiyle diğer ilgililere tebliğ edilmesi gerekir. Mahkemece davalıya dava dilekçesi ve duruşma gün ve saatini bildirir usulüne uygun tebligat yapıldıktan sonra işin esası hakkında bir karar verilmesi gerekirken,taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 05.03.2012 tarihinde oybirliğiyle karar verildi.
