@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/2866 E. , 2012/3808 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-.... adına Av. ... 3-...adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 12.04.2011 günlü ve 666/198 sayılı hükmün, davalılardan.... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, hükmedilen 12.04.2011 gün ....Karar sayılı davanın kabulüne dair kararın aleyhine hüküm kurulan davalı .... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE,temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.03.2012 gününde oybirliğiyle karar verildi.
