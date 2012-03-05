@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/150 E. , 2012/3356 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira sözleşmesinden kaynaklanan vade farkı alacağının tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkindir. Mahkemece davalının itirazının iptaline 2450,65 TL asıl alacak 588,16 TL işlemiş faiz üzerinden takibin devamına, asıl alacağa takip tarihinden itibaren avans faizi uygulanmasına, karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir
+2-Davalı vekilinin işlemiş faize yönelik temyiz itirazlarına gelince, Vade farkı asıl alacağın bir parçası olduğundan davacının vade farkına ilişkin olarak temerrüt faizi talep etmesinde bir usulsüzlük yoktur. Ancak, taraflar arasındaki sözleşmede temerrüt faizi oranı kararlaştırılmamış olup, vade farkı hesaplanmasında öngörülen % 8 gecikme faizinin temerrüt faizi olarak kabulü doğru değildir. Bu nedenle borçlunun temerrüte düşürülmesinden sonra vade farkı için öngörülen %8 faiz oranı uygulanamaz. Davacı tarafından vade farkına ilişkin fatura tanzim edilerek, sözleşme ile de tebliğden itibaren 7 gün içerisinde ödenmesi kararlaştırıldığından , davalı tarafından sözleşme ile kararlaştırılan sürede ödemede bulunulmaması nedeni ile temerrüt gerçekleşmiştir. Mahkemece temerrüt tarihinden takip tarihine kadar işlemiş faizin sözleşmede aksi kararlaştırılmadığından 3095 Sayılı yasanın 2. maddesi hükümlerince belirlenmesi gerekirken, aylık %8 faiz oranı ile hesap edilmiş işlemiş faiz üzerinden takibin devamına karar verilmesi hatalıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 2 no'lu bentte açıklanan nedenlerle davalı Neslihan Bankır vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 05.03.2012 tarihinde oybirliğiyle karar verildi.
