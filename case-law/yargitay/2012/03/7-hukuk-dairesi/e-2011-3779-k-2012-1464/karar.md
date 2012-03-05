@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3779 E. , 2012/1464 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 116 ada 15 parsel sayılı 614.49 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak 1/3’er pay ile davacı ..., davalılar ... ve ölü olduğu tutanağın beyanlar hanesinde gösterilmek suretiyle ... ... adlarına tespit edilmiştir. Davacı ... satın almaya dayanarak taşınmazın 3/5 payının kendi adına, tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu 116 ada 15 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,75 TL harcın davacı ...'den alınmasına, 05.03.2012 gününde oybirliği ile karar verildi.
