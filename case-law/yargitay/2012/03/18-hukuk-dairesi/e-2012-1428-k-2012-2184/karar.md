@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/1428 E. , 2012/2184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, vakıf evladı olduğunun tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 28.11.2011 tarihli geri çevirme kararı ile davacıya gerekçeli karar ile davalı tarafın temyiz dilekçesinin tebliği yakın komşusuna imzası alınarak haber verilmediği için Tebligat Yasası'nın 21. ve Tüzüğün 28. maddeleri hükümlerine uygun olmadığı bu nedenle, davacıya 7201 sayılı Tebligat Yasası ve Tüzük'te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek, gerekçeli karar ve temyiz dilekçesinin tebliği sağlanması belirtildiği ve tebligat yapılan adresin adı geçen davacının adres kayıt sistemindeki adresi olduğuna dair belge dosyada bulunmadığı halde tebligatın üstüne davacının bu adreste oturuyor olması halinde 7201 sayılı Yasanın 6099 sayılı Yasa ile değişik hükümleri gözetilerek tebliğ yapılması yazılmış ve davacı adına çıkarılan gerekçeli karar ve temyiz dilekçesi tebliği yakın komşusuna imzası alınarak haber verilmediği için Tebligat Yasası'nın 21. ve Tüzüğün 28. maddeleri hükümlerine uygun olmadığı bu nedenle nüfus müdürlüğünden sözü edilen davacının adresi sorulup belgesinin dosya içerisine konulması, bildirilen adres tebligat yapılan aynı adres ise bu adrese farklı bir adres ise o adrese gerekçeli karar ve temyiz dilekçesinin 7201 sayılı Tebligat Yasası ve Tüzük'te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek, usulüne uygun şekilde tebliği sağlanıp temyiz ve cevap süresi beklendikten ve bizzat hakimlikçe denetlendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.03.2012 gününde oybirliğiyle karar verildi.
