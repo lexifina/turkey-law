@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/493 E. , 2012/2600 K.
+
+"İçtihat Metni"Özel hayatın gizliliğini ihlal suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Dursunbey Asliye Ceza Mahkemesinden verilen 06.05.2010 gün ve 2010/7 Esas, 2010/68 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, hükme, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2012 tarihinde oybirliğiyle karar verildi.
