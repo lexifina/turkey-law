@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/3205 E. , 2012/1452 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 14 parsel sayılı 41112,76 m2 yüzölçümündeki taşınmaz mera niteliği ile sınırlandırılmıştır. Davacı ... ... adına tespit edilen dava dışı 101 ada 3 parsel sayılı taşınmazın yüzölçümünün eksik tespit edildiğini bu eksikliğin davalı 101 ada 14 parsel sayılı taşınmazdan tamamlanması için dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... ... tarafından temyiz edilmiştir.
+Dava ve temyiz konusu taşınmaz bölümünün üç tarafının mera ile çevrili olup, mera parseli ile arasında ayırıcı sınır yeri de bulunmadığından davacının talep ettiği bölümün meradan kazanıldığının kabulü gerekir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Bu nedenler ve kararda gösterilen diğer gerekçelere uzman bilirkişi raporu karşısında soyut nitelikteki mahalli bilirkişi ve tanık beyanlarına itibar edilemeyeceğine göre davacı ... ...'un temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 23,95 TL harcın davacı ... ...'dan alınmasına, 05.03.2012 gününde oybirliği ile karar verildi.
