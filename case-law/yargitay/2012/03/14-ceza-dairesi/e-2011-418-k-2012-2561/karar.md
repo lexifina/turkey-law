@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/418 E. , 2012/2561 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ..., ... ve ....n yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Kırklareli 2. Asliye Ceza Mahkemesinden verilen 02.04.2008 gün ve 2007/14 Esas, 2008/55 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan Sosyal Hizmetler Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan Sosyal Hizmetler Çocuk Esirgeme Kurumu (SHÇEK) vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.03.2012 tarihinde oybirliğiyle karar verildi.
