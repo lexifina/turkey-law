@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12288 E. , 2012/3456 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirket ile müvekkili arasında imzalanan bayilik sözleşmesine istinaden 12.02.2007 tarihinden geçerli olmak üzere 15 yıl 8 ay süre ile davalılara ait taşınmaz üzerinde intifa hakkı tesis olunduğunu ve intifa bedelinin peşin olarak ödendiğini, ancak Rekabet Kurumunun 12.03.2009 tarihli kararı ile bayilik sözleşmeleri ile intifa sözleşmelerinin 5 yılı aşamayacağı yolunda düzenleme getirildiğini bildirerek davalıların maliki bulunduğu taşınmaz üzerinde müvekkili şirket lehine tesis edilen hukuksal tasarruf hakkı için ödenen peşin ivaz bedelini geçersiz kılınan süresine tekabül eden kısmının denkleştirici adalet ilkesine göre hesaplanacak güncelleştirilmiş miktar toplamı olan 1.312.253 TL’nin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre; taraflar arasında imzalanan bayilik sözleşmesi ile davacı lehine tesis olunan intifanın devam ettiği, henüz iddia edilen sebepsiz zenginleşme olgusunun işlemeye başlamadığı, dava ön koşulları oluşmadan dava açıldığı gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davalı vekilinin temyizi, lehlerine eksik vekalet ücreti takdir edilmesine ilişkindir. Mahkemece taraflar arasındaki akdin feshedilmediği ve geçerli olduğu gerekçesiyle verilen red kararı esasa ilişkin nihai karar olup, buna göre davalı yararına Avukatlık Asgari Ücret Tarifesinin üçüncü kısmına göre hesaplanacak nispi vekalet ücretine hükmedilmesi gerekirken yazılı şekilde maktu vekalet ücretine hükmolunması isabetsizdir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddine ; (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harçların istek halinde iadesine, 05.03.2012 gününde oybirliğiyle karar verildi.
