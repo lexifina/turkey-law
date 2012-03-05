@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15715 E. , 2012/3776 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-..... aralarındaki dava hakkında...verilen 22.09.2010 günlü ve...sayılı hükmün temyizen incelenmesi davalılardan .... Başkanlığı vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ... tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 05.03.2012 gününde oybirliğiyle karar verildi.
