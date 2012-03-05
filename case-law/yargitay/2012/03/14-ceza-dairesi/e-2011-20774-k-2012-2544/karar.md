@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20774 E. , 2012/2544 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Karaman 1. Sulh Ceza Mahkemesinden verilen 04.06.2009 gün ve 2009/142 Esas, 2009/1075 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü.
+Yargılama aşamasında 10.03.2009 günlü duruşmada sanıktan şikâyetçi olmadığını belirten ve davaya katılan sıfatını almayan mağdure ve vekilinin, hükmü temyiz etme ... bulunmadığından, mağdure vekilinin temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 05.03.2012 tarihinde oybirliğiyle karar verildi.
