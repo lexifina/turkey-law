@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/8862 E. , 2012/2955 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan ... Endüstriyel Asansör Mak. ... San Tic Ltd.Şti. Vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacıların oğlu olan ...'in 09.08.2006 tarihinde ölümüyle sonuçlanan iş kazası nedeniyle yakınlarının maddi ve manevi tazminat istemlerine ilişkindir.
+Mahkeme, maddi tazminat talebinin reddine, davalı ... Tekstil San. Dış Ticaret A.Ş.'ye yönelik davanın husumet nedeniyle reddine, davacı ... için 12.000,00 TL, davacı ... için 12.000,00 TL manevi tazminatın olay tarihi olan 09.08.2006 tarihinden itibaren yasal faizi ile birlikte tahsiline karar vermiştir.
+5521 sayılı Yasanın 1.maddesi 'işçiyle işveren veya işveren vekili arasında iş akdinden veya İş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının İş Mahkemelerinde çözümleneceği' hükmü öngörülmüştür. Maddede belirtildiği üzere, İş Mahkemesinin görevli olması için şu iki unsurun birlikte gerçekleşmesi koşuldur. a)Uyuşmazlığın tarafları işçi ve işveren (ya da işveren vekili) olmalıdır. b)Uyuşmazlık iş sözleşmesinden veya İş Kanunundan kaynaklanmalıdır.
+Dosyadaki bilgi ve belgelerden; davacıların oğlu olan ...'in 09.08.2006 tarihinde ölümüyle sonuçlanan iş kazası geçirdiği ve işvereni ... olan işyerinin işcisi olduğu anlaşılmıştır.
+Kurumun müfettiş tahkikatında da işçinin ... Tekstil ... adlı işyerinde kaza geçirdiği tespit edilmiştir. Davacı ise davalı sıfatında yanılarak davasının ... Tekstil A.Ş'ye yöneltmiştir. Aslında davacının dava etmek isteği davalı gerçek şahıs olan ... Tekstil ... ünvanlı işyerinde işveren Kemal Yeşilırmaktır.
+Somut olayda bu davalı hakkında temsilcide yanılgı söz konusudur. Yeni HMK'nun 124. maddesi 4. bendine göre "Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa hakim karşı tarafın rızasını almaksızın taraf değişikliği talebini kabul edebilir." Açılan bir hukuk davasında husumet mahkemenin resen gözönüne alacağı bir hadisedir ve kamu düzeniyle ilgilidir. Dava dilekçesinde 1 nolu olarak gösterilen davalı aslında.... Ancak temsilde yanılma nedeniyle dava dilekçesinde ..., Tekstil Sanayi Dış Ticaret Aş. gösterilmiştir. Bu davanın HMK'nun 124/4. maddesi de gözönünde bulundurularak işveren ...'ın davaya yöntemince dahil edilmesi için davacayı süre verilmesi davaya dahil edilen işverenin davacıya karşı diyecekleri ve delilleri sorulup varsa delilleri toplanılmak ve tüm deliller hep birlikte değerlendirilip taktir edilerek, varılacak sonuç uyarınca bir karar verilmesi gerekirken mahkemece belirtilen eksiklikler giderilmeden yargılamanın sürdürülmesi yanlış olmuştur.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde temyiz eden davalı ... End. Asansör Mak. ... San. Tic. Ltd. Şti.'nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... End.Asansör Mak.... San.Tic.Ltd.Şti.'ne iadesine, 05.03.2012 gününde oybirliğiyle karar verildi.
