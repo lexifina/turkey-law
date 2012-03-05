@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/742 E. , 2012/3440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 30/05/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/03/2010 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava,trafik kazasından doğan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, işin esasına girilerek davalının kusuru olmadığından davanın reddine karar verilmiş, karar davacılar tarafından temyiz edilmiştir.
+Davalı ... Müdürlüğünün işlem ve eylemleri kural olarak kamusal nitelik taşır. Somut olayda, davacıların dava dilekçesinde ileri sürdüğü olaylar ve hukuki sebepler hizmet kusuruna ilişkindir. Görevin hiç veya gereği gibi yerine getirilmemesi, hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece yargı yolu bakımından görevsizlik kararı verilmesi gerekirken işin esasının çözümlenmesi usul ve yasaya aykırılık oluşturması nedeniyle hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacıların diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/03/2012 gününde oybirliğiyle karar verildi.
