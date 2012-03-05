@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2011/3816 E. , 2012/4931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık - Mala Zarar Vermek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında katılan ...’a yönelik hırsızlık ve mala zarar verme suçlarından, katılan ...’ya yönelik hırsızlık suçundan; sanık ... hakkında ise, katılanlar ... ve ...’ya yönelik hırsızlık suçlarından kurulan hükümlerin temyiz incelemesinde;
+Adli sicil kaydına göre kasıtlı suçtan hükümlülüğü bulunan sanık ... hakkında, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK’nın 231/5-14. maddesinin uygulama olanağı bulunmadığı; sanıkların, katılan ...’a ait işyerinin kapı camını kırarak içeri girip hırsızlık suçunu gerçekleştirdiklerinin anlaşılması karşısında 5237 sayılı TCK'nın 116/2-4, 119/1-c maddesi gereğince işyeri dokunulmazlığını bozma suçundan zamanaşımı içerisinde işlem yapılmasının mümkün olduğu; sanıkların, katılan ...’ya ait park halindeki kapıları kilitli otomobili çaldığının anlaşılması karşısında, eylemlerinin 5237 sayılı TCK'nın 142/1. maddesinin (b) bendine uyduğu gözetilmeyerek aynı maddenin (e) bendi ile hüküm kurulması sonuca etkili bulunmadığı; katılan ...’ya yönelik hırsızlık suçundan kurulan hükümde 5237 sayılı TCK’nın 61. maddesi uyarınca temel ceza belirlenirken çalınan aracın değeri dikkate alınıp alt sınır aşılarak ceza uygulaması yapılması gerekirken, yetersiz ve oluşa uygun düşmeyen gerekçe ile yazılı şekilde hüküm kurulması karşı temyiz olmadığı dikkate alınarak bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II- Sanık ... hakkında katılan ...’a yönelik mala zarar verme suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Suç tarihinde sabıkasız olan sanık hakkında belirlenen cezanın iki yıldan az olması karşısında; hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK’nun 231. maddesi uyarınca ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun 7. maddesi ile eklenen cümle de gözetilerek; hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 05.03.2012 tarihinde oybirliğiyle karar verildi.
