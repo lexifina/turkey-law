@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/18593 E. , 2012/2748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1. maddesi gereğince 4 yıl hapis cezası ile cezalandırılması, 53/1-2. maddesinde sayılan hakları kullanmaktan infaz tamamlanıncaya kadar yoksun bırakılması
+
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, temel cezanın gerekçeleri gösterilmek suretiyle alt sınırdan uzaklaşılarak uygulanması nedeniyle 765 sayılı TCK'nun 342/1 ve 5237 sayılı TCK'nun 204/1. maddeleri gereğince hükmolunan sonuç cezalar eşit ise de; 5237 sayılı TCK'nun uygulanması durumunda hapis cezasına mahkumiyetin doğal sonucu olarak anılan Yasanın 53. maddesindeki hak yoksunluğunun da uygulanması gerekeceğinden 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “5237 sayılı TCK'nun lehe olduğu ile 204/1, 53/1-2” ibarelerinin çıkartılarak yerine “765 sayılı Yasanın lehe olduğu ile 342/1 ” ibareleri yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 05.03.2012 gününde oybirliği ile karar verildi.
