@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/2225 E. , 2012/3812 K.
+
+"İçtihat Metni"... adına ... adına Av. ... 2-... aralarındaki dava hakkında ... verilen 16.06.2011 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Mahkemece hükmedilen 16.06.2011 gün ...sayılı davanın kısmen kabulüne dair gerekçeli kararın aleyhine hüküm kurulan davalı .... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.03.2012 gününde oybirliğiyle karar verildi.
