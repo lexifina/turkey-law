@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/13460 E. , 2012/2744 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 62/1, 53/1. maddeleri uyarınca 2 yıl 6 ay hapis cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına dair.
+
+Mahkemece teşdit nedeni olarak kabul edilen sanığın şahsi ve sosyal durumu, suçun işleniş biçimi, kastın yoğunluğu, suç konusunun önem ve değeri, nazara alınarak 2 yıldan 5 yıla kadar hapis cezası öngörülen 5237 sayılı TCK.nun 204/1. maddesi ile temel ceza 3 yıl olarak belirlenip, üst sınırı daha yüksek olan 765 sayılı Yasanın 342/1. maddesi uyarınca temel cezanın 4 yıl olarak daha fazla takdir edilerek belirlenmek suretiyle lehe yasa değerlendirilmesi yapılarak karar verilmiş olması karşısında; tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya içerisinde bulunan 14.02.2007 tarihli bilirkişi raporunda, sahteliği iddia edilen 21.05.2005 keşide tarihli 4700 TL bedelli Z3445041 seri numaralı çek üzerindeki yazıların sanığın eli ürünü olduğu, keşideci imzası ile sanığın imzaları arasında benzerliğin tespit edilemediğinin belirtilmesi ve sanığın aşamalarda bu çeki kendisinin doldurduğunu ancak imzayı şirket yetkilisi ...'nun imzalamış olabileceğini savunması karşısında; adı geçen şirket yetkilisi ...'nun dinlenip, alınacak imza örnekleri ile suça konu çek üzerinde yeniden bilirkişi incelemesi yaptırılarak, toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05.03.2012 gününde oybirliği ile karar verildi.
