@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7379 E. , 2012/2080 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 216 ada 11, 225 ada 8, 230 ada 6 parsel sayılı 523,10 m2, 239,60 m2 ve 658,88 m2 yüzölçümündeki taşınmazlar, miras yolu ile gelen hak, hibe, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 222 ada 4 parsel sayılı 2424,62 m2 yüzölçümündeki taşınmaz irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına, 240 ada 20 parsel sayılı 6867,77 m2 yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına tespit edilmiştir. Davacı Hazine, davalılar yararına kazandırıcı zamanaşımı zilyetliği nedeniyle mülk edinme koşullarının oluşmadığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli parsellerin tarım arazisi olduğu, taşınmazlar üzerindeki zilyetliğin tespit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 05.03.2012 gününde oybirliği ile karar verildi.
