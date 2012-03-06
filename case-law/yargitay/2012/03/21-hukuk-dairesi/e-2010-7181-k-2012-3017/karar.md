@@ -1,0 +1,12 @@
+(Kapatılan)21. Hukuk Dairesi 2010/7181 E. , 2012/3017 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, kesinleşen davada saklı tutulan haklarına istinaden ödenmeyen ek alacaklarının faiziyle tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Davalı Kurum vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Davacının, Konya 3.iş Mahkemesinde açtığı 2009/817 E,2010/78 Karar sayılı davada toplam 1980.00-TL alacağını istemini artırarak isteyebileceği açık iken bakiye !.780.00-TL alacağını, yeniden avukatlık ücretine hükmedilmesini sağlayacak şekilde ayrı bir davaya konu ederek, dava hakkını kötüye kullandığı anlaşılmıştır. Bu nedenle davacı yararına avukatlık ücretine hükmedilmesi isabetsiz olup, bozma nedenidir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HMK 370/2. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerde hükmün vekalet ücretine ilişkin 3. bendi tamamen silinerek yerine “Davacı yararına vekalet ücreti takdirine yer olmadığına,“ sözcüklerinin yazılmasına ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 06.03./2012 gününde oybirliğiyle karar verildi.
