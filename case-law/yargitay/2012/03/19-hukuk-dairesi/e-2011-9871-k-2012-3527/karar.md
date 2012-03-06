@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/9871 E. , 2012/3527 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, taraflar arasında akdedilen tedarikçi sözleşmesinde öngörülen mağaza yenileme ve yeni mağaza açılmasından dolayı katılım bedelleri için düzenlenen fatura bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatının tahsili istemine ilişkindir.
+Davalı vekili, sözleşmenin feshi nedeniyle 2007 yılı için taraflar arasında herhangi bir ticari ilişki bulunmadığını, hesap mutabakatına göre iddia edildiği gibi bir alacak kaleminin bulunmadığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi kurulu raporuna göre davacının katılım bedeli faturalarının haklı olduğu ve fatura bedellerini talep edebileceği gerekçesiyle davalının icra takibine yaptığı itirazın kısmen iptali ile takibin 66.366.08 TL. üzerinden devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900,00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.03.2012 gününde oybirliğiyle karar verildi.
