@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/6940 E. , 2012/5461 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat... ile davalı vekili avukat ...in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle istihkak davası için düzenlenen “Dava Takip Formu” başlıklı tarihsiz ücret sözleşmesinde ödenmesi kararlaştırılan maktu vekalet ücretinin 35.093 Dolar (1.3.2001 tarihindeki Türk Lirası karşılığı 32.338,37 TL) olmasına, ücret sözleşmesine konu olan istihkak davasının ise 27.244,52 TL üzerinden harç yatırılmak suretiyle açılmış olmasına, sözleşme ile bir taraf için sağlanan hak ve menfaate denk düşmeyen ve fahiş olan menfaatin karşı tarafa sağlanmış olmasının iyi niyet ve hak ve nesafet kurallarına aykırı olmasına, ücret sözleşmesinin bu nedenle geçersiz sayılmasına, sözleşmenin kurulduğu tarihte geçerli olan Avukatlık Kanunu hükümlerine göre, yazılı ücret sözleşmesinin bulunmaması veya geçersiz olması durumunda davacıya ödenmesi gereken ücretin Avukatlık Asgari Ücret Tarifesi gereğince belirlenmesi gerektiğine göre, yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 900,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan harcın istek halinde iadesine, 6.3.2012 gününde oybirliğiyle karar verildi.
