@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/1151 E. , 2012/3514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/11/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 20/10/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, daha önceden belirlenen 06/03/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacı adına kimse gelmedi, karşı taraftan davalı vekili Avukat ... geldi. Açık duruşmaya başlandı. Hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+İlam, temyiz eden tarafa 07/12/2010 gününde tebliğ edilmiş, temyiz dilekçesi ise 23/12/2010'da verilmiştir. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin reddine ve davalı yararına takdir olunan 900,00 TL duruşma avukatlık ücretinin temyiz eden davacıya yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 06/03/2012 gününde oybirliğiyle karar verildi.
