@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/1712 E. , 2012/3183 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ili ... ilçesi ... mahallesi 1350 ada 7 ve 8 parsel sayılı taşınmazlar 6831 sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı belirtilerek Hazine adına tespit edilmiştir. Davacı ... çalışmalarında,8 sayılı taşınmazın 24 metrekare eksik yazıldığını belirterek eksik yazılan parselin yan parsele yazıldığını bu parselden 8 sayılı parsele eklenmesini istemiştir.Mahkemece davacının davasının bilirkişi ...'ın 03/02/2011 tarihli raporu doğrultusunda kabulü il dava konusu 1350 ada 7 ve 8 sayılı parsel tutanaklarının iptaline,bilirkişi raporunda yeşil renk ile gösterilen 46.12 metrekarelik yerin 1350 ada 7 parselden ifrazı ile 8 parsele eklenmesine 8 parsel yüzölçümünün 439.48 metrekare olarak bahçe niteliği ile Hazine adına tapuya kayıt ve tesciline beyanlar hanesine "6831 sayılı kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır.İş bu taşınmaz bahçe ve üzerindeki 4 katlı bina 20 yıldan beri ... kızı ...'ın kullanımındadır." ibaresinin yazılması ile 1350 ada 7 parselden ifrazla arta kalan 395.12 metrekarelik yerin 395.12 metrekarelik yerin 1350 ada 7 parsel olarak bahçe niteliği ile hazine adıa tapuya kayıt ve tesciline,beyanlar hanesine "6831 sayılı kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe ve üzerindeki 2 katlı bina 22 yıldan beri ... oğlu ...'in kullanımındadır." ibaresinin yazılmasına karar verilmiş hüküm davalı ... ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/03/2012 gününde oybirliği ile karar verildi.
