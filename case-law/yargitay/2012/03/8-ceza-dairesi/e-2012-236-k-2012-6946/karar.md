@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/236 E. , 2012/6946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Dava konusu taşınmaza ilişkin olarak tecavüz edilen yerin kıyı kenar çizgisi içinde kalıp kalmadığı, taşınmazın belediye sınırları içinde veya özel imar rejimine tabi yerde olup olmadığı ve yapının yapım tarihi de araştırılarak TCK.nun 184. ve Kıyı Kanununun 15. maddeleri uyarınca sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile beraat kararı verilmesi,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 06.03.2012 gününde oybirliğiyle karar verildi.
