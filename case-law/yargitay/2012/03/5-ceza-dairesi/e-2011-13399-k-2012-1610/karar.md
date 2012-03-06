@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2011/13399 E. , 2012/1610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Yasası'nın 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulu'nun 15/07/2009 gün ve 2009/7-7, 15/07/2009 gün ve 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle "Sanığın İmar Kanunun 32. ve 42. maddesine aykırı olarak bağımsız bölümler ile ortak kullanım alanında ruhsata ve projeye aykırı inşaat yaptığı, belediye görevlilerince durumu belirleyen yapı tatil tutanağı düzenlendiği, ancak sanığın yapıyı ruhsata bağlamadığı gibi aykırılıkları da gidermediği" iddia edilmiş ve sevk maddesi olarak 5237 sayılı TCK'nın 203/1. maddesi gösterilmiş ise de, niteleme ve anlatımın imar kirliliğine neden olma suçu olduğu, Yargıtay Kanunu'nun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan imar kirliliğine neden olma suçunun dikkate alınması gerektiği ve bu
+durumda temyiz inceleme görevinin Yüksek 4. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/03/2012 tarihinde oybirliğiyle karar verildi.
