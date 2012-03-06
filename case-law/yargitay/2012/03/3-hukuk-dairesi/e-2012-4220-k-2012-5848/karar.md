@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/4220 E. , 2012/5848 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava konusu uyuşmazlık, elektrik aboneliği ilişkisinden kaynaklanmaktadır.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 7.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 7.Hukuk Dairesine gönderilmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
