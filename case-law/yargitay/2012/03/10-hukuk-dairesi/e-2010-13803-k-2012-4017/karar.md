@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/13803 E. , 2012/4017 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davalıya yersiz ödendiği iddia olunan ölüm aylıklarının tahsili istemine ilişkin olup, dava dilekçesinde 1.356,90 TL’nin tahsiline karar verilmesi talep edilmiştir.
+Mahkemece davanın reddine karar verilmiş; 14.9.2010 günlü karar davacı Kurum vekili tarafından temyiz edilmiştir.
+21.07.2004 gün ve ... sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2010 yılı için (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan, 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme uyarınca) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427.maddesindeki temyiz (kesinlik) sınırını 1.430 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının tespitinde alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan, 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme uyarınca) HUMK'nun 427. maddesi hükmü gereğidir.
+Somut olayda yerel mahkemece reddedilen alacak miktarı 1.356,90 TL olup, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna başvurulması reddedilen miktar itibariyle mümkün değildir.
+Hal böyle olunca, davacı Kurum vekilinin temyiz dilekçesinin miktar itibariyle kesinliği nedeniyle reddi gerekir.
+S O N U Ç : Yukarıda açıklanan nedenle davacı Kurum vekilinin temyiz dilekçesinin REDDİNE, 06.03.2012 gününde oybirliği ile karar verildi .
