@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/45 E. , 2012/3519 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, önalım hakkına konu payın iptali ile davacı adına tescili istemine ilişkin olup, mahkemece davacının davaya konu payı davalıya satan dava dışı ...'a kendisinin sattığı, ... tarafından üçüncü bir kişiye satış yapıldıktan sonra tekrar kendisinin satın almak istemesinin hakkın kötüye kullanılması olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir. Davacının 22.07.2004 tarihinde dava dışı ...'a sattığı 1/36 paya karşı paydaşlardan ... tarafından açılan önalım davasının ... Asliye Hukuk Mahkemesinin 2004/563 Esas, 2006/41 sayılı kararı ile fiili taksim nedeniyle reddine karar verilmesi üzerine verilen karar Dairemizce onandığına göre mahkemece davanın fiili taksim nedeniyle reddine karar vermek gerekirken, yukarıda yazılı gerekçe ile reddine karar verilmesi doğru değil ise de, karar sonucu itibariyle redde ilişkin olduğundan hükmün HUMK.'nun 438/son maddesi gereğince düzeltilerek ve değiştirilerek bu gerekçe ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 06.03.2012 tarihinde oybirliğiyle karar verildi.
