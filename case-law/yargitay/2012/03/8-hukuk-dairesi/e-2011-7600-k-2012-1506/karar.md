@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2011/7600 E. , 2012/1506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+KARAR
+
+1- Akşehir İlçesi Kileci Mahallesi 237 ada 63 parselin 08.12.1994 tarihinde 237 ada 26 ve 237 ada 57 parsellerin birleştirilmesi sonucunda oluştuğu dosya arasına getirtilen tapu kaydı ve eklerinden anlaşılmaktadır. Taşınmazların 04.09.1986 tarihinden önce davalı ... adına tapuda kayıtlı olup olmadıklarının, ilk olarak ... adına ne zaman tapuya tescil edildiklerinin tesbiti bakımından 237 ada 26 ve 237 ada 57 parsellere ait tapu kayıtlarının ilk oluşumundan itibaren tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğünden istenmesi, 04.09.1986 tarihinden önce tapuda kayıtlı olup olmadıkları, kayıtlı iseler kimin adına tapuda kayıtlı olduklarının tespit edilmesi ve bu tarihten önceki tapu kaydının da getirtilmesi,
+2- 1998 model akaryakıt tankeri niteliğindeki 42 U 1401 ve 42 D 8110 plakalı araçların motorlu araç tescil ve trafik belgesi kayıt defterinde kayıtlarının olduğu ancak dosyalarının imha edildiği bildirilmiş ve 01.03.2001 tarihi itibariyla ... adına tescil kayıtları gönderilmiş ise de Akşehir Emniyet Müdürlüğünün dosya arasında bulunan 22.08.1998 tarihli yazısında 1998 yılında ... ve Ahmet Şahin adlarına kayıtlı olduklarının bildirilmiş olması da dikkate alınarak tereddütün giderilmesi ve araçların ilk olarak ... adına tescil tarihlerinin belirlenmesi bakımından yeniden ilgili Trafik Tescil Müdürlüğünden araştırma yaptırılarak 01.03.2001 tarihinden önce araçların ... adına trafikte tescilli olup olmadıklarının tesbit edilerek, yazı cevaplarının dosya arasına alınması, mahkeme Hakimi tarafından gerekli denetim yapıldıktan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 06.03.2012 tarihinde oybirliğiyle karar verildi.
