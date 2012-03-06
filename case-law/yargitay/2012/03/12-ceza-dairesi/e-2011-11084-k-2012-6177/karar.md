@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/11084 E. , 2012/6177 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3, 53/6, 63. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanığın bir kişinin ölümüyle sonuçlanan kazayı tek taraflı ve asli kusurlu olarak meydana getirdiğinin kabulü karşısında, sanık hakkında alt sınırdan uzaklaşmak suretiyle ceza tayini gerektiği gözetilmeden, yazılı şekilde hüküm kurularak sanık hakkında eksik ceza verilmesi,
+2- 5237 sayılı TCK'nın 51. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın suçu işledikten sonra yargılama sürecinde pişmanlık duyup duymadığı, dosyaya yansıyan bilgi ve kanıtlarla birlikte isabetle değerlendirilerek, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği gözetilmeden, kaza yaptığını farkettikten sonra araçla birlikte olay yerini terk eden, en yakın kolluk birimine teslim olmak yerine, iş yerine giderek aracın sağ ön fırçasını değiştirip, kaza yaptığından kimseye söz etmediği gibi, sorulduğunda dahi kendisinin kazaya karışmadığını ifade eden, soruşturma sürecinde polis ekiplerince yapılan araştırmalar sonucunda olay saati itibariyle olay yerinde temizlik yapan görevli olduğunun tespit edilmesi ve polis memurlarının kendilerini tanıtıp, konuyu izah etmelerini müteakip ancak kazayı kendisinin yaptığını beyanla olayın üzerinden yaklaşık 4 saat geçtikten sonra yakalanan, aşamalarda olaydan dolayı pişman olduğuna dair bir beyanı bulunmayan sanık hakkında, soyut ve dosya kapsamına uygun düşmeyen ifadelerle hükmolunan hapis cezasının ertelenmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06.03.2012 tarihinde oybirliğiyle karar verildi.
