@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/4546 E. , 2012/4257 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağmaya teşebbüs, tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+5326 sayılı Kabahatler Kanununun 29. maddesi gereğince verilen idari para cezasına ilişkin karara karşı itiraz yolu açık olup, temyizi olanaklı bulunmadığından; sanık ... bu konudaki isteminin 5326 sayılı Kabahatler Kanunun 29. maddesi ve 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 317. maddesi gereğince REDDİNE, 5271 sayılı CMK'nın 264/1. maddesi uyarınca, yasa yolu ile merciinde yanılmanın, başvuru hakkını ortadan kaldırmayacağından,aynı maddenin 2. fıkrasına göre, itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere dosyanın incelenmeksizin yerine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 06.03.2012 tarihinde oybirliği ile karar verildi.
