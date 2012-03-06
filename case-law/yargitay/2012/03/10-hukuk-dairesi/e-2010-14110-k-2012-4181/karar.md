@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14110 E. , 2012/4181 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... verilen 02.06.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dosya içeriğinde hükmün, davalı ... yokluğunda verildiği, gerekçeli kararın tebliğ edilmediği anlaşıldığından, gerekçeli kararın usulüne uygun tebliği ile temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
