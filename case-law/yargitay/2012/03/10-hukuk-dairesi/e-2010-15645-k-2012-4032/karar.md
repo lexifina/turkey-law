@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15645 E. , 2012/4032 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-.... adına Av. ... arasındaki dava hakkında ... verilen 30.09.2010 günlü ve.... sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dilekçesinde husumetin yöneltildiği ....ile davacı adına düzenlenmiş 01.06.1978 işe giriş tarihli işe giriş bildirgesinde işveren olarak görünen, “...” na ait, zaman içinde gerçekleşmiş unvan değişikliklerini de içerecek ve varsa .... ile ilgisini ortaya koyacak şekilde, işyeri sicil dosyası ile ticaret sicil kayıtlarının davalı Kurumdan celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 06.03.2012 gününde oybirliğiyle karar verildi.
