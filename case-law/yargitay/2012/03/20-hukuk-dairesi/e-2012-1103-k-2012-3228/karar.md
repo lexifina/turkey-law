@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/1103 E. , 2012/3228 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü 128 ada 32 parsel sayılı 3062,62 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın kayıp ve yitik kişilerden Hazineye kalan devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla Andırın Kadastro Mahkemesine dava açmış ancak askı ilan süresi içinde dava açılmadığı gerekçesiyle Andırın Kadastro Mahkemesince verilen görevsizlik kararı üzerine davacı yanın başvurusu ile dosya sulh hukuk mahkemesine gönderilmiş, Orman Yönetimi ise 10/05/2010 tarihli harçlı dilekçesiyle orman savı ile davaya katılmıştır. Mahkemece, davacı Hazinenin davasının reddine, katılan davacı ... Yönetiminin davasının kabulüne ve dava konusu ... ili, ... ilçesi, ... köyü, 128 Ada 32 parsel sayılı taşınmazın davalı Yahya kızı ... adına olan tapu kaydının iptali ile, taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, devletin hüküm ve tasarrufu altında olan yer ve orman iddiasına dayalı tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılarak, 27/08/2008 ila 25/09/2008 tarihleri arasında sonuçları ilan edilerek kesinleşmiş ve çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve Hazinenin dayandığı tapu kaydının keşfen yapılan uygulamada mahalline uymadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 06/03/2012 günü oybirliği ile karar verildi.
