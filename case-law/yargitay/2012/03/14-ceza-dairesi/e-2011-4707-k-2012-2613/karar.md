@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4707 E. , 2012/2613 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; mahkûmiyetlerine dair Kütahya 2. Asliye Ceza Mahkemesinden verilen 14.09.2007 gün ve 2006/406 Esas, 2007/422 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların tekerrüre esas adli sicil kayıtları bulunduğu halde, TCK.nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamış, bu itibarla da sanıklar haklarında CMK.nın 231. maddesinin uygulanmasına yönelik tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.03.2012 tarihinde oybirliğiyle karar verildi.
