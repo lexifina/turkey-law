@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/15006 E. , 2012/3198 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Müdürlüğüne izafeten Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ili ... ilçesi ... mahallesi ... caddesi ... sokak No:14 adresinde bulunan 1627 ada 14 parsel sayılı taşınmaz, 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki 3 katlı kargir binanın 16 yıldan beri ... , ... ve ... oğlu ...'nin müşterek fiili kulanımında olduğu ve taşınmazın 948.25 m2'lik kısmının eylemli orman olduğu belirtilerek, Hazine adına tespit edilmiştir. Davacı ... çalışmalarında adının ... olarak yazıldığını belirterek düzeltilmesini istemiştir. Mahkemece, davanın kabulü ile dava konusu 1627 ada 14 parsel sayılı taşınmaz kadastro tutanağının beyanlar hanesindeki " ..." ibaresinin "..." olarak düzeltilmesine karar verilmiş, hüküm davalı ... Müdürlüğüne izafeten Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Kural olarak; kadastro davaları lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, 3402 sayılı Yasanın ek 4. maddesine göre yapılan kadastro tespitine itiraz niteliğindedir. Davanın saptanan bu niteliğine göre husumetin taşınmazın tespit maliki olan Hazineye yöneltilmesi zorunludur. Ancak; dava Kadastro Genel Müdürlüğüne husumet yöneltilerek açılmıştır. Davacının asıl dava etmek istediğinin Kadastro Müdürlüğü değil Hazine olduğu belirgin olup ortada belirgin bir biçimde temsilde yanılma hali bulunduğundan bu durumun mahkemece resen gözetilmesi ve davanın usulünce gerçek hasma yönlendirilmesi için davacı tarafa olanak sağlanması ve Kadastro Genel Müdürlüğünün davada taraf sıfatı bulunmadığından Kadastro Müdürlüğü aleyhine açılan davanın husumet nedeni ile reddi gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır (HGK.2010/7-70-86 sayılı kararı ).
+Ayrıca, 3402 sayılı Yasa hükümleri uyarınca kadastro hakimleri infaza elverişli sicil oluşturulmakla görevli ve yetkili olduğundan, taşınmazın beyanlar hanesindeki şerhin dava edilmesi nedeniyle tutanak davalı olarak gönderildiğinden mahkemece sicil oluşturulmaması da doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... adına Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 06/03/2012 günü oybirliği ile karar verildi.
