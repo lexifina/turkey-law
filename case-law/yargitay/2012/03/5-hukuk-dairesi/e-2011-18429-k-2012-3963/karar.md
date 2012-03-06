@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2011/18429 E. , 2012/3963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece bozma kararına uyulmuşsa da, bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+1-Arsa niteliğindeki taşınmaza değer biçilirken Kamulaştırma Kanununun 11/1-g maddesi uyarınca değerlendirme gününden önceki özel amacı olmayan, dava konusu taşınmaza yakın yerlerden, yakın tarihli ve benzer yüzölçümlü satışlar emsal alınıp, üstünlük oranlaması da yapılarak hesaplaması zorunlu olduğu halde, raporu hükme esas bilirkişi kurulunca dava konusu taşınmazdan farklı mahallelerde bulunan satışlar emsal alınmak suretiyle değer biçildiği gibi taşınmaza, Arsa Metrekare Rayiç Bedeli Takdir Komisyonunca resen belirlenen emlak vergisine esas m2 birim bedelinden dahi düşük değer biçildiğinden rapor geçersizdir.
+Bu nedenlerle taraflara taşınmazın bulunduğu ... Mahallesinde, yakın tarihli ve benzer nitelikte emsal bildirmeleri için imkan tanınması, gerektiğinde resen emsal celbi yoluna gidilmesi ve mahallinde yeniden keşif yapılarak alınacak rapor sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Değerlendirme tarihi olan 2007 yılında dava konusu taşınmaz ile, bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenmeden eksik inceleme ile hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
