@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15459 E. , 2012/4000 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına .... adına ... aralarındaki dava hakkında ... verilen 22.09.2010 günlü ve 936/472 sayılı hükmün temyizen incelenmesi davalılardan ... Başkanlığı ve ... . vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ...ile ... vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
