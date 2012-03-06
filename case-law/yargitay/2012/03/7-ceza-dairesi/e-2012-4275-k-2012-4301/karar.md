@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/4275 E. , 2012/4301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 2863 sayılı kanuna muhalefet
+HÜKÜM : Zamanaşımı nedeniyle kamu davasının düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İddianamedeki anlatım ve nitelendirmeye, suç tarihine ve hükmün konusuna ve Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı kararına göre, temyiz inceleme görevi Yargıtay Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2012 tarihinde oybirliğiyle karar verildi.
