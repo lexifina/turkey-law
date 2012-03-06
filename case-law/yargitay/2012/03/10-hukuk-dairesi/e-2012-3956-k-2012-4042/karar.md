@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/3956 E. , 2012/4042 K.
+
+"İçtihat Metni"...adına ... ile 1-...2-... adına .... aralarındaki dava hakkında... Mahkemesi tarafından verilen 26.06.2008 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dairemizin 31.05.2011 gün ve ... sayılı geri çevirme kararının gereğinin tümüyle yerine getirilmediği, zira trafik-iş kazasında sürekli işgöremezlik durumuna giren sigortalı ... değil, aynı kazada aracı kullanan davalı sürücü ...bağlanan gelirin ilk peşin sermaye değerinin bildirildiği anlaşılmakla;
+Davaya konu, 18.11.2000 tarihli trafik-iş kazasında sürekli işgöremezlik durumuna giren sigortalı Hasan Uyan'a bağlanan ve 506 sayılı Yasanın 92. maddesinin uygulandığı anlaşılan gelirin, anılan madde uygulaması da dikkate alınarak, ilk peşin sermaye değerinin davacı Kurumdan celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
