@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7756 E. , 2012/1496 K.
+
+"İçtihat Metni"
+Asıl dava mahkemenin nitelendirmesine göre muhdesatın tapuya şerhi istemine, karşı dava ise meni müdahale,kal ve yıkım masrafının tahsili istemine ilişkindir.Mahkemece asıl davanın kısmen kabulüne ve karar verilmesine yer olmadığına,karşı davanın ise reddine karar verilmiş,hüküm karşı davanın davacıları tarafından reddedilen karşı davaya yönelik temyiz edilmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (1).Hukuk Dairesine ait olmakla birlikte anılan Dairece ve (3).Hukuk Dairesince de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 06.03.2012 tarihinde oybirliğiyle karar verildi.
