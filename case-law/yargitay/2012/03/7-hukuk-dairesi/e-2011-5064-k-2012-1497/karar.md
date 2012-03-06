@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5064 E. , 2012/1497 K.
+
+"İçtihat Metni"
+Asıl dava davalı kuruma ait elektrik hatlarındaki tellerin kopması veya elektrik tellerinden kıvılcım sıçraması sonucu hasat edilmemiş mahsüllerin yanması nedeniyle oluşan zararın tahsiline ilişkin olup, birleşen aidiyetin tespiti davası ise asıl davanın Yargıtay (4). Hukuk Dairesince yapılan incelemesi sonunda verilen bozma kararından sonra aynı davacı tarafından hazineye husumet yöneltilmek suretiyle görülen davayla birleştirme istemli olarak açılmıştır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 06.03.2012 tarihinde oybirliğiyle karar verildi.
