@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/10743 E. , 2012/2288 K.
+
+"İçtihat Metni"Davacı ... Cumhuriyet Başsavcılığı ile davalı ... ve ..., ... arasındaki davada Doğubayazıt Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 13.12.2010 günlü ve 2010/308 Esas 2010/480 Karar Sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 26.09.2011 gün ve Hukuk 2011/225029 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Doğubayazıt Cumhuriyet Başsavcılığı’nın 10.08.2010 tarih ve 2010/39 sayılı davanamesi ile davalı ... ve davalılar ..., ... aleyhine açılan davada, doğum tarihi 01.10.1999 olan ... ile doğum tarihi 22.04.1999 olan kardeşi ...’nın doğum tarihleri arasında 180 günden az bir fark olduğundan küçüklerin yaşlarının düzeltilmesinin istendiği, mahkemece ...’nın doğum tarihinin ay ve gün baki kalmak kaydıyla 22.04.2000 olarak tashihine karar verildiği ve hükmün temyiz edilmeksizin kesinleştiği anlaşılmaktadır.
+İncelenen dosyadan, ...’nın 22.04.1999 olan doğum tarihinin 22.04.2000 olarak düzeltilmesine karar verildiği görülmüştür. Bir kimsenin doğmadan önce nüfusa tescili mümkün olmadığı ve ...’nın 22.02.2000 tarihinde nüfusa tescil edildiği halde, doğum tarihinin 22.04.2000 olarak düzeltilmesi nüfus kayıtlarında çelişki meydana getirmektedir.
+Hakim, nüfus kayıtlarında düzeltme yapılmasına karar verirken, bu kayıtlar arasında çelişki meydana getirmemek ve hayatın olağan akışına ters düşecek durumlara yol açmamaya özen göstermek zorunda olup, bu hususa uyulmaması usul ve kanuna aykırı bulunmuştur.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK.'nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 06.03.2012 gününde oybirliğiyle karar verildi.
