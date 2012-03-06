@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/14422 E. , 2012/3223 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20.Hukuk Dairesinin 2011/1883 - 4886 sayılı bozma kararında özetle ; "Mahkemece çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olmadığı, davalı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesi ile davanın reddine karar verilmiş ise de mahkemece yapılan inceleme, araştırma ve uygulama hükme yeterli değildir. Taşınmazın sınırında orman parseli bulunduğu halde, orman ve mera yönünden bir araştırma yapılmamıştır.
+O halde, orman kadastrosu yapılmışsa mahkemece orman kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneği ile yöreye ait en eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek bir orman mühendisi, bir jeoloji mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli; taşınnmazın orman sayılan yerlerden olmadığı belirlendiği takdirde bu kez zilyetlikle kazanma koşullarının olup olmadığı araştırıldıktan sonra oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyulduktan sonra davanın reddi ile dava konusu 229 ada 7 - 8 sayılı parsellerin tespit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Yasa ile değişik 3402 sayılı yasanın 4. maddesi gereğince orman sınırlandırması yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 06/03/2012 gününde oybirliği ile karar verildi.
