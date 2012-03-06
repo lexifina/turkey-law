@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/4854 E. , 2012/2618 K.
+
+"İçtihat Metni"Cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Manisa 4. Asliye Ceza Mahkemesinden verilen 21.05.2007 gün ve 2006/489 Esas, 2007/245 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Beraat kararlarının gerekçelerine yönelik olmayan temyizde sanıkların hukuki yararları bulunmadığından, sanıklar müdafiin temyiz isteminin CMUK.nın 317. maddesi uyarınca reddiyle incelemenin O Yer Cumhuriyet Savcısının temyizleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Suç tarihinde 13 yaşında olan mağdurenin sanıkların ikametgâhında 5-6 gün kaldığı, mağdurenin aşamalarda çelişmeyen anlatımları ve sanık ...'un beyanı ile de sabit olduğundan sanıkların atılı suçtan mahkûmiyetleri yerine yazılı gerekçelerle beraatlerine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddeleri uyarınca BOZULMASINA, 06.03.2012 tarihinde oybirliğiyle karar verildi.
