@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2011/20781 E. , 2012/6496 K.
+
+"İçtihat Metni"
+Antalya 2. Sulh Hukuk Mahkemesi
+TARİHİ : 12/05/2011
+NUMARASI : 2011/702-2011/751
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK'nun 128. maddesi yalnız tapu siciline mukayyet veya resmi senede müstenit olan mükellefiyetlerin listesini icra memurunun düzenleyerek tebliğ etmesi gerekeceğini saptamıştır. Taşınmazdaki haciz şerhi icra takibi ile ilgili bir işlem olduğu cihetle hacizler, mükellefiyet olarak kabul edilemez ancak satıştan sonra bu yasanın 140. maddesi gereğince düzenlenecek sıra cetvelinde nazarı itibara alınır (12 H.D. 22.06.1978 tarih, 5779/5887- Prof. Dr. Baki Kuru İcra İflas Hukuku Cilt 2. Sayfa 1291).
+İİK 134/1, TMK 705 ve BK 231. maddeleri gereğince cebri icrada mülkiyet ihale ile, alıcısına intikal eder. İİK'nun 135/1, 144/4, 125. maddelerine göre de aynı yasanın 134/son fıkrası gereği ihalenin kesinleşmesi koşulu ile icra müdürlüğünce tapuya tescil yazısı yazılır.
+Somut olayda şikayetçi O.. K.. izale-i şuuyu sonucu yapılan satışta taşınmazın tamamını satın alan hissedarlardandır. Şikayetinde satışa alıcı olarak katılmayan diğer hissedarların ihaleden önce sahip oldukları hisselerde yine ihaleden önce konulan hacizler bulunsada tescil yazısının bu hacizlerden ari olarak yazılması gerektiğini belirtip, bu hususa yönelik taleplerinin reddine ilişkin icra müdürü işleminin iptalini istemiştir. İcra mahkemesince açıklanan ilkeler doğrultusunda değerlendirme yapılıp haciz borçlusu hissedarların borçlu bulundukları dosyalara ancak bu hissedarların payına düşecek ihale bedelinin gönderilebileceği düşünülerek taşınmazların hacizlerden ari olarak tescili gerektiği yönünde şikayetin kabulüne karar verilmesi gerekirken talep bulunmadığı halde hacizlerle ilgili takiplerin kaldırılamayacağı gerekçe yapılarak davanın reddine dair hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 06/03/2012 gününde oybirliğiyle karar verildi.
