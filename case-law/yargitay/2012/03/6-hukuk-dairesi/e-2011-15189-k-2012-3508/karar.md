@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2011/15189 E. , 2012/3508 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iki haklı ihtar nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece temerrüt nedeniyle kiralananın tahliyesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde davalının sözlü kira sözleşmesi ile müvekkiline ait taşınmazda kiracı olduğunu, bir kira yılı döneminde iki haklı ihtara neden olduğundan bahisle kiralananın tahliyesini talep etmiş davalı davanın reddini savunmuştur.
+6570 Sayılı Yasanın 7/e maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının yerleşik içtihatlar uyarınca kira sözleşmesinin bitiminden itibaren bir ay içerisinde açılması zorunludur.
+İki haklı ihtar nedeniyle açılan davada tahliyeye karar verilebilmesi için kiracının bir kira yılı içerisinde iki haklı ihtara sebebiyet vermiş olması gerekir. İhtar tebliğinden sonra yapılan ödemeler iki haklı ihtarın oluşmasına engel teşkil etmez. Süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hallerde ve bir yıldan kısa süreli sözleşmelerde iki haklı ihtar oluşmaz.
+Kira sözleşmesinde muacceliyet koşulunun bulunması halinde muaccel (istenebilir) hale gelen kiranın tek ihtarla istenmesi gerektiğinden bu kira parasının bölünüp değişik ihtarlarla istenerek iki haklı ihtara konu yapılması mümkün değildir.
+Olayımıza gelince; davacı taraf dava dilekçesinde açıkça 6570 Sayılı Kanununun 7/e maddesine dayanarak iki haklı ihtar nedeniyle kiralananın tahliyesini istemiş, mahkemece iki haklı ihtar nedeniyle tahliye şartlarının gerçekleşip, gerçekleşmediği incelenmeden, davalının temerrüte düştüğünden bahisle kiralananın tahliyesine karar verilmiştir. HUMK.'nun 74.(...26) maddesine göre hakim her iki tarafın iddia ve savunmaları ile bağlı olup, ondan fazlasına ya da başka bir şeye hüküm veremez. Bu durumda mahkemece iki haklı ihtar nedeniyle tahliye şartlarının oluşup oluşmadığı üzerinde durularak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde talep dışına çıkılarak karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 06.03.2012 tarihinde oybirliğiyle karar verildi.
