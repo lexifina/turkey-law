@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2011/13917 E. , 2012/3235 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 31.05.2007 gününde verilen dilekçe ile hasılat kira sözleşmesi gereğince yıllık kira bedelinin tespiti istenmesi üzerine yapılan muhakeme sonunda; davanın kısmen kabulüne dair verilen 13.12.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekili ile duruşmasız temyizi davacılar vekili tarafından istenilmekle, tayin olunan 28.02.2012 günü için yapılan tebligat üzerine taraflardan gelen olmadı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle; hüküm altına alınan kira parasının 01.05.1997 başlangıç tarihli sözleşmenin 4. yıldan başlamak ve kira süresi sonuna kadar sabit kalmak üzere yıllık 275.000 ABD doları olarak tespit edildiğinin anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 06.03.2012 tarihinde oybirliği ile karar verildi.
