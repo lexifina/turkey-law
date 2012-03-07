@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2010/12422 E. , 2012/3329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Hasımsız olarak görülen davada Batman 1. Asliye Hukuk Mahkemesi’nce verilen 21.07.2010 tarih ve 2010/217-2010/539 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin işyerinde bulundurduğu fatura, sevk irsaliyesi ve müstahsil makbuzlarını bulamadığını ileri sürerek zayi belgesi verilmesini talep ve dava etmiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre, TTK.'nun 68. maddesi uyarınca faturalar hakkında zayi belgesi verilmesinin mümkün olduğu ancak, sevk irsaliyesi ve müstahsil makbuzlarının zayi belgesi istenebilecek belgelerden olmadığı gerekçeleri ile dava konusu faturaların zayi olduğunun tespitine, diğer taleplerin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, TTK. 68. madde uyarınca zayi belgesi verilmesi istemine ilişkindir. TTK. 68'nci maddesinde neler için zayi belgesi verilmesi istenebileceği tadadi olarak gösterilmemiş bir tacirin saklamakla yükümlü olduğu defter ve kağıtlardan söz edilmiştir. Davacı müstahsil makbuzları ve sevk irsaliyelerinin de zayi olduğunu belirterek bunlar için de karar verilmesini istediğine göre mahkemece müstahsil makbuzları ve sevk irsaliyelerinin de TTK. 68. madde kapsamında bulunan belgelerden olduğu nazara alınarak bu belgelerin zayi edilip edilmediği, boş mu dolu mu olduğu üzerinde durularak, dolu olarak zayi edilmiş ise bunlar yönünden de zayi belgesi verilmesi gerekirken yazılı gerekçe ile karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 07.03.2012 tarihinde oybirliğiyle karar verildi.
