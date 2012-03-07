@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/361 E. , 2012/4059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye ve ertelemeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Temel Ceza Kanunlarına Uyum Amacıyla Çeşitli Kanunlarda ve Diğer Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun geçici 1/2 maddesinde "bu kanun yürürlüğe girdiği tarihten önce kesinleşmiş ve infaz edilmekte olan mahkumiyet kararları hakkında, lehe kanun hükümleri, hükmü veren mahkemece 13.12.2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ila 101 inci maddeleri dikkate alınmak ve dosya üzerinden incelenmek suretiyle belirlenir. Ancak, hükmün konusunun herhangi bir inceleme, araştırma, delil tartışması ve takdir hakkının kullanılmasını gerektirmesi halinde inceleme, duruşma açılmak suretiyle yapılabilir" hükmüyle 5275 sayılı Kanunun 98 ila 101 inci maddelerine atıfta bulunulduğu, anılan kanunun 101/3 maddesinde ise, Bölge Adliye Mahkemesi veya Yargıtay`dan başka mahkemeler tarafından verilmiş olan bu kararlara karşı itiraz yoluna gidilebileceğinin hükme bağlandığı, bu kapsamdaki kararların dosya üzerinden yada duruşma yapılarak verilmesinin yasa yolunu değiştirmeyeceği gerçeği karşısında, kararın temyizinin kabil olmadığı ve itiraz yasa yoluna başvurulabileceğinden, temyiz dilekçesi itiraz mahiyetinde kabul edilerek, mahallinde itiraz merciince değerlendirilmek üzere dosyanın istem gibi incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.03.2012 günü oybirliğiyle karar verildi.
