@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2011/16622 E. , 2012/30947 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Resmi belgede sahtecilik
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz isteğinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanıklar hakkında dolandırıcılık suçundan kurulan hükme yönelik temyiz isteğinin incelenmesinde;
+Sanıklara yüklenen dolandırıcılık suçunun gerektirdiği cezasının miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK'un 102/4.maddesine göre hesaplanan beş yıllık asli dava zamanaşımının; sanık ...'ün sorgusunun yapıldığı, 04.07.2005 tarihinden, sanık ...'in sorgusunun yapıldığı, 26.12.2005 tarihinden, temyiz inceleme tarihi itibariyle gerçekleştiği anlaşılmakla; 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'un 223/8.maddesi uyarınca DÜŞMESİNE,
+3-Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz isteğinin incelenmesinde;
+a-5252 Sayılı Yasanın 9/3.maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 Sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, 765 Sayılı TCK.nun 342/1, 59/2 ve 5237 Sayılı TCK.nun 204/1, 62.maddeleri gereğince hükmolunan sonuç cezalar eşit ise de; 5237 Sayılı TCK.nun uygulanması durumunda hapis cezasına mahkumiyetin doğal sonucu olarak anılan yasanın 53.maddesindeki hak yoksunluğunun da uygulanması nedeniyle 5237 Sayılı TCK.nun aleyhe olduğu gözetilmeden yazılı şekilde karar verilmesi,
+b-Sanığın daha önce üç aydan fazla hapis cezasına mahkum edilmemiş olması karşısında, suçu işledikten sonra yargılama sürecinde pişmanlık gösterip göstermediği dikkate alınıp tekrar suç işleyip işlemeyeceği konusunda oluşan kanaat değerlendirilerek cezasının ertelenip ertelenmeyeceğine karar verilmesi gerekirken, "sanığın tekrar suç işlemeyeceği hususunda kanaat oluşmadığından" biçimindeki 5237 sayılı TCK'nun 51.maddesinde yer verilmeyen, yasal ve yeterli olmayan gerçeklerle cezanın ertelenmesine yer olamadığına karar verilmesi,
+c-Hükümden sonra 08.02.2008 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 562.maddesi ile değişik 5271 sayılı CMK.un 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 07.03.2012 gününde oybirliğiyle karar verildi.
