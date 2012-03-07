@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/17691 E. , 2012/2986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı , pasaport gibi belgelerde sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 350/1-3, 59/2 ve 647 sayılı Yasanın 4. maddesince 3.600 YTL a.p.c.
+
+Sanığın sevk ve idaresindeki araca ait trafik belgesinin 04.04.2005 tarihli muayene bölümünde sahtecilik yapıp 28.03.2007 trafik kontrolünde görevli jandarma ekiplerine ibraz ederek kullandığının iddia ve dosya içeriğine uygun gerekçelerle kabul olunması ve sanığın 5237 sayılı TCK'nun 204/1. maddesi gereğince cezalandırılması talebi ile kamu davasının açılması karşısında; suç tarihinin sanığın sahte resmi belgeyi kullandığı tarih olacağı ve sevk maddesi gereğince cezalandırılması gerektiği gözetilmeden, hükmün gerekçesinde belgedeki düzenleme tarihinin suç tarihi kabul olunup lehe yasa karşılaştırması yapılarak 765 sayılı TCK hükümleri uyarınca mahkumiyet hükmü kurulması ve bu suretle eksik ceza tayini karşı temyiz olmadığından bozma sebebi yapılmamış, gerekçeli karar başlığındaki suç tarihinin 28.03.2007 olarak mahkemesince düzeltilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, CMK.nun 231. maddesinin uygulanmama nedenleri gösterilmiş incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın suç kastı bulunmadığına, suçun unsurlarının oluşmadığına, CMK.nun 231. maddesinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 07.03.2012 gününde oybirliği ile karar verildi.
