@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6298 E. , 2012/2702 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanıklar ... ve ...'un yapılan yargılaması sonunda; beraatlerine dair Nallıhan Sulh Ceza Mahkemesinden verilen 21.02.2007 gün ve 2007/4 Esas, 2007/32 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+19.01.2007 tarihli keşif tutanağı, bu tutanaktaki bilirkişinin aleniyetin olmadığına ilişkin açıklaması ve dosya içeriği karşısında, delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen O Yer Cumhuriyet Savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.03.2012 günü oybirliğiyle karar verildi.
