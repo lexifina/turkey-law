@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/1138 E. , 2012/1652 K.
+
+"İçtihat Metni"
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...'in yapılan yargılanması sırasında; Beyoğlu 2. Ağır Ceza Mahkemesi ile Beyoğlu 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 6. Asliye Ceza Mahkemesinin 04/03/2011 gün ve 2009/252 E. 2011/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla Beyoğlu ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın Beyoğlu 6. Asliye Ceza Mahkemesi yerine kurulan İstanbul 20. Asliye Ceza Mahkemesine gönderilmesi için dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2012 tarihinde oybirliğiyle karar verildi.
