@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3113 E. , 2012/1515 K.
+
+"İçtihat Metni"
+Dava konusu 159 ada 5 parsel sayılı taşınmaza komşu 159 ada 3 ve 14 parsel sayılı taşınmazların dayanağı olan 14.12.1972 tarih 9 ve 23.11.1990 tarih 1 sayılı tapu kayıtlarının ilk tesisinden itibaren tüm tedavülleri ile birlikte, komşu 159 ada 6 parsel sayılı taşınmazın tespit tutanak örneği ile varsa dayanak tapu kaydının ilk tesisinden itibaren tüm tedavülleri ile birlikte Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılması üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.03.2012 gününde oybirliği ile karar verildi.
