@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2011/20064 E. , 2012/5973 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde site kat malikleri kurul kararının iptali istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava, kat irtifaklı ana taşınmazın kat malikleri kurulunca alınan kararın iptali istemine ilişkin olup, mahkemece davanın reddine karar verilmiştir.Sitenin bağımsız bölümlerinin (yapıların) kısmen tamamlanmadığı ve 2/3 fiili kullanım bulunmadığı nedenleriyle uyuşmazlığa Kat Mülkiyeti Yasasının uygulanması olanaklı değildir.HUMK.nun 8.maddesinde Sulh Hukuk Mahkemesinin görevli olduğu davalar açıklanmıştır. Dava, niteliği itibariyle bu madde kapsamında olmadığı gibi Kat Mülkiyeti Yasasından da kaynaklanmamaktadır.Özel bir kanun hükmü ile açıkça Sulh Hukuk Mahkemesinde görüleceği düzenlenmeyen ve konusu para ile ölçülemeyen bütün dava ve işler genel görevli hukuk mahkemesi olan Asliye Hukuk Mahkemesinde görülürler.O halde, mahkemece davanın Asliye Hukuk Mahkemesinin görevine girdiği gözetilerek görevsizlik kararı verilmesi gerekirken, davanın esası hakkında hüküm tesisi doğru olmayıp, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.03.2012 tarihinde oybirliğiyle karar verildi.
