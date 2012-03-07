@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1999 E. , 2012/2984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanında sahtecilik, dolandırıcılık
+HÜKÜM : 1- Sanık .... 765 sayılı TCK.nun 157/1, 168/1, 62/1, 52/4, 53. maddeleri gereği 4 ay hapis, 2.427 YTL adli para cezasının birer ay arayla 20 eşit taksitte ödenmesi ve hak yoksunluğu
+2- Sanık ... Sahte nüfus cüzdanı düzenlemek suçundan; 765 sayılı TCK.nun 350/1-3, 59/2. maddeleri gereği 10 ay hapis cezası,
+Dolandırıcılık suçundan; 5237 sayılı TCK.nun 157/1, 168/1, 62/1, 52/4, 53. maddeleri gereği 4 ay 13 gün hapis, 2.427 YTL adli para cezasının birer ay arayla ve 20 eşit taksitte ödenmesi ve hak yoksunluğu
+
+Sanık... hakkında hüviyet cüzdanında sahtecilik, anılan sanık ile ...hakkında dolandırıcılık suçlarından kamu davası açılıp bu suçlardan kurulan hükümlerin sanıklar müdafileri tarafından temyizi üzerine Yüksek Yargıtay 15. Ceza Dairesi'nin 15.09.2011 günlü kararı ile hükmü temyiz etmeyen sanık ...'e gıyabi kararın tebliği için tevdie gönderildiği, söz konusu tevdi kararı üzerine hükmün sanık müdafiine 24.11.2011 tarihinde tebliği edilmesine karşın temyiz yasa yoluna başvurmadığı, temyize gelen sanıklar yönünden ise hüviyet cüzdanında sahtecilik suçu yanında daha ağır ceza yaptırımı içeren dolandırıcılık suçundan mahkumiyet hükümleri kurulduğu anlaşılmakla; tevdi kararının gerekçesine, hükmün konusuna, temyizlerin kapsamına Yargıtay Kanunu'nun 14. maddesine, Yargıtay Başkanlar Kurulu'nun 12.05.2011 gün ve 1 sayılı kararının ortak hükümler 3. maddesine göre hüviyet cüzdanı suçu yanında dolandırıcılık suçundan açılıp anılan suçlardan kurulan hükümlere yönelen temyiz itirazlarını inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07.03.2012 gününde oybirliğiyle karar verildi.
