@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2012/5442 E. , 2012/5455 K.
+
+"İçtihat Metni"
+
+Hakaret ve kasten yaralama suçlarından sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 52/2, 86/2, 86/3-e, 35 ve 52/2. maddeleri gereğince 2.100,00 ve 900,00 Türk lirası adli para cezaları ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca hükümlerin açıklanmasının geri bırakılmasına, aynı maddenin 8/c bendi gereğince sanığın her bir hüküm için 25 fidan dikmesi hususunda yükümlülük belirlenmesine dair (ACIPAYAM) Sulh Ceza Mahkemesinin 28/10/2009 tarihli ve 2009/250 esas, 2009/286 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 12.01.2012 gün ve 2011/175/1650 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 01.02.2012 gün ve 2012/19570 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Benzer bir olay sebebiyle Yargıtay 4. Ceza Dairesinin 09/06/2009 tarihli w 2009/5644 esas, 2009/13118 sayılı ilâmında da belirtildiği üzere, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/8. maddesinin alt bentlerinde denetimli serbestlik tedbiri olarak sanıklara yüklenecek yükümlülükler,
+a)Bir meslek veya sanat sahibi olmaması halinde, meslek veya sanat sahibi olmasını sağlamak amacıyla bir eğitim programına devam etmesine,
+b)Bir meslek veya sanat sahibi olması halinde, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
+c)Belli yerlere gitmekten yasaklanmasına, belli yerlere devam etmek hususunda yükümlü kılınmasına ya da takdir edilecek başka yükümlülüğü yerine getirmesine,
+Şeklinde belirlenmiş olup, bunların dışında Cumhuriyet savcısının infaz yetkisini kısıtlayacak ve sanığa mali külfet getirecek şekilde, 25 adet fidan dikme hususumla yükümlülük belirlenmesinin mümkün bulunmadığı, sanık hakkında yükümlülük belirlenirken kanun koyucunun amacına uygun, akla ve mantığa muhalif olmayan tarafları tatmin edici, denetime elverişli bir yükümlülüğe hükmedilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+TÜRK MİLLETİ ADINA
+Y A R G I T A Y İ L A M I
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Hakaret ve kasten yaralama suçlarından hükmün açıklanmasının geri bırakılmasına karar verilip, 5271 sayılı CMK.'nın 231.maddesinin 8.fıkrası uyarınca beş yıl süreyle denetim süresine tabi tutulan sanığa, denetimli serbestlik tedbiri olarak aynı fıkranın (c) bendi uyarınca 25 fidan dikme yükümlülüğü belirlenmiştir. Maddede sayılan denetimli serbestlik tedbirleri dışında başka bir yükümlülüğün belirlenebilmesi infaz olanağının bulunmasına, denetlenebilir olmasına ve sanığa mali bir yük getirmemesine bağlıdır. İnceleme konusu kararda hükmolunan, 25 fidan dikme yükümlülüğünün, sanık yönünden maddi yük içerdiği ve yerine getirilip getirilmediğinin denetlenmesinin de olanaklı olmadığı belirlenmekle kanun yararına bozma istemi yerinde görüldüğünden, (ACIPAYAM) Sulh Ceza Mahkemesinden verilip kesinleşen, 28.10.2009 gün ve 2009/250-286 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesinin 3.fıkrası uyarınca BOZULMASINA, aynı maddenin 4.fıkra (a) bendi uyarınca, CMK.'nın 231.maddesinin 8.maddesi kapsamında hukuka uygun bir denetimli serbestlik tedbiri belirlenmesinin mahkemesince yerine getirilmesine, 07.03.2012 tarihinde oybirliğiyle karar verildi.
