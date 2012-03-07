@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Hukuk Dairesi",
+  "chamber_as_listed": "15. Hukuk Dairesi",
+  "esas_no": "2012/1219",
+  "karar_no": "2012/1385",
+  "decision_date": "2012-03-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=473957500",
+  "source_id": "473957500",
+  "source_sha256": "1b424049dd28b8d380955ee5c11d5aac07582bc285d741816554c6046304273e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:473957500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
