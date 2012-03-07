@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/4999 E. , 2012/5122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihi itibariyle 15-18 yaş grubunda bulunan sanığa atılı hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre; 5237 sayılı TCK'nın 66/1-e ve 66/2. maddelerinde öngörülen 5 yıl 4 aylık asli zamanaşımının karar tarihi olan 19.12.2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle, tebliğnamaye aykırı olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 07.03.2012 tarihinde oy birliğiyle karar verildi.
