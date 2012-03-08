@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/14979 E. , 2012/4376 K.
+
+"İçtihat Metni"... (devredilen ...) adına Av. ... ile.... adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 20.07.2010 günlü ve ... sayılı hükmün, temyizen incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ...adına davayı takibeden Av. ...'ya ait ... 7. Noterliğince düzenlenen .... yevmiye numaralı vekaletname 31.12.2009 tarihine kadar geçerli olup, karar tarihi itibariyle süresi sona ermiştir.
+Bu nedenle, öncelikle anılan avukatlardan kesin süre içeren muhtıra ile karar tarihini kapsayacak şekilde vekaletname ibrazı istenmeli, ibraz halinde aynen iadesi; ibraz edilmemesi halinde ise, gıyabi hükmün davalı...yöntemince tebliğ edilerek, temyiz süresinin geçirilmesi ile gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.03.2012 tarihinde oybirliği ile karar verildi.
