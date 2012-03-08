@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/7688 E. , 2012/3117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunmak(değişen suç vasfına göre iftira)
+HÜKÜM : 5237 sayılı TCY'nın 268/1, 269/1, 62 . md.leri uyarınca 2 ay 15 gün hapis cezası
+
+Toplanıp karar yerinde gösterilen delillere, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5237 sayılı Yasanın 58. maddesinde tekerrür nedeniyle cezanın arttırılması öngörülmemiş olup tekerrür bir infaz kurumu olarak düzenlendiğinden ve anılan yasanın 7/3. maddesi uyarınca lehe olan infaz rejimi uygulanacağından 5237 sayılı Yasa ile uygulama yapıldığında 01.06.2005 tarihinden önce işlenen suçlara 58. maddenin uygulanamayacağının gözetilmemesi,
+2-Uygulama maddesi olan 5237 sayılı Yasanın 267/1. maddesinin hükümde gösterilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 4 nolu bendinde yer alan 5237 sayılı TCK’nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılmak ve 1. bendeki “268/1 maddesi” ibaresinden sonra gelmek üzere “delaletiyle 267/1. maddesi” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.03.2012 gününde oybirliğiyle karar verildi.
