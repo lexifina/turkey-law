@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/1349 E. , 2012/3785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 30/07/2003 gününde verilen dilekçe ile ölümlü trafik kazasından kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/12/2006 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre temyiz eden davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalı ...'in diğer temyiz itirazlarına gelince; dava, trafik kazası sonucu desteğin ölümü nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Davacıların, davalılardan ... lehine verdikleri ibraname ve feragatname ile adı geçen yönünden feragatları gözönünde tutularak, Borçlar Kanunu'nun 147/2. maddesi gereğince alınan 12 bin TL'nin davacılar lehine hükmedilen destekten yoksun kalma tazminatı hesabından düşülmesi gerekirken, bu hususun nazara alınmamış olması nedeniyle eksik incelemeye dayalı hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle temyiz eden davalı ... yararına BOZULMASINA; öteki temyiz itirazlarının (1) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 08/03/2012 gününde oybirliğiyle karar verildi.
