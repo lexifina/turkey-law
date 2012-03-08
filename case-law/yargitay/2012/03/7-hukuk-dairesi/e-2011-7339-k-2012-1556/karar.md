@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/7339 E. , 2012/1556 K.
+
+"İçtihat Metni"
+Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de, oluşturulan hüküm davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Mirastan çıkarma ve yoksunluk sebeplerinin gerçekleşmesi ya da mirasın reddi veya mirastan feragat edilmiş olması ilgili kişinin mirasçılık belgesinde mirasçı olarak gösterilmesine ve kendisine mirastan pay verilmesine engel bir neden değildir. Ne var ki bu olguların hukuki sonuçlarının terekenin bölüştürülmesi sırasında gözetileceğinin hüküm yerinde gösterilmesi gerekir.
+Somut olaya gelince, dosya içeriğinde toplanan delillerden miras bırakan ...'nın 19.02.2011 tarihinde öldüğü geride mirasçı olarak çocukları ... ..., ..., ... ...'ı bıraktığı ve çocuklardan ... ... ve ...'nın Kayseri 1.Sulh Hukuk Mahkemesinin 07.07.2011 tarih 2011/690-2011/1003 E.K. sayılı ilamıyla mirası reddettikleri anlaşılmaktadır. Az yukarıda açıklanan hukuksal olgu dikkate alınarak mahkemece miras reddedilmemiş gibi mirasçılar ve paylarının belirlenmesi, daha sonra mirası reddeden ... ... ve ...'nın mirası reddettiklerinin ve reddetmenin hukuki sonucunun terekenin bölüştürülmesi sırasında gözetileceğine temas etmekle yetinilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz, davacının temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen harcın istek halinde davacıya iadesine, 08.03.2012 gününde oybirliği ile karar verildi.
