@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/10396 E. , 2012/3128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel belge tanzimi
+HÜKÜM : A)21.07.2004 tarihli eylem için;765 sayılı TCK.nun 345, 59/2 ve 647 sayılı Yasanın 4 mad.ce 3.300 YTL A.P.C.nın 647 sayılı Yasanın 6. maddesince ertelenmesine
+
+1-Sanığın, hakkında 21.11.2005 ve 26.11.2005 tarihli eylemi ile ilgili “özel belgede sahtecilik” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince:
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı-azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında 21.07.2004 tarihli eylemi ile ilgili "özel belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının 21.07.2004 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4,104/2 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 08.03.2012 gününde oybirliği ile karar verildi.
