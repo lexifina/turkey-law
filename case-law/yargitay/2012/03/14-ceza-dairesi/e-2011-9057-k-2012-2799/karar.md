@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9057 E. , 2012/2799 K.
+
+"İçtihat Metni"466 sayılı Kanun uyarınca tazminat talebinde bulunan ....n tazminat talebinin kısmen kabulüne ve kısmen reddine dair Bakırköy 14. Ağır Ceza Mahkemesinden verilen 18.11.2008 gün ve 2007/522 Esas, 2008/320 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Davanın içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. mddesine göre, temyiz inceleme yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.03.2012 tarihinde oybirliğiyle karar verildi.
