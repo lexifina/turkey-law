@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Ceza Dairesi",
+  "chamber_as_listed": "13. Ceza Dairesi",
+  "esas_no": "2011/10555",
+  "karar_no": "2012/5350",
+  "decision_date": "2012-03-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=710649900",
+  "source_id": "710649900",
+  "source_sha256": "2485856916cc64ca774952b4c3a1cf1347ac4bad284fd40af8f7ef4c7805fcf7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:710649900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
