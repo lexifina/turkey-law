@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/21939 E. , 2012/6701 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 22/6, 5271 sayılı CMK'nın 223. maddeleri gereğince ceza verilmesine yer olmadığına.
+
+Taksirle öldürme suçundan sanık hakkında ceza verilmesine yer olmadığına ilişkin hüküm mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+30.10.2005 günü öğle vakti, sanık ...'ın evinin önüne park ettiği römorku takılı olan traktörün olay yerinin meyilli olması nedeniyle hareket ederek, evin önünde oynamakta olan 2000 doğumlu ...'ı ezerek ölümüne neden olduğu, yapılan soruşturma neticesinde, sanık ... hakkında TCK'nın 85/1 ve 22/6. maddeleri gereğince cezalandırılması talebiyle kamu davası açıldığı, yapılan yargılama sonunda Patnos Asliye Ceza Mahkemesince 21.05.2008 tarihinde, sanığa TCK’nın 22/6. maddesi gereğince ceza verilmesine yer olmadığına karar verildiği anlaşılmıştır.
+Konuyu düzenleyen TCK’nın 22/6. maddesinde “Taksirli hareket sonucu neden olunan netice, münhasıran failin kişisel ve ailevi durumu bakımından, artık bir cezanın hükmedilmesini gereksiz kılacak derecede mağdur olmasına yol açmışsa ceza verilmez, bilinçli taksir halinde verilecek ceza yarıdan altıda bire kadar indirilebilir” hükmüne yer verilmiştir.
+Dosya kapsamına göre, olay tarihinde, ölenin ailesinin ve amcası olan sanığın evlerinin aynı bahçe içerisinde yan yana olduğu, ölenin anne ve babasının beyanlarına göre, ölenin amcası olan sanığın evinde büyüdüğü, çoğu zaman sanığın evinde kaldığı, her iki ailenin sosyal ve ekonomik durumlarına göre aynı evde yaşadıkları, yargılamanın en başından itibaren ölenin anne ve babasının sanıktan şikayetçi olmadıkları, dosya kapsamı ve olay değerlendirildiğinde artık bir cezanın hükmedilmesini gereksiz kılacak derecede sanığın mağdur olduğu ve mahkemenin ceza verilmesine yer olmadığına dair uygulamasının da yerinde olduğu düşünüldüğünden tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 08.03.2012 tarihinde oybirliğiyle karar verildi.
