@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/227 E. , 2012/3410 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli ... beldesi ... mahallesi 3333 parsel sayılı 20558.51 m2 yüzölçümündeki taşınmaz, arsa niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Orman Yönetimi, Tavşanlı Kadastro Mahkemesinde açmış olduğu davada çekişmeli parselin orman sayılan yerlerden olduğunu ileri sürerek tespitin iptali ile orman niteliğinde Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne, çekişmeli taşınmazın orman niteliğinde Hazine adına tapuya tesciline, 6099 sayılı Yasanın 16. maddesi ve 3402 sayılı Yasanın 36/A maddesi hükümleri gereğince yargılama giderlerinin davacı üzerinde bırakılmasına ve davacı vekili lehine vekalet ücreti takdirine yer olmadığına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi gereğince orman kadastrosu yapılmış, çekişmeli yer orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve peşin alınan temyiz harcının istek halinde iadesine 08/03/2012 gününde oybirliği ile karar verildi.
