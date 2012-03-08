@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1014 E. , 2012/3114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 31.03.2009 tarihli karar ile; mahkemenin 21.03.2006 tarih ve 2005/927 esas 2006/116 karar nolu ilam ile verilen 22.500 TL adli para cezasında değişiklik yapılmasına yer olmadığına ve hükmün aynen infazına,
+21.03.2006 tarih ve 2005/927 esas 2006/116 karar nolu ilam ile; 5237 sayılı Yasanın 7/2. maddesi gözetilerek 213 sayılı Yasanın 359/a-2 ve 647 sayılı Yasanın 4-5. maddeleri gereği 22.500 YTL adli para cezası ile cezalandırılmasına ve taksitlendirmeye ilişkin.
+
+213 sayılı VUK’nun suç tarihinde yürürlükte bulunan 359/a-2. maddesinde yüklenen suçun cezası 6 aydan 3 yıla kadar hapis olarak öngörüldüğü ve anılan maddede 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 276. maddesi ile yapılan değişiklikle 1 yıldan 3 yıla kadar hapis cezası ve hapis cezasının adli para cezasına çevrilmesinde asgari ücret esasından vazgeçildiği, hükümlü hakkında asgari hadden ceza tayin edildiğine göre değişiklikten sonra maddede belirtilen hürriyeti bağlayıcı cezanın 5237 sayılı TCK’nun 52/2. maddesinde belirlenen miktarlar esas alınarak paraya çevrileceği dikkate alındığında, hükmün gerekçesinde; 01.06.2005 gün yürürlüğe giren 5252 Yasanın 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan ve daha sonradan yürürlüğe giren anılan değişiklik hükümleri olaya uygulanarak bulunacak sonuç cezaların karşılaştırılması suretiyle lehe olan hükmün belirlenmesi gerekirken, soyut ifadelerle sonraki değişikliğin lehe olmadığından bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 08.03.2012 gününde oybirliğiyle karar verildi.
