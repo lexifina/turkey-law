@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15010 E. , 2012/4379 K.
+
+"İçtihat Metni"...adına... ile ... arasındaki dava hakkında ... Mahkemesi tarafından verilen 31.03.2010 günlü ve 7/22 sayılı hükmün temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalı ... vekillikten çekilme dilekçesi davalı limited şirkete tebliğ edilmişse de; davalının vekili... vekillikten çekildiği veya azledildiğine ilişkin dosyada belge bulunmadığından, gıyabi hükmün vekillikten çekilmeyen davalı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.03.2012 günü oybirliği ile karar verildi.
