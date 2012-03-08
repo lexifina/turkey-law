@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/2048 E. , 2012/1758 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet (görevi kötüye kullanma)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında zimmet suçunu işlediği iddiasıyla açılan kamu davasında Pelitözü Belediyesine ait iş makinesi ve kamyonlarının özel şahıslara kiraya verildiği halde gelir makbuzlarının düzenli olarak kesilmemesi, belediye araçlarıyla getirilen kum ve çakılın vatandaşa satılmasına rağmen gelirlerinin düzenli bir şekilde tutulmaması ve kasa giriş kaydının yapılmaması eylemlerinde sanığın herhangi bir belediye gelirini uhdesinde tuttuğuna dair delil elde edilemediği bu itibarla da zimmet suçunun yasal unsurlarını gerçekleşmediği ancak belediye başkanı olan sanığın mahiyetindeki memurların çalışma ve denetimini gereği gibi yerine getirmeyerek belediye gelirlerinin mevzuata uygun bir şekilde kayıtlara geçirilmemesi nedeniyle kamu zararının oluşmasına sebebiyet vermek suretiyle görevi kötüye kullanma suçunu işlediği anlaşılmış ise de; oluşa uygun olarak sanığın işlediği kabul olunan görevi kötüye kullanma suçunun kanunda öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde belirlenen yedi yıl altı aylık asli ve ilave dava zamaaşımına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK'nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 08/03/2012 tarihinde oybirliğiyle karar verildi.
