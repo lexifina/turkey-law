@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/169 E. , 2012/1556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ile Hazine, ... ve müşterekleri aralarındaki dava hakkında Sarayönü Asliye Hukuk Mahkemesinden verilen 27.05.2009 tarih ve 54/64 sayılı hükmün Dairenin 10.10.2011 gün ve 488/5019 sayılı ilâmiyle onanmasına karar verilmişti. Davacı ... mirasçıları ... ve müşterekleri ile ... ve müşterekleri tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü
+KARAR
+Dava dilekçesinde dava konusu taşınmazın değeri 9000 TL. dir. Mahkemece, 27.5.2009 tarihinde karar verilmiş, bu karar Dairemizin 10.10.2011 tarih 488 Esas 5019 Karar sayılı ilâmıyla onanmıştır. Davacı ... mirasçılarından ... ve müşterekleri vekili ile mirasçılar ... ve müşterekleri 25.11.2011 tarihinde karar düzeltme talebinde bulunmuştur.
+HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla “altımilyar” liraya çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayınlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek 4. maddesi gereğince karar düzeltme sınırı 01.01.2011 tarihinden itibaren 9350 TL’ye yükseltilmiştir. HGK’nin 23.02.2005 tarih 2005/13-32 Esas, 2005/85 Karar sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan Kanun hükmü esas alınmalıdır...”. Dairemizin onamaya ilişkin karar tarihi 10.10.2011 ve dava değeri de 9000 TL olduğuna ve 6100 sayılı HMK.nun Geçici 3. Maddesi yollamasıyla 1086 sayılı HUMK.nun 440/III-1. maddesinde belirlenen 9350 TL’lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre davacı ... mirasçılarından ..., Cengiz Çimen, Yücel Çimen ve Meryem Çimen vekili ile ..., Mehmet Çimen ve Elife Temir’in karar düzeltme talebinin değerden REDDİNE ve 18,40 TL peşin harcın istek halinde karar düzeltme isteyen davacılara iadesine 08.03.2012 tarihinde oybirliğiyle karar verildi.
+HD.
