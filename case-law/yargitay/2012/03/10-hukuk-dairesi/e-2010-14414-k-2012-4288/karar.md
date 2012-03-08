@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/14414 E. , 2012/4288 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum vekili ile ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre; davalı Kurum vekilinin tüm, davalı işverenin ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı 506 sayılı Kanunun 79’uncu maddesinin onuncu fıkrasıdır. Hukuk Usulü Muhakemeleri Kanununun 419’uncu maddesinde, aleyhlerinde hüküm verilenler birden çok ise yargılama giderlerinin davadaki ilgilerine göre aralarında bölüştürüleceği ve müteselsilen sorumlu sayılabilecekleri yönünde düzenleme yapılmıştır. Bu nedenle, hüküm altına alınan yargılama giderleri ve avukatlık ücretinden davalıların teselsül hükümleri gereğince sorumluluklarına karar verilmesi gerekirken, mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu anılan giderlerin yalnızca davalı işverene yüklenmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının üçüncü ve dördüncü bentlerinde yer alan “davalılardan ...’den” sözcüklerinin çıkartılarak, yerlerine, ayrı ayrı “davalılardan müştereken ve müteselsilen” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'den alınmasına, 08.03.2012 gününde oybirliğiyle karar verildi.
