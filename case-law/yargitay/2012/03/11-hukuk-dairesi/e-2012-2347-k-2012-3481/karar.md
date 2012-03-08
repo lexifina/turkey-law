@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/2347 E. , 2012/3481 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Mersin 2.Asliye Ticaret Mahkemesi’nce verilen 08.10.2009 gün ve 2007/478 - 2009/301 sayılı kararı bozan Daire’nin 21.11.2011 gün ve 2010/4433 - 2011/15577 sayılı kararı aleyhinde davacı vekilinin tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2011 tarihinden sonra karar düzeltme sınırı 9.350 TL'na yükseltilmiştir. 21.11.2011 tarihinde temyiz incelemesi yapılan davada davacı 6.500 USD karşılığı 7.910,50 TL'nın davalıdan tahsilini talep etmiştir. Mahkemece, davanın kısmen kabulüne dair verlien karar Dairemiz tarafından bozulmuştur. Karar düzeltme istemine konu miktar karar düzeltme sınırı 9.350,00 TL'nın altında olup, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 08.03.2012 tarihinde oybirliğiyle karar verildi.
