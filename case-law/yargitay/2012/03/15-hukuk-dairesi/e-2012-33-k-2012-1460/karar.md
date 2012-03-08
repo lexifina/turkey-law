@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2012/33 E. , 2012/1460 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Yapı Koop. adına Mevlüt Beşik arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 21.05.2009 gün ve 2007/246-2009/175 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmeiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizce, davalı kooperatif vekili Av....'un vekâletnamesi dosyada bulunmadığından temini, temin edilemediği takdirde gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin davalı kooperatife tebliğ edilmesi, temyiz süresi de beklendikten sonra yeniden Dairemize gönderilmesi için dosya mahalline geri çevrilmiş ise de, adı geçen davalı vekili tarafından mahkemeye sunulan 26.12.2011 tarihli dilekçede “kooperatif yetkililerinin şahsı adına vekâletname çıkarma imkânı olmadığından dosyanın bu haliyle Yargıtay ilgili dairesine gönderilmesi” talep edildiği ve mahkemece davalı kooperatif yetkililerine tebligat yapılmaksızın dosyanın Dairemize gönderildiği anlaşıldığından, yargılamanın daha fazla uzamasına sebebiyet verilmeksizin mahkemenin gerekçeli kararının ve davacı vekilinin temyiz dilekçesinin davalı Kooperatife tebliği ile temyiz süresinin beklenmesi, temyiz edilmesi halinde gerekli işlemler yapıldıktan sonra dosyanın iadesi için yeniden mahalline GERİ ÇEVRİLMESİNE, 08.03.2012 gününde oybirliğiyle karar verildi.
