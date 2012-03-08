@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2011/7130 E. , 2012/1553 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+Mahkemece önceki günlü ilamda mirastan feragatin hukuki sonuçlarının terekenin bölüştürülmesi sırasında gösterilmesi gerektiği gerekçesiyle davanın reddine karar verilmiş ise de, oluşturulan hüküm davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Mirastan çıkarma ve yoksunluk sebeplerinin gerçekleşmesi ya da mirasın reddi veya mirastan feragat edilmiş olması, ilgili kişinin mirasçılık belgesinde mirasçı olarak gösterilmesine ve kendisine mirastan pay verilmesine engel bir neden değildir. Ne var ki bu olguların hukuki sonuçlarının terekenin bölüştürülmesi sırasında gözetileceğinin hüküm yerinde gösterilmesi gerekir.
+Somut olaya gelince, önceki günlü mirasçılık belgesinde kendisine mirastan pay verilen davalı ...'un miras bırakan ... ile 27.07.1997 tarihinde İzmir 12. Noterliğince düzenleme şeklinde mirastan feragat sözleşmesi yaptığı ve iptali istenilen mirasçılık belgesinde mirastan feragat sözleşmesinin hukuki sonuçlarının terekenin bölüştürülmesi sırasında gözetilmesi gerektiğinin hüküm yerinde gösterilmediği gözetildiğinde davacının feragati de içerir şekilde yeni mirasçılık belgesi verilmesini ve bu olguyu içermeyen önceki günlü mirasçılık belgesinin iptalini istemekte hukuki yararının bulunduğu kuşkusuzdur.
+Hal böyle olunca mahkemece davanın kabulüne karar verilmesi gerekirken yersiz gerekçeyle yazılı şekilde hüküm kurulması isabetsiz, davacının temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen temyiz harcının istek halinde ilgilisine iadesine, 08.03.2012 gününde oybirliğiyle karar verildi.
