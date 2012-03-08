@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/1372 E. , 2012/3788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... Sicil Müdürlüğü aleyhine 09/06/2010 gününde verilen dilekçe ile mülkiyetin tespiti istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 11/11/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, tespit istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+Dava dilekçesinde tapu ve nüfus kayıtlarındaki kimlik bilgilerinin farklı olduğu belirtilmek suretiyle tapuya kayıtlı taşınmazın davacının murisine ait olduğunun tespiti istenmiş mahkemece de davanın kabulüne karar verilmiştir.
+Davacının istemi tapu ve nüfus kayıtlarında yer alan bilgilerin aynı kişiye ait olduğunun tespiti yönündedir. Mahkemece de bu şekilde karar verilmesi gerekir. Taşınmazın mülkiyet durumunu da etkiler biçimde karar verilmesi doğru değildir. Ancak, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenle hükmün 1 nolu bendinin silinerek "davanın kabulü ile ... İli ... İlçesi ... Köyü ... mevkiinde bulunan ... Ada ... Parsel sayılı taşınmazın maliki olarak görünen ... oğlu ... ile davacının babası ve murisi ... İli ... İlçesi ... Köyü Cilt No: ..., Hane No: ..., BSN:...'de kayıtlı ... oğlu ...'dan olma 01/03/1939 doğumlu ...'ın aynı kişi olduğunun "TESPİTİNE" cümlesinin yazılmasına, diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve kararın düzeltilmiş biçiminin ONANMASINA 08/03/2012 gününde oybirliğiyle karar verildi.
