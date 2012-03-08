@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/15607 E. , 2012/3158 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 765 sayılı TCK.nun 102/4,104/2. maddeleri gereğince ortadan kaldırma
+
+2297 sayılı Yargıtay Kanununun 14. maddesinde "Ceza Dairelerinin görevlerinin tayininde davadaki tavsif esas alınır. Muhtelif suçlara ait davaların en ağırını incelemeye yetkili daire görevlidir." hükmü yer almaktadır. Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanımıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulunun yerleşik kararlarında da belirtildiği üzere tavsif esas alınmalıdır.
+Antalya 1.Ağır Ceza Mahkemesinde görülen kamu davasına esas olan 21.09.2001 tarihli iddianamede, Akbank T.A.Ş Antalya şubesi müdürü ünvanı ile görev yapan sanık ...'in kardeşi olan diğer sanık ... ve arkadaşı sanık ... ile iştirak halinde hareket ederek sanıklar ... ve ... adlarına yasal şartları bulunmamasına rağmen usulsüz şekilde kredi hesapları açtığı, bu krediler ile hisse senedi aldıkları bu şekilde bankayı zarara uğrattıklarının iddia olunması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 31.05.2005 gün ve 2004/158, 2005/58 ve 08.02.2005 gün ve 2004/146, 2005/7 sayılı kararlarında da açıklandığı üzere sanıkların eylemlerinin sübutu halinde 4389 sayılı Yasanın 22/3. (5411 sayılı Yasanın 160.) maddesindeki bankacılık zimmeti suçunu oluşturacağı gözetildiğinde, açılan dava ile bankacılık zimmeti suçu tavsif edilmiştir.
+İddianamedeki tavsife, tavsifin ağırlığına, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşılmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08.03.2012 gününde oybirliğiyle karar verildi.
