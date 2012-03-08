@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/9850 E. , 2012/4327 K.
+
+"İçtihat Metni"... adına ... ile ... (devedilen ...) adına ...arasındaki dava hakkında ...verilen 17.05.2011 günlü ve ... sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Derdestlik itirazının kabulü ile açılmamış sayılmasına karar verilen davada; derdestlik ilk itirazına konu ... 26.05.2010 tarih 611/521 sayılı dava dosyasının, dairemizinin 09.02.2012 tarihli kararıyla, davacının da yönetim kurulu üyesi olduğu .... farklı yönetim kurulu üyesi tarafından açılan ve halen Yargıtay 21. Hukuk dairesinin 2010/7327 Esasında kayıtlı dava dosyasıyla ilgisi nedeniyle temyiz incelemesi yapılmak üzere Yargıtay 21.Hukuk Dairesine gönderildiğinin anlaşılması karşısında, sözkonusu iş bu dava dosyasının da ilgisi nedeniyle 21. Hukuk Dairesine GÖNDERİLMESİNE, 08.03.2012 gününde oybirliğiyle karar verildi.
