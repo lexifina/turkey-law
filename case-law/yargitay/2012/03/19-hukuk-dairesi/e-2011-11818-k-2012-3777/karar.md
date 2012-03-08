@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11818 E. , 2012/3777 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki birleşen menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ile davalı ... Factoring A.Ş. vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalılardan müvekkile tahsil için verilen yedi adet çekin tahsil edilmeden bu davalı şirket tarafından geri istendiğini, müvekkilin bu çekler üzerinde tahsil cirosu olduğunu, davalının bu çekleri kötü niyetli olarak diğer davalılara tahrifat yaparak ciro ettiğini belirterek müvekkilinin bu çeklerden dolayı borçlu olmadığının tespitini talep ve dava etmiştir.
+Davalılardan ... vekili, müvekkilinin iyi niyetli hamil olduğunu, çeklerdeki davacı cirosunun tahsil cirosu olmadığını belirterek davanın reddini istemiş,diğer davalı davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda, davaya konu çeklerde bulunan davacı cirolarının tahsil cirosu hükmünde olmadığı, bu çeklerden 30.07.2005 keşide tarihli ve 19.800.TL bedelli çekin keşide tarihi üzerinde tahrifat yapıldığı, tahrifattan önceki haliyle davalılardan ...'in yetkili hamil olamayacağı gerekçesiyle bu çek yönünden davanın ...'e karşı kabulüne, 11.06.2005 keşide tarihli ve 35.000. TL bedelli çekin kayıp olması nedeniyle bu çek hakkında karar verilmesine yer olmadığına, diğer çekler yönünden ise davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden davalıdan alınmasına, davacının fazla yatırdığı peşin harcın istek halinde iadesine, 08.03.2012 gününde oybirliğiyle karar verildi.
