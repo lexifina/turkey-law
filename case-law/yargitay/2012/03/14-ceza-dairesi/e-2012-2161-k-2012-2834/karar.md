@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2161 E. , 2012/2834 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, mala zarar verme ve görevi yaptırmamak için direnme suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bakırköy 4. Asliye Ceza Mahkemesinden verilen 01.04.2011 gün ve 2010/162 Esas, 2011/265 Karar sayılı hükümler ile bu hükümlere yönelik temyiz talebinin reddine dair 23.05.2011 tarih ve aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığın şartları bulunmayan vaki duruşma isteğinin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle kararın ONANMASINA, 09.03.2012 tarihinde oybirliğiyle karar verildi.
