@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2009 E. , 2012/2844 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Beykoz 1. Asliye Ceza Mahkemesinden verilen 22.12.2009 gün ve 2008/1016 Esas, 2009/1120 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, mahkemece 22.12.2009 tarihinde verilen hükümleri, CMUK.nın 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 20.01.2010 tarihinde temyiz ettiği anlaşıldığından vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 09.03.2012 tarihinde oybirliğiyle karar verildi.
