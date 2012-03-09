@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2239 E. , 2012/2825 K.
+
+"İçtihat Metni"Resmi evlenme işlemi olmadan evlenmek için dinsel tören yapmak suçundan sanık ... ile bu suça azmettiren sanık ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Hüyük Sulh Ceza Mahkemesinden verilen 15.09.2009 gün ve 2009/48 Esas, 2009/93 Karar sayılı hükümler ile bu hükümlere yönelik temyiz talebinin reddine dair 16.10.2009 tarih ve aynı sayılı Ek Kararların süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair kararlar usul ve kanuna uygun olduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09.03.2012 tarihinde oybirliğiyle karar verildi.
