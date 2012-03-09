@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/2296 E. , 2012/3523 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 17/03/2009 gün ve 2006/288 - 2009/56 sayılı kararı bozan Daire’nin 01/11/2011gün ve 2009/12973-2011/14792 sayılı kararı aleyhinde davalılardan TPE vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin tanınmış "TİMSAH ŞEKLİ" markalarının sahibi olduğunu, davalı şirketin diğer davalıya yaptığı "CROCODİLE" ibareli marka tescil başvurusuna müvekkili tarafından yapılan itirazların iltibasa yol açacak derecede benzer olmadığı gerekçesiyle en son YİDK tarafından reddedildiğini, oysa "CROCODİLE" ibaresinin müvekkili markalarıyla iltibas oluşturduğunu, davalının müvekkiline ait markaların tanınmışlığından yararlanma amacında olduğunu ileri sürerek, TPE YİDK'nun 2005-M-2137 sayılı kararının iptaline, davalı şirket marka başvurusunun reddine, tescili halinde markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı davanın reddini istemişlerdir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2009/12973 E, 2011/14792 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalılardan TPE vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılardan TPE vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılardan TPE vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 09/03/2012 tarihinde oybirliğiyle karar verildi.
