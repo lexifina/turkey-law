@@ -1,0 +1,18 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/2176 E. , 2012/5939 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı ... Üniversitesinde öğrenci olup barınma ihtiyacını karşılamak için 2009-2010 öğrenim dönemi için davalı şirket ile yurt sözleşmesi imzaladığını, yurt ücreti olarak 10 ay boyunca, her ay için 365,00 TL ödemek şartı ile toplam 3650,00 TL tek senet düzenlediklerini, ancak davalının sözleşme hükümleri ile kararlaştırılan ve başlangıçta vaad ettikleri hizmetleri yerine getirmediklerini bu nedenle sözleşmeden cayıp yurttan ayrılmasına karşın başlangıçta imzalanan senet ile ilgili hakkında takip yapıldığını bu senetten kaynaklı yapılan takipde borçsuzluğunun tespitini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki 2012/2176-5939
+faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; kamu temel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sonan gerçek üye tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. 4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Somut olay değerlendirildiğinde davacı Tüketici ile davalı yurt hizmeti veren şirket arasında öğrenci yurdu sözleşmesinden kaynaklanan bir uyuşmazlık bulunduğu anlaşılmaktadır. Bu durumda davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak sözkonusu olmaz. Bu durumda mahkemece ...’da ayrı bir Tüketici Mahkemesi var ise görevsizlik kararı verilmesi, Ayrı bir tüketici mahkemesi bulunmuyorsa davaya bu sıfatla bakılması gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ : Birinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 40,90 TL temyiz hacının istek halinde iadesine, 09.03.2012 gününde oybirliğiyle karar verildi.
