@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2010/9149 E. , 2012/7748 K.
+
+"İçtihat Metni"
+
+Silah ruhsat süresi dolan ve bu sürede ruhsatını yeniletmeyen ...'ya ait silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle yapılan yargılama sonunda; müsadereye dair (ULUBEY/ORDU) Sulh Ceza Mahkemesinden verilen 25.06.2008 gün ve 2007/73 esas, 2008/24 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi ... tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 16.06.2012 günü daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Suç konusu olmayıp, suçta konusu kullanılmayan ve sahibi hakkında ceza davası açılmayıp bulundurulması, taşınması izne tabi bulunan eşyaların müsaderesine ilişkin sulh ceza hakimi tarafından CMK.nun 259. maddesi uyarınca verilen kararlar, duruşma yapılarak karar verilmesi yasa yolunu değiştirmeyeceğinden itiraza tabi olup temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 12.03.2012 gününde oybirliğiyle karar verildi.
