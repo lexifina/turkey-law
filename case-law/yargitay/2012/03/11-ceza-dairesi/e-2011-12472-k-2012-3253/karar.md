@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/12472 E. , 2012/3253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1- 2004 mali yılına ait eylemi nedeniyle; 213 sayılı VUK'nun 359/1-b, TCK.nun 62. maddeleri gereğince 15 ay hapis cezası,
+2- 2005 mali yılına ait eylemi nedeniyle; 213 sayılı VUK'nun 359/1-b, TCK.nun 62. maddeleri gereğince 15 ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ile sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-) Aynı takvim yılında birden fazla sahte fatura düzenleyen sanık hakkında teselsül hükmünün uygulanması gerekeceği de dikkate alınarak 2004 takvim yılında sahte fatura düzenlemek suçu yönünden 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp, cezaların kişiselleştirilmesinden sonra sonuç cezalar birbirleriyle karşılaştırılmak suretiyle lehe yasanın tespiti ile hapis cezasının ertelenmesi halinde 5237 sayılı TCK.nun 51/3. maddesinde öngörülen deneme süresi 765 sayılı TCK.nun 95. maddesinde öngörülen sürelerden daha az ise de; deneme süresinin iyi halli geçirilmesi halinde hükmolunan cezanın, 5237 sayılı TCK.nun 51/8. maddesine göre infaz edilmiş sayılacağı, 765 sayılı TCK.nun 95/2. maddesine göre ise, esasen vaki olmamış sayılacağından, 647 sayılı Yasanın 6. maddesi 765 sayılı TCK.nun 95/2. maddesiyle birlikte değerlendirildiğinde sonuçları itibariyle lehe olduğu da gözetilmeden 5237 sayılı TCK.nun lehe olduğunun kabulüyle yasal ve yeterli gerekçe gösterilmeyip denetime olanak vermeyecek şekilde yazılı biçimde hüküm kurulması,
+2-) Kendisini vekille temsil ettiren katılan idare lehine maktu vekalet ücretine hükmolunmaması,
+Yasaya aykırı, katılan idare vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12.03.2012 gününde oybirliğiyle karar verildi.
