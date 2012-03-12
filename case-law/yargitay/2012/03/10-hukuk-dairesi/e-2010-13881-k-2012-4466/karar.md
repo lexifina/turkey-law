@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13881 E. , 2012/4466 K.
+
+"İçtihat Metni"... (devredilen ... ) adına Av. ... ile 1-... adına Av. ... 2-... aralarındaki dava hakkında ... 12. İş Mahkemesi'nden verilen 21.06.2010 günlü ve ...sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ...'a, yaptırılacak zabıta araştırması ile belirlenen adresine; bu mümkün olmazsa, tespit edilirse adres kayıt sisteminde bulunan yerleşim yeri adresine; bunun da mümkün olmaması halinde, gazete ilanı yoluyla yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 12.03.2012 gününde oybirliğiyle karar verildi.
