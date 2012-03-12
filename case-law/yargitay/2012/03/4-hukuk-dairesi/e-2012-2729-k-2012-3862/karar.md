@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/2729 E. , 2012/3862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalı ... vdl. aleyhine 04/02/2005 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/12/2011 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, kararı davalılar temyiz etmiştir.
+Davacılar dava dilekçelerinde davalı ...'in haksız eylem faili olarak, anne ve babası olan diğer davalılar ... ve ...'ün ise çocuklarını iyi yetiştirmemelerinden dolayı M.K.'nun 369. maddesi gereğince sorumlu olduklarını ileri sürmüşlerdir. 4787 sayılı Aile Mahkemelerinin Kuruluş ve Yargılama Usullerine Dair Kanun'un 4/1. maddesi, 4721 sayılı Türk Medeni Kanunu'un üçüncü kısım hariç olmak üzere ikinci kitap (TMK md. 118-395, 5133 sayılı K.md.2) ile 03/12/2001 tarihli ve 4722 sayılı Türk Medeni Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanuna göre aile hukukundan doğan dava ve işlere aile mahkemesinde bakılacağını, geçici 1.maddesi de; sonuçlanmamış davaların yetkili ve görevli aile mahkemesine devredileceğini hükme bağlamıştır. Dava, Türk Medeni Kanunu'nun ikinci kitabında yer almaktadır. Bu haliyle uyuşmazlığın aile mahkemesinde çözümlenmesi gerekir.
+Şu durumda dava dilekçesinin görev yönünden reddi yerine işin esasının incelenerek karara bağlanması usul ve yasaya aykırı olup kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın gösterilen BOZULMASINA, bozma nedenine göre öteki yönlerin şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/03/2012 gününde oybirliğiyle karar verildi.
