@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/22227 E. , 2012/7352 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kırkağaç İcra Hukuk Mahkemesi
+TARİHİ : 24/05/2011
+NUMARASI : 2011/8-2011/24
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra mahkemesince, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tesbit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bir meskenin borçlunun haline uygun olup, olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı, kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Somut olayda, mahkemece mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda taşınmazın değerinin arsa payı dahil 55.000,00 TL olarak hesaplandığı, dört kişilik bir ailenin normal yaşam standartlarında yaşayabileceği şartlardaki bir evin 55.000,00- 60.000,00 TL civarında olacağı bildirilmiştir. Anılan rapor yukarıda yazılı ilkelere uygun inceleme yapılarak verilmediğinden hükme esas alınması doğru değildir. Mahkeme borçlunun haciz anında kanunen bakmakla yükümlü olduğu kişilerin kimler olduğu, bu kişiler adına kayıtlı taşınmaz olup olmadığı ve gelir durumları araştırılarak borçlunun sosyal ve ekonomik durumu da saptandıktan sonra, haline uygun, daha mütevazi semtlerde alabileceği meskenin değerinin belirlenmesi yoluna gidilmesi gerekirken eksik inceleme ile yazılı gerekçeyle haczin kaldırılması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 12.03.2012 gününde oybirliğiyle karar verildi.
