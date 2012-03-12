@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/14338 E. , 2012/4520 K.
+
+"İçtihat Metni"... adına ... ile 1-... 2-... 3-...adına ... adına ...aralarındaki dava hakkında ... verilen 07.06.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1-Dosya içeriğinde mevcut bulunan Gelir Bağlama Kararında, sigortalının 05.05.2003 tarihinde kontrol kaydı bulunmasına rağmen, kontrol kaydının sonucunun mahkemece araştırılmamış olduğu anlaşılmakla, kontrol muayenesi sonucu düzenlenen rapor uyarınca sürekli işgöremezlik oranının değiştirilmesine karar verilip verilmediği hususu Kurumdan sorularak, Kurumdan alınacak cevabi yazının eklendikten,
+2-Davaya konu iş kazası ile ilgili olarak... sayı ile açılan kamu davasının sonuçlanıp sonuçlanmadığının araştırılarak, sonuçlanması durumunda kesinleşme şerhini içerir vaziyette dosyanın ilgili mahkemeden celbi ile dosyaya eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.03.2012 gününde oybirliğiyle karar verildi.
