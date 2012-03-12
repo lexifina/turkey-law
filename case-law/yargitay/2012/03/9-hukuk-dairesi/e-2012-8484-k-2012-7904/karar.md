@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2012/8484 E. , 2012/7904 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı vekili, davacı işçinin toplu iş sözleşmesinden kaynaklanan ve ödenmeyen fark ücret, ikramiye, ilave tediye ve yemek yardımı alacaklarının davalı işverenden tahsiline karar verilmesini istemiştir.Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 12.03.2012 gününde oybirliği ile karar verildi.
