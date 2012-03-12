@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2010/14009 E. , 2012/4453 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkeme, davanın kabulüne karar vermiştir.
+Hükmün, davacı Kurum avukatı ile davalılardan .... avukatlarınca temyiz edilmesi üzerine davalının avukatının temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Hüküm İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm, 04.03.2010 tarihinde davacı avukatına tefhim edilmiş, temyiz ise 17.03.2010 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi geçmiştir.
+O hâlde, 01.06.1990 gün ve .... sayılı Yargıtay İçtihadı Birleştirme Kararı da gözönünde tutularak davacının avukatının temyiz dilekçesinin süre aşımı yönünden reddi cihetine gitmek gerekmiştir.
+Yukarda açıklanan nedenle davacı avukatının temyiz dilekçesinin süre aşımı yönünden REDDİNE;
+2-)Davalı ... avukatının temyiz itirazlarının incelenmesine gelince;
+Zorunlu mali sorumluluk sigortası; “Motorlu bir aracın karayolunda işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına, bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin, zarara uğrayan üçüncü kişilere karşı olan mali ve hukuki sorumluluğunu belli limitler dahilinde güvence altına almak” üzere oluşturulmuştur. Dolayısıyla sigorta şirketinin, zorunlu mali mesuliyet sigortası kapsamında Kurumun rücu alacağından sorumluluğu; kaza tarihi itibariyle geçerli olan poliçede yazılı sorumluluk limiti ile sınırlıdır. Sigorta şirketi tarafından, 2918 sayılı Yasa kapsamında poliçeye dayalı akdi sorumluluk nedeniyle poliçe limiti dahilinde, sigortalı ya da hak sahiplerine ödeme yapıldığının geçerli belgelerle kanıtlanması durumunda, sigorta şirketinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından, ödediği miktar oranında tazmin sorumluluğundan kurtulduğunun kabulü gereklidir.
+Eldeki davada, davalı ....'nin, davaya konu trafik kazasının meydana geldiği tarih itibariyle geçerli olan zorunlu mali mesuliyet sigortası poliçesindeki limitini, hak sahiplerine ödediğini ileri sürmesi karşısında, ödemeye yönelik belgelerin içeriği ve geçerliliği yönünde araştırma yapılarak, ödeme yapılıp yapılmadığı, yapılmışsa tarih ve miktarı yönünden dayanağı belgeler de getirtilerek, hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan ..... avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan Ak Sigorta A.Ş.'ye iadesine, 12.03.2012 gününde oybirliğiyle karar verildi.
