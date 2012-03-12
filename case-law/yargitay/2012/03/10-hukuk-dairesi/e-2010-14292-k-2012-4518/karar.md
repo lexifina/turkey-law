@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14292 E. , 2012/4518 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında...Mahkemesi'nden verilen 04.03.2010 günlü ve 479/190 sayılı hükmün temyizen incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dosya içeriğinde mevcut bulunan... sigortalının 01.04.2006 tarihinde kontrol kaydı bulunmasına rağmen, kontrol kaydının sonucunun mahkemece araştırılmamış olduğu anlaşılmakla, kontrol muayenesi sonucu düzenlenen rapor uyarınca sürekli işgöremezlik oranının değiştirilmesine karar verilip verilmediği hususunun Kurumdan sorularak, Kurumdan alınacak cevabi yazının eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, tarafların temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.03.2012 gününde oybirliğiyle karar verildi.
