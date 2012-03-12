@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/13711 E. , 2012/3268 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak ve düzenlemek
+HÜKÜM : Beraat
+
+Katılan vekilinin 01.12.2012 havale tarihli dilekçesi içeriğinden temyizin 2001, 2002, 2004 takvim yıllarında verilen hükümlere yönelik olduğu anlaşılmakla yapılan incelemede:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanıklara yüklenen “sahte fatura kullanmak ve düzenlemek” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının; 2001-2002 takvim yıllarında sahte fatura kullanmak suçu yönünden suç tarihlerinden, aynı Yasanın 102/4. maddesinde yazılı zamanaşımının ise 2004 takvim yılında sahte fatura düzenlemek suçu yönünden kesici son işlem olan 07.03.2007 sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak, gerçekleşen zamanaşımı nedeniyle 2001-2002 takvim yıllarında sahte fatura kullanmak suçlarının 765 sayılı TCK'nun 102/4 ve 104/2, 2004 takvim yılında sahte fatura düzenlemek suçunun ise anılan Yasanın 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 12.03.2012 gününde oybirliği ile karar verildi.
