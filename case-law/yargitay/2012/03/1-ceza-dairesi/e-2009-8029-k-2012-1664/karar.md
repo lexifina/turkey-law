@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/8029 E. , 2012/1664 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Öldürmeye teşebbüs etmek, hakaret, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 5237 sy. TCK'nun 81, 35, 125/1-4, 62, 53, 58, 6136 SK'nun 13/1 md uyarınca; 10 yıl 10 ay hp, 5 ay 25 gün hp, 1 yıl 3 ay hp, 1.000 TL adli para cezaları ile cezalandırılmasına,
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ... 'nin kasten öldürmeye teşebbüs, alenen hakaret ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafinin suç niteliğine, teşebbüsün derecesine, haksız tahrikin varlığına, verilen cezaların ertelenmesi ve CMK'nun 231. maddesinin uygulanması gerektiğine, vesaireye yönelen, Cumhuriyet Savcısının yetersiz gerekçeyle verilen cezalarda haksız tahrik indiriminin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kurulan hükümlerde sanığın Yeşilova Sulh Ceza Mahkemesi'nin 25-93 sayılı, 5237 sayılı TCK'nun 179/1-2, 50 ve 52. maddeleri uyarınca aldığı 1000 TL. adli para cezasından ibaret mahkumiyetine ilişkin tekerrüre esas olmayan ilamı dikkate alınarak hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak, tekerrüre ilişkin kısımların hüküm fıkrasından çıkartılmasına karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık ... 'nin tahliye talebinin reddine, 12/03/2012 gününde oybirliği ile karar verildi.
