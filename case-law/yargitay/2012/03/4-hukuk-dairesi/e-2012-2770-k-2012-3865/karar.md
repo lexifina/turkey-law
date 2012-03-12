@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/2770 E. , 2012/3865 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/05/2011 gününde verilen dilekçe ile tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; görevsizliğe dair verilen 20/12/2011 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve görevsizliğe dair işlerde duruşma yapılmayacağından istemin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, Cumhuriyet Savcısı olan davalının hukuki sorumluluğu nedeniyle tespit istemine ilişkindir. Mahkemece, yazılı biçimde karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+"Bazı Kanunlarda Değişiklik Yapılmasına Dair" 6110 sayılı Yasa 14/02/2011 tarihli Resmi Gazete'de yayımlanmak suretiyle yürürlüğe girmiştir. 6110 sayılı Yasa'nın 12. maddesi ile 2802 sayılı Hakimler ve Savcılar Kanunu'na 93/A maddesi eklenmiş ve Cumhuriyet Savcılarının da, hakimlerin hukuki sorumluluğuna ilişkin kurallara tabi olduğu; Yasa'nın Geçici 2. maddesinde ise, tazminat davasının ilgili hukuk dairesinde açılacağı düzenlenmiştir. Yine, yargılama aşamasında ve 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 47. maddesinde de, tazminat davasının Yargıtay'ın ilgili hukuk dairesinde açılacağı belirtilmiştir.
+Mahkemece, açıklanan yasal düzenlemeler uyarınca bir karar verilmesi gerekir.Hüküm, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/03/2012 gününde oybirliğiyle karar verildi.
