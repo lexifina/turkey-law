@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/597 E. , 2012/3289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin mahallinde 21.09.2005 olarak düzeltilmesi mümkün görülmüştür.
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen “...” hakkında düzenlenen 28.07.2005 tarih ve VDNR-2005-616/15 sayılı vergi tekniği raporu ve ekleri dosyaya getirtilip, ... hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmış ise akibeti araştırılıp bu dava ile birleştirilememesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, gerektiğinde faturaları düzenleyen mükellef ile sanığın yetkilisi olduğu işyerine ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.03.2012 gününde oybirliği ile karar verildi.
