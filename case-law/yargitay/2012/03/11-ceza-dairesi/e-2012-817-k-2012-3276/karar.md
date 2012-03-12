@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/817 E. , 2012/3276 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK'nun 62, 52/2-4, 58 maddeleri gereğince 7300 TL adli para cezası, mükerrirlere özgü infaz rejimi uygulanması
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCY.nın 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrirler hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı öngörülmektedir. Aynı yasanın 7. fıkrası uyarınca da hükümlülük kararında bu durumun belirtilmesi gerekmektedir.
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Kanunun 108. maddesinde ise yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda herhangi bir düzenleme bulunmamaktadır. 5275 sayılı Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan “adli para cezasının” infazına ilişkin bir düzenlemeye yer verilmemiştir.
+Bu durumda, 5237 sayılı Kanunun 58, 5275 sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında adli para cezasına hükmedildiği için, hükümlülük kararında, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağının belirtilemeyeceği sonucu ortaya çıkmaktadır.
+Yukarıda açıklanan nedenlerle sanık hakkında hükmolunan cezanın niteliği itibariyle 5237 sayılı Kanunun 58. maddesinin 6. fıkrası uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı Yasanın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılarak, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,12.03.2012 gününde oybirliğiyle karar verildi.
