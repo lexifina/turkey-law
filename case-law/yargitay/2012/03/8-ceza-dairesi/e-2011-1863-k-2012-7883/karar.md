@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2011/1863 E. , 2012/7883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma ve kasten yaralama
+HÜKÜM : Kişiyi hürriyetinden yoksun kılma suçundan beraatine;
+Kasten yaralama suçundan hükümlülüğüne
+
+Gereği görüşülüp düşünüldü:
+
+UYAP ortamından alınan nüfus kayıt örneğine göre sanığın hükümden sonra 26.11.2009 tarihinde öldüğünün anlaşılması karşısında, sanık hakkında açılan kamu davasının 5237 sayılı TCK.nun 64. maddesi gereğince düşürülmesine karar verilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkında açılan kamu davasının sanığın vefatı nedeniyle 5237 sayılı TCK.nun 64/1. maddesi gereğince (DÜŞÜRÜLMESİNE), 12.03.2012 gününde oybirliğiyle karar verildi.
