@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/770 E. , 2012/3244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : VUK'nun 359/b, 62 ve 53 . maddelerinin uygulanması ile 2 yıl 6 ay hapis cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.
+
+Katılan idare vekilinin 25 Mayıs 2009 havale tarihli dilekçe ile Baş Hukuk Müşavirliği ve Muhakemat Müdürlüğünün 13.05.2009 tarih, 17724 sayılı yazısına istinaden temyiz isteminden vazgeçtiği anlaşılmakla sanık ... müdafiinin temyizine hasren yapılan incelemede;
+Sanık ... hakkında 213 sayılı Yasanın 367. maddesi gereğince dava şartı olan mütalaa alınmadan açılan kamu davasına devamla yazılı şekilde mahkumiyetine hükmolunması yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.07.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık ... hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 12.03.2012 gününde oybirliğiyle karar verildi.
