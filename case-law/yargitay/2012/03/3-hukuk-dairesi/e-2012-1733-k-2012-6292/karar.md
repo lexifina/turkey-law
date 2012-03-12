@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2012/1733 E. , 2012/6292 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde Olağanüstü Toplu Yap.Kat Malikleri Kurulu toplantısında alınan seçime ilişkin kararların iptali ile yönetim evraklarının iadesi istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava, kat malikleri olağanüstü genel kurul toplantısında gündem dışı konularda alınan kararların iptali ile el konulan yönetime ait belgelerin iadesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Davaya konu yer birden fazla parsel üzerinde kurulu olup, Kat Mülkiyeti Kanununda Değişiklik Yapılmasına İlişkin 5711 Sayılı Kanunun 22.maddesi ile değişik Kat Mülkiyeti Kanununun 66 ve devamı Maddelerinde Düzenlenen Toplu Yapılara İlişkin Özel Hükümler uyarınca sitede, davaya konu toplantıda alınan karar ile Toplu Yapı Yönetimine geçildiği, bu haliyle uyuşmazlığın toplantı tarihindeki mevcut duruma göre değerlendirilmesi gerektiği dosya kapsamından anlaşılmaktadır.
+HUMK. nun 8.maddesinde Sulh Hukuk Mahkemesinin genel olarak bakabileceği davalar gösterilmiştir. Dava, niteliği itibariyle bu madde kapsamında olmadığı gibi, uyuşmazlık Kat Mülkiyeti Kanununun uygulanmasından doğmadığı için anılan kanunun 33 ve Ek–1. maddesi uyarınca Sulh Hukuk Mahkemesinin bakacağı davalardan da değildir.
+Bu durumda uyuşmazlığın Kat Mülkiyeti Kanunu hükümlerine göre değil, genel hükümlere göre çözümü gerekmekte olup, görev hususunun da genel hükümlere göre belirlenmesi gerekmektedir.
+Özel bir kanun hükmü ile açıkça Sulh Hukuk Mahkemesinde görüleceği düzenlenmeyen ve konusu para ile ölçülemeyen bütün dava ve işler genel görevli hukuk mahkemesi olan Asliye Hukuk Mahkemesinde görülürler.O halde, mahkemece davanın Asliye Hukuk Mahkemesinin görevine girdiği gözetilerek görevsizlik kararı verilmesi gerekirken, davanın esası hakkında hüküm tesisi doğru olmayıp, bozmayı gerektirmiştir. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 12.03.2012 gününde oybirliğiyle karar verildi
