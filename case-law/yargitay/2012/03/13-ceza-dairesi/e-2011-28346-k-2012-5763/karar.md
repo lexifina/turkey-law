@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/28346 E. , 2012/5763 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, sanık hakkındaki usul ve yasaya uygun bulunan hükmün isteme uygun olarak ONANMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
