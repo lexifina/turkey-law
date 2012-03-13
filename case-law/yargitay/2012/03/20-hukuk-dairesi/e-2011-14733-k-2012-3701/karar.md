@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/14733 E. , 2012/3701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının beyanlar hanesindeki şerhin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, ... köyü 684 parsel sayılı 5513 m² yüzölçümündeki taşınmazın “6831 sayılı Yasanın 2. maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan sahada kalmaktadır” şerhi ile tapuda adına kayıtlı olduğunu belirterek, asliye hukuk mahkemesinin 2000/188 E – 2001/295 K sayılı karar ile Hazinenin 2. madde savına dayalı açtığı tapu iptal ve tescil davasının reddedildiği iddiasıyla beyanlar hanesindeki şerhin silinmesini istemiştir. Mahkemece davanın KABULÜNE ve dava konusu 684 parsel üzerindeki “6831 sayılı Yasanın 2. maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan sahada kalmaktadır” şerhinin silinmesine karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, tapu kaydının beyanlar hanesindeki şerhin silinmesine ilişkindir..
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 3116 sayılı Yasaya göre 1942 yılında yapılıp kesinleşen orman kadastrosu, daha sonra 1744 sayılı Yasaya göre 1979 yılında yapılıp kesinleşen aplikasyon ve 2. madde uygulaması ile 3302 sayılı Yasaya göre 1986 yılında yapılıp kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+Yörede genel arazi kadastrosu işlemi 13.11.1953 tarihinde yapılıp 12.02.1954 - 15.03.1954 tarihleri arasında ilan edilerek kesinleşmiş, taşınmaz 106 parsel sayısı ile Kasım 1950 tarih 278 sıra sayılı tapu kaydı dayanak alınarak tespit ve tescil edilmiş, 1956 yılında yapılan ifraz ile 295 parsel numarası almış, 1977 yılında yapılan ifraz ile de 684 parsel numarası tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve Yargıtay 1. Hukuk Dairesinin 01.11.2002 gün 2002/9814 -12038 sayılı kararı ile onanarak kesinleşen asliye hukuk mahkemesinin 18.10.2001 gün 2000/188 - 295 karar sayılı kararı ile dava konusu taşınmazın 1744 sayılı Yasayla değişik 6831 sayılı Yasanın 2. maddesi gereğince tapu sahipleri adına orman dışına çıkarıldığının belirlendiğine ve bu kararın taraflar arasında kesin hüküm oluşturduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla 1086 sayılı H.Y.U.Y.nın 438. maddesi gereğince ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 13/03/2012 gününde oybirliği ile karar verildi.
