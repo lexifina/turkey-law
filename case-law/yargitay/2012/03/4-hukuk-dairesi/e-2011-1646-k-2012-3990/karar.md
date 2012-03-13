@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/1646 E. , 2012/3990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl. vekili Avukat ... tarafından, davalılar ... Sigorta A.Ş. vdl. aleyhine 26/11/2007-18/09/2009 gününde verilen dilekçe ile asıl ve birleşen davada trafik kazasından kaynaklanan desteğin ölümü nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın davalı ...Ş. yönünden reddine, diğer davalılar yönünden kısmen kabulüne dair verilen 08/06/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili; duruşmasız olarak davalı ... tarafından süresi içinde istenilmekle, daha önceden belirlenen 13/03/2012 duruşma günü için yapılan tebligat üzerine taraflardan kemsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/03/2012 gününde oybirliğiyle karar verildi.
