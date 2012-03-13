@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/15688 E. , 2012/4683 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... 3-... 4-... adlarına Av. ... arasındaki dava hakkında ... Mahkemesinden verilen 21.09.2010 günlü ve .... sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1- Davalıların 04.08.2004 tarihinde ölen murisleri olup, 01.03.2003 – 22.08.2004 tarihleri arası dönem için yersiz olarak ödendiği belirtilen aylıkları (dosya kapsamından ... nolu sicil dosyasından ödenen maluliyet aylığı olduğu anlaşılmaktadır) istirdada konu yapılan...., Kurum nezdindeki tüm şahsi sigorta dosyaları (506, 1479, 2926 vs. tamamı) getirtilip;
+2- Hükmün tefhimi yetersiz olup; gerekçeli kararın, davalıların vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 13.03.2012 gününde oybirliğiyle karar verildi.
