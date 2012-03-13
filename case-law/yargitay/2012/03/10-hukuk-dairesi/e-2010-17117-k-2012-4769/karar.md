@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/17117 E. , 2012/4769 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... aralarındaki dava hakkında ... 6. İş Mahkemesi tarafından verilen 01.12.2010 günlü ve 16/731 sayılı hükmün temyizen incelenmesi davalılardan ... Başkanlığı vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Aleyhine hüküm kurulan davalı işveren “...”ne daha önce usulen yapılmış bir tebligat bulunmamasına rağmen 7201 sayılı Yasanın 35. maddesine göre yapılan gıyabi karar tebliğ edilmesi isabetsiz görülmüştür.
+Bu nedenle, anılan davalıya yöntemince gerekçeli karar tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ... Başkanlığı avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 13.03.2012 gününde oybirliğiyle karar verildi.
