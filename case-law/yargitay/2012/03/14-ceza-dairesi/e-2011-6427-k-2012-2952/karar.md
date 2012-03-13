@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6427 E. , 2012/2952 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanık ...'un yapılan yargılaması sonunda; beraatine dair Şanlıurfa 2. Sulh Ceza Mahkemesinden verilen 19.03.2008 gün ve 2007/198 Esas, 2008/232 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama aşamasında müştekiler ve olaya şahit olduğu bildirilen bölük komutanı Yüzbaşı ... dinlenmeden, nöbetçi askerlere nöbet saatlerinin farklılığı nedeni ile ifadeleri ve nöbet zamanı farkı arasındaki çelişkiler açıklattırılmadan, maddi gerçeğin ortaya çıkmasını sağlayacak keşif ve yüzleştirme yapılmadan eksik araştırma ile beraat hükmü verilmesi,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
