@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/9956 E. , 2012/5670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, hırsızlık malı satın alma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Hükümlü ... hakkında kurulan hükmün temyiz incelemesinde:
+Hükümlü ... hakkında kurulan Sinanpaşa Asliye Ceza Mahkemesinin 24.03.2005 günlü, 2004/174 ve 2005/44 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere, adı geçen hükümlü hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep halinde yada resen uyarlama yargılaması yapılmasının mümkün olduğu, hükümlü hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün sanık tarafından temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığınca 20.09.2005 günlü yazısı ile lehe Yasa değerlendirmesi yapılmak üzere iade edilmesi sonrasında dosyanın yeniden ele alınıp hükümlü ... hakkında yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, hükümlü ...'in yeniden kurulan hükme yönelik temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlü hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE,
+II-Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince:
+Sanığa yüklenen ve 765 sayılı TCK'nın 492/1 maddesine uyan suçun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 102/4. maddesinde öngörülen 5 yıllık zamanaşımının, sanık hakkında hükümlülük kararının verildiği 13/04/2006 ile inceleme tarihleri arasında geçmiş bulunması ve bu süre içerisinde zamanaşımını kesen herhangi bir işlem yapılmamış olması,
+Bozmayı gerektirmiş, sanık müdafii ve üst Cumhuriyet Savcısının temyiz itirazı ve tebliğnamedeki düşünce yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK.nun 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 13.03.2012 tarihinde oybirliğiyle karar verildi.
