@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20262 E. , 2012/2977 K.
+
+"İçtihat Metni"Sarkıntılık suçundan hükümlü ...'ın hakkında CMK.nın 231. maddesinin uygulanıp uygulanamayacağı ile ilgili olarak bozma üzerine yapılan yargılaması sonunda; uyarlama talebinin reddine ve hükmün açıklanmasının geri bırakılmasına yer olmadığına dair, Denizli 2. Ağır Ceza Mahkemesinden verilen 03.03.2011 gün ve 2011/32 Esas, 2011/74 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın sabıka kaydına nazaran tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Gerekçesi gösterilmek suretiyle, 5237 sayılı Kanunun lehe hükümlerinin uygulanması talebinin reddine, 765 sayılı Kanuna göre verilip kesinleşen hükmün lehe olması nedeniyle aynen infazına ve hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar usûl ve kanuna uygun olduğundan, hükümlü müdafiin temyiz itirazlarının reddiyle, kararın ONANMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
