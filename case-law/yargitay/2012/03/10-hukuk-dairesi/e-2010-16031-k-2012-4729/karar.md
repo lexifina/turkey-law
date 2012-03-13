@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16031 E. , 2012/4729 K.
+
+"İçtihat Metni"... adına Av. ... ile ...adına Av. ... arasındaki dava hakkında.... verilen 15.09.2010 günlü ve 343/350 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Zararlandırıcı sigorta olayında ölen sigortalının hak sahiplerine bağlanan gelirlerin ilk peşin değerinin (dosya içeriğinde mevcut tablolarda 506 sayılı Yasanın 92.maddesinin de uygulanmış olduğu anlaşılmakla ve yine tablonun sonunda yer alan toplam miktarın yanlış hesaplanmış olduğu gözetilerek) Kurumdan sorularak, alınacak cevabi yazı eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 13.03.2012 gününde oybirliğiyle karar verildi.
