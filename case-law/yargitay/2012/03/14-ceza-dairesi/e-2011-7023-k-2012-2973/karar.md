@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7023 E. , 2012/2973 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; beraatlerine dair Kırıkkale 2. Asliye Ceza Mahkemesinden verilen 10.04.2008 gün ve 2006/681 Esas, 2008/204 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama aşamasında müşteki vekili şikayetçi olduğuna ilişkin bir beyanda bulunmayıp katılan sıfatını almadığından, hükmü temyize ... bulunmaması nedeniyle müşteki vekilinin temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 13.03.2012 tarihinde oybirliğiyle karar verildi.
