@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2011/13286 E. , 2012/2847 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAZMİNAT
+
+Taraflar arasında görülen davada;
+Davacılar, maliki oldukları 1173 parsel sayılı taşınmazın 3621 Sayılı Yasa uyarınca tapu kaydının iptali ile kütükten terkin edildiğini, uğranılan zararın karşılanması gerektiğini ileri sürerek tazminat isteğinde bulunmuşlardır.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, mülkiyet hakkı sona erdirilen davacılara tazmini nitelikte bedel ödenmesi gerektiğinden davanın kısmen kabulüne karar verilmiştir.
+Karar, davalı Hazine vekilince süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 13.3.2012 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avuka...u geldi, davetiye tebliğine rağmen temyiz edilenler vekili Avukat gelmedi, yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; Hazinenin temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince Hazineden harç alınmasına yer olmadığına, 13.3.2012 tarihinde oybirliğiyle karar verildi.
