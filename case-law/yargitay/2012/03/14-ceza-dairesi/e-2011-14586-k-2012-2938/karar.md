@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14586 E. , 2012/2938 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçlarından mahkûmiyetlerine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 13.11.2008 gün ve 2008/83 Esas, 2008/416 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii, sanık ... ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, yerinde görülmeyen sanık ... müdafii, sanık ... ve katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
