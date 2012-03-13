@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/12365 E. , 2012/4730 K.
+
+"İçtihat Metni" ... adına Av. ... ve ... mirasçıları arasındaki dava hakkında.... tarafından İş Mahkemesi sıfatıyla verilen 09.04.2008 günlü ve 1/84 sayılı hükmün, bir kısım davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ... ve .... tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ( 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13.03.2012 gününde oybirliğiyle karar verildi.
