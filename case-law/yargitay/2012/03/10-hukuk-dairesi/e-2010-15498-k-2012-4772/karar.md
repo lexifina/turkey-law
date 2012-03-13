@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15498 E. , 2012/4772 K.
+
+"İçtihat Metni"... adına ... ile ... (... İnş.) aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 08.06.2010 günlü ve 592/488 sayılı hükmün temyizen incelenmesi davacı Kurum vekili ve davalı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davacı Kurumun temyiz talebinin reddine dair 18.08.2010 tarihli ek kararın anılan davacıya tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, ileri sürülen temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 13.03.2012 gününde oybirliğiyle karar verildi.
