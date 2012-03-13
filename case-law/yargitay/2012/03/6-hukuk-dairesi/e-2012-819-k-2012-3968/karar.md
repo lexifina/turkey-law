@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/819 E. , 2012/3968 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye - Kira Alacağı
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye-kira alacağı davasına dair kararın temyiz incelemesi duruşmalı olarak davalı ve davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili Av.... ve davalı vekili Av.... geldiler. Hazır bulunanların sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına ve delillerin takdirinde de bir isabetsizlik bulunmamasına ve mahkemece itibar edilen 14.04.2007 düzenleme tarihli belgenin bozma ilamından önce davalının delilleri arasında yer alıp bozmadan sonra aslının sunulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan hükmün ONANMASINA ve Yargıtay duruşması için kendisini vekille temsil ettiren davalı yararına takdir olunan 900.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, keza Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir olunan 900.-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı temyiz giderlerinin temyiz edenlerden alınmasına 13.03.2012 tarihinde oybirliğiyle karar verildi.
