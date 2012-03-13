@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1714 E. , 2012/1695 K.
+
+"İçtihat Metni"
+Dava, akaryakıt istasyonunda davalıların bağlantılı olduğu aracın yanarak patlaması sonucu oluşan maddi ve manevi tazminat istemine ilişkindir. Davacı ... tacir değildir. Davada diğer zararlar yanında bedeni nitelikteki işgöremezlik zararı ile tedavi giderlerinin de tahsili istenmiş, mahkemece bu zararlar da hüküm altına alınmıştır.
+Dairemiz trafik kazalarından kaynaklananlar hariç tacirler arasındaki haksız fiilden kaynaklanan tazminat davaları sonunda verilen hükümlerin temyiz incelemesini yapmakla görevlidir. Bedeni zararlar ve tedavi giderleri Dairemizin görevi dışındadır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
