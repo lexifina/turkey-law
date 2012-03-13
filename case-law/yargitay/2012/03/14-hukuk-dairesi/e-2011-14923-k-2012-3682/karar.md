@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2011/14923 E. , 2012/3682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 15.05.2009 gününde verilen dilekçe ile ipoteğin kaldırılması istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 21.01.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... Hurda ve Nakliye Tic. Ltd. Şti. vekili ve duruşmasız olarak diğer davalılar vekili tarafından istenilmekle, tayin olunan 13.03.2012 günü için yapılan tebligat üzerine temyiz eden davalılar gelmedi. Karşı taraftan davacı vekili Av. Bilgehan Beyoğlu geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 900 TL Yargıtay duruşma vekalet ücretinin davalılardan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 13.03.2012 tarihinde oybirliği ile karar verildi.
