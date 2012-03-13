@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2012/5690 E. , 2012/7584 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Büyükçekmece 1. İcra Hukuk Mahkemesi
+TARİHİ : 07/12/2010
+NUMARASI : 2009/2401-2010/1959
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu şirkete satış ilanının 7201 Sayılı Tebligat Kanunu’nun 21. maddesi uygulanmak suretiyle tebliğ edilmek istenildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 21. maddesine göre; "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+Hükmi şahıslar adına ve bunların ticaret sicilinde yazılı adreslerine gönderilen tebligatların 7201 Sayılı kanunun 21. maddesine göre yapılmış olması halinde tebliğ memurunun Tüzüğün 28. maddesindeki koşulları araştırması gerekli değildir. Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin belirlenmesi ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tesbit edilmesi gerçek kişiler yönünden zorunlu olup, hükmi şahısların sıfatı ve niteliği itibariyle böyle bir araştırmanın yapılmamış olması, tebligatın usulsüzlüğü sonucunu doğurmaz.
+Somut satış ilanının borçlu ... 7201 Sayılı kanunun 21. maddesine göre tebliğ edildiği, ancak tebliğ evrakında muhtarın imzasının bulunmadığı görülmüştür. Bu nedenle anılan tebliğ işlemi 7201 Sayılı kanunun 21. maddesine aykırı olduğundan, usulsüzdür.
+Öte yandan, 7201 Sayılı Tebligat Kanunu'nun 23. maddesinin 19.03.2003 gün ve 4829 Sayılı Kanunla yapılan değişik 8. bendi gereğince "tebliğ evrakı kime tebliğ edilmişse onun imzası ile tebliğ memurunun adı, soyadı ve imzasının" tebliğ evrakında bulunması gerekmektedir (HGK. nun 08.10.2008 tarih ve 2008/12-536 E. - 2008/574 K. sayılı kararı). Diğer borçlu ... gönderilen satış ilanına ilişkin tebligat evrakının incelenmesinde tebliğ memurunun adı ve soyadının yazılı olmadığı belirlenmiş olmakla, adı geçen borçluya yapılan satış ilan tebliğ işlemi de usulsüzdür.
+İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi ise başlı başına ihalenin feshi sebebidir.
+O halde mahkemece, açıklanan nedenlerle borçluların şikayetinin kabulü ile ihalenin feshine karar verilmesi gerekirken istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 13/03/2012 gününde oybirliğiyle karar verildi.
