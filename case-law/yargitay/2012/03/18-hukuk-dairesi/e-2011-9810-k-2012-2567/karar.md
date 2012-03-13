@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/9810 E. , 2012/2567 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava dilekçesinde, vakfın feshine karar verilmesi, birleşen dava dilekçesinde ise dava konusu vakfın 17.12.2007 günlü temsilciler meclisinde alınan kararların iptali ile vakfa kayyum atanması istenilmiştir. Mahkemece asıl davanın reddine, birleşen davanın kısmen kabulüne karar verilmiş, hükmün temyiz incelemesi her iki davanın da taraflar vekilince, incelemenin duruşmalı olarak yapılması ise asıl davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı-birleşen dava davalısı vekilleri Av...., Av...., birleşen dava davacıları vekili Av.... ile aleyhine temyiz olunan Vakıflar Bölge Müdürlüğü vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Asıl dava yönünden yapılan temyiz incelemesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA,
+2-Birleşen dava yönünden yapılan temyiz incelemesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacılar vekili dava konusu ... Temsilciler Kurulunun 17.12.2007 günlü toplantısında alınan kararların iptalini istemiş, mahkemece temsilciler kurulunun vakfın feshine yönelik 6 numaralı kararın iptaline karar verilmiştir. Dava konusu vakfın temsilciler kurulu toplantısında vakfın feshinin gerçekleştirilmesi için vakıf senedinin 35. maddesi uyarınca tasfiye kurulu oluşturulmuş olup vakfın feshi kararının iptal edilmesi karşısında uygulamada tereddüt ve çelişki oluşturması nedeniyle toplantıda alınan 10 numaralı kararın da iptal edilmesi gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen birleşen davanın davacıları yararına takdir edilen 900,00 TL. vekalet ücretinin davalıdan alınarak birleşen davada davacı taraflara verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 13.03.2012 gününde oybirliğiyle karar verildi.
