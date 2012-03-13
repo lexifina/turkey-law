@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7706 E. , 2012/1738 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti ve tapu kaydının beyanlar hanesine şerh verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, dava konusu taşınmazın tespitinin kesinleştiği tarih ile davanın açıldığı tarih arasında 3402 sayılı Yasa'nın 12/3 maddesinde belirtilen on yıllık hak düşürücü sürenin geçtiğinin belirlenmiş olmasına, kadastro tespit gününden sonra meydana getirilen muhdesatlar yönünden ise ortaklığın giderilmesi davası ve kamulaştırma işlemi bulunmadığı gözetildiğinde dava açmakta hukuki yararın bulunmamasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 16,25 TL harcın davacılardan alınmasına, 13.03.2012 gününde oybirliği ile karar verildi.
