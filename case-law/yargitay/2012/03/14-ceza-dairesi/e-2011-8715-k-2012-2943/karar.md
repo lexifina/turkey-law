@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8715 E. , 2012/2943 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan makûmiyetine dair Sakarya 2. Sulh Ceza Mahkemesinden verilen 03.11.2008 gün ve 2006/811 Esas, 2008/919 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, katılanların ve tanıkların beyanları ve dosya içeriğinden süreklilik arz edecek şekilde evinin içerisinde ve bahçesinde etraftan görülecek şekilde çırıl çıplak vaziyette alenen dolaşması şeklinde gerçekleşen eylemlerinde doğrudan bir kişiyi hedef aldığı sabit olmadığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir,
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.03.2012 tarihinde oybirliğiyle karar verildi.
