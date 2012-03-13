@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2011/23288 E. , 2012/7791 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 8. İcra Hukuk Mahkemesi
+TARİHİ : 22/06/2011
+NUMARASI : 2010/3069-2011/816
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK'nun 82/12. maddesi borçlunun haline münasip evini haczi caiz olmayan mallar arasında saymıştır. Evden maksat, mahalli örf ve adete göre mesken olarak kullanılmaya elverişli olan yerlerdir. Bir meskenin, borçlunun haline münasip evi olup olmadığı, borçlunun haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki aile terimi geniş anlamda olup, borçlu ile bir çatı altında birlikte yaşayan ve borçlunun bakmakla yükümlü olduğu kimseleri de kapsamaktadır.
+Borçlunun sahip bulunduğu evin kıymeti, kendi ihtiyacına cevap verecek normal bir ev bedelinden fazla ise, o zaman bu ev haczedilerek satılır. Elde edilen bedelden ilk önce, borçluya haline münasip bir ev alabileceği kadar para bırakılır, artan para ise alacaklılara ödenir.
+İİK'nun 53/2 maddesinde; "İcra takibi sırasında borçlu öldüğünde tereke henüz taksim edilmemiş veya resmi tasfiyeye tabi tutulmamış, yahut mirasçılar arasında aile şirketi tesis olunmamışsa, borçlu hayatta olsaydı hangi usul tatbik olunacak idi ise terekeye karşı ona göre takip devam eder." hükmü getirilmiştir.
+Borçlunun ölümü ile İİK. nun 53.maddesi uyarınca alacaklı tarafından takibin mirasçılara yöneltilmesi ve bu konuda muhtıra tebliğinden sonra, mirasçılar haczin kendilerine tebliği tarihinden ya da öğrenmeleri halinde bu tarihten itibaren İİK. nun 16/1.maddesinde ön görülen yasal yedi günlük sürede İİK. nun 82/12.maddesi uyarınca haczedilmezlik şikayetinde bulunabileceklerdir.
+Mirası reddetmemiş mirasçılar hacizli meskende elbirliği halinde malik olup, her bir mirasçı, başkaca meskeni bulunmazsa ve bu hissenin tahmini bedeli, borçlunun hali ile mütenasip bir ev alması için gereken paradan fazla değil ise, bu hisse üzerinde meskeniyet iddiasında bulunabilir. Hissenin satışı neticesinde elde edilecek para, mirasçının alacağı ev bedelinden daha fazla ise, o takdirde hisse İİK'nun 121. maddesine göre satılır ve bedelinden, mirasçının hali ile mütenasip ev alabilmesi için gerekli miktar kendisine verildikten sonra, kalan para alacaklılara ödenir. Ancak her bir mirasçının sosyal ve ekonomik durumu, aile efradı ile bakmakla yükümlü olduğu kişiler borçlu muristen farklıdır. Meskeniyet iddiasına hakkı bulunan mirasçıların, bu iddialarını şikayet yolu ile ayrıca mahkeme önüne getirmeleri gerekir.
+Somut olayda, meskeniyet iddiasına hakkı bulunan mirasçılar, bu iddialarını şikayet yolu ile ayrıca mahkeme önüne getirmişlerdir, yukarıda açıklanan nedenlerle işin esasının incelenmesi gerekirken yazılı gerekçe ile şikayetin reddi isabetsizdir.
+SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 13/03/2012 gününde oybirliğiyle karar verildi.
