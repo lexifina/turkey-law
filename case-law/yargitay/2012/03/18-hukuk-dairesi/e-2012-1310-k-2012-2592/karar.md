@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/1310 E. , 2012/2592 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Yön. aralarındaki kat malikleri kurul kararının iptali davasına dair Büyükçekmece Sulh Hukuk Mahkemesinden verilen 09.07.2010 günlü ve 2009/2798-2010/1766 sayılı hükmün bozulması hakkında Dairece verilen 22.09.2011 günlü ve 2011/4915-9120 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, takdiren 203,00 TL. para cezası ile aşağıda yazılı bakiye karar düzeltme red harcının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 13.03.2012 gününde oybirliğiyle karar verildi.
