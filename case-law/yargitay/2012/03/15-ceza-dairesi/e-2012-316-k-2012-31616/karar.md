@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/316 E. , 2012/31616 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi İhmal, Nitelikli Dolandırıcılık
+HÜKÜM : Mahkumiyet-Ortadan Kaldırma
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay 4. Ceza Dairesinin 22.11.2011 gün, 2011/18387-21951 sayılı Görevsizlik kararında da belirtildiği üzere sanık ... hakkında ... Ağır Ceza Mahkemesi tarafından 04.02.2011 tarihinde verilen 2011/22-10 sayılı kararda hakkında Görevi İhmal Suçundan açılan bir davanın bulunduğu, 2003 yılında işlendiği iddia edilen bu fiilden dolayı mahkemenin 7 yıl 6 aylık zamanaşımının dolması nedeni ile 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri gereğince kamu davasının ortadan kaldırılmasına karar verildiği, dosyanın temyiz edilmesi üzerine Yargıtay'a geldiği, sanık ... hakkında düzenlenen Tebliğnamede kararın onanmasının istendiği, bu arada aynı dosyada yargılanan ve hakkında 5237 sayılı TCK.nın 158/1-d,e-43/1, 62/1-son, 52/1-2 ve 53.maddeleri gereğince 5 yıl 2 ay 15 gün hapis ve 62.500 TL adli para cezası verildiği ve bu kararın sanık ... yönünden temyiz edilmediğinden bahisle kesinleştirildiği, ...'ın mahkemeye dilekçe ile başvurarak hakkındaki hükmün yeniden incelenmesini istemesi üzerine ... Ağır Ceza Mahkemesinin 26.07.2011 gün 2011/240 D. ... sayılı karar ile hükümlü ...'ın 18.07.2011 tarihli bu dilekçesi temyiz talebi olarak değerlendirilerek Yargıtay ilgili Ceza Dairesine gönderildiği, sanık ...'ın temyiz isteği hakkında Yargıtay Cumhuriyet Başsavcılığınca Tebliğname düzenlenmesi zorunluluğu nedeni ile dosyanın sanık ... hakkında Tebliğname düzenlenmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 13.03.2011 tarihinde oybirliğiyle karar verildi.
