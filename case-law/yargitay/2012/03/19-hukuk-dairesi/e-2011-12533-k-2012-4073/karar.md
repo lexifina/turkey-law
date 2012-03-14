@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12533 E. , 2012/4073 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davacının davalının eski eşi olup 1990 yılında boşandıklarını, birkaç yıl ayrı yaşadıktan sonra 2002 yılında tekrar bir araya gelerek resmi nikah olmaksızın birlikte yaşamaya başladıklarını, 2008 yılında davalının müvekkilinden müşterek ikametgah olarak kullandıkları evdeki hissesini kendisine devretmesini istediğini, müvekkiline boş bonoyu zorla imzalatarak doldurup takibe koymakla tehdit ettiğini, davalı hakkında savcılık soruşturmasının başlatıldığını, yargılama sırasında bononun icra takibine konulduğunu ileri sürerek bonodan dolayı borçlu olunmadığının tespitine ve bononun iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bononun zor ve tehditle alındığı iddialarının gerçek olmadığını, bononun beyaz imzalı olup tarafların müşterek ev alımı sırasında müvekkilden alınan borç para için verilmiş bir bono olduğunu, davanın hak düşürücü süre içinde açılmadığını belirterek davanın usul ve esastan reddine karar verilmesini istemiştir.
+Mahkemece, davacı yanca dava konusu bononun 2002 yılında davalı ile birlikte müşterek ev satın alınması nedeniyle boş olarak imzalandığı, tarafların aynı yıl içinde ayrıldıkları, dava konusu bononun tanzim tarihinin de 2002 yılı olduğu, davanın BK. nun 31.maddesinde öngörülen yasal süre içerisinde açılmadığı gerekçesiyle yasal süresi içerisinde açılmayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davanın irade fesadı nedenine dayandırılmış olmasına ve BK'nun 31.maddesinde öngörülen hak düşürücü süresi içerisinde açılmamış bulunmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.03.2012 gününde oybirliğiyle karar verildi.
