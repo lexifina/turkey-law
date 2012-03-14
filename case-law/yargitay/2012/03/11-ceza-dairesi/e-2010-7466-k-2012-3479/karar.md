@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/7466 E. , 2012/3479 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olan kişinin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCY'nın 204/2, 62 md.leri uyarınca 2 yıl 6 ay hapis cezası (Her iki sanık için)
+
+Tekke Beldesi Belediye Başkanı olan sanık ...’ün, Torul İlçesi Köylere Hizmet Götürme Birliği’nin Güvemli Köyü taş duvar inşaası işinde kullanılmak üzere diğer sanık ... adına “iş deneyim belgesi” düzenleyip verdiği ve adı geçen sanığın da bu belgeyi kullanarak ihaleye katıdığının, bu suretle sanık belediye başkanı ile diğer sanığın görevi gereği düzenlemekle yetkili olduğu belgede sahtecilik yaptıklarının iddia ve kabul olunmasına, Gümüşhane Valiliği İl İdare Kurulu’nun 12.11.2007 gün ve 2007/04 sayılı kararı ile sanık belediye başkanı hakkında soruşturma izni verildiğinin ve dosya arasında mevcut 07.12.2007 gün ve 2933 sayılı soruşturma aşamasında gönderilen cevabi yazıda verilen karara karşı müzekkere tarihi itibariyle itiraz edildiğine ilişkin idarelerinde bir bilgi ve belge bulunmadığının belirtilmesine, idari soruşturma evrakı ile sözü edilen müzekkere cevabı ve ekinde sanık ...’e soruşturma izninin tebliğine ilişkin belgeye rastlanılmamasına göre, soruşturma izninin sanık ...’e tebliğ edilip edilmediği soruşturma makamından sorulup tebligat yapılmış ise belgesinin temini, tebligat yapılmamış ise tebligat yaptırılıp belgelerinin de eklenerek temyiz incelemesi yapılmak üzere Dairemize iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı’na Tevdiine 14.03.2012 gününde oybirliğiyle karar verildi.
