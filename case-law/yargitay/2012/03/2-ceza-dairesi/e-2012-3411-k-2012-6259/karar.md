@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2012/3411 E. , 2012/6259 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret, Kasten Yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1946 doğumlu sanık ... hakkında 04.02.2001 tarihinde işlediği hakaret ve kasten yaralama suçlarından dolayı verilen Serik Sulh Ceza Mahkemesinin, 13.11.2002 gün 2001/88, 2002/592 sayılı mahkumiyet kararının, 1946 Doğumlu ... tarafından temyiz edilip, dairemizce, 26.09.2005 tarihinde sonradan yürürlüğe giren yasal düzenlemelerin değerlendirilmesi zorunluluğu nedeniyle bozulması üzerine, mahkemece bozma ilamına uyularak yeniden kurulan 10.03.2006 gün 2005/598, 2006/59 sayılı hükmün başına, daha önce hakkındaki hüküm temyiz edilmeden kesinleşen ... oğlu, 10.08.1981 doğumlu ...'in kimlik bilgilerinin yazıldığı ve 16.03.2006 tarihli süre tutum dilekçesi ile gerekçeli kararın tebliğinden sonra temyiz dilekçesi verme hakkının saklı tutulmasını isteyen sanık 1946 doğumlu ...'e gerekçeli karar tebliğ edilmeyip, 1981 doğumlu ...'e tebliğ edildiği belirlenmekle, dairemizin 14.04.2008 tarihli onama kararı da dahil olmak üzere sonradan yapılan tüm işlemler hukuken geçersiz olup, 1946 doğumlu sanık ...'in, 25.12.2009 tarihli temyiz isteminin, henüz kesinleşmeyen 10.03.2006 tarihli hükme yönelik olduğu kabul edilerek yapılan incelemede;
+... ve ...., oğlu, 1946 doğumlu sanık ...'e atılı hakaret ve kasten yaralama suçlarının gerektirdiği cezaların miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. ve 104/2.maddelerine göre hesaplanan yedi yıl altı aylık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 14.03.2012 gününde oybirliğiyle karar verildi.
