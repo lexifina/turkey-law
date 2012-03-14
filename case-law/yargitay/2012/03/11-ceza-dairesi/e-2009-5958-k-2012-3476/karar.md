@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/5958 E. , 2012/3476 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik, dolandırıcılık
+HÜKÜM : 1-Sahtecilik suçundan: TCK.nun 204/1-3, 43, 62, 53/1. maddeleri gereğince; 3 yıl 1 ay 15 gün hapis ve yasada sayılı haklardan yoksun bırakılmasına.
+2-Dolandırıcılık suçundan: TCK.nun 157/1, 62/1, 52/2, 53/1-a,b,d,e maddeleri gereğince; 10 ay hapis ve 2000 YTL adli para cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+
+I-Sahtecilik suçundan kurulan hükme yönelen temyiz itirazlarının incelenmesinde:
+Toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 sayılı TCK ile olaya uygulanması gereken 5237 sayılı Yasa hükümlerinin denetime olanak verecek şekilde olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenip sonucuna göre hüküm kurulmuş, verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar müdafilerinin sübutun bulunmadığına, suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Dolandırıcılık suçundan kurulan hükme yönelen temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu; olay tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği Temmuz 2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını
+gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.03.2012 gününde oybirliğiyle karar verildi.
