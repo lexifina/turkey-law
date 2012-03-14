@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2011/2653 E. , 2012/1982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkillerinin davalıya satış vaadi sözleşmesi ile satımı vaad edilen taşınmazların hissedarları olduklarını, ayrıca davalı kooperatifin üyeleri sayıldıklarını, davalı kooperatif ile diğer hissedarlar arasındaki sorunların çözümü için "Protokol" adı altında karşılıklı taahhütleri içeren sözleşme ve sözleşmenin ifası için "Yol Haritası" adı altında belge düzenlendiğini, bu belgenin ilk maddesinde önceki belgenin taraflarca imzalanacağının yer aldığını, düzenlenen belgenin şartlı olduğunu, genel kurul onayı ile kesinleşeceğinin kabul edildiğini ,bu aşamadan sonra da resmi işlemlerin yapılması ve bütün hissedarların noterde imzalarının alınmasının zorunlu olduğunu, sözleşme ile diğer hissadarlar arasındaki sorunların çözüldüğünü, davacılara maddi ve manevi yarar sağlamadığı ileri sürerek karşılıklı taahhütler içeren,usulüne uygun olarak tamamlanmayan,imzaları eksik ve resmi şekilde düzenlenmeyen davacılar tarafından şartlı imzalanan "Protokol" ve "Yol Haritası" adı altındaki belgelerin fesih edilmesini iptal ve geçersizliğinin tespitini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece toplanan kanıtlar ve bilirkişi raporuna göre; taraflar arasında imzalanan 01.06.2008 tarihli belgenin davalı kooperatifin 01.06.2008 tarihinde yapılan genel kurulunda oybirliği ile kabul edildiği, protokolün ve taslak sözleşmenin yürütülmesi için yönetim kuruluna oybirliği ile yetki verildiği,protokolün tüm şartlarının yerine getirildiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 14.03.2012 tarihinde oybirliğiyle karar verildi.
