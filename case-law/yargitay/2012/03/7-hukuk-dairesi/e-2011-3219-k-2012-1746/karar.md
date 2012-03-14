@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3219 E. , 2012/1746 K.
+
+"İçtihat Metni"
+1-Müdahil ... ve arkadaşları vekili Av. ...'a mahkeme kaleminde katibi ... ...'ın imzası alınarak yapılan tebligat usule uygun bulunmamaktadır. Müdahil ... ve arkadaşları vekili Av. ...'a 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+2-Dava konusu taşınmazlara komşu 507 parsel sayılı taşınmazın tespitine esas alınan 03.01.1967 tarih 1 sayılı tapu kaydının geldisi olan Eylül 1324 tarih 13 ve 14 nolu tapu kayıtlarının tüm tedavülleri ile birlikte Tapu Sicil ve Kadastro Genel Müdürlüklerinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.03.2012 gününde oybirliği ile karar verildi.
