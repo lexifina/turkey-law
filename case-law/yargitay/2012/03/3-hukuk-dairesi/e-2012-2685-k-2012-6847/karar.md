@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/2685 E. , 2012/6847 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 1977 TL'lık takibe vaki itirazın masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, takibe konu alacağın yargılamayı gerektirir olup, bilirkişi raporuna uygun olarak kısmen kabulüne ilişkin karar verilmiş olmakla, alacak likit bulunmadığından icra inkar tazminatına hükmedilmesi doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, bu yöne ilişkin temyiz itirazlarının kabulü ile hükmün 1.fıkrasının 2.bendinde yer alan "alacağın likit olduğu kabulü ile asıl alacak üzerinden 790,80 TL icra inkar tazminatının davacı-karşı davalı lehine hükmolunmasına," sözleri çıkarılarak yerine "icra inkar tazminatı talebinin reddine" sözleri eklenmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 101.80.TL bakiye temyiz harcının temyiz edene yükletilmesine, 14.03.2012 tarihinde oybirliği ile karar verildi.
