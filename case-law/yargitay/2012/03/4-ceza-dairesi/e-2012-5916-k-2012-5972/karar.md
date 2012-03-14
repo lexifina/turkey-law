@@ -1,0 +1,7 @@
+4. Ceza Dairesi 2012/5916 E. , 2012/5972 K.
+
+"İçtihat Metni"
+Yargıtay Cumhuriyet Başsavcılığı'nın 20.02.2012 tarihli karar düzeltme isteğinde; sanık ... isminin ilamın karar kısmında yer aldığı halde başlığında yazılmadığı belirtilerek kararın bu doğrultuda düzeltilmesi istenmektedir.
+5320 sayılı Yasanın 8/1. maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda. Yargıtay Cumhuriyet Başsavcılığının 19.01.2010 tarih ve 2008/232718 sayılı tebliğnamesiyle Dairemize gönderilen Hacıbektaş Asliye Ceza Mahkemesinin 25.06.2008 tarih ve 2008/39 E. - 2008/77 K. sayılı kararının sanık ... yönünden bozulmasına karar verildiği, sanık ...'ın isminin karar metninde yer almasına karşın karar başlığında yazılmadığı anlaşılmaktadır.
+Yargıtay Cumhuriyet Başsavcılığı'nın karar düzeltme isteği yukarıda belirtilen nedenlerle yerinde görüldüğünden. 5320 sayılı Yasanın 8/1. maddesi uyarınca Dairemizin 28.12.2011 tarih ve 2010/2328 esas, 2011/25681 sayılı karar başlığındaki "sanıklar" bölümüne "..." isminin eklenmesi, kararın (B) bölümündeki "katılan sanık ... Başaranlı'nın" ibaresi yerine "katılan ...'nın" ibaresi konulmak biçiminde DÜZELTİLMESİNE, 14.03.2012 tarihinde oybirliğiyle karar verildi.
