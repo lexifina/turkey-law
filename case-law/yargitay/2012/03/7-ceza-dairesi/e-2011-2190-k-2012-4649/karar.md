@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2011/2190 E. , 2012/4649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dava konusu akaryakıtın bulunduğu aracın ticari nitelikte olduğu ve bu nedenle akaryakıtın da ticari amaçla kullanıldığının kabulü gerektiği gözetilmeden dosya kapsamına uygun düşmeyen gerekçelerle yazılı şekilde karar verilmiş olması,
+Yasaya aykırı, müdahil vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 14.03.2012 gününde oybirliğiyle karar verildi.
