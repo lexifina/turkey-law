@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/3820 E. , 2012/3444 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 sayılı TCK'nun 345, 647 sayılı Yasanın 4. maddeleri gereğince 4.380 YTL apc
+
+Suçtan önce kasıtlı bir başka suçtan mahkûmiyeti bulunması nedeniyle hakkında 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Emlakçılık yapan sanığın, tanık ...’in evini kiraladığı katılanlarla yapılan kira kontratından doğan komisyon alacağını tahsil etmek amacıyla, kira kontratındaki ...’in eksik olan imzasını tamamlayarak takip başlattığının anlaşılması, katılanların da kira kontratının varlığını ve kontratı imzaladıktan daha sonra evi kiralamaktan vazgeçtiklerine dair beyanları karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 347. (5237 sayılı TCK’nun 211.) maddelerinde belirtilen gerçek bir durumun belgelenmesi amacıyla sahtecilik suçu kapsamında değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2-Sanığın epilepsi hastası olduğunu ileri sürerek 02.03.2001 tarihli Sağlık Kurulu Rapor fotokopileri sunması karşısında; CMK’nun 74. maddesi uyarınca, sanığın suç tarihinde 5237 sayılı TCK’nun 32. maddesi (765 sayılı TCK’nun 46 ve 47. maddeleri) anlamında “işlediği fiilin hukuki anlam ve sonuçlarını algılama veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin önemli derecede azalmış” olup olmadığı araştırılarak, sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 14.03.2012 gününde oybirliğiyle karar verildi.
