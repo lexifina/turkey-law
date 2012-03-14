@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1491 E. , 2012/3505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 62, 53/1-2-3. maddeleri gereğince 2 yıl 1 ay hapis, hak yoksunluğu ve 23/11/2011 tarihli ek karar
+
+Sanığa daha önce, “Çalış köyü Haymana Ankara” adresine, adli mercilerce yöntemine uygun şekilde tebligat yapılmamış olması, sanığın sorgusu sırasında bildirdiği adres “M.Sinan mah. ...” olup, bu adrese de tebliğ yapılmadığı, tebliğe esas alınan adres 7201 sayılı Tebligat Kanununun 35/son maddesi kapsamında değerlendirilebilecek adreslerden olmaması, ayrıca bu adresin, anılan Yasa maddesinde belirtilen adreslerden olduğuna ilişkin bir tespitin de bulunmaması nedeniyle aynı Yasanın 35. maddesi uyarınca adı geçen sanığa gerekçeli kararın tebliği geçersiz olduğu cihetle, sanığın temyizinin süresinde yapıldığının kabulü ile temyizin yasal süre geçtikten sonra yapıldığından bahisle temyiz isteminin reddine ilişkin usulsüz olarak verilen 23.11.2011 tarih ve aynı sayılı sayılı ek karar kaldırılarak yapılan incelemede;
+Suça konu belgelerin farklı tarihlerde ilgili olduğu kurumlardan çıkartıldığı bu nedenle her belge yönünden ayrı ayrı cezalandırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip sanığa yüklenen resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle kurulan hükmün ONANMASINA, 14.03.2012 gününde oybirliğiyle karar verildi.
