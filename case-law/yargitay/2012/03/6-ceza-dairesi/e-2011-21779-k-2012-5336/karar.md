@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2011/21779 E. , 2012/5336 K.
+
+"İçtihat Metni" Hırsızlık, İşyeri dokunulmazlığını bozma, Mala zarar verme 6136 sayılı Yasaya aykırılık suçlarından sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin KOVANCILAR Asliye Ceza Mahkemesinden verilen 06/03/2008 tarihli hükmün üst Cumhuriyet Savcısı ve sanık savunmanının temyizi üzerine Dairemizin 05/10/2011 gün ve 2008/17730- 2011/40537 sayılı ilamı ile red-onama yolundaki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 17/11/2011 gün ve 2008/140200 sayılı yazısı ile 6136 sayılı Yasaya aykırılık suçuyla ilgili görüş bildirilmediğine dair maddi hata yapıldığından bahisle kararın düzeltilmesi isteminde bulunulması üzerine dosya 24/11/2011 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Yargıtay Cumhuriyet Başsavcılığının 17.11.2011 gün ve 2008//140200 sayılı yazısının, Dairemizin 05.10.2011 gün ve 2008/17730-2011/40537 sayılı kararındaki maddi hatanın düzeltilmesi ile ilgili karar verilmedi ise, ek karar verilmesine ilişkin olduğu anlaşılarak yapılan incelemede;
+
+Dairemizin 05.10.2011 gün ve 2008/17730- 2011/40537 sayılı kararının II numaralı bendinde 6136 sayılı kanuna aykırılık suçundan kurulan mahkumiyet hükmününde incelendiği ancak ilama dönüştürülmesi sırasında yazım hatası sonucu ilamın başlığına anılan suçun yazılmadığı anlaşıldığından; Yargıtay Cumhuriyet Başsavcılığının karar düzeltme istemi yerinde görülerek Dairemizin belirtilen II numaralı “Yakınan ...’ye yönelik eylemler ile yakınan ...’a yönelik hırsızlık suçu” olarak belirtilen bent başlığının “Yakınan ...’ye yönelik eylemler ile yakınan ...’a yönelik hırsızlık ve 6136 sayılı yasaya muhalefet” suçları olarak düzeltilmesine, hükmün diğer kısımlarının aynen korunmasına, 14.03.2012 tarihinde oybirliği ile karar verildi.
