@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2011/15051 E. , 2012/3781 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, 3402 sayılı Yasanın 4. maddesini değiştiren 5304 sayılı Yasanın 3. maddesinde düzenlenen “Çalışma alanındaki ormanların 5304 sayılı Yasanın 3. maddesinin 1 ve 2. fıkralarında açıklanan şekilde oluşturulan orman kadastro ekibince sınırlandırma ve tespitleri yapılarak otuz günlük kısmî ilâna alınır. Bu alanlarda orman kadastrosu yapılmış sayılır.” şeklindeki hükmü gereğince ... köyünde yapılan ve kısmi olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli (1) numaralı krokide (a) harfi ile gösterilen taşınmazın orman sınırları dışında bırakıldığı, oysa bu yerin orman sayılan yerlerden olduğu iddiasıyla Hazineyi hasım göstererek tespitin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece, dava konusu taşınmazın 129 ada 3 parsel altında, 5746.64 m2 yüzölçümünde tarla niteliği ile davalı gerçek kişi adına tespit tutanağının düzenlendiği belirlenmiş, bu kişi davaya dahil edilmiştir.
+Yapılan yargılama sonucunda Orman Yönetiminin davasının kabulüne, çekişmeli taşınmazın bitişiğindeki Emeksiz Tepe devlet ormanı ile birleştirilmek suretiyle orman niteliğinde Hazine adına tapuya tesciline, alınması gerekli 18.40.-TL nisbi karar ve ilam harcının davacıdan alınarak Hazineye irat kaydına, 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına ve davacı vekili lehine vekalet ücreti takdirine yer olmadığına, davalı Hazine yasal hasım olduğundan vekalet ücreti takdirine yer olmadığına karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlendiğine ve Hazine bu tür davalarda yasal hasım durumunda olduğundan yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına
+14/03/2012 gününde oybirliği ile karar verildi.
