@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16040 E. , 2012/4908 K.
+
+"İçtihat Metni".... adına ... ile 1-... adına Av. ... 2-... A.Ş adına Av ... 3... adına Av ... arasındaki dava hakkında.... Mahkemesi'nden verilen 25.08.2010 günlü ve ... sayılı hükmün, davalılardan ... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın davacı Kurum vekili ile davalılardan.... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi uyarınca, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 15.03.2012 gününde oybirliğiyle karar verildi.
