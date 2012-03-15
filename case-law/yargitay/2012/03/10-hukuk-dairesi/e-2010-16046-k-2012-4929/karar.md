@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16046 E. , 2012/4929 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına ... arasındaki dava hakkında...verilen 29.09.2010 günlü ve ... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Kanunun 11’nci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekil yerine davalı asile tebliği usulsüz olduğundan; gıyabi hükmün davalı ... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3’üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten, sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.03.2012 gününde oybirliği ile karar verildi.
