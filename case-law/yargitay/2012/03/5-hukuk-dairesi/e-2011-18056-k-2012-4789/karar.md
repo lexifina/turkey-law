@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/18056 E. , 2012/4789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Taşınmazın kamulaştırmasız el atılarak yol haline dönüştürülen ve bedeline hükmedilen kısmının tapudan terkini yerine idare adına tesciline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 2 nolu bendindeki (davalı ... adına TAPUYA TERKİNİNE,) kelimelerinin çıkartılmasına, yerine (tapudan YOL OLARAK TERKİNİNE,) kelimelerinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde ödeyene iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 15.03.2012 gününde oybirliğiyle karar verildi.
