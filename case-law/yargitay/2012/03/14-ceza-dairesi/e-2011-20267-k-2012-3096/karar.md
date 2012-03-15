@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20267 E. , 2012/3096 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ile ...'nun yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Dalaman Asliye Ceza Mahkemesinden verilen 18.05.2011 gün ve 2007/139 Esas, 2011/131 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin tebliğname gibi ONANMASINA, 15.03.2012 tarihinde oybirliğiyle karar verildi.
