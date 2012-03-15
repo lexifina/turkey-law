@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/8048 E. , 2012/3100 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...’ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ankara 9. Sulh Ceza Mahkemesinden verilen 25.09.2008 gün ve 2007/1131 Esas, 2008/1088 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 15.03.2012 tarihinde oybirliğiyle karar verildi.
