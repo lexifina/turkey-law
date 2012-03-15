@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15938 E. , 2012/3059 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Ankara 3. Ağır Ceza Mahkemesinden verilen 28.12.2010 gün ve 2010/101 Esas, 2010/344 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.03.2012 tarihinde oybirliği ile karar verildi.
