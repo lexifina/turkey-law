@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2012/2527 E. , 2012/3622 K.
+
+"İçtihat Metni"
+Yargıtay Cumhuriyet Başsavcılığının 08.03.2012 tarih ve 2012/43309 sayılı yazısında; “Mala zarar verme” suçundan sanık ...'ın beraatine ilişkin Sincan 3. Asliye Ceza Mahkemesinin 04.03.2008 tarih ve 2007/338 esas, 2008/147 sayılı kararının temyiz incelemesi sonucunda verilen, Yargıtay 9. Ceza Dairesinin 10.10.2011 tarih ve 2009/16146 esas, 2011/27872 karar sayılı ilamında Mahkeme adının “Sincan 3. Asliye Ceza Mahkemesi” yerine “Sakarya 3. Asliye Ceza Mahkemesi” olarak yazıldığı belirtilerek, 5320 sayılı Kanunun 8/1. maddesinin son cümlesi uyarınca dairemizin sözü edilen ilamındaki maddi hatanın düzeltilmesi talep edilmiştir.
+DOSYA İNCELENEREK GEREĞİ DÜŞÜNÜLDÜ:
+Sincan 3. Asliye Ceza Mahkemesinin 04.03.2008 tarih ve 2007/338 esas, 2008/147 sayılı kararı ile sanık ...'ın beraatine karar verildiği, hükmün Katılan vekili ve şikayetçi vekili tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen tebliğnamede mahkeme adının “Sakarya 3. Asliye Ceza Mahkemesi” olarak yazıldığı ve hükmün bozulmasına karar verilmesinin talep edildiği, Yargıtay 9. Ceza Dairesinin 10.10.2011 tarih ve 2009/16146 esas, 2011/27872 sayılı özgün kararında mahkeme adının “Sincan 3. Asliye Ceza Mahkemesi” olarak yazıldığı, ancak bu kararın ilama dönüştürülmesi sırasında mahkeme adının sehven “Sakarya 3. Asliye Ceza Mahkemesi” şeklinde yazılarak maddi hata yapıldığı anlaşılmıştır.
+KARAR: Yukarıdaki nedenlerle:
+Yargıtay Cumhuriyet Başsavcılığının, 5320 sayılı Kanunun 8/1. maddesinin son cümlesi uyarınca yazıma ilişkin maddi hatanın düzeltilmesine dair talebinin kabulüne,
+Dairemizin 10.10.2011 tarih ve 2009/16146 esas, 2011/27872 karar sayılı ilamındaki “Sakarya 3. Asliye Ceza Mahkemesi” olarak yanlış yazılan mahkeme adının “Sincan 3. Asliye Ceza Mahkemesi” olarak düzeltilmesine, 15.03.2012 tarihinde oybirliğiyle karar verildi.
