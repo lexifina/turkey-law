@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/3467 E. , 2012/3575 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kanunen sahteliği kanıtlanıncaya kadar geçerli olan resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1-3, 62, 53/1-2 maddeleri gereğince; 2 yıl 6 ay hapis ve yasada sayılı haklardan yoksun bırakılmasına,
+
+Yasal koşulları bulunmadığından sanıklar ... ve ... müdafiinin vaki duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Sanık ...’in sorgusunun yapıldığı da anlaşılan, 08.04.2002 tarihli oturuma ilişkin duruşma tutanağının birinci sayfasının dosya içerisinde bulundurulmaması yasaya aykırı ise de
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kanunen sahteliği kanıtlanıncaya kadar geçerli olan resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 16.12.1996 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafii ile sanıklar ... ve ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/3, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.03.2012 gününde oybirliğiyle karar verildi.
