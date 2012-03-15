@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/1551 E. , 2012/6944 K.
+
+"İçtihat Metni"Davacı .... Rektörlüğü ile davalılar ... ve diğerleri aralarındaki alacak davasına dair ... 2.Asliye Hukuk Mahkemesinden verilen 25/12/2008 günlü ve 2006/245 E.- 2008/444 sayılı hükmün Onanması hakkında dairece verilen 21/10/2010 günlü ve 2010/11722 E.- 2010/17201 K. sayılı ilama karşı davalı Metin Kılıç ve diğerleri tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava edilip sonuca bağlanan uyuşmazlık konusu 3.843 TL den ibarettir.HUMK.nun 5219 ve 5236 sayılı kanunlarla değişen 440/III-1. maddesine göre 8.690 TL den az olan davalara ait hükümlerin onanması ya da bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltilmesi yoluna gidilemez.Yukarıda gösterilen nedenlerden dolayı düzeltme dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde düzeltme isteyene iadesine 05/03/2012 gününde oybirliğiyle karar verildi.
