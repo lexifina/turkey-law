@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/4173 E. , 2012/4993 K.
+
+"İçtihat Metni"..... adına .... ile ... adına ....aralarındaki dava hakkında ... verilen 24.03.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dairemizin 22.10.2011 tarihli geri çevirme kararının gereklerinin yerine getirilmediği anlaşılmaktadır.
+Taraflar arasındaki prim tahakkukunun iptali istemine ilişkin davada, davacı tarafından prim tahakkukunun iptali için yapılan idari itiraz üzerine itrazın reddine ilişkin komisyon kararının tebliğine ilşikin belgelirin celbi ile, ... Karar sayılı dava dosyasının ve sigortalının işe başlaması için çekilen noter ihtarnamesinin celbi istenilmiş olup, sadece noter ihtarnamesinin davacıdan celbedilerek dosya içine konulduğu görülmüştür.
+Yeni bir geri çevirme kararına meydan verilmeksizin, İlk geri çevirme kararında belirtilen komisyon kararının davacıya tebliğine ilişkin belgeler ile anılan İdare Mahkemesi dosyası ve ayrıca ... sayılı dava dosyası celedilerek dosya içine konulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 15.03.2012 gününde oybirliğiyle karar verildi.
