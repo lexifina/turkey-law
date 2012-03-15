@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2011/8865 E. , 2012/2117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+L.P.G dolum istasyonunun ruhsatının bulunmaması nedeniyle İstanbul Büyükşehir Belediyesince işyerine konulmuş mühürlerin, 28/12/2005 tarihinde yapılan kontrolde bozulmuş olduğunun tutanağa bağlandığı, TCY'nın 203. maddesinde düzenlenen suçta, bireyin yükümlülüğünün idarenin mühür koymakla ortaya çıkan iradesine uymak olduğu, 5307 sayılı Yasanın geçici 2. maddesiyle getirilen bir yıllık sürenin daha önceden faaliyetlerine izin verilmiş işyerleri için lisans alınması konusunda düzenleme getirdiği, ruhsatsız işyerleri ile ilgili bu şekilde bir sürenin bulunmadığı gözetilerek, 20/06/2006 tarih ve 5522 sayılı Yasa ile değişik 02/03/2005 tarih ve 5307 sayılı Sıvılaştırılmış Petrol Gazları Kanununun ve Elektrik Piyasası Kanunlarında Değişiklik Yapılmasına Dair Kanunun geçici 2. maddesine göre sanığa ait işyerinin "kurulduğu dönemdeki mevzuata göre gayri sıhhi müessese veya işyeri açma ve çalışma ruhsatı alarak" faaliyetini sürdürüp sürdürmediği araştırılıp sonucuna göre sanığın hukuksal durumunun belirlenmesi gerektiği gözetilmeden, eksik soruşturma ve yasal temelden yoksun gerekçelerle beraet kararı verilmesi,
+Kanuna aykırı, Yerel C.Savcısı ve katılan vekilinin temyiz itirazları yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 4. Asliye Ceza Mahkemesi yerine kurulan İstanbul 44. Asliye Ceza Mahkemesine gönderilmesine, 15/03/2012 tarihinde oybirliğiyle karar verildi.
