@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2011/14961 E. , 2012/4094 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralananın tahliyesi ve itirazın kaldırılması istemine ilişkindir. Mahkeme, davanın kısmen kabulüne karar vermiş, karar, davacı ve davalı tarafından temyiz edilmiştir.
+Davacı alacaklı, 10.7.2004 başlangıç tarihli kira sözleşmesine dayanarak, davalı borçlu hakkında, 8.7.2010 tarihinde başlattığı tahliye talepli icra takibinde 10.7.2005- 10.7.2010 arası, 60 aylık kira bedeli olarak 8695 TL kira alacağı ile 3135,86 TL işlemiş faizinin ödenmesini istemiştir. Borçlu yasal süredeki itirazında kiralananda bulunan mallarla ilgili olarak tedbir kararı verildiğini, kiralananın anahtarının değiştirilerek yediemine teslim edildiğini, bu nedenle kira sözleşmesinin sona erdiğini belirterek borca ve faize itiraz ettiğini bildirmiştir. Davalı borçlu, itirazında kira ilişkisine ve aylık kira miktarına İtiraz etmediğinden takipte istenen kira alacağı kesinleşmiştir. Borçlu davalı, borcu ödediğini İ.İ.K’nun 269/c maddesinde sayılan yazılı belge ile kanıtlayamadığına göre mahkemece itirazın takipte istenen alacağın tamamı üzerinden kaldırılmasına karar verilmesi gerekirken, bu husus gözetilmeksizin yazılı gerekçe ile itirazın kısmen kaldırılmasına karar verilmesi doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın alacağa ilişkin kısmının BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 15.03.2012 tarihinde oybirliğiyle karar verildi.
