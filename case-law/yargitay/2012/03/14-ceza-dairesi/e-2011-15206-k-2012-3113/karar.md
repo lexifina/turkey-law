@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15206 E. , 2012/3113 K.
+
+"İçtihat Metni"2911 sayılı Kanuna muhalefet suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; beraatlerine dair İstanbul 14. Asliye Ceza Mahkemesinden verilen 16.12.2008 gün ve 2007/632 Esas, 2008/735 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 9. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2012 tarihinde oybirliğiyle karar verildi.
