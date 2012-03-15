@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2681 E. , 2012/3109 K.
+
+"İçtihat Metni"Kişiyi hürriyeti yoksun kılma suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Orhangazi Asliye Ceza Mahkemesinden verilen 09.04.2009 gün ve 2007/280 Esas, 2009/140 Karar sayılı hükümler ile bu hükümlere yönelik süresinden sonra vaki temyiz isteminin reddine dair 07.06.2011 tarih ve aynı sayılı Ek Kararın Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 07.06.2011 tarihli Ek Kararın ONANMASINA, 15.03.2012 tarihinde oybirliğiyle karar verildi.
