@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2010/15176 E. , 2012/4975 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, yersiz ödenen yaşlılık aylıklarının işlemiş yasal faizi ile tahsili istemine ilişkindir.
+Mahkeme, yazılı biçimde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı Kurum ile davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olayda, 01.08.1989 tarihi itibariyle yaşlılık aylığı bağlanan davalıya, Almanya'da 29.01.1991 tarihinde tekrar çalışmaya başlaması nedeniyle 01.02.1991- 20.11.2007 tarihleri arasında yersiz 33.082,78 TL yaşlılık aylığı ödemesi yapıldığı dosya kapsamıyla sabit ve ihtilafsız bulunmaktadır.
+5510 sayılı Yasanın 96. maddesi, “Kurumca işverenlere, sigortalılara, isteğe bağlı sigortalılara gelir veya aylık almakta olanlara ve bunların hak sahiplerine, genel sağlık sigortalılarına ve bunların bakmakla yükümlü olduğu kişilere, fazla veya yersiz olarak yapıldığı tespit edilen bu Kanun kapsamındaki her türlü ödemeler;
+a) Kasıtlı veya kusurlu davranışlarından doğmuşsa, hatalı işlemin tespit tarihinden geriye doğru en fazla on yıllık sürede yapılan ödemeler, bu ödemelerin yapıldığı tarihlerden,
+b) Kurumun hatalı işlemlerinden kaynaklanmışsa, hatalı işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren üç ay içinde yapılacak ödemelerde faizsiz, üç aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise bu süre sonundan, itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurumdan alacağı varsa bu alacaklarından mahsup edilir, alacakları yoksa genel hükümlere göre geri alınır...” hükmünü içermektedir.
+5510 sayılı Yasanın 96. maddesi ile, 506 sayılı Yasada yer almayan yeni bir düzenleme getirilmiş, sebepsiz zenginleşmenin kasıtlı kusurlu davranıştan veya Kurumun hatalı işleminden kaynaklanmasına bağlı olarak istirdadı mümkün ödeme miktarları belirlenmiştir. Kapsam belirlendikten sonra, ilgilinin Kurumdan alacağı yoksa geri alma işleminin genel hükümlere göre yapılacağı öngörülmüştür. 5510 sayılı Yasanın geçici maddelerinde ise, yersiz ödemelerin tahsili konusunda önceki hükümlerin uygulanması gereğini öngören herhangi bir kural yer almamaktadır.
+Belirtilen nedenlerle; 5510 sayılı Yasanın 96. maddesi hükmünün, Kurumun yersiz ödemeden kaynaklanan alacakları konusunda süren uyuşmazlıklara uygulanması gerekmektedir.
+Davalının, aylıktan kaynaklanan yersiz ödemeleri iade yükümünün 5510 sayılı Yasanın 96. maddesinin (a) ve (b) bentleri hükmü uyarınca irdelenip belirlenmeksizin yazılı biçimde karar tesis edilmiş olması, usul ve yasaya aykırı görülmüştür.
+O halde; davacı Kurum avukatı ile davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli, hüküm bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 15.03.2012 gününde oy birliğiyle karar verildi.
