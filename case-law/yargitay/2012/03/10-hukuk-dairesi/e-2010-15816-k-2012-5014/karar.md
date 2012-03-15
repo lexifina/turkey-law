@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/15816 E. , 2012/5014 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... Mahkemesi'nden verilen 22.10.2010 günlü ve ...sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalıya ait 1479 sayılı Yasa kapsamındaki sigortalılık sicil ve yaşlılık aylığı tahsis dosyası ile, davalının ölüm aylığı alırken 1479 sayılı Yasa kapsamındaki çalıştığının tespit edilmesi üzerine hangi süre içinde ne gibi işlemler yapıldığının Kurumdan sorularak buna ilişkin Kurum cevabı da eklenerek dosya içine konulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 15.03.2012 gününde oybirliğiyle karar verildi.
