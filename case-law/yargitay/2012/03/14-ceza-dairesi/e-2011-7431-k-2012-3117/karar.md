@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7431 E. , 2012/3117 K.
+
+"İçtihat Metni"Hayasızca harekette bulunma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 1. Sulh Ceza Mahkemesinden verilen 27.06.2008 gün ve 2007/1517 Esas, 2008/724 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen kararın, katılan ...'a tebliğ edilmediği anlaşıldığından, tebliği ve alınacak tebliğat parçası ile verdiği takdirde ayrıntılı temyiz dilekçesinin eklenip iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2012 tarihinde oybirliğiyle karar verildi.
