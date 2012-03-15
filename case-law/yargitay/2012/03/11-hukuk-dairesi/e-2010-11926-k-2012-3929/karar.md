@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/11926 E. , 2012/3929 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Sulh Hukuk Mahkemesi’nce verilen 17/05/2010 tarih ve 2008/857-2010/1089 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın internet bankacılığı hizmetinden yararlandığını, 08/12/2006 tarihinde müvekkilinin hesabından bilgisi dışında toplam 5.000,00-TL paranın müvekkilinin tanımadığı farklı kişilere aktarıldığını, davalı bankaca sadece 1.500,00-TL’nin bloke edildiğini, bankaya başvurulmasına rağmen müvekkiline ödeme yapılmadığını, bankanın objektif özen yükümlülüğünü yerine getirmemesinden dolayı müvekkilinin uğradığı zarardan sorumlu olduğunu ileri sürerek 3.500,00-TL’nin ihtar tarihi olan 28/12/2006 tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zararın davacı tarafından gerekli güvenlik önlemlerinin alınmamasından dolayı oluştuğunu, bu nedenle müvekkili bankanın sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, alınan bilirkişi raporu doğrultusunda davalı bankanın meydana gelen işlemlerden sorumlu olduğu gerekçesiyle davanın kısmen kabulü ile 3.500,00-TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15/03/2012 tarihinde oybirliğiyle karar verildi.
