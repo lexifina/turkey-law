@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/576 E. , 2012/4189 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlular hakkında, kira alacağının tahsili amacıyla başlatılan icra takibine, davalı borçluların itiraz etmesi üzerine, davacı alacaklı icra mahkemesine başvurarak, itirazın kaldırılması isteminde bulunmuştur. Mahkemece, itirazın kaldırılmasına ve icra inkar tazminatına karar verilmesi üzerine karar davalılar tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre davalı kiracı ... Bil. Tek. San. Tic. A.Ş.'nin temyiz itirazları yerinde değildir.
+2-Davalı kefil ...'un temyiz itirazlarına gelince;
+İcra takibinde ve davada dayanılan ve karara esas alınan 1.10.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Bu sözleşmeyi davalı ... adi kefil olarak imzalamıştır. Adi kefil hakkında takip yapılabilmesi için Borçlar Kanununun 486.maddesi hükmü uyarınca, kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takip yapılıp da alacaklının hatası olmaksızın semeresiz kalması veya borçlu aleyhine Türkiye'de takip yapılmasının imkansız hale gelmesi gerekir. Davada bu koşullar gerçekleşmediğine göre sözü edilen madde hükmü uyarınca kefil olan davalı ... hakkında doğrudan icra takibi yapılması ve buna dayanarak dava açılması olanaksızdır. Bu sebeple, davalı kefil ... hakkındaki davanın reddine karar verilmesi gerekirken, yazılı şekilde davanın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle davalı kiracı ... Bil. Tek. San. Tic. A.Ş. yönünden kararın ONANMASINA, 2 nolu bentte yazılı nedenlerle davalı kefil yönünden temyiz itirazlarının kabulü ile kararın 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz eden ... Bil. Tek. San. Tic. A.Ş.'den alınmasına 15.03.2012 tarihinde oybirliğiyle karar verildi.
