@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/663 E. , 2012/1774 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 29.09.2011 gün ve 2011/2989-2011/5591 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Davacı ... tarafından açılan önceki günlü mirasçılık belgesinin iptali ile muayyen mal alacaklısı belgesinin verilmesine ilişkin davanın hasımsız olarak açıldığı, yerel mahkemece her iki talep yönünden davanın reddine karar verildiği, davacı tarafından temyiz edilmesi nedeniyle Dairemizce mirasçılık belgesinin iptali isteminin reddine yönelik kararın onandığı, muayyen mal alacaklısı belgesinin verilmesine ilişkin talep yönünden ise bozma kararı verildiği anlaşılmaktadır. Dosya kapsamına göre karar düzeltme isteminde bulunan ...'ın davanın tarafı olmadığı anlaşılmakla, karar düzeltme isteğinin REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 15.03.2012 gününde oybirliği ile karar verildi.
