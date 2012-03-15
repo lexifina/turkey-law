@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/8029 E. , 2012/3944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı İzmir 8. Asliye Hukuk Mahkemesi’nce verilen 05/10/2009 gün ve 2008/157–2009/394 Esas- Karar sayılı hükmün Yargıtayca incelenmesi davacılardan ... ve Bedir Likit Petrol Gaz ve Gıda Tic. Ltd. Şti. vekili Av.... tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Duruşma istemli olarak davacılar vekilince temyiz isteminde bulunulduğu, ancak dava dosyasından davalılardan ...'a ilişkin tebligatların şimdiye kadar ilanen tebligat yolu ile yapıldığı anlaşılmaktadır. Bu durum karşısında duruşma gününü bildirir tebligatın da ilanen yapılması gerektiğinden, dosyanın mahalli mahkemeye gönderilerek, davacılardan ... ve Bedir Likit Petrol Gaz ve Gıda Tic. Ltd. Şti. vekillince gerekli ilan ücret miktarı olan 600.00 TL nakten ödenmesi gerektiğinden, bizzat davacılardan ... ve Bedir Likit Petrol Gaz ve Gıda Tic. Ltd. Şti. vekilince elden ödenmesi veya Onbirinci Hukuk Dairesi Yazı İşleri Müdürlüğü iş adresine ödenmek üzere posta havalesi ile Yargıtay Postanesi’ne gönderilmesi, şayet mümeyyiz davacılar ... ve Bedir Likit Petrol Gaz ve Gıda Tic. Ltd. Şti. vekili duruşma isteminden vazgeçiyor ise bu konudaki beyanının da alınarak gönderilmesi gerektiğinden, bu eksikliklerin giderilmesi için dosyanın yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15/03/2012 tarihinde oybirliğiyle karar verildi.
