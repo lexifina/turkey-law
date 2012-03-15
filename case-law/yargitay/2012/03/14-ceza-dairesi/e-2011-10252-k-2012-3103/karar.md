@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/10252 E. , 2012/3103 K.
+
+"İçtihat Metni"Davacı ... tarafından Maliye Hazinesi aleyhine açılan 5271 sayılı CMK.nın 141–144. maddelerinde düzenlenen koruma tedbirleri nedeniyle tazminat davasının yapılan yargılaması sonunda; davanın kısmen kabulüne dair Antalya 2. Ağır Ceza Mahkemesinden verilen 08.04.2009 gün ve 2008/328 Esas, 2009/165 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dava dilekçesi içeriği ve Yargıtay Kanununun 14. maddesi hükmüne göre, incelemenin Yüksek Yargıtay 12. Ceza Dairesinin görevinde bulunduğu anlaşılmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2012 tarihinde oybirliğiyle karar verildi.
