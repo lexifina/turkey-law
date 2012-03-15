@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2011/10250 E. , 2012/3884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı İski Genel Müdürlüğü tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Orman Yönetimi, ... köyü 2409 sayılı parselin kesinleşen orman tahdit haritası içinde kaldığını iddia ederek tapu kaydının iptali ve orman niteliği ile Hazine adına tapuya tesciline ve davalının elatmasının önlenmesine karar verilmesi istemiyle dava açmıştır. İstanbul Sular İdaresi Genel Müdürlüğünün hasımsız açtığı dava sonucu Eyüp 2. Asliye Hukuk Mahkemesinin 29.11.1971 gün 1971/44-729 sayılı kararıyla 221 sayılı Yasa uyarınca 1.839 m2 yüzölçümlü taşınmazın su isale hattı niteliği ile Sular İdaresi Genel Müdürlüğü adına tapuya tesciline karar verilmiş, kararın infazı üzerine taşınmaz, 2409 parsel numarasını almıştır. 2409 sayılı taşınmaz 1.839 m2 yüzölçümlü olarak su isale hattı niteliği ile İski Genel Müdürlüğü adına tapuda kayıtlıdır.
+Mahkemece Orman Yönetiminin davasının kabulüne, dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı İski Genel Müdürlüğü tarafından temyiz edilmiştir.
+Dava, kesinleşen orman tahdit haritası içinde kalan tapu kaydının iptali ve tescil ile elatmanın önlenmesine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1939 yılında 3116 sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, daha sonra 15.06.1988 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman bilirkişi kurulu tarafından yapılan inceleme ve uygulama sonucu çekişmeli taşınmazın 3116 sayılı Yasa hükümlerine göre yapılıp kesinleşen orman tahdidi içinde kaldığı anlaşıldığına, davalı İski Genel Müdürlüğünün 6831 sayılı Orman Yasasının 17. maddesi ve Orman Arazilerinin Tahsisi Hakkında Yönetmeliğin ilgili (45, 49 vd) maddeleri uyarınca taşınmaz üzerinde tahsis, izin veya irtifak hakkı tesis edilmesini isteme hakkı bulunduğuna göre, yazılı şekilde hüküm kurulmasında isabetsizlik bulunmadığından yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve peşin alınan temyiz harcının istek halinde iadesine 15.03.2012 günü oybirliğiyle karar verildi.
