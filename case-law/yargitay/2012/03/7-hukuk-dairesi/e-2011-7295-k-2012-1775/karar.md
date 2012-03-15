@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2011/7295 E. , 2012/1775 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali istemine ilişkindir.
+Kural olarak, davada taraf koşulunun oluşturulmamış olması başlı başına bozma nedenidir.
+Mirasçılık belgesinin iptali halinde, hukuksal durumlarının etkilenmesi söz konusu olabileceğinden iptali istenilen mirasçılık belgesinde hak sahibi olarak gösterilen kişilerle, davadan önce ölmüş ise bunların tüm mirasçılarının davada taraf olarak gösterilmesi, yine davalılardan herhangi birinin yargılamadan sonra ölmesi halinde de davanın mirasçılarına yönlendirilerek mirasçılar aleyhine sürdürülmesi, hükmün de mirasçı oldukları gösterilerek mirasçılar hakkında verilmesi gerekir.
+Somut olayda davacı taraf iptali istenilen önceki günlü mirasçılık belgesinde, mirasçılar arasında yer alan Kutan Güneren'nin davaya dahil edilerek taraf koşulu gerçekleştirilmeden hüküm verilmiştir. Taraf koşulu gerçekleştirmeden hüküm verilemez.
+O halde mahkemece öncelikle iptali istenilen mirasçılık belgesinde kendisine pay verilen kişiler davaya dahil ettirilmeli, davadan sonra öldüğü anlaşılan kişiler var ise bunların tüm mirasçılarını gösterir mirasçılık belgesi varsa taraflardan istenilerek getirtilmeli, belirlenecek mirasçıları da davaya dahil edilmeli, bu şekilde taraf koşulu gerçekleştirildikten sonra davanın esasına girilmeli, taraflardan varsa başkaca da delilleri de sorulup saptanmalı, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmelidir.
+Mahkemece taraf koşulu sağlanmadan yazılı şekilde hüküm kurulması isabetsiz, davacı ...'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de sair yönlerin incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 15.03.2012 gününde oybirliğiyle karar verildi.
