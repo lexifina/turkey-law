@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/12594 E. , 2012/4014 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 21/06/2010 tarih ve 2010/66-2010/129 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “AYGAZ” markalı tüplerini bayileri vasıtasıyla piyasaya sunduğunu, davalının bayi olmadığı halde müvekkili markalarını içeren tüpleri iş yerinde bulundurduğunu, takas ettiğini veya imha ederek hurdacılara sattığını, 5307 sayılı Yasa ile TTK’nun 56 ve devamı maddelerine aykırı davrandığını ileri sürerek, davalının eyleminin haksız rekabet teşkil ettiğinin tespitine, 5.000,00 TL maddi ve 10.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müşteri memnuniyetsizliği nedeniyle davacı markasını taşıyan boş tüplerin alındığını, bayileriyle takas edildiğini, başka bir amacın olmadığını, tazminat isteminin fahiş bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine ilişkin olarak verilen kararın Dairemizce bozulması sonrasında, bozma kararına uyan yerel mahkemece yeniden yapılan yargılamada, davanın kısmen kabulüne, davalının işyerinde davacıya ait tüpleri bulundurmasının haksız rekabet teşkil ettiğinin tespitine ve 5,70 TL maddi tazminat ile 500,00 TL manevi tazminatın davalıdan tahsiline, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 04,00 TL temyiz ilam harcının temyiz edenden alınmasına, 16/03/2012 tarihinde oybirliğiyle karar verildi.
