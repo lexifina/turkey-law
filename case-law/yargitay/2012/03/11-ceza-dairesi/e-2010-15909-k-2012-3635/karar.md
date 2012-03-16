@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/15909 E. , 2012/3635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Süresinde yapılmayan temyiz talebinin reddine ilişkin ek karar
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 311.maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde inceleme merciinin Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan Mahkemenin 31.07.2008 gün ve 2007/529-2008/84 esas ve karar sayılı sanığın eski hale getirme ve temyiz talebinin reddine ilişkin ek kararı kaldırılarak yapılan incelemede;
+Yoklukta verilen ve usule uygun olarak 10.04.2008 tarihinde 7201 sayılı Tebligat Kanunun 21. maddesine göre tebliğ edilen hükmü, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra, sanığın 07.07.2008 havale tarihli dilekçe ile temyiz ettiğinin anlaşılmış olması karşısında; sanığın bir sebebe dayanmayan ve koşulları gerçekleşmeyen eski hale getirme talebi ile buna bağlı olarak vaki temyiz isteminin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir." şeklindeki düzenlemeler karşısında, sanık müdafiinin 17.11.2008 havale tarihli dilekçesi ile yargılamanın yenilenmesine dair talebinin mahkeme tarafından Yargıtay nezdinde değerlendirilmesi gerektiğinden bahisle verilen 19.11.2008 tarih ve 2008/103 Müt.sayılı kararında isabet bulunmadığından, gereğinin takdir ve ifası için dosyanın mahalline TEVDİİNE, 16.03.2012 tarihinde oybirliği ile karar verildi.
