@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/2959 E. , 2012/6906 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+Dava, hasılat kirasının uyarlanmasına ilişkin olup, kararın temyizen inceleme görevi Yargıtay 14. Hukuk Dairesine aittir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 14. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 16.03.2011 gününde oybirliğiyle karar verildi.
