@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/1280 E. , 2012/3135 K.
+
+"İçtihat Metni"
+
+Kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ile kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılamaları sonunda; sanık ...'in kasten yaralama eyleminin kişiyi hürriyetinden yoksun kılma suçunun unsuru olarak kabulüyle sanıkların atılı suçtan mahkûmiyetlerine dair ... 1. Asliye Ceza Mahkemesinden verilen 01.10.2009 gün ve 2007/490 Esas, 2009/565 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan dolayı verilen hükümlerin açıklamasının geri bırakılmasına dair kararların 5271 sayılı Ceza Muhakemesi Kanununun 231/12. maddesi uyarınca itirazı kabil kararlardan olup temyiz yeteneği bulunmadığı anlaşıldığından, mağdur vekilinin temyiz istemi aynı Kanunun 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.03.2012 tarihinde oybirliğiyle karar verildi.
