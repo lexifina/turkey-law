@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/1390 E. , 2012/3139 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; beraatlerine dair Soma Asliye Ceza Mahkemesinden verilen 25.05.2010 gün ve 2008/298 Esas, 2010/354 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kayıt örneğine göre 04.08.2009 tarihinde resmi evlilik yaptığı anlaşılan ve Türk Medeni Kanununun 11/2. maddesi uyarınca ergin kılınan mağdurenin tüm aşamalarda, özellikle ergin kılınmasından sonraki 25.05.2010 tarihli oturumda sanık ...'le evlendiğini, sanıklardan şikâyetçi olmadığını ve kamu davasına katılmak istemediğini bildiren mağdure adına katılan kurum lehine verilen katılma kararı CMK.nın 243. maddesi uyarınca hükümsüz kaldığından ve katılan kurum lehine temyiz hakkı vermeyeceğinden, katılan (SHÇEK) vekilinin temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 16.03.2012 tarihinde oybirliğiyle karar verildi.
