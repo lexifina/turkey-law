@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16412 E. , 2012/3653 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Kesinleşen ilamın aynen infazına ilişkin kararda temyiz isteminin reddi
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 29.05.2007 gün ve 114-113 sayılı kararında açıklandığı üzere, gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda, başvurulacak yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin belirtilmesi gerekmekte olup, Samsun 2. Ağır Ceza Mahkemesinin 10.10.2008 gün ve 2008/226 esas, 2008/242 karar sayılı hükmünde, yasa yoluna başvuru süresinin başlangıç tarihinin “tefhim veya tebliğden itibaren” denilmek suretiyle, yüzüne karşı hüküm tefhim olunan hükümlü ...'nın yanıltıldığı anlaşılmakla, adı geçen hükümlünün temyizinin süresinde yapıldığının kabulü ile yapılan incelemede;
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan hükümlü hakkında, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, hükümlünün yerinde görülmeyen, temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 16.03.2012 gününde oybirliği ile karar verildi.
