@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/851 E. , 2012/3679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraatine ilişkin
+
+Vergi incelemesine esas olmak üzere istenilen 2002 takvim yılına ait defter ve belgelerin çalındığından dolayı incelemeye ibraz edemediğini savunan sanığın işyerinde vergi incelemesi yapılması zorunluluğu bulunmadığı, 213 sayılı Kanunun 139/2. maddesindeki istisnai şartların varlığının kabulü gerekeceği, defter ve belgelerin çalındığı ileri sürülerek ibrazından kaçınılması durumunda süreklilik gösteren dairemiz kararları ve ayrıntıları Ceza Genel Kurulunun 23.11.1999 gün ve 1999/11-273/288 sayılı içtihatında açıklandığı üzere mükellefe usulüne uygun tebligat yapılmasının aranmayacağı cihetle, ileri sürülen mücbir sebebin varlığının ve niteliğinin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, savunmasında belirttiği, kolluk kuvvetleri tarafından tutulan tutanak sonucu hazırlanan soruşturma evrakı ile Tire Asliye Hukuk Mahkemesi'nin 2007/473 Esas ve İzmir 4. Vergi Mahkemesi'nin 2008/63 Esas sayılı dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örnekleri dosya arasına konulup, tutanak mümzileri tanık sıfatı ile dinlenilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu, suçun unsurlarının oluşmadığından bahisle yazılı şekilde beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.03.2012 gününde oybirliği ile karar verildi.
