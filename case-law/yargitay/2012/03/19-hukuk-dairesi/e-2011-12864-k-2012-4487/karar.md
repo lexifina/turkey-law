@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12864 E. , 2012/4487 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin sahip oldukları 17 nolu meskenin, dava dışı ... İnş. Enerji Tur. San. ve Tic. Ltd. Şti.’nin kullandığı kredinin teminatını teşkil etmek üzere 4.000 TL. bedelli Pamukbank T.A.Ş. lehine ipotek tesis edildiğini, daha sonraki tarihte aynı şekilde ipotek konularak ipotek bedelinin 24.000 TL.’ye baliğ olduğunu, ipotek bedelinin bankaya yatırılmasına rağmen ipoteğin fekedilmediğini belirterek ipoteğin fekkine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu ipoteklerin ... İnş. Enerji Tur. San. ve Tic. Ltd. Şti. lehine tesis edildiğini, ipotek verenlerin resmi senetle lehine ipotek verdikleri gerçek ve tüzel kişinin alacaklıya doğmuş ve doğacak borçları için bu resmi senetteki ipotek bedeli kadar ayrıca müteselsil kefil oldukları ve şahsen sorumlu olacaklarının kararlaştırıldığını, davacıların ipotek nedeniyle bankaya 48.000 TL. borçlu olduklarını ileri sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, tesis edilen ipoteğin resmi senedinde anılan kişilerin resmi senette lehine ipotek verdikleri gerçek ve tüzel kişinin alacaklıya doğmuş ve doğacak borçları için bu resmi senetteki ipotek bedeli kadar ayrıca müteselsil kefil olduklarının ve şahsen sorumlu olacaklarının belirtildiği, toplanan delillerin, savunmayı doğruladığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.03.2012 gününde oybirliğiyle karar verildi.
