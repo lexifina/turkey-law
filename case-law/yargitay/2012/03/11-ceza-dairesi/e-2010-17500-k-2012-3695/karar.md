@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/17500 E. , 2012/3695 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik (vasıf değişikliği nedeniyle özel belgede sahtecilik)
+HÜKÜM : 765 sayılı TCK'nun 345, 59. maddesi gereğince 1 yıl 3 ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-) Çekte bulunması gerekli zorunlu unsurların belirlendiği TTK.nun 692. maddesinde "vergi kimlik numarasının" çeklere yazılması zorunlu unsur olarak gösterilmediği gibi ayrıntıları Hukuk Genel Kurulunun 08.06.2005 gün ve 2005/12-357-363 sayılı kararında da belirtildiği üzere 4814 sayılı Yasa ile değişik 3167 sayılı çek hamillerinin korunması ve çekle ödemelerin düzenlenmesi hakkındaki yasanın 3. maddesinin 2. fıkrasında yapılan değişikliğin TTK. 692. maddesini değiştirir mahiyette olmaması nedeniyle suça konu çekin TTK.na göre kambiyo senedi niteliğinde olduğundan sanığın eyleminin resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, çekte vergi kimlik numarası bulunmadığından unsurunun eksik olduğu ve bu nedenle özel belge niteliğinde olduğunun kabulüyle yazılı şekilde karar verilmesi,
+2-)Sanığın adli sicil kaydındaki mahkumiyetine ilişkin karar örneği getirtilip incelenerek, silinme koşullarının oluşup oluşmadığı değerlendirilip, silinme koşullarının oluştuğunun anlaşılması halinde hükümden önce 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik CMK.nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 19.03.2012 gününde oybirliğiyle karar verildi.
