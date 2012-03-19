@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1821 E. , 2012/2474 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 240 ada 2 parsel sayılı 1.185,49 metrekare ve 225 ada 1 parsel sayılı 2.521,47 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle .... mirasçıları adına tespit edilmiştir. Davacılar ... mirasçısı ... ve .... mirasçıları ... ve arkadaşları, çekişmeli 240 ada 2 parsel sayılı ve 225 ada 1 parsel sayılı taşınmazlarda mirasçı Sami'nin hissesi olmadığı iddiasıyla. davacılar ... mirasçıları ise, çekişmeli 240 ada 2 parsel sayılı taşınmazın taksim ile murisleri ...'a düştüğü iddiasıyla dava açmışlardır. Mahkemece yapılan yargılama sonunda davacılar Avni Atay mirasçılarının davasının kabulüne 240 ada 2 parsel sayılı taşınmazın ... mirasçıları adına tesciline, davacılar ... mirasçısı ... ve ... mirasçıları ... ve arkadaşlarının davasının kısmen kabulüne, çekişmeli 225 ada 1 parsel sayılı taşınmazda 21 payın ... oğlu ... ... adına, 21 payın... oğlu ... .. adına, 6 payın Faik oğlu ... adına, 24 payın... oğlu... adına, 38 payın Faik oğlu ... adına, 38 payın ... oğlu ... adına, 38 payın Faik oğlu ... adına, 38 payın ... kızı ... adına tapuya tesciline karar verilmiş, hüküm davacılar ... ve arkadaşları tarafından temyiz edilmiştir. Mahkemece verilen süre içinde temyiz harç ve masrafları yatırılmadığı gerekçesiyle temyiz talebinin reddine karar verilmesi üzerine ek karar davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Mahkemece temyiz inceleme isteminin reddine dair ek kararın tebliğ edildiği 24.06.2010 ve 01.07.2010 tarihleri ile ek kararın temyizi istemiyle verilen dilekçe tarihi olan 12.07.2010 tarihleri arasında HUMK'nun 432/son maddesinde yazılı 7 günlük süre geçtiğinden temyiz edenler ... ve 11 arkadaşının vekili Av.... ile davalılar ... ve ...'ın temyiz inceleme istemlerinin REDDİNE, 19.03.2012 gününde oybirliğiyle karar verildi
