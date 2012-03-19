@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/7220 E. , 2012/3726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen “Karsaç Demir Çelik Ltd. Şti” hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akibeti araştırılıp bu dava ile birleştirilememesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, gerektiğinde faturaları düzenleyen mükellef ile sanığın yetkilisi olduğu şirkete ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin, girmiş ise kim tarafından çekildiğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.03.2012 gününde oybirliğiyle karar verildi.
