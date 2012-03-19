@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2012/84 E. , 2012/5166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare ile davalılardan ... vd. Vekilleri yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Davalı ...'in ölü olduğu ve tapunun mirasçılara intikal ettiği anlaşılmasına rağmen mahkemenin gerekçeli kararı ile davalı idarenin temyiz dilekçesi usulüne uygun olarak mirasçılar...e tebliğ edilmemiştir.
+Adı geçenlerin adresleri, 2942 sayılı Kamulaştırma Kanununun 7. maddesi ve Tebligat Kanununun 28. maddesinde yazılı tapu, vergi ve nüfus kayıtları üzerinden, resmi ve özel müessese ile dairelerden ve ayrıca zabıta marifetiyle araştırılarak, tespit edilen adresine gerekçeli karar ile davacı idarenin temyiz dilekçesinin tebliğe çıkartılması, adreslerinin tespit edilememesi halinde ilânen tebligat yapıldıktan ve temyiz süresi de beklendikten,
+2-Davalılardan ...'in vekiline verdiği vekaletnamesine rastlanmamıştır.
+Varsa vekaletnamesi temin edilerek dosyaya koyulduktan sonra, yoksa davalı ...'in kendisine mahkeme kararı ve davalı idare vekilinin temyiz dilekçesi tebliğ edilerek adresi bulunamaz ise adresi 2942 sayılı Kamulaştırma Kanununun 7. maddesi ve Tebligat Kanununun 28. maddesinde yazılı tapu, vergi ve nüfus kayıtları üzerinden, resmi ve özel müessese ile dairelerden ve ayrıca zabıta marifetiyle araştırılarak, tespit edilen adresine gerekçeli karar ile davacı idarenin temyiz dilekçesinin tebliğe çıkartılması, adreslerinin tespit edilememesi halinde ilânen tebligat yapıldıktan ve temyiz süresi de beklendikten,
+3-Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan...Köyü 587 ve 7761 ada 1 ve 5 parsel sayılı taşınmazların, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtlarının ve satış akitlerinin Tapu Sicil Müdürlüğü’nden getirtilmesinden,
+4-... ilçesi ... Köyü 587 ve 7761 ada 1 ve 5 parsel sayılı taşınmazların bilirkişilerce değerlendirmeye esas alınan satış tarihleri itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğunun ilgili Belediye İmar Müdürlüğü ile Tapu Sicil Müdürlüğünden ayrı ayrı sorulmasından,
+5- ...Köyü 7761 ada 5 parsel sayıllı taşınmazın değerlendirme tarihi olan 2011 yılında, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılmasından,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.03.2012 gününde oybirliğiyle karar verildi.
