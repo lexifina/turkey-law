@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2010/16323 E. , 2012/5163 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, iş kazası sonucu sürekli iş göremez duruma gelen sigortalıya bağlanan gelir ve yapılan yardımların 506 sayılı Yasanın 26. maddesi gereğince davalıdan tazminine karar verilmesini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, taraflar vekillleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin temyiz itirazlarının reddi gerekir.
+2-Davalı vekilinin temyiz itirazlarına gelince;
+Davanın yasal dayanağı olan 506 sayılı Kanunun “Raporlar” başlığını taşıyan 109’uncu maddesinde, bu Kanunun uygulanmasında; sigortalıların sürekli iş göremezlik durumlarının saptanmasında, Kurum sağlık tesisleri sağlık kurullarınca verilecek raporlarda belirtilen hastalık ve arızaların esas tutulacağı, raporları yeter görülmeyen ilgililerin Kurumca yeniden muayene ettirilebilecekleri, ilgililerin durumlarının tespitinde son muayene raporunun esas tutulacağı, yukarıda belirtilen raporlar üzerine, Kurumca verilen karara ilgililer tarafından itiraz edilirse, durumun Sosyal Sigortalar Yüksek Sağlık Kurulunca karara bağlanacağı belirtilmiştir.
+Yargılama aşamasında davalı vekilince, iş kazası sonucu sürekli iş göremez duruma gelen sigortalının Kurumca belirlenen sürekli iş göremezlik derecesine itiraz edilmesi karşısında, sigortalının tedavisine ilişkin belgeler tüm içerikleriyle getirtilip, bu kapsamda 506 sayılı Kanunun 109’uncu maddesinde öngörülen prosedür ile 28.06.1976 gün ve 6-4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı da gözetilerek, davacı Kurum yönünden bağlayıcı niteliği bulunan ...raporuna davalı tarafından itiraz edildiği takdirde sigortalının meslekte kazanma gücünü hangi oranda yitirdiği, ... ilgili Kurulu aracılığı ile belirlenmeli, itiraz durumunda bu kez anılan
+Kurum Genel Kurulundan rapor alınarak oran kesinleştirildikten sonra, kesinleşen sürekli iş göremezlik derecesi dikkate alınıp, bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri ile sosyal yardım zammı tutarı açıklıkla saptanarak elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece, eksik inceleme ve araştırma sonucu, sigortalının sürekli iş göremezlik oranı kesinleştirilmeden karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 19.03.2012 gününde oybirliğiyle karar verildi.
