@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/12017 E. , 2012/5047 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında... tarafından verilen 21.05.2010 günlü ve ...sayılı hükmün temyizen incelenmesi davalılar vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacının avukatına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahallîne geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 19.03.2012 gününde oybirliğiyle karar verildi.
