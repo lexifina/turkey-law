@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2012/1568 E. , 2012/1915 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ile Hazine ve Esatlar Köyü Tüzel Kişiliği aralarındaki tescil davasının kabulüne dair Emet Sulh Hukuk Mahkemesinden verilen 09.02.2009 gün ve 457/36 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı kazandırıcı eklemeli zamanaşımı zilyetlik hukuki nedenine dayanarak mevki ve sınırlarını dava dilekçesinde gösterdiği bir parça tapusuz taşınmazın adına tapu siciline tesciline karar verilmesini istemiştir.
+Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur. Diğer davalı ... temsilcisi dava konusu taşınmazın davacıya ait olduğunu bildirmiştir.
+Mahkemece, davacı lehine kazanma koşullarının oluştuğu gerekçesiyle davanın kabulü ile krokide A harfiyle gösterilen 220,95 m2 yüzölçümündeki taşınmazın davacı adına tapuya tesciline karar verilmiştir. Hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Hukuki niteliğinin yanında maddi olaylardan sayılan zilyetlik tanık dahil her türlü delille kanıtlanabilir. Bu tür yerlerin 3402 sayılı Kadastro Kanununun 14 ve TMK. nun 713. maddeleri uyarınca zilyedi adına tapu siciline tescil edilebilmesi için malik sıfatıyla davasız, aralıksız en az yirmi yıl süreyle ekonomik amacına uygun olarak zilyet olunması gerekir. Davanın başarıya ulaşabilmesi için bu hususun somut olarak kanıtlanması gerekir. Başka bir anlatımla, yerel bilirkişi ve tanıkların kanun maddelerinde belirtilen tabirleri soyut olarak tekrar etmesi mülkiyetin kazanılması için yeterli sayılmaz. Buna göre, yapılan araştırma ve inceleme hüküm vermeye yeterli bulunmamaktadır.
+Mahkemece, 6100 sayılı HMK.nun 243 ve 244. maddeleri hükmü uyarınca yerel bilirkişi ve tanıkların keşif yerinde hazır bulundurulmak üzere davetiyeyle çağırılmaları, aynı Kanunun 259/2 ve 290/2. maddeleri uyarınca taşınmaz başında yapılacak keşif yerinde dinlenilerek, çekişme konusu taşınmazın öncesinin ne nitelikte ve kime ait olduğunun, kim veya kimler tarafından ne zamandan beri ne şekilde zilyet ve tasarruf edildiğinin, tasarrufun yerleşmiş Yargıtay uygulamasına göre ekonomik amaca uygun nitelikte olup olmadığının kendilerinden sorulup belirlenmesine çalışılması, beyanları arasında aykırılık çıktığı taktirde aynı Kanunun 261/1. maddesi gözönünde tutularak aykırılığın giderilmesine ve bu şekilde zilyetliğin somut olarak kanıtlanılmasına çalışılması, daha sonra iddia ve savunma çerçevesinde toplanan bütün deliller birlikte tartışılıp değerlendirilerek uyuşmazlığın esası hakkında bir karar verilmesi gerekirken, eksik araştırmaya dayanılarak yazılı şekilde kabulüne karar verilmesi doğru olmamıştır.
+Davalı Hazine temsilcisinin temyiz itirazları tüm bu nedenlerle yerinde olduğundan kabulüyle usul ve kanuna aykırı olan hükmün 6100 sayılı HMK. nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK. nun 428. maddesi uyarınca BOZULMASINA, 19.03.2012 tarihinde oybirliğiyle karar verildi.
