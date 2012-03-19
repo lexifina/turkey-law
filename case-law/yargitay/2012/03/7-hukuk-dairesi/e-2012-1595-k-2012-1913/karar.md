@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1595 E. , 2012/1913 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 119 ada 9 parsel sayılı 5278,91 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar İsmail Şekerci ve arkadaşları adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın Devrek Çayı yatağı olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 119 ada 9 parsel sayılı taşınmazın dere yatağı olmadığı ve taşınmaz üzerinde tespit gününde lehine tescil hükmü verilen zilyet davalı taraf yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen zilyetlikle taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.03.2012 gününde oybirliği ile karar verildi.
