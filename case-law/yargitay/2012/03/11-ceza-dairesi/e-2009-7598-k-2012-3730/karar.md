@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/7598 E. , 2012/3730 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıkların atılı suçu işlediklerinin sabit olmaması nedeniyle beraatlerine
+
+Sanıkların gerçekte 21.11.1997 tarihinden sonra edinilen Mercedes marka otomobili belirtilen tarihten önce edinmiş gibi sahte sahiplik belgesi ile bedelsiz ithalat rejiminden yararlanarak Türkiye'ye ithal ettikleri iddiası ile resmi belgede sahtecilik suçundan açılan kamu davasında;sanık ...'nın soruşturma aşamasındaki anlatımlarında; suça konu aracı, 1997 yılında gittiği Kırgızistanda 2 yıl kaldığı için 1999 yılı içerisinde tanınan permi hakkına istinaden aldığını beyan etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi için öncelikle, Başbakanlık Gümrük Müsteşarlığı Teftiş Kurulu Raporunun onaylı örneği ile sanıklar hakkında 13.05.2003 tarih, 2003/39235 hazırlık no'lu iddianamme ile kaçakçılık suçundan açılan dava dosyası getirtilip incelenerek, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ve 20.02.2000 tarihli Resmi Gazete'de yayınlanan bedelsiz ithalatla ilgili değişiklikleri de kapsayan mevzuat gözönünde bulundurularak toplanan deliller bir bütün halinde değerlendirildikten sonra sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ile Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.03.2012 gününde oybirliğiyle karar verildi.
