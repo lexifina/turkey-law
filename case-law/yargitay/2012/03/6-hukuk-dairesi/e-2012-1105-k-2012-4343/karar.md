@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/1105 E. , 2012/4343 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, davacı kiracı tarafından, stopaj bedelinin tahsili için davalı kiralayan aleyhine başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, davanın reddine ve davalı lehine icra tazminatına karar verilmesi üzerine hüküm davacı vekili tarafından temyiz edilmiştir.
+1-)Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davacı vekilinin sair temyiz itirazları yerinde değildir.
+2-)Davacı vekilinin icra tazminatına yönelik temyiz itirazlarına gelince; İcra ve İflas Kanunu’nun 67/2 maddesinde düzenlenen icra inkar tazminatının amacı alacağın tahsilini geciktirmeye yönelik haksız itirazlar ile haksız ve kötü niyetli yapılan takipleri önlemektir. Eğer alacaklı itirazın iptali davasında haklı çıkar ve borçlunun itirazının haksızlığına karar verilirse istek halinde alacaklı yararına, eğer davalı borçlu haklı çıkar ve dava reddedilirse bu kez alacaklının takibinde haksız ve kötü niyetli olması koşulu ile yine istek halinde borçlu yararına tazminata hükmedilir. Yasa ile güdülen amaç borçlu olduğu miktarı bilebilecek durumda olan borçlunun ödeme emri üzerine icra borcunu inkar etmesini önlemek, gerçekte alacaklı olmayan alacaklının da borçluya zarar vermesini engellemektir.
+Dava konusu olayda davacı alacaklının haksız çıkmasının mutlaka kötü niyetli olduğunu göstermeyeceğine, bu hususun halin icabından da açıkça anlaşılamadığına ve alacaklının icra takibinde kötü niyetli olduğu kanıtlanamadığına göre, davalı vekilinin icra tazminatı isteminin reddine karar verilmesi gerekirken davacı aleyhine icra tazminatına hükmedilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile hükmün yukarda (2) nolu bentte yazılı nedenlerle davacı yararına ve icra tazminatına hasren BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.03.2012 tarihinde oybirliğiyle karar verildi.
