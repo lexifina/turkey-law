@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/2950 E. , 2012/5048 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına Av. ... 2-.... aralarındaki dava hakkında....tarafından verilen 15.11.2011 günlü ve 145/381 sayılı hükmün temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+İstanbul Ticaret Sicil Memurluğundan sorularak, davalı ... nin tasfiyesinin devam edip etmediği tespit edildikten sonra, tasfiye sona ermiş ise, aynen; tasfiye devam ediyor ise, gıyabi hükmün;....sorularak adresi belirlenecek olan ....nin tasfiye memuru .... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahallîne geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 19.03.2012 gününde oybirliğiyle karar verildi.
