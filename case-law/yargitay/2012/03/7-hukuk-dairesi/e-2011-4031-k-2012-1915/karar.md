@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4031 E. , 2012/1915 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 121 ada 136 parsel sayılı 9598.58 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davalılar ..., ... ve ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava konusu taşınmazın eşit paylar ile miras bırakanı ... mirasçıları ve davalılar adlarına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın kısmen kabulüne, dava konusu taşınmazın tamamı 4 pay kabul edilerek 1/4'er pay ile davacı ...'un miras bırakanı ... ve davalılar ..., ..., ... adlarına tapuya tesciline karar verilmiş; hüküm davalılardan ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,75 TL harcın davalı ...'tan alınmasına, 19.03.2012 gününde oybirliği ile karar verildi.
