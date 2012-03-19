@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/3850 E. , 2012/7086 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde fazlaya ilişkin haklar saklı tutularak 2483,30 TL maddi ve manevi tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın 483,30 TL maddi ve 1000,00 TL manevi tazminat istemi yönünden kısmen kabulü ve kısmen reddi cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir. Ancak, davalı lehine hükmedilen vekalet ücretinin Danıştay İdari Dava Daireler Kurulunun 2011/321 sayı ve 30.06.2011 tarihli kararı uyarınca hüküm altına alınan miktara göre (somut olayda reddedilen 1000,00 TL) nisbi olarak belirlenmesi gerekirken maktu olarak belirlenmesi doğru değil ise; de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bu yöne ilişen temyiz itirazılarının kabulü ile hükmün altıncı paragrafındaki vekalet ücretine ilişkin "550,00 TL" rakamının hüküm fıkrasından çıkartılarak yerine "120,00 TL" yazılmak suretiyle hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 10/04/2012 tarihinde oybirliği ile karar verildi.
