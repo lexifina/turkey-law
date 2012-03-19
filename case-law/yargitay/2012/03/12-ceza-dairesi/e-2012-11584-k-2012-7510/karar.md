@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/11584 E. , 2012/7510 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1,62,50,52, maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle,dosya incelenerek gereği düşünüldü:
+Suç tarihinde İzmit Devlet Hastanesinde Genel Cerrahi Uzmanı olarak görev yapan sanığın karın ağrısı şikayeti ile hastaneye müracaat eden maktülü apandisit rahatsızlığı olduğu gerekçesi ile ameliyat edip apandisitini aldığı,ağrıları devam eden maktülle gerekli şekilde ilgilenmeyip yapması gereken tahlilleri yaptırmadığı, ameliyattan 2 gün sonra ağırlaşıp bilincini kaybeden maktülün Kocaeli Üniversitesi Tıp Fakültesi hastanesinde hayatını kaybettiği, dosya içerisinde mevcut Adli Tıp Kurumu 1.İhtisas Kurulunun 19.07.2006 tarih ve 2006/1872 sayılı rapora göre ölümün elektrolit imbilansı ve bunun uygun tedavi edilmemesi sonucu meydana geldiği,
+Adli Tıp Kurumu 3.İhtisas Kurulunun 11.08.2006 tarih ve 2006/4191 sayılı raporu ve Yüksek Sağlık Şurasının 25-28 Mart 2009 tarih ve 12100 sayılı raporları ile sanığın preop döneminde böbrek taşı öyküsü olan hastada gerekli tahliller olan üre, kreatinin,elektrolit tahlillerini yaptırmadığı ve kusurlu olduğu anlaşılmakla,yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusursuz olduğuna, eksik inceleme ile hüküm kurulduğuna, katılanlar vekilinin ise sanığa az ceza verildiğine,verilen cezada takdiri indirim uygulanıp paraya çevrilmemesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle,isteme uygun olarak hükmün ONANMASINA, 19.03.2012 tarihinde oybirliğiyle karar verildi.
