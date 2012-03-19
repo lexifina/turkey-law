@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1159 E. , 2012/1890 K.
+
+"İçtihat Metni"
+Dairemizin 20.6.2011 tarihli eksik iade kararının gereği yerine getirilmemiştir.
+1-Dava konusu taşınmazlara komşu 184 ada 58, 69, 215 ada 3, 6, 236 ada 9, 12, 247 ada 7, 8, 12, 13, 16, 251 ada 4, 252 ada 3, 5, 253 ada 3, 6, 10, 24, 255 ada 31 ve 40 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilmesi,
+2-Dava konusu 184 ada 59, 60, 70 ve 71 parsel sayılı taşınmazlara komşu 184 ada 65, 68 ve 79 parsel sayılı taşınmazların dayanağı 24.4.1974 tarih ve 6 ile 11.4.1977 tarih ve 2 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakim ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer Cumhuriyet Başsavcılığına suç duyurusunda bulunulacağının göz önünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.03.2012 gününde oybirliği ile karar verildi.
