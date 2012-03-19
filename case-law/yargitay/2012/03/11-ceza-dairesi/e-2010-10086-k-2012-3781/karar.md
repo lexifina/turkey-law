@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/10086 E. , 2012/3781 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi(Beyoğlu 3 AĞCM)
+SUÇ : Özel belgede sahtecilik, ihaleye fesat karıştırma
+HÜKÜM : 765 sayılı TCK.nun 345, 59, 366/1, 59/1, 72, 647 sayılı Yasanın 4, 6. maddeleri gereğince 1617 YTL adli para cezası, erteleme
+
+Suçtan doğrudan zarar görmeyen şikayetçi kurum vekilinin kamu davasına katılma hakkı bulunmadığı ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceği anlaşıldığından şikayetçi kurum vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “özel belgede sahtecilik” ve 'ihaleye hile karıştırmak' suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davalarının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.03.2012 gününde oybirliği ile karar verildi.
