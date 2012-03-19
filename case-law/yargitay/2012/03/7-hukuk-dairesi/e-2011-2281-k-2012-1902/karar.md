@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2281 E. , 2012/1902 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Karacaören Köyü Tüzel Kişiliği tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre ... İli ... İlçesi ... Köyü kadastro çalışma alanında tespit edilen dava konusu taşınmazlar üzerindeki ayni hakka ilişkin davada 1086 sayılı HUMK.nun 13,6100 sayılı HMK.nun 12. Maddeleri hükümlerine göre taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu dikkate alınarak yazılı şekilde yetkisizlik kararı verilmesinde bir isabetsizlik bulunmadığından davacı Karacaören Köyü Tüzel Kişiliği'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 26,65 TL harcın davacı taraftan alınmasına, 19.03.2012 gününde oybirliği ile karar verildi.
