@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2011/23505 E. , 2012/8449 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 15/07/2011
+NUMARASI : 2011/576-2011/529
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Ankara 7. Asliye Ticaret Mahkemesinin 2008/671 Esas sayılı iflasın ertelenmesi davasında verilen 15.12.2008 tarihli ihtiyati tedbir kararı ile “Rehnin paraya çevrilmesi yoluyla başlatılan takipler ile İİK’nun 206/1. maddesinde belirtilen takiplerin dışında kalan ilamlı ve ilamsız takipler de dahil olmak üzere tüm takiplerin bulundukları durum itibariyle her türlü muhafaza altına almayı da kapsamak üzere ihtiyati tedbir yoluyla durdurulmasına.” karar verildiği anlaşılmaktadır.
+İlamsız icra takibinin alacaklı tarafından bu tedbir kararından sonra 16.06.2011 tarihinde başlatıldığı; 7 örnek ödeme emrinin 17.06.2011 tarihinde tebliği üzerine yasal süresi içinde 20.06.2011 tarihinde verilen itiraz dilekçesinde borçlu vekilinin borca, faize ve ferilerine kısmen itiraz ettiği, yanısıra yukarıda özetlenen tedbir kararı nedeni ile de ayrıca takibin durdurulmasına karar verilmesini istediği, İcra Müdürlüğünün 20.06.2011 tarihli kararı ile takibin itiraz edilmeyen kısım yönünden devamına ve 06.07.2011 tarihinde borçlunun malvarlığının haczine karar verildiği görülmektedir.
+Bu aşamadan sonra borçlu vekilinin talebi üzerine İcra müdürlüğünce borçlu şirket hakkında verilmiş tedbir kararı bulunduğu ve Ankara 2. Asliye Ticaret Mahkemesi’nin 2008/632 Esas ve 2010/125 Kararı ile verilen iflas erteleme davasının reddine dair kararı ile tedbirin ilamın kesinleşmesine kadar devamına karar verildiğinden yanlışlıkla konulan hacizlerin kaldırılmasına karar verildiği ve bu işlemin alacaklı tarafça şikayete konu yapılarak iptalinin istendiği anlaşılmaktadır.
+Ticaret mahkemesince iflasın ertelenmesi davası kapsamında verilen tedbir kararı ile borçlu şirket hakkında takiplerin durdurulmasına karar verildiğinden bu karardan sonra haciz ve muhafaza işlemi yapılamaz. İcra Memuru kendi verdiği karardan dönemez ise de; bilahare önceki verdiği kararın dosya kapsamı ve yasa hükmüne uygun olmadığını fark edip onun yerine somut olayda olduğu gibi yasaya uygun olan kararı vermesine engel bir düzenleme de bulunmamaktadır.
+O halde, icra müdürlüğünce tedbir kararı gerekçe gösterilerek haczin kaldırılmasına karar verilmesi doğru olup şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile şikayetin kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 19/03/2012 gününde oybirliğiyle karar verildi.
