@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/4530 E. , 2012/3843 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, şehadetnamede sahtecilik
+HÜKÜM : Beraat
+
+Katılma kararının verildiği 04.07.2006 tarihli duruşmada hazır olan sanıklar ve müdafilerinin verilen katılma kararına karşı o celse ve daha sonraki celselerde bir itiraz ileri sürmedikleri anlaşılmakla tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+1-Katılan vekilinin sanık ... hakkında sahtecilik suçundan kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+Sanığın başkanı olduğu Kocaeli Berberler ve kalfalar odasının üç adet eski tarihli yönetim kurulu kararına eşi ...'in odadan kaydının silinmesine dair kağıt yapıştırmak suretiyle yaptığı eklemelerin ilk bakışta kolayca anlaşılması karşısında; yapılan tahrifatın iğfal kabiliyetinin bulunmadığı anlaşılmakla sonucu itibariyle doğru bulunan beraat hükmünün ONANMASINA,
+2- Katılan vekilinin sanıklar hakkında dolandırıcılık ve sanıklar ... ile ... hakkında şahadetnamede sahtecilik suçundan kurulan beraat hükümlerine yönelik temyiz isteminin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu kurumunu dolandırmak ve şahadetnamede sahtecilik” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.03.2012 gününde oybirliği ile karar verildi.
