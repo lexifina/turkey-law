@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/148 E. , 2012/5285 K.
+
+"İçtihat Metni"... adına Av. ... ile .... adına....aralarındaki dava hakkında .... tarafından verilen 25.06.2009 günlü ve .... sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyada mevcut temyiz dilekçesinin 22.09.2009 tarihli olup, 06.04.2010 tarihinde temyiz defterine kaydedildiği şerhini içermesine, dosya gönderme formunda ise tebliğ ve temyiz tarihlerinin tefhim tarihi olan 25.06.2009 tarihi olarak gösterilmesi karşısında, davacı Kurumun varsa süre tutum dilekçesinin dosyaya konulması, temyizin başka yer mahkemeleri aracılığıyla yapılması halinde ilgili temyiz kayıt örneğinin getirilip dosyaya eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 20.03.2012 gününde oybirliğiyle karar verildi.
