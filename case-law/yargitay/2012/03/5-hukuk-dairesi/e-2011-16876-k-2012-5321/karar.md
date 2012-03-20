@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/16876 E. , 2012/5321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş davacı vekilincede temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla duruşma için belirlenen 20.03.2012 günü temyiz eden davacı vekili yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı idare vekilinin yokluğunda duruşmaya başlanarak temyiz isteminin süresinde olduğu görülüp, davacı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece bozma kararına uyulmuşsa da, gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+1) Raporu hükme esas alınan bilirkişi kurulunca emsal kabul edilen taşınmazın satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu Belediye İmar Müdürlüğünden sorularak, sonucuna göre m² birim bedelinden % 40 oranında DOP düşülüp düşülmeyeceği hususu araştırılmadan eksik inceleme ile karar verilmesi,
+2) Değerlendirme tarihi olan 2005 yılında dava konusu taşınmaz ile, bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporunun denetlenmemesi,
+3) Dava konusu taşınmazın imar planında yeşil alanda kalan 2366 m²'lik bölümünün bedelinin davalı idareden tahsiline ve bu kısmın davacı üzerindeki tapusunun iptali ile davalı ... adına tesciline karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde ödeyenlere iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 900,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 20.03.2012 gününde oybirliğiyle karar verildi.
