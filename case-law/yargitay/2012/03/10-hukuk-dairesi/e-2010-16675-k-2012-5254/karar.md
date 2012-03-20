@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16675 E. , 2012/5254 K.
+
+"İçtihat Metni"... adına Av. ... ile ... 2-... 3-... adlarına Av. ... 4-... 5-....aralarındaki dava hakkında ....Mahkemesi tarafından verilen 20.05.2010 günlü ve 20/47 sayılı hükmün temyizen incelenmesi davacı Kurum vekili ve davalılardan ... tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabî hükmün, aleyhine hüküm kurulan ...'ya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 20.03.2012 gününde oybirliğiyle karar verildi.
