@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/7502 E. , 2012/7609 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın. 89/1, 89/3-b, 22/3, 62/1, 52/2, 53/6, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan hükümlü hakkında yapılan uyarlama yargılaması sonucu mahkumiyetine ilişkin hüküm hükümlü müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temel ceza üzerinden yapılacak arttırımın TCK'nın 61/2. maddesi gereğince öncelikle biliçli taksir hükümlerinin uygulanması suretiyle yapılması gerekirken uygulama sırasında yanılgıya düşülerek temel ceza üzerinden TCK'nın 89/3-b fıkrası gereğince arttırım yapılmış olması, sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri uyarınca mahkemece duruşma açılarak önceki hükmolunan ceza ile uygulanması gereken 5237 sayılı Kanun hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, hükümlü müdafinin oluşa, olayda bilinçli taksir halinin bulunmadığına, kusur durumuna , hükmün açıklanmasının geri bırakılmamasına , eksik inceleme ve araştırma sonucu karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 20/03/2012 tarihinde oybirliğiyle karar verildi.
