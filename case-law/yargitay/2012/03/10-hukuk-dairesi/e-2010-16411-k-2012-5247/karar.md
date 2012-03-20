@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/16411 E. , 2012/5247 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... ve dahili davalılar 1-... 2-... aralarındaki dava hakkında ...verilen 23.09.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün ... dava dilekçesinin tebliğ edilemediği adrese 7201 sayılı Yasanın 35. maddesine göre tebliğ edildiği, oysa dava dilekçesinin o adresten sevkedilen yeni adreste, aynı Yasanın 21. maddesine göre tebliğ edildiği anlaşılmakla,
+Öncelikle dava dilekçesinin adı geçen davalıya tebliğ edildiği adresin, gerektiğinde pota idaresinden bilgi sorulmak suretiyle de belirlendikten sonra, gıyabi hükmün, aleyhine hüküm kurulan ... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve (6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 20.03.2012 gününde oybirliğiyle karar verildi.
