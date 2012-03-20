@@ -1,0 +1,13 @@
+(Kapatılan)21. Hukuk Dairesi 2011/13141 E. , 2012/4126 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, maddi tazminat talebinin atiye bırakılması nedeniyle reddine, 80.000.00TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün temyizen incelenmesi davacılar ile davalılardan ... İnş. Elektrik Tic. Ltd. Şti. vekillerince süresi içinde, davalılardan ... Elektrik Dağıtım A.Ş. vekilince de süresi dışında istenilmesi ve davacılar vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20.03.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Elektrik Dağ. A.Ş. vekili Avukat ... ... geldi. Karşı taraf ile diğer davalı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+1-Davalı ...Ş’nin Temyizi yönünden;
+Hüküm, İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre ise İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm davalı ...Ş’ye 12.08.2011 tarihinde tebliğ edilmiş temyiz ise 24.08.2011 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O halde, 1.6.l990 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak davalı ...Ş’nin temyiz dilekçesinin süre aşımı yönünden reddi cihetine gitmek gerekmiştir.
+2-Davacılar ile davalı ... İnşaat san. Tic.Ldt.Şt.’nin temyiz istemlerine gelince;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacılar ile davalı ... İnşaat San. Ldt. Şt. vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...Ş’nin temyiz dilekçesinin süre aşımı yönünden REDDİNE, usul ve yasaya uygun olan hükmün ONANMASINA, temyiz harcının istek halinde davalılardan ... Elektrik Dağıtım A.Ş'ne iadesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 20.03.2012 gününde oybirliğiyle karar verildi.
