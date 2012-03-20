@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7846 E. , 2012/2565 K.
+
+"İçtihat Metni"
+MAHKEMESİ : DENİZLİ 1. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ...'un beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+1- Sanıklardan ... hakkında verilen hükmün temyiz incelemesi sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına ve Antalya Ticaret Sicili Memurluğunun 28.07.2009 tarih ve 20197 sayılı yazısına göre sanıklarından ...'un şirketin yetkili temsilcisi olmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2- Sanıklardan ... hakkında verilen hükmün temyiz incelemesi sonunda;
+A) Yargıtay Ceza Genel Kurulunun 14.02.2012 tarih ve 2011/505, 509, 513, 21.02.2012 tarih ve 2011/506, 510, 511 ve 621 esas sayılı dosyalarında, ticaret şirketlerinin müdür ve yetkililerinin ticareti terk suçunu işlemelerinin mümkün olduğu yönünde oyçokluğuyla verilen karar doğrultusunda uygulama yapılması Dairemizce de uygun bulunmuş olmakla; ticaret şirket yetkilisi olan sanıklara isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi ve bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu ticaret şirketinin ticareti terk edip etmediği yönünde zabıta araştırması yaptırılarak ve kayıtlı olduğu vergi dairesi müdürlüğünden mükellefiyetinin devam edip etmediği sorularak, sonucuna göre yetkilisi sanıkların hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+B) Dairemizce yapılan temyiz incelemesi sebebi ile öğrenilen ve tarafları ve suçu aynı olan Denizli 1. İcra Mahkemesinin 2009/1605 esas, 2010/1339 karar sayılı dosyasının iş bu dava dosyası ile birleştirilerek, suçun tek suç olup olmadığı hususunun tartışılmaması,
+İsabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün isteme aykırı olarak BOZULMASINA, 20.03.2012 gününde oybirliği ile karar verildi.
