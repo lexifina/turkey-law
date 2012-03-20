@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16562 E. , 2012/5253 K.
+
+"İçtihat Metni"...adına Av. ... ile 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... aralarındaki dava hakkında...Mahkemesi tarafından verilen 16.02.2010 günlü ve 113/63 sayılı hükmün temyizen incelenmesi davalılardan ... tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan ..., ... ve ... mirasçıları olan...yöntemince tebliğ edilerek, temyiz süresi geçtikten ve (6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereğince) gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ...'in temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 20.3.2012 gününde oybirliğiyle karar verildi.
