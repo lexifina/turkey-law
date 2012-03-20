@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/66173 E. , 2012/32345 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık , özel belgede sahtecilik
+HÜKÜM : Beraat, Ortadan kaldırma
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklardan ... ve ... hakkında 2002 yılında işledikleri iddia olunan nitelikli dolandırıcılık ve özel evrakta sahtecilik ile ilgili olarak suçların gerektirdiği cezaların türü ve üst sınırı itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, gerçekleşmesi nedeniyle 5271 sayılı CMK.nun 223/8 maddeleri gereğince kamu davasının düşmesine karar verilmesi yerine , 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılmasına karar verilmesi,bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılıklar yeniden yargılamayı gerektirmediğinden; aynı Yasanın 322. maddesine göre hüküm fıkrasından ortadan kaldırılmasına ibaresi çıkartılarak yerine "5271 sayılı CMUK.nun 223/8 maddeleri gereğince düşmesine" cümlesi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanıklar ..., ... ve ...'ye yüklenen 765 sayılı TCK.nun 504 ve 345 maddeleri kapsamında kalan "Nitelikli Dolandırıcılık ve Özel Evrakta Sahtecilik" suçlarının kanunda öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin, suç tarihinden inceleme tarihine kadar geçtiği anlaşıldığından; diğer yönleri incelenmeksizin hükmün 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA;
+1412 sayılı CMUK’nın 322. maddelerinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesi gereğince DÜŞMESİNE, 20/03/2012 tarihinde oybirliğiyle karar verildi.
