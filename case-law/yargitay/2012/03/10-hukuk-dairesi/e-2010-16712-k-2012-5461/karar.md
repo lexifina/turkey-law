@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/16712 E. , 2012/5461 K.
+
+"İçtihat Metni"... adına Av. ... ile .... adına Av. ... arasındaki dava hakkında ...verilen 09.11.2010 günlü ve ... sayılı hükmün, Taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu, iş kazası sonucu malul kalan sigortalının, gelir bağlama tablosunda 01.10.2008 tarihi itibariyle kontrol muayene kaydının bulunduğunun ve sigortalı tarafından ... sayılı dosyasında tazminat davası açıldığının anlaşılması karşısında, mahkemece hak sahipliği dosyası ile kontrol kayıtlarının getirtilerek, eksiklikler tamamlandıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı ve davalı Kurumun temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 20.03.2012 gününde oybirliğiyle karar verildi.
