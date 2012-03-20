@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/1970 E. , 2012/2384 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 1. Ağır Ceza Mahkemesi ile Ankara 11. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 13/07/2011 gün ve 2011/104 E. 2011/176 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2012 tarihinde oybirliğiyle karar verildi.
