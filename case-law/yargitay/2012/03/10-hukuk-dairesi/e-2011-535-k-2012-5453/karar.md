@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2011/535 E. , 2012/5453 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ....avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı Kurum, 06.03.2006 tarihinde meydana gelen iş kazası sonucunda ölen sigortalının hak sahibine bağlanan gelirlerden oluşan sosyal sigorta yardımlarının 506 sayılı Kanun’un 26. maddesi uyarınca rücuan tahsiline karar verilmesini istemiştir.
+Davalı işveren ... işyerinin bir kısmının yapımı işini taşeron... sigortalısı olarak çalışan İsa Seçmen'in kabloları toplarken elektrik akımına maruz kalarak vefat ettiği, Mahkemece; Davalı işveren... % 35 , sigortalı.... % 15 oranında ve davalı taşeron ... % 50 kusurlu olduğunu belirleyen bilirkişi kusur raporuna dayanılarak davanın kabulüne karar verildiği anlaşılmaktadır.
+Bilindiği gibi Borçlar Kanununun 53’üncü maddesi hükmü uyarınca hukuk hâkimi kesinleşen ceza dosyasındaki maddi olgu ile bağlıdır. Dosya kapsamındaki raporlardan bir kısım davalılar ve üçüncü kişiler aleyhine ceza davası açıldığı ve anılan dava dosyasının aslı ya da suretinin dosya içeriğinde bulunmadığının anlaşılması karşısında; ceza dosyasının sonucu beklenmeli, kesinleştikten sonra dosyaya celbi ile bu şahısların cezalandırılmalarına karar verilmiş olması halinde, işçi sağlığı ve iş güvenliği konularında uzman bilirkişiler kurulu aracılığı ile yeniden kusur incelemesi yaptırılarak, gerek davalıların gerekse zararlandırıcı sigorta olayının oluşumunda kusuru olduğu iddia edilen dava dışı üçüncü kişilerin belirlenen maddi olgular çerçevesinde kusur oran ve aidiyetlerinin belirlenmesi ve sonucuna göre karar verilmesi gerekir.
+Yukarıdaki maddi ve hukuki olgular birlikte gözetilerek yapılacak araştırma sonucuna göre karar verilmesi gerekirken, eksik inceleme ve araştırmaya dayalı olarak, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum ile davalılardan... avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan... iadesine, 20.03.2012 gününde oybirliğiyle karar verildi.
