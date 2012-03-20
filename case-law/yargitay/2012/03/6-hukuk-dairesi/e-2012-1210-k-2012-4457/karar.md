@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/1210 E. , 2012/4457 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan ...'ye Tapu Sicil Müdürlüğü'nden bildirilen adresinde, Tebligat Yasası'nın 35.maddesine göre hüküm tebliğ edilmiştir. Ancak, tebliğ tarihinde 6099 Sayılı yasa ile değiştirilen 7201 Sayılı Tebligat Kanunu'nun 35/2 fıkrası uyarınca davalının adres kayıt sistemindeki adresinde tebligatın yapılması gerektiğinden ve bu husus tebliğ mazbatasında görevli memurca açıklanmadığından, adı geçen davalıya yapılan tebligat geçersizdir. Yine davalılardan ... Kardeşler Turizm İnş. Oto. San. ve Tic. Ltd. Şti.'ne hükmün tebliği, dava dilekçesinin tebliğ edildiği adresten farklı bir adreste Tebligat Yasası 35.maddesine göre tebliğ edilmiştir. Mahkemece, bu adresler arasındaki farklılık üzerinde durularak, gerektiğinde adı geçen davalı şirketin Ticaret Sicilinden adres kayıtları istenerek her iki davalıya usulüne uygun şekilde hükmün tebliğ edilmesinden ve temyiz süreleri beklendikten sonra tebliğ belgelerinin evraka eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.03.2012 tarihinde oybirliğiyle karar verildi.
