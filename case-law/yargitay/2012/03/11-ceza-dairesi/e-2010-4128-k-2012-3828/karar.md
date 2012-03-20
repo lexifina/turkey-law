@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/4128 E. , 2012/3828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme, satma vb.
+HÜKÜM : TCK.nun 245/2, 52, 58. maddelerince 3 yıl hapis ve 20.000 YTL adli para cezası mükerrirlere özgü infaz rejimi uygulaması,
+TCK.nun 245/2, 52. maddelerince 3 yıl hapis ve 20.000 YTL adli para cezası
+
+Başka suçtan tutuklu sanık ...'in talimat mahkemesine getirtilerek sorgusunun yapıldığı 25.06.2007 tarihli oturumda talebi nazara alınarak duruşmadan vareste tutulmasına karar verildiği ve savunma hakkının kısıtlanmadığı ve sanık ...'ın hayatın olağan akışına aykırı savunmaları, yakalanma biçimi ve dosya kapsamına göre, yüklenen suçu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik bulunmadığı anlaşılmakla tebliğnamedeki bozma isteyen düşüncelere iştirak edilmemiştir.
+Yapılan yargılama sonucu toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanıklar hakkında başkalarına ait banka hesapları ile ilişkilendirilerek sahte banka veya kredi kartı üretme suçundan hükmolunan hapis cezası takdiren asgari hadden tayin olunduğu halde, hapis cezası yanında hükmolunan adli para cezasına esas alınan tam gün sayısının aynı gerekçelerle alt sınırdan uzaklaşılarak 1000 gün olarak tayini suretiyle çelişkiye düşülmesi.
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2. bendindeki 5237 sayılı TCK.nun 245/2. maddesi gereğince hapis cezası yanında tayin olunan temel adli para cezasına esas alınan tam gün sayısının 5 güne, 5237 sayılı TCK.nun 52. maddesi uyarınca günlüğü 20 TL’den hesaplanarak belirlenen sonuç adli para cezasının da 100 TL’ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 20.03.2012 gününde oybirliğiyle karar verildi.
