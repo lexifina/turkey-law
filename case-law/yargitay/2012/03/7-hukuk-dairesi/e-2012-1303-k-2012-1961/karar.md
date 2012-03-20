@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1303 E. , 2012/1961 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 27.09.2011 gün ve 2010/6956-2011/5475 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı İnkılap Kitabevi Yayın San.ve Tic.A.Ş. tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Davalı tarafından yapılan ilk şikayet sonucunda verilen kovuşturma yapılmasına yer olmadığına ilişkin karara itiraz edilmediği ve İstanbul 1.Fikri ve Sınai Haklar Mahkemesinde açılan davanın bu kovuşturmama kararından sonraki bir tarihte açılmış olduğu, yapılan ikinci şikayet yönünden de kovuşturmama kararı verildiği gözetildiğinde, anayasal şikayet hakkının hak arama özgürlüğü sınırları içerisinde kulanılmadığı anlaşılmaktadır.
+Hal böyle olunca, dairemiz bozma kararında bir isabetsizlik bulunmayıp, düzeltilmesi istenilen karar dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının ve peşin alınan ret harcının mahsubu ile geriye kalan 5,70 TL harcın karar düzeltme isteğinde bulunan davalıdan alınmasına, 20.03.2012 gününde oybirliği ile karar verildi.
