@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/13021 E. , 2012/7528 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının aylık ücret karşılığında avukatlığını yaptığını, dava ve icra dosyalarını takip ettiğini ancak vekalet ücretinin ödenmediğini ileri sürerek, fazla hakları saklı kalarak 6.000 TL.nin faizi ile ödetilmesini istemiştir. Davalı, davanın reddini dilemiştir.
+Mahkemece, 1.615. TL.nin dava tarihinden yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1-...nun 294 maddesi gereğince mahkeme, hazır olan tarafların iddia ve savunmalarını dinledikten sonra yargılamanın sona erdiğini bildirerek kararını tefhim eder. Kararın tefhimi en az, aynı yasanın 297. maddesinde belirtilen hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Bu madde gereğince istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Yine aynı kanunun 298. maddesinde de hüküm kısmında iki tarafa yükletilen hak ve borçların tereddüde yer vermeyecek şekilde belirtilmesi zorunluluğu tekrarlanmıştır. Aynı maddenin son fıkrası gereğince de zorunlu nedenlerle yalnız hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın sonradan belli bir süre içinde yazılması mümkündür. Bu gibi hallerde de HUMK.nun 297. maddesine uygun olarak tarafların hak ve yükümlülüklerini açıkça gösteren kısa karar ile daha sonra yazılan gerekçeli kararın birbirine uygun olması zorunludur. Esasen kısa kararı
+2011/13021-7528
+yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile ...nun yukarda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir.
+Somut olayda, mahkemece hüküm kurulurken davacının toplam vekalet ücreti alacağının 2.955 TL. Olduğu açıklanmış, kısa kararda ise, 1.615 TL. Vekalet ücreti alacağının davalıdan tahsiline, fazla isteğin reddine karar verilmiştir. O halde, mahkeme gerekçesi ile kısa kararın az yukarda açıklanan kısa kararla gerekçeli kararın birbirine uygun olması gerektiğine ilişkin ilke ve yasa hükümlerine aykırı olduğu açıkça anlaşılmaktadır. Mahkemece, az yukarda açıklandığı üzere ve 10.4.1992 tarih ve 1991/7 Esas 1992/4 sayılı İçtihatı Birleştirme Kararında da benimsendiği gibi kısa karar ile bağlı kalınmadan, ancak kısa karar ile gerekçeli karar arasındaki çelişki giderilecek şekilde, yeniden bir karar verilmesi için çelişkili ve infazda tereddüt yaratan mahiyette kurulan hükmün bozulması gerekmiştir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 2. bent gereğince tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 24.00 TL. temyiz harcının istek halinde davacı ve davalıya iadesine, 22.3.2012 gününde oybirliğiyle karar verildi.
