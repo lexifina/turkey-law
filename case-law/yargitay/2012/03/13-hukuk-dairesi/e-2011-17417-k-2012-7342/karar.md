@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/17417 E. , 2012/7342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tüketiciyi koruma kanunundan kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, davalıdan bir adet bağımsız bölüm satın aldığını, davalı ile 18.5.2006 tarihinde yapılan sözleşmenin 3. maddesinde teslim süresinin 16 ay olarak belirtilmesine göre satın alınan dairenin en geç 27.10.2007 tarihinde teslim edilmesi gerekirken 25.12.2008 tarihinde teslim edildiğini, 14 aylık gecikme nedeniyle doğan kira kaybı olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.050.00.TL’nin faizi ile birlikte, yargılama sırasında verdiği ıslah dilekçesi ile de 5.560.00.TL' nın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davacının taşınmazı dava dışı üçüncü kişiye davadan önce devrettiğini belirterek davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalıdan bir adet bağımsız bölüm satın aldığını, davalı ile 18.5.2006 tarihinde yapılan sözleşmenin 3. maddesinde teslim süresinin 16 ay olarak belirtilmesine göre satın alınan dairenin en geç 27.10.2007 tarihinde teslim edilmesi gerekirken 25.12.2008 tarihinde teslim edildiğini, dairenin geç tesliminden kaynaklanan kira bedeli zararının tahsili istemi ile eldeki davayı açmıştır. Dosyada mevcut 28.12.2009 tarihli devir protokolü ile davacının davalı ile yapılan gayrimenkul satış sözleşmesine dayalı olarak satın aldığı taşınmazı dava dışı ...ya devrettiği, devir sözleşmesi gereğince davacının dava dışı ...ya satış sözleşmesinden doğan haklarını devrettiği, bu devir 2011/17417 2012/7342
+sözleşmesi nedeniyle devir öncesi döneme ilişkin dairenin geç tesliminden kaynaklanan kira bedeli zararının tahsilini isteme hakkının dava dışı ...ya 28.6.2006 tarihli gayrimenkul satış sözleşmesinden doğan her türlü hakkın devredildiği belirtilmek suretiyle temlik edildiği anlaşılmaktadır. Alacağın temliki Borçlar Kanununun 162-172. maddeleri arasında düzenlenmiştir. Alacağın temliki ile alacak hakkı,bunu devralan 3. kişiye geçer. Böylece devralan daha önce temlik edene ait olan alacak hakkını kesin olarak iktisap eder ve bunun üzerinde "tasarruf etme" yetkisini kazanır. Davaya konu uyuşmazlıkta ilk malik olan davacı, davadan önce alacak hakkını dava dışı ...ya devretmiş olduğundan davacının aktif husumet ehliyetinin bulunmadığından bahisle davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 21.3.2012 gününde oybirliğiyle karar verildi.
