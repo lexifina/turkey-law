@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/305 E. , 2012/3912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 204/3 ve 62. maddeleri gereğince 3 yıl 15 gün hapis ve 53. maddeleri gereği belli hakları kullanmaktan yoksun bırakma
+
+Sanığa yüklenen “kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli resmi belgede sahtecilik” suçu için suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 102/3, 104/2. ve 5237 sayılı TCK’nun 66/1 ve 67. maddelerinde öngörülen zamanaşımı sürelerinin suçun işlendiği 20.04.2001 tarihinden temyiz inceleme tarihine kadar gerçekleşmediği cihetle; tebliğnamedeki zamanaşımı nedeniyle kamu davasının düşürülmesi gerektiğine ilişen düşünceye iştirak edilmemiş, mahkemece tayin olunan temel cezanın 5237 sayılı TCK’nun 204/3. maddesi ile artırımına ilişkin gerekçede “trafik tescil belgesi” sahteliği ispat edilinceye kadar geçerli belgelerden kabul edilmiş ise de, sanık tarafından suçta kullanılan sahte noter vekâletnamesinin “kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli olan belge niteliğinde olması” karşısında uygulama sonuca etkili görülmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 21.03.2012 gününde oybirliğiyle karar verildi.
