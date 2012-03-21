@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/13325 E. , 2012/4317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Balıkesir 1. Asliye Hukuk Mahkemesi’nce verilen 29/04/2010 tarih ve 2009/539-2010/176 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava dışı BÖSEV Tekstil Deri Konf. Parfümeri Gıda Mad. Paz. ve Tic. Ltd. Şti.'nin, genel kredi sözleşmesine istinaden Türkiye Halk Bankası A.Ş.'nden kullandığı kredi borcunun, müşterek ve müteselsil kefil sıfatıyla müvekkili tarafından ödendiğini, ödenen borcun davalı ve dava dışı kefillerin hisselerine isabet eden kısmının rücuen tahsili için yapılan takibe davalının itiraz ettiğini, oysa davalının ödenen borç nedeniyle hissesi oranında müvekkiline karşı sorumlu olduğunu ileri sürerek, 12.120,40 TL'nin takip tarihinden itibaren faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, kefilin kefile rücu hakkı bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, tarafların dava dışı kefillerle birlikte dava dışı asıl borçlunun aldığı kredinin kefili oldukları, 60.602.-TL olan kredi borcunun tamamının davacı kefil tarafından ödendiği, B.K'nun 496 maddesi gereğince davacının, ödediği miktardan payına düşen kısmını davalı kefilden talep edebileceği, davalının payına düşen miktarın ise dava edilen kadar olduğu gerekçesi ile, davanın kabulüne, 12.120,40.-TL'nin faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 540,00 TL temyiz ilam harcının temyiz edenden alınmasına, 21.03.2012 tarihinde oybirliğiyle karar verildi.
