@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/1076 E. , 2012/3296 K.
+
+"İçtihat Metni"
+
+Hükümet memurları tarafından efrada karşı sui muamele ve hürriyeti tahdit suçlarından sanık ...'nın yapılan yargılaması sonunda; görevi kötüye kullanma suçundan mahkûmiyetine, efrada karşı sui muamele suçundan beraatine dair ... 2. Ağır Ceza Mahkemesinden verilen 14.05.2007 gün ve 2006/26 Esas, 2007/227 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ve görevsizlik kararı ile 765 sayılı TCK.nın 180/1. maddesi uyarınca da kamu davası açılmış ise de, bu suçtan hüküm verilmemiş olmasına, iddianame ve görevsizlik kararı içeriklerine, sevke, hükmün ve temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi, daha önce bu konuda görevsizlik kararı veren, Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2012 tarihinde oybirliğiyle karar verildi.
