@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2009/21018 E. , 2012/5874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların beraatlerine, iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dava konusu motorin üzerinde ... Üniversitesi Mühendislik Fakültesi Makine Mühendisliği Bölümü'nün düzenlediği 11.05.2007 tarihli rapora göre numunelerin TS 3082-EN590 standart deneylerine uygun motorin karakteristiği gösterdiği, ancak bu sonucun dava konusu motorinin kaçak olup olmadığı hususunda yorum yapmak için yeterli olmadığı belirtilmesi ve sanık ... tarafından sunulan iki adet faturanın sadece sanığın ortağı olduğu ... şirketinin kayıtları yönünden incelemesinin yapıldığının anlaşılmasına göre, dava konusu motorini temsil ettiği ileri sürülerek ibraz edilen faturaları düzenleyen ... fırması ile ... firması yetkililerinin adresleri ticaret sicili, vergi dairesi gibi kurumlardan araştırılarak, bulunduğunda yetkilisi dinlenilip, ticari defterleri mevcutsa faturaların kayıtlı olup olmadığının tespiti ile bu şekilde ithale kadar inilmek suretiyle zincirleme menşe araştırmasının tamamlanması ve halen saklanmış olması halinde ilgili gümrük idarelerinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dosyadaki tüm belgeler konusunda uzman bilirkişiye tevdi edilerek ayniyet tespiti yaptırılması ve sonucuna göre bir hüküm kurulması gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte, bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 21.03.2012 günü oybirliğiyle karar verildi.
