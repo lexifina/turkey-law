@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2011/6848 E. , 2012/1786 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan gecikme tazminatının tahsili istemiyle açılmış, mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kısmen kabulüne dair verilen karar, davalı kooperatif vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı kooperatif vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmediğinden reddi gerekmiştir.
+2-Yanlar arasındaki ... 9. Noterliği’nin 05.02.1999 gün ve 02129 yevmiye nolu Düzenleme Şeklinde Kat Karşılığı İnşaat ve Satış Vaadi Sözleşmesi ve bu sözleşmeye ek olarak aynı tarihli adi yazılı ek sözleşme yapılmıştır. Ek sözleşmede yüklenicinin ”… geç teslim halinde her ay için daire başına 1 ton demire eşdeğer nakit kadar gecikme tazminatı ödeyecektir.” düzenlemesine yer verilmiştir. Kat karşılığı inşaat sözleşmeleri arsa payı devri taahhüdünü de içerdiğinden noterde düzenleme şeklinde yapılması zorunludur. Resmî şekilde yapılması zorunlu olan sözleşmede esaslı değişiklik içeren sözleşmelerin de resmî şekil şartına uyularak yapılması gerekir. Davalı yüklenici kooperatifin edim yükümlülüğünü ağırlaştıran 05.02.1999 tarihli ek sözleşme resmî şekil şartına uyulmadan yapıldığından geçersizdir. Ancak düzenleme şeklinde yapılan kat karşılığı inşaat sözleşmelerinde gecikme halinde arsa sahibine ödenecek gecikme tazminatına ilişkin bir düzenleme bulunmasa dahi rayiç kira bedeli üzerinden gecikme tazminatı istenebileceği Yargıtay'ın ve Dairemizin yerleşmiş uygulamasıdır. Mahkemece bozma ilâmı uyarınca davacı ... sahibi yararına 20.08.2006 ila 21.08.2007 tarihleri arası için A bloktan verilecek 14.62 adet daire için rayiç kira bedeli üzerinden gecikme tazminatı hesaplanması yerine, gecikme halinde daire başına her ay için 1 ton demire eşdeğer nakit bedel üzerinden hesaplama yapan bilirkişi raporunun hükme esas alınması doğru olmamıştır.
+Kabule göre de, gecikme tazminatının her ay 1 ton demir fiyatına göre hesaplanması yerine, gecikilen tüm aylar için dava tarihindeki 1 ton demir fiyatına göre hesaplanması da bozma nedenidir.
+Açıklanan nedenlerle kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenici kooperatif vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kararın davalı kooperatif yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 21.03.2012 gününde oybirliğiyle karar verildi.
