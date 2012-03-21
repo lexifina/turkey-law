@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2011/21542 E. , 2012/5413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı ... vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca taşınmazın bedelinin tahsili ile ecrimisile hükmedilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davaya konu taşınmaza İl Özel İdaresi tarafından el atıldığı anlaşıldığından, taşınmazın davalı ... adına tesciline karar verilmesi gerekirken, Hazine adına tesciline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 4. bendinden (Hazine) kelimesinin çıkartılmasına, yerine (davalı ...) kelimelerinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde ödeyene iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21.03.2012 gününde oybirliğiyle karar verildi.
