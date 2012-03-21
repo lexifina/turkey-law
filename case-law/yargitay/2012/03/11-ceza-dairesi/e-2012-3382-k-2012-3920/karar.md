@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3382 E. , 2012/3920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 13.06.2007 tarihli karar ile; 5237 sayılı TCK.nun 7/2. maddesi gözetilerek 213 sayılı Yasanın 359/b-1, 765 sayılı TCK.nun 80. maddeleri uyarınca 2 yıl 4 ay hapis cezası ile cezalandırılmasına dair
+21.06.2010 tarihli ek karar ile; temyiz talebinin reddine dair
+
+Yokluğunda verilen 13.06.2007 gün, 2006/461 Esas ve 2007/441 Karar sayılı hükmün, sanığa 7201 sayılı Tebligat Kanununun 21. maddesine göre tebliğ edildiğine ilişkin 29.08.2007 tarihli mazbatada, adreste o anda kimse bulunmadığından Tebligat Kanunu’nun 21, Tüzüğün 28.maddesi gereğince tebligat yapıldığı yazılı ise de, talimat yoluyla alınan 11.07.2006 tarihli savunmasında sanığın 7 yıllık hapis cezasının infazı nedeniyle hükümlü olduğunu belirtmiş olması, hükmün 13.09.2007 tarihinde kesinleştirilmesinden sonra hükmün Osmaniye Cezaevinde bulunan sanığa tebliği için yazılan 08.01.2008 tarihli yazıya verilen 20.01.2008 tarihli cevapta “adı geçenin 21.07.2007 tarihinde firar ettiğinden” bahisle tebligatın iade edilmesi, sanığın Osmaniye Cezaevinden gönderdiği 08.06.2010 tarihli dilekçesinde “mahkemenin kararının yokluğunda verildiğini ve karardan haberdar olmadığını beyan etmesi” karşısında; sanığın 21.07.2007 tarihinde firar ettikten sonra ne zaman yakalandığı, tebligatın yapıldığı 29.08.2007 tarihinde cezaevinde olup olmadığı araştırılıp belirlendikten sonra, bu durumun tespitine ilişkin belgeler eklenerek iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2012 gününde oybirliğiyle karar verildi.
