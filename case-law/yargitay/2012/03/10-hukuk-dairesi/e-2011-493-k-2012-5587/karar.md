@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/493 E. , 2012/5587 K.
+
+"İçtihat Metni"...adına Av. ... ile 1-... adına Av. ... 2-... ve İhbar Olunan: 1-...aralarındaki dava hakkında ... Mahkemesi tarafından verilen 13.01.2010 günlü ve... sayılı hükmün temyizen incelenmesi davacı Kurum ile davalılardan...vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Yokluğunda verilen kararın, davalı ...’a ...esas alınarak yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 22.03.2012 gününde oybirliğiyle karar verildi.
