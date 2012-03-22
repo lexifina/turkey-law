@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/3147 E. , 2012/3340 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 1. Sulh Ceza Mahkemesinden verilen 30.12.2009 gün ve 2009/585 Esas, 2010/949 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun 765 sayılı TCK.nın 421/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tâbi olduğu, beraat hükmünün zamanaşımını kesen niteliğinin bulunmaması nazara alınarak bozma öncesi en son zamanışımını kesen 22.12.2005 tarihli mahkûmiyet hükmü ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 22.03.2012 tarihinde oybirliğiyle karar verildi.
