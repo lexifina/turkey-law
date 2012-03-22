@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1661 E. , 2012/2023 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ..., katılan davacı ... ve arkadaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanununun 3156 sayılı kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden katılan davacı ...'a hükmün tebliğ edildiği 20.8.2010 günü ile temyiz dilekçesinin mahkemeye verildiği 15.9.2010 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla katılan davacının süre yönünden temyiz isteminin REDDİNE,
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... ve katılan davacı ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 33,60 TL harcın hükmü temyiz edenlerden alınmasına, 22.03.2012 gününde oybirliği ile karar verildi.
