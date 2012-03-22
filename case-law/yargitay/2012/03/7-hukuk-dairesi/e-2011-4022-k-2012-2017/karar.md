@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/4022 E. , 2012/2017 K.
+
+"İçtihat Metni"
+Mahkemece davacı-davalı ... ile davalı ...'a temyiz masraflarının ikmal edilmesi için 27.4.2011 ve 10.5.2011 gününde muhtıra tebliğ edildiği ancak tebliğe rağmen eksik temyiz giderinin yatırılıp yatırılmadığına ilişkin herhangi bir belgeye veya tutanağa dosya içinde rastlanmamıştır. Hal böyle olunca eksik temyiz giderinin taraflarca ikmal edilip edilmediğinin belirlenerek ilgili belgenin veya bu hususta tutulacak tutanağın dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.03.2012 gününde oybirliği ile karar verildi.
