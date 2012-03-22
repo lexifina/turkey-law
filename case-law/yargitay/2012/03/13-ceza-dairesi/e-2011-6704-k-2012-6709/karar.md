@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/6704 E. , 2012/6709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlığa teşebbüs
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın yakalandığında kardeşinin kimlik bilgilerini verdiğinin anlaşılması karşısında; sanık hakkında iftira suçundan zamanaşımı süresi içerisinde işlem yapılması olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5275 sayılı Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağı gözetilmeyerek, sanığa ait en ağır cezayı içeren hükümlülüğü yerine 2 ilamın tekerrür uygulamasına esas alınması suretiyle infazda tereddüde sebebiyet verilmesi,
+2-Denetim süresinin belirlenmesinin infaza yönelik bir işlem olduğu gözetilerek, 5237 sayılı Yasanın 58/6-7 maddesi gereğince mükerrer olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesiyle yetinilmesi yerine, 5275 sayılı Yasanın 108/4. maddesine dayanılarak denetimli serbestlik süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCY’nın 58. maddesinin uygulanmasına ilişkin bölümler çıkarılarak, hüküm fıkrasına “Sanığın Iğdır Asliye Ceza Mahkemesinin 07.02.2002 gün ve 372–119 sayılı ilamı ile hırsızlık suçundan verilen 20.03.2003 tarihinde infaz edilen 3 ay 10 hapis cezası dikkate alınarak, hakkında hükmolunan cezanın, 5237 sayılı TCY.nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 22.03.2012 gününde oybirliğiyle karar verildi.
