@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2577 E. , 2012/2564 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma ve petrol kaçakçılığı suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Sincan 1. Asliye Ceza Mahkemesi ile Kazan Asliye Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 1. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Kazan Asliye Ceza Mahkemesinin 12/05/2011 gün ve 2011/94 E. 2011/122 K sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/03/2012 tarihinde oybirliğiyle karar verildi.
