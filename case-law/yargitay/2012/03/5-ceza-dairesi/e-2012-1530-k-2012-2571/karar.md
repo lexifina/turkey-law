@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/1530 E. , 2012/2571 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesi ile Adana 6. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Adana 6 Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesine ve ... 15. Ağır Ceza Mahkemesine açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 15. Ağır Ceza Mahkemesinin 28/09/2011 gün ve 2011/112 E. 2011/417 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/03/2012 tarihinde oybirliğiyle karar verildi.
