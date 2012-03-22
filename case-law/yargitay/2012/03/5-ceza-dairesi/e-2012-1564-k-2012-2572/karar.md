@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/1564 E. , 2012/2572 K.
+
+"İçtihat Metni"
+Bakaya kalmak suçundan sanık ...’in yapılan yargılanması sırasında; Devrek Sulh Ceza Mahkemesinin verdiği görevsizlik kararının temyizi üzerine gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Devrek Sulh Ceza Mahkemesinin 21/04/2011 gün ve 2010/723 E. 2011/153 K. sayılı görevsizlik kararına Cumhuriyet Savcısı tarafından süresinde itiraz edildiği, CMK´nın 5/2. maddesine ve 5326 sayılı Kabahatler Kanununun 28/1-b maddesine göre idari yaptırım kararına karşı sulh ceza mahkemesine başvuru üzerine, sulh ceza mahkemesinin başvuruyu görev yönünden reddi veya görevsizlik kararları itiraza tabi kararlardan olup, itiraz konusunda merciinde bir karar verilmemiş olması nedeniyle Devrek Sulh Ceza Mahkemesinin görevsizlik kararının henüz kesinleşmediği ve dolayısıyla ortada çözümü gereken bir görev uyuşmazlığı oluşmadığı anlaşıldığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 22/03/2012 tarihinde oybirliğiyle karar verildi.
