@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2010/14341 E. , 2012/4518 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak görülen davada Bakırköy 4. Asliye Ticaret Mahkemesi’nce verilen 28.07.2010 tarih ve 2010/260 - 2010/418 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, TEB BANKASI Zeytinburnu Şubesine ait, 30.07.2010 keşide tarihli, 3.046,40 TL bedelli, 7021891 çek numaralı, keşidecisi Çebi Sağlık Hizmetleri Ltd. Şti. ve Bank Asya Ostim Şubesine ait 12366375 çek nolu, 30.08.2010 keşide tarihli, 10.000 bedelli, keşidecisi Genç Piramit Boya İnş. Tek. Gıda Ltd. Şti. olan çekleri zayi nedeni ile iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece tüm dosya kapsamına göre, TEB BANKASI Zeytinburnu Şubesine ait, 30.07.2010 keşide tarihli, 3.046,40 TL bedelli, 7021891 çek numaralı, keşidecisi Çebi Sağlık Hizmetleri Ltd. Şti. olan çekle ilgili davanın 2010/260 Esas sayılı dosya üzerinden devamına, Bank Asya Ostim Şubesine ait 12366375 çek nolu, 30.08.2010 keşide tarihli, 10.000 TL bedelli, keşidecisi Genç Piramit Boya İnş. Tek. Gıda Ltd. Şti. olan çekle ilgili davanın TTK'nun 669/1 maddesi uyarınca davanın çeklerin verildiği hesabın bulunduğu yer mahkemesinde açılması gerektiğinden bahisle tefriki ile ayrı esasa alınmasına, mahkemenin miktar yönünden görevsizliğine, dosyanın Bakırköy Sulh Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 22.03.2012 tarihinde oybirliğiyle karar verildi.
