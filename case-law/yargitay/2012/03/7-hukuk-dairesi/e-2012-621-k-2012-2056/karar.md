@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/621 E. , 2012/2056 K.
+
+"İçtihat Metni"
+1-Davacılar ... mirasçıları ile ... mirasçıları vekili olarak karar düzeltme isteyen Av....’ün vekaletnameleri dosyada bulunmamaktadır. Vekaletnameler varsa aslının ya da onaylı örneklerinin harçlandırılmış şekilde getirtilerek dosyaya konulması,
+2-Davalı ... oğlu ... ... vekili Av. ...’a Yargıtay ilamının 7201 sayılı Tebligat Kanunu ve Tüzüğüne uygun olarak tebliği, karar düzeltme süresinin beklenilmesi, vekilin hüküm tarihinden önce vekillikten çekildiği belirlendiği takdirde davalı asile Yargıtay ilamının 7201 sayılı Tebligat Kanunu ve Tüzüğüne uygun olarak tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.03.2012 gününde oybirliği ile karar verildi.
