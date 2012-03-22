@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/1681 E. , 2012/2012 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu 154 ada 3, 153 ada 5 ve 180 ada 147 parsel sayılı taşınmazların Kadastro Mahkemesinin 2010/5 esas sayılı dosyada davalı olup dosyanın derdest olduğu, dosya içeriği ile belirlenmiştir.
+Öğretide ve uygulamada kararlılık kazanan görüşlere göre davalardan biri hakkında verilecek hükmün diğer davanın ya da davaların sonucunu etkileyeceğinin anlaşılması halinde davalar arasında fiili ve hukuki irtibatın varlığının kabulü gerekir. Hal böyle olunca; davaların birlikte çözümlenmesi zorunludur. Bu olgu sağlıklı bir sonuca varmanın, dava ekonomisine uymanın temel koşullarındandır.
+O halde mahkemece sağlıklı bir sonuca varılabilmesi için uyuşmazlığın saptanan niteliği de dikkate alınarak aynı taşınmaz hakkında açılan dava dosyaları HUMK’nun 45 ve onu izleyen maddeleri uyarınca yöntemine uygun şekilde birleştirilmeli, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm kurulmalıdır. Mahkemece bu olgular gözardı edilerek yazılı şekilde hüküm kurulması isabetsiz, davacı ...‘ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 22.03.2012 gününde oybirliği ile karar verildi.
