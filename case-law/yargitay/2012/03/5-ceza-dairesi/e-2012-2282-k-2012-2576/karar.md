@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/2282 E. , 2012/2576 K.
+
+"İçtihat Metni"
+
+Özel resmi belgede sahtecilik, suç işlemek amacıyla örgüt kurma, mühürde sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesi ile Kadıköy 3. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kadıköy 3. Ağır Ceza Mahkemesinin 16/12/2010 gün ve 2008/119 E. 2010/351 K. sayılı dava dosyası ile, Gebze Ağır Ceza Mahkemesinin 2007/49 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Gebze Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/03/2012 tarihinde oybirliğiyle karar verildi.
