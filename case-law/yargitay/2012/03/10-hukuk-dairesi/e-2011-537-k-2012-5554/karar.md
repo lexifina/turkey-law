@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/537 E. , 2012/5554 K.
+
+"İçtihat Metni"... (devredilen ...) adına Av. ... ile 1-.... adına Av. ... ; 2- .... adına Av. ... ; 3- .... adına Av. ...; 4- ....; 5- .... adına .... ve 7- ... aralarındaki dava hakkında ... Mahkemesi tarafından verilen 01.05.2009 günlü ve... sayılı hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü;
+Gıyabi hükmün, aleyhine hüküm kurulan davalı.. yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3’üncü maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanununun 432’inci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 22.03.2012 gününde oybirliğiyle karar verildi.
