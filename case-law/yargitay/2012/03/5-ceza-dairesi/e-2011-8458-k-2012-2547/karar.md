@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2011/8458 E. , 2012/2547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet-beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Anayasa Mahkemesinin 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı; iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 3842 ve 5219 sayılı Yasalar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulu'nun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince sanık ... hakkında hükmolunan cezanın miktarına göre kesin olan hükmün temyizi kabil olmadığından sanık müdafiin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca reddiyle, incelemenin sanık ... hakkında kurulan hükme yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık ...'nün işletmeciliğini yaptığı ve sahibi olduğu iş yerinin, su borcundan dolayı, su vanasının katılan ... görevlilerince 27/07/2005 tarihinde mühürlendiği, 18/01/2006 tarihinde mühür bozularak su kullanımına devam edildiği sırada ...'nün yurt dışında bulunduğunu savunması karşısında, savunmada geçen tarihlerde, sanığın yurt dışında olup olmadığının araştırılmasından ve mühür bozma tutanak mümzisinin dinlenmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, yazılı şekilde eksik inceleme ile hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22.03.2012 tarihinde oybirliğiyle karar verildi.
