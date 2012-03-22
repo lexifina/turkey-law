@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/13411 E. , 2012/4486 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 31.05.2010 tarih ve 2008/52-2010/227 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın internet bankacılığı hizmetinden yararlandığını, müvekkilinin davalı banka nezdindeki hesabından bilgisi dışında 15.850,00-TL tutarındaki paranın internet şifresi ele geçirilerek çekildiğini, bankaya başvurulmasına rağmen müvekkiline ödeme yapılmadığını, bankanın objektif özen yükümlülüğünü yerine getirmemesinden dolayı müvekkilinin uğradığı zarardan sorumlu olduğunu ileri sürerek toplam 15.850,00-TL maddi zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zararın davacı tarafından gerekli güvenlik önlemlerinin alınmamasından dolayı oluştuğunu, bu nedenle müvekkili bankanın sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, dosya kapsamı, toplanan deliller ve alınan bilirkişi raporu doğrultusunda, bir güven kurumu olarak faaliyet gösteren bankaların objektif özen yükümlülüğünün yerine getirilmemesinden dolayı hafif kusurlarından dahi sorumlu oldukları gerekçesiyle davanın kabulü ile 15.850,00-TL’nin faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 706,10 TL temyiz ilam harcının temyiz edenden alınmasına, 22.03.2012 tarihinde oybirliğiyle karar verildi.
