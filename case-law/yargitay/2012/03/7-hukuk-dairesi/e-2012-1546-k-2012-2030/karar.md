@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/1546 E. , 2012/2030 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ile ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespitine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, hakkında kabul kararı verilen ağaç niteliğindeki muhdesatların sayısının yapılan keşif sonucu düzenlenen üç kişilik bilirkişi kurulu raporu ile belirlenmiş olmasına, mahkemece bu rapora itibar edilerek hüküm kurulmasında bir isabetsizlik bulunmamasına göre davalı tarafın sair temyiz itirazları yerinde değildir.
+Ne var ki, davacıların dava dilekçesinde tespitini talep ettiği ağaçların sayı bakımından bütününün kabulüne karar verilmediği, davacının yargılama sırasında davaya konu ettiği ceviz ağacı için davasından da feragat ettiği, muhtesatların tapuya şerhi konusunda bir isteminin de bulunmadığı gözetildiğinde davanın kısmen kabulüne karar verilmesi gerekirken davadaki tüm istemler kabul edilmiş gibi talep aşılarak yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre davacı tarafın temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde ilgililerine iadesine, 22.03.2012 gününde oybirliği ile karar verildi.
