@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Hukuk Dairesi",
+  "chamber_as_listed": "9. Hukuk Dairesi",
+  "esas_no": "2009/48832",
+  "karar_no": "2012/9601",
+  "decision_date": "2012-03-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=653891300",
+  "source_id": "653891300",
+  "source_sha256": "60ad6723c319fafdbb3e6138d3397c2179807d0fbd3639ce1eed9d6c59e810cd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:653891300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
