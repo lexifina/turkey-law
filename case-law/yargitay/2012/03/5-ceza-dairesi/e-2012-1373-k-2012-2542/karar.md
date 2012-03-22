@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/1373 E. , 2012/2542 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti suçundan sanıklar ... ve ... Demir'in yapılan yargılanmaları sırasında; Diyarbakır 1. Ağır Ceza Mahkemesi ile Diyarbakır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 1. Ağır Ceza Mahkemesinin 2011/255 Esas sayılı dava dosyası ile Diyarbakır 2. Ağır Ceza Mahkemesinin 2011/98 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Diyarbakır 2. Ağır Ceza Mahkemesinin 21/10/2011 gün ve 2011/98 E. 2011/385 K. sayılı birleştirme kararının KALDIRILMASINA, davanın Diyarbakır 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/03/2012 tarihinde oybirliğiyle karar verildi.
