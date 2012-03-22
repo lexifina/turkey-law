@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/288 E. , 2012/4015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanığın 2007 takvim yılında muhteviyatı içeriğiyle sahte fatura düzenlediğinin iddia olunmasına, vergi suçu raporu ve ekindeki vergi inceleme raporlarında satışını yapmadığı emtia için sahte fatura düzenlediğinin belirtilmesine, soruşturma ve kovuşturma aşamalarındaki savunmalarında ve vergi denetmenine verdiği ifadesinde, 2005 yılında mağazadan alışveriş yapan ... isimli şahsa eksik fatura kesilmiş olduğunu tespit etmesi üzerine eksik kalan miktar kadar fatura kestiğini, alışverişin 2005 yılında yapılması sebebiyle de faturayı 17.04.2005 tarihi olarak düzenlediğini belirtmesi karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenebilmesi ve sanığın hukuki durumunun tayini bakımından; öncelikle suça konu faturanın gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden satıcı ile alıcı arasında mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığı karşılaştırmalı inceleme yaptırılarak araştırılıp, gerektiğinde savunmada adı geçen ...’in bilgisine başvurulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.03.2012 gününde oybirliğiyle karar verildi.
