@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/15738 E. , 2012/4029 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, şartlı tehdit, sövme
+HÜKÜM : Beraat
+
+I – Katılan vekilinin, sanık ... hakkında verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Hüküm tarihinde yürürlükte bulunan CMK’nun 238. maddesi uyarınca; katılan vekilinin 20.02.2003 tarihli katılma dilekçesi ile diğer sanıklar hakkında davaya katılma talebinde bulunup bunlar yönünden katılma kararı verildiği, sanık ... yönünden katılma talebinde bulunmadığı anlaşılmakla adı geçen sanık hakkında temyize yetkisi olmadığı cihetle vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken aynı yasanın 317. maddesi uyarınca REDDİNE,
+II – Katılan vekilinin, sanıklar ..., ... ve ... hakkında “resmi belgede sahtecilik” suçundan verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi evrakta sahtecilik” suçu yönünden 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı 29.12.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 22.03.2012 gününde oybirliğiyle karar verildi.
