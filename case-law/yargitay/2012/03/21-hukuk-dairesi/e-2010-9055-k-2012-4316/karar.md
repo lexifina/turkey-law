@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2010/9055 E. , 2012/4316 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine ölüm aylığı bağlanması gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere ve özellikle davalı ... Otomotiv Madencilik San.ve Tic. Ltd.Şti'nin adı gerekçeli kararın hüküm fıkrasında "... Otomotiv Madencilik San.ve Tic. Ltd.Şti" olarak yazılmasının maddi hataya dayalı olmasına ve bu maddi hatanın HMK 304. maddesi gereğince her zaman düzeltilmesi mümkün bulunmasına göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Dava zararlandırıcı sigorta olayı sonucu ölen sigortalının hak sahiplerinin manevi zararlarının giderilmesi istemine ilişkindir.
+Sigortalı ... Çal davalı işverenin işçisi olarak çalışırken 12.04.2005 tarihinde gerçekleşen iş kazasında vefat ettiğinden davacılardan anne ve babanın her biri için 5.000,00.-TL maddi; 5.000,00.-TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalıdan tahsilini istemiş, davalı yanca davanın reddi savunulmuştur.
+Mahkemece, SGK'nca karşılandığından annenin maddi tazminat isteminin reddine, davacı babanın maddi tazminat isteminin reddine, her bir davacı için 3.000,00.-TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalıdan tahsiline, fazla istemin reddine karar verilmiş, karar davacılar vekilince temyiz edilmiştir.
+İş kazasında vefat eden işçinin iş kazasında % 40 ve davalının ise % 60 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O
+halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, sigortalının maluliyet oranı, tarafların kusur durumu, olayın ağırlığı, olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin işçi sağlığı ve güvenliği önlemlerini yeterince almamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği açıktır.( HGK 23/06/2004, 13/291-370 )
+Bu ilkeler ve somut olayın özellikleri gözetildiğinde her bir davacı yararına hükmedilen 3.000.00 TL manevi tazminatın az olduğu, talep gibi karar verilmesi gerektiği ortadadır.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, 22.03.2012 gününde oybirliğiyle karar verildi.
