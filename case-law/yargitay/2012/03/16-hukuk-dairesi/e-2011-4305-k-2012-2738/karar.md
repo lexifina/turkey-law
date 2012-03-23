@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/4305 E. , 2012/2738 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 142 parsel sayılı 4523,28 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ölü oldukları belirtilerek ..., Hamdi Kalemci ve İbrahim Kalemci adlarına tespit edilmiştir. Davacı ..., vergi kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında Hazine çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ...'nin davasının reddine, müdahil davacı Hazinenin davasının kabulüne, çekişmeli taşınmazın mera vasfıyla Hazine adına sınırlandırılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Taraf teşkili dava koşulu olup, usulen taraf teşkili sağlanmadan davanın esasına girilerek hüküm kurulamaz. Somut olayda tespit maliki Hamdi Kalemci mirasçısı ... ve ... ile ... mirasçılarından ... çocukları ..., ... , ... ve ... 'e dava dilekçesi ve duruşma günü tebliğ edildiğine dair tebligat parçası dosya içerisinde bulunmamaktadır. Bu halde duruşmaya başlanmadan önce taraf teşkilinin sağlandığından söz edilemeyeceği kuşkusuzdur. Hal böyle olunca dahili davalılara dava dilekçesi ve duruşma günü yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra tarafların iddia ve savunmalarına ilişkin tüm deliller toplanıp değerlendirilerek sonucuna göre bir karar verilmelidir. Mahkemece bu yön göz ardı edilmek suretiyle duruşmaya başlanarak, davanın esasına ilişkin hüküm kurulması isabetsiz, tespit maliki ... mirasçılarından davalı ... vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına, 23.03.2012 gününde oybirliğiyle karar verildi.
