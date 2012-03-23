@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/3191 E. , 2012/3394 K.
+
+"İçtihat Metni"
+
+Sarkıntılık ve şartlı tehdit suçlarından sanık ...'un bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 1. Asliye Ceza Mahkemesinden verilen 28.10.2010 gün ve 2010/346 Esas, 2010/467 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa ve kabule göre, sarkıntılık ve şartlı tehdit suçlarından 765 sayılı Kanunun 421/1 ve 188/1. maddelerinde öngörülen cezalarının üst sınırları itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşamına tâbi oldukları, suç tarihi olan 18.09.2003 tarihi ile inceleme günü arasında bu sürenin geçtiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmülerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 23.03.2012 tarihinde oybirliğiyle karar verildi.
