@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3141 E. , 2012/2077 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 17.02.2011 gün ve 2011/803-828 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı Bozcaada ... ile davalı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, tarafların yerinde olmayan karar düzeltme isteklerinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacı Bozcaada ... ile davalı Hazine'den ayrı ayrı alınmasına, Hazine harçtan muaf olduğundan red harcı alınmasına yer olmadığına, peşin alınan red harcının mahsubu ile geriye kalan 5.70 TL harcın davacı Bozcaada Kimissis Teodoku Kilisesi Vakfı'ndan alınmasına, 23.03.2012 gününde oybirliği ile karar verildi.
