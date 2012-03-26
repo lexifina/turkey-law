@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/2693 E. , 2012/4850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... AŞ. ve diğeri aleyhine 10/12/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/10/2010 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince:
+Dava, haksız eylem sonucu uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davacı ... davalılar tarafından temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 3/2. maddesi gereğince dayanışmalı (müteselsilen) sorumlu olanlar aleyhine açılan davanın reddine, ret sebebi aynı olan davalılar yararına tek avukatlık ücreti takdir edilir.
+Dayanışmalı sorumlu olan davalılar, yönünden istemin bir bölümünün reddi gerekçesi aynı olduğundan tüm davalılar yararına tek avukatlık ücreti hesap ve takdir edilmesi gerekir.
+Yerel mahkemece haklarındaki istemin bir bölümü aynı nedenle reddedilen dayanışmalı sorumlu davalılar yararına tek avukatlık ücreti takdir edilmesi gerekirken, yukarıda açıklanan düzenleme gözetilmeyerek ayrı ayrı vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının davalılar yararına vekalet ücreti takdirine ilişkin 3. bendinde yer alan "...er..." biçimindeki ekin silinmesine; davalıların tüm, davacının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 26/03/2012 gününde oybirliğiyle karar verildi.
