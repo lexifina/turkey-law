@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/17315 E. , 2012/5867 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.... adına ...2-.... adına .... aralarındaki dava hakkında... verilen 30.11.2010 günlü ve .../... sayılı hükmün temyizen incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dava konusu zararlandırıcı sigorta olayında yaralanan ve %17,2 oranında sürekli iş göremez duruma giren sigortalının 01.12.2008 tarihinde kontrol muayene kaydının sonucunun ve sürekli iş göremezlik oranının kesinleşip kesinleşmediğinin davacı Kurumdan sorularak verilecek cevabın eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, taraflar vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.03.2012 gününde oybirliğiyle karar verildi.
