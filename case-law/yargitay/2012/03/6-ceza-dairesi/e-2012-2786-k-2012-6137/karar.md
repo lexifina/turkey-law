@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/2786 E. , 2012/6137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 20.03.2012 günlü 2011/235 Esas- 2012/110 sayılı kararında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; Mucur Asliye Ceza Mahkemesinin 18.03.2009 günlü hükmü sanık ...’e zorunlu olarak atanan savunman Av. ... ’ün yüzüne karşı verilip, adı geçen savunman tarafından süresi içerisinde temyiz edildiği, sanığın talimatla Boğazlıyan Asliye Ceza Mahkemesinde 29.02.2008 tarihinde alınan beyanında “…müdafii tutmak talebinin olmadığını savunmasını kendisinin yapacağını söylediği, sanığın kendisine atanan bu savunmandan haberdar olmadığı anlaşıldığından, öncelikle adı geçen sanık ...’e savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Mucur Asliye Ceza Mahkemesinin 18.03.2009 günlü 2006/132- 2009/30 sayılı kararının adı geçen sanığa tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile bu belge ve sunarlarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 26.03.2012 tarihinde oybirliğiyle karar verildi.
