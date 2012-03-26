@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5524 E. , 2012/2766 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 141 ada 2 ve 4 parsel sayılı 119,90 ve 101,59 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde adına tespit edilen 141 ada 7 parsel sayılı taşınmazın eksik tespit edildiğini ileri sürerek eksikliğin 141 ada 4 parsel sayılı taşınmaz içinde kaldığı iddiası ile, 141 ada 2 parsel sayılı taşınmaz hakkında ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişme konusu 141 ada 2 parsel sayılı taşınmazın tamamı ile çekişmeli 141 ada 4 parsel sayılı taşınmazın fen bilirkişisinin 07.02.2011 tarihli rapor ve krokisinde (A) harfi ile gösterilen 6,47 metrekarelik bölümünün kadastro tespitinin iptaline davacı ... ile davalı ... adlarına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ne var ki, kadastro hakimi sicil oluşturmakla yükümlü olduğu halde 141 ada 4 parsel sayılı taşınmazın (A) harfi ile gösterilen bölümü dışında kalan bölümü yönünden tescil hükmü kurulmamış olup, bu husus bozma nedeni ise de, yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 1. bendinin 141 ada 4 sayılı parsele bulunan 2. paragrafının 5. satırının sonunda yer alan "tapuya kayıt ve tesciline sözlerinden sonra gelmek üzere" 141 ada 4 parsel sayılı taşınmazın geri kalan bölümünün ise tespit gibi tesciline sözlerinin yazılmasına ve hükmün düzeltilen bu şekli ile ONANMASINA, 26.03.2012 gününde oybirliği ile karar verildi.
