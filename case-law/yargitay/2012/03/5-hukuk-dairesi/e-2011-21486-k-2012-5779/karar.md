@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/21486 E. , 2012/5779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazların bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmazların bedelinin tahsili istemine ilişkindir.,
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kapama ve meyve bahçesi niteliğindeki taşınmazlara net geliri esas alınarak bilimsel yolla değer biçilmesi yöntem olarak doğrudur. Ancak;
+Dava konusu taşınmazlardan daha önceden geçirilmiş olan irtifak haklarının bedele etki ve oranı yönünden bilirkişi kurulundan ek rapor alınmadan eksik inceleme ile karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 26.03.2012 gününde oybirliğiyle karar verildi.
