@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12696 E. , 2012/4937 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkilinin EPDK'nın tanzim ettiği "Dağıtıcı Lisansı" kapsamında akaryakıt sektöründe faaliyet gösterdiğini, müvekkili ile davalı ... Tarım ve Petrol Ürünleri Tic. Ltd. Şti. arasındaki bayilik ilişkisi gereğince davalı ...'e ait taşınmaz üzerinde 20 yıl süreli intifa hakkı tesis edildiğini, bayilik ilişkisi nedeniyle davalı tarafa yatırımlar yapılıp, intifa bedelinin tamamının ödendiğini ve demirbaşlar verildiğini, daha sonra Rekabet Kurumunun 05-05/187-57 sayılı kararı uyarınca intifa haklarının 5 yıl süreyle sınırlandırılması üzerine ödenen intifa bedelinin ve yatırımların büyük bir kısmının karşılıksız kaldığını, kurul tarafından geçersiz sayılan anlaşmalar nedeniyle tarafların birbirlerine verdiklerinin iadeye tabi olacağını belirterek 119.302,00-USD tutarındaki ödemenin, ödemelerin yapıldıkları tarihlerden itibaren faizi ile birlikte davalılardan tahsil edilerek müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, taraflar arasındaki intifa sözleşmesi ve bayilik anlaşmasının halen devam ettiğini, sözleşmenin Rekabet Kurulu kararından önce akdedildiğini, bu nedenle ilgili kurul kararının taraflar yönünden bağlayıcı olmadığını, müvekkilinin sözleşmeyi devam ettirme iradesine sahip olduğunu bildirerek davanın reddini istemiştir.
+Mahkemece, davacı tarafça sözleşmenin feshedilmediği, sözleşmenin geçerliliğini sürdürdüğü gerekçesiyle erken açılan davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davanın süresinden önce açılmış olmasının anlaşılmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.03.2012 gününde oybirliğiyle karar verildi.
