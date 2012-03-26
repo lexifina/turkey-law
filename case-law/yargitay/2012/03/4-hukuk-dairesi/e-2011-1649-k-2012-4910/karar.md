@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/1649 E. , 2012/4910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... vasisi ... ve diğerleri aleyhine 15/03/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/04/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... Boyacılık Tekstil San. ve Tic. A.Ş vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, trafik kazası sonucu desteğin ölmesi nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, istem kısmen kabul edilmiş; karar, davalılardan ... Boyacılık A.Ş tarafından temyiz edilmiştir.
+Hükme esas alınan bilirkişi raporunda destekten yoksun kalma tazminatı hesaplanırken, gelir olarak desteğe ait olan ve yük taşımacılığında kullanılan nakliye aracının kazancı da esas alınmıştır. ... TIR şoförü olarak çalışmakta, emek ve mesaisini bu işte kullanmaktadır. Desteğin ölümünden sonra bir şoför tutmak suretiyle nakliyecilik işinin devam ettirilmesi mümkün olduğuna göre desteğin nakliyecilik işinden elde ettiği tüm gelir yerine bu gelirin elde edilmesinde desteğin kişisel katkısı ve salt şoförlük mesleği kazancının belirlenip bu miktar üzerinden destek zararının belirlenmesi gereklidir. TIR sahibi bir şoförün nakliyecilik gelirinin hesaplamaya esas alınarak zarar miktarının belirlenmesi doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 26/03/2012 gününde oybirliğiyle karar verildi.
