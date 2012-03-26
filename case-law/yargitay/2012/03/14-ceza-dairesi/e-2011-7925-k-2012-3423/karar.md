@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/7925 E. , 2012/3423 K.
+
+"İçtihat Metni"
+
+Hayasızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonucunda; atılı suçtan beraatine dair ... 2. Sulh Ceza Mahkemesinden verilen 24.01.2008 gün ve 2007/528 Esas, 2008/20 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+1136 sayılı Avukatlık Kanunun 164 ve 168. maddeleri ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanığın kendisini vekil ile temsil ettirdiği anlaşılmakla hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi esas alınarak 275 TL maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.03.2012 tarihinde oybirliğiyle karar verildi.
