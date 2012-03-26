@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/1556 E. , 2012/4906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/01/2002 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 17/05/2010 ve 12/11/2010 günlü ek kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği, temyiz dilekçesinin mahkemeye harç yatırılmadan verildiği, mahkemenin 2.11.2010 tarihli temyiz harcının eksik yatırıldığına ilişkin muhtırasıyla temyiz harcının tamamlanması için temyiz eden tarafa 7 günlük süre verildiği, 12.11.2010 tarihinde mahkemenin ek kararı ile eksik temyiz harç ve giderlerinin süresinde yatırılmadığından temyiz talebinin reddine karar verildiği anlaşılmaktadır. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/03/2012 gününde oybirliğiyle karar verildi.
