@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2606 E. , 2012/4569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... beldesi ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, bilirkişi raporuna ekli krokide (A) ve (B) ile gösterilen 5629,55 m2 yüzölçümlü çekişmeli taşınmazın kesinleşen orman kadastrosu sınırları içinde iken, 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığından zilyetlikle kazanılmasının mümkün olmadığı gerekçe gösterilerek davanın reddine karar verilmiş, hüküm davacı ... ve davalılardan Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, tesbit tarihinden sonra 6831 sayılı Yasa gereğince 09.08.1982 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1987 yılında yapılarak dava tarihinde kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+Taşınmazın bulunduğu yerde genel arazi kadastrosu işlemi 02.05.1962 tarihinde kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 6831 sayılı Orman Kanununun 20/06/1973 tarihli ve 1744 sayılı, 23/09/1983 tarihli ve 2896 sayılı, 05/06/1986 tarihli ve 3302 sayılı Kanunlarla değişik 2'nci maddesinin (B) bendine göre ve 5831 sayılı Yasanın 8. maddesi ile eklenen ek-4. maddesi ile orman kadastro komisyonlarınca Hazine adına orman sınırları dışına çıkarılan yerler, fiili kullanım durumları dikkate alınmak ve varsa üzerindeki muhdesatın kime veya kimlere ait olduğu ve kim veya kimler tarafından ne zamandan beri kullanıldığı kadastro tutanağının beyanlar hanesinde gösterilmek suretiyle, bu Kanunun 11'inci maddesinde belirtilen askı ilanı hariç diğer ilanlar yapılmaksızın öncelikle kadastrosu yapılarak Hazine adına tescil edileceği ve zilyetlikle kazanılması mümkün olmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ...'ya yükletilmesine, Hazineden harç alınmasına yer olmadığına 26/03/2012 gününde oybirliği ile karar verildi.
