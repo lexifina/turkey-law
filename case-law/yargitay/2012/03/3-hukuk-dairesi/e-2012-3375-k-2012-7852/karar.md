@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/3375 E. , 2012/7852 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde ... sitesi ana taşınmaz ve devremülklerin yönetici ve temsilcilerinin görevden azli ile yeni yönetici ve temsilci atanması istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, yönetici ve temsilcilerin görevden azli ile hakim tarafından yeni yönetici ve temsilci atanması istenilmiştir.Mahkemece, davanın kabulüne karar verilmiş olup, hüküm, davalı tarafından temyiz edilmiştir. Davaya konu birden fazla parsel üzerinde kurulu sitede, 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Kanununa göre toplu yapı yönetimine geçilmemiş olmakla, davacının talebi 634 sayılı Yasa kapsamında değerlendirilemez. Uyuşmazlığın genel hükümlere göre çözülmesi gerekir.
+Asliye Hukuk Mahkemesinin görevi asıl, Sulh Hukuk Mahkemesinin görevi ise istisna olduğundan, konusu para olmayan veya para ile değerlendirilmeyen davalar ile yasanın açık biçimde Sulh Hukuk Mahkemesini görevlendirmediği tüm davalar Asliye Hukuk Mahkemesinde görülür.Mahkemeler arasındaki görev ilişkisi kamu düzenine ilişkin olduğundan dava sonuçlanıncaya kadar resen nazara alınması gerekir.
+O halde mahkemece davada konusu para ile ölçülemeyen talepler bulunmasından dolayı, dava dilekçesinin görevsizlik nedeniyle reddine karar verilmesi gerekirken, işin esasına ilişkin hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 26.03.2012 tarihinde oybirliğiyle karar verildi.
