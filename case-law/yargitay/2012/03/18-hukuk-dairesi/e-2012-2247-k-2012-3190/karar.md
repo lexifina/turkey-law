@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/2247 E. , 2012/3190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın üzerinde irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içerisinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Taşınmazın irtifak hakkı tesisinden önceki değeri ile irtifak hakkı tesis edildikten sonraki değeri arasındaki farkın yasaya uygun yöntemlerle saptanarak buna göre adil ve hakkaniyete uygun bir kamulaştırma bedeli tespitinde isabetsizlik görülmemiştir.
+Bu itibarla temyiz itirazları yerinde görülmediğinden reddi ile mahkeme kararının ONANMASINA, 26.03.2012 gününde oybirliğiyle karar verildi.
