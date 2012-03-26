@@ -1,0 +1,5 @@
+(Kapatılan)21. Hukuk Dairesi 2010/9858 E. , 2012/4654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+K A R A R
+Dosya içeriğinden; davacının 5.5.2010 tarihinde ve süresinde hükmü temyiz ettiği,mahkemece davacıya 13.7.2010 tarihinde harç tamamlatma muhtırası tebliğ edildiği ve 7 günlük verilen sürede eksik harcın yatırılmamasından dolayı davacının temyiz isteminden vazgeçmiş sayılmasına dair ek karar verildiği,davacının 26.8.2010 tarihli dilekçesi ile davacının temyiz isteminden vazgeçmiş sayılmasına dair mahkeme ek kararını temyiz ettiği anlaşılmakla birlikte davacının temyiz isteminden vazgeçmiş sayılmasına dair ek kararın ne zaman davacıya tebliğ edildiğine dair dosyada kayıt olmadığı anlaşılmakla temyiz isteminden vazgeçmiş sayılmaya dair ek kararın davacıya tebliğ edildiğini gösteren tebligat parçasının veya tebliğ edildiğine ilişkin tarihin postaneden sorulmak suretiyle tebliğ tarihi belirlendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/03/2012 gününde oybirliğiyle karar verildi.
