@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/17248 E. , 2012/5862 K.
+
+"İçtihat Metni"... (devredilen ...) adına Av. ... ile .... adına Av. ... aralarındaki dava hakkında... verilen 04.10.2010 günlü ve ...sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1-Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan birleşen davanın davalısı...dava dilekçesinin, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliği ile temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanunun Geçici 3. maddesi gereğince, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten,
+2-... dosyasının akibeti sorularak takipsizlik kararı verilmiş ise Hazırlık Evraklarının, dava açılmış ise dava dosyasının celp edilip eklenmesinden sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.03.2012 gününde oybirliğiyle karar verildi.
