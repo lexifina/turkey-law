@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/2457 E. , 2012/4803 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı Maliye Hazinesi aleyhine 15/01/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/01/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Davalı idarenin, vergi borcu nedeniyle haciz kararı olmasının ve uygulamasının hukuka aykırı olduğu ileri sürülerek tazminat isteminde bulunulmuştur.
+Davalı, bir kamu tüzel kişiliği olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Somut olayda, bu davalının yasa ile kendisine verilmiş bulunan görevi yerine getirmediği ileri sürülmüştür.Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmesi yerine işin esasının çözümlenmesi usul ve yasaya mutlak aykırılık oluşturmaktadır. Hüküm, açıklanan nedenle yerinde görülmemiş ve bu yön bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre, öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/03/2012 gününde oybirliğiyle karar verildi.
