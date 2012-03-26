@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/3440 E. , 2012/8012 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde takibe itirazın iptaliyle %40 tazminatın masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, yanlar arasındaki sözleşmenin 14.maddesinde yangın sigortası masraf ve yıllık prim ücretinin kiracı tarafından TCDD'ye ödeneceği kararlaştırılmış olmasına rağmen takibe konu 64,98 TL yangın sigorta primi bakımından davanın kısmen reddi doğru olmadığı gibi, kendisini bir vekille temsil ettirmeyen davalı yararına vekalet ücretine hükmedilmiş olması da doğru değildir. Ne var ki; bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının 1.bendinde yer alan "...TOPLAM 5.281,12 TL..." ibaresinin hükümden çıkartılarak, yerine "...64,98 TL'de yangın sigorta pirimi olmak üzere TOPLAM 5.346,10 TL..." ibaresi yazılmasına, yine davalı yararına vekalet ücreti takdirini içeren 7.bendinin de hükümden tamamı ile çıkartılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 2.75.TL bakiye temyiz harcının temyiz edene yükletilmesine, 26.3.2012 tarihinde oybirliği ile karar verildi.
