@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/3069 E. , 2012/4821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Tarım Ürünleri San.Tic.Ltd.Şti. vekili Avukat ... tarafından, davalı SGK Başkanlığı aleyhine 04/04/2002 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 13/10/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, menfi tespit istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Dava konusu uyuşmazlık, davalı kurum tarafından yapılan kesintilerden kaynaklanmaktadır. Görev sorunu, öncelikle irdelenmelidir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, 16/06/2006 tarihinde yayımlanmıştır. Kanun'un 101. maddesinde: "Bu Kanun'da aksine hüküm bulunmayan hallerde, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıklar iş mahkemelerinde görülür." biçiminde düzenleme yapılmış olup; Kanun hükümlerinin yürürlük konusu ise, 108. maddede gösterilmiştir. Buna göre, göreve ilişkin hüküm 2008 yılının Ekim ayı başında yürürlüğe girmiş bulunmaktadır. Şu durumda, davaya iş mahkemesi tarafından bakılması gerekir.Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, görevsizlik kararı verilmesi yerine işin esasının incelenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/03/2012 gününde oybirliğiyle karar verildi.
