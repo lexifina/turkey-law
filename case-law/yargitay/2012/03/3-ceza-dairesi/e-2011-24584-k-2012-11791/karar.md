@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/24584 E. , 2012/11791 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Suç tarihi olan 01.01.2005 tarihi ile inceleme tarihi arasında 5237 Sayılı TCK'nun 66/2. maddesinde öngörülen zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının CMUK'nun 322/1. ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 26.03.2012 gününde oybirliğiyle karar verildi.
