@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/3380 E. , 2012/7843 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 30.08.2009 tarihli olağanüstü genel kurul toplantısı ve kararların iptali istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, birden fazla parsel üzerinde kurulu bulunan sitede kat malikleri genel kurulunca alınan 30.08.2009 tarihli toplantının ve kararın iptali istenilmiştir.
+Kat Mülkiyeti Kanunu hükümlerine göre Kat Mülkiyeti, ancak, tek parsel üzerindeki yapı veya yapılarda tesis edilebilir. Bu husus dikkate alındığında bir parsel üzerinde bulunan ana gayrimenkuldeki bağımsız bölüm maliklerinin bu parselle ilgili aldığı kararlar da Kat Mülkiyeti Kanunu hükümlerine tabidir. Oysa, davada, birden çok parsel üzerinde bulunan ana gayrimenkuldeki (sitede) bağımsız bölüm maliklerinin bir araya gelerek oluşturdukları kat malikleri kurulu kararlarının iptali sözkonusu olup, bu kararlar ve yönetim planı sözleşme niteliğini taşımakta ve genel hükümlere tabi bulunmaktadır.
+Uyuşmazlığın niteliği, Kat Mülkiyeti Kanununun ek 1. maddesi ve HUMK’nun 8. maddesi dikkate alınarak mahkemece, davanın Asliye Hukuk Mahkemesinin görevine girdiği gerekçesi ile görev yönünden reddine karar verilmesi gerekirken konusu kalmayan davanın reddine karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 26/03/2012 tarihinde oybirliğiyle karar verildi.
