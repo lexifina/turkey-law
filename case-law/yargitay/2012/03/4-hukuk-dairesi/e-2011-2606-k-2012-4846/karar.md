@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/2606 E. , 2012/4846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vasisi ... aleyhine 21/04/2009 gününde verilen dilekçe ile 2330 sayılı Yasa gereğince ödenen nakdi tazminatın rücuen tahsilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 28/01/2010 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre
+aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince:
+Dava, davalının yol açtığı olayda yaralanan dava dışı görevliye 2330 Sayılı Yasa gereğince ödenen nakdi tazminatın haksız eylem sorumlusu olan davalıdan alınması istemine ilişkindir. Yerel mahkemece istem kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Davacının nakdi tazminat ödemesini gerektiren haksız eylem 14.05.2006 gününde gerçekleşmiş, davacı idare ise 13.01.2009 günlü karar ile 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Yasa gereğince yaralanan görevliye nakdi tazminat ödemiştir. Haksız eylem nedeniyle oluşan zarar olay gününde gerçekleşmiş olduğundan, davalının sorumlu tutulacağı tazminat miktarı da olay günündeki verilere göre belirlenmelidir. 2330 sayılı Yasa'nın 3. maddesinde yaralanan görevliye ödenecek tazminatın karar günündeki en yüksek devlet memuru aylığı esas alınarak hesaplanacağı belirtilmekte ise de, buna göre hesaplanıp ödenen nakdi tazminatın tamamı davalıya rücu edilemez. Davacı idarenin, davalıdan kaynaklanmayan nedenlerle daha geç nakdi tazminat ödemesi artan tazminat miktarından davalının sorumlu tutulmasını gerektirmez. Şu durumda, davalının sorumluluğu olay günündeki verilere ve bu bağlamda olay o günkü katsayılara göre belirlenmelidir.
+Yerel mahkemece, açıklanan yönler gözetilmeyerek karar tarihinde yürürlükte bulunan katsayılara göre hesaplanan miktar üzerinden istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddine 26/03/2012 gününde oybirliğiyle karar verildi.
