@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/13892 E. , 2012/4787 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Sulh Hukuk Mahkemesi’nce verilen 08/06/2010 tarih ve 2009/168-2010/1271 sayılı kararın Yargıtayca incelenmesi davalı Ergo İsviçre Sigorta A.Ş. vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı Ergo İsviçre Sigorta A.Ş.'nin acentesi konumunda olan diğer davalı ile imzaladığı işyeri sigorta poliçesi kapsamında hırsızlık rizikosunun gerçekleşmesi ile oluşan zararın talep edilmesine rağmen karşılanmadığını ileri sürerek, 3.000 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı Ergo İsviçre Sigorta A.Ş. vekili, davacının işyerinin poliçede belirtilen güvenlik şartlarını taşımadığını, zararın teminat dışı olduğunu savunarak, davanın reddini istemiştir.
+Davalı Mustafa Saatçi Ltd. Şti. davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı Ergo İsviçre Sigorta yönünden poliçenin mevcut demir parmaklık görülerek yapıldığı ve gerekli şartları taşımadığının acente tarafından davacıya bildirilmediği gerekçesi ile davanın kısmen kabulü ile 2.819,73 TL'nin davalıdan tahsiline, diğer davalı yönünden davalının aracı konumunda olması ve zarardan sorumlu olmadığı gerekçesi ile davanın husumet yönünden reddine karar verilmiştir.
+Kararı, davalı Ergo İsviçre Sigorta A.Ş. vekili temyiz etmiştir.
+Dava, hırsızlık sigortasından kaynaklanmakta olup uyuşmazlık esas itibariyle rizikonun teminat dahilinde olup olmadığı noktasında toplanmaktadır. Taraflar arasında geçerli bulunan poliçe özel şartlarında işyerinin demir parmaklıkla kapatılması kaydıyla teminat altına alındığı belirtilmiştir. Dosya içerisinden de hırsızlığın demir parmaklığı bulunmayan kapı kilidinin açılması suretiyle yapıldığı anlaşılmaktadır. Ortada poliçe özel şartlarının geçersizliği sonucunu doğuracak bir hüküm bulunmadığından sözleşmenin anılan hükmü taraflar arasında geçerli olup ayrıca dosya içeriğinden de davalı tarafın binayı görerek sigorta ettiği de iddia ve ispat edilmemiştir.
+Bu itibarla, mahkemece davanın reddine karar vermek gerekirken yazılı gerekçe ile kabulüne karar verilmesi bozmayı gerektirmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle mümeyyiz davalı vekilinin temyiz itirazlarının kabulü ile hükmün mümeyyiz davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 27.03.2012 tarihinde oybirliğiyle karar verildi.
