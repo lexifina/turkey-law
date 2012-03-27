@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/3448 E. , 2012/4766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Adana 3. Asliye Hukuk Mahkemesi’nce verilen 29.04.2008 gün ve 2006/292-2008/145 sayılı kararı onayan Daire’nin 24.01.2011 gün ve 2009/7654-2011/559 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2011 tarihinden sonra karar düzeltme sınırı 9.350 TL'sına yükseltilmiştir. 24.01.2011 tarihinde temyiz incelemesi yapılan davada mahkemece, maddi tazminat davasının kısmen kabulü ile 4.654,11 YTL'nın dava tarihinden itibaren işleyecek faizi ile birlikte tahsiline, manevi tazminat davasının reddine karar verilmiştir. Karar düzeltme istemine konu miktar, 9.350 TL'sının altında olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 27.03.2012 tarihinde oybirliğiyle karar verildi.
