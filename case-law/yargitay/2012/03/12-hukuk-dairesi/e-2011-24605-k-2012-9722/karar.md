@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/24605 E. , 2012/9722 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 5. İcra Hukuk Mahkemesi
+TARİHİ : 09/08/2011
+NUMARASI : 2011/282-2011/842
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+1) Davalının temyiz itirazlarının incelenmesinde;
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin (REDDİNE),
+2) Davacının temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı alındığından mahsubuna bakiye, 2,75 TL harcın temyiz edenden alınmasına, 27/03/2012 gününde oybirliğiyle karar verildi.
