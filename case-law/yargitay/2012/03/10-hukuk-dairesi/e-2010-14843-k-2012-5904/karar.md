@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/14843 E. , 2012/5904 K.
+
+"İçtihat Metni"... adına Av. ... ile 1.... adına Av. ... 2-... 3-... 4-... aralarındaki dava hakkında ... verilen 28.04.2010 günlü ve 45/370 sayılı hükmün temyizen incelenmesi davacı Kurum ve davalılardan ... vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalılar ... ile ...’ın yargılama aşamasında kendisini vekille temsil ettirdiği, gıyabi hükmün vekile tebliğ edilmediği anlaşılmaktadır. 7201 sayılı Tebligat Kanununun 11. maddelerine göre vekille takip edilen işlerde, tebliğatın vekile yapılması gerekir.
+Gıyabi hükmün, aleyhine hüküm kurulan davalılar ... ile ... Vekilleri....yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum ile davalılardan ... vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 27.03.2012 gününde oybirliğiyle karar verildi.
