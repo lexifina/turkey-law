@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/4647 E. , 2012/8342 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 50/1, 52, 63. maddeleri uyarınca mahkumiyet,
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriği ve mahkemenin kabulüne göre, sanığın gece vakti, görüşün far ışığı altında açık olduğu meskun mahal dışında, yan yana devamlı iki çizgi ile ya da devamlı kalın çizgi ile ayrılarak bölünmüş yol durumunu almış, üç şeritli tek yönlü düz ve eğimsiz yolda, Bursa istikametinden Susurluk istikametine seyir halindeyken, Uçak yolu mevkine geldiğinde, ihtiyaç molası vereceği dinlenme tesisini geçtiğini fark etmesi üzerine, geldiği yöne dönmek için sola manevrayla U dönüşü yaparak karşı yol bölümüne geçmesi üzerine, karşı yol bölümünde kendi şeridinde seyir halinde olan ...'un idaresindeki kamyonetin zeminde 58 m. fren izi bıraktıktan sonra kamyonun sağ arka çamurluk ve kasa kısmına çarpması sonucu ...'un ölmesi şeklinde gelişen olayda, bilinçli taksir koşullarının oluştuğu gözetilmeden, bu konuda olumlu ya da olumsuz bir karar verilmeksizin, yazılı şekilde hüküm kurulması, aleyhe temyiz bulunmadığından ve sanık müdafinin temyizi üzerine bozulan 25.05.2006 tarihli ilk hükümde de aynı şekilde uygulama yapılması karşısında kazanılmış hak teşkil ettiğinden, bozma sebebi sayılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan, Cumhuriyet Savcısının sanığın sürücü belgesinin geri alınmamasına ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27.03.2012 tarihinde oybirliğiyle karar verildi.
