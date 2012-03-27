@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/14015 E. , 2012/4789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yalova 1. Asliye Hukuk Mahkemesi’nce verilen 24/06/2010 tarih ve 2010/101-2010/290 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillerinin murisinin kullanmış olduğu krediler nedeni ile davalı tarafça yapılan hayat sigortalarının her yıl yenilendiğini, murisin vefatından sonra müvekkilleri tarafından hayat sigortası bedeli talep edildiği halde ödenmediğini ileri sürerek, 24.000 TL ölüm tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacıların hayat sigortası poliçesinde menfaatdar olmadıklarını, davacıların husumet ehliyetlerinin bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kredi sözleşmesi ve sigorta poliçesi gereğince lehdarın kredi veren banka şubesi olduğu, mirasçıların sigorta poliçesinde taraf olmadıkları gerekçesi ile davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dava, hayat sigorta poliçesinden kaynaklandığı iddia olunan tazminatın tahsiline ilişkin olarak açılmıştır. Dava dosyası içeriğinden de anlaşılacağı üzere davacıların murisi, dava dışı bankadan kredi kullanmış ve bu nedenle de söz konusu poliçeler düzenlenmiştir. Her ne kadar poliçelerin lehdarı dava dışı banka ise de rizikonun gerçekleşmesi halinde dava dışı bankanın talep edebileceği miktar dışında kalan sigorta bedelini isteme hakkı sigorta ettirenin mirasçılarına aittir.
+Bu itibarla, mahkemece davaya bu şekilde bakılarak değerlendirme yapılmak, dava dışı bankanın sigortadan isteyebileceği bir tutar bulunup bulunmadığı ve davalı sigorta şirketinin teminat dışı olduğunu savunduğu poliçe bakımından rizikonun teminat dahilinde olup olmadığı, davacı tarafın bankaya olan borcu üstlendiklerine dair beyanları da nazara alınarak incelenmek ve sonucuna göre karar vermek gerekirken, yazılı gerekçe ile davanın reddine karar vermek bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 27/03/2012 tarihinde oybirliğiyle karar verildi.
