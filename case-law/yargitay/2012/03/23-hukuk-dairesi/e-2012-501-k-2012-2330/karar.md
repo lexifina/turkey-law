@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/501 E. , 2012/2330 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, kooperatif üyesi olan davalının ödemediği aidat borcunun tahsili için başlatılan icra takibinin haksız itiraz sonucu durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve %40'tan az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin adiatlarını düzenli olarak ödediğini, dört aya ilişkin ödemelerin bankadan kaynaklanan yanlışlık nedeniyle başka bir hesaba aktarıldığını, hatanın farkedilmesiyle bu ödemelerin de daha sonra kooperatif hesabına yatırıldığını, kooperatife borcu bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, tarafların iddia ve savunmaları, toplanan kanıtlar, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının gerçekte borcunun takip miktarından daha fazla olduğu, geç ödemelerin BK'nın 84.maddesi uyarınca öncelikle faizden düşülmesi gerektiği, dört aya ilişkin ödemelerin kooperatif hesabına geçmediğinden, davacının borcu olmadığı yönündeki bilirkişi raporunun geçerliliğini yitirdiği gerekçesiyle, davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dava, ödenmeyen aidat borcundan dolayı başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
+Takipte ve dava dilekçesinde hangi aylara ilişkin aidat borcu bulunduğu açıkça gösterilmemiş, davalının borcu olduğu ileri sürülmüştür. Davalının borçlu gözükmesi sonucunu doğuran 2001 yılına ait dört ayrı ödeme, üçüncü kişi hesabına aktarılmış, aynı yıl Ağustos ayında hatanın farkına varılmış ve banka tarafından bu yanlışlık düzeltilerek ödemeler kooperatif hesabına yatırılmıştır. Hükme esas alınan bilirkişi raporunda, davalı tarafından aidatların zamanında ve tam olarak banka hesabına yatırıldığı, dört aya ilişkin ödemenin zamanında yapıldığının kabulü halinde borcun bulunmadığı açıkça vurgulanmıştır. Davacının kusurundan kaynaklanan kötü ve geç ödemeden bahsedilemeyeceği açıktır. Bu durumda, mahkemece, toplanan delil ve belgelere göre davanın reddine karar verilmesi gerekirken, yanılgılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere 27.03.2012 gününde oybirliğiyle karar verildi.
