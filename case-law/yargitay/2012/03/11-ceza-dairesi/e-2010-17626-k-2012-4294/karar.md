@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/17626 E. , 2012/4294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet(defter ve belgeleri ibraz etmemek)
+HÜKÜM : Beraat
+
+Sanığın Cumhuriyet savcılığınca alınan 10.06.2008 tarihli ifadesinde; defter ve belgelerin kendisinde bulunmadığını, mükellefiyeti ...'ın isteği üzerine tesis ettirdiğini, şirketin işlerinin ... ve onun muhasebecisi ... tarafından yürütüldüğünü defter ve belgelerin ibrazı için çıkarılan tebligattan haberdar olmadığını beyan etmesi karşısında; adları geçenlerin tanık olarak dinlenip mükellefiyetin nasıl tesis ettirildiği, defter ve belgelerin kendilerinde olup olmadığı sorulup, istenilen defter ve belgelerin tanıklarda da olmadığının belirlenmesi halinde, vergi mükellefi sanığın işini 15.04.2004 tarihinde terk ettiğinin ve defter ve belgelerin kendisinde olmadığını ileri sürerek ibrazdan kaçınmış olacağının anlaşılması karşısında; Yargıtay Ceza Genel Kurulunun 23.11.1999 gün ve 273/288 sayılı içtihadında da açıklandığı üzere usulüne uygun tebligatın aranmayacağı, tutulması zorunlu defterlerle belgelerin 213 sayılı Vergi Usul Kanununun 253. maddesi gereğince ilgili bulundukları yılı takip eden takvim yılından başlamak üzere 5 yıl süre ile muhafaza edilmesi, 256. maddesi uyarınca da bu süre içinde yetkili makam ve memurların talebi üzerine ibraz ve inceleme için hazır edilmeleri zorunluluğunun bulunduğu gözetilmeden tebligatın geçersizliğinden bahisle beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.03.2012 gününde oybirliğiyle karar verildi.
