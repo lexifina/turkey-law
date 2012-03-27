@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/3618 E. , 2012/5915 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+Davacı, davalı ... kulüpleri nezdinde futbolcu olarak geçen çalışma sürelerinin tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı ile davalılardan ... Başkanlığı vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ... Başkanlığı vekilinin temyiz itirazlarının reddine;
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince; 27.06.1956 gün ve 2/14 sayılı Yargıtay İçtihadı Birleştirme kararında da açıkça belirtildiği üzere; davacıya karşı birlikte sorumlu bulunan birden çok gerçek ve tüzel kişi aleyhine açılan bir davanın, davalılar için müşterek bir sebepten dolayı reddedilmesi halinde, tek vekalet ücreti takdir edilmesi gerekirken, yazılı şekilde her davalı için ayrı ayrı vekalet ücreti takdir edilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyize dair hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının davalılar yararına vekalet ücreti takdirine ilişkin (7) ve (8) numaralı bentlerinin silinerek hüküm fıkrasından çıkarılmasına, hüküm fıkrasına “7-Kendisini vekil temsil ettiren davalılar ... Başkanlığı ile ... lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi uyarınca takdir olunan 1.000 TL maktu vekalet ücretinin davacıdan alınarak davalılar verilmesine” ibaresinin yazılarak eklenmesine ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 27.03.2012 gününde oybirliğiyle karar verildi.
