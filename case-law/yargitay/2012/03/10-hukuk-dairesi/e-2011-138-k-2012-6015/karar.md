@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/138 E. , 2012/6015 K.
+
+"İçtihat Metni"... Başkanlığı (devredilen ....) adına ... aralarındaki dava hakkında ... 1. İş Mahkemesi tarafından verilen 08/06/2010 günlü ve ... sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 27.03.2012 gününde oybirliğiyle karar verildi.
