@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4696 E. , 2012/2188 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına ve mahkemece de kabul edildiği gibi haksız eyleme dayalı bu davada tarafların protokol ile borcu yeniden yapılandırıp bir ödeme planına bağlanarak, taraflar arasında sözleşme ilişkisi kurulmuş bulunmasına, sözleşmeye bağlı zamanaşımı süresinin de dava tarihi itibariyle dolmamasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harçların mahsubu ile geriye kalan 16,25'er TL harcın davacı ve davalı taraftan ayrı ayrı alınmasına, 27.03.2012 gününde oybirliği ile karar verildi.
