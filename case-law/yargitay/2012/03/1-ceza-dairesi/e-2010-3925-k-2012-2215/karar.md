@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2010/3925 E. , 2012/2215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Öldürmeye teşebbüs etmek, 6136 SKM
+HÜKÜM : (TCK 81,35,29,62,53), (6136 sayılı Kanunun 13/1,62,52/2-3,53,54,63) maddeleri uyarınca; (6 yıl 3 ay hapis cezası, (1 yıl 15 gün hapis ve 820 TL apc)
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ...'ın 6136 sayılı Yasaya aykırılık suçu yönünden;
+Katılan ...'un 6136 sayılı Yasaya aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, katılan vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2-Sanık ...'ın, ... Şeker Fabrikasına satmayı taahhüt ettiği pancar miktarını mağdura devrettiği, ancak mağdurun teslim etmesi gereken pancarı teslim edememesi nedeniyle sanığın maddi olarak zarar gördüğü, pancar kotası nedeniyle yaşanan hukuki ihtilaf nedeniyle yasal olmayan gerekçe ile sanık hakkında haksız tahrik hükümleri uygulanmak suretiyle gerekçede zaafiyete neden olunmuş ise de, sanığın aşamalardaki savunmalarına ve tanık ... ...'ın duruşmalardaki beyanına göre; mağdur ile sanığın olaydan hemen önce birbirlerine karşılıklı hakaret ettiklerinin anlaşılması karşısında, indirim oranı da dikkate alınarak haksız tahrik hükümlerinin uygulanması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+3-Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ve eleştiri nedeni saklı kalmak kaydıyla öldürmeye teşebbüs suçu yönünden tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin yetersiz gerekçeye, eksik incelemeye, suç niteliğine, haksız tahrikin derecesine, verilen cezalarda alt sınırdan uzaklaşılmaması gerektiğine vesaireye yönelen, katılan ... vekilinin sanığa verilen cezada TCK.nun 29 ve 62 maddelerinin uygulanmaması gerektiğine vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık müdafiinin tahliye isteminin reddine, 26/03/2012 gününde oybirliği ile karar verildi.
