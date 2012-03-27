@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/23136 E. , 2012/4250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCY'nın 356, 59. maddeleri uyarınca 2 ay 15 gün hapis cezası
+
+Sanığın, ... adına nüfus cüzdanı kayıp belgesi düzenlediği ve bu belgeyle nüfus idaresine giderek bu şahıs adına sahte nüfus cüzdanı çıkartmak isterken yakalandığının, suça konu belgeyi düzenleyen muhtar ...'un tanık olarak alınan beyanlarından sanığı gerçek ismiyle tanıdığını, sanığın ismini mahkeme kararıyla ... olarak değiştirdiğini söylemesi üzerine düzenlediği belgenin nüfus bilgilerine ilişkin bölümünü eksik bırakarak verip bu şekilde nüfus müdürlüğünün dikkatini çekmesini sağladığının anlaşılması karşısında; belgede sahtecilik suçlarında, belgenin bu haliyle hukuki sonuç doğurup doğurmayacağı ve aldatma yeteneğinin bulunup bulunmadığının takdir ve tayininin hakime ait olduğu da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi amacıyla, suça konu nüfus cüzdan kayıp belgesinin incelenmesi, özelliklerinin duruşma tutanağına geçirilmesi, sahteliğinin ilk bakışta ve hemen anlaşılıp anlaşılamayacağı, buna göre aldatma yeteneğine haiz olup olmadığının gerekçeli kararda tartışılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.03.2012 günü oybirliğiyle karar verildi.
