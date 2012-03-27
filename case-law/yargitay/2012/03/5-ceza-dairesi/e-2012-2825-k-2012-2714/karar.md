@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/2825 E. , 2012/2714 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 8. Ağır Ceza Mahkemesiyle (CMK'nın 250. maddesi ile görevli), İzmir 10. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla davaların birlikte yürütülmesinde yarar görüldüğünden İzmir 8. Ağır Ceza Mahkemesinin (CMK'nın 250. maddesi ile görevli) 2011/143 Esas sayılı dava dosyası ile İzmir 10. Ağır Ceza Mahkemesinin (CMK'nın 250. maddesi ile görevli) 2011/12 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İzmir 10. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) dosyası üzerinde yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2012 gününde oybirliğiyle karar verildi.
