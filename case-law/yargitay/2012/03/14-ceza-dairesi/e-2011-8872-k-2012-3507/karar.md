@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/8872 E. , 2012/3507 K.
+
+"İçtihat Metni"
+
+Hayasızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 30.07.2008 gün ve 2007/99 Esas, 2008/226 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.11.2006 gün ve 2006/213-229 sayılı Kararında ayrıntısı açıklandığı üzere, CMK.nın 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak kanun yolu, süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde aynı Kanunun 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, 30.07.2008 günlü kararda ise temyiz süresinin tefhim ve tebliğden itibaren başlayacağının belirtilerek tereddüt oluşturulduğu, bu itibarla sanığın 14.11.2008 günlü temyiz isteminin de süresinde olduğunun kabulüne karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 27.03.2012 tarihinde oybirliğiyle karar verildi.
