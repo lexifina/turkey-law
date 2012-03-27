@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/322 E. , 2012/5964 K.
+
+"İçtihat Metni" ... adına Av. ... ile davalılar 1-... adına Av.... 2-... adına Av.... arasındaki dava hakkında ... verilen 05.11.2010 günlü ve... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Rücuan tazminata ilişkin önceki davada ekli gelir tablosunda, işbu rücu dava dilekçesi ekindeki gelir tablosunda ve Kurum’un gönderdiği yazılardan hak sahiplerine bağlanan ölüm aylığı bağlandığı anlaşılmakla, ilk peşin değerli gelir birbiri ile çelişkili olarak yazılmış olup, hak sahiplerine bağlanan gelirin ilk peşin değer, sosyal yardım zammı, fiili ödeme miktarı davalı Kurum’dan sorulup, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 20.03.2012 gününde oybirliğiyle karar verildi.
