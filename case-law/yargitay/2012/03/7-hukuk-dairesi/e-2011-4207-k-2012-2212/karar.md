@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4207 E. , 2012/2212 K.
+
+"İçtihat Metni"
+1-Davalı ... ... adına hükmü temyiz eden Av....'nun davalıya ait vekaletnamesinin dosyada bulunmadığı anlaşılmakla adı geçen vekilin davalı ... ...'a ait vekaletnamesinin dosyaya konulması, vekilin davalıya ait vekaletnamesi yok ise 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün davalı ... ...'a tebliği, temyiz süresinin beklenilmesi,
+2-Davalı ... adına mahkeme hükmünün tebliğine ilişkin tebliğ belgesi dosyada bulunmamaktadır. Karar adı geçene tebliğ edilmiş ise, tebliğ belgesinin dosyasına konulması ya da tebliğ gününün saptanarak bildirilmesi, tebliğ edilmemiş ise 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün davalı ...'e tebliği, temyiz süresinin beklenilmesi,
+3-Hükmü temyiz eden davalılar ..., ... ve ...'ten temyiz harcı alındığına ilişkin makbuz dosyada bulunmamaktadır. Temyiz harcı ödenmiş ise ödendiğine ilişkin makbuzun, ödenmemiş ise eksikliğin giderilmesi ve gerektiğinde Hukuk Yargılama Yasası gereğince işlem yapılması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.03.2012 gününde oybirliği ile karar verildi.
