@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2009/2504 E. , 2012/5845 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 20/03/2012 günlü 2011/235-2012/110 E.K. sayılı kararında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; somut olayda sanığın savunmasının 7.8.2007 tarihinde savunman hazır olmadan alındığı, mahkemece 28/5/2008 tarihli duruşmada sanığa savunman atanması için baro başkanlığına yazı yazıldığı, 12.11.2008 tarihli duruşmaya sanığa baro tarafından atanan Avukat ...’ın katılıp sanığın yokluğunda cezalandırılmasına karar verildiği ve adı geçen savunman tarafından süresi içerisinde temyiz edildiği, atanan bu savunmandan sanığın haberdar olmadığı anlaşıldığından, adı geçen sanığa savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Ankara 3. Çocuk Mahkemesinin 12/11/2008 gün 2006/1774-2008/845 E.K. sayılı kararının sanığa tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile bu belge ve sunarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 20/03/2012 tarihinde oybirliğiyle karar verildi.
