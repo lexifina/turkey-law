@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/13116 E. , 2012/5026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının keşide ettiği, dava dışı Hidayet Genç tarafından müvekkiline ciro edilen çekin süresinde bankaya ibraz edilmemesi nedeniyle genel haciz yolu ile takibe girişildiğini, davalının borca itirazının haksız olduğunu, TTK’nun 644.maddesi gereğince davalının sebepsiz zenginleşmediğini ispatlaması gerektiğini ileri sürerek itirazın iptali ile takibin devamına %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, çekin süresinde bankaya ibraz edilmediği için kambiyo niteliğini kaybettiğini, taraflar arasında ticari ilişkinin bulunmadığını, çekin dava dışı ...’e verilen hatır çeki olduğunu, sebepsiz zenginleşmenin söz konusu olmadığını belirterek davanın reddi ile %40 tazminatın davacıdan tahsilini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde taraflar arasında temel ilişkinin bulunmadığı, davalı tarafından eda edilen yemin de nazara alındığında davacı tarafından ispatlanamayan davanın reddine karar verilmiş hüküm davacı vekilince temyiz edilmiştir.
+Davacı, dava konusu çeke ciro yolu ile hamil olmuştur. Çek süresinde bankaya ibraz edilmediğinden kambiyo hukukundan kaynaklanan haklar yitirilmiş ise de davalı ile arasında temel ilişki bulunmayan davacı TTK'nun 644. maddesine dayanarak sebepsiz zenginleşme nedeni ile alacak talebinde bulunabilir. Nitekim davacı vekili de dava dilekçesinde talebini açıkça TTK'nun 644.maddesine dayandırmıştır. Bu itibarla somut olay bakımından ispat külfeti sebepsiz zenginleşmediğini savunan davalı taraftadır. Mahkemece ispat külfetinin tayininde yanılgıya düşülerek ve icapsız yemine dayanılarak yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 27.03.2012 gününde oybirliğiyle karar verildi.
