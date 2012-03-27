@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/2767 E. , 2012/2738 K.
+
+"İçtihat Metni"
+
+Müstehcen yayınların üretiminde çocukları kullanmak ve depolamak, hayvanlarla ilgili müstehcen yayınları depolamak, bulundurmak suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 5. Asliye Ceza Mahkemesi ile İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul 5. Asliye Ceza Mahkemesine ve İstanbul 3. Ağır Ceza Mahkemesine açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İstanbul 5. Asliye Ceza Mahkemesinin 17/11/2011 gün ve 2011/41 E. 2011/494 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2012 tarihinde oybirliğiyle karar verildi.
