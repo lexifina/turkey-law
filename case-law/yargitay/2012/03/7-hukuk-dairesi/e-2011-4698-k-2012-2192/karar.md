@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4698 E. , 2012/2192 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Telekomünikasyon A.Ş. ile davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... Telekomünikasyon A.Ş. ile davalı ...’nın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin ödenen 119,00 TL harcın mahsubu ile eksik ödenen 5,65 TL harcın davacı taraftan alınmasına, peşin ödenen 205,30 TL harcın mahsubu ile eksik ödenen 13,50 TL harcın davalı ...’ndan alınmasına, 27.03.2012 gününde oybirliği ile karar verildi.
