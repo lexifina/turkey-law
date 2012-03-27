@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/14758 E. , 2012/5901 K.
+
+"İçtihat Metni"...adına Av. ... ile 1-... 2-...aralarındaki dava hakkında... Mahkemesi'nden verilen 07.11.2007 günlü ve... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ... “...” adresinde tebliği için çıkartılan tebligatın “aynı ad ve soyadı ile birden fazla şahıs bulunması” nedeniyle iade edildiği, aynı adrese Tebligat Kanununun 35. maddesine göre gıyabi hükmün tebliğ edildiği, tebligat parçasında davalının kimlik bilgilerinin bulunmadığı anlaşılmıştır.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ... tebligat parçasına kimlik bilgileri de yazılmak suretiyle yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 27.03.2012 gününde oybirliğiyle karar verildi.
