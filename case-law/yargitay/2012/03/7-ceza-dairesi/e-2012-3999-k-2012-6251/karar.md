@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/3999 E. , 2012/6251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük,müsadere ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmolunan cezanın nev'i ve miktarı ile zoralımına karar verilen eşyanın değerine göre, 21 Temmuz 2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı kanunun 3/B ve 2/A-c madde fıkraları ile değişik 1412 sayılı CMUK'nun 305/1 ve HUMK'nın 427. maddeleri uyarınca hükmün temyizi kabil bulunmadığından, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulanan 1412 sayılı CMUK'nın 317. maddesi uyarınca sanığın temyiz isteğinin istem gibi REDDİNE, 27.03.2012 günü oybirliğiyle karar verildi.
