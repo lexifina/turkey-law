@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8652 E. , 2012/2834 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İZMİR 4. İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... hakkındaki davada İİK'nun 349. maddesi gereğince şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayetçi vekilinin hazır olduğu 24.11.2010 tarihli duruşmada, oturumun 23.02.2011 tarihine ertelendiğini öğrendiği halde, bu tarihteki duruşmaya mazeretsiz olarak katılmadığı gerekçesiyle İİK'nun 349. maddesi gereğince şikayet hakkının düşürülmesine ilişkin, 23.02.2011 gün ve 2009/1481 esas ve 2011/362 sayılı karara karşı, müşteki vekilinin 25.02.2011 tarihli eski hale getirme talebinin, aynı mahkemenin 28.02.2011 gün, 2009/1481 esas ve 2011/362 sayılı ek kararı ile reddine dair karara karşı, şikayetçi vekilinin 07 Mart 2011 havale tarihli dilekçesi ile eski hale getirme talebinin reddine ilişkin kararın, itirazen incelenmesi talebinde bulunmasına ve CMK'nun 42. maddesinin ikinci fıkrası uyarınca eski hale getirme isteminin reddine ilişkin karara karşı itiraz yolu açık olmasına rağmen dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi isabetsiz olup, eski hale getirme talebinin reddi kararına karşı itirazın, CMK'nun 42. maddesi uyarınca merciince incelenmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına tevdiine, isteme aykırı olarak 27.03.2012 tarihinde oybirliğiyle karar verildi.
