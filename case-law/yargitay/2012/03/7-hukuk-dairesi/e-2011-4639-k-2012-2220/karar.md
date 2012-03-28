@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4639 E. , 2012/2220 K.
+
+"İçtihat Metni"
+Dava kadastro tespitine itiraz davasıdır. Hüküm (20). Hukuk Dairesinin 27.05.2009 tarih 2008/16201-8656 E.K. sayılı bozma ilamı üzerine kurulmuştur.
+Davanın açıklanan bu nitelendirmesine göre verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (20). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 28.03.2012 gününde oybirliği ile karar verildi.
