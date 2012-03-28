@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/3695 E. , 2012/4305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : ...: Beraat kararına ilişkin., ..., ..., ..., ..., ..., ...: 765 sayılı Yasanın TCK'nun 342/1, 80. maddesi gereği 2 yıl 4 ay hapis cezasına ilişkin.
+
+Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükümlerine yönelen müdafiilerinin temyiz itirazlarının incelemesinde;
+Sanıkların oluşa uygun sübut bulan suç tarihinde sahte imza sirküleri, nüfus cüzdanları, ticaret sicil gazetesi ve vergi levhaları ile şirket kurdukları kendilerini sahte isimlerle bu şirkette çalışıyor gibi gösterip bu belgeleri katılan bankalara ibraz ederek aldıkları kredi kartlarıyla nakit para çekmek suretiyle sahtecilik ve dolandırıcılık eylemlerinde bulundukları, sahtecilik suçlarında noter belgelerininde kullanılmış olması nedeniyle haklarında, 765 sayılı TCK'nun 342/2, 80 (5237 sayılı TCK'nun 204/1-3, 43) maddelerinin, adli sicil kayıtlarına göre tekerrüre esas sabıkaları bulunan sanıklar ... ve ... haklarında ayrıca 765 sayılı TCK'nun 81. maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Hükmolunan hapis cezalarının miktarı itibariyle 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanıklar müdafiilerinin müvekkillerinin atılı suçu işlemediklerine, indirim nedenlerinin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.03.2012 gününde oybirliği ile karar verildi.
