@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/4795 E. , 2012/3592 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli CD satmak suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 3. Sulh Ceza Mahkemesinden verilen 18.06.2008 gün ve 2004/1233 Esas, 2008/442 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delilere, mahkeminin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 4/1-b maddesi uyarınca, 765 sayılı TCK.nın 426/1. maddesinde öngörülen para cezasının bin dört yüz otuz katına çıkartıldığı anlaşıldığından, sanık hakkında 426/1. maddesi gereğince adli para cezasının 2860 TL olarak belirlenmesi gerekirken 426/1. maddedeki adli para cezası 5837 YTL olarak belirlenmesi suretiyle sanığa fazla ceza tayini,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızin aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, 5083 sayılı Kanunun 1 ve 2. maddeleri de nazara alınarak hüküm fıkrasındaki "...765 sayılı TCK.nın 426/1. maddesi gereğince belirlenen 5.837 YTL adli para cezası ile cezalandırılmasına" ibaresinin "...5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 4/1-b maddesi uyarınca 765 sayılı TCK.nın 426/1. maddesi gereğince 2860 TL adli para cezası ile cezalandırılmasına" şeklinde, değiştirilmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.03.2012 tarihinde oybirliğiyle karar verildi.
