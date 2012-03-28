@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21851 E. , 2012/4353 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59, 647 sayılı Yasann 6. maddeleri gereğince 1 yıl 8 ay hapis cezası, tecil
+
+20.12.2004 tarihli iddianame ile suça konu çekin Göksu İnşaat Teks. Metal Gıda Ltd. Şti'ne ait olduğu halde, keşideci imzasının şirket yetkilisi ...'ın imzasına benzemediğinin çıplak gözle dahi anlaşıldığının ve sanığın bu çeki nasıl ve nereden ele geçirdiğinin saptanamadığının iddia olunması, sanığın, ticaretle uğraştığını, ancak keşideci şirketi bilmediğini ve hiç alışveriş yapmadığını, toptan alım-satım yaptığı için çeki bir başkasından almış olabileceğini savunması, 16.03.2003 tarihli bilirkişi raporunda, keşideci imzası ile çekin ön yüzündeki yazıların sanığın eli ürünü olmadığının bildirilmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, suça konu çekte keşideci olarak görünen Göksu İnşaat Teks. Metal Gıda Ltd. Şti. yetkilisi ...'ın tanık olarak dinlenip, sanık ile bir ticari ilişkisi olup olmadığı, suça konu çekin ne şekilde elinden çıktığı sorulup, gerektiğinde keşideci imzasının ona ait olup olmadığının bilirkişi aracılığıyla tespit edilip toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.03.2012 gününde oybirliğiyle karar verildi.
