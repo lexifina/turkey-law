@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/2825 E. , 2012/2227 K.
+
+"İçtihat Metni"
+Davacı ... davada Avukat ... ... tarafından temsil edilmesine rağmen gerekçeli karar usule aykırı şekilde davacı asile tebliğ edilmiştir. Davacı ...'in vekili Avukat ... ...'e mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, davacı vekili Av.... ...'in davadan çekildiğinin tespit edilmesi halinde durumun tutanakla belgelendirilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.03.2012 gününde oybirliği ile karar verildi.
