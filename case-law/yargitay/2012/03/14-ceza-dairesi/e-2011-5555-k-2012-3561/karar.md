@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/5555 E. , 2012/3561 K.
+
+"İçtihat Metni"
+
+Müstehcen içerikli CD satmak suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 3. Sulh Ceza Mahkemesinden verilen 02.11.2007 gün ve 2006/37 Esas, 2007/881 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Küçükleri ... Koruma Kurulunca düzenlenen 14.02.2007 tarihli rapor içeriğine göre sanıkların satışa sunduğu ileri sürülen CD.lerde doğal olmayan yollardan yapılan cinsel davranışlara ilişkin görüntülerin yer aldığının bildirilmesi karşısında, sanıkların eylemlerinin 5237 sayılı ...nın 226/4. maddesinde düzenlenen suçu oluşturabileceği ve bu suçtan dolayı yargılama yapma, delilleri değerlendirme ve suç vasfını belirleme görevinin asliye ceza mahkemesine ait olduğu nazara alınarak, 5235 sayılı Kanunun 11 ve CMK.nın 4. maddeleri gereğince görevsizlik kararı verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısı ve sanık ...'nin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 28.03.2012 tarihinde oybirliğiyle karar verildi.
