@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/996 E. , 2012/2838 K.
+
+"İçtihat Metni"
+
+Eşyayı sahte belge kullanarak gümrük vergileri ödenmeksizin ithal etmek suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Lalapaşa Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre ve Yargıtay Ceza Genel Kurulunun 05.06.2007 gün ve 2007/8-57 Esas, 2007/130 Karar sayılı kararı içeriğinde yer alan "5607 sayılı Kaçakçılıkla Mücadele Yasasının 17. maddesindeki düzenleme ile bir yandan 5235 sayılı Yasanın 12. maddesine yeni istisnalar getirildiği ve her ikisi de asliye cezalık suç olmalarına karşın bağlantılı olmaları koşuluyla kamu görevlisi olmayan kişilerin işlediği sahtecilik suçu ile kaçakçılık suçlarının ağır cezalık suçlara dönüştüğü" şeklindeki kabulü karşısında, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 21/06/2011 gün ve 2011/121 E. 2011/68 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2012 tarihinde oybirliğiyle karar verildi.
