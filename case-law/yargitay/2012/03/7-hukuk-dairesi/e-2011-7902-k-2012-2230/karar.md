@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7902 E. , 2012/2230 K.
+
+"İçtihat Metni"
+1-Dava konusu 136 ada 22 parsel sayılı taşınmazın tutanağının edinme sebebinde sözü edilen 102 ada 20, 48, 49, 50, 51, 52, 63 ve 65, 103 ada 1, 104 ada 3 ve 4, 133 ada 9, 135 ada 1, 9 ve 26, 136 ada 27, 28 ve 32 parsel sayılı taşınmazların onaylı tespit tutanakları ile kadastro sonucu oluşmuş tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının Mahkemesinden getirtilerek,
+2-Dosya arasına getirtilen Kadastro mahkemesinin 2009/ 11 Esas sayılı dosyasında verilen hüküm kesinleşmiş ise kesinleşme şerhini içerir onaylı örneğinin, temyiz edilmiş ise bu hususun tutanak altına alınarak düzenlenen tutanağın dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.03.2012 gününde oybirliği ile karar verildi.
