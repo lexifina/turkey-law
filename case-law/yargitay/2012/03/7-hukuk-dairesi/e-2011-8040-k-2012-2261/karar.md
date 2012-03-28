@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/8040 E. , 2012/2261 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 13 parsel sayılı 8578.06 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden ve kanunları uyarınca Hazine'ye kalan taşınmazlardan olduğunu öne sürerek dava açmıştır. Yargılama sırasında davacı Hazine tapu kaydına dayanmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 101 ada 13 parsel sayılı taşınmazın davacı Hazine'nin tutunduğu Mart 1285 Tarih 119 sayılı tapu kaydı kapsamında kalmadığı, taşınmaz üzerinde tespit tarihinde davalı ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.03.2012 gününde oybirliği ile karar verildi.
