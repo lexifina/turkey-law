@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/1199 E. , 2012/33207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulunun 07/12/2010 gün ve 2010/4-199 esas ve 2010/48 sayılı kararında vurgulandığı üzere daha önce yapılmış bir tebligat söz konusu olmayan adrese 7201 Sayılı Tebligat Kanunun 35. maddesine aykırı olarak gerekçeli kararın tebliğ edildiği, bu nedenle temyiz isteminin öğrenme üzerine ve süresinde olduğu kabul edilip, yapılan temyiz incelemesinde;
+Ayrıntıları Ceza Genel Kurulunun 28.12.2004 gün ve 2004/173-228 sayılı kararında da açıklandığı üzere dolandırıcılık suçunun bankanın maddi varlığı olan çek kullanılmak suretiyle işlendiğinin iddia ve kabul olunması karşısında; eylemin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3 (5237 sayılı Türk Ceza Kanununun 158/1-f) maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekir ise de;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "Nitelikli dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının, suçun işlendiği 22.6.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'un 223/8. maddesi gereğince DÜŞMESİNE, 29.3.2012 gününde oybirliği ile karar verildi.
