@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/1612 E. , 2012/6227 K.
+
+"İçtihat Metni"... adına Av. ... ile ...arasındaki dava hakkında ... Mahkemesi'nden verilen 19.10.2010 günlü ve... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hüküm, aleyhine hüküm kurulan davalı Şirket’in “Birlikte daimi çalışan evrak memuru ... tebliğ edilmiş ise de, yapılan tebligat, hükmi şahıslara tebligat usulünü düzenleyen 7201 sayılı Yasanın 12. maddesi ile Tebligat Tüzüğünün 17. maddesine aykırı olduğundan geçersizdir.
+Bu nedenle gıyabi hükmün, 7201 sayılı Yasanın 12. maddesi ve Tebligat Tüzüğünün 17. maddesi gereği, davalı Şirketin yetkili mümessiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29.03.2012 gününde oybirliğiyle karar verildi.
