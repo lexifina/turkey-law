@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2012/795 E. , 2012/2457 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetİn yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçiler vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Şikayetçi HSBC Bank AŞ. vekili, takip ve haciz tarihleri dikkate alınmadan sıra cetveli düzenlendiğini, kendi hacizlerinin daha önce olduğunu ileri sürerek, sıra cetvelinin iptalini talep etmiştir.
+Birleşen dosyada, şikayetçi ... vekili, birinci ve ikinci sırada bulunan alacaklıların icra dosyalarında, borçulunun emekli ikramiyesine haciz konulması için SGK'ya müzekkere yazıldığını, müzekkere tarihinde borçlunun emekliye ayrılmamış olması nedeniyle haczin tatbik edilemediği ve haciz yazılarının iade edildiğini, sadece bilgi amacıyla bilgisayar sistemine kaydedildiğini, borçlunun 2009 yılı Nisan ayında emekli olması üzerine alacaklı ...'ın birinci sıraya alındığını, birinci ve ikinci sıra alacaklılarının dosyalarında emeklilik sonrası yeni bir haciz müzekkeresi yazılmadığından pay almalarının olanaklı olmadığını ileri sürerek, sıra cetvelinin iptalini talep etmiştir.
+Birleşen dosyada şikayet olunan ... vekili, SGK'nın tüm emekli ikramiyesi haciz taleplerinde aynı şekilde işlemde bulunduğunu, icra talimatının, borçlunun dosyasına konularak sisteme işlendiğini, şikayetçi dosyasında da aynı yolun izlendiğini, asıl dosyada ise sıra cetveline konu paranın emekli ikramiyesine ilişkin olduğunu, maaş haczi ile ilgisinin bulunmadığını savunarak, şikayetlerin reddini istemiştir.
+Birleşen dosyada şikayet Olunan ...vekili, şikayetin reddini istemiştir.
+Asıl dosyada şikayet olunan borçlu, beyanda bulunmamıştır.
+İcra Mahkemesi'nce, birinci sıradaki alacaklı haczinin 23.09.2008, ikinci sıradaki alacaklı haczinin 12.01.2009, üçüncü sıradaki alacakı haczinin ise 24.04.2010 tarihli olduğu, haciz tarihleri nazara alındığında sıra cetvelinin usul ve yasaya uygun bulunduğu gerekçesiyle, şikayetlerin reddine karar verilmiştir.
+Kararı, şikayetçiler vekilleri temyiz etmiştir.
+1)İcra Mahkemesi tarafından verilen hüküm temyiz eden HSBC Bank A.Ş. vekiline 14.03.2011 tarihinde tefhim edildiği hâlde, temyiz dilekçesi İİK'nun 363. maddesinde öngörülen 10 günlük yasal süre geçirildikten sonra 20.05.2011 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 esas, 1990/4 karar sayılı İçtihadı Birleştirme Kararında Yargıtay tarafından da karar verilebileceği kabul edilmiş olmakla, temyiz isteğinin reddi gerekmiştir.
+2- Şikayetçi ... vekilinin temyiz itirazlarına gelince, dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayetçi HSBC Bank A.Ş. vekilinin temyiz isteminin süre yönünden reddine, (2) numaralı bentte açıklanan nedenlerle, şikayetçi ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366. maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz eden şikayetçi ...'den alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 29.03.2012 tarihinde oybirliğiyle karar verildi
