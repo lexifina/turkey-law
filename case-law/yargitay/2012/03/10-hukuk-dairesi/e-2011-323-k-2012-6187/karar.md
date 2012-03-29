@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2011/323 E. , 2012/6187 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, aidiyet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği gibi davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Yasanın 60/G maddesinde yer alan, “18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir.” Düzenlemesi karşısında; aynı Yasanın Geçici 54. maddesi uyarınca 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacı sigortalının; 18 yaşını ikmal ettiği tarihten önceye ilişkin aidiyet tespitine konu sigortalılığının bu çevrede değerlendirilmesi gereğinin hükümde belirtilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının (1). paragrafın devamına “Davacının 01.01.1984 tarihinde 18 yaşını ikmal etmiş olması nedeniyle aidiyet tespitine konu süreye ilişkin malullük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayısına eklenmesine, sigortalılık başlangıç tarihinin 18 yaşı ikmal ettiği 01.01.1984 tarihi olduğunun infazda gözetilmesine,” ifadelerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 29.03.2012 gününde oybirliği ile karar verildi.
