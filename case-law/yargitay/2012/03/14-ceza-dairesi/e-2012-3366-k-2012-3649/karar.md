@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3366 E. , 2012/3649 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 8. Asliye Ceza Mahkemesinden verilen 14.12.2009 gün ve 2008/1393 Esas, 2009/1310 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine, aynı mahkemece bu istemin reddine ilişkin olarak verilen 30.11.2011 gün ve 2008/1393 Esas, 2009/1310 sayılı Ek Kararın Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 Karar sayılı Kararı ve 6110 sayılı Kanunun 8. maddesi ile değişik Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.03.2012 tarihinde oybirliğiyle karar verildi.
