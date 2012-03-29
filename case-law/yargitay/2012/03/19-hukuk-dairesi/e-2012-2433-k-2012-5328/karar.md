@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/2433 E. , 2012/5328 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki birleşen menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, asıl ve birleşen davalarda, davalı bankanın müvekkiline muhtelif tarihli bonolarla ilgili olarak ihbarname ve protesto evraklarını keşide ettiğini, bonolardaki imzaların müvekkiline ait olmadığını belirterek, bonolar nedeniyle müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, asıl ve birleşen davalarda, müvekkilinin dava konusu bonolara, dava dışı ...'ın "bedeli teminattır" cirosu ile hamil olduğunu, müvekkilinin iyi niyetli olduğunu bildirerek asıl ve birleşen davaların reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve Adli Tıp Kurumu raporuna göre, dava konusu bonolardaki imzaların davacının eli ürünü olmadığı, davacının birleşen Adana 2. Asliye Ticaret Mahkemesi'nin 2008/476 esas sayılı davasına konu bonolardan 22.06.2008 tanzim 27.11.2008 ödeme günlü 4.810 TL. bedelli bono yönünden davadan feragat ettiği gerekçeleriyle asıl davanın kabulüne, birleşen Adana 2. Asliye Ticaret Mahkemesinin 2008/476 esas sayılı davasının kısmen kabulüne, bu davadaki 22.06.2008 düzenleme 27.11.2008 vade tarihli 4.810 TL. bedelli senetle ilgili istemin feragat nedeniyle reddine, bu davada dava konusu edilen diğer iki bono yönünden davanın kabulüne , birleşen Adana 5. Sulh Hukuk Mahkemesi'nin 2009/176 esas sayılı dava dosyası yönünden davanın kabulüne karar verilmiş, hüküm asıl ve birleşen davaların davalısı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle Adli Tıp Kurumu raporu esas alınarak yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre asıl ve birleşen davaların davalısı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 29.03.2012 gününde oybirliğiyle karar verildi.
