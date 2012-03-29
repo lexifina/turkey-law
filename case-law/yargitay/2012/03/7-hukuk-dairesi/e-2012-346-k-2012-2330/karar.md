@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/346 E. , 2012/2330 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava derneğin kendiliğinden sona erdiğinin tespiti ve tasfiyesinin yapılması istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne, davalı derneğin mal varlığı olmadığından tasfiyesine yer olmadığına, derneğin kendiliğinden dağılmış sayılmasına karar verilmiş, ise de varılan sonuç dosya içeriğinde toplanan delillere ve yasal düzenlemelere uygun düşmemiştir.
+Davalı derneğin en son 12.05.2007 tarihinde genel kurul toplantısını yaptığı, dernek tüzüğü uyarınca iki yılda bir mart ayında yapması gereken art arda iki genel kurulunu yapmadığı öne sürülerek dava açılmıştır. Davalı derneğin 20.05.2008 tarihinde tüzüğüne uygun olarak olağanüstü genel kurul toplantısını yaptığı organlarını oluşturduğu ve genel kurul sonuçlarını valiliğe bildirdiği, bu nedenle ard arda iki genel kurul toplantısını yapmama olgusunun somut olayda gerçekleşmediği anlaşılmaktadır.
+Hal böyle olunca davanın reddine karar verilmesi gerekirken delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde hüküm kurulması yerinde olmadığı gibi, kabule göre de davalı derneğin mal varlığının tasfiyesinin yapılmasına ilişkin istem yönünden görevli mahkemenin Asliye Hukuk Mahkemesi olduğu kabul edilerek görevsizlik kararı verilmesi gerekirken işin esasına girilmesi ve esas yönünden hüküm verilmesi dahi isabetsiz davalı derneğin temyiz itirazları bu nedenle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, peşin alınan harcın istek halinde davalı derneğe iadesine, 29.03.2012 gününde oybirliği ile karar verildi.
