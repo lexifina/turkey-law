@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2994 E. , 2012/3642 K.
+
+"İçtihat Metni"
+Müstehcen içerikli cd satmak suçundan sanık ...’nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 3. Asliye Ceza Mahkemesinden verilen 21.01.2010 gün ve 2009/1611 Esas, 2010/56 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat edilen suçun 765 sayılı TCK.nın 426/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 10.09.2003'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 29.03.2012 tarihinde oybirliğiyle karar verildi.
