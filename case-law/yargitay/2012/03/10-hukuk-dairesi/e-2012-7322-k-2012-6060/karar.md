@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/7322 E. , 2012/6060 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+İnceleme konusu karar, Sulh Hukuk Mahkemesince karara bağlanan rücuan tazminat isteğine ilişkin olup, dosyanın Yargıtay 3.Hukuk Dairesine GÖNDERİLMESİNE, 29.03.2012 gününde oybirliğiyle karar verildi.
