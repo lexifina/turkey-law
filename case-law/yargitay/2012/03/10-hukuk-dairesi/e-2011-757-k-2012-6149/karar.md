@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/757 E. , 2012/6149 K.
+
+"İçtihat Metni"....adına Av.... ile 1-... 2-... 3... adına Av. ...'in aralarındaki dava hakkında ....tarafından verilen 26.10.2010 günlü ve 64/432 sayılı hükmün, temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan.... vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline ÇERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 29.03.2012 gününde oybirliğiyle karar verildi.
