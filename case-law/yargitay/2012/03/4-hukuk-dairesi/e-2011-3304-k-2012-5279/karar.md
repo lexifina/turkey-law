@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/3304 E. , 2012/5279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/02/2009 gününde verilen dilekçe ile haksız fiil nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/07/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece dava kısmen kabul edilmiş, kararı davalı temyiz etmiştir. Her ne kadar davacı vekilince dava konusu olay nedeniyle mahkemece verilen ve davalı tarafından temyizi istenilen kararın icraya konulduğu icra takiplerindeki miktarların haricen ödenerek icra dosyalarının infazen işlemden kaldırıldığı bildirilmişse de, davadan veya temyiz isteminden vazgeçmeye dair bir beyanda bulunulmaması nedeniyle işin esasının temyizen incelenmesine geçildi.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 29/03/2012 gününde oybirliğiyle karar verildi.
