@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/599 E. , 2012/6107 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-) ... adına Av. ... 2-)... arasındaki dava hakkında... verilen 22.07.2010 gün ve ... sayılı hükmün temyiz yolu ile incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Yokluğunda verilen kararın, koşulları oluşmamasına karşın davalı ... sayılı Tebligat Kanununun 35’inci maddesine göre tebliğ edildiği belirgin bulunmakla, anılan davalıya yöntemince tebligat işlemi yapılarak temyiz süresi geçtikten ve gerektiğinde 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 29.03.2012 gününde oybirliğiyle karar verildi.
