@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/602 E. , 2012/3328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Kahta Cumhuriyet Başsavcılığı'nın 02.09.2008 gün ve 2008/1 sayılı davanamesi ile 01.07.1916 doğumlu ...'ın 29.12.2007 olan ölüm tarihli işleminin iptali ile ölüm tarihinin tespiti istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Kahta Cumhuriyet Başsavcılığı'nın 02.09.2008 gün ve 2008/1 sayılı davanamesinde, ... adlı kişinin ... ... ile evlendiği, ... ve ... adlı çocukları olarak nüfusa kayıtlarının yapıldığı, ...’ın ölümünden sonra ...’ın ... adlı kadınla evlendiği, ...’nin nüfusta kayıtlı olmadığı gibi evliliğin de kayıtlara geçmediği, ...’nin ölen ...’ın kimliğini kullanarak yaşamını ... eşi olarak sürdürdüğü, bu arada ...’ın bildirimi ile ...’ın ölüm tutanağının düzenlendiği ve ölüm tarihinin 29.12.2007 olarak gösterildiği bildirilerek, ...'ın gerçeği yansıtmayan 29.12.2007 tarihi itibariyle yapılan ölüm işleminin iptali ile ...’ın ölümünün tespitine karar verilmesi istenilmiştir. Mahkemece, istemin özü itibari ile kişilerin başkalarının kayıtlarını kullanması ile ilgili olduğu ve bu taleplerin bakanlıkça incelenip sonuçlandırılacağı gerekçesi ile davanın reddine karar verilmiştir.
+Dosya içerisindeki bilgi, belgeler ve alınan beyanlara göre her ne kadar ... adı ile yargılamaya katılan ve nüfusa kayıtlı olmayan ...’nin ölü ...’ın nüfus kaydını kullandığı ve ...’nin nüfusa kayıt işlemi idari görev ise de; 1916 doğumlu ...’ın 50 yıl kadar önce öldüğü, nüfus kaydına göre ölüm tarihinin 29.12.2007 olarak yazıldığı, bu durumun gerçeği yansıtmadığı ve davaname ile de 1916 doğumlu ...’ın 29.12.2007 olan ölüm tarihinin düzeltilmesi istendiği dikkate alınarak davaya bu açıdan bakılıp taraf oluşumu sağlanıp toplanacak kanıtlara göre ölüm tarihinin düzeltilmesine karar verilmesi gerekirken, yazılı gerekçe ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 29.03.2012 gününde oybirliğiyle karar verildi.
