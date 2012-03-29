@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/2902 E. , 2012/5230 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 12/08/2009 gününde verilen dilekçe ile trafik kazası nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/09/2010 günlü kararın Yargıtay’ca incelenmesi davalı şirket vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince; dava, trafik kazasında desteğin ölümünden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacılar trafik kazasında desteğin ölümünden kaynaklanan manevi zararlarının giderilmesini talep etmişlerdir. Davaya konu zarar haksız eylemden kaynaklanmakta olup, yasal faiz yürütülmesi gerekir. Mahkemece, bu yön göz önünde tutulmaksızın avans faize karar verilmesi doğru görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün d bendindeki "avans faizi" ifadesinin çıkarılarak yerine “yasal faizi" ifadesinin yazılmasına; diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 29/03/2012 gününde oybirliğiyle karar verildi.
