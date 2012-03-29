@@ -1,0 +1,15 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8449 E. , 2012/2930 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Davacı ... mirasçılarından dahili davacı ... adına mahkeme kararı tebliği vekili olduğu belirtilen Avukat ...'ye yapılmış ise de, adı geçenin vekaletnamesi dosya içinde bulunmamaktadır. Av. ...'nin adı geçen davacıdan alınmış vekaletnamesi varsa dosyasına konulması, yoksa mahkeme kararının yöntemine uygun şekilde davacı ...'e tebliği ile temyiz süresinin beklenilmesi,
+2- Çekişmeli 222, 223, 229, 263, 266, 267, 335, 348, 351, 352, 357, 372 ve 373 parsel sayılı taşınmazların kadastro tespit tutanaklarına dosya içinde rastlanmadığından belirtilen parsellerin kadastro tespit tutanaklarının asılları veya onaylı örnekleri ile tespitlerin dayanağını oluşturan tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin ve varsa haritalarının,
+3- Çekişmeli 358, 372, 348, 368, 263, 354, 350, 270, 355, 305, 378, 371, 373, 290, 266, 335, 364, 377, 479, 370, 375, 229, 267, 365, 349, 222, 223, 351, 352 ve 357 parsel sayılı taşınmazların kadastro sonucu oluşan tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin,
+4- Davacı dayanağı olan Kasım 1963 tarih 63 sıra numaralı, Nisan 1971 tarih 11 sıra numaralı ve Ekim 1970 tarih 22 sıra numaralı tapu kayıtları ve davalı tarafça dayanılan 1 Mart 1956 tarih 5, 6, 7, 9, 11, 13, 15, 114, 115 ve 170 sıra numaralı tapu kayıtları ile çekişmeli taşınmazların tespitlerine esas Şubat 1956 tarih, 77, 115, 158, 200, Mart 1956 tarih 4, 5, 7, 9, 14, 67 ve 393, Mayıs 1956 tarih 10, 30, 54, 60 ve 82 sıra numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin ve varsa haritalarının, yine belirtilen tapu kayıtlarının revizyonu merciinden sorularak, varsa revizyon gördükleri taşınmazların kadastro tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının,
+5- Çekişmeli taşınmazlara komşu olan tüm taşınmazların kesinleşme durumlarını da belirtir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının
+2010/8449/-2012/2930
+6- Toprak Tevzi Komisyonunca yapılan çalışma sonucu oluşan toprak tevzi parsellerinden dava konusu parsellere karşılık gelen tevzi parsellerine ilişkin belirmelik tutanakları, tablendikatif cetveli ve toprak tevzi haritasının getirtilerek dosya içine konulması, ayrıca dava dosyasının da Hukuk Mahkemeleri Yazı İşleri Yönetmeliğinin 25. maddesine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.03.2012 gününde oybirliği ile karar verildi.
