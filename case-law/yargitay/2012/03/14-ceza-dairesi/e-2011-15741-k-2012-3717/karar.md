@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15741 E. , 2012/3717 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat isteminde bulunan davacı ... vekilinin tazminat talebinin reddine dair Doğubayazıt Ağır Ceza Mahkemesinden verilen 27.03.2009 gün ve 2008/171 Esas, 2009/42 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.03.2012 tarihinde oybirliğiyle karar verildi.
