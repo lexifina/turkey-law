@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/3083 E. , 2012/4977 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 13.(Şişli 4.) Asliye Hukuk Mahkemesi’nce verilen 07/04/2009 gün ve 2008/122-2009/134 sayılı kararı bozan Daire’nin 20.10.2011 gün ve 2009/12636 - 2011/14633 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile dava dışı İsak Baruh'un ortağı bulunduğu...Otomotiv Ltd Şti'ndeki hisselerinin satış bedelinin kısmi karşılığı olan (1.267.500) USD'nın, yabancı uyruklu alıcılarca 03.07.2002 tarihinde davalının bildirdiği yurtdışındaki banka hesabına havale edilmesi, davalının da bu meblağı müvekkilinin borçlu bulunduğu ...'a yurt dışında ödemesi, masraflar için de davalıya (14.000) USD verilmesi konusunda müvekkili ile davalının anlaştıklarını, yurt dışı alıcıların borçlarını ödediklerini, .............,'nin de parayı aldığını bildirmesi üzerine, müvekkilinin bu işlemlerin gerçekleştiğine güvendiğini, ancak...'nin müvekkili aleyhine icra takibine giriştiğini, davalının da anılan parayı...'ye verdiğine dair bir belge vermeyi reddettiğini, bu nedenle müvekkilinin aynı parayı iki kez ödemek zorunda kaldığını ileri sürerek, davalının anılan parayı...'ye ödediğine dair belgenin davalıdan alınarak müvekkiline teslimini, bunun mümkün olmaması halinde paranın davalıda kaldığı sabit olacağından şimdilik (250.000)USD'nın ve (1.000) TL maddi ve (1.000) TL manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2009/12636 E, 2011/14633 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 30.03.2012 tarihinde oybirliğiyle karar verildi.
