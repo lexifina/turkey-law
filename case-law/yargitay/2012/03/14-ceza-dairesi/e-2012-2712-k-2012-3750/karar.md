@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2712 E. , 2012/3750 K.
+
+"İçtihat Metni"Görevi ihmal suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Antalya 10. Asliye Ceza Mahkemesinden verilen 05.05.2011 gün ve 2011/165 Esas, 2011/286 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 Karar sayılı kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.03.2012 tarihinde oybirliğiyle karar verildi.
