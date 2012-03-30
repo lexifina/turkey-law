@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14625 E. , 2012/3775 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Çine Asliye Ceza Mahkemesinden verilen 20.12.2006 gün ve 2005/794 Esas, 2006/714 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma ve iftira suçlarından kurulan hükümlerin 21.07.2004 gün-25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305. maddesi uyarınca kesin olup, temyizi kabil olmadığından, sanık müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 30.03.2012 tarihinde oybirliğiyle karar verildi.
