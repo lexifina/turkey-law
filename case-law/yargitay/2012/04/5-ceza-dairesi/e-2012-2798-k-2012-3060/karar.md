@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2798 E. , 2012/3060 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çorlu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/11/2011 gün ve 2011/1156 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Asliye Ceza Mahkemesinin 21/07/2011 gün ve 2009/701 E. 2011/606 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
