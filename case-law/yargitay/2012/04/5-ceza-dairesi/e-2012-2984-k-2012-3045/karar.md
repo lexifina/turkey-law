@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2984 E. , 2012/3045 K.
+
+"İçtihat Metni"İdari yaptırım kararına itiraz davasında ...-... A.Ş. nin itirazının incelenmesi sırasında; Sivas 1. Sulh Ceza Mahkemesiyle Bolu 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari yaptırım kararına konu olayın niteliğine ve Bolu 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Sulh Ceza Mahkemesinin 03/10/2011 gün ve 2011/761 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
