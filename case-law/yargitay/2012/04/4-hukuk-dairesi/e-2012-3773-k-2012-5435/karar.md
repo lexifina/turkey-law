@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/3773 E. , 2012/5435 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...... ve diğerleri vekili Avukat ...... tarafından, davalı ... aleyhine 29/12/2008 gününde verilen dilekçe ile haksız şikayet nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/05/2010 günlü kararın Yargıtay’ca incelenmesi davacılar ......, ... ve ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince; dava, haksız şikayet nedeniyle kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istem reddedilmiştir. Karar, davacılardan ......, ... ve ... tarafından temyiz olunmuştur.
+Mahkemece, manevi tazminat isteğinin tümü reddedilmiştir. Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/3. maddesi gereğince manevi tazminat davalarının tümden reddedildiği durumunda avukatlık ücreti, Tarife'nin ikinci kısmının ikinci bölümüne göre belirlenir.
+Yerel mahkemece, bu maddedeki düzenlemeye aykırı olarak davalı yararına fazla avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'mn 438/son maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının avukatlık ücretine ilişkin 4. paragrafında yer alan "...1.440,00TL nispi..." biçimindeki sözcük ve sayıların silinerek yerine "...1.000,00 TL maktu..." sözcük ve sayılarının yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/04/2012 gününde oybirliğiyle karar verildi.
