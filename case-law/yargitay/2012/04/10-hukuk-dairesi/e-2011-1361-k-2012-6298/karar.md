@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1361 E. , 2012/6298 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... 3-... ve dahili davalı ... A.Ş. adına Av. ... 2-... ile İhbar Olunan.... adına Av. ... arasındaki dava hakkında ...verilen 12.10.2010 günlü ve...sayılı hükmün, davacı ve davalılardan ... avukatı ile ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...’in 12.11.2010 havale tarihli temyiz dilekçesinde imzasının bulunmadığı anlaşıldığından, daveti ile birlikte, temyiz dilekçesinin kendisine ait olup olmadığına ilişkin mahkemece düzenlenecek tutanak ile birlikte, dilekçe kendisine ait ise, imza eksiği tamamlattırılarak, dosyaya eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı ile.... ve ...’in temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 02.04.2012 gününde oybirliğiyle karar verildi.
