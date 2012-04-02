@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2262 E. , 2012/2981 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve ...'ın yapılan yargılanmaları sırasında; Elmalı Ağır Ceza Mahkemesi ile Kaş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kaş Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesi'nin 29/12/2011 gün ve 2011/268 E. 2011/387 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
