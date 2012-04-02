@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/13598 E. , 2012/3848 K.
+
+"İçtihat Metni"
+Söz atma suçlarından sanık ...'ın yapılan yargılaması sonunda; kamu davasının zamanaşımı nedeni ile düşürülmesine dair Manavgat 1. Sulh Ceza Mahkemesinden verilen 05.03.2009 gün ve 2008/230 Esas, 2009/162 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve mağdurlar vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle gereği düşünüldü:
+Hüküm fıkrasında, Anayasa’nın 40/2, 5271 sayılı CMK.nın 34/2, 231/2 ve 232/6. maddeleri uyarınca, kanun yoluna başvuru süresinin, başvuru yapılacak merci ile başvuru şeklinin gösterilmesi zorunluluk arz etmekle; incelemeye konu hükümde başvuru şeklinin açıkça belirtilmemiş olduğundan, sanığın temyiz isteminin süresinde olduğu kabul edilmekle yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre kamu davalarının düşmesine dair hükümler usul ve kanuna uygun olduğundan, yerinde görülmeyen sanık ve mağdurlar vekillerinin temyiz itirazının reddiyle hükümlerin ONANMASINA, 02.04.2012 tarihinde oybirliğiyle karar verildi.
