@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3028 E. , 2012/2980 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ..., ... ve ...'ın yapılan yargılanmaları sırasında; İzmir 15. Asliye Ceza Mahkemesi ile Salihli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesi'nin 20/10/2011 gün ve 2011/370 E. 2011/362 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
