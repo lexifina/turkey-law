@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/20757 E. , 2012/3815 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair İskenderun 3. Asliye Ceza Mahkemesinden verilen 27.04.2009 gün ve 2005/1011 Esas, 2009/363 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan hükme ilişkin temyiz incelemesinde;
+Sanığın Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden alınan nüfus kayıt örneğinden hükümden önce 24.11.2006 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı TCK.nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+Sanıklar ... ve ... hakkında kurulan hükümlere ilişkin temyize gelince;
+Sanıklara isnat olunan hürriyeti tahdit suçuna ilişkin 765 sayılı TCK.nın 182/1. maddesinde öngörülen cezanın üst sınırı itibarıyla lehe olan 765 sayılı TCK.nın 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımı süresine tâbi olduğu, sanıkların sorgularının yapıldığı 05.07.2006 tarihinden itibaren inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek
+suretiyle hükümlerin 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca sanıklar hakkındaki kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 02.04.2012 tarihinde oybirliğiyle karar verildi.
