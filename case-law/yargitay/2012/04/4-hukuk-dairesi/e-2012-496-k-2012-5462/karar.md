@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/496 E. , 2012/5462 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/05/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/10/2011 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili ve duruşmasız olarak incelenmesi de davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne ve tebligat gideri verilmediğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre
+davalının tüm, davacının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince; dava, tapu sicilinin tutulmasından kaynaklanan maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz olunmuştur.
+Mahkemece uyulan dairemizin 07/06/2010 gün ve 2010/5796-6857 sayılı bozma ilamında, ödenen bedele satın alma gününden itibaren yasal faiz yürütülmesi gerektiği belirtilmiş olup; mahkemece, dava tarihinden itibaren faiz yürütülmesi doğru görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün 1. bendinin çıkartılarak yerine: "Davanın kısmen kabulü ile 85.374,25-TL'nin davalıdan alınarak davacıya verilmesine; bunun 55.000,00-TL'sine 06/08/2001 tarihinden; 25.500,34-TL'sine 17/03/2004 tarihinden; 4.873,91-TL'sine ise 09/03/2005 tarihinden itibaren yasal faiz yürütülmesine" biçimindeki sözcük dizisinin yazılmasına; davalının tüm, davacının öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 02/04/2012 gününde oybirliğiyle karar verildi.
