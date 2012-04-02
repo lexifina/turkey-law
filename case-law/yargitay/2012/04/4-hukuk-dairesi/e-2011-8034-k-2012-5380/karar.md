@@ -1,0 +1,21 @@
+4. Hukuk Dairesi 2011/8034 E. , 2012/5380 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat...... tarafından, davalı ...... Genel Müdürlüğü vd. aleyhine 11/05/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı ...... Genel Müdürlüğü vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince; dava, davacının ...... kazası nedeniyle %86 oranında malul kalmasından dolayı uğranılan bakıcı giderinin ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davacı ve davalı tarafından temyiz olunmuştur.
+Davacı %86 oranında malul olup doktor raporu ile ömür boyu bakıcıya ihtiyacı olduğuna göre, davacı ömür boyu bakıcı giderini isteyebilir. Ancak davacı Mayıs 2008 tarihine kadar bakıcı gideri istemiştir. O halde taleple bağlılık ilkesi gereğince bu tarihe kadar davacı lehine bakıcı gideri hesaplanması gerekirken dava tarihine kadar hesaplama yapılması doğru değildir.
+3-Davalının diğer temyiz itirazına gelince; davacının ...... kazası nedeniyle %86 oranında malul kalmasından dolayı uğranılan bakıcı giderinin ödetilmesi istemine mahkemece kısmen kabul kararı verilmiştir.
+Başkasının bakım ve yardımına gereksinim duyulacak biçimde yaralanma olaylarında, maddi zarar kapsamında bulunan bakıcı ücreti belirlenirken; bakım gereksinimi duyan yaralanana aile birliği içinde bakılacağı olgusunun da değerlendirilmesi gerekir. Bu bağlamda, yaralanan evli ise eşinin 4721 sayılı Medeni Yasa'nın 185. (743 sayılı Medeni Yasa'nın 151.) maddesinde öngörülen yardım yükümlülüğünün bulunduğu; başkasının bakması durumunda ise yaralananın her halde gelirinden bakım için bir tutar pay ayırması gerekeceği olguları göz önünde tutulmalı ve belirlenen bakıcı giderine ilişkin tazminat tutarından, Borçlar Yasası'nın 43 ve 44. maddeleri gereğince indirim yapılmalıdır. Dava konusu olayda, davacının isteyebileceği bakıcı gideri tutarının, hesaplanan bakıcı gideri zararının % 50'si kadar olacağının kabulü dosya kapsamına daha uygundur.
+Yerel mahkemece açıklanan olgular gözetilerek, bakıcı giderinden % 50 oranında indirim yapılmamış olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davacı yararına, (3) sayılı bentte gösterilen nedenlerle davalı yararına BOZULMASINA; tarafların öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve temyiz eden taraflardan peşin alınan harçların istekleri halinde geri verilmesine 02/04/2012 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dava, haksız fiilden kaynaklanan maddi ve manevi tazminat davasıdır.
+Bu davalarda müruru zaman zarar görenin zararı ve faili öğrenmesinden itibaren BK’nun 60/1 maddesine göre (1) senedir. Bu süre ...... kazalarında ise, Karayolları ...... Kanunu’nun 109/1 maddesine göre, olay tarihinden itibaren (2) senedir. Davalılar yönünden eylem suç teşkil ediyorsa o takdirde TCK’nun 102/4 maddesi gereğince uzamış ceza zamanaşımı uygulanacağından müruru zaman olay tarihinden itibaren (5) senedir.
+Olayın özelliğine göre, olay tarihinden itibaren bu süreler içinde hukuk davası açılmadığı süresinde zamanaşımı iddiası ileri sürüldüğü takdirde davanın zamanaşımı nedeniyle reddine karar verilmesi gerekir.
+Ceza davasının devam etmesi, kusur, işten güçten kalma, maluliyet oranının tespiti gibi konularda raporun geç alınması, yukarıda belirtilen yasanın ön gördüğü süreleri uzatmaz.
+Somut davamızda da olay tarihi ile davanın açıldığı tarih arasında yukarıda belirtilen süreler geçmiş olduğundan ve süresi içinde de zamanaşımı iddiasında bulunulduğundan zamanaşımı itirazına konu edilen tazminat talepleri yönünden davanın reddine karar verilmesi düşüncesinde olduğumdan sayın çoğunluğun görüş ve kararlarına katılmıyorum. 02/04/2012
