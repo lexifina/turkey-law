@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2992 E. , 2012/3050 K.
+
+"İçtihat Metni"Kanuna aykırı toplantı düzenleme suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Silopi 2. Asliye Ceza Mahkemesiyle Diyarbakır 7. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 7. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi 2. Asliye Ceza Mahkemesinin 16/06/2011 gün ve 2011/168 E. 2011/480 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/042012 tarihinde oybirliğiyle karar verildi.
