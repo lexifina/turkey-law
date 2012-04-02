@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/2744 E. , 2012/4568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı VUK.nun 359/b-1, 765 sayılı TCK.nun 80. maddeleri uyarınca 21 ay hapis cezası, CMK.nun 231. maddesinin uygulanmasına yer olmadığına
+
+Gerekçeli karar başlığındaki suç tarihinin 01.05.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık müdafiinin duruşmalı inceleme isteminin hükmolunan cezasının türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra gereği görüşüldü:
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen ... hakkında ki 27.02.2007 tarih ve VDNR-2007/1215/6 sayılı vergi tekniği raporu ve ekleri dosyaya getirtilip, bu şahıs hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmış ise akibeti araştırılıp dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu dava ile birleştirilememesi halinde, bu davayı ilgilendiren ve sahteliği belirleyen delillerin ve faturaların onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK.nun 321. maddesi uyarınca BOZULMASINA, 02.04.2012 gününde oybirliği ile karar verildi.
