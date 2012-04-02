@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2008/19180 E. , 2012/6954 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+09.1.2002 gün ve 24635 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren 4733 sayılı Kanunun 8.maddesinin ikinci fıkrası 'Satış belgesi almadan satış yapanlar, ellerindeki mamülata el konulmakla birlikte ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır" hükmü izinsiz alkollü içki satışına ilişkin olarak adli yaptırımı öngörmekte olup, maddenin yürürlüğe girmesiyle aynı fiili düzenleyen 4250 sayılı yasanın 28.maddesini de örtülü olarak yürürlükten kaldırmıştır. Buna göre ruhsatsız içki satışı yapmaktan sanık hakkınca 4250 sayılı Kanunun 28.maddesini uygulama olanağı bulunmamaktadır.
+Anayasa Mahkemesinin 20.07.2006 gün ve 26234 sayılı Resmi Gazetede yayımlanan 19.01.2006 gün ve 2005/99-2006/8 sayılı kararı ile 4733 sayılı Tütün, Tütün Mamulleri, Tuz ve Alkol işletmeleri Genel Müdürlüğünün yeniden yapılandırılması ile Tütün ve Tütün Mamullerinin Üretimine, İç ve Dış Alım ve Satımına, 4046 sayılı kanun ve 233 sayılı KHK de değişiklik yapılmasına dair kanunun 8.maddesinin 2.fıkrasının "ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır." bölümünün Anayasa'ya aykırı olduğuna ve iptaline, iptal hükmünün kararın Resmi Gazetede yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine karar verildiği ve karar tarihinde anılan Anayasa Mahkemesi iptal kararının yürürlüğe girmiş olması ve anılan madde fıkrasındaki eylem için iptal kararının yürürlüğe girdiği tarihe kadar yeniden bir düzenleme yapılmaması sonucu müeyyidesiz kaldığı nazara alınıp;
+Yukarıda açıklanan nedenlerle, yapılan yargılamaya ve toplanan delillere göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle , beraat hükmünün ONANMASINA, 02.04.2012 gününde oybirliğiyle karar verildi.
