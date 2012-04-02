@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2011/4839 E. , 2012/2385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil ve katkı payı alacağı
+
+... ile ... aralarındaki tapu iptali, tescil ve katkı payı alacağı davasının kısmen kabulüne ve kısmen reddine dair ...Asliye Hukuk Mahkemesinden verilen 09.11.2010 gün ve 223/610 sayılı hükmün Yargıtay'ca incelenmesi davalı vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Davacı vekili, tarafların 1976 yılında evlendiklerini, evlilik birliği içerisinde alınan 944 parsel üzerindeki 2 nolu dubleks dairenin edinilmesi ve inşasına kişisel gelir ve birikimleriyle katkıda bulunduğunu açıklayarak tapu kaydının iptaliyle 1/2 oranında vekil edeni adına tapuya tesciline, harcını yatırmak suretiyle verdiği 26.01.2009 tarihli ıslah dilekçesiyle 24.000 TL katkı payı alacağının davalıdan alınmasına karar verilmesini istemiştir.
+Davalı vekili, bir yıllık dava zamanaşımı süresinin geçtiğini, taşınmazın alınmasına ve dairenin inşasına davacının hiçbir katkısı bulunmadığını açıklayarak davanın reddine karar verilmesini savunmuştur.
+Mahkemece, tapu iptali ve tescil talebinin reddine, katkı payı alacağına ilişkin davanın kabulüne, 24.000 TL katkı payı alacağının dava tarihinden geçerli yasal faiziyle birlikte davalıdan alınmasına, karar verilmesi üzerine; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Tolanan deliller, tüm dosya kapsamından; eldeki dava Asliye Hukuk Mahkemesinde açılmış ve karara bağlanmıştır. Dava dilekçesindeki talepler gözönünde tutulduğunda iş bu davaya bakma görevinin Aile Mahkemesi olacağı kuşkusuzdur. 4787 sayılı Aile Mahkemelerinin Kuruluş Görev ve Yargılama Usullerine Dair Kanunun 4. maddesi; 4721 sayılı Türk Medeni Kanununun ikinci kitabından üçüncü kısım hariç olmak üzere aile hukukundan (TMK.nun m.118-395) kaynaklanan bütün davalara Aile Mahkemesinde bakılacağı hükme bağlamıştır. Aile mahkemesi kurulmayan yerlerde ise Hakimler ve Savcılar Yüksek Kurulunca belirlenen Asliye Hukuk Mahkemelerinde davanın Aile Mahkemesi sıfatıyla görülüp karara bağlanması gerekir (Yargıtay HGK.nun 16.11.2005 tarih ve 2/673-617 sayılı kararı). Görev, kamu düzenine ilişkin olup mahkemece yargılamanın her aşamasında kendiliğinden dikkate alınması gerekir.Bu açıklama karşısında; davaya Aile Mahkemesi sıfatıyla bakılması gerekirken, bu husus düşünülmeden Asliye Hukuk Mahkemesi olarak yargılamaya devam edilip yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+Davalı vekilinin temyiz itirazının kabulü ile hükmün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla HUMK.nun 428.maddesi uyarınca BOZULMASINA, bozma nedenine göre diğer hususların şimdilik incelenmesine yer olmadığına ve 356,50 TL peşin harcın istek halinde temyiz eden davalıya iadesine 02.04.2012 tarihinde oybirliğiyle karar verildi.
