@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/617 E. , 2012/2538 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki genel kurul kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacılar vekili, müvekkillerinin davalı kooperatif ortağı olduğunu, genel kurullardan haberdar edilmediklerini, son olarak yapılan 29.06.2003 tarihli genel kurulda alınan kararların mutlak butlanla batıl olduğunu ileri sürerek, 29.06.2003 tarihli genel kurulda alınan kararların butlan ile malül olduğunun belirlenmesine karar verilmesini talep ve dava etmiştir.
+Davalı kooperatif vekili, davacılardan ...’ın kooperatifteki hissesini vekaleten diğer davalıya devrettiğini, diğer davacının ise hakkında ihraç kararı bulunmadığını, iptali istenen genel kurula davacı ...’ın usulüne uygun olarak çağrılmasına rağmen katılmadığını, davacı ...’ın ise sehven çağrılmadığını, ancak bu hususun sadece iptal isteme hakkı vereceğini, alınan kararların usul ve yasaya uygun olduğunu, davanın bir aylık hak düşürücü süre içerisinde açılmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacılardan ...'ın kooperatif ortağı olduğu, davet edildiği halde 29.06.2003 tarihli genel kurulda hazır bulunmadığı, davanın bir aylık hak düşürücü süre geçtikten sonra açıldığı, diğer davacı ...'ın genel kurula davet edilmediği ancak ortaklığın devri konusunda açtığı davadan feragat ettiği, bu kararın kesinleştiği ve ortak olmaması sebebiyle genel kurul kararının iptalini isteyemeyeceği, genel kurul kararlarında butlanı gerektirir bir hal olmadığı gerekçesiyle davacı ...'ın açtığı davanın taraf sıfatı yokluğundan, davacı ...'ın açtığı davanın esastan reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 02.04.2012 tarihinde oybirliğiyle karar verildi.
