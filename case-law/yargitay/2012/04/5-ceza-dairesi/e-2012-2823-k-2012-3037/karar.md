@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2823 E. , 2012/3037 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanmak suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 8. Asliye Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 1. Asliye Ceza Mahkemesinin 09/12/2011 gün ve 2011/695 E. 2011/805 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
