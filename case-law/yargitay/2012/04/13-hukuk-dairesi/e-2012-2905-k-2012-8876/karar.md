@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/2905 E. , 2012/8876 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... İnş. A.Ş vekili avukat ..., 2-... Büyükşehir Beld. ..... Vekili avukat ... .... aralarındaki dava hakkında ... 2. Tüketici Mahkemesinden verilen 5.5.2010 gün ve 358-290 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizce daha evvel verilen 07.02.2011 tarih, 2009/10285 Esas ve 2010/1686 Karar sayılı karar ile davaya konu taşınmazın tapu kaydının gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verildiği anlaşılmış ise de, incelenen dosya içeriğine göre, davayı konu taşınmazın değil davacı adına kayıtlı başka bir taşınmazın tapu kaydının gönderildiği anlaşılmış olmakla, gereksiz yazışmalara meyden vermemek bakımından, Mahkemece “Davaya konu olup, yargılama kapsamında Keşif işlemi yapılan taşınmazın” tapu kayıt bilgilerinin tespit edilerek birlikte gönderilmesi için dosyanın mahalli mahkemesine yeniden GERİ ÇEVRİLMESİNE, 2.4.2012 gününde oybirliğiyle karar verildi.
