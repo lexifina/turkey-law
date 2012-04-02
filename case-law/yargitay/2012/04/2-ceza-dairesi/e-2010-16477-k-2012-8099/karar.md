@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/16477 E. , 2012/8099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CYY'nın 34/2 ve 232/6.maddelerinde hak sahibi olanlar bakımından gerek yüze karşı gerekse yoklukta verilen hüküm ve kararlarda yasa yolu bildiriminin; başvurulacak yasa yolu, başvuru yapılacak mercii, başvurunun şekli, süresi ve bu sürenin ne şekilde başlayacağını kapsayacak ve hiçbir duraksamaya, yanıltıcı ifadeye yer vermeyecek biçimde yapılması zorunlu olduğunun düzenlendiği nazara alınmadan, sanıklar ..., ... ve katılan ...'nın yüzlerine kaşı verilen hükümde, temyiz süresinin tebliğden itibaren 7 gün olduğunun belirtildiği, adı geçen sanıklar ve katılanın hükmü temyiz etmedikleri ve gerekçeli kararın da sanıklar ... ve ... ile katılan ...'ya tebliğ de edilmediği böylece yanıltıldıklari, dolayısıyla yasa yolu bildiriminin yönetimince yapılmadığı gözetilerek, gerekçeli kararın "hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye veya bulunan yer mahkemesine bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması, bu beyanın tutanağa geçirilmesi ve tutanağın hakime onaylattırılması suretiyle, Yargıtay nezdinde temyiz yasa yoluna başvurulabileceğine" dair açıklamalı olarak sanıklar ... ve ... ile katılan ...'ya tebliği ile tebligat ilmühaberi (alındı belgesi) ile birlikte verilmesi halinde, temyiz dilekçesi de eklenerek incelenmek üzere dosyanın mahallince iadesinin sağlanması için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 02.04.2012 gününde oybirliğiyle karar verildi.
