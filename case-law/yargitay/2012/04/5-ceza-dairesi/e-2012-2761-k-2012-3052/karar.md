@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2761 E. , 2012/3052 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çubuk Asliye Ceza Mahkemesiyle Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çubuk Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 17/11/2011 gün ve 2011/120 E. 2011/272 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
