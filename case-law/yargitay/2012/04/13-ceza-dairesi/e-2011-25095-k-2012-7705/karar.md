@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2011/25095 E. , 2012/7705 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; hırsızlık suçundan mahkumiyetine ilişkin Ankara 4. Asliye Ceza Mahkemesince verilen 17.09.2002 tarih 2000/1175 Esas ve 2002/585 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Yargıtay 6. Ceza Dairesi’nin 07.07.2005 tarih ve 2003/13352-2005/6744 sayılı ilamı ile sanığın yakınanlardan SSK Ağız ve Diş Sağlığı Merkezi, EGO Genel Müdürlüğü, ... ve ...'a yönelik eylemleri nedeniyle hakkında kurulan hükmün ONANMASINA, yakınanlar ..., ... Ulus 100. yıl çarşısı SSK Dış Kapı Eğitim ve Araştırma Hastahanesi bahçesinden gerçekleştirildiği eylemler nedeniyle hakkında kurulan hükmünlerinin bozulması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 11.11.2010 tarih ve 2010/268743 sayılı yazısı ile verilen kararda yakınanlar Kadir Doğan ve Nihat Elçiye yönelik eylemlerinde maddi hata olup olmadığı yönündeki karar düzeltme talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulu'nun 12.05.2011 gün ve 2011/1 sayılı kararına göre, işin incelenmesi Yargıtay Yüksek 6. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye sunulması için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 02.04.2012 tarihinde oybirliğiyle karar verildi.
