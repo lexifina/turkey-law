@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2790 E. , 2012/3032 K.
+
+"İçtihat Metni"4926 sayılı Yasaya aykırılık suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hakimler ve Savcılar Yüksek Kurulunun kararı ile kaçakçılık suçlarına bakmakla görevli Hatay 1. Ağır Ceza Mahkemesince itirazın değerlendirilerek karara bağlanmış olması nedeniyle itirazın kabulüne dair kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 26/10/2011 gün ve 2007/31 E. 2011/622 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
