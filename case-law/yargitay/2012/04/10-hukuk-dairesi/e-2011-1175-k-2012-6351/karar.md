@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1175 E. , 2012/6351 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-...adlarına Av. ... aralarındaki dava hakkında ... verilen 15.09.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davalılar vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dosya içeriğinde mevcut bulunan sürekli işgöremezlik derecesi tespit kararında, sigortalının 13.08.2004 tarihinde kontrol kaydı bulunmasına rağmen, kontrol kaydının sonucunun mahkemece araştırılmamış olduğu anlaşılmakla, kontrol muayenesi sonucu düzenlenen rapor uyarınca sürekli işgöremezlik oranının değiştirilmesine karar verilip verilmediği hususu Kurumdan sorularak, Kurumdan alınacak cevabi yazının eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 02.04.2012 gününde oybirliğiyle karar verildi.
