@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2012/4957 E. , 2012/8159 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığını bozma, kasten yaralama
+HÜKÜMLER : Sanıklar ..., ..., ..., ... ve ... hakkında konut dokunulmazlığını bozma suçundan mahkumiyet, sanık ... hakkında konut dokunulmazlığını bozma ve kasten yaralama suçlarından beraat
+
+Dosya incelenerek gereği düşünüldü;
+1-Katılan ...'a baro tarafından atanan ve katılan ...'ın vekili olmayan Avukat ...'ın katılan ... adına sanıklar hakkında kurulan hükümleri temyize hakkı bulunmadığından Avukat ...'ın katılan ... vekili sıfatıyla yaptığı temyiz isteminin 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında 10.10.2006 tarih ve 2003/1091 esas, 2006/766 karar sayılı karar ile kasten yaralama suçundan kurulan hüküm Yargıtay 2.Ceza Dairesinin 27.01.2009 tarihli kararı ile bu hükme yönelik temyiz isteminin reddine karar verilerek kesinleştiği, infaz edilmesi gerektiği ve bozmadan sonra anılan sanık hakkında bu suçtan yeniden hüküm kurulması gerekmediği halde 09.03.2010 tarihli kararda kasten yaralama suçundan kurulan beraat hükmünün hukuken bir geçerliliği bulunmadığından katılan ... vekilinin sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik konusu bulunmayan temyiz isteminin 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+
+3-Sanık ...'a atılı konut dokunulmazlığını bozma suçunun gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4.maddesine göre hesaplanan beş yıllık zamanaşımının 10.10.2006 tarihli mahkumiyet hükmü ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak bu sanık hakkında konut dokunulmazlığını bozma suçundan açılan kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca istem gibi DÜŞÜRÜLMESİNE,
+4-Sanıklar ..., ..., ..., ... ve ...'a atılı konut dokunulmazlığını bozma suçunun gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4 ve 104/2 maddelerine göre hesaplanan yedi yıl altı aylık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak bu sanıklar hakkındaki konut dokunulmazlığını bozma suçundan açılan kamu davalarının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca istem gibi DÜŞÜRÜLMESİNE, 02.04.2012 gününde oybirliğiyle karar verildi.
