@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/2242 E. , 2012/4521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : (iki kez) 213 sayılı Yasanın 359/b-2, TCK.nun 43/1, 62, 53. maddelerince 18 ay 22 gün hapis cezası hak yoksunluğu
+
+Karar başlığında yanlış gösterilen suç tarihlerinin 26.04.2005, 26.09.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine: ancak;
+5252 sayılı Yasanın 9/3 maddesi uyarınca, 26.04.2005 tarihli suç yönünden 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK'nun olaya ilişkin tüm hükümleri ayrı ayrı uygulanıp, cezaların kişiselleştirilmesinden sonra elde edilecek sonuçların denetime imkan verecek şekilde karşılaştırılması suretiyle lehe yasanın belirlenmesi ve 26.09.2005 tarihli eylemi sebebiyle temel ceza belirlendikten sonra 5237 sayılı TCK'nun uygulanarak ayrı ayrı hükümler kurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,
+Hükmün 2. paragrafındaki cezalarının kelimesinden sonra “26.04.2005 tarihli eylemi nedeniyle 765 sayılı TCK'nun 80, 26.09.2005 tarihli eylemi nedeniyle” ibareleri eklenip, takdiren kelimesinden sonra ise “sırasıyla 1/6 ve” ibareleri eklenip, “iki kez” ifadesi çıkartılarak yerine “sırasıyla 21 ay ve” ibareleri eklenip, 3. paragrafındaki cezalarının kelimesinden sonra da “26.04.2005 tarihli eylemi nedeniyle 765 sayılı TCK'nun 59, 26.09.2005 tarihli eylemi nedeniyle” ibareleri eklenip, “iki kez” kelimesi çıkartılarak yerine “sırasıyla 17 ay 15 gün ve” ifadesi eklenerek, 4. paragrafındaki sanığa ibaresinden sonra da “26.09.2005 tarihli eylemi nedeniyle” ibaresi eklenip, 5. paragrafındaki cezalarının ifadesinden sonra da “26.04.2005 tarihli eylemi nedeniyle 647 sayılı Yasanın 6 ve 26.09.2005 tarihli eylemi nedeniyle” ifadesi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.04.2012 gününde oybirliğiyle karar verildi.
