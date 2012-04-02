@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2820 E. , 2012/3038 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Kadıköy 7. Sulh Ceza Mahkemesiyle Edremit 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 7. Sulh Ceza Mahkemesinin 21/03/2011 gün ve 2011/1286 E. 2011/116 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/04/2012 tarihinde oybirliğiyle karar verildi.
