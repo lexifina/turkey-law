@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/11631 E. , 2012/4551 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim
+HÜKÜM : Mahkumiyet
+
+20.10.2006 gün ve 2006/21912-2578-15344 sayılı iddianame ile katılanlar Zeynep Çavuşoğlu ve Oğuz Çavuşoğlu’na ait Koçbank A.Ş Eminönü şubesindeki ortak hesap ile şikayetçi Kenan Canıtez’in yetkilisi olduğu şirkete ait Akbank T.A.Ş Akhisar şubesindeki hesabın internet şifresi kırılarak girilip, bu hesaplarda bulunan paraların sanıkların hesaplarına havale edildiği ve sanıkların da hesaplarına gelen paraları çektikleri iddia olunarak dava açılmış olup, Dairemizce de benimsenip kabul edilen Yargıtay Ceza Genel Kurulu’nun 17.11.2009 gün ve 193/268 sayılı kararında da belirtildiği üzere, iddianamede tavsifi yapılan eylemlerin 5237 sayılı TCK.nun 142/2-e maddesindeki “bilişim sisteminin kullanılması suretiyle hırsızlık” suçunu oluşturacağı cihetle; iddianamedeki anlatıma, tavsifin ağırlığına, temyizin kapsamına, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesinin son fıkrası ve 6110 sayılı Kanun'un geçici 1. maddesinin 2. fıkrası ile 02.06.2011 tarih ve 27952 sayılı Resmi Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 12.05.2011 tarih ve 2011/1 sayılı kararına göre temyiz inceleme görevinin Yüksek 6. Ceza Dairesine ait olduğu anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet başsavcılığına TEVDİİNE, 02.04.2012 günü oybirliğiyle karar verildi.
