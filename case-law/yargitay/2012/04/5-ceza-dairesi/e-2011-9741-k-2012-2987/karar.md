@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2011/9741 E. , 2012/2987 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 3.000,00 TL APC ile mahkümiyetine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun kamunun güvenine karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan söz edilemeyeceği gözetilmeksizin "zararın karşılanmadığı" şeklindeki gerekçe ile sanık hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi, sanığın daha önceden kasıtlı suçtan adli sicil kaydı bulunduğundan ve bu haliyle sanık hakkındaki hükmün açıklanmasının geri bırakılması mümkün olmadığından; sanığın adli sicil kaydında gözüken erteli adli para cezasına ilişkin mahkümiyet ilamının kesinleşme tarihi itibariyle tekerrüre esas nitelikte olmasına rağmen, sanık hakkında tekerrür hükümleri uygulanmayarak seçimlik cezalardan hapis cezasının seçilmemesi, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmemesi ise aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Elektrik borcunun ödenmemesi nedeniyle sanığın işlettiği marketin elektriğinin 23/08/2007 tarihinde kesilerek mühürleme işleminin yapılmasından sonra 11/09/2007 tarihinde yapılan kontrolde mührün kırılarak elektrik kullanımına devam edildiğinin anlaşılması karşısında;
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/04/2012 tarihinde oybirliğiyle karar verildi.
