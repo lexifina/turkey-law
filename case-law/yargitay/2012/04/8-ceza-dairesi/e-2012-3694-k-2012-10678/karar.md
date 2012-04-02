@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2012/3694 E. , 2012/10678 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçunda kullanılan ...'ya ait silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle yapılan yargılama sonunda; müsadereye ilişkin verilen karara karşı temyiz talebinin CMK.nun 196/1. maddesi gereğince reddine dair (KIBRISCIK) Sulh Ceza Mahkemesinden verilen 08.03.2010 gün ve 2010/3 D.İş karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hak sahibi tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 07.02.2012 günü daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Suç konusu olmayıp, suçta kullanılmayan ve sahibi hakkında ceza davası açılmayıp bulundurulması, taşınması izne tabi bulunan eşyaların müsaderesine ilişkin sulh ceza hakimi tarafından CMK.nun 259. maddesi uyarınca verilen kararlar, duruşma yapılarak karar verilmesi yasa yolunu değiştirmeyeceğinden itiraza tabi olup, yerel mahkeme tarafından CMUK.nun 315. maddesi uyarınca temyiz isteminin reddine karar verilmesinde sonucu itibariyle bir isabetsizlik görülmediğinden hak sahibinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan temyiz dilekçesinin reddine ilişkin kararın (ONANMASINA), CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına 02.04.2012 gününde oybirliğiyle karar verildi.
