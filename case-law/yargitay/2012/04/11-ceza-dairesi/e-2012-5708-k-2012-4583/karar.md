@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5708 E. , 2012/4583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanı ve pasaport gibi belgelerde sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen 20.02.2007 tarihli kararın Tebligat Kanununun 21. maddesine göre tebliğ edildiği, ancak sanığın karar ve tebligat tarihi itibariyle Tekirdağ 2 Nolu F Tipi Cezaevinde başka suçtan tutuklu olması nedeniyle tebligatın geçersiz olduğu, sanığın 15.04.2009 ve 21.08.2009 tarihli dilekçelerinin temyiz istemine yönelik ve öğrenme üzerine süresinde olması nedeniyle Küçükçekmece 1. Asliye Ceza Mahkemesinin 07.06.2009 gün 2004/395 Esas 2007/126 Karar sayılı ek kararı kaldırılarak yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “nüfus cüzdanı ve pasaport gibi belgelerde sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.04.2012 gününde oybirliğiyle karar verildi.
