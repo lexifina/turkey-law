@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1376 E. , 2012/6329 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ...verilen 14.12.2010 günlü ve... sayılı hükmün temyizen incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+İlgisi nedeniyle; davalı vekili olarak temyiz talebinden feragat eden... dosyada vekaletnamesi bulunmayıp yetki belgesi ile davayı takip ettiği, yetki veren davalı vekillerinin feragat yetkisi bulunmasına rağmen yetki belgesinin feragat yetkisini içermediği anlaşılmakla; temyiz talebinden feragat yetkisini içeren yetki belgesi veya bu hususta yetkileri bulunan davalı vekillerinin temyizden feragat dilekçelerinin temini ile dosyaya eklendikten sonra gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, taraflar vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 02.04.2012 gününde oybirliğiyle karar verildi.
