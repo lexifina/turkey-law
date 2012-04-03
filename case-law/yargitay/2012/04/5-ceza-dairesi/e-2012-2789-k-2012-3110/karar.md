@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2789 E. , 2012/3110 K.
+
+"İçtihat Metni"Kaçakçılık Yasasına muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 17/10/2011 gün ve 2006/747 E. 2011/580 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
