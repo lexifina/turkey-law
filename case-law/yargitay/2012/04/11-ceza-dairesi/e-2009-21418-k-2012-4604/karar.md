@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21418 E. , 2012/4604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında "sahte fatura kullanmak "suçundan açılan kamu davasında; sanığın yetkilisi olduğu Papimeks Kırtasiye San. ve Tic. Ltd. Şirketine sahte fatura düzenlediği anlaşılan Selin Kağıt San. Tic. Ltd. Şti ortakları ... ve ... ile T.H. Mar-pa Kağıt Kırtasiye San. Tic. Ltd. Şti. müdürü Berhat Dilber haklarında düzenlenen vergi suçu raporlarına istinaden "sahte fatura düzenlemek" suçundan Bağcılar Cumhuriyet Başsavcılığı'na suç duyurusunda bulunulduğunun anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenebilmesi bakımından adı geçen şirket yetkilileri hakkında ne gibi bir işlem yapıldığı, suç duyurusunun akıbeti araştırılıp, dava açılmışsa ve delillerin birlikte değerlendirilmesi amacıyla olanak bulunması halinde dosyaların birleştirilmesi, aksi halde ilgili dosya suretlerinin celp edilerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin dosyaya intikali sağlanması dosyanın yeniden belirlenecek üç kişilik bilirkişi heyetine tevdi olunup sonucuna göre tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.04.2012 gününde oybirliğiyle karar verildi.
