@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2936 E. , 2012/3064 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'in yapılan yargılanması sırasında; Adana 1. Sulh Ceza Mahkemesi ile Adana 6. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 6. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 31/03/2011 gün ve 2011/31 E. 2011/82 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
