@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2805 E. , 2012/3091 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ayvalık 1. Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvalık 1. Asliye Ceza Mahkemesinin 19/10/2010 gün ve 2010/119 E. 2010/169 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
