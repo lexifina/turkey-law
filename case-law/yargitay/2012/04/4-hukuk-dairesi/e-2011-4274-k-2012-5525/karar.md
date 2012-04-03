@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/4274 E. , 2012/5525 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 16/10/2009 gününde verilen dilekçe ile tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 26/02/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, ...... diplomasındaki kişi ile nüfus kayıtlarındaki kişinin aynı kişi olduğunun tespiti istemine ilişkindir. Yerel mahkemece istem kabul edilmiş; karar, davalı idare tarafından temyiz olunmuştur.
+Davacı, ...... köyü ......undan 1986 yılında 4 numaralı diploma ile mezun olduğunu, soy isminin nüfus kayıtlarına göre ...... olduğunu, ancak, diploma kayıtlarında soy isminin o tarihte babası ile resmi nikahı bulunmayan annesinin kızlık soy ismi olan Baytak olduğunu belirterek, ...... diplomasındaki kişinin kendisi olduğunun tespitine karar verilmesini istemiş, davalı ise, iddianın kanıtlanması gerektiğini ileri sürmüştür.
+Yerel mahkemece, istemin kabulü ile anılan diplomadaki kişi ile davacının aynı kişi olduğunun tespitine karar verilmiştir.
+Kural olarak adli yargı yerinde idareyi belirli yönde işlem yapmaya zorlayıcı karar verilemez. Davada asıl istenen soy isme ilişkin diplomadaki yanlış kaydın iptalidir. Davacının her iki soy ismin aynı kişiye ait olduğunun tespitini istemiş olması asıl istemini ortadan kaldırmaz. Davacı, ...' na husumet yönelterek, kendisine ait diploma düzenlenirken soy isminin yanlış yazıldığını ileri sürerek, davalı İdare' nin yanlış işleminin düzeltilmesini istediğine göre böyle bir uyuşmazlığın çözüm yeri adli yargı olmayıp 2577 sayılı İdari Yargılama Usulü Yasası'nın 2/1-b maddesi gereğince kamu hukuku kuralları içerisinde inceleme yapacak olan idari yargı yeridir.
+Yerel mahkemece açıklanan olgular gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre, diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 03/04/2012 gününde oybirliğiyle karar verildi.
