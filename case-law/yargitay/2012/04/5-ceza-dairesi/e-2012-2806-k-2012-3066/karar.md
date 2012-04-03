@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2806 E. , 2012/3066 K.
+
+"İçtihat Metni"Dolandırıcılık ve iftira suçlarından sanık ...'ün yapılan yargılanması sırasında; Burhaniye Ağır Ceza Mahkemesiyle Edremit 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 27/12/2011 gün ve 2011/290 E. 2011/374 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
