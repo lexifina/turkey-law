@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/913 E. , 2012/3470 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, yönetim planına aykırı olarak bağımsız bölümde köpek beslenmesinin önlenmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı ... geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Gelen asilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Kat Mülkiyeti Yasası'nın 28. maddesine göre tüm kat maliklerini bağlayıcı sözleşme niteliğinde olan yönetim planında, bağımsız bölüm ve eklentilerinde kedi, köpek gibi hayvanların beslenmesi açıkça yasaklanmış ise bağımsız bölümde beslenen kedi ve köpek çevresine rahatsızlık vermemiş olsa dahi uyuşmazlık halinde mahkemece yönetim planının uygulanması zorunludur.Yönetim planının 9/e maddesinde kat malikleri kurulunca müsaade edilmedikçe anataşınmazın bağımsız bölüm, eklenti ve ortak yerlerinde kedi ve köpek beslenmesi yasaklanmış olduğundan davanın kabulü ile köpeğin bağımsız bölümden uzaklaştırılmasına karar verilmesinde bir isabetsizlik görülmemiştir.
+Ancak;
+Kat Mülkiyeti Kanunu'nun 33. maddesi gereğince karar gereğinin yerine getirilmesi için davalıya uygun bir süre verilmesi gerektiğinin dikkate alınmaması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın 1 numaralı hüküm fıkrasının sonuna "karar gereğinin yerine getirilmesi için davalıya 30 gün süre verilmesine" sözcükleri ilave edilmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 03.04.2012 gününde oybirliğiyle karar verildi.
