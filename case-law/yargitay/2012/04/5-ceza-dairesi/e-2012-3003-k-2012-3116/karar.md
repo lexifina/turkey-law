@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3003 E. , 2012/3116 K.
+
+"İçtihat Metni"5683 sayılı Yasaya muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesiyle Aralık Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aralık Sulh Ceza Mahkemesinin 23/08/2011 gün ve 2011/429 E. 2011/742 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
