@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/19627 E. , 2012/4632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1- Şikayetçi Akbank vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+Sanık ... hakkında Akbank adına düzenlenmiş sahte kredi kartını kullanarak haksız yarar sağlamak suçundan açılan kamu davasına usulüne uygun şekilde katılma isteminde bulunup bu sıfatı kazanmayan şikâyetçi Akbank A.Ş'nin temyize yetkisi bulunmadığı anlaşıldığından, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca şikayetçi adına vekilinin vaki temyiz isteminin REDDİNE,
+2- Katılan ... Telekom A.Ş vekili ve sanık ... ile sanık ... müdafiinin sanıklar hakkında kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu kurumunu dolandırmak ve bankayı vasıta olarak kullanmak suretiyle dolandırıcılık” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 31.07.2002 ve 11.02.2004 tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış katılan ... Telekom A.Ş vekili ile sanık ... ve sanık ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.04.2012 tarihinde oybirliğiyle karar verildi
