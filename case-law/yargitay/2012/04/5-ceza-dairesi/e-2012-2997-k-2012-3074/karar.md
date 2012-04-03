@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2997 E. , 2012/3074 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Uşak Ağır Ceza Mahkemesi ile Uşak 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 3. Asliye Ceza Mahkemesinin 13/09/2011 gün ve 2009/661 E. 2011/361 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
