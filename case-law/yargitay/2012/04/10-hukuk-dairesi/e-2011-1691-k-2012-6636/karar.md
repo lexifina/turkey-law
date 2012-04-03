@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/1691 E. , 2012/6636 K.
+
+"İçtihat Metni" ... adına Av.... ile 1- ... adına ... 2- ... arasındaki dava hakkında.... tarafından verilen 03.11.2010 günlü ve... sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün, davalı ...'ya ... adresinde tebliğ edildiği anlaşılmıştır.
+Türk Medeni Kanun’un 407. maddesi gereği bir yıl ve daha fazla hürriyeti bağlayıcı cezaya mahkum olan her ergine vasi tayini gerekir. Davalının hükümlülük süresi, şartla ve bihakkın tahliye tarihleri araştırılarak, davalıya vasi tayini gerekli olup olmadığı saptanarak, vasi tayininin gerekli olduğunun belirlenmesi halinde, gerekçeli kararın vasisine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçiçi 3. maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanunun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.04.2012 gününde oybirliğiyle karar verildi.
