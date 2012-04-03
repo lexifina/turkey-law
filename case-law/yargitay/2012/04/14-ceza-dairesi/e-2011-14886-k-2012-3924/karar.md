@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/14886 E. , 2012/3924 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ... ile kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Kanuna aykırılık suçlarından sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetlerine dair Kozan Ağır Ceza Mahkemesinden verilen 15.05.2009 gün ve 2009/31 Esas, 2009/81 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükmolunan cezaların miktarına göre sanıklar müdafilerinin duruşmalı inceleme istemlerinin 5320 sayılı Kanunun 8/1 maddesi de gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar ..., ..., ... ile ... haklarında verilen mahkumiyet hükümlerinin temyiz incelenmesinde,
+Delillerle iddia ve savunma, duruşma göz önüne alınarak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin ONANMASINA,
+Sanık ... hakkında verilen mahkûmiyet hükmüne yönelik temyiz incelemesine gelince;
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP)'tan alınan nüfus kayıt örneğine göre hükümden sonra sanık ...'nin 13.05.2011 tarihinde öldüğü anlaşılmakla, hükmün 5320 sayılı Kanunun 8/1 maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık ... hakkındaki kamu davasının 5237 sayılı TCK.nın 64 ve CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 03.04.2012 tarihinde oybirliğiyle karar verildi.
