@@ -1,0 +1,7 @@
+4. Ceza Dairesi 2012/5911 E. , 2012/7736 K.
+
+"İçtihat Metni"
+Yargıtay Cumhuriyet Başsavcılığının 13.02.2012 tarih ve 2012/166403 sayılı yazısıyla, görevi yaptırmamak için direnme ve görevliye hakaret suçlarından sanık Alp Eren Kazak hakkında Dairemizce verilen 10/02/2012 tarih ve 2009/20385-282 esas ve karar sayılı kararın karar başlığında ve hükmün sonuç kısmında "..." olarak yanlış yazılan sanık adındaki maddi hatanın "Alp Eren Kazak" biçiminde düzeltilmesi talep olunmuştur.
+5320 sayılı CYY. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1 maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 10/07/2009 tarih ve 2007/166403 sayılı tebliğnamesiyle, Dairemize gönderilen Korkuteli Asliye Ceza Mahkemesinin 22/02/2007 tarih ve 2006/129-2007/19 sayılı kararının onanmasına karar verildiği, ancak anılan ilamda sanık "Alp Eren Kazak'ın" adının yazım yanılgısı sonucu “...” olarak yazıldığı anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının istemi yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi uyarınca, Dairemizin 10/02/2/12 gün ve 2009/20385-2012/282 sayılı ilamın karar başlığı ve hüküm kısmında yer alan ve "..." olarak yazılan sanık adının "Alp Eren Kazak" biçiminde DÜZELTİLMESİNE, 03.04.2012 tarihinde oybirliğiyle karar verildi.
