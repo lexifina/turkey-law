@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2011/7755 E. , 2012/9002 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1- Sanık ... hakkında; Beraat
+2- Sanıklar ... ve ... hakkında; 2863sayılı Kanunun 65/b, TCK' nın 62/1, 51/1-2-3, 53/1 maddeleri uyarınca mahkumiyet, erteleme,
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...'un beraatine, sanıklar ... ve ...'un mahkumiyetlerine ilişkin hükümler sanıklar ... ve ... müdafileri ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ...'un beraatine ilişkin hükme yönelik katılan vekilinin temyiz isteminin incelenmesinde;
+Yapılan yargılama sonunda yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu, sanığın üzerine atılı suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA,
+2- Sanık ...'un mahkumiyetine ilişkin hükme yönelik sanık müdafinin temyiz isteminin incelenmesinde ise;
+01/04/2012 günü UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 06/03/2010 tarihinde vefat ettiği anlaşılmakla, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca bu sebeple BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanığın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nın 64. maddesi uyarınca DÜŞMESİNE,
+3- Sanık ...'un mahkumiyetine ilişkin hükme yönelik sanık müdafinin temyiz isteminin incelenmesine gelince;
+Dosya içerisinde bulunan 19/03/2007 tarihli bilirkişi raporunda, sanığın, 1. derece doğal sit alanında en son 2000 yılında inşai fa...yette bulunduğu belirtilmekle, suç tarihi olarak 2000 yılı esas alınmak suretiyle yapılan incelemede;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtim... bulunmayan eylem 2863 sayılı Kanunun 65/b maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2. maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı h...nde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 2000 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş ve 5271 sayılı CMK'nın 223/9. maddesindeki şartların da oluşmadığı anlaşılmakla, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
