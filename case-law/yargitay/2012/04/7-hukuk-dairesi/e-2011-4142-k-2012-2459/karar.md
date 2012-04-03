@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4142 E. , 2012/2459 K.
+
+"İçtihat Metni"
+1-Dava konusu taşınmazların tespitlerine esas alınan tapu kayıtlarının oluştuğu Asliye Hukuk Mahkemesi’nin 23.01.2002 tarih 2000/33-2002/3 E-K. sayılı dosyasının mahkemesinden getirtilerek dosyaya konulması,
+2-Adlarına tescil hükmü kurulan ... ... (... ve ...’dan olma 1915 doğumlu), ... ... (... ve ...’ten olma 1912 doğumlu), ... ... (... ve ...’den olma 1926 doğumlu) ile davalılar ... ve ...’ın miras bırakanları ... ve ...’nin verasete esas açık kayıtları ile ismi belirtilen bu kişilerin kök miras bırakanları olduğu belirtilen ... (... ...)’in verasete esas açık nüfus kayıtlarının Nüfus Müdürlüğü’nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.04.2012 gününde oybirliği ile karar verildi.
