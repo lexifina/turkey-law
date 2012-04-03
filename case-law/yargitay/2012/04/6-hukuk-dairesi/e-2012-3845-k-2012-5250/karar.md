@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3845 E. , 2012/5250 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, konut ihtiyacı sebebiyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir.
+Dava, davacılardan ...'nın konut ihtiyacı için açılmıştır. Davalı, ihtiyacın samimi olmadığını, dava konusu kiralanananın satılmak istendiğini, satılmak için ilanlar verildiğini, davanın reddini savunmuştur. Yargılama sırasında dinlenen davacı tanıkları da 27.04.2011 günlü celsede, dava konusu kiralananın satışı için emlakçıya verildiğini, kiracısının çıkmadığı için kiralananın satılamadığını beyan etmişler ve davalı savunmasını doğrulamışlardır.
+Temyiz aşamasında, davacı vekili tarafından dosyaya ibraz olunan 25.01.2012, davalı vekili tarafından sunulan, 27.02.2012 günlü dilekçelerden, dava konusu kiralananın hükmün kesinleşmesinden önce, 15.08.2011 tarihinde dava dışı üçüncü kişi Muhittin Balkaş'a satıldığı, bilaharede yeni malikin talebi ile kiralananın davalı tarafça tahliye edildiği anlaşılmaktadır.
+Davalı vekili, hükmü temyiz ederken, yargılamadaki savunmasını tekrarlayarak ihtiyacın gerçek, samimi ve zorunlu olmadığını, kiralananın ihtiyaca tahsis edilmeyip, satışa sunulduğunu, bu sebeple hükmün bozulmasını talep etmiştir. Davacıların dava konusu kiralananı, yargılama aşamasında satışa sunmaları ve dava neticesinde kiracı içinde iken üçüncü kişiye satmaları sebebiyle, davaya konu konut ihtiyaçlarının gerçek, samimi ve zorunlu olmadığının kabulü gerekir. Bu durumda mahkemece, tahliyenin konusu kalmadığından bu konuda karar verilmesine yer olmadığına karar verilmesi için hükmün bozulması gerekmiştir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 03.04.2012 tarihinde oybirliğiyle karar verildi.
