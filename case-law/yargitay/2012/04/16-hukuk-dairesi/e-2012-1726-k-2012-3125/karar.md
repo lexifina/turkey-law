@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1726 E. , 2012/3125 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA 4. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi ve bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu sanığın kayıtlı olduğu Kalekapı Vergi Dairesi Müdürlüğünden vergi beyannamelerinin örnekleri istenilerek ve bildirilen adreste de ticareti terk edip etmediği yönünde zabıta araştırması yaptırılarak sonucuna göre sanığın hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün isteme aykırı olarak BOZULMASINA, 03.04.2012 gününde oybirliği ile karar verildi.
