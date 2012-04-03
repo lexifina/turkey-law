@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/6374 E. , 2012/2414 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 27.03.2012 günü belirlenen saatte aleyhine temyiz istenilen ... vekili Av.... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Renault Mais Motorlu Araçlar İmal ve Satış A.Ş.'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 624,60 TL harcın mahsubu ile eksik ödenen 1.617,30 TL harcın davalı taraftan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davacı taraf yararına takdir ve tespit olunan 900,00 TL vekâlet ücretinin davalı taraftan alınarak davacı tarafa verilmesine, 03.04.2012 gününde oybirliği ile karar verildi.
