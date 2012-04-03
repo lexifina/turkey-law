@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2952 E. , 2012/3100 K.
+
+"İçtihat Metni"466 sayılı Yasaya muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; Kadıköy 1. Ağır Ceza Mahkemesiyle Üsküdar 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Üsküdar 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 1. Ağır Ceza Mahkemesinin 10/10/2011 gün ve 2011/299 E. 2011/263 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
