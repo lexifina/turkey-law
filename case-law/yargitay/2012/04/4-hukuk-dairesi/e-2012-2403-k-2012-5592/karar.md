@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/2403 E. , 2012/5592 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 30/06/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 15/12/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 03/04/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... adına gelen olmadı, karşı taraftan davacı ... vekili Avukat ...... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre tarafların yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve davacı yararına takdir olunan 900.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 12.300,00 TL'sinin davalı ...'a, 21.15 TL'sinin de davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 03/04/2012 gününde oybirliğiyle karar verildi.
