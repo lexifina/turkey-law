@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/3783 E. , 2012/5557 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 30/01/2012 gün ve 2010/13086-2012/1049 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalılardan ... vekili Avukat ... tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davalının aşağıdaki bendin kapsamı dışında kalan karar düzeltme talepleri reddedilmelidir.
+2-Davalının diğer karar düzeltme isteğine gelince:
+Dava, ...... kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiş ve dairemizin 30.01.2012 tarih ve 2010\13086-2012\1049 sayılı ilamı ile onanmıştır.
+Davalının karar düzeltme istemi üzerine dosya yeniden incelenmiştir. ... genel bütçeye bağlı bir kuruluş olarak Harçlar Kanunu uyarınca harçtan muaftır. Mahkemece adı geçen davalının harçla yükümlü tutulmuş olması yanlış ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir. Ancak karar onanmış bulunduğundan karar düzeltme istemi HMUK'nun 440-442 maddeleri uyarınca kabul edilmeli ve onama kararı kaldırılarak karar gösterilen nedenle düzeltilerek onanmalıdır.
+SONUÇ: Davalının karar düzeltme isteğinin (2) sayılı bentte gösterilen nedenle kabulü ile dairemizin onama kararı kaldırılarak mahkeme kararının hüküm fıkrasında karar harcına ilişkin 3. bentte yer alan '....davalı ... ve davalı ...'den müştereken müteselsilen tahsiline...' ibaresi çıkartılarak yerine “davalı ... Meralden tahsiline' biçimindeki sözcük dizisinin yazılması suretiyle kararın düzeltilmiş bu biçimiyle ONANMASINA, davalının diğer karar düzeltme isteklerinin (1) sayılı bentte açıklanan nedenlerle reddine 03/04/2012 gününde oybirliğiyle karar verildi.
