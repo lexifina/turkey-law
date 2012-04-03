@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/3663 E. , 2012/4616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanığın 213 sayılı Vergi Usul Kanunun 359/b-1; 5237 sayılı TCK'nun 62/1, 51, 53. maddeleri gereği 15 ay hapis cezası ile cezalandırılmasına, ertelemeye ve belli hakları kullanmaktan yoksun bırakılmasına dair
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suçun 01.06.2005 tarihinden önce işlenmesi nedeniyle suç tarihinde yürürlükte bulunan 765 sayılı Türk Ceza Kanununda hak yoksunluğunun bulunmaması ve cezanın ertelenmesi halinde deneme süresi içerisinde suç işlenmediği takdirde, anılan Yasanın 95. maddesi uyarınca "mahkûmiyetin vaki olmamış" sayılmasına karar verileceği, 5237 sayılı TCK’nun 51. maddesine göre ise "denetim süresi yükümlülüklere uygun ve iyi halli olarak geçirildiği takdirde ceza infaz edilmiş" sayılacağından, 765 sayılı TCK ve 647 sayılı Yasa hükümlerinin sanığın lehine olduğu gözetilmeden, lehe hükmün hatalı belirlenmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 2. paragrafında yer alan "TCK’nun 62.", 4. paragrafında yer alan "TCK’nun 51" ibareleri yerine "765 sayılı TCK’nun 59 ve 647 sayılı Yasanın 6." maddesi ibarelerinin yazılması ile 4. paragrafın “ertelenmesine” ibaresinden sonra gelen bentleri ile 5. paragrafların tümünün hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.04.2012 gününde oybirliğiyle karar verildi.
