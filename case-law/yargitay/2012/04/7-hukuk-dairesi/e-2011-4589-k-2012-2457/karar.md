@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4589 E. , 2012/2457 K.
+
+"İçtihat Metni"
+1-Dava dosyası ile birleşen Kadastro Mahkemesinin 2007/69 Esas sayılı dava dosyasında davacı ... adına dava açan Av. ... ...'ın davacı-davalı ...'a ait vekaletnamesinin dosyada bulunmadığı anlaşılmakla adı geçen vekilin ...'a ait vekaletnamesinin dosyaya konulması,
+2-Dava konusu 124 ada 48 parsel sayılı taşınmazın tutanak aslı ve dayanağı belgelerin Kadastro Mahkemesinin 2008/5 esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, tutanak aslı mahkemeye gönderilmiş ise tutanak aslının içinde bulunduğu dava dosyası tespit edilerek tespit edilecek dosyanın iş bu dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.04.2012 gününde oybirliği ile karar verildi.
