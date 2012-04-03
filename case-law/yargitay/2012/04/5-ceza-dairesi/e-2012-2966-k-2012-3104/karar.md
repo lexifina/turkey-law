@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2966 E. , 2012/3104 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Şanlıurfa 5. Asliye Ceza Mahkemesi ile Ankara 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 5. Asliye Ceza Mahkemesinin 19/09/2011 gün ve 2011/727 E. 2011/518 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
