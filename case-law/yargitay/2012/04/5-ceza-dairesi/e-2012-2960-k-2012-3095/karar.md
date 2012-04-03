@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2960 E. , 2012/3095 K.
+
+"İçtihat Metni"Askerlikten kurtulmak için hile yapmak suçundan sanık ...'nün yapılan yargılanması sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Asliye Ceza Mahkemesinin 28/07/2011 gün ve 2007/491 E. 2011/623 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
