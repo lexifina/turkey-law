@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/1591 E. , 2012/6631 K.
+
+"İçtihat Metni"... 2-... adlarına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 04.11.2010 günlü ve ... sayılı hükmün temyizen incelenmesi taraflar vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1-Davalılar adına duruşmaları takip eden Av. ...'a, davalılar tarafından verilmiş vekâletname aslı veya onaylı örneği dosya içeriğinde bulunmadığından; kesin süre içeren muhtırayla, anılan avukattan vekaletname ibrazı istenerek, bu konudaki işlem eksiği giderilerek,
+2-Davacı Kurum vekili tarafından ibraz edilen peşin sermaye değeri hesaplama tablolarından hak sahiplerine ödenen ilk peşin sermaye değerli gelir miktarının ne kadar olduğunun tespit edilememesi sebebiyle, anılan hak sahiplerine ödenen ilk peşin sermaye değerli gelir miktarlarını gösteren tabloların Kurumdan getirtilerek, eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.01.2012 gününde oybirliği ile karar verildi.
