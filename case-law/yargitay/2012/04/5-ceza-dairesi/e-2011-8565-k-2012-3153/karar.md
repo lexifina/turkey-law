@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2011/8565 E. , 2012/3153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinden önce kasıtlı suçtan mahkümiyeti bulunan sanık hakkında 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nın 231. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması” kararı verilemeyeceği kabul edilerek yapılan incelemede;
+5237 sayılı TCK'nın 58/3. maddesinin “Tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur” hükmü uyarınca adli sicil kaydına nazaran mükerrir olan sanık hakkında hapis cezasının tercih edilmesi ve tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından, 5237 sayılı TCK'nın 61/9. maddesinde belirtilen “adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da, hapis cezasının üst sınırından fazla olamaz”, şeklindeki düzenlemenin 19/12/2006 tarihinde 5560 sayılı Kanunla yürürlüğe girdiği, bu tarihten önceki seçimlik cezalarda temel adli para cezasının alt sınırının 5237 sayılı TCK'nın 52/2. maddesi uyarınca 5 gün olduğu gözetilmeden ve yeterli teşdit gerekçesi gösterilmeksizin temel cezanın 180 gün karşılığı adli para cezası olarak belirlenmesi ise Yargıtay Ceza Genel Kurulu'nun dairemizce de belimsenen 04/03/2008 gün ve 2008/6-47, 2008/43 sayılı Kararında vurgulandığı gibi yanılgılı uygulama nedeniyle bir kez daha sanık lehine atıfet tanınamayacağından bu hususlar bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözününde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 03/04/2012 tarihinde oybirliğiyle karar verildi.
