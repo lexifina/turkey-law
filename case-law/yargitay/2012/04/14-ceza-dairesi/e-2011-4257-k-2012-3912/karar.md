@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/4257 E. , 2012/3912 K.
+
+"İçtihat Metni"
+Reşit mağdureyi zorla kaçırıp alıkoyma ve mesken masuniyetini ihlal suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Niğde Ağır Ceza Mahkemesinden verilen 11.06.2007 gün ve 2006/142 Esas, 2007/151 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nın 231. maddesindeki hükmün açıklanmasının geri bırakılması için sanığın suç işlemeyeceği hususunda mahkemede olumlu bir kanaat oluşması gerektiği, dosya içerigine göre mahkemece sanıklarla ilgili değerlendirmede böyle bir olumlu kanaatin oluşmadığı anlaşıldığından ve bu nedenlerle de hükmün açıklanmasının geri bırakılmasının uygulama imkanı bulunmadığından bu husus bozma nedeni yapılmamıştır.
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafii ve katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.04.2012 tarihinde oybirliğiyle karar verildi.
