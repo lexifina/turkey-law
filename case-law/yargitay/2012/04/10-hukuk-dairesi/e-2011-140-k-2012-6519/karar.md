@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/140 E. , 2012/6519 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ....arafından verilen 30.03.2010 günlü ve ... sayılı hükmün, taraflar avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-18.08.2010 tarihli temyiz talebinin reddine ilişkin ek karara dayanak kılınan, davacı Kurumun 07.05.2010 tarihli temyiz talebinden feragat dilekçesinin eklenmesi,
+2-18.08.2010 tarihli temyiz talebinin feragat nedeniyle reddine ilişkin ek kararın davacı Kurum avukatına yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatı ile davalı işveren avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 03.04.2012 gününde oybirliğiyle karar verildi.
