@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2982 E. , 2012/3098 K.
+
+"İçtihat Metni"Karşılıksız çek düzenlemek suçundan sanık ...'un yapılan yargılanması sırasında; Adana 2. Sulh Ceza Mahkemesiyle Adana 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Sulh Ceza Mahkemesinin 03/05/2011 gün ve 2010/1774 E. 2011/1140 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/04/2012 tarihinde oybirliğiyle karar verildi.
