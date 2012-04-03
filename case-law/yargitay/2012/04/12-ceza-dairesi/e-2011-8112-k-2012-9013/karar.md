@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/8112 E. , 2012/9013 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 1- Her iki sanık hakkında; Beraat
+2- Adli Emanette kayıtlı eşyaların sahibine iadesi
+
+2863 Sayılı Kanuna Aykırılık suçundan sanıkların beraatlerine ilişkin hüküm mahalli C. Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 20/10/2009 gün ve 89/243 sayılı kararında belirtildiği üzere; davaların gereksiz yere uzamasını engellemek amacıyla ihdas edilen ve toplanan delillere göre mahkumiyet dışında bir karar verilmesi gereken hallerde, sorgu yapılmadan davanın bitirilmesine imkan sağlayan, 5271 sayılı CMK'nın 193/2 maddesinin “sanık hakkında, toplanan delillere göre mahkumiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir” hükmünün aynı Kanunun 223. maddesinin 9. fıkrasındaki, “derhal beraat kararı verilebilecek hallerde, durma, düşme veya ceza verilmesine yer olmadığı kararı verilemez” hükmü ile bir bağlantısı bulunmadığı anlaşılmakla, tebliğnamedeki mahkemece sanık ...'in savunması alınmaksızın beraat kararı verilmesi sebebiyle hükmün bozulmasını öneren düşünceye iştirak edilmemiştir; ancak,
+Dava konusu eserler üzerinde üniversitelerin arkeoloji ve sanat tarihi kürsülerine mensup öğretim üyelerinden oluşan bilirkişi kuruluna inceleme yaptırılarak, hali hazır durumu itibariyle bilim, kültür, din veya güzel sanatlarla ilgileri, 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları olup olmadıkları, tasnif ve tescile tabi olup olmadıkları, bildirim zorunluluğu olan eserlerden olup olmadıklarının tespit edilmesi ve sonucuna göre, sanıkların hukuki durumlarının takdir ve tayini gerekirken, Müze Müdürlüğü çalışanı olan arkeolog bilirkişilerin, söz konusu eserlerin 2863 sayılı Kanun kapsamında olduğuna dair raporları dahi göz ardı edilerek, atılı suçun yasal unsurlarının oluşmadığı gerekçesiyle sanıkların beraatlerine karar verilmesi,
+Kanuna aykırı olup, mahalli C. Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 03/04/2012 tarihinde oybirliğiyle karar verildi.
