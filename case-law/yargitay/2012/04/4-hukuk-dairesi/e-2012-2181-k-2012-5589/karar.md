@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/2181 E. , 2012/5589 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... (......) tarafından, davalı ... mirasçıları ... ve diğerleri aleyhine 28/09/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 28/07/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı ve davalı ... mirasçıları vekilleri taraflarından süresi içinde istenilmekle, daha önceden belirlenen 03/04/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacı bakanlık vekili Avukat Ulviye Sarp geldi, karşı taraftan davalılar adlarına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacı bakanlık yararına takdir olunan 900,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 03/04/2012 gününde oybirliğiyle karar verildi.
