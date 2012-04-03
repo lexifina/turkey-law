@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2010/6605 E. , 2012/4334 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma, mala zarar verme
+Hüküm : 1- TCK’nın 220/7, 314/3. maddeleri delaletiyle 314/2, 62/1, 53/1-2-3, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet 2- 3713 sayılı Kanunun 7/2, TCK’nın 62/1, 53/1-2-3. maddeleri uyarınca mahkumiyet 3- TCK’nın 152/1-a, 62/1, 53/1-2-3, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet 4- TCK’nın 151/1, 62/1, 52/4, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 58/9. maddesi infaz rejimi ile ilgili olup kazanılmış hak oluşturmayacağı da gözetilerek, silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma ve örgüt faaliyeti çerçevesinde mala zarar verme suçlarından mahkumiyetine karar verilen sanık hakkında anılan maddenin uygulanması konusunda her zaman bir karar verilmesi mümkün görülmüş, suç adının "silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme " yerine, gerekçeli karar başlığında ve hüküm kısmında "silahlı terör örgütüne yardım" olarak, yine hüküm kısmında kanun maddesinin "220/6" maddesi yerine "220/7" olarak yazılması sonuca etkili görülmemiş, 150 gün adli para cezasının miktar olarak para cezasına çevrilirken 100 gün olarak gösterilmesi ve uygulama maddesinin gösterilmemesi mahallinde giderilebilir eksiklik olarak görülmüştür.
+
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.04.2012 tarihinde oybirliğiyle karar verildi.
