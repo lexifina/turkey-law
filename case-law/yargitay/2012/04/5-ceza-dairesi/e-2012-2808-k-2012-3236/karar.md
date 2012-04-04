@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2808 E. , 2012/3236 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının kullanılması suretiyle haksız yarar sağlama suçundan sanık ... ve ...'nin yargılanmaları sırasında; Burhaniye Ağır Ceza Mahkemesi ve Edremit 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 3. Asliye Ceza Mahkemesinin 14/12/2010 gün ve 2010/564 E. 2010/495 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
