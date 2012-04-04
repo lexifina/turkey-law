@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2818 E. , 2012/3209 K.
+
+"İçtihat Metni"Silahla tehdit, hırsızlık, mala zarar verme, konut dokunulmazlığını bozma ve birden fazla kişiyle tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Aydın 1. Ağır Ceza Mahkemesiyle Aydın 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 3. Asliye Ceza Mahkemesinin 03/11/2011 gün ve 2011/396 E. 2011/514 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
