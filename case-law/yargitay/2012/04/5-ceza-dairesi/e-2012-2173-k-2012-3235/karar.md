@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2173 E. , 2012/3235 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yargılanması sırasında; Isparta Ağır Ceza Mahkemesi ile Konya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 18/07/2011 gün ve 2011/235 E. 2011/215 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
