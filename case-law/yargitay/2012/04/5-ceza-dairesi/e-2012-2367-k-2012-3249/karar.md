@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2367 E. , 2012/3249 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 4. Ağır Ceza Mahkemesi ve Mersin 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 7. Asliye Ceza Mahkemesinin 09/06/2011 gün ve 2009/608 E. 2011/471 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
