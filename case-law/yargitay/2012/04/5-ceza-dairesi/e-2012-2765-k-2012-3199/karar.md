@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2765 E. , 2012/3199 K.
+
+"İçtihat Metni"Neticesi sebebiyle ağırlaşmış yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Birecik Asliye Ceza Mahkemesi ile Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Birecik Asliye Ceza Mahkemesinin 05/05/2011 gün ve 2010/85 E. ve 2011/161 K. nolu görevsizlik kararının itirazen Şanlıurfa 3. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Şanlıurfa ilinde birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken bir görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
