@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3019 E. , 2012/3207 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanık ...'nin yapılan yargılanması sırasında; Akşehir Ağır Ceza Mahkemesiyle Ilgın Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ilgın Asliye Ceza Mahkemesinin 15/09/2011 gün ve 2011/94 E. 2011/214 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
