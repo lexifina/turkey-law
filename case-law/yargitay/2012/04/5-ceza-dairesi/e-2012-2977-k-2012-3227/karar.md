@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2977 E. , 2012/3227 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 43. Asliye Ceza Mahkemesi ile Terme Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Terme Asliye Ceza Mahkemesinin 08/06/2011 gün ve 2011/262 E. 2011/311 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
