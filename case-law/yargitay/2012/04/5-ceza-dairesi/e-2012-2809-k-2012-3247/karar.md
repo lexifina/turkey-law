@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2809 E. , 2012/3247 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanık ... ve suç ortaklarının yargılanmaları sırasında; İzmir 10. Asliye Ceza Mahkemesi ve Demirci Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Demirci Asliye Ceza Mahkemesinin 26/07/2011 gün ve 2011/96 E. 2011/158 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
