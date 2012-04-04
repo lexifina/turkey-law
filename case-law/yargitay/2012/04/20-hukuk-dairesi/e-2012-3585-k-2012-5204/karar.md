@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/3585 E. , 2012/5204 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+10.04.2008 tarihinde yapılan kadastro sırasında ... köyü 149 ada 15 ve 18 sayılı sırasıyla 2.856,95 m2 ve 505,55 m2 yüzölçümündeki taşınmazlar, ...’nin zilyetliğinde olduğu, taşınmazlar, hakkında kadastro mahkemesinde 2008/3 esas sayılı dava dosyası bulunduğundan söz edilerek tutanak asılları cinsi ve malik hanesi açık olarak kadastro mahkemesine gönderilmek üzere 3402 sayılı Yasanın 5. maddesi uyarınca tespit edilmişlerdir.
+Davacı ... Yönetimi 25.02.2008 tarihli dilekçe ile Hazineyi taraf göstererek dava dilekçesine ekli krokide işaretlenen taşınmazların orman sayılan yerlerden olduğu, orman niteliği ile Hazine adına tapuya tescillerine karar verilmesi istemiyle kadastro mahkemesinde 2008/3 esas sayılı davayı açmıştır. Mahkemece, dava edilen tüm taşınmazların tutanak asılları, orman kadastrosuna itiraz dosyası ile birleştirilip taşınmazların zilyetleri davaya dahil edilmiştir. Daha sonra 149 ada 15 ve 18 sayılı taşınmazlara ilişkin dava ayrılarak yukardaki esasa kayıt edildikten sonra davanın kısmen kabulüne, dava konusu 149 ada 15 parselin kadastro tespitinin iptal edilerek orman ve fen bilirkişi tarafından ortak düzenlenen krokili raporda (A) ile işaretlen bölümünün orman niteliği ile Hazine adına, (B) ile işaretlenen kesiminin fındık bahçesi ile 149 ada 18 parselin tamamının meyve bahçesi niteliği ile davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 149 ada 18 sayılı taşınmazın tamamı, 149 ada 15 sayılı taşınmazın (B) ile işaretlenen kesimi yönünden temyiz edilmiştir.
+Dava orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 sayılı Yasanın 5304 sayılı Yasayla değişik 4. maddesine göre yapılıp kesinleşmeyen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye uzman bilirkişi raporuna eski tarihli memleket haritası ve hava fotoğraflarına dayalı olarak yapılan uygulama ve araştırma sonucu temyize konu 149 ada 18 sayılı taşınmazın tamamının ve 149 ada 15 sayılı taşınmazın (B) ile işaretlenen kesiminin orman sayılmayan yerlerden olduğu anlaşıldığına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/04/2012 günü oybirliğiyle karar verildi.
