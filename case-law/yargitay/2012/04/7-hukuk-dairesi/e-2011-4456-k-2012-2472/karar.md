@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4456 E. , 2012/2472 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin sair temyiz itirazları yerinde değildir.
+Ne var ki, dava konusu taşınmazın 1.derece doğal sit alanında kaldığı belirlendiği halde bu konuda hüküm kurulmaması isabetsiz, davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde isede yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hükmün 2. paragrafının sonuna gelecek şekilde "taşınmazın 1.derece doğal sit alanında kaldığının tapu kütüğün beyanlar hanesine yazılmasına” sözlerinin eklenmesine, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından ve Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.04.2012 gününde oybirliği ile karar verildi.
