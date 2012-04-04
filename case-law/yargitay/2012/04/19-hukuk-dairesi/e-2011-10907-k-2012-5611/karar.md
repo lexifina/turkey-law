@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/10907 E. , 2012/5611 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; dava dışı ... Gıda Ltd.Şti.'nin dava dışı Şekerbank'dan kullandığı, kredinin teminatını oluşturmak üzere müvekkiline ait taşınmaz üzerinde anılan banka yararına ipotek tesis edildiğini, dava dışı kredi borçlusu şirket ve müvekkilinin gerekli ödemeleri yaparak bankaya herhangi bir borcu kalmadığı halde bankanın kredi alacağı bulunduğundan bahisle davalılardan yaptığı tahsilat karşılığında ipotek hakkını davalılara temlik ettiğini, bu temlik üzerine davalılarca müvekkili aleyhine ipoteğin paraya çevrilmesi yoluyla takip yapıldığını, müvekkilinin haberi dahi olmadan taşınmazın satış aşamasına geçildiğini, yapılan temlikin usulsüz olduğunu ve temlik sırasında bankanın temlike konu bir alacağının da bulunmadığını belirterek ipotek kaydının fekkine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili; davanın reddine karar verilmesini istemiştir.
+Mahkemece; benimsenen bilirkişi raporu doğrultusunda ipoteğe konu temlik işleminin yapıldığı sırada dava dışı bankanın herhangi bir kredi alacağı bulunmadığının saptandığı ve yargılama esnasında ipoteğin fekki işleminin gerçekleştiği gerekçesiyle konusu kalmayan dava hakkında karar verilmesine yer olmadığına hükmedilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davaya konu edilen ipoteğin yargılama sırasında kaldırılmış olduğunun kabul edilmesine göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.04.2012 gününde oybirliğiyle karar verildi.
