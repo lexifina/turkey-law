@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/2536 E. , 2012/3966 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan sanıklar ... ve ... ile kişiyi hürriyetinden yoksun kılmaya teşebbüs ve genel güvenliğin kasten tehlikeye sokulması suçlarından sanık ...'ün yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Bafra Asliye Ceza Mahkemesinden verilen 24.07.2007 gün ve 2006/550 Esas, 2007/306 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar ..., ... ve ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenip gereği düşünüldü:
+Katılanlar ..., ... ve ...'ın 24.09.2007 havale tarihli dilekçe ile sanık ... hakkında genel güvenliğin kasten tehlikeye sokulması suçundan kurulan beraat hükmünü de temyiz ettikleri, ancak tebliğnamede bu temyiz talepleri hakkında bir görüş bildirilmediği anlaşıldığından, anılan noksanlık giderilip ek tebliğname düzenlenmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2012 tarihinde oybirliğiyle karar verildi.
