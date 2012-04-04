@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2012/3835 E. , 2012/5298 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 09/03/2010 tarih ve 2009/167-2010/41 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dairemizin bozma kararı üzerine mahkemece verilen direnme kararı Yargıtay Hukuk Genel Kurulu tarafından incelenmiş ve verilen kararın yeni hüküm niteliğinde olduğu belirlenerek dosyanın Dairemize gönderilmesine karar verilmiş, bu karara karşı davalı vekilinin karar düzeltme istemi de Yargıtay Hukuk Genel Kurulunun 23/11/2011 tarihli 2011/11-722 Esas, 2011/696 sayılı kararıyla reddedilmek suretiyle, dosya Dairemize gönderilmiştir. Dairemizce Yargıtay Hukuk Genel Kurulu kararı uyarınca dosya incelenmiş ve 20/01/2012 tarihli 2011/15509 Esas 2012/540 Karar sayılı kararı ile yerel mahkeme kararının bozulmasına karar verilmiştir. Mahkemece, 16/03/2012 günlü üst yazıyla Yargıtay Hukuk Genel Kurulu kararı gereğince incelenmek üzere dosya Dairemize gönderilmiştir. Yukarıda ayrıntılı olarak açıklandığı gibi, Dairemizce Yargıtay Hukuk Genel Kurulu kararı üzerine yapılan inceleme sonucunda mahkemece verilen karar bozulmuş olmakla bu konuda Dairemizce yapılacak bir inceleme bulunmadığından Dairemiz esasının kapatılarak, bozma kararı sonrası gereği yapılmak üzere dosyanın yerel mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairemiz esasının kapatılarak, bozma ilamı sonrası gereği yapılmak üzere dosyanın mahkemesine gönderilmesine, 04.04.2012 tarihinde oybirliğiyle karar verildi.
