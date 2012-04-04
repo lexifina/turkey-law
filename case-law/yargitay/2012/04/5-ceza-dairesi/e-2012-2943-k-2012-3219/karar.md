@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2943 E. , 2012/3219 K.
+
+"İçtihat Metni"Basit yaralama, kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Gebze Ağır Ceza Mahkemesiyle Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 4. Asliye Ceza Mahkemesinin 03/06/2011 gün ve 2011/211 E. 2011/652 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
