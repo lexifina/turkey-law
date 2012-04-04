@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3031 E. , 2012/3210 K.
+
+"İçtihat Metni"Eşe karşı kasten yaralama, silahla yaralama, eşe karşı silahla yaralama ve konut dokunulmazlığını bozma suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Bolvadin Ağır Ceza Mahkemesiyle Bolvadin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bolvadin Ağır Ceza Mahkemesinin itiraz üzerine verdiği 17/01/2012 gün ve 2012/57 Değişik İş sayılı kararı zımni görevsizlik kararı olarak değerlendirilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Ağır Ceza Mahkemesinin 17/01/2012 gün ve 2012/57 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
