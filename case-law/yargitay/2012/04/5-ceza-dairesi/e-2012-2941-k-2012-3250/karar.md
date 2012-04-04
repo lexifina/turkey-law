@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2941 E. , 2012/3250 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Bursa 14. Asliye Ceza Mahkemesi ve Bursa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 4. Ağır Ceza Mahkemesinin 27/05/2011 gün ve 2011/195 E. 2011/163 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
