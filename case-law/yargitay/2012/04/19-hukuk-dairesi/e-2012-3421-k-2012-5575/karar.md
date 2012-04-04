@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3421 E. , 2012/5575 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı takip alacaklısının dava dışı borçlu ... Petrol Ltd.Şti.aleyhine giriştiği takip dosyasında müvekkiline İİK’nun 89/1 haciz ihbarnamesinin gönderildiğini, müvekkilinin itiraz ettiğini buna rağmen İİK 89/2 haciz ihbarnamesi gönderildiğini, ardından hiçbir hukuki ve maddi dayanağı olmayan 3.haciz ihbarnamesi gönderildiğini belirterek İİK’nun 89.maddesi gereğince müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının bu davayı açmakta hukuki yararı bulunmadığını, haciz ihbarnamelerinin hukuka aykırılığının icra mahkemesinde şikayet olarak ileri sürülebileceğini bildirerek davanın reddi ile %40 tazminata karar verilmesini istemiştir.
+Mahkemece, İcra Hukuk Mahkemesince, 2.ve 3.haciz ihbarnamelerine yönelik müdürlük işleminin iptaline karar verildiği, İİK 89/3.maddesinde belirtilen dava açma şartları gerçekleşmeyen davanın reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davacı, İİK’nun 89.maddesi uyarınca çıkarılan haciz bildirisinin tebliğinden itibaren süresinde takip alacaklısına karşı menfi tespit davası açmıştır.
+İİK 89/3 haciz ihbarnamesini olan 3 kişi haciz ihbarnamelerine karşı şikayet yoluna gidebileceği gibi menfi tespit davası da açabilir. Menfi tespit davasının açıldığı tarihte haciz ihbarnamesi iptali edilmediğine göre üçüncü kişi davacının menfi tespit davası açmakta hukuki yararı vardır. Daha sonra haciz ihbarnamesinin iptal edilmesi halinde menfi tespit davası konusuz kalır. Bu durumda, konusu kalmayan menfi tespit davası hakkında karar verilmesine yer olmadığına şeklinde hüküm kurulup yargılama gideri vekalet ücreti ve tazminat talebi yönünden dava tarihindeki haklılık durumu gözetilmelidir. Mahkemece bu yönlerin gözetilmemesi isabetsiz ise de temyiz edenin sıfatına göre bozma nedeni yapılmamıştır. Davalının vekalet ücreti ve tazminata yönelik temyiz itirazları yukarıda açıklanan nedenlerle yerinde görülmemiş ve hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün ONANMASINA, 04.04.2012 gününde oybirliğiyle karar verildi.
