@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/404 E. , 2012/2490 K.
+
+"İçtihat Metni"
+Dairemizin 21.04.2010 tarih, 2009/4013-2377 E.K. sayılı ve 23.03.2011 tarih 2011/950-1768 E.K. sayılı iade kararları tam olarak yerine getirilmemiştir.
+Davalı tarafın tutunduğu Şubat 326 tarih 5 sayılı tapu kaydı ilk tesis gününden itibaren tüm tedavülleri ile birlikte Tapu Kadastro Genel Müdürlüğü'nden istenmeli, özellikle Tapu Kadastro Genel Müdürlüğü'nün 17.02.1992 tarih 1075 sayılı yazı cevabında da belirtildiği üzere dosya içindeki tapu örneği de eklenmek suretiyle bu kayıtlar talep edilmeli, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C. Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2012 gününde oybirliği ile karar verildi.
