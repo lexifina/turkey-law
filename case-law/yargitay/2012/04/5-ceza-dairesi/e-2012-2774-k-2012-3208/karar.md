@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2774 E. , 2012/3208 K.
+
+"İçtihat Metni"İştirak halinde tehdit, santaj ve nitelikli olarak konut dokunulmazlığını bozma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Denizli 2. Ağır Ceza Mahkemesiyle Denizli 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Ağır Ceza Mahkemesinin 18/01/2012 gün ve 2012/7 E. 2012/13 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
