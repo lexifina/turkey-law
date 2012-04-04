@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/4129 E. , 2012/2484 K.
+
+"İçtihat Metni"
+Davalılar vekili ...'un davalılar ..., ..., ..., ... ..., ..., ..., ..., ... ve ... ile ...'den alınmış vekaletnameleri dosyada bulunmamaktadır. Av....'un davalılardan alınmış vekaletnameleri varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek hükmün davalılar ..., ..., ..., ... ..., ..., ..., ..., ... ve ... ile ...'e 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2012 gününde oybirliği ile karar verildi.
