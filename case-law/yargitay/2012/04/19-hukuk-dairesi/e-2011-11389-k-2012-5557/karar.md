@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/11389 E. , 2012/5557 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili aleyhine davalı tarafından başlatılan icra takibine konu senede İcra Hukuk Mahkemesi’nde itiraz edildiğini, tarafların teyze çocukları olup davalının 1988 yılında açmış olduğu mandırada davacının 1988-1990 yılları arasında çalıştığını, müvekkilinin davalı yanında işe başladığında işçi işveren arasındaki güvence için davalıya boş senetler vermek zorunda kaldığını, davalının diğer çalışanlarından da aldığı senetleri bankalardan kredi alırken teminat olarak kullandığını senetlerin yaklaşık 20 yıl önce düzenlendiğini belirterek, davalı tarafından haksız ve hukuka aykırı olarak doldurularak takibe konu edilen bonodan dolayı müvekkilinin borçlu olmadığının tespiti ile %40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıya nakden para verdiği ve karşılığında dava konusu senedi aldığını beyan ederek davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve dosya kapsamına göre, ispat edilemeyen davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, davacı yanın dava konusu senedin teminat senedi olarak verildiği iddiasını usulüne uygun delillerle kanıtlayamadığının kabulünde bir isabetsizlik bulunmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.04.2012 gününde oybirliğiyle karar verildi.
