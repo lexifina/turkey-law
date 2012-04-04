@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2975 E. , 2012/3251 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılığa teşebbüs suçundan sanık ...'nın yapılan yargılanması sırasında; Çorlu Ağır Ceza Mahkemesi ve Çorlu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 3. Asliye Ceza Mahkemesinin 30/06/2011 gün ve 2011/26 E. 2011/387 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
