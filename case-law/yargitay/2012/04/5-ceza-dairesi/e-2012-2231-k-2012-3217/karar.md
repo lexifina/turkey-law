@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2231 E. , 2012/3217 K.
+
+"İçtihat Metni"Silah kaçakçılığı yapmak suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle Diyarbakır 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 21.10.2011 gün ve 2011/437 E. 2011/347 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
