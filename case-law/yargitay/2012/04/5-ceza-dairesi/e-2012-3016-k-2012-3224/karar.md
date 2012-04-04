@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3016 E. , 2012/3224 K.
+
+"İçtihat Metni"Kasten yaralama, 6136 sayılı yasaya muhalefet ve trafik güvenliğini kasten tehlikeye sokmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kastamonu Ağır Ceza Mahkemesi ile Kastamonu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kastamonu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu 2. Asliye Ceza Mahkemesinin 14/03/2011 gün ve 2011/83 E. 2011/54 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
