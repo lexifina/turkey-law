@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2571 E. , 2012/3243 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İstanbul 18. Ağır Ceza Mahkemesi ve İstanbul 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 31. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. Ağır Ceza Mahkemesinin 17/01/2012 gün ve 2012/36 E. 2012/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
