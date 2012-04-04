@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2955 E. , 2012/3205 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Isparta Ağır Ceza Mahkemesiyle Isparta 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta Ağır Ceza Mahkemesinin 03/01/2012 gün ve 2011/343 E. 2012/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
