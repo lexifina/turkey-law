@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3477 E. , 2012/2479 K.
+
+"İçtihat Metni"
+1-Hükmü temyiz eden ve katılma talebinde bulunan ...'ın katılma dilekçesinin araştırılarak dosya içerisine konulması, katılma tarihi de gözönüne alınarak varsa harcının yatırıldığına dair makbuzlarının dosya içerisine konulması ya da eksikliğin tamamlattırılması,
+2-Dava konusu 173 parsel sayılı taşınmazın tespit maliki olan ... ... ...'in mirasçısı ... ... ... ile, 265 parsel sayılı taşınmazın tespit maliki olan ... ... ... mirasçısı ...'a aleyhindeki mahkeme hükmünün tebliğine dair tebliğ belgesi dosya içerisinde bulunmamaktadır. Davalılar ... ... ile ...'a mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması, edilmediğinin belirlenmesi halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2012 gününde oybirliği ile karar verildi.
