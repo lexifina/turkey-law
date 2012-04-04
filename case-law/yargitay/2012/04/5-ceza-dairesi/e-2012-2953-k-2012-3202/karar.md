@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2953 E. , 2012/3202 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs suçundan sanık ...'in yapılan yargılanması sırasında; Yumurtalık Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/12/2011 gün ve 2011/1277 Değişik İş sayılı kararının zımni görevsizlik kararı niteliğinde olduğu değerlendirilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yumurtalık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 29/12/2011 gün ve 2011/1277 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
