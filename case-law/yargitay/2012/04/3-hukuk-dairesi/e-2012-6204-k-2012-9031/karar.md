@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/6204 E. , 2012/9031 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 01/01/2006 gününden başlayarak yıllık 500.000 TL olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm taraflarca temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacıların tüm temyiz itirazları ile davalının sair temyiz sair temyiz itirazları yerinde değildir.Dava, kira parasının tespitine ilişkindir. Bilirkişilerce, yerin boş kirası olarak belirlenen brüt kira parasından 18/11/1964 gün ve 2/4 sayılı YİBK. kararı, kiralananın nitelikleri, eski kiracılık süresi ile ödenen son kira miktarı gözetilerek takdir edilecek miktarda hak ve nesafet indirimi yapılması gerekirken, mahkemece hak ve nesafet indirimi yapılmaksızın kira parasının tesbitine karar verilmesi bozma nedenidir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 04/04/2012 tarihinde oybirliğiyle karar verildi.
