@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2011/11165 E. , 2012/4099 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunmadığını ileri sürerek davalı borçlu Ali'nin üzerine kayıtlı taşınmazını mal kaçırma amaçlı davalı ...'e sattığını belirterek tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
+Davalı ..., ödeme emrinin iptal edildiğini belirterek davanın reddini savunmuştur.
+Davalı Muhammet ...'e usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemiştir.
+Mahkemece davanın açılmasına esas teşkil eden takibin ortadan kalktığı gerekçesiyle konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, İİK. 277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkindir.
+Mahkemece davanın açılmasına esas olan takibin ortadan kalktığı gerekçesiyle konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiş ise de verilen karar dosya kapsamına uygun düşmemektedir.
+Tasarrufun iptali davasının görülebilmesi için alacaklının kesinleşmiş bir alacağının ve icra takibinin bulunması zorunludur. Diğer bir deyişle davacının alacağının mevcudiyetine dair tereddüt bulunmamalıdır. Bununla birlikte
+takibin tasarrufun iptali davasından önce başlatılması davanın görülebilme koşulu olarak öngörülmemektedir. (H.G.K. 28.3.2012 tarih 2012/17-25241 sayılı ve 15. HD. 18.11.2003 tarih 5510-5515 sayılı kararları)
+Somut olayda davacı kurum ile davalı arasındaki vekalet ilişkisinden kaynaklanan alacak nedeni ile 6183 sayılı Yasa gereğince başlatılan takip, idarenin sözkonusu zararı alacak davası açarak tahsil etmesi gerekirken 6183 sayılı Yasa uyarınca ödeme emri düzenlemesinin yasaya uygun olmadığından bahisle iptal edildiği, bununla birlikte davacı kurumun inceleme konusu olan tasarrufun iptali davasının devamı sırasında bu defa İİK gereğince aynı alacakla ilgili olarak ilamsız takip başlattığı ve yapılan takibe de davalı borçlunun itirazı üzerine takibin durduğu ve davacı alacaklı tarafından Mersin Asliye 1. Ticaret Mahkemesi'nin 2011/157 esas sayılı dosyasında derdest olan itirazın iptali davası açtığı anlaşılmaktadır. Yerleşmiş yargısal uygulamalara göre vaki itirazlar sonucu duran icra takibinin devamını sağlamaya yönelik olarak açılan itirazın iptali davaları yukarıda açıklanan ilkeler doğrultusunda tasarrufun iptali davaları için bekletici mesele olarak kabul edilmektedir. Hal böyle olunca mahkemece borçlu hakkında yapılan ilamsız takip gözönüne alınarak, bu takibin kesinleşmesinin tasarrufun iptalinin görülebilmesinin zorunluluğu nedeni ile itirazın iptali davasının tasarrufun iptali davası için bekletici mesele yapılması o davanın sonucuna göre tasarrufun iptali davasının delilleri değerlendirildikten sonra bir karar verilmesi gerekirken yazılı olduğu gibi konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davacı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına 4.4.2012 gününde oybirliğiyle karar verildi.
