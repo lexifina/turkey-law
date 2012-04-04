@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2769 E. , 2012/3223 K.
+
+"İçtihat Metni"Görevi ihmal suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Balıkesir 2. Asliye Ceza Mahkemesi ile Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Balıkesir 2. Asliye Ceza Mahkemesinin 27/09/2011 gün 2009/764 E. 2011/403 K. Nolu görevsizlik kararına itirazen Balıkesir 1. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Balıkesirde birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
