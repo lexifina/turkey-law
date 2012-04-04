@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2794 E. , 2012/3218 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; Çankırı Ağır Ceza Mahkemesiyle Çankırı Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı Ağır Ceza Mahkemesinin 09/01/2012 gün ve 2012/3 E. 2012/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
