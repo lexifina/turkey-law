@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2570 E. , 2012/3216 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle Yatağan Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yatağan Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 25/10/2011 gün ve 2011/301 E. 2011/271 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
