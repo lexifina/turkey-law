@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2800 E. , 2012/3225 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, mala zarar verme ve terör örgütü propogandası yapmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Adana 6. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi ile Tarsus 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 3. Asliye Ceza Mahkemesinin 14/12/2011 gün ve 2010/635 E. 2011/1099 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2012 tarihinde oybirliğiyle karar verildi.
