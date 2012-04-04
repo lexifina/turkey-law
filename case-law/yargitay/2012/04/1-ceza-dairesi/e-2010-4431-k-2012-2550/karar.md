@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/4431 E. , 2012/2550 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İnsan öldürmeye teşebbüs
+HÜKÜM : TCK 81, 35/2, 62 md uyarınca 11 yıl 8 ay hpc
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, teşebbüs uygulamasında az indirim yapıldığına, haksız tahrik bulunduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında 5237 sayılı TCK 53. maddesi uygulamasında, TCK 53/3 madde fıkrası uyarınca TCK 53/1-c madde fıkrası bendinde yer alan haklardan sadece kendi alt soyu üzerinde koşullu salıverme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken, tüm kişiler yönünden "TCK 53/1-c bendinde belirtilen hakları kullanmaktan koşullu salıverme süresine kadar yoksun bırakılmasına" karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanığın, "5237 sayılı TCK 53/1-c madde fıkrasında yer alan hakları kendi alt soyu üzerinde kullanmaktan aynı yasanın 53/3. madde fıkrası uyarınca koşullu salıverilme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" şeklinde DÜZELTİLEN vesair yönleri usul ve yasaya uygun olan, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/04/2012 gününde oybirliği ile karar verildi.
