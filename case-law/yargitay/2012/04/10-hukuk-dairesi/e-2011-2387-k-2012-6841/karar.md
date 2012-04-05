@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/2387 E. , 2012/6841 K.
+
+"İçtihat Metni"....adına... adına ... arasındaki dava hakkında ... verilen 15.06.2010 günlü ve... sayılı hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum avukatı tarafından temyizden vazgeçilmiş ise de; ilgili vekaletnamede temyizden feragat yetkisi bulunmadığı gibi yetkili organının temyizden feragata onayının da ibraz edilmediği anlaşılmakla; davacı vekiline süre verilerek temyizden feragata yetki verilen vekaletname veya Kurumun yetkili organının onay yazısının dosyaya ibrazı sağlandıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.04.2012 gününde oybirliğiyle karar verildi.
