@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/3496 E. , 2012/5860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 07/12/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/05/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylemden kaynaklanan maddi tazminat istemine ilişkindir. Yerel mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalı ...’nın yol yapımı sırasında kendisine ait taşınmazda bulunan isnat duvarını yıktığını ve bu nedenle taşınmazında zarar meydana geldiğini ileri sürerek davalı belediyenin bu zarardan sorumlu tutulmasını istemiştir. İstemin ileri sürülüş biçimine göre davacı; açıkça, davalı idarenin hizmet kusuruna dayanmıştır. Hizmet kusurundan doğan isteklerin, İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince, idareye karşı idari yargı yerinde açılacak tam yargı davasında ileri sürülmesi gerekir. Görev sorunu, kamu düzenine ilişkin olup açıkça veya hiç ileri sürülmese bile yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Yerel mahkemece açıklanan yönler gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken; davanın kısmen kabulüne karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/04/2012 gününde oybirliğiyle karar verildi.
