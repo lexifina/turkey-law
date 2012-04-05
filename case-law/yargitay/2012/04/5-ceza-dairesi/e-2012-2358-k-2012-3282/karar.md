@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2358 E. , 2012/3282 K.
+
+"İçtihat Metni"İnfaz kurumuna uyuşturucu madde sokma, uyuşturucu veya uyarıcı madde ticareti yapma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ermenek Asliye Ceza Mahkemesi ile Ermenek Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ermenek Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ermenek Asliye Ceza Mahkemesinin 17/06/2011 gün ve 2011/147 E, 2011/115 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
