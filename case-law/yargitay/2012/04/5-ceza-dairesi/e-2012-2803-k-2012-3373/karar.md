@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2803 E. , 2012/3373 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ... 20. Asliye Ceza Mahkemesi ile ... 14 Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 20. Asliye Ceza Mahkemesinin görevsizlik kararını inceleyen ... 14. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği ...'de birden fazla Ağır Ceza Mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
