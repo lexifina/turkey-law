@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2507 E. , 2012/3292 K.
+
+"İçtihat Metni"Bakaya suçundan sanık ... yapılan yargılanması sırasında; Başkale Sulh Ceza Mahkemesiyle Arpaçay Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Başkale Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Arpaçay Sulh Ceza Mahkemesinin 18/05/2007 gün ve 2007/61 E. 2007/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
