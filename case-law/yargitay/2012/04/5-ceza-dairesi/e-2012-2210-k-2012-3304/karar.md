@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2210 E. , 2012/3304 K.
+
+"İçtihat Metni"Rüşvet almak, Rüşvet vermek, bu suça azmettirme, rüşvet almak, vermek suçuna yardım suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 12. Asliye Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesinin 04/11/2010 gün ve 2010/227 E. 2010/208 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
