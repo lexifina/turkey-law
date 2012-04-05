@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1658 E. , 2012/3283 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Mersin 7. Asliye Ceza Mahkemesi ile Mersin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 7. Asliye Ceza Mahkemesinin 27/09/2011 gün ve 2011/688 E. 2011/702 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
