@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/3279 E. , 2012/9365 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin duruşmalı inceleme isteminin koşulları bulunmadığından 1412 sayılı CMUK'un 318. ve 5271 sayılı CMK'nın 299/1. maddeleri gereğince REDDİNE,
+Olay günü, sanığın yönetimindeki kamyon ile bir tarafında adliye, bir tarafında çay bahçesi bulunan ve önünden yaya kaldırımı ve cadde geçen otopark inşaatı şantiyesinde, geri geri ilerlediği sırada orada bulunan yayaya çarparak ölümüne neden olduğu, olay nedeniyle soruşturma aşamasında görüşü alınan bilirkişinin ve Adli Tıp Trafik İhtisas Dairesinin, kazanın meydana gelmesinde sanığın kusurunun olmayıp ölenin tam kusurlu olduğunu mütalaa ettikleri, keşfe dayalı olarak alınan 13.6.2007 tarihli bilirkişi raporunda ise, sanığın bizzat arkaya bakmak ve geriyi görüş aynalarını kontrol etmek, korna ile etkin uyarıda bulunmak ve kamyonun geri manevrası sırasında aracın niteliği gereği, taşıtın arkasını tam olarak görmesinin mümkün olamayacağından gözcü bulundurmak yükümlülüklerine aykırı hareketiyle ölenle birlikte eşit derecede kusurlu olduğunun belirtildiği, bu durumda kusur dağılımının değişebileceğinin anlaşıldığı ve kusur konusunda kuşkuya düşüldüğü, bu itibarla, olay nedeniyle kusuru belirlemek amacıyla Teknik üniversitelerin öğretim görevlilerinden veya Karayolları Genel Müdürlüğü uzman bilirkişilerinden oluşturulacak bilirkişi heyetinden rapor alınarak, sonucuna göre sanığın hukuki durumunun tespitinde zorunluluk bulunması,
+Bozmaya gerektirmiş, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı isteme aykırı olarak 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün BOZULMASINA, 05.04.2012 tarihinde oybirliğiyle karar verildi.
