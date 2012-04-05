@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/4016 E. , 2012/5865 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/06/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/11/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, ...... kazası nedeni ile yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel Mahkemece istemin bir bölümü kabul edilmiş, karar, davacı vekili tarafından temyiz olunmuştur.
+Davacı, davalıların sevk ve idaresindeki araçların kendisine çarpması sonucunda meydana gelen ...... kazasında yaralandığını beyanla, yaralanmadan dolayı uğradığı maddi ve manevi zararların ödetilmesini istemiştir.
+Davalılar, davanın reddi gerektiğini savunmuşlardır.
+Yerel Mahkemece, kazanın meydana gelmesinde davalılardan ...’ un kusursuz olması nedeniyle bu davalı bakımından açılan davanın reddine, diğer davalı ...’ in 6/8 oranında kusurlu olduğu benimsenerek bu davalı bakımından davanın kısmen kabulüne karar verilmiştir.
+Davalılar hakkında dava konusu eylem nedeni ile taksirle yaralamaya sebep olmak suçundan açılan kamu davası ...... 4. Asliye Ceza Mahkemesi’ nin 2004/701 Esas 2006/724 Karar sayılı dosyasının sonuçlandığı ancak henüz kesinleşmediği anlaşılmaktadır. Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır. Dava konusu olayın özelliği nedeniyle ceza mahkemesi kararı eldeki dava dosyasının sonucunu etkileyeceğinden ceza mahkemesindeki davanın kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/04/2012 gününde oybirliğiyle karar verildi.
