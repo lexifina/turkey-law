@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1870 E. , 2012/3281 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Çanakkale Ağır Ceza Mahkemesiyle Ezine Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ezine Asliye Ceza Mahkemesinin 17/03/2011 gün ve 2010/184 E. 2011/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
