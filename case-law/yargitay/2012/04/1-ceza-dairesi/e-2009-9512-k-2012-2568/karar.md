@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/9512 E. , 2012/2568 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kastın aşılması suretiyle kasten insan öldürme.
+HÜKÜM : TCK.nun 86/2-3-b,87/4,29,62,53.maddeleri uyarınca 5 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Akli dengesinin yerinde olmadığı sanık tarafından bilenen maktulün, sanığın telefonu ile konuştuğu sırada elinden telefonunu alıp kaçması ve sanığa hakaret etmesi şeklinde maktulden kaynaklanan haksız hareketler nedeniyle sanığa verilen cezadan indirim yapılırken, haksız hareketlerin ulaştığı boyut gözetilerek, alt ve üst sınırlar arasında makul bir oranda yapılması yerine, yazılı şekilde 1/2 oranında indirim yapılarak eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'nın kasten müessir fiil sonucu maktul ...'in ölümüne neden olmak suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri kaydı ile tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına vesaireye yönelen ve yerınde görülmeyen temyiz itirazlarının reddiyle,
+Oluşa ve dosya içeriğine göre; sanığın yumrukla vurarak "ruh bakımından kendisini savunamayacak durumda bulunan" maktulü yere düşürdüğü, maktulün düşme sonucu başını yerde bulunan taşlara çarparak
+kafatasında kemik kırığı olacak şekilde yaralandığı, ölü muayene ve otopsi raporuna göre "maktulün künt kafa travmasına bağlı kafatası kemik kırığı ile müterafık beyin kanaması ve gelişen komplikasyonlar nedeniyle bu yaralanmaya bağlı olarak öldüğü" olayda; sanığın eyleminin TCK.nun 86/1 maddesine uyan kasten yaralama niteliğinde olduğu düşünülmeden, sanığın mağdura elle vurmasının basit yaralama niteliğinde olduğu kabul edilerek TCK.nun 86/2.maddesi delaletiyle hüküm kurulması yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden; CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan "TCK.nun 86/2 ve 86/3-b maddeleriyle ilgili uygulamaya ilişkin ikinci ve üçüncü paragrafların" hükümden çıkartılarak, yerine dördüncü paragraftan önce gelmek üzere "5237 sayılı TCK.nun 86/1 ve 86/3-b maddeleri delaletiyle" ibarelerinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, sair yönleriyle usul ve yasaya uygun olan hükmün ONANMASINA, 05/04/2012 gününde oybirliği ile karar verildi.
