@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1868 E. , 2012/3272 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanık ...'ın yapılan yargılanması sırasında; Kartal Fikri ve Sınai Haklar Ceza Mahkemesi ile Ümraniye 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine iddianamede olayın anlatılış biçimine ve Kartal Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 1. Sulh Ceza Mahkemesinin 13/04/2011 gün ve 2007/342 E, 2011/596 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
