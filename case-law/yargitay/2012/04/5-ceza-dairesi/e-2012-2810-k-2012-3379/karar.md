@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2810 E. , 2012/3379 K.
+
+"İçtihat Metni"Gerçeğe aykırı biçimde ikametgah ilmuhaberi düzenlemek suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Kemalpaşa Asliye Ceza Mahkemesiyle İzmir 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kemalpaşa Asliye Ceza Mahkemesinin görevsizlik kararını inceleyen İzmir 5. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği İzmir'de birden fazla Ağır Ceza Mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
