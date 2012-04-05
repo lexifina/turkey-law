@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1928 E. , 2012/3266 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; İzmir 24. Asliye Ceza Mahkemesiyle Bolu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 2. Asliye Ceza Mahkemesinin 13/09/2011 gün ve 2011/420 E. 2011/272 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
