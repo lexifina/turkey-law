@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6669 E. , 2012/3217 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Çekişmeli taşınmazın çalılık niteliği ile devletin hüküm ve tasarrufu altındaki yerlerden olduğu, tespitin yapıldığı 1954 yılı itibariyle imar ve ihyanın tamamlanmadığı ve dava konusu taşınmazın nazım imar planı içerisine alındığı 04.06.1976 tarihine kadar imar ve ihyanın tamamlanarak 20 yıllık kazandırıcı zamanaşımı süresinin geçtiği de ispatlanamamış olmakla, taşınmazın niteliği ve zilyetlik süresi itibariyle imar ve ihya ile iktisap koşulları gerçekleşmediğinden davanın kabulü ile taşınmazın Hazine adına tesciline karar verilmesi” gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın davacı Hazine adına tesciline karar verilmiş; hüküm, davalı ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davalı ... ve arkadaşlarının sair temyiz itirazları yerinde değildir. Ancak hükümde taşınmazın miktarının yanlış olarak gösterilmiş olması isabetsiz olup temyiz itirazları bu nedenle yerinde ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının ikinci bendinin ikinci satırında yazılı bulunan "5340" sayısının hükümden çıkarılarak yerine "5.313" sayısının eklenmesine ve hükmün düzeltilen bu şekli ile ONANMASINA, 05.04.2012 gününde oybirliğiyle karar verildi.
