@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2011/26573 E. , 2012/11378 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İskenderun İcra Hukuk Mahkemesi
+TARİHİ : 30/05/2011
+NUMARASI : 2010/792-2011/323
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından, üst sınır(limit) ipoteği nedeniyle acentelik ve cari hesap sözleşmesinden kaynaklanan alacakların tahsili amacıyla İİK. nun 150/ı maddesine dayalı olarak ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibine başlandığı, borçluya örnek 6 nolu icra emri tebliğ edildiği anlaşılmıştır.
+İİK.nun 149. maddesi ipotek akit tablosunun kayıtsız şartsız para borcu ikrarını ihtiva etmesi ve alacağın muaccel olması halinde icra emri gönderileceğini öngörmektedir. Takip dayanağı ipoteğin niteliği nazara alındığında, anılan maddenin olayda uygulanamayacağı tartışmasızıdır.
+Öte yandan, İİK. nun 150/ı maddesinde borçlu cari hesap veya kısa, orta, uzun vadeli krediler şeklinde işleyen nakdi veya gayrinakdi bir krediyi kullandıran tarafın ibraz ettiği ipotek akit tablosu kayıtsız ve şartsız bir para borcunu ihtiva etmese dahi, krediyi kullandıran taraf, krediyi kullanan tarafa ait cari hesabın kesilmesine veya kısa, orta, uzun vadeli kredi hesabının muaccel kılınmasına ilişkin hesap özetinin veya gayrinakdi kredinin ödenmiş olması nedeniyle tazmin talebinin noter marifeti ile krediyi kullanan tarafa gönderildiğine dair noterden tasdikli bir sureti icra müdürlüğüne ibraz ederse icra müdürünün bu Kanunun 149.maddesi gereğince işlem yapacağı belirtilmiştir.
+İİK. nun 150/ı ve buna bağlı olarak uygulanacak olan 68/b maddesi alacaklı banka lehine düzenlemeleri içermekte olup, kurumsal ve ciddi bir yapıya ve Devletin sıkı denetimine tabi olan bankalar ve kredi veren kuruluşlar yönünden yapılan bu düzenlemelerin, herhangi bir gerçek ya da tüzel kişi alacaklı için de uygulanacağının kabulü ağır sonuçlara yol açabilecektir. Bu nedenle anılan maddedeki düzenlemenin banka ve kredi veren kuruluşlar yönünden olup, diğer gerçek ya da tüzel kişilerin anılan maddeye dayalı olarak ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibi yapmalarının mümkün olmadığı sonucuna varılmıştır.
+Bu durumda alacaklının acentelik ilişkisinden doğan teminat ipoteğinden dolayı genel mahkemelerde dava açıp alacağını miktar olarak belirlemeden ipoteğin paraya çevrilmesi yolu ile takip yapması usulsüzdür. Alacağın tahsil edilip edilmeyeceği yargılamayı gerektirdiğinden mahkemece, şikayetin kabulü ile takibin iptaline karar verilmesi gerekirken istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 05/04/2012 gününde oybirliğiyle karar verildi.
