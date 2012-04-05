@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1671 E. , 2012/3260 K.
+
+"İçtihat Metni"Bedelsiz senedi kullanma suçundan sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; İskenderun 2. Ağır Ceza Mahkemesiyle İskenderun 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 2. Ağır Ceza Mahkemesinin 20/12/2011 gün ve 2011/275 E. 2011/59 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
