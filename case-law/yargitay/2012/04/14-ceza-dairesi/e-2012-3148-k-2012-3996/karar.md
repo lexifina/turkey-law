@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/3148 E. , 2012/3996 K.
+
+"İçtihat Metni"
+
+Fuhşa özendirme suçundan sanıklar ... ve ...'nin bozma üzerine yapılan yargılamaları sonunda; kamu davalarının zamanaşımı nedeniyle ortadan kaldırılmasına dair Uzunköprü Asliye Ceza Mahkemesinden verilen 21.01.2010 gün ve 2009/349 Esas, 2010/24 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan Sosyal Hizmetler ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin mahkeme kararı ile koruma altına alınıp alınmadığı araştırılmaksızın Sosyal Hizmetler ve Çocuk Esirgeme Kurumunun (SHÇEK) davaya katılmasına karar verilmiş ise de; mağdure hakkında koruma kararı mevcut olsa bile 2828 sayılı Kanunun 22 ve 24. maddeleri uyarınca koruma kararının sayılan istisnalar hariç, çocuk reşit olana kadar devam edeceği, nüfus kaydına göre 07.03.1985 doğumlu mağdurenin hüküm tarihi itibarıyla 18 yaşını doldurduğu gibi bu tarihten önce de 12.06.2002 tarihinde evlenmekle reşit olduğu anlaşılması karşısında, onu temsil ... sona eren Kurumun temyize ... bulunmadığından, katılan Sosyal Hizmetler ve Çocuk Esirgeme Kurumu (SHÇEK) vekilinin temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 05.04.2012 tarihinde oybirliğiyle karar verildi.
