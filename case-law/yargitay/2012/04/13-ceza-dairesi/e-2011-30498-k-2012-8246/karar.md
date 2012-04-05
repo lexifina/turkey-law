@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/30498 E. , 2012/8246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, resmi memura yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığa yokluğunda verilen kararın, 30.06.2008 tarihinde tebliğ edilmesine karşın sanığın bu kararı 19.01.2009 tarihinde temyiz dilekçesi vermek suretiyle temyiz ettiğini beyan etmesi üzerine mahkemece 02.02.2009 tarihli ek kararla talebin süresinde bulunmaması nedeniyle reddedilmesi üzerine bu kararın da temyiz edildiği anlaşılmakla, 5320 sayılı Yasanın 8/1. maddesi yollaması ile 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra sanık ...'nin hükmü temyiz ettiği görülmekle, anılan Kanun'un 315/2. maddesi gereğince anılan temyiz talebinin reddine dair ek kararının ONANMASINA, 05.04.2012 tarihinde oy birliğiyle karar verildi.
