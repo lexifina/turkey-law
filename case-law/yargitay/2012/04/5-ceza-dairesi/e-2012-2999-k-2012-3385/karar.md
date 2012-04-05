@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2999 E. , 2012/3385 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle Konya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 29/12/2011 gün ve 2011/475 E. 2011/548 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
