@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2830 E. , 2012/3378 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve mühürde sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 10. Asliye Ceza Mahkemesiyle Büyükçekmece 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 4. Asliye Ceza Mahkemesinin 13/05/2011 gün ve 2011/917 E. 2011/184 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
