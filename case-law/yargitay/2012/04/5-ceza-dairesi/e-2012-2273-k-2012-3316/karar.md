@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2273 E. , 2012/3316 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma ve uyuşturucu madde ticareti yapma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle Adana 8. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 30/12/2010 gün ve 2010/245 E. 2010/335 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
