@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/1059 E. , 2012/2649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin kooperatif ortaklığından haksız olarak ihraç edildiğini, 24.09.2003 tarihinden ihraç kararının iptaline ilişkin kararın kesinleştiği tarihe kadarki dönemde müvekkilinin kooperatife pamuk veremediğini, bu nedenle zarar ettiğini, kooperatiften alması gereken ilaç, gübre ve diğer gereçleri kooperatiften alamadığını, daha fazla bedellerle dışarıdan almak zorunda kaldığınını ileri sürerek, uğramış olduğu zarara karşılık 1.000,00 TL maddi tazminat ile 5.000,00 TL manevi tazminatın yasal faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının ortaklık sıfatının sona erdiğini,dava açmakta hukuki yararının kalmadığını, davanın zamanaşımına uğradığını, ayrıca davacının ortaklıktan çıkarılma kararından sonra kendi isteğiyle haklarını kullanmadığını ve yükümlülüklerini yerine getirmediğini savunarak, davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, Kooperatifler Kanunu'nun 16'ncı maddesinde haklarındaki çıkarma kararı kesinleşmeyen ortakların hak ve yükümlülüklerinin çıkarılma kararı kesinleşinceye kadar devam edeceğinin düzenlendiği, bu durumda davacının kooperatifin kendisine tanıdığı haklardan yararlanması için yasal bir engel olmadığı, hakları kullanmasının engellendiğini ispat edemediği, ayrıca kooperatif yönetim kurulu tarafından alınan ortaklıktan çıkarılma kararında davacının kişilik haklarının saldırıya uğradığına dair herhangi bir eylemin olmadığı gerekçesiyle davacının maddi ve manevi tazminat talebinin reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere 05.04.2012 tarihinde oybirliğiyle karar verildi.
