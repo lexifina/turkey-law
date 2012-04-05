@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/15775 E. , 2012/5785 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında imzalanan kredi kartı üyelik sözleşmesi uyarınca davalıya kredi kartı kullandırıldığını, kredi kartı kullanımından kaynaklanan borçların ödenmemesi üzerine alacağın taksili için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı, kat ihtarının ve sözleşmenin bir örneğinin gönderilmediğini, sözleşmeyi inceleyemediğinden bilgisi dışında sözleşme limitinin yükseltilip yükseltilemediğinin anlaşılamadığını, 5464 sayılı Yasanın 24. ve 25.maddelerinde düzenlenen hususlarda kendisine bilgi verilmediğini, temerrüt faizi oranının fahiş olduğunu, bileşik faiz uygulandığını, tarafına gönderilen ekstre bedellerini ödediğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne, davalının itirazının iptaliyle takibin 7.249,76 TL.asıl alacak, 456,13 TL işlemiş faiz, 19.91 TL %5 gider vergisi, 127.88 TL geçmiş dönem faizi üzerinden asıl alacağa %43 ve daha sonra değişen ve değişecek olan temerrüt faizi oranları ve faizin %5 gider vergisi uygulanmak suretiyle devamına ve davalının %40 oranında icra inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle ayrıntılı incelemeyi içerir uzman bilirkişi raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına göre, davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.04.2012 gününde oybirliğiyle karar verildi.
