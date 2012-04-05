@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1693 E. , 2012/3257 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 28/09/2011 gün ve 2011/414 E. 2011/368 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
