@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1302 E. , 2012/6778 K.
+
+"İçtihat Metni"1-... 2-..... 3-... 4-... adlarına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... verilen 27.12.2010 günlü ve .... sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davacı A.Ş hakkında çıkarılan 2010 tarihli ödeme emri ve tebliğine ilişkin belgeleri ile, sigortalılar.... bildirimlerinin yapılmamış olması nedeniyle davacı AŞ'e ait ....prim tahakkuku yapılıp yapılmadığı ve tahakkuk yapılmışsa dava konusu icra takibi kapsamanda gönderilen ödeme emirlerinin bu borcu da kapsayıp kapsamadığı hususunun Kurumdan sorularak buna ilişkin cevabi yazı da eklenmek suretiyle birlikte gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.04.2012 gününde oybirliğiyle karar verildi.
