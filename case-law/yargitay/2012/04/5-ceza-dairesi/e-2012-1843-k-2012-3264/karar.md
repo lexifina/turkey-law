@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1843 E. , 2012/3264 K.
+
+"İçtihat Metni"Bilgi sistemlerini kullanmak suretiyle hırsızlık ve bu suça yardım suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 48. Asliye Ceza Mahkemesiyle Bursa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 48. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Asliye Ceza Mahkemesinin 21/01/2008 gün ve 2007/497 E. 2008/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
