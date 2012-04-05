@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1732 E. , 2012/3262 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, silahla tehdit ve 6136 sayılı Yasaya aykırılık suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 19. Ağır Ceza Mahkemesi ile İstanbul 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 53. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. Ağır Ceza Mahkemesinin 29/07/2011 gün ve 2011/172 E. 2011/157 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
