@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2010/21963 E. , 2012/8750 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2008/230997
+MAHKEMESİ : Isparta 1. Sulh Ceza Mahkemesi
+TARİHİ : 03/04/2008
+NUMARASI : 2008/151 (E) ve 2008/375 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında hükmolunan temel cezanın hapis olarak belirlenmesinde mahkemece gösterilen gerekçe yasal ve yeterli görüldüğünden tebliğnamedeki 1 numaralı bozma düşüncesine katılınmamıştır.
+1-) Kısa süreli hapis cezasına seçenek yaptırımları düzenleyen 5237 sayılı TCK’nun 50/1-f. maddesi uyarınca, sanık hakkında belirlenen kısa süreli hapis cezasının kamuya yararlı bir işte çalıştırılmaya çevrilmesine karar verilmesi ile yetinilmesi gerekirken, infazı kısıtlar şekilde yazılı şekilde sanığın temizlik hizmet kolunda kamuya yararlı bir işte çalıştırılma seçenek yaptırımına çevrilmesine karar verilmesi,
+2-) Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda katılanın tazminat istemi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen suçtan doğan ve hakimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “müştekinin herhangi bir zararının karşılanmadığı” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 05.04.2012 gününde oybirliğiyle karar verildi.
