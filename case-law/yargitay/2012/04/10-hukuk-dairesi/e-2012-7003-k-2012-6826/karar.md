@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2012/7003 E. , 2012/6826 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan harcama ve ödemelerden oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, taraflar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26’ncı maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve .... sayılı kararı ile 26’ncı maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, kanundan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin; tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gereğine karşın, gelirlerdeki artışları da içerir şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Öte yandan, geçici iş göremezlik ödeneğine ilişkin olarak talebin , dava konusu meblağın davadan önce ödenmiş olması nedeniyle reddine karar verildiği anlaşılmakta olup, somut olayda ödeme definin de bulunmadığı anlaşıldığından ödeme mevcut ise, deliller toplandıktan sonra karar verilmesi gerekirken, eksik inceleme ve araştırma neticesi hüküm kurulması da, bozma sebebidir.
+O halde, taraflar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 05.04.2012 gününde oybirliğiyle karar verildi.
