@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2011/1865 E. , 2012/6764 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlaı okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesindeki temyiz (kesinlik) sının, 21.07.2004 gün ve .... sayılı Resmi Gazete'de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı "Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun" ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2010 Yılı için, 1430,00 TL olarak değiştirilmiştir.
+Alacağm bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının belirlenmesinde alacağın tamamının gözetilmesi; tamamı dava edilen alacağm kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi hükmü gereğidir.
+Somut olayda, uyuşmazlık konusu alacağm tamamı 408 TL olup, bu miktarın yukarıda değinilen temyiz (kesinlik) sınırının altmda bulunduğundan, anılan karara karşı temyiz yoluna başvurulması, miktar itibariyle mümkün bulunmadığından, davacı vekillerinin temyiz isteminin REDDİNE, 05.04.2012 gününde oybirliğiyle karar verildi.
