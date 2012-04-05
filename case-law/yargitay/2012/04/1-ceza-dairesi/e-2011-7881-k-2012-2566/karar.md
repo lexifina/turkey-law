@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2011/7881 E. , 2012/2566 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Kasten öldürme, öldürmeye teşebbüs suçuna yardım, kasten yaralama, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 765 sayılı TCK.nun 448, 65/3, 51/1, 456/1, 457/1, 59, 5237 sayılı TCK.nun 81, 35, 39, 29, 62, 53, 6136 sayılı Yasanın 13/1 maddeleri uyarınca sanık ...'in 3 yıl 4 ay hapis, 1 yıl 6 ay 22 gün hapis, 3 ay 10 gün hapis, sanık ...'in 1 yıl 6 ay 22 gün hapis, 1 yıl 3 ay hapis, 3 ay 10 gün hapis, sanık ...'un 1 yıl 6 ay 22 gün hapis, 1 yıl 3 ay hapis, 3 ay 10 gün hapis, sanık ... ... hakkında 1 yıl 6 ay 22 gün hapis, 1 yıl 3 ay hapis, 3 ay 10 gün hapis, 10 ay hapis ve 366 TL adli para cezası ile cezalandırılmalarına
+
+TÜRK MİLLETİ ADINA
+
+1-a) Sanık ...’in maktul ... ’ı kasten öldürme suçundan kurulan hüküm yönünden;
+Sanığın suçu ağır tahrik altında işlediği kabul edilerek cezasından 2/3 oranında indirim yapıldığı halde, sevk maddesinin 765 sayılı TCK.nun 51/2. maddesi yerine 51/1. maddesi yazılması mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+b) Sanıklar ..., ... ve ...’ın mağdurlar ... ve ... ’yü kasten öldürmeye teşebbüs; sanık ...’in maktul ...’yı kasten öldürme ve mağdur ...’i kasten öldürmeye teşebbüs suçlarından kurulan hükümler yönünden;
+Oluşa ve dosya içeriğine göre; sanıkların tabancayla ateş etmek suretiyle olaya aktif olarak katılarak eylem üzerinde hakimiyet kurdukları anlaşıldığından, fail olarak cezalandırılmaları yerine, yazılı şekilde suça yardım eden olarak katıldıklarının kabul edilmesi suretiyle eksik ceza tayini, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ...’ın mağdurlar ... ve ... ’yü kasten öldürmeye teşebbüs; sanık ...’in maktul ...’yı kasten öldürme ve mağdur ...’i kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdir ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişkin cezalarını azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde eleştiri nedenleri dışında isabetsizlik görülmediğinden, sanıklar müdafiilerinin sübuta, suç vasfına, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),
+3- Sanıklar ..., ..., ... ve ...’in mağdur ...’i kasten yaralama; sanık ...’ın 6136 sayılı Kanuna Muhalefet suçlarından kurulan hükümler yönünden;
+Sanıkların suçları, 765 Sayılı TCK.nun 102/4 ve 104/2.maddeleri uyarınca yedi yıl altı aylık uzamış dava zamanaşımı süresine tabi olup, suçların işlendiği tarihten inceleme tarihine kadar bu sürenin dolduğu anlaşılmakla, hükümlerin (BOZULMASINA), ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının, 765 Sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223/8.maddeleri uyarınca (DÜŞÜRÜLMESİNE), 05.04.2012 gününde oybirliği ile karar verildi.
