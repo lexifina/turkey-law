@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1697 E. , 2012/3259 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve edimin ifasına fesat karıştırma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Göle Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Göle Asliye Ceza Mahkemesinin 03/05/2011 gün ve 2011/78 E. 2011/58 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
