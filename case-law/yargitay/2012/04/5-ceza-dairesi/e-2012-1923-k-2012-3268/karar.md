@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/1923 E. , 2012/3268 K.
+
+"İçtihat Metni"6136 sayılı Kanuna aykırılık, korku ve panik oluşturacak şekilde ateş etme suçlarından sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; ... 6. Çocuk Mahkemesiyle İstanbul 4. (Beyoğlu 1.) Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. (Beyoğlu 1.) Çocuk Mahkemesinin 26/04/2011 gün ve 2009/698 E. 2011/215 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/04/2012 tarihinde oybirliğiyle karar verildi.
