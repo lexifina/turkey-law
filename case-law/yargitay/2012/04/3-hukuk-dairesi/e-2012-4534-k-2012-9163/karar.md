@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/4534 E. , 2012/9163 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kat mülkiyeti kurul kararının iptali istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava dilekçesinde birden fazla parsel üzerinde kurulmuş ve 5711 Sayılı Yasa ile toplu yapı yönetimine geçilmemiş olan sitede kat malikleri kurulu kararının iptali istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacılar tarafından temyiz edilmiştir. Davaya konu birden fazla parsel üzerinde kurulu sitede, 28.11.2007 tarihinde yayınlanarak yürürlüğe giren 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Kanunu'nun 66. maddesine göre toplu yapı yönetimine geçilmemiş olmakla, davacının talebi 634 sayılı Yasa kapsamında değerlendirilemez. Uyuşmazlığın genel hükümlere göre çözülmesi gerekir.
+Asliye Hukuk Mahkemesinin görevi asıl, Sulh Hukuk Mahkemesinin görevi ise kanunlarda sayılan istisnalar olduğundan, konusu para olmayan veya para ile değerlendirilmeyen davalar ile yasanın açık biçimde Sulh Hukuk Mahkemesini görevlendirmediği tüm davalar Asliye Hukuk Mahkemesinde görülür. Mahkemeler arasındaki görev ilişkisi kamu düzenine ilişkin olduğundan dava sonuçlanıncaya kadar re'sen nazara alınması gerekir.
+O halde mahkemece davada konusu para ile ölçülemeyen talepler bulunmasından dolayı, dava dilekçesinin görevsizlik nedeniyle reddine karar verilmesi gerekirken, işin esasına ilişkin hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.04.2012 tarihinde oybirliğiyle karar verildi.
