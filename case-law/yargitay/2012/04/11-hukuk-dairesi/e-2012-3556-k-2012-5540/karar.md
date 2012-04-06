@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/3556 E. , 2012/5540 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13/02/2009 gün ve 2006/484-2009/19 sayılı kararı bozan Daire’nin 22/11/2011 gün ve 2009/14173-2011/15637 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin davalı ile yaptıkları anlaşma üzerine Milas-Bodrum karayolu üzerindeki bir tatil köyünün vaziyet planını,5 tip villa projesi ve 2 tip alışveriş merkezi projesi ile bu projelerin üç boyutlu perspektifini çizerek davalıya teslim ettiğini, davalının ise avans dışında bir ödeme yapmadığını, davalının bu proje, plan ve perspektifleri gazetelerde yayımladığı ve sergilediği halde müvekkilinin adına yer vermediğini ileri sürerek, şimdilik (10.000) TL maddi ve (10.000) TL manevi tazminatın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiş, 07.10.2008 tarihli ıslah dilekçesi ile maddi tazminat talebini (83.738) TL'na yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2009/14173 E,2011/15637 K sayılı ilamıyla ilamda yer alan geekçelerle bozulmuştur.
+Taraf vekilleri karar düzeltme isteminde bulunmuştur.
+1-Davacılar vekilinin 13.03.2012 tarihli cevabi karar düzeltme dilekçesinin temyiz defterine kaydedilmediği anlaşıldığından, usule uygun olmayan davacılar vekilinin karar düzeltme istemli dilekçesinin reddine karar vermek gerekmiştir.
+2-Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK.nun 440.maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda (1)nolu bentte açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme istemli dilekçesinin reddine,(2)numaralı bentte açıklanan nedenlerle davalı vekilinin karar düzeltme isteğinin HUMK.nun 442.maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyen davalı'dan alınarak Hazine’ye gelir kaydedilmesine, 06/04/2012 tarihinde oybirliğiyle karar verildi.
