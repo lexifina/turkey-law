@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/7215 E. , 2012/4080 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 28. Asliye Ceza Mahkemesinden verilen 28.04.2008 gün ve 2007/588 Esas, 2008/219 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Reşit olan müştekinin kovuşturma evresinde sanıktan şikâyetçi olmadığını ve davaya katılmak istemediğini beyan etmesi karşısında mevcut haliyle davaya katılma ve hükmü temyiz ... bulunmayan müşteki vekilinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, Hakimler ve Savcılar Yüksek Kurulunun 08.06.2010 tarih ve 536 sayılı kararı ile İzmir 28. Asliye Ceza Mahkemesi kapatıldığından dosyanın İzmir Nöbetçi Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.04.2012 tarihinde oybirliğiyle karar verildi.
