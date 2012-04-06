@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2010/13863 E. , 2012/5550 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02/06/2010 tarih ve 2009/235-2010/358 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı adına tescilli bulunan 1996/177670 nolu “NEXT” ibareli markasını haklı bir neden olmaksızın 5 yılı aşkın bir süredir kullanılmadığını ileri sürerek, davalı markasının hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin markasını kesintisiz şekilde kullandığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalının davaya konu markasını eylemli olarak kullandığını ispatlayan delil ibraz etmediği gerekçesiyle davanın kabulüne, 1996/177670 nolu markanın hükümsüzlüğünün tespitiyle sicilden terkinine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir
+Dava, davalı markasının kullanılmama nedeniyle hükümsüz sayılması istemine ilişkindir.
+556 Sayılı KHK’nin 14.maddesi uyarınca marka sahibi, tescilli markasını kural olarak yurt içinde veya ihracatta, kendisi veya izni ile 3.şahıs tarafından sicilde kayıtlı mallar ve hizmetler için işlevlerine uygun, ciddi, ekonomik şekilde kullanmak ve markayı kullanmaya kesintisiz beş yıl süreyle ara vermemek zorunda olup, anılan kararnamenin 42. maddesinin c fıkrasında açıkça dava açılmasından önceki ciddi biçimde kullanmanın hükümsüzlük nedenini ortadan kaldıracağı belirtilmiştir.
+Somut olayda da davalı taraf markasını kesintisiz kullandığını savunmuş olup, delil olarak 26.05.2008 tarihli faturaya dayanmıştır. Her ne kadar mahkemece bahse konu faturada hükümsüzlüğü istenilen “next” ibaresinin yer almadığı belirtilmiş ise de, dosyaya sureti sunulan 22.05.2008 tarihli sipariş formunda davaya konu ibarenin kullanıldığı anlaşılmakta olup, sipariş formunda yer alan 84.250 ve 71.500 adetlik iki ayrı sipariş miktarları ile 26.05.2008 tarihli faturadaki emtia miktarının aynı olması nedeniyle dosyaya sureti sunulan sipariş formunun gerçekliliğinin belirlenmesi gerekmektedir.
+Bu itibarla mahkemece, davalı tarafından delil olarak dayanılan faturanın 22.05.2008 tarihli sipariş formuyla birlikte değerlendirilerek 556 Sayılı KHK’nin 42. maddesi uyarınca davalı markanın ciddi olarak kullanımı olgusunun somut olayda gerçekleşip gerçekleşmediğinin tartışılması gerekirken yazılı şekilde hüküm tesisi yerinde görülmediğinden kararın bu nedenle davalı yararına bozulması gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 06/04/2012 tarihinde oybirliğiyle karar verildi.
