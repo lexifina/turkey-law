@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/11969 E. , 2012/4145 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Suluova Sulh Ceza Mahkemesinden verilen 15.09.2008 gün ve 2008/101 Esas, 2008/168 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın olay tarihinde 15-18 yaş grubunda bulunan ...'ü aralarındaki duygusal ilişki nedeniyle rızası ile alarak ailesini ve yetkili makamları haberdar etmeksizin amcasının Merzifondaki evine götürüp 5 gün boyunca tutması eyleminin 5237 sayılı TCK.nın 234/3. maddesinde düzenlenen suçu oluşturduğu, ayrıca Suluova Cumhuriyet Başsavcılığının 11.04.2008 tarih ve 2008/84 sayılı Kararı ile sanık hakkında "kişiyi hürriyetinden yoksun kılma suçundan" kovuşturma yapılmasına yer olmadığına karar verildiğinin anlaşılması karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı Kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın, maddi zarar olduğu, manevi zararı kapsamadığı ve olayda da mağdurenin dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilmeden, CMK.nın 231. maddesinde öngörülen diğer şartlar da tartışılarak bir karar verilmesi gerekirken mağdurenin zararının giderilmemesi nedeniyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Eas No : 2011/11969
+Kanuna aykırı, Üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 09.04.2012 tarihinde oybirliğiyle karar verildi.
