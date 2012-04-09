@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14692 E. , 2012/4103 K.
+
+"İçtihat Metni"
+İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan beraatine dair Cizre Asliye Ceza Mahkemesinden verilen 04.04.2006 gün ve 2005/827 Esas, 2006/262 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 06.04.2006 tarihli temyiz dilekçesinden bütün hükümleri temyiz ettiği anlaşıldığı halde, kişiyi hürriyetinden yoksun kılma suçundan verilen hüküm hakkında tebliğnamede görüş bildirilmediği anlaşıldığından bu hususta Ek Tebliğname düzenlenerek noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2012 tarihinde oybirliğiyle karar verildi.
