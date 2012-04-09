@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/4668 E. , 2012/14431 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine; Ancak;
+Sanık hakkında, Asliye Hukuk Mahkemesinin 2004/1696 E. Sayılı dava dosyasında, Maliye Hazinesi tarafından davalı sanık aleyhine açılan tapu iptali davasının 25.05.2005 tarihinde yapılan keşfi sonucu 181 ada (3) parsel nolu taşınmazın A işaretli kısmının orman tahdit sınırları dışında (B) harfli ile gösterilen kısmının orman tahdit sınırları içinde kaldığının tespit edilip üzerinde ev bulunması nedeniyle 23.06.2006 havale tarihli müzekkere ile mahkemece suç duyurusunda bulunulması üzerine kamu davası açılmış bulunmasına göre; dosyaya celbedilen tapu kayıt örneğinden 181ada (3) nolu parselin kargir ev ve arsası vasfıyla kadastro tespiti ile 11.07.1994 tarihinde sanık adına tescil edilmiş bulunduğu nazara alınarak 181 ada (3) nolu parsele ilişkin tapulama tutanakları ile orman kadastrosuna ait harita, pafta, tutanaklar ve kroki ile 2/B çalışmalarına ait belgeler getirtilerek konusunda uzman orman mühendisleri ve harita tekniğinden anlayan harita mühendisi ile oluşturulacak bir bilirkişi heyeti vasıtasıyla mahallinde keşif yapılarak suça konu yerin orman tahdidi içinde kalıp kalmadığının; tapu kaydının bu yere ait olup olmadığının kesin bir şekilde tespitiyle dosyaya celbedilen belgeler arasındaki çelişkinin giderilmesinden sonra, tapu kaydının bu yere ait olduğunun tespiti halinde, tapuda arsa olarak kayıtlı olup sanık tarafından 01.09.1993 yılında satın alınarak iktisap edilmesine nazaran sanığın suç kastı da tartışılarak sonucuna göre hukuki durumunun tayin edilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, müdahil idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 09.04.2012 gününde oybirliğiyle karar verildi.
