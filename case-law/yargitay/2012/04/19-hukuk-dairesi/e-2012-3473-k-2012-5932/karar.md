@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3473 E. , 2012/5932 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin sahibi olduğu kum ocağı hissesini davalılara sattığını, yapılan satış karşılığında sözleşme ile kararlaştırılan 50 bin ton kum ve 56 bin ton çakılın suresi içerisinde davalılarca müvekkiline teslim edilmediğini bildirerek, sözleşme ile kararlaştırılan malın aynen teslimine, aynen teslim mümkün olmadığı takdirde söz konusu malın sözleşme ile belirlenmiş teslim tarihleri esas alınarak parasal değerinin tespit edilerek, tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, malın bir kısmının teslim edildiğini, kalan 26.000 tonun teslim alınması için davacıya ihtarname gönderildiğini ancak, ihtara rağmen alınmadığını, ayrıca sözleşmede belirtilen 400.000 TL senedin icra kanalıyla ödendiğini, bunun üzerine davacının dosyadan feragat ettiğini bildirerek, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre; taraflar arasındaki sözleşme ve bahsi geçen ve cirantaları, meblağı, numarası aynı olan senedin Diyarbakır 5. İcra Müdürlüğü'nün 2008/4558 sayılı dosyası ile tahsil edildiği dikkate alındığında, sözleşmedeki senetle takibe konu senedin aynı olduğu, bu nedenle davacının dava açma hakkı bulunmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının alacaklı olduğunu usulüne uygun delillerle kanıtlayamamış olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, fazla yatırılan peşin harcın istek halinde davacıya iadesine, 09.04.2012 gününde oybirliğiyle karar verildi.
