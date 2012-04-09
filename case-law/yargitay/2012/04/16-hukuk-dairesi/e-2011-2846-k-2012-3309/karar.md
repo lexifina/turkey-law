@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2846 E. , 2012/3309 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 129 ada 101 parsel sayılı taşınmaza revizyon gören 26.06.1979 tarih, 39 sıra nolu tapu kaydı ile 129 ada 87 parsel sayılı taşınmaza revizyon gören 19.10.1978 Tarih 63 sıra nolu tapu kaydının tesisinden itibaren tüm tedavülleri ve varsa haritası ile birlikte istenmesi ve ayrıca başka parsellere revizyon görüp görmediği de sorularak revizyon görmüşse, revizyon gördüğü taşınmazların onaylı kadastro tespit tutanaklarının getirtilmesi,
+2- Dava konusu taşınmazların yakın çevresinde bulunan 129 ada 280, 284, 285, 286, 287, 298, 292, 293, 294, 295, 296, 141, 140, 268, 251, 252, 277, 278, 250, 249, 248, 247, 246, 245, 244, 243, 242, 241, 240, 239, 114, 115, 97, 98, 99, 96, 102, 103, 104, 105, 106, 107, 108, 109, 110, 11, 112, 160, 161, 159, 158, 157, 156, 149, 150, 151, 152, 153, 154, 155, 271, 301, 113, 83, 81, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 84, 85, 88, 89, 90, 91, 92, 93, 94, 95 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterir kadastro tespit tutanak örnekleri ile varsa dayanak kayıtları ve mahkeme ve Yargıtay ilamı örneklerinin getirtilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2012 gününde oybirliğiyle karar verildi.
