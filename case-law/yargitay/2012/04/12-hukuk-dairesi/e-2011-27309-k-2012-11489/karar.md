@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/27309 E. , 2012/11489 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Manavgat İcra Hukuk Mahkemesi
+TARİHİ : 19/08/2011
+NUMARASI : 2011/379-2011/333
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümler. Bu husus, kamu düzenine ilişkin, kesin yetki niteliğindedir. Yasada, koşulları oluşması halinde İİK.nun 79. ve 360. maddeleri bu husustaki (yetki ile ilgili) istisnaları düzenler.
+İİK.nun 79. maddesi gereğince haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup mahkemece re'sen uygulanmalıdır. Ancak, talimat yazısı (borçluya ait menkul ve gayrimenkul malları ile 3. kişilerdeki hak ve alacakların) haczi yönünde ve (genel nitelikli) olmayıp da belli bir malın haczini isteyen (nokta haczi) biçiminde yazılmış ise, bu halde anılan hacizle ilgili şikayet, talimatı yazan icra dairesinin bağlı olduğu icra mahkemesince incelenir. Bir başka deyişle böyle hallerde İİK.nun 79. maddesi uygulanamaz.
+Somut olayda Antalya İcra Dairesi tarafından Manavgat İcra Dairesine yazılan talimat, borçluya ait taşınır-taşınmazların borç miktarı kadar ihtiyaten haczi yönünde genel nitelikli olup, belli bir malın haczini isteyen (nokta haczi) biçiminde yazılmış bir talimat değildir. Sözkonusu şikayeti inceleme yetkisi İİK.nun 79. maddesi gereğince talimat icra dairesinin bağlı olduğu Manavgat İcra Mahkemelerine aittir. O halde mahkemece, işin esasının incelenerek bir karar verilmesi gerekirken yazılı gerekçe ile yetkisizlik kararı verilmesi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 09/04/2012 gününde oybirliğiyle karar verildi.
