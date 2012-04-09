@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5071 E. , 2012/2540 K.
+
+"İçtihat Metni"
+1-Davacılardan ... vekili Av....’ı azlettiği halde gerekçeli kararın kendisine tebliğ edildiğine dair tebliğ evrakına dosya arasında rastlanılmamıştır. Adı geçene gerekçeli karar tebliğ edilmiş ise tebliğ belgesinin dosya arasına konulması, tebliğ edilmemiş ise tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Davacılar ..., ... ve ... tarafından vekilleri Av....'e verilmiş vekalet örneklerine dosya arasında rastlanılmamıştır. Adı geçenlerin varsa vekalet örneklerinin getirtilerek dosyaya konulması, yoksa gerekçeli kararın davacılar ..., ... ve ...'ye 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.04.2012 gününde oybirliği ile karar verildi.
