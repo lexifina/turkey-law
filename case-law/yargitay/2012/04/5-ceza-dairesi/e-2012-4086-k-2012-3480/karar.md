@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4086 E. , 2012/3480 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Kelkit Asliye Ceza Mahkemesiyle ... 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kelkit Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Asliye Ceza Mahkemesinin 27/09/2011 gün ve 2011/37 E. 2011/383 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
