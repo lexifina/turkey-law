@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4079 E. , 2012/3417 K.
+
+"İçtihat Metni"Dolandırıcılık, başkalarına ait kimlik belgelerini kullanma suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 21. Ağır Ceza Mahkemesi ve İstanbul 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 28. Asliye Ceza Mahkemesinin 25/11/2011 gün ve 2010/345 E. 2011/686 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
