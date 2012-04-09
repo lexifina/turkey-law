@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3204 E. , 2012/3485 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Nazilli 3. Asliye Ceza Mahkemesiyle Pendik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 2. Asliye Ceza Mahkemesinin 12/09/2011 gün ve 2011/771 E. 2011/376 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
