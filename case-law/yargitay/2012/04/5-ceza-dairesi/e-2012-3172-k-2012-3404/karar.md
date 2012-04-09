@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3172 E. , 2012/3404 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ...'ün yapılan yargılanması sırasında; Tarsus Ağır Ceza Mahkemesi ile ... 10.Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 03/02/2012 gün ve 2012/27 E. 2012/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
