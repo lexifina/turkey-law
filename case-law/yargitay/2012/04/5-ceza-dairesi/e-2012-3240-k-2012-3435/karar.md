@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3240 E. , 2012/3435 K.
+
+"İçtihat Metni"Kasten öldürme ve suç delillerini yok etme, gizleme veya değiştirme suçundan sanıklar ..., ..., ... ve ...'nın yapılan yargılamaları sırasında; İzmir 7. Ağır Ceza Mahkemesiyle Uşak Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Uşak Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Ağır Ceza Mahkemesinin 19/10/2011 gün ve 2011/290 E. 2011/278 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
