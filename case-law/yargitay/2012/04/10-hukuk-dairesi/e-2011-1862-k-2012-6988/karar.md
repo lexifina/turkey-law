@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1862 E. , 2012/6988 K.
+
+"İçtihat Metni"... (devredilen ... ) adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... 3-.... aralarındaki dava hakkında .... verilen 08.04.2010 günlü ve...sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalı ...'ye Mahkemenin 19.01.2011 tarihli temyizin reddine ilişkin ek kararın tebliğine ilişkin belgenin dosya içerisinde bulunmaması nedeniyle, ek kararın davalı ...'ye yöntemince tebliğ edilerek ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 09.04.2012 gününde oybirliğiyle karar verildi.
