@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2011/10524 E. , 2012/4313 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuan tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete trafik sigortalı, davalının maliki olduğu aracın, sürücü Kemal Uzun'un kullanımında iken kazaya sebebiyet verdiğini ve park halindeki üç araca çarparak hasar verdiğini, hasar gören araçlar için müvekkili tarafından 11.081,60 TL ödeme yapıldığını, sigortalı araç sürücüsünün kaza esnasında 1.42 promil alkollü olduğunun tespit edildiğini, bu nedenle sigortalıya rücu hakkının doğduğunu, ödenen 11.081,60 TL'nin ödeme tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, araçtaki hasarın teminat dışı kalması için kazanın salt alkolün etkisiyle meydana gelmesi gerektiğini bildirerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, kazanın münhasıran alkolün etkisiyle meydana geldiğinin anlaşıldığı gerekçesiyle davanın kabulüne, 11.081,60 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, zorunlu mali sorumluluk sigortası poliçesinden kaynaklanan rücuan tazminat istemine ilişkindir. HUMK'nun 275. ve devamı (HMK'nın 266. ve devamı) maddeleri gereğince, çözümü özel ve teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınması gerektiği hükmüne yer verilmiştir. Somut olayda, mahkemece karşı araçlarda meydana gelen hasar yönünden hiçbir inceleme yaptırılmadan davacı tarafından dosyaya sunulan ödeme belgeleri esas alınarak hüküm kurulmuştur.
+Bu durumda mahkemece, sigortalı aracın çarptığı ve davacı ... tarafından ödeme yapılan araçlardaki gerçek zararın tespiti için hasar uzmanı bilirkişiden ayrıntılı, gerekçeli ve denetime açık rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 9.4.2012 gününde oybirliğiyle karar verildi.
