@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3180 E. , 2012/3411 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ankara 7. Ağır Ceza Mahkemesi ile Ankara 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Asliye Ceza Mahkemesinin 23/12/2010 gün ve 2008/163 E. 2010/1059 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
