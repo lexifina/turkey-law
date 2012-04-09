@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3244 E. , 2012/3450 K.
+
+"İçtihat Metni"Zimmet, tefecilik ve vergi usul kanunu'na muhalefet suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılamaları sırasında; Sivas 1. Ağır Ceza Mahkemesi ile Sivas 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 2. Ağır Ceza Mahkemesi'nin 30/12/2011 gün ve 2011/146 E. 2011/65 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
