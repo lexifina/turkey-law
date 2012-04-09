@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/2459 E. , 2012/5065 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80, 31. maddeleri uyarınca 3 yıl 6 ay hapis cezası, belli süre ile kamu hizmetlerinden yasaklılık cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Yargıtay Büyük Genel Kurulu’nun 30.06.1995 gün ve 1/1 sayılı İ.B.K ile buna uyum gösteren Ceza Genel Kurulu ve Daire kararlarında da belirtildiği üzere, 765 sayılı TCK.nun 20.maddesinde 3679 sayılı Yasa ile yapılan değişiklikle 31. maddenin 2. fıkrasındaki “geçici olarak kamu hizmetlerinden yasaklanma” cezasının 5 yıl olan üst sınırı 3 yıla indirildiğinden, TCK.nun 31. maddesi uyarınca hükmolunan kamu hizmetlerinden geçici olarak yasaklanma cezasının 3 yıldan fazla olamayacağı gözetilmeden, yazılı şekilde ceza süresi olan 3 yıl 6 ay süreyle kamu hizmetlerinden geçici olarak yasaklanmasına karar verilmesi yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nın 322. maddesinde öngörülen yetkiye dayanılarak düzeltilmesi mümkün olduğundan, hüküm fıkrasının dördüncü paragrafının karardan çıkartılarak yerine “765 sayılı TCK.nun 31. maddesi gereğince hükümlünün 3 yıl süreyle kamu hizmetlerinden geçici olarak yasaklanmasına” ibaresi ilave edilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.04.2012 gününde oybirliğiyle karar verildi.
