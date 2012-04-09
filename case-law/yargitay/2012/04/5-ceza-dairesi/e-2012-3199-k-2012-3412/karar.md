@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3199 E. , 2012/3412 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 21. Ağır Ceza Mahkemesi ve İstanbul 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 21. Ağır Ceza Mahkemesinin 16/12/2011 gün ve 2011/311 E. 2011/336 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
