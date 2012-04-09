@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3109 E. , 2012/3430 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, özel belgede sahtecilik suçlarından sanık ...'ın yargılanması sırasında; Marmaraereğlisi Asliye Ceza Mahkemesi ve Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Marmaraereğlisi Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 10/03/2010 gün ve 2010/52 E. 2010/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
