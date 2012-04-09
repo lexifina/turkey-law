@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3198 E. , 2012/3428 K.
+
+"İçtihat Metni"İtiraz eden ... Kağıt Temizlik Ürün ve Ambalaj Sanayi Ticaret Limited Şirketi ile kararına itiraz edilen ... arasındaki idari para cezasına itiraza ilişkin yargılama sırasında; Gaziantep 9. Sulh Ceza Mahkemesiyle İstanbul 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, atılı suçun niteliğine, idari para cezası tutanağına ve Gaziantep 9. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Sulh Ceza Mahkemesinin 15/07/2011 gün ve 2011/38 Değişik İş 2011/757 Müt. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
