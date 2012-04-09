@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5085 E. , 2012/2541 K.
+
+"İçtihat Metni"
+1-Dava konusu 118 ada 1 parsel sayılı taşınmaza komşu 117 ada 3, 4, 5, 119 ada 65, 66, 67, 102 ada 10 ve 137 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosya arasına konulması,
+2-İspir İlçesi, ... Köyünde dava konusu taşınmazın bulunduğu bölgede yol yapımı için kamulaştırma yapılıp yapılmadığının İl Özel İdaresi Müdürlüğü ile Karayolları Genel Müdürlüğünden sorularak varsa kamulaştırma kararı ve haritasının getirtilerek dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.04.2012 tarihinde oybirliğiyle karar verildi.
