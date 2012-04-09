@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2012/129 E. , 2012/5407 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 24/12/2009 tarih ve 17433-19421 sayılı bozma kararında özetle: "Mahkemece yeniden yapılacak keşifte eski tarihli memleket haritası, hava fotoğrafı ve amenajman planı ve 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesine göre yapılan orman tahdit hattı uygulanarak taşınmazların öncesinin konumunun belirlenmesi, orman olmadığının saptanması halinde 3402 sayılı Yasanın 14. maddesindeki zilyetlikle taşınmaz edinme koşullarının araştırılması ve oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davacı ...'ın 108 ada 95 parsele yönelik davasının feragat nedeniyle reddine, bu parsele yönelik Orman Yönetiminin davasının kabulüne, dava konusu Yeşilyurt köyü 108 ada 95 sayılı parselin orman niteliği ile Hazine adına tesciline, davacı ...'ın 132 ada 29 sayılı parsele yönelik davasının kabulüne, krokide (A)=10163.36 m2'lik kısmın davacı ... adına, (B)=789.60 m2'lik kısmın tespit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından 108 ada 95 sayılı parselin tamamı ile 132 ada 29 sayılı parselin (A) bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+1) Hazinenin 108 ada 95 parsele yönelik temyiz itirazları yönünden;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA,
+2) Hazinenin 132 ada 29 parselin (A) bölümüne yönelik temyiz itirazlarına gelince;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 09/04/2012 gününde oybirliği ile karar verildi.
