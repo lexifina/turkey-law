@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/17546 E. , 2012/5093 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, kaçakçılık
+HÜKÜM : a- Sahtecilik suçundan: TCK'nun 66/1-e maddesi gereğince; kamu davasının düşürülmesine,
+b- Kaçakçılık suçundan: TCK'nun 102/4, 104/2. maddeleri gereğince; kamu davasının ortadan kaldırılmasına
+
+Katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve kovuşturma evresinde usulüne uygun olarak duruşmadan haberdar edilmediği için davaya katılma talebinde bulunamayan yakınan kurumun, 5271 sayılı CMK’nun 260/1. madde ve fikrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kaçakçılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde yazılı dava zamanaşımının suç tarihlerinden hüküm tarihine kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle ortadan kaldırıldığı, “resmi belgede sahtecilik” suçu yönünden ise, 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen dava zamanaşımının, suç tarihlerinden iddianamenin düzenlendiği tarihe kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, dava zamanaşımının gerçekleşmediğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.04.2012 gününde oybirliğiyle karar verildi.
