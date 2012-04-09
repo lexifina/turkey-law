@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4208 E. , 2012/2518 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 145 ada 2 parsel sayılı 192,15 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edimiştir. Davacı ..., dava konusu taşınmazın yol olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 145 ada 2 parsel sayılı taşınmazın yol olmadığı, 3402 sayılı Kadastro Kanununun 16/A maddesi hükmüne göre köy hizmet malı, park ve bahçe niteliğinde olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, alınması gereken 124,65 TL harcın davacıdan alınmasına, 09.04.2012 gününde oybirliği ile karar verildi.
