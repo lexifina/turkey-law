@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2012/9018 E. , 2012/11590 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ...'ın yapılan yargılaması sonunda; hükümlülüğüne dair (KARTAL) 4. Asliye Ceza Mahkemesinden verilen 14.10.2008 gün ve 2008/274 esas, 2008/674 sayılı kararın temyiz incelemesi sonunda; Dairemizce verilen 13.02.20012 gün ve 2010/10750 esas 2012/3841 sayılı kararda maddi hata yapıldığından bahisle iş bu hatanın düzeltilmesine yönelik Yargıtay C.Başsavcılığının 23.03.2012 gün ve MHD.2009/3245 sayılı talebi üzerine dosya yeniden incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Dairemizin özgün kararının bilgisayar yazımında, maddi hata sonucu sanık hakkında 6136 sayılı yasaya aykırılık suçundan kurulan hükmün bozulmasına ilişkin kararın gerekçe kısmının farklı yazıldığı anlaşılmakla, Yargıtay C.Başsavcılığının yerinde görülen talebinin kabulü ile Dairemizin 13.02.2012 gün ve 2010/10750 esas, 2012/3841 sayılı ilamının gerekçe bölümünde yer alan “alkollü veya kasıtlı bir suç işlenmek şartıyla ertelenmesine” ibaresinin çıkartılarak yerine “bir yıl süreyle alkollü veya kasıtlı başka bir suç işlememek şartıyla ertelenmesine” ibaresinin yazılması suretiyle, 5320 sayılı Kanunun 5560 sayılı Kanunla değişik 8/1. madde ve fıkrası uyarınca (MADDİ HATANIN DÜZELTİLMESİ), ilamdaki diğer hususların aynen korunmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine, 09.04.2012 gününde oybirliğiyle karar verildi.
