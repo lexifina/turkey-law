@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4057 E. , 2012/3422 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Kartal 3. Ağır Ceza Mahkemesi ve Kartal 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 7. Asliye Ceza Mahkemesinin 29/09/2011 gün ve 2008/467 E. 2011/409 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
