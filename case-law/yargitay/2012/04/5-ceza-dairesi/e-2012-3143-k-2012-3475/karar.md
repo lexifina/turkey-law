@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3143 E. , 2012/3475 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle Fatih 4. (İstanbul 44.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fatih 4. (İstanbul 44.) Asliye Ceza Mahkemesinin 29/04/2011 gün ve 2008/468 E. 2011/459 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
