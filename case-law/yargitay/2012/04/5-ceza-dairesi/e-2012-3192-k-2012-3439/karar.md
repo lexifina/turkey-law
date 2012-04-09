@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3192 E. , 2012/3439 K.
+
+"İçtihat Metni"Tehdit, hakaret ve korku-panik oluşturacak şekilde silahla ateş etme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesi ile Bozyazı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 10/3. maddesine ve Bozyazı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesi'nin 12/07/2011 gün ve 2011/302 E. 2011/280 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
