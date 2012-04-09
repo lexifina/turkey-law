@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/15130 E. , 2012/4934 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, görevi ihmal
+HÜKÜM : 1-..., ..., ... ve ...: CMK'nun 223/2. maddesi gereğince; sanıkların ayrı ayrı beraatlarına
+2-...: TCK'nun 345, 59/2, 647/4-6. maddeleri gereğince; 1.800 YTL adli para cezası
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanıklar ... ve ...'ye yüklenen “görevi ihmal”, sanıklar ..., ..., ...'na yüklenen “özel belgede sahtecilik” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının; sanıklar ..., ... açısından yüklenen suç tarihi olan 18.01.2002'den, sanıklar ..., ..., ... yönünden ise kesici son işlem olan 15.12.2003, 03.06.2004, 10.09.2004 sorgu tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak, sanıklar hakkında anılan suçlardan açılan kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.04.2012 gününde oybirliği ile karar verildi.
