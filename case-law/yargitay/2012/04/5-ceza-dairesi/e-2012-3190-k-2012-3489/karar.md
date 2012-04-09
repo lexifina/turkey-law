@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3190 E. , 2012/3489 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kartal 1. Ağır Ceza Mahkemesiyle Kartal 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 7. Asliye Ceza Mahkemesinin 18/03/2011 gün ve 2010/340 E. 2011/113 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
