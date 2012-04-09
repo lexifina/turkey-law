@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3181 E. , 2012/3418 K.
+
+"İçtihat Metni"5072 sayılı Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ödemiş Ağır Ceza Mahkemesi ile Ödemiş 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza mahkemesinin itiraz üzerine verdiği 05/07/2011 gün ve 2011/742 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş Ağır Ceza Mahkemesinin 05/07/2011 gün ve 2011/742 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
