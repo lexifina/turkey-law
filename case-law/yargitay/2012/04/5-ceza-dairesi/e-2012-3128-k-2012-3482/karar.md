@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3128 E. , 2012/3482 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; ... 6. Ağır Ceza Mahkemesi ile ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 20. Asliye Ceza Mahkemesinin 26/09/2011 gün ve 2011/481 E, 2011/391 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
