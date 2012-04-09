@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3196 E. , 2012/3434 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, örgüte üye olma ve suçtan kaynaklanan mal varlığı değerlerini aklama suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bolu 2. Asliye Ceza Mahkemesiyle İzmir 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 2. Asliye Ceza Mahkemesinin 29/08/2011 gün ve 2011/418 E. 2011/255 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
