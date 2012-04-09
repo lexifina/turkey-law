@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4043 E. , 2012/3413 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ile ...'nın yapılan yargılanması sırasında; Boyabat Ağır Ceza Mahkemesi ve Durağan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Boyabat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Durağan Asliye Ceza Mahkemesinin 16/06/2011 gün ve 2009/50 E. 2011/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
