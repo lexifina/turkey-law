@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/3557 E. , 2012/5880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/10/2010 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 14/04/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı, davalı belediyede başkan vekilliği yaptığı dönemde, 5939 Sayılı Yasa'nın 40/son maddesinde belirtilen huzur hakkı ödeneğine hak kazandığını, ancak davalı idarenin ödemediğini ifade ederek tahsilini talep etmiştir. Mahkemece, davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Davacı, Belediye Kanunu'nda düzenlenen huzur hakkı ödeneğinin ödenmediğini belirterek istemde bulunmuştur. Kamu yasalarında yer alan bir konu hakkında, idarenin olumsuz tutum almasından dolayı zarara uğradığını belirten kişilerin açacakları davalar, idari yargının görev alanına girmektedir. Davacının huzur hakkına hak kazanıp kazanmadığı hususu idari yargı yerlerince incelenip karara bağlanacağından mahkemece yargı yolu bakımından görevsizlik kararı verilmesi gerekirken işin esasının incelenmiş olması bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer yönlerin şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 09/04/2012 gününde oybirliğiyle karar verildi.
