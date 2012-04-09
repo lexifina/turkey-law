@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3248 E. , 2012/3446 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Bursa 2. Ağır Ceza Mahkemesi ile Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 5. Ağır Ceza Mahkemesi'nin 13/09/2011 gün ve 2011/80 E. 2011/297 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
