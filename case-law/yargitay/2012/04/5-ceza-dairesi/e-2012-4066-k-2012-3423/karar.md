@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4066 E. , 2012/3423 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ...'ın yargılanması sırasında; Adana 5. Ağır Ceza Mahkemesi ve Gaziantep 4 .Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Ağır Ceza Mahkemesinin 19/12/2011 gün ve 2011/525 E. 2011/438 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/04/2012 tarihinde oybirliğiyle karar verildi.
