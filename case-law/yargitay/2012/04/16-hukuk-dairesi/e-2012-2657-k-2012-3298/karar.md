@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/2657 E. , 2012/3298 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS
+
+Taraflar arasında görülmekte olan tenkis davası sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Davacı ... 25.2.2003 tarihinde vefat eden miras bırakanı eşi ...’ün ... 8. Noterliği’nin 29.11.1999 tarih 27886 yevmiye numaralı düzenleme şeklindeki vasiyetnamesi ile ... İli, Bahçelievler Mahallesi, 11 pafta 310 ada 15 parselde bulunan 9/111 arsa paylı zemin kat 2 numaralı bağımsız bölümü davalı ...’e vasiyet ettiğini belirterek vasiyetnamenin iptaline karar verilmesini talep etmiş, 27.12.2004 tarihli ıslah dilekçesi ile vasiyetnamenin iptaline karar verilmesini bunun mümkün olmaması halinde ise tenkisine karar verilmesini istemiştir. Davacı ... ise, vasiyetnamenin yerine getirilmesi istemi ile davalı ... hakkında dava açmıştır. Mahkemece birleştirme kararı verilerek yapılan yargılama sonunda davacı ... tarafından açılan vasiyetnamenin iptali hakkındaki davanın reddine, tenkis davasının kabulüne, 18.228.36 TL'nin davalı ...’den alınarak davacıya verilmesine, davacı ... tarafından açılan vasiyetnamenin yerine getirilmesi davasının kabulüne, ... İli, Bahçelievler Mahallesi, 310 ada 15 parselde bulunan 9/111 arsa paylı zemin kat 2 numaralı bağımsız bölümün vasiyet olunan adına tesciline karar verilmiş; hüküm, tenkis davası yönünden davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 571/son maddesine göre tenkis talebi def'i yoluyla her zaman ileri sürülebileceğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalı tarafa yükletilmesine 05.04.2012 gününde oybirliği ile karar verildi.
