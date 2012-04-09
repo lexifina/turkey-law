@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3315 E. , 2012/2517 K.
+
+"İçtihat Metni"
+Katılan davacılar ... ve ..., ... ve ... ile davalılar ..., ... ve ... vekille temsil edilmişlerdir. 7201 sayılı Tebligat kanununun 11.maddesine göre "vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır." Hükmün vekilleri yerine adı geçen davacılar ve davalılara tebiğ edildiği anlaşılmakla yapılan tebligat geçersizdir. Bu nedenle hükmün adı geçenlerin vekillerine 7201 Sayılı Teblgat kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosya dosyanın yerel mahkemesine İADESİNE, 09.04.2012 gününde oybirliğiyle karar verildi.
