@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4093 E. , 2012/3601 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti suçundan sanık ...'ın yapılan yargılanması sırasında; Van 4. Ağır Ceza Mahkemesi ile Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Ağır Ceza Mahkemesinin 18/04/2011 gün ve 2011/172 E. 2011/153 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
