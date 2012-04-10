@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15771 E. , 2012/4161 K.
+
+"İçtihat Metni"
+Kişi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda: atılı suçtan mahkûmiyetlerine dair Adana 8. Ağır Ceza Mahkemesinden verilen 20.05.2010 gün ve 2009/158 Esas, 2010/84 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, temyiz kapsamına, Yargıtay Kanununun 14. maddesi, 18.02.2012 tarih ve 28208 sayılı Resmî Gazete'de yayınlanan yürürlüğe giren 09.02.2012 gün ve 1 sayılı Yargıtay Büyük Genel Kurulu Kararına göre temyiz incelemesini yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2012 tarihinde oybirliğiyle karar verildi.
