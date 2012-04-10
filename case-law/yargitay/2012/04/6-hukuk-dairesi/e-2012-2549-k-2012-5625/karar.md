@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/2549 E. , 2012/5625 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm, davalılar ..., ... ve ... tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya bir kaçı diğer paydaşlara karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; davaya konu edilen ve satışına karar verilen ... No’lu parsele ilişkin yerel mahkemenin 7.5.2010 tarihli kararı, Dairemiz’in 17.1.2011 tarih ve 2010/9355 E. 2011/ 117 K. sayılı ilamı ile ... mirasçılarının davaya dahil edilmesi gerektiğine işaretle bozulmuştur. Bozma ilamından sonra duruşma gün ve saatini bildiren davetiye davalılardan ... torunu ... ve ... çocukları ..., ..., ..., ..., ...’ya tebliğ edilmeden karar verilmiştir. Mahkemece yapılacak iş, adı geçen davalılara yöntemine uygun şekilde duruşma gün ve saatini bildiren davetiye tebliğ edilip, taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, bu husus gözetilmeksizin yazılı şekilde karar verilmesi doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda, açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 10.04.2012 tarihinde oybirliğiyle karar verildi.
