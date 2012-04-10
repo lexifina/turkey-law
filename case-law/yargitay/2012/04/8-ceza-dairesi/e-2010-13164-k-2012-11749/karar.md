@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2010/13164 E. , 2012/11749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Ankara Kriminal Polis Laboratuvarı Müdürlüğünün 24.01.2007 tarihli ekspertiz raporunda, sanıktan elde olunan Akrep 2004-Magnum ibareli tabancanın, Ereğli C.Başsavcılığının 15.06.2006 tarih ve 2006/2257 sayılı yazılarıyla gönderilen 1 adet kovan görüntüleri ile aralarında benzerlik ve yakınlık görüldüğü ve kovanın incelendikten sonra iade edilmesi nedeniyle suça konu tabanca ile atılıp atılmadığı konusunda inceleme yapılamadığı ancak kovanın laboratuvara tekrar gönderilmesi halinde bu konuda kesin bir sonuç bildirilmesinin mümkün olduğunun belirtildiği anlaşılmakla; 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olması ve iddianamenin düzenlenmesi ile hukuki kesintinin oluşması karşısında, sanığın mükerrer cezalandırılmasının önlenmesi bakımından sözü edilen soruşturma ile ilgili olarak herhangi bir işlem yapılıp yapılmadığı araştırılıp, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan dava açılıp açılmadığı saptanarak mümkün olduğunda davaların birleştirilmesi, aksi halde incelenerek dosya içerisine alınıp bu davaları ilgilendiren delillerin onaylı örneklerinin dosyaya konulması gerektiğinde ekspertiz raporunda belirtilen eksiklikler giderilerek yeniden rapor alındıktan sonra tüm delillerin birlikte değerlendirilerek sanıkların hukuki durumlarının buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 10.04.2012 gününde oybirliğiyle karar verildi.
