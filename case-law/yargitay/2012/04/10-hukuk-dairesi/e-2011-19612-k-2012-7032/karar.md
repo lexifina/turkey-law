@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2011/19612 E. , 2012/7032 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava,....nezdinde 23.12.2003 tarihinden itibaren geçen çalışmaların 5434 sayılı Yasa ile ilgilendirilmesi işleminin hukuka aykırı olduğunun tespitine, işlemin iptaline, 506 sayılı Yasının Geçici 20. maddesi kapsamındaki T.C. Ziraat Bankası A.Ş: Mensupları Emekli ve Yardım Sandığı Vakfı ile ilişkilendirilmesi istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Husumet konusu kamu düzeni ile ilgili olup, Hukuk Muhakemeleri Kanununun 116. (mülga HUMK 187.) maddesinde yer alan ilk itirazdan olmadığından davanın her aşamasında ileri sürülebilir. Taraflarca ileri sürülmese dahi gerek mahkemece, gerekse Yargıtay’ca tarafların bu yönde bir savunmasının olup olmadığına bakılmaksızın kendiliğinden göz önünde tutulur.
+Eldeki davada davacı; ...ile ilişkilendirilmesi isteminde bulunmuştur. Elde edilecek hükmün, sigortalılık hakları yönünden uygulayıcısı konumundaki Vakıf tarafından yerine getirilmesi gerektiği, istemin Vakfın hak alanı da ilgilendirdiği gözetildiğinde....usulüne uygun şekilde husumet yöneltmesi için davacıya süre verilmeli, açılan dava, eldeki davayla birleştirilmeli, Vakfın sunacağı tüm deliller de toplanmalı, gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki ilkeler gözetilmeksizin, eksik inceleme ve araştırma ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle sair hususlar incelenmeksizin BOZULMASINA, temyiz harcının istek halinde davalılardan ... iadesine, 10.04.2012 gününde oybirliği ile karar verildi.
