@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3164 E. , 2012/3617 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma ve başkasına ait kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 22/09/2011 gün ve 2011/232 E. 2011/420 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
