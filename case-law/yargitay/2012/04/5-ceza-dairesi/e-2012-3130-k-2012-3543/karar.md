@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3130 E. , 2012/3543 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Edremit 2. Asliye Ceza Mahkemesi ile Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 2. Asliye Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 10/01/2012 gün ve 2011/414 E. 2012/390 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
