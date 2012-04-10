@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/1687 E. , 2012/3334 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'un İİK'nun 337/a maddesi gereğince 3 ay hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık müdafii tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içerisinde zabıta marifetiyle yaptırılan araştırma sonunda düzenlenen 13.01.2011 tarihli tutanakta da belirtildiği üzere sanığın yetkilisi olduğu borçlu ticaret şirketinin fiilen faaliyetinin bulunmadığının tespit edildiği gibi, aynı adreste sanığın yetkilisi olduğu ... ... Turizm Endüstri A.Ş'nin de faaliyette bulunduğunun dosya içerisindeki belgeden anlaşılması ve sanığın 06.12.2010 tarihli savunmasındaki çelişkili beyanları ile ticaret sicili memurluğunda faal görünmesi ve ... ... Vergi Dairesi Müdürlüğünün 12 Ocak 2011 tarih ve 807 sayılı yazısı ekinde borçlu şirkete ait ortaklık bilgilerinin gönderilmiş olması karşısında, borçlu şirketin ticareti terk ettiğinin kabulünün gerekmesi nedeniyle sanığın mahkumiyetine karar verilmesinde bir isabetsizlik bulunmadığından sanık müdafiinin temyiz isteminin reddi ile usul ve yasaya uygun bulunan hükmün isteme aykırı olarak ONANMASINA, 10.04.2012 gününde oybirliğiyle karar verildi.
