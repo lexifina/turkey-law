@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1076 E. , 2012/7054 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... 3-... adına Av. ... arasındaki dava hakkında .... İş Mahkemesinden verilen 30.11.2010 günlü ve...sayılı hükmün, davalılardan .... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu edilen, tespiti istenen süre içinde, çalışmanın geçtiği iddia olunan .... da tabi olduğu eğitim-öğretim yılı başlangıç ve bitiş tarihlerinin (okulun açıldığı ve kapandığı tarihlerin) davalı ...'na bağlı il milli eğitim müdürlüğünden sorularak, alınacak cevabi yazının celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 10.04.2012 gününde oybirliğiyle karar verildi.
