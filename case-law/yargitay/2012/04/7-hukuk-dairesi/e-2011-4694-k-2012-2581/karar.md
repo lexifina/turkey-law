@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4694 E. , 2012/2581 K.
+
+"İçtihat Metni"
+1-Dava konusu muhdesatların üzerinde bulunduğu 262 parsel sayılı taşınmazın tapu kayıt malikleri ..., ..., ... ..., ... ... ve ... hakkında açılan “tapu kayıt düzeltim” davaları sonunda verilen kararların kesinleşme şerhli onaylı örneklerinin ilgili mahkemelerden getirtilmesi daha sonra adı geçen tapu maliklerine ait mirasçılık belgelerinin taraflardan temini ile dosya içerisine konulması,
+2- Dava konusu muhdesatların üzerinde bulunduğu 262 parsel sayılı taşınmazın kadastro tespit tutanağı ile güncel tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.04.2012 gününde oybirliği ile karar verildi.
