@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/725 E. , 2012/6050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili bankanın bireysel bankacılık şubesi ile davalı arasında kredi kartı sözleşmesi imzalandığını, davalının kendisine verilen kredi kartını kullandığını, ancak borcunu ödemediğini, hesabının kat edildiğini ve borcun ödenmesi için ihtarname gönderdiklerini, borcun ödenmemesi üzerine davalı aleyhine icra takibi yapıldığını, borçlunun itirazı nedeniyle takibin durduğunu, davalının ileri sürdüğü itirazlarının hukuki dayanaktan yoksun olduğunu belirterek, davalının itirazlarının iptaline ve % 40' dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davacı ile aralarındaki sözleşmenin butlan vasfında olduğunu, bu nedenle sözleşmeden ve borçtan hukuken sorumlu tutulamayacağını, alınacak raporla bu durumun ispatlanabileceğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda; davalının, davacı bankaya borçlu olduğu miktarın toplam 16.062,51-TL olduğu, bu suretle davalının 16.062,51-TL toplam borca ilişkin itirazının haksız olduğu, icra inkar tazminatı şartlarının da oluştuğu belirtilerek, davanın kısmen kabulüne ve asıl alacağın %40 oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacı bankanın takip tarihi itibariyle alacağını saptayan ayrıntılı ve gerekçeli bilirkişi raporu hükme esas alınarak yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.04.2012 gününde oybirliğiyle karar verildi.
