@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3108 E. , 2012/3540 K.
+
+"İçtihat Metni"Yaralama, silahla tehdit ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Isparta 2. Asliye Ceza Mahkemesiyle Isparta Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta Ağır Ceza Mahkemesinin 13/01/2012 gün ve 2012/1 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
