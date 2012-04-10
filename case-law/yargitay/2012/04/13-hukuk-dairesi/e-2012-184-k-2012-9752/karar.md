@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/184 E. , 2012/9752 K.
+
+"İçtihat Metni" ... vekili avukat ... ile 1-... Otomotiv San. ve Tic. A.Ş. vekili avukat ... 2-... Tük. ... A.Ş. vekili avukat ... 3-... Otomotiv Servis Tic. A.Ş. vekili avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden(Tüketici Mahkemesi Sıfatıyla) verilen 3.11.2010 gün ve 199-494 sayılı hükmün Dairemizin 13.9.2011 tarih ve 1892-13831 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı ... Oto A.Ş. ile ... Otomotiv A.Ş. avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 203.00 (ikiyüzüç) Lira para cezası ile aşağıda dökümü yazılı 5,70 TL. kalan harcın davalı ... oto Servis Tic. A.Ş'ne yükletilmesine, 5,70 TL kalan harcın davalı ... Oto San. Ve Tic. A.Ş'ne yükletilmesine, 10.4.2012 gününde oybirliğiyle karar verildi.
