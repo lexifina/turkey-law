@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3233 E. , 2012/3534 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Ereğli 1. Asliye Ceza Mahkemesiyle Ereğli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli Ağır Ceza Mahkemesinin 02/01/2012 gün ve 2012/2 E. 2012/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
