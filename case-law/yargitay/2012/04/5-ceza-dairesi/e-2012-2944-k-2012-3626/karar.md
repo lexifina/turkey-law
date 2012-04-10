@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2944 E. , 2012/3626 K.
+
+"İçtihat Metni"6831 sayılı Kanuna muhalefet suçundan şüpheliler ... ve ...'ın yapılan yargılanmaları sırasında; Siverek Ağır Ceza Mahkemesiyle Diyarbakır 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, şüphelilerin üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siverek Ağır Ceza Mahkemesinin 09/09/2011 gün ve 2011/1054 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
