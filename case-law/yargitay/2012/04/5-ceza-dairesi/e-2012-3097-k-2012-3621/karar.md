@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3097 E. , 2012/3621 K.
+
+"İçtihat Metni"Yalan beyanda bulunmak suçundan sanık ...'un yapılan yargılanması sırasında; Kangal Asliye Ceza Mahkemesi ile Sivas 1. Ağır Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kangal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Ağır Ceza Mahkemesinin 01/03/2007 gün ve 2007/27 E. 2007/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
