@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/4699 E. , 2012/5555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Dairemizin 31/01/2012 gün ve 2011/12437 - 2012/707 sayılı geri çevirme kararında davacının dayandığı Aralık 1936 tarih sıra nosu okunmayan cilt: 4, sahife 734 numaralı tapu kaydının dosya arasında bulunan fotokopisi ile birlikte tapu sicil müdürlüğüne gönderilerek, ilk oluşumundan itibaren denetlemeye elverişli, birbirini takip eden ve bilgisayarda yazılı ve iktisap sebeplerini belirtir şekilde tüm geldi ve gittileri, varsa krokisi ve kadastro sırasında revizyon görmüş ise revizyon gördüğü parsellerin tutanak örnekleri ile birlikte getirtilmesi, şayet kök tapu kayıtlarının ilçe tapu sicil müdürlüğünde bulunamaması halinde Tapu Kadastro Genel Müdürlüğü Arşiv Daire Başkanlığı'ndan getirtilerek dosya arasına konulması istendiği halde, tapu kaydının intikalleri gönderilmiş olup iade gereği yerine getirilmemiştir.
+İade kararı gereklerinin yerine getirilmemesi işin sürüncemede kalmasına neden olduğundan ilgili kişilerin sorumluluğunu doğurur. Bu nedenle, önceki geri çevirme kararında değinildiği gibi davacının dayandığı Aralık 1936 tarih sıra nosu okunmayan cilt: 4, sahife 734 numaralı tapu kaydının dosya arasında bulunan fotokopisi ile birlikte tapu sicil müdürlüğüne gönderilerek, ilk oluşumundan itibaren denetlemeye elverişli, birbirini takip eden ve bilgisayarda yazılı ve iktisap sebeplerini belirtir şekilde tüm geldi ve gittileri, varsa krokisi ve kadastro sırasında revizyon görmüş ise revizyon gördüğü parsellerin tutanak örnekleri ile birlikte getirtilmesi, şayet kök tapu kayıtlarının ilçe tapu sicil müdürlüğünde bulunamaması halinde Tapu Kadastro Genel Müdürlüğü Arşiv Daire Başkanlığı'ndan getirtilerek dosya arasına konulması (intikaller değil, sınır ve yüzölçümün yazıldığı tapu kayıt örnekleri) eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi,
+Ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 10/04/2012 günü oybirliği ile karar verildi.
