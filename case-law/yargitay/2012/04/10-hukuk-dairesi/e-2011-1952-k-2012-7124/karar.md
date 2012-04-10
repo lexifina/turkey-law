@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2011/1952 E. , 2012/7124 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, ödeme emrinin kısmen iptali ile şirketteki hissesi oranında borçtan sorumlu olduğunun tespiti istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dava dışı işveren şirketin prim ve fer’ilerinden oluşan borcundan dolayı, hakkında 6183 sayılı Kanunun 58. maddesi gereğince 21.06.2010 tarih ve ... takip nolu ödeme emrinin 02.07.2010 tarihinde davacıya tebliğ edildiği ve ödeme emrinin tebliği tarihinden itibaren 7 günlük hak düşürücü süre geçtikten sonra iş bu davayı açmış olmasına ve takip kesinleştikten sonra menfi tespit davası açılmasına anılan Kanun hükümlerinin cevaz vermemiş bulunmasına göre davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması isabetsizdir.
+2-Kabule göre de; 1136 sayılı Avukatlık Kanunu’nun 168. maddesinde yer alan, “... baro yönetim kurullarının teklifleri de göz önüne alınmak suretiyle uygulanacak tarife o yılın Ekim ayı sonuna kadar hazırlanarak... gönderilir. ....Şu kadar kihazırlanan tarifede; genel bütçeye, il özel idareleri, belediye ve köylere ait vergi, resim, harç ve benzeri mali yükümlülükler ve bunların zam ve cezaları ile tarifelere ilişkin davalar ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir.
+Avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır” içerikli açık yasal düzenleme karşısında, 6183 sayılı Yasanın uygulanmasından kaynaklanan davada, mahkeme için öngörülen maktu vekalet ücretine hükmedilmesi gereğinin gözetilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.04.2012 gününde oybirliğiyle karar verildi.
