@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3226 E. , 2012/3535 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Gaziantep 1. Çocuk Mahkemesiyle Gaziantep 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 1. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 2. Ağır Ceza Mahkemesinin 15/12/2011 gün ve 2011/436 E. 2011/533 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
