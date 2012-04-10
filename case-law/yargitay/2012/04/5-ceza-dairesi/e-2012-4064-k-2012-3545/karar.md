@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4064 E. , 2012/3545 K.
+
+"İçtihat Metni"Tehdit ve hakkı olmayan yere tecavüz suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 8. Ağır Ceza (CMK.nın 250 maddesi ile görevli) Mahkemesiyle Mersin 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır Ceza (CMK.nın 250 maddesi ile görevli) Mahkemesinin 23/02/2011 gün ve 2011/47 E. 2011/49 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
