@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/10832 E. , 2012/6030 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı ... ile araba alım satımı konusunda anlaştıklarını, karşılığında 25.000 TL'lik senet verildiğini, davalı ...'ın bonoyu almasına rağmen arabayı fiilen ve kayden müvekkiline vermediği gibi senedi de diğer davalıya ciro ederek müvekkili aleyhine icra takibine girişildiğini, aracın devrini alabilmek için müvekkilinin maaşından tahsil edilmesine muvafakat ettiğini,senedin bedelsiz olduğunu belirterek, müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacının müvekkili ...'ten bir adet değil iki adet araç satın aldığını, müvekkilinin araçların kaydını davacıya devretmek istediğini ancak davacının vergi ödememek amacıyla ve araçları başka şahıslara devredeceğini beyan ederek araçların kayıtlarını üzerine almadığını, araçların üçüncü kişilere devredildiğini bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan tüm delillere ve davacının yemin beyanına göre, davanın kısmen kabulüne, icra takip dayanağı 10.02.2009 tanzim, 15.03.2009 vade tarihli ve 25.000 TL bedelli bonodan dolayı davacının davalılara borçlu olmadığının tespitine, kötü niyet tazminatı isteminin koşulları oluşmadığından reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, fazla yatırılan peşin harcın istek halinde davacıya iadesine,10.04.2012 gününde oybirliğiyle karar verildi.
