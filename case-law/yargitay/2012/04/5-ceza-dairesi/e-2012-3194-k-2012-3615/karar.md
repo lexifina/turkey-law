@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3194 E. , 2012/3615 K.
+
+"İçtihat Metni"Kasten bir insanı öldürmeye teşebbüs ve bir suçu gizlemek suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle Elazığ 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Ağır Ceza Mahkemesinin 30/09/2011 gün ve 2011/288 E. 2011/240 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
