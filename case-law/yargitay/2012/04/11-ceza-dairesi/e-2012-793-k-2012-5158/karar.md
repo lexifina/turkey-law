@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/793 E. , 2012/5158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel evrakta sahtecilik
+HÜKÜM : Sanıklar hakkında açılan kamu davasının 765 sayılı TCK.nun 102/4. maddesi gereğince zamanaşımı nedeni ile düşürülmesine dair
+
+1- Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "özel evrakta sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli zamanaşımı süresinin, kesici son işlem olan sanığın sorgusunun yapıldığı 25.09.2003 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırılması gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+1- Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde ise;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “özel evrakta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli zamanaşımı süresinin, kesici son işlem olan sanık hakkında gıyabi tutukluluk kararının verildiği 19.12.2004 tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak, bu sürenin inceleme tarihi itibariyle gerçekleştiği anlaşıldığından aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.04.2012 gününde oybirliğiyle karar verildi.
