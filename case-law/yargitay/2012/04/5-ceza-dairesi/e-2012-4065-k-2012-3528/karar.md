@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4065 E. , 2012/3528 K.
+
+"İçtihat Metni"Bilinçli taksirle yaralamaya sebebiyet verme suçundan sanık ...'ın yapılan yargılanması sırasında; Silivri 1. Asliye Ceza Mahkemesiyle Tokat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 1. Asliye Ceza Mahkemesinin 14/12/2011 gün ve 2011/1154 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
