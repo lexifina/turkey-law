@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2011/29793 E. , 2012/11751 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Çeşme İcra Hukuk Mahkemesi
+TARİHİ : 06/10/2011
+NUMARASI : 2011/115-2011/114
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+7201 Sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesinin l.fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. Bu maddeye, 6099 Sayılı Yasanın 3.maddesi ile eklenen 2. fıkraya göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Yine 7201 Sayılı Tebligat Kanunu'nun tebliğ imkansızlığı ve tebellüğden imtina başlıklı 21. maddesine 6099 Sayılı Yasanın 5. maddesi ile eklenen 2. fıkrasında; "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmü yer almaktadır.
+Öte yandan 7201 Sayılı Tebligat Kanunu'nun 23/8.maddesi uyarınca, tebligatın adres kayıt sistemindeki adrese yapılması durumunda buna ilişkin kaydın tebligat evrakı üzerine yazılması zorunludur.
+Somut olayda borçlu F. K.. satış ilanının "dağıtım saatlerinde adres kapalı olduğundan Tebligat Kanunu'nun 21.maddesi gereğince evrak mahalle muhtarı K.B.imzasına teslim edildiği, muhatabın kapısına 2 nolu haber kağıdı yapıştırılarak komşusu H.C.a haber verildi" şerhi ile 08.04.2011 tarihinde tebliğ edildiği görülmektedir.
+Tebliğ işlemi bu hali ile 7201 Sayılı Tebligat Kanunu'nun 21.maddesi göre yapılmış olup, Tebligat Tüzüğünün 28.maddesi uyarınca muhatabın adreste bulunmama nedeni ve tevziat saatlerinden sonra geleceği "tevsik edilmeden" yapıldığı için usulsüzdür.
+Öte yandan tebliğ tarihi itibariyle uygulanması gereken 7201 Sayılı Tebligat Kanunu'nun 21.maddesine 6099 Sayılı Kanunun 5.maddesi ile eklenen 2.fıkra uyarınca tebligat adresinin adres kayıt sistemindeki adresi olup olmadığının tespit edilmesi, adresin adres kayıt sistemindeki adresi olduğunun tespiti halinde ise tebliğ işleminin, 7201 Sayılı Tebligat Kanunu'nun 10/2, 21/2 ve 23/8.maddelerine uygun olup olmadığının değerlendirilerek, sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 10/04/2012 gününde oybirliğiyle karar verildi.
