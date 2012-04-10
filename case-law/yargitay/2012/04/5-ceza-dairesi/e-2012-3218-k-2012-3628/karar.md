@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3218 E. , 2012/3628 K.
+
+"İçtihat Metni"Karşılıksız çek düzenlemek suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 7. Sulh Ceza Mahkemesi ile Çorlu 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 14/04/2011 gün ve 2011/352 E. 2011/47 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
