@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4033 E. , 2012/3614 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanık ...'ün yapılan yargılanması sırasında; Erbaa Asliye Ceza Mahkemesiyle Tokat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tokat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16/01/2012 gün ve 2012/96 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tokat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erbaa Asliye Ceza Mahkemesinin 09/01/2012 gün ve 2011/382 E. 2012/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2012 tarihinde oybirliğiyle karar verildi.
