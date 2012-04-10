@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/2217 E. , 2012/7184 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... 3-... 4-... aralarındaki dava hakkında... verilen 22.07.2010 günlü ve 42/96 sayılı hükmün temyizen incelenmesi davalılardan ... vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalılar ... ile... ile davalı şirketin Ticaret Sicil Gazetesinde tescilli bulunan adresine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ... vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 10.04.2012 gününde oybirliğiyle karar verildi.
