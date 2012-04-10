@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/2007 E. , 2012/7093 K.
+
+"İçtihat Metni".... adına Av. ... ile 1-... adına Av. ... 2-... aralarındaki dava hakkında ....tarafından verilen 29.04.2010 günlü ve ... sayılı hükmün, davacı Kurum avukatı ile davalı ... avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İşbu dosya içinde bulunan ...sayılı dosyasının mahkemesine gönderilerek, davalı ...’a yöntemince gıyabi karar tebliğ edilmek suretiyle ve davacı Kurumun temyizden vazgeçme dilekçesine ilişkin olarak da bu yönde ek karar tesis edilip yöntemince tebliğ edilerek, anılan taraflar yönünden hükmün kesinleşmesi sağlandıktan sonra söz konusu ilk rücu dosyasının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatı ile davalı ... avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 10.04.2012 gününde oybirliğiyle karar verildi.
