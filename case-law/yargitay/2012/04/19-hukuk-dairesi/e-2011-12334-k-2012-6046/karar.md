@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/12334 E. , 2012/6046 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki birleştirilen istirdat-menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Asıl ve birleşen dava ödeme nedeniyle icra takibinden dolayı borçlu olunmadığının tespiti ve fazla ödemenin istirdatı istemine ilişkindir.
+Davalı vekili, her iki davaya konu icra takibinin kesinleştiğini, müvekkilinin davacı şirketten alacaklı olduğunu bildirerek davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan deliller ve 08.02.2011 tarihli bilirkişi raporuna göre, asıl dava dosyasında davacı vekilinin açtığı istirdat davasının açıldığı tarih itibariyle istirdatı gereken bir alacak bulunmadığından reddine, birleşen dava dosyasında davacı vekilinin açtığı menfi tespit davasının kısmen kabulü ile davacı borçlunun takip nedeniyle davalıya 73.995,44 TL borçlu olmadığının tespitine icra tehdidi altında fazla ödenen toplam 78.104,69 TL alacağın ödeme tarihlerinden itibaren reeskont faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle istirdata karar verilen alacakla ilgili yazılı olduğu şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900,00 TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.04.2012 gününde oybirliğiyle karar verildi.
