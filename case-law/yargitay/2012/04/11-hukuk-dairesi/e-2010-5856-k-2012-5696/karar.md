@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/5856 E. , 2012/5696 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 9. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 19.02.2009 tarih ve 2008/663-2009/50 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 10.04.2012 günü hazır bulunan davacı vekili Av. .... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilince taşıma rizikolarına karşı sigorta örtüsüne alınan boru emtiasının davalı tarafından kusurlu şekilde taşınması sonucu hasarlanması nedeniyle sigorta ettirene ödenen tazminattan dolayı rücu hakkının doğduğunu ileri sürerek, 18.850 USD’nin ödeme tarihindeki fiili kur üzerinden hesaplanacak TL karşılığının 02.04.2004 tarihinden uygulanacak en yüksek faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taşıma belgesinde davacının adının yer almadığını, üretici firmaya halefen dava açamayacağını, COTİF’e ekli CİM 54. maddesi uyarınca aktif dava ehliyetinin bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda davacı nezdinde taşıma rizikolarına karşı sigortalı boru emtiasının davalı tarafından demiryolu ile taşınması sırasında hasara uğradığı, sigorta ettirene tazminat ödediği, rücu hakkı bulunduğu, zararın tespit edildiği gerekçesiyle davanın kabulüne, 18.850 USD’nin davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın infazı sırasında yabancı paranın fiili ödeme tarihindeki kur üzerinden TL karşılığının ödeneceğinin tabii olmasına göre, davalı vekilinin temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, takdir olunan 900,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 153,25 TL temyiz ilam harcının temyiz edenden alınmasına, 10.04.2012 tarihinde oybirliğiyle karar verildi.
