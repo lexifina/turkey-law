@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/1942 E. , 2012/5732 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacaklı tarafından açılan İİK 121.maddesi uyarınca bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazın satılarak ortaklığın giderilmesine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava konusu edilen apart otel vasıflı ... parseldeki ... no’lu bağımsız bölüm tapuda davalıların miras bırakanı ... adına kayıtlıdır. Taşınmaz, borçlu davalı ... hakkındaki kesinleşen icra takibi nedeniyle haczedilmiş olup davacı alacaklı, icra mahkemesinden aldığı yetki belgesine dayanarak ortaklığının giderilmesi istemiyle işbu davayı açmıştır. Davalı ... tarafından davaya dayanak yapılan icra takibine konu alacakla ilgili menfi tespit davası açıldığı ve derdest olduğu bildirilmiş ise de bu dava mahkemece mülkiyet iddiası ile ilgili olmadığından bahisle bekletici mesele yapılmamıştır. Karar gerekçesinde de belirtildiği üzere ... 2.Asliye Ticaret Mahkemesinin 2008/435 sayılı dosyasında davalı ... tarafından davacı aleyhine menfi tespit davası açıldığı ve derdest olduğu görülmektedir. Söz konusu dava halen derdest olup borçlu bulunmadığının tespiti durumunda davacı alacaklının ortaklığın giderilmesini isteme hak ve yararı kalmayacağından mahkemece ilgili dava dosyasının bekletici mesele yapılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.04.2012 tarihinde oybirliğiyle karar verildi.
