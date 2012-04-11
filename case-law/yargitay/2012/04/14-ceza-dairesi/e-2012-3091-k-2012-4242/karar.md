@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3091 E. , 2012/4242 K.
+
+"İçtihat Metni"
+Kişi hürriyetinden yoksun kılma suçundan sanık ...'ün bozma üzerine yapılan yargılaması sonunda: atılı suçtan mahkûmiyetlerine dair Antalya 1. Ağır Ceza Mahkemesinden verilen 12.04.2011 gün ve 2010/550 Esas, 2011/256 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddanamedeki sevke, hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanunun 14. maddesine göre Yargıtay 6. Ceza Dairesinin 14.06.2010 gün ve 2009/10291, 2010/10497 sayılı Kararı ile hükmün bozulmasına karar verilmiş olması nedeni ile temyiz incelenmesi yapma görevi, daha önce esasa girilerek inceleme görevini yapmış bulunan Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcığına TEVDİİNE, 11.04.2012 tarihinde oy birliğiyle karar verildi.
