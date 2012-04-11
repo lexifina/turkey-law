@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2012/2996 E. , 2012/4230 K.
+
+"İçtihat Metni"
+MAHKEMESİ : MUŞ 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 15/06/2010
+NUMARASI : 2009/548-2010/525
+
+Taraflar arasında görülen davada;
+Davacı, M. Valiliğinin 15.07.1954 tarih ve 106 sayılı kararı ile M.-B. yolunun 0-220 km'leri arasında ve 50 m lik kamulaştırma sınırı dahilinde kalan taşınmazların karayolu yapımı nedeniyle kamulaştırılmasına karar verildiğini, 26 ada 2/B parsel sayılı taşınmaz üzerinde kamulaştırma işlemlerinin yapıldığını davalıya ait büfenin karayoluna taştığını ve kamulaştırma sınırını ihlal ettiğini ileri sürerek, elatmanın önlenmesi ve yıkım isteminde bulunmuştur.
+Davalı B. E.P.tekel bayisini kendisinin işlettiğini, arsayı 15 yıl önce M.Belediyesinden kiraladığını, ıslah ettiğini ve mevcut binayı yaptığını, işgal kastının bulunmadığını, yerin sahibinin belediye olduğunu belirtip davanın reddini savunmuş, diğer davalı belediye davaya yanıt vermemiştir.
+Mahkemece, müdahale olgusunun sabit olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Karar, davacı vekili ve davalı B. Ö. tarafından süresinde temyiz edilmiş olmakla Tetkik Hakimi raporu okundu. Düşüncesi alındı. Dosya incelendi. Gereği görüşülüp, düşünüldü.
+Dava, Karayolları Genel Müdürlüğünce açılan elatmanın önlenmesi ve yıkım isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; çekişme konusu 22 parsel sayılı taşınmazın davalı belediye adına kayıtlı olduğu, 19.06.2009 tarihli bilirkişi raporu ve ekli krokide çekişme konusu yapının 22 parsel sınırları içinde kaldığı anlaşılmaktadır.
+Bilindiği üzere, 2942 sayılı Kamulaştırma Yasanın 25. maddesi hükmü uyarınca, kamulaştırma işlemlerinin tamamlanması ile mülkiyetin kamulaştıran idareye geçeceği öngörülmüş iken, anılan maddeyi değiştiren ve 24.04.2001 tarihinde yürürlüğe giren 4650 sayılı Yasanın 14. maddesi ile, mülkiyetin kamulaştıran idareye intikali tescil koşuluna bağlanmıştır.
+Öte yandan; 743 sayılı Medeni Yasanın 633. ve 4721 sayılı Türk Medeni Yasasının 705. maddelerinde de, kamulaştırma işlemi ile ilgili mülkiyetin tescilden önce kazanılacağını bildirmekle beraber, tasarruf işlemlerinin yapılabilmesini mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlamıştır. Türk Medeni Yasasının 999. maddesi de (eski 912. madde), “özel mülkiyete tabi olmayan ve kamunun yararlanmasına ayrılan (somut olayda, Muş-Bitlis karayolu) taşınmazlar, bunlara ilişkin tescili gerekli bir ayni hakkın kurulması söz konusu olmadıkça kütüğe kaydolunmaz. Tapuya kayıtlı bir taşınmaz, kayda tabi olmayan bir taşınmaza dönüşürse, tapu sicilinden çıkarılır” hükmüne amirdir.
+Eldeki davada, söz konusu yerle ilgili sicil halen davalı belediye adına kayıtlı olup, bu kayıt yolsuz dahi olsa, hukuksal varlığını henüz korumaktadır ve iptale kadar geçerli sayılır.
+Yargıtay HGK.nun 2005/8-22 esas, 2005/64 karar sayılı ilamında da bildirildiği üzere, dava açmak da tasarrufi bir işlem kabul edildiğine göre, uyuşmazlığın sağlıklı bir sonuca ulaştırılabilmesi ve davanın görülebilir bir nitelik kazanması bakımından anılan idare adına var olan kaydın yolsuz olup olmadığının, bu anlamda kamulaştırma işlemlerinin tamamlanıp tamamlanmadığının açıklığa kavuşturulması, bunun sonucu olarak idareye söz konusu kaydın kütükten terkini imkanının tanınması, diğer bir deyişle bu konuda dava açması için önel verilmesi, açıldığı taktirde mahkemece terkin isteğinin kabulü ya da reddi yönünde verilecek karar doğrultusunda eldeki davanın hükme bağlanması gerekeceği kuşkusuzdur.
+Hal böyle olunca; yukarıda açıklanan şekilde bir araştırma ve değerlendirme yapılmaksızın 26 ada 22 parselin mülkiyet alanında kalan ve 19.06.2009 tarihli bilirkişi raporu ile ekli krokide 21.74 m² olarak gösterilen bölüm bakımından yanılgılı değerlendirme ile davanın kabulüne karar verilmiş olması doğru olmadığı gibi, kabule göre de nizalı yapı davalı belediyeye ait parselde kalmakta olup, belediye yönünden davanın reddine karar verilmeside isabetli değildir.
+Tarafların bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 11.04.2012 tarihinde oybirliğiyle karar verildi.
