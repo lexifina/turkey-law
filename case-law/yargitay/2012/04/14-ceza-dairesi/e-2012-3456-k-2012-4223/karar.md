@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/3456 E. , 2012/4223 K.
+
+"İçtihat Metni"
+Resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkûmiyetine dair Eskişehir 1. Sulh Ceza Mahkemesinden verilen 22.02.2011 gün ve 2010/332 Esas, 2011/123 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyek Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suça 765 sayılı TCK.nın 237/4. maddesinde öngörülen cezanın üst sınırı itibarıyla 765 sayılı TCK.nın 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımının, suç tarihi olan 12.7.2004 tarihinden iddianame tarihi olan 28.10.2009 tarihine kadar gerçekleştiği gözetilmeden, davanın zaman aşımı nedeniyle düşürülmesi yerine yazılı şekilde kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 11.04.2012 tarihinde oybirliğiyle karar verildi.
