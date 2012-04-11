@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/1976 E. , 2012/12055 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 06.11.2008 tarihinde verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair (BURSA) 2. Asliye Ceza Mahkemesinin 28.12.2009 gün, 2008/297 esas, 2008/976 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 13.01.2012 günü daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Denetimli serbestlik tedbirlerine uyulmaması nedeniyle hükmün açıklanması kararı verilirken CMK.nun 231/11 maddesi gereğince duruşma açılarak karar verilmesi gerektiği gözetilmeden yazılı şekilde evrak üzerinden karar verilmesi,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321.maddesi gereğince (BOZULMASINA), 11.04.2012 gününde oybirliğiyle karar verildi.
