@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9324 E. , 2012/4286 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Taşköprü Asliye Ceza Mahkemesinden verilen 28.05.2008 gün ve 2006/224 Esas, 2008/145 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının hazır bulunduğu 28.05.2008 günlü duruşmada verilen hükmü, CMUK.nın 310/1. maddesinde öngörülen kanuni bir haftalık süre geçtikten sonra 09.06.2008 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 11.04.2012 tarihinde oybirliğiyle karar verildi.
