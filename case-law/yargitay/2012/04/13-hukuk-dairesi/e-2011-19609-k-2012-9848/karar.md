@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/19609 E. , 2012/9848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflarca avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan her iki tarafın bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı1,336,10 TL. kalan harcın temyiz eden davalıdan, 4.00 TL. Kalan harcın davacıdan alınmasına, 11.04.2012 gününde oybirliğiyle karar verildi.
