@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/4086 E. , 2012/5255 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Kesinleşmiş 23.06.2003 tarih ve 1998/109 esas sayılı hükmün geçerliliğinin devamına, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak daha önce uygulanan hüküm ile sonradan yürürlüğe giren 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbirleriyle karşılaştırılması suretiyle lehe yasa belirlenip, CMK.nun 231. maddesinin uygulanmama nedenleri gösterilerek karar verildiğinden hükümlü müdafiinin CMK.nun 231. maddesinin ve lehe hükümlerin uygulanmadığına, zamanaşımının gerçekleştiğine, kazanılmış hakkın gözetilmediğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5252 sayılı Yasanın 6. maddesi gereğince ağır hapsin hapse dönüştürülerek kesinleşen hükmün aynen infazı yönünde karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “23.06.2003 tarihli kesinleşen hükümdeki ağır hapsin hapse dönüştürülmesi” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.04.2012 gününde oybirliğiyle karar verildi.
