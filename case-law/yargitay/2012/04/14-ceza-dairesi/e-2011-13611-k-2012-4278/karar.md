@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13611 E. , 2012/4278 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçuna sürüklenen çocuklar ..., ... ve ...'in yapılan yargılaması sonunda; atılı suçtan beraatlerine dair Samsun Çocuk Mahkemesinden verilen 19.06.2009 gün ve 2009/4 Esas, 2009/474 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Suç tarihinde 15-18 yaş grubunda bulunan ve algılama yeteneği yerinde olan mağdurenin kovuşturma sırasında 18.06.2009 tarihli oturumda şikâyetinden vazgeçmesi ve katılan sıfatını almaması karşısında, hükmü temyiz etme ... bulunmadığından, vekilince yapılan temyiz talebinin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi gereğince REDDİNE, 11.04.2012 tarihinde oybirliğiyle karar verildi.
