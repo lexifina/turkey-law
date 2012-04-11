@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9448 E. , 2012/4295 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ... ve müessir fiil suçundan sanık ...'ın yapılan yargılamaları sonunda; sanık ...'ın atılı suçtan mahkûmiyetine ve sanık ...'ın atılı suçtan beraatine dair Bursa 7. Asliye Ceza Mahkemesinden verilen 27.03.2008 gün ve 2005/32 Esas, 2008/338 Karar sayılı hükmün Yargıtayca incelenmesi sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiine 24.04.2008 tarihinde tebliğ olunan hükmü, sanık müdafiin 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 02.05.2008 havale tarihli dilekçesi ile temyiz ettiği anlaşıldığından, temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 11.04.2012 tarihinde oybirliğiyle karar verildi.
