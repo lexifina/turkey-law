@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3989 E. , 2012/4245 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Küçükçekmece 9. Asliye Ceza Mahkemesinden verilen 20.04.2011 gün ve 2010/219 Esas, 2011/240 Karar sayılı hüküm ile aynı sayılı 29.07.2011 günlü temyiz isteminin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, temyiz kapsamına ve Yargıtay Kanununun 14. maddesi ile 18.02.2012 gün ve 28208 sayılı Resmî Gazete'de yayınlarak yürürlüğe giren 09.02.2012 gün ve 2012/1 sayılı Yargıtay Büyük Genel Kurulu Kararına göre temyiz incelemesini yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2012 tarihinde oybirliğiyle karar verildi.
