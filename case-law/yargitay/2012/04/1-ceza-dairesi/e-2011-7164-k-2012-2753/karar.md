@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/7164 E. , 2012/2753 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Silahla tehdit, ruhsatsız silah taşıma
+HÜKÜM : 1-TCK.nun 106/2-a,58,53,63 maddeleri uyarınca 5 yıl hapis cezası.
+2-6136 sayılı Kanunun 13/1, TCK.nun 58,53,54 maddeleri uyarınca 3 yıl hapis ve 1.800 TL apc.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın silahla tehdit ve 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, tehdit suçunun vasfına, yasal savunmaya, haksız tahrik bulunduğuna, teşdit uygulamasının yanlış olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, CMUK 322 maddesindeki yetkiye istinaden; Bafra Sulh Ceza Mahkemesinin 17/09/2009 tarih ve 526/517 sayılı ilamı ile verilen 1500 TL adli para cezasının CMUK 305 maddesine göre miktar itibariyle kesin olduğu, tekerrüre esas teşkil etmeyeceği cihetle, hüküm fıkrasının mahsus bölümlerinden 5237 sayılı TCK.nun 58. maddesi gereğince cezaların mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin kısımların çıkartılmasına ve yine sanık hakkında 5237 sayılı TCK 53 maddesi uygulamasında, TCK 53/3 madde fıkrası uyarınca TCK 53/1-c madde fıkrası bendinde yer alan haklardan sadece kendi alt soyu üzerinde koşullu salıverme tarihine kadar diğer kişiler yönünden ise cezanın infaz tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken, tüm
+kişiler yönünden "TCK 53/1-c bendinde belirtilen hakları kullanmaktan koşullu salıverme süresine kadar yoksun bırakılmasına" karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden, sanığın, "5237 sayılı TCK 53/1-c madde fıkrasında yer alan hakları kendi alt soyu üzerinde kullanmaktan aynı Yasanın 53/3 madde fıkrası uyarınca koşullu salıverilme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" şeklinde karar verilmek sureti ile DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 11/04/2012 gününde oybirliği ile karar verildi.
