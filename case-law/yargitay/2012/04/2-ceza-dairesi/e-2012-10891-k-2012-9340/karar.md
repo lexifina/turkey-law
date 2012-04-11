@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2012/10891 E. , 2012/9340 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ...'un, 765 sayılı Türk Ceza Kanunu’nun 491/1-son, 522. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına dair, ... 8. Asliye Ceza Mahkemesinin 11/11/1992 tarihli ve 1992/504 esas, 1992/904 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 15.02.2012 gün ve 2012/2506/9618 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12.03.2012 gün ve 2012/59511 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Suç tarihi olan 13/05/1992 tarihi itibarıyla 15-18 yas grubunda yer alan sanık hakkında hükmedilen cezadan 765 sayılı Kanun'un 55/3. maddesi uyarınca indirim yapılması gerektiğinin gözetilmemesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Fiili işlediği sırada 15 yaşını bitirip, 18 yaşını doldurmamış olan sanık hakkında hükmolunan cezada, suç ve hüküm tarihlerinde yürürlükte bulunan 765 Sayılı Yasanın 55/3. maddesi uyarınca indirim yapılmaması nedeniyle kanun yararına bozma istemi yerinde görüldüğünden, (...) 8. Asliye Ceza Mahkemesinden verilip kesinleşen, 11.11.1992 gün ve 1992/504, 1992/904 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 3.fıkrası uyarınca BOZULMASINA, aynı maddenin 4.fıkra (d) bendinin verdiği yetkiyle, sanık ... hakkında hırsızlık suçundan, 765 Sayılı TCK.'nın 492/1-son, 522. maddeleri uyarınca hükmolunan 1 yıl 8 ay hapis cezasında, suç tarihinde 15 yaşını bitirip, 18 yaşını doldurmamış olduğundan, aynı yasanın 55/3.maddesi uyarınca 1/3 oranında indirim yapılması suretiyle 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, hükmün diğer bölümlerinin aynen korunmasına, 11.04.2012 tarihinde oybirliğiyle karar verildi.
