@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2502 E. , 2012/3673 K.
+
+"İçtihat Metni"Plaka ve araç tescil belgesi sahteciliği suçundan sanık ...'ın yapılan yargılanması sırasında; Gaziantep 6. Asliye Ceza Mahkemesiyle Türkoğlu Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Türkoğlu Asliye Ceza Mahkemesinin 05/04/2007 gün ve 2007/39 E, 2007/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
