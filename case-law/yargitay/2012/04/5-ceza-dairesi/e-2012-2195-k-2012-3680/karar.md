@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2195 E. , 2012/3680 K.
+
+"İçtihat Metni"2863 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Sincan 3. Asliye Ceza Mahkemesi ile Konya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 3. Asliye Ceza Mahkemesinin 08/06/2011 gün ve 2011/334 E. 2011/674 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
