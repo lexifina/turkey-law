@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/13257 E. , 2012/4343 K.
+
+"İçtihat Metni"
+Müstehcen içerikli CD satmak suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İstanbul 1. Sulh Ceza Mahkemesinden verilen 15.07.2009 gün ve 2009/208 Esas, 2009/552 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Başbakanlık Küçükleri Muzır Neşriyattan Koruma Kurulunun 18.09.2006 tarihli raporuna göre; sanıktan zaptedilen CD'lerde doğal olmayan yoldan yapılan cinsel davranışlara ilişkin görüntülerin yer aldığının bildirilmesi karşısında, fiilinin 5237 sayılı TCK.nın 226/4. maddesinde yer alan suçu oluşturabileceği ve bu suçtan dolayı yargılama yapma, delilleri değerlendirme ve suç vasfını belirleme görevinin asliye ceza mahkemesine ait olduğu nazara alınarak, 5235 sayılı Kanunun 11 ve CMK.nın 4. maddeleri gereğince görevsizlik kararı verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca kazanılmış hak saklı kalmak üzere BOZULMASINA, 12.04.2012 tarihinde oybirliğiyle karar verildi.
