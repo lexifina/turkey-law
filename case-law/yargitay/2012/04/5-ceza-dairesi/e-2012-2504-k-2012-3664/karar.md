@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2504 E. , 2012/3664 K.
+
+"İçtihat Metni"Sahte belge kullanarak gümrük vergisi ödemeksizin ihracat yapma suçundan sanık ...'ın yapılan yargılanması sırasında; Gebze Ağır Ceza Mahkemesiyle Gebze 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 24/11/2009 gün ve 2009/325 E. 2009/387 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıta C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
