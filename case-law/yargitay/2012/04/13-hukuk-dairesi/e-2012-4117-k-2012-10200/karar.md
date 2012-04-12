@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/4117 E. , 2012/10200 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıya satıp teslim ettiği araç için 4760 sayılı kanun hükümlerine göre ÖTV ödemediğini, bu muafiyetin 5 yıl süre ile geçerli olduğu halde davalının 5 yıllık sürede ikinci kez araç satın aldığı ve yine ÖTV istisnasından yararlandığını,vergi idaresinin ikinci araç satışı nedeniyle ÖTV ödenmesi gerektiğinden bahisle kendisine çıkartılan vergi ve cezasını uzlaşma sonucu ödediğini bildirerek ödediği miktarın vergi mükellefi ve sorumlusu olan davalı alıcıdan rücuen tahsiline karar verilmesini talep etmiştir.
+Davalı davanın reddini dilemişlerdir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti 2012/4117-10200
+ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta ,taraflar arasındaki ihtilaf ticari olmayan amaçla araç satışından kaynaklanmakta olup 4077 sayılı kanunda belirtilen şekilde hizmet ve satış sözleşmesi bulunmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunu uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz.Mahkemece görevsizlik kararı verilmesi gerekirken,yazılı şekilde işin esasına girilerek karar verilmesi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın temyiz eden taraflar yararına BOZULMASINA, 2. bentte gösterilen nedenle tarafların diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan 18,40 TL. temyiz harcının istek halinde taraflara iadesine, 12.4.2012 gününde oybirliğiyle karar verildi.
