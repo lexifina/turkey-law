@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/11126 E. , 2012/7456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 20/03/2012 günlü 2011/235-2012/110 E.K. sayılı kararında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; somut olayda sanığın savunmasının 31.05.2005 tarihinde savunman hazır olmadan alındığı, mahkemece 08/08/2005 tarihli celsede sanığa savunman atanması için baro başkanlığına yazı yazıldığı, 16.03.2006 tarihli duruşmaya sanığa baro tarafından atanan Avukat ... ’ın katılıp sanığın yokluğunda cezalandırılmasına karar verildiği ve adı geçen savunman tarafından süresi içerisinde temyiz edildiği, atanan bu savunmandan sanığın haberdar olmadığı anlaşıldığından, adı geçen sanığa savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Kuşadası 2.Asliye Ceza Mahkemesinin 16/03/2006 gün 2004/301-2006/101 E.K. sayılı kararının sanığa tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile bu belge ve sunarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 12.04.2012 tarihinde oybirliğiyle karar verildi.
