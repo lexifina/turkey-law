@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3369 E. , 2012/4320 K.
+
+"İçtihat Metni"
+Çocuğun soy bağını değiştirme ve resmi evrakta sahtecilik suçlarından sanıklar ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; çocuğun soy bağını değiştirme ve resmi belgenin düzenlenmesinde yalan beyanda bulunma suçlarından mahkûmiyetlerine dair Beyşehir Asliye Ceza Mahkemesinden verilen 27.05.2010 gün ve 2009/199 Esas, 2010/133 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ve ek iddianamedeki sevklere, hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.04.2012 tarihinde oybirliğiyle karar verildi.
