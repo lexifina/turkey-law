@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/2263 E. , 2012/3672 K.
+
+"İçtihat Metni"Kaçakcılık suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Hatay 1. Asliye Ceza Mahkemesi arasında oluşan zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hakimler ve Savcılar Yüksek Kurulunun kararı ile kaçakçılık suçlarına bakmakla görevli Hatay 1. Ağır Ceza Mahkemesince itirazın değerlendirilerek karara bağlanmış olması nedeniyle itirazın kabulüne dair kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 17/10/2011 gün ve 2007/670 E. 2011/584 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
