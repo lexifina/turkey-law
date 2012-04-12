@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/2953 E. , 2012/7225 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, yersiz aylıkların tahsili amacıyla başlatılan takibe vaki itirazın iptali ile takibin devamı istemine ilişkindir.
+Mahkemece, ilamına belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, taraf vekillerinin sair temyiz itirazlarının reddi gerekir.
+2- Red sebebi aynı olan davalılar yararına, Avukatlık Asgari Ücret Tarifesi’nin 3/2’nci maddesi uyarınca tek avukatlık ücretine hükmedilmesi gerekirken, yazılı şekilde her davalı için ayrı ayrı vekâlet ücreti tayini ve itirazın iptali niteliğinde olduğundan konusu para ile ölçülebilen davada, davayı vekili aracılığıyla izleyen davalılar yararına Avukatlık Asgari Ücret Tarifesi’nin 12’nci maddeleri uyarınca, nispi vekâlet ücreti takdiri gerekirken, gerekçe belirtilmeksizin maktu vekâlet ücretine hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün üç ve dördüncü bentleri silinerek, yerine, “3- Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 3.669,81 TL vekalet ücretinin davacı Kurumdan alınarak kendini vekille temsil ettiren davalılara verilmesine” yazılmasına, bent numaralarının buna göre teselsül ettirilmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 12.04.2012 gününde oybirliğiyle karar verildi.
