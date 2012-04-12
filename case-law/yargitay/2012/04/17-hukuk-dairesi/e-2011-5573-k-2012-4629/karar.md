@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2011/5573 E. , 2012/4629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; Kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacılar vekili, davalı ...'in işleteni, davalı ...'ın sürücüsü olduğu, davalı Birlik Sigorta'ya ZMSS poliçesi ile sigortalı olan aracın müvekkilinin oğlu İsmail'e çarparak vefatına sebep olduğunu belirterek, davalı ... poliçe limitiyle sınırlı olmak üzere, davacı ... için 8.000 TL destekten yoksun kalma tazminatı ile 2.000 TL manevi tazminatın; davacı ... için 8.000 TL destekten yoksun kalma tazminatı ile 2.000 TL manevi tazminatın, yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiş, ıslah ile destekten yoksun kalma tazminatı talebini bilirkişi raporu uyarınca anne ve baba için ayrı ayrı 13.751,02 TL.ye yükseltmiştir.
+Davalı Birlik Sigorta vekili, davanın reddini savunmuştur.
+Davalı ... ve Kemal vekili ise, kazanın karşı tarafın kusurundan kaynaklandığını, ayrıca talep edilen tazminatların fazla olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece; toplanan delillere ve alınan bilirkişi raporuna göre, anne Sevim ve baba Muhittin için ayrı ayrı 13.751,02'şer TL destekten yoksun kalma tazminatının davalılar Muammer ve Kemal için dava tarihinden davalı ... için 8.000 TL.lik kısmı dava tarihinden, 5.751,02 TL.lik kısmı ıslah tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, anne ve baba için ayrı ayrı 2.000'er TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar Muammer ve Kemal'den müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalı Birlik Sigorta vekili ve davalı ... ve Kemal vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle, oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 230,11 TL kalan onama harcının temyiz eden davalılardan alınmasına 12.4.2012 gününde oybirliğiyle karar verildi.
