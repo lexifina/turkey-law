@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2011/27873 E. , 2012/12151 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Eskişehir 2. İcra Hukuk Mahkemesi
+TARİHİ : 17/02/2011
+NUMARASI : 2010/633-2011/78
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun temyiz itirazlarının incelenmesinde;
+Alacaklı tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla ilamsız takibe karşı borçlunun süresinde itirazı üzerine alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, istemin kısmen kabulüne karar verildiği anlaşılmaktadır.
+İpotek, bir cari hesap veya işleyecek kredi vesaire gibi bir mukavelenin teminatı olarak verilmişse, icra mahkemesi bu mukavele ve bununla ilgili sair belge ve makbuzları 68 inci maddedeki esaslara göre incelemek yetkisini haizdir, düzenlemesi yer almaktadır. Açıklanan şekilde İİK.150. maddesine göre itiraz edilip, icra mahkemesinden bu itirazın kaldırılması istenirse, mahkeme, İİK.150/a maddesi göndermesi ile İİK.nun 68.maddesindeki esaslara göre inceleme yapmalıdır.
+Kural olarak, kredi sözleşmeleri ve limit ipoteği niteliğindeki ipotek akit tabloları İİK.nun 68.maddesinde yazılı belgelerden değildir ve alacağın varlığı yargılamayı gerektirdiğinden icra mahkemesinden itirazın kaldırılması istenemez.
+Bu kuralın iki istisnası vardır;
+Bunlardan birisi İİK.150/a maddesi hükmünce cari hesap-kredi sözleşmesi ipotekle (limit-üst sınır) teminat altına alınmışsa alacaklının krediyi kullandırdığını belgelemesi halinde İİK.68. maddesindeki esaslara göre (İİK.62 ilâ 72 maddeleri hükümleri uygulanmak suretiyle) inceleme yapılması; diğeri de İİK.nun 68/b maddesi hükmünce cari hesap-kredi sözleşmesine dayanılarak noter aracılığıyla hesap özeti tebliğ edilip; buna 1 aylık sürede itiraz edilmemesi halinde İİK.68. maddede yer alan belge sayılarak, incelemenin yine bu maddedeki esaslara göre (İİK.62 ilâ 72 maddeleri hükümleri uygulanmak suretiyle) gerçekleştirilmesidir.
+Kredi sözleşmeleri ve bunlarla ilgili süresinde itiraz edilmemiş hesap özetleri ile ihtarnameler ve krediyi kullandıran tarafından usulüne uygun düzenlenmiş diğer belge ve makbuzlar bu kanunun 68.maddesinin birinci fıkrasında belirtilen belgelerden sayılırlar. Krediyi kullanan taraf itiraz etmediği imzayı kabul etmiş sayılır.Somut olayda takip dayanağı ipotek Tarımsal Kredi sözleşmesi gereği verilmiş teminat ipoteğidir. Borçluya İİK. 150/ı maddesine uygun olarak ihtarname tebliğ edilmemiştir. Bu nedenle olayda İİK.nun 150/ı maddesi uygulanamaz. Yine dayanak belgeler İİK 150/a maddesi göndermesi ile uygulanması gereken aynı kanunun 68. maddesinde sayılan belgelerden değildir. Bu durumda, alacağın varlığı, miktarı, tahsili gerekip gerekmediği yargılamayı gerektireceğinden, söz konusu teminat ipoteğine ve kredi sözleşmesine dayalı olarak itirazın kaldırılması istenemez.
+O halde, mahkemece, itirazın kaldırılması isteminin tümden reddi yerine kısmen kabulüne karar verilmesi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının reddine, 12/04/2012 gününde oybirliğiyle karar verildi.
