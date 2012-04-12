@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/13802 E. , 2012/6210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili,müvekkilinin davalıdan satın alacağı araç bedellerine karşılık avans olarak davalı yana ödeme yapıldığını, 44.000,00 YTL tutarında ticari araç avans alındığının davalı şirket satış temsilcisi ... tarafından 21.03.2008 tarihinde düzenlenen tutanakta da belirtildiğini, ancak araç teslim edilmediği gibi, ödenen paranın iadesi için keşide edilen ihtarnameden de sonuç alınamadığını belirterek, fazlaya ilişkin hak saklı kalarak 44.000,00 TL'nin şimdilik 7.000 TL'sinin ihtarname tarihinden işleyecek en yüksek banka mevduat faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiş, 20.01.2010 tarihli ıslah dilekçesi ile toplam 44.000.00 YTL'nin tahsilini talep etmiştir.
+Davalı vekili,zamanaşımı def'inde bulunduğu gibi davalı kayıtlarında 21.03.2008 tarihli belge içeriğindeki tutarın yeralmadığını bildirerek davanın reddini istemiştir.
+Mahkemece, zamanaşımı def'inin reddine, iddia, savunma, davalının ticari defterlerinin ve banka kayıtlarının, çalışanı ...'ın banka hesaplarının incelenmesi ile düzenlenen bilirkişi raporu ve toplanan delillere göre; davacı yanın araç alım bedeli olarak gönderdiği paralar karşılığı olan araçların tesliminin davalı yanca kanıtlanamadığı, davalının ödenen tutarı iade etmesi gerektiği gerekçesiyle,davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.04.2012 gününde oybirliğiyle karar verildi.
