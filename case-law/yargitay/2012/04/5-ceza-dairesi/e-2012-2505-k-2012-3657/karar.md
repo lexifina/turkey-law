@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2505 E. , 2012/3657 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Sultanbeyli 1. Asliye Ceza Mahkemesiyle Kartal 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sultanbeyli 1. Asliye Ceza Mahkemesinin 05/05/2009 gün ve 2008/1060 E. 2009/427 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
