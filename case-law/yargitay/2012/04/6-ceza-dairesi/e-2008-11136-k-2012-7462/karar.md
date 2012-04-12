@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/11136 E. , 2012/7462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 20/03/2012 günlü 2011/235-2012/110 E.K. sayılı kararında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; somut olayda sanığın savunmasının 03.10.2003 tarihinde savunman hazır olmadan alındığı, bozma üzerine yapılan yargılamada mahkemece 16/01/2006 tarihli tensip tutanağı ile sanığa savunman atanması için baro başkanlığına yazı yazıldığı, 21.03.2006 tarihli duruşmaya sanığa baro tarafından atanan Avukat Eda Uzunpınar’ın katılıp sanığın yokluğunda cezalandırılmasına karar verildiği ve adı geçen savunman tarafından süresi içerisinde temyiz edildiği, atanan bu savunmandan sanığın haberdar olmadığı anlaşıldığından, adı geçen sanığa savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Eskişehir 1.Asliye Ceza Mahkemesinin 21/03/2006 gün 2006/61-2006/192 E.K. sayılı kararının sanığa tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile bu belge ve sunarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 12.04.2012 tarihinde oybirliğiyle karar verildi.
