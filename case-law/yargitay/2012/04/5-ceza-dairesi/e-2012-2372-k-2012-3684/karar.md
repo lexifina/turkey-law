@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2372 E. , 2012/3684 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'ın itirazının incelenmesi sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle Elazığ 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Elazığ 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 1. Ağır Ceza Mahkemesinin 17/08/2011 gün ve 2011/710 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
