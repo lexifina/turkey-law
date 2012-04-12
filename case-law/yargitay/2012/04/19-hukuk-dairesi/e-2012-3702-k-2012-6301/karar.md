@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3702 E. , 2012/6301 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av.... ile davalı ... vek.Av.... aralarındaki itirazın iptali davası hakkında Gaziosmanpaşa 2.Asliye Hukuk Mahkemesinden verilen 10.11.2011 gün ve 363-637 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Yerel mahkeme hükmünün davalı ... vekili Avukat ... tarafından temyiz edilmesi üzerine Dairemize gönderilen dava dosyası üzerinde yapılan inceleme sonucunda hükmü temyiz eden ve daha sonra öldüğü anlaşılan ...'nun mirasçıları tarafından temyiz talebinden vazgeçildiğinin anlaşılması üzerine ...'ya ait veraset belgesi örneğinin eklenmesi için Dairemizin 30.05.2011 tarihli kararı ile dosyanın mahkemesine geri çevrilmesine karar verilmiş ve mahkemece geri çevirme kararımızın gereği yerine getirilerek veraset belgesi dosya içine konulduktan sonra yeniden Dairemize gönderilen dosya üzerinde yapılan inceleme sonucunda Dairemizin 20.10.2011 tarihli kararı ile temyiz isteminin reddine karar verilmiştir. Bu kez yerel mahkemenin 27.02.2012 tarihli yazısı ile dosya içerisinde davacı vekilinin davadan feragat dilekçesi bulunduğu belirtilerek, bu dilekçe gereğince işlem yapılmak üzere dosyanın tekrar Dairemize iade edildiği görülmüştür.
+Gerçekten Dairemizin veraset belgesi için verdiği geri çevirme kararı üzerine yerel mahkemeye gittiği sırada davacı vekilince el yazısı ile yazılmış davadan feragat dilekçesinin dosyaya konmuş olduğu görülmektedir. Dairemizce temyiz isteminin reddi konusunda bir karar verilmiş olduğundan anılan feragat dilekçesinin incelenebilmesi için davanın taraflarının karar düzeltme ya da maddi hatanın düzeltilmesi yolunda bir talepte bulunması gerekmektedir. Böyle bir talep olmadıkça yerel mahkemenin üst yazısı ekinde gönderilen dosya üzerinde yeniden inceleme yapılabilmesi usulen mümkün bulunmamaktadır. Bu nedenle dosyanın tetkiksiz olarak mahalline iadesine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın tetkiksiz olarak mahalline İADESİNE, 12.04.2012 gününde oybirliğiyle karar verildi.
