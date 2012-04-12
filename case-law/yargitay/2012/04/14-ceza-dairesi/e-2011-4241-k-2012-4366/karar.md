@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4241 E. , 2012/4366 K.
+
+"İçtihat Metni"Kaçırma suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; eylem kişiyi hürriyetinden yoksun kılma suçu kabul edilerek mahkûmiyetine dair Akhisar Ağır Ceza Mahkemesinden verilen 08.05.2007 gün ve 2007/54 Esas, 2007/128 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyularak, delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12.04.2012 tarihinde oybirliğiyle karar verildi.
