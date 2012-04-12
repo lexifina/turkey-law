@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2930 E. , 2012/2688 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 30.11.2010 gün ve 2009/7090-2010/6806 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Karar düzeltme isteğinde bulunan davacı ... aleyhindeki 13.4.2009 gün ve 2002/61-2009/10 E.K. sayılı karara karşı temyiz yoluna başvurmadığından söz konusu mahkeme kararı davacı yönünden kesinleşmiştir. Bu nedenle dairenin BOZMA kararına karşı karar düzeltme isteğinde bulunamaz. Bu sebeplerle davacı ...'ın karar düzeltme isteminin REDDİNE,
+2-Davacı ...'un karar düzeltme istemine gelince; Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, davacı ...'un yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 203 TL para cezasının ve peşin alınan ret harcının mahsubu ile geriye kalan 5,70 TL harcın davacı ...'tan alınmasına, 12.04.2012 gününde oybirliği ile karar verildi.
