@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/2688 E. , 2012/7301 K.
+
+"İçtihat Metni"...adına Av. ... ile 1-... 2-... adına Av. ... 3-... 4-... arasındaki dava hakkında... verilen 14.10.2010 günlü ve ...sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekilinin 23.08.2010 havale tarihli dilekçesi ile istifa ettiklerini bildirdikleri, vekillikten istifa niteliğindeki söz konusu dilekçe ve gıyabi hükmün anılan şirkete tebliğ edilmediği anlaşılmaktadır.
+Gıyabi hüküm ve vekilin istifa dilekçesinin, aleyhine hüküm kurulan davalı... yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3’üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 12.04.2012 gününde oybirliğiyle karar verildi.
