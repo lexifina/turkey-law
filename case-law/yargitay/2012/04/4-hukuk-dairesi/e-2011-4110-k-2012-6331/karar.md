@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/4110 E. , 2012/6331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 11/02/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/11/2010 günlü kararın Yargıtay’ca incelenmesi davacılar ve davalılar vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle mahkeme karar başlığında davalı bölümünde sadece ... gösterilip çocukları davalı olarak gösterilmemiş olması maddi hataya dayalı olup, her zaman mahkemece düzeltilebileceğine göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21.15 TL'sinin temyiz eden davacılara, 4.158,00 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 12/04/2012 gününde oybirliğiyle karar verildi.
