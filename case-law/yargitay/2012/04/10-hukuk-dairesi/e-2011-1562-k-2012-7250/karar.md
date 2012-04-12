@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/1562 E. , 2012/7250 K.
+
+"İçtihat Metni"... adına ...ile ... ve ...arasındaki dava hakkında...verilen 10.11.2010 günlü ve ... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesinde yer alan .... sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü muhakemeleri kanununun 432.maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.04.2012 gününde oybirliğiyle karar verildi.
