@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2216 E. , 2012/3683 K.
+
+"İçtihat Metni"Silahla basit yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kadirli 1. Asliye Ceza Mahkemesiyle Osmaniye 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli 1. Asliye Ceza Mahkemesinin 20/04/2011 gün ve 2010/194 E, 2011/205 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
