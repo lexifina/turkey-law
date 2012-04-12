@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2184 E. , 2012/3662 K.
+
+"İçtihat Metni"Kaçakçılık, resmi belgede sahtecilik suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kocaeli 1. Ağır Ceza Mahkemesiyle Kocaeli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesinin 20/10/2011 gün ve 2011/403 E. 2011/411 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
