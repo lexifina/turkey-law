@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2573 E. , 2012/3674 K.
+
+"İçtihat Metni"Pasaport Kanununa aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle Aralık Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aralık Sulh Ceza Mahkemesinin 19/08/2011 gün ve 2008/224 E. 2011/612 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
