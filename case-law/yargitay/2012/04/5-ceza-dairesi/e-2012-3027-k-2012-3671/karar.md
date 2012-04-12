@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3027 E. , 2012/3671 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ..., ... ve ...'ün yapılan yargılanmaları sırasında; İstanbul 1. Çocuk Ağır Ceza Mahkemesiyle İstanbul 9. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 29/11/2011 gün ve 2011/228 E. 2011/257 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2012 tarihinde oybirliğiyle karar verildi.
