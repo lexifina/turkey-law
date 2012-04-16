@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4051 E. , 2012/3749 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nin yapılan yargılanması sırasında; Üsküdar 2. Asliye Ceza Mahkemesiyle Üsküdar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Üsküdar 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Üsküdar 2. Asliye Ceza Mahkemesinin 22/11/2011 gün ve 2011/493 E. 2011/753 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
