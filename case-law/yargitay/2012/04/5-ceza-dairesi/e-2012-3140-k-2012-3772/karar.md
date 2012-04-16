@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3140 E. , 2012/3772 K.
+
+"İçtihat Metni"Basit yaralama ve bandrolsüz veya bandrol yükümlülüğüne aykırı olarak bir eseri satma, dağıtma ve satın alma suçlarından sanıklar ..., ... ve ... yapılan yargılanmaları sırasında; Zile Asliye Ceza Mahkemesiyle Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Zile Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/06/2010 gün ve 2010/437 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Zile Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Asliye Ceza Mahkemesinin 17/10/2009 gün ve 2010/146 E. 2010/93 K. sayılı görevsizlik ve 25/10/2011 gün ve 2010/244 E. 2011/255 K. nolu durma kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
