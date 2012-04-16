@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4046 E. , 2012/3777 K.
+
+"İçtihat Metni"2918 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 8. Sulh Ceza Mahkemesiyle Pendik 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 8. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 3. Sulh Ceza Mahkemesinin 07/03/2011 gün ve 2011/25 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
