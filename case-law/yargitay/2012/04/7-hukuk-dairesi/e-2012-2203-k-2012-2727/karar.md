@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2203 E. , 2012/2727 K.
+
+"İçtihat Metni"
+Kadastro tespitine itiraz davasında Sincan Kadastro Hakimliğinin 14.3.2012 tarih 2009/1 Esas sayılı üst yazıları ile Polatlı Kadastro Mahkemesi ile Sincan Kadastro Mahkemesinin olumsuz yetki uyuşmazlığının çözümü için gönderilen dava dosyasında Sincan Kadastro Mahkemesinin 2009/1-1 E.K. sayılı yetkisizlik kararının taraflara Tebligat Kanunu ve Nizamnamesi gereğince usulüne uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi, dosya temyiz edilmediği takdirde yargı yerinin belirlenmesi için Yargıtay Yüksek 17.Hukuk Dairesine gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.04.2012 gününde oybirliği ile karar verildi.
