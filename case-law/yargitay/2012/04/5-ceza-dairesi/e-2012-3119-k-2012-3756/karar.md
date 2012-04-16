@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3119 E. , 2012/3756 K.
+
+"İçtihat Metni"Resmi mercileri iğfal ve iftira suçlarından sanıklar ... ve ...'nun yapılan yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle Kaş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaş Asliye Ceza Mahkemesinin 17/11/2011 gün ve 2005/286 E. 2011/669 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
