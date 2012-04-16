@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2011/14012 E. , 2012/7404 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Davalı bankanın İşyeri Disiplin Yönetmeliğinin eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16/04/2012 gününde oybirliği ile karar verildi.
