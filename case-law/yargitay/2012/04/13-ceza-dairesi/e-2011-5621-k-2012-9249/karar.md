@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/5621 E. , 2012/9249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Daha önceden kasıtlı bir suçtan kesinleşmiş mahkumiyeti bulunan sanık hakkında CMK'nın 231. maddesi gereğince uygulama yapılamayacağı anlaşılmakla yapılan incelemede;
+Sanığın, olay tarihinde gece vakti arkadaşları olan...ve ... ile birlikte müştekiye ait dükkanın bilirkişi raporuna göre, muhkem olan kepenk kilitlerini sert bir cisimle kırarak içeriye girip, içeriden çelik kasayı alarak boş bir arazide parçalayıp içindeki para ve senetleri aldıklarının anlaşılması karşısında, eylemine uyan 765 sayılı TCK'nın 493/1, 522 ve 5237 sayılı TCK'nın 142/1-b, 143, 116/2-4, 151 maddeleri de gözetilerek 5252 sayılı Yasanın 9/3 maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunacağı gözetilmemiş ise de, yapılan uygulama sonucunda her durumda 5237 sayılı TCK’nın lehe olması nedeniyle anılan husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+CMK'nın 326/2. maddesi uyarınca birlikte işlenmiş suç nedeniyle mahkum edilmiş olan sanıkların sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden de paylarına düşen miktarda eşit olarak sorumlu tutulmaları gerektiği gözetilmeyerek müteselsilen sorumluluklarına karar verilmiş olması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerinin müteselsilen tahsiline ilişkin bölümün çıkartılarak, "Bu dava nedeniyle yapılan 176.63 TL yargılama giderinden, her bir sanık yönünden yapılan yargılama giderinin o sanıktan, ortak yargılama giderlerinin sanıklardan eşit şekilde alınmasına" cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.04.2012 tarihinde oybirliğiyle karar verildi.
