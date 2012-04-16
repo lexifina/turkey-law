@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2011/3183 E. , 2012/12722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük ve erteleme
+
+Gereği görüşülüp düşünüldü:
+
+Yerinde görülmeyen sair temyiz itirazların reddine, ancak:
+
+TCK.unun 51/1. madde ve fıkrası uyarınca cezası ertelenen sanık hakkında maddenin 3. fıkrasına göre denetim süresi belirlenmesiyle yetinilmesi gerekirken, infazda yetkiyi sınırlar biçimde “denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine ve denetim süresini iyi halli olarak geçirilmesi halinde cezasının infaz edilmiş sayılmasına” karar verilmesi,
+
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün, sanık hakkında TCK.nun 51. maddesinin uygulanmasına ilişkin bölümünden anılan maddenin 7. ve 8. fıkralarının çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün (DÜZELTİLEREK ONANMASINA), 16.04.2012 gününde oybirliğiyle karar verildi.
