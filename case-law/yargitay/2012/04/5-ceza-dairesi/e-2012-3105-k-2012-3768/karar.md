@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3105 E. , 2012/3768 K.
+
+"İçtihat Metni"Dolandırıcılık ve kendiliğinden hak almak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tarsus 3. Asliye Ceza Mahkemesi ile Tarsus Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 3. Asliye Ceza Mahkemesinin 18/05/2007 gün ve 2005/400 E. 2007/261 K. ve 2007/145 E. 2011/5 K. sayılı GÖREVSİZLİK kararlarının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
