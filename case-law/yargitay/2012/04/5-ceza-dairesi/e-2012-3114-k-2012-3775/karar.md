@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3114 E. , 2012/3775 K.
+
+"İçtihat Metni"5682 Sayılı pasaport Kanununa muhalefet suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Van 1. Sulh Ceza Mahkemesiyle ... 13. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Sulh Ceza Mahkemesinin 07/02/2011 gün ve 2011/262 E. 2011/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
