@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5081 E. , 2012/5640 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Zamanaşımının dolması nedeniyle davaların düşürülmesi
+
+04.10.2006 tarih, 2006/187-43 sayılı iddianame ile defterdarlık mütalaası ve vergi inceleme raporlarına uygun olarak sadece “2000 takvim yılında sahte fatura düzenlemek” suçundan kamu davası açıldığından, gerekçeli karar başlığının “suç tarihi” bölümünde sehven gösterilmiş olan “2001-2002” tarihlerinin, mahallinde karardan çıkartılması mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2000 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen dava zamanaşımının, suçun işlendiği 2000 takvim yılından iddianamenin düzenlendiği 04.10.2006 tarihine kadar gerçekleştiği gözetilmeden, aynı Kanunun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımının gerçekleştiğinin kabulüyle yazılı şekilde hüküm kurulması yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak düzeltilmesi olanaklı olduğundan, hüküm fıkrasındaki “104/2” ibaresinin çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.04.2012 gününde oybirliğiyle karar verildi.
