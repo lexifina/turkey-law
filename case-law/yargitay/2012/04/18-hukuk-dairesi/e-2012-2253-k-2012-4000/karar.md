@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/2253 E. , 2012/4000 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Gerekçeli karar ve temyiz dilekçesi davalı ..., ... ve ...'a; temyiz dilekçesi davalı ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... (...), ..., ..., ..., ..., ... (...), ... ... (...), ..., ... (...), ..., ..., ..., ..., ..., ... ve ...'a Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de, yapılan tebliğler Tebligat Yasası'nın 21.maddesi ve Tüzüğün 28.maddesi hükümlerine uygun değildir. Adı geçen davalılara 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 Sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli karar ve temyiz dilekçesi tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalı ...'e gerekçeli kararın, davalı ...'e temyiz dilekçesinin, davalı ...'e gerekçeli karar ve temyiz dilekçesinin tebliğ edildiğine ilişkin dosyada bilgi ve belge bulunmamaktadır. Adı geçen davalılara açıklanan hususlarda bir tebligat yapılmışsa belgesinin dosya içerisine konulmasından, yapılmışsa tebliği sağlanarak temyiz ve cevap sürelerinin beklenmesinden,
+3-Davalılardan ...'e gerekçeli karar "... Mah. İskele Cd. No:96 İçkapı No:2 Merkez/..." adresinde tebliğ edildiği halde, sonrasında temyiz dilekçesi bu adrese tebliğe çıkarılmış ancak reddolunmuş, bu defa temyiz dilekçesi "... Mah. 1342 Polatoğlu Sok. No:8 B İçkapı No:11 Merkez/..." adresinde Tebligat Yasası'nın 35.maddesine göre tebliğ edilmiştir.
+Yine davalılardan ...'e dava dilekçesi "Modernevler Mah. Narin Sitesi Blok No:15 ..." adresinde tebliğ edilmiş, gerekçeli karar ise davalının emekli olduğu iş adresine tebliğe çıkarılmış ve temyiz dilekçesi de bu adreste Tebligat Yasası'nın 35.maddesine göre tebliğ olmuştur.
+Tebligat Yasası'nın 35.maddesi uyarınca tebligat yapılabilmesi için muhatabın daha önce aynı adresine usulüne uygun tebligat yapılması gerekir. Bu nedenle, davalı ...'e temyiz dilekçesinin, davalı ...'e de gerekçeli karar ve temyiz dilekçesinin Tebligat Yasası'nın 35. maddesine göre yapılan tebliğleri usulüne uygun değildir.
+Mahkemece; davalı ...'e usulüne uygun olarak gerekçeli kararın tebliğ edildiği "... Mah. İskele Cad. No:96 İç kapı No:2 Merkez/..." adresinde, davalı ...'e de usulüne uygun olarak dava dilekçesinin tebliğ edildiği "Modernevler Mah. Narin Sitesi Blok No:15 ..." adreslerine gerekçeli karar ve temyiz dilekçesinin tebliğe çıkartılarak gerekli tebligatın yapılması, tebligat yapılamazsa yine aynı adrese Tebligat Yasası’nın 35.maddesi uyarınca tebligatın yapılmasından ve temyiz ve cevap süresinin de beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2012 gününde oybirliğiyle karar verildi.
