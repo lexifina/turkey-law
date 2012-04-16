@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/4754 E. , 2012/6553 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Aksan tarafından, davalı ... ve diğeri aleyhine 14/04/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/12/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kururmunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; davacı, ......... ve ...... Genel Müdürü olarak görev yapan davalıların görev ve yetkilerini kötüye kullandıklarını, görev yerini haksız olarak değiştirdiklerini belirterek uğradığı zararın ödetilmesini istemiştir. Şu durumda yerel mahkemece yukarıda açıklanan yasal düzenlemeler ve açıklamalar gözetilerek, davanın husumet yönünden reddine karar verilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, işin esası yönünden inceleme yapılarak yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davalı ...'nin öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 16/04/2012 gününde oybirliğiyle karar verildi.
