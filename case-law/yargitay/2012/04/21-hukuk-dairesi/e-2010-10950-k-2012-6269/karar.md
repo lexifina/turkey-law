@@ -1,0 +1,6 @@
+(Kapatılan)21. Hukuk Dairesi 2010/10950 E. , 2012/6269 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Davacının ...'a yaptığı ve sigortalı hizmet cetvelinde görünen prim ödemelerinin 5510 sayılı Yasa'nın Geçici 17. maddesi uyarınca 30/04/2008 tarihi itibariyle tam olarak davacının hangi tarihe kadar ki sigortalılığını karşıladığının ilgili Kurumdan sorularak alınacak cevap eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/04/2012 gününde oybirliğiyle karar verildi.
