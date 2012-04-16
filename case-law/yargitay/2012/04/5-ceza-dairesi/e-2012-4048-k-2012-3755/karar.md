@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4048 E. , 2012/3755 K.
+
+"İçtihat Metni"5490 sayılı Nüfus Hizmetleri Kanununa aykırılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle Bor Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bor Asliye Ceza Mahkemesinin 04/10/2011 gün ve 2008/139 E. 2011/278 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
