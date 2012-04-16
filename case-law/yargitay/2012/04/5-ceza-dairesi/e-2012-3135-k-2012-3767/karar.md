@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3135 E. , 2012/3767 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle Aydın 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aydın 2. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 22/12/2011 gün ve 2011/1850 Değişik İş sayılı ilamı, Aydın ilinde birden fazla Ağır Ceza Mahkemesi bulunsa da, 5411 sayılı Yasadan kaynaklı olarak 2. nolu Ağır Ceza Mahkemesi görevli bulunduğundan zımni görevsizlik kararı kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 04/10/2011 gün ve 2010/413 E. 2011/264 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/04/2012 tarihinde oybirliğiyle karar verildi.
