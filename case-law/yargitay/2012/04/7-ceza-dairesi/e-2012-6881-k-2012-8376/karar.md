@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/6881 E. , 2012/8376 K.
+
+"İçtihat Metni"
+1111 sayılı Askerlik Kanununa aykırılık suçundan sanık ...'in, anılan Kanunun 89/4. maddesi gereğince 500 Türk lirası idari para cezası ile cezalandırılmasına dair Karakoçan Sulh Ceza Mahkemesinin 06.06.2011 tarihli ve 2010/55 esas, 2011/112 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 26.01.2012 gün ve 5001 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 13.02.2012 gün ve KYB. 2012-34738 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, sanığın aynı eylem nedeniyle Karakoçan Sulh Ceza Mahkemesinin 03.06.2011 tarihli ve 2010/59 esas, 2011/42 sayılı kararı ile 500 Türk lirası idari para cezası ile cezalandırılmasına karar verildiğinin anlaşılması karşısında, mükerrer açılan davanın reddine karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Karakoçan Sulh Ceza Mahkemesinin 01.03.2011 gün ve 2010/55 Esas, 2011/112 sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA, hükümlünün cezasının kaldırılmasına, 16.04.2012 gününde oybirliğiyle karar verildi.
