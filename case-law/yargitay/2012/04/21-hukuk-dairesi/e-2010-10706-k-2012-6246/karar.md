@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2010/10706 E. , 2012/6246 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+7201 Sayılı Yasa'nın 35.maddesine göre kendisine veya adresine Kanun'un gösterdiği usullere göre tebliğ yapılmış olan kimsenin adresini değiştirmesine rağmen yenisini hemen tebliği yaptırmış olan kaza merciine bildirmemesi nedeniyle eski adrese çıkarılan tebliğlerin muhataba yapılmış sayabilmesi için tebligat çıkarılan adreste daha önce Kanun'un gösterdiği usullere göre tebliğ yapılmış olması veya daha önce tebligat yapılmamış olsa bile tüzel kişiler bakımından resmî kayıtlardaki adreslerinde tebliğ yapılması gerekir.
+Dava dilekçesinin davalı ... San ve Tic.Ltd.Şti'nin dosyadaki adresinde Tebligat Kanunu'nun 21.maddesine göre tebliğ edildiği kabul edilerek gerekçeli karar aynı adreste Kanun'un 35.maddesine göre tebliğ edilmiş ise de; Kanun'un 21.maddesine göre geçerli bir tebliğ yapıldığının kabul edilebilmesi için tebliğ olunacak şahsa keyfiyetin haber verilmesi bildirilecek komşusunun, yöneticinin veya kapıcının imzası alınmalı, imzadan imtina ettiği takdirde de bu husus tebliğ evrakına yazılmalıdır.
+Mahkemece dava dilekçesinin yöntemine uygun tebliğ edildiği kabul edilmiş ise de tebliğ evrakında kendisine durumdan haber verilen muhatabın komşusunun imzası alınmadığı gibi imzadan imtina edip etmediğinin de tebliğ evrakına yazılmadığı ve böylece Kanun'un gösterdiği usullere uygun tebliğ yapılmadığı anlaşılmaktadır. Belirtilen adrese daha önce Kanun'un gösterdiği usüllere göre tebliğ yapılmadığı için gerekçeli kararın bu adreste 7201 Sayılı Kanun'un 35.maddesine göre tebliğ edilmesi de mümkün değildir.
+Bu nedenlerle, İlgili Ticaret Sicil Müdürlüğünden davalı ... San ve Tic.Ltd.Şti'nin adresi sorulmak suretiyle gerekçeli karar tebliğ edilerek ve tebliğ evrakı da eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.4.2012 gününde oybirliğiyle karar verildi.
