@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/1118 E. , 2012/2877 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+KATILANLAR : Asuman Çökekoğlu, ...
+SUÇ : Çocuğu öldürme
+HÜKÜM : 5237 sayılı TCK.nun 82/1-e, 62/1 maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+1- Suçun işleniş biçiminden de açıkça anlaşılacağı üzere insani değerlerden tamamen uzak bir kişilik yapısı sergileyen sanığın, olaydan sonra gerçek anlamda pişmanlık duymadığı, komşusunun kızı olan üç yaşındaki maktuleyi boğarak öldürdükten sonra cesedini ve giysilerini sobaya yerleştirerek yaktığı, öldürdüğü maktulenin elinde bulunan ekmek poşetini aldıktan sonra ev sahibi olan tanık ...'nin evine giderek kahvaltı yaptığı, maktulenin kaybolduğu gün arama çalışmalarına katıldığı ve maktulenin yakınlarına üzülmemeleri hususunda telkinlerde bulunduğu, olaydan sonra polisler tarafından evi aranmasına rağmen sobada bulunan maktulenin cesedini göstermediği, sanığın soruşturma aşamasında bilgi sahibi olarak alınan beyanları ile tanıklar ... ve ...'nin beyanlarının çelişmesi üzerine suçunu ikrar etmek zorunda kaldığı, duruşmalarda ise psikolojik tedavi gördüğünü ve sinirlerinin bozuk olduğunu, polislerin kendisine işkence yaptığını, maktuleye ne yaptığını hatırlamadığını belirttiği olayda; cezanın bireyselleştirilmesi sırasında uygulanma yeri bulunmadığı ve 5237 sayılı TCK.nun 62. maddesinin bir atıfet maddesi olmadığı gözardı edilerek, "duruşma sırasındaki davranışları" gerekçe gösterilerek TCK.nun takdiri indirime ilişkin 62. maddesi ile indirim yapılmış olması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten çocuğu öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç niteliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16.04.2012 gününde oybirliği ile karar verildi.
