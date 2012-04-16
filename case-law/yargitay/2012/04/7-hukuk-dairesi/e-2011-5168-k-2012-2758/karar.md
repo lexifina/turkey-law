@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5168 E. , 2012/2758 K.
+
+"İçtihat Metni"
+1-Dosya kapsamına göre Eşme Sulh Hukuk Mahkemesinin 2005/174 Esas sayılı dava dosyanın getirtilerek dosyaya konulması,
+2-Davacılar ... ve ...'nın dayandığı ve adlarına tescil edilen dava dışı 373 ada 1 parsel sayılı taşınmazın tespitine esas alınan 21.09.1979 tarih 35 sıra nolu tapu kaydı ile kadastro sırasında uygulanmayan 22.08.1957 tarih 13 sıra nolu tapu kaydının oluşum nedenini gösteren tüm evrakı müsbiteleri ile varsa haritalarının Tapu Sicil Müdürlüğünden getirtilerek dosya arasına konulması,
+3-Dava konusu 434 ada 1 ve dava dışı 373 ada 1 parsel sayılı taşınmaza komşu 373 ada 2, 15 ve 16 parsel sayılı taşınmazların onaylı tutanak örnekleri ve varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden, taşınmazların dava konusu olmaları halinde dava dosyalarının, dava dosyası karara çıkmış ise kesinleşme şerhini içeren onaylı suretlerinin ilgili mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.04.2012 tarihinde oybirliğiyle karar verildi.
