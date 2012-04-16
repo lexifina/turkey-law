@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2011/9805 E. , 2012/3781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5 ay hapis cezası ile mahkümiyetine ve cezanın ertelenmesine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu’nun Dairemizce de benimsenen 27/09/2011 gün ve 2011/3-167-2011/194 E-K. sayılı kararında da açıklandığı üzere; sanığın mahkümiyetiyle sonuçlanan ceza davasında katılan kendisini vekille temsil ettirdiğinde, vekil duruşmalara katılmasa dahi karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca katılan lehine vekâlet ücretine hükmedilmesi zorunlu olup, mahkemece katılan vekilinin duruşmaları takip etmediği gerekçesiyle vekâlet ücreti yerine dilekçe yazım ücretine hükmedilmesi aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Elektrik borcunun ödenmemesi nedeniyle sanığın elektrik sayacının 29/11/2007 tarihinde mühürlenmesinden sonra 24/07/2008 tarihinde yapılan kontrolde elektriğin yeniden açıldığının anlaşılması karşısında;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK'nın 203/1. maddesinde yazılan seçimlik cezalardan hapis cezasının tercih edilme sebebinin yasal ve yeterli gerekçeyle açıklanmaması,
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun kamu güvenine karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan söz edilemeyeceği gözetilerek, daha önce işlediği kasıtlı bir suç bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar değerlendirilmeksizin, dosya içeriğine uymayan "zararın giderilmediği" şeklindeki ve ayrıca hükmün açıklanmasının geri bırakılması kararının erteleme kararına göre öncelikli olarak değerlendirilmesi gerekirken CMK'nın 231/7. maddesine yanlış anlam verilerek "hapis cezasının ertelendiği" şeklindeki gerekçe ile sanık hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/04/2012 tarihinde oybirliğiyle karar verildi.
