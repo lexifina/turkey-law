@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/4747 E. , 2012/8377 K.
+
+"İçtihat Metni"
+Yoklama kaçağı olmak eyleminden sanık ...'nun, 1111 sayılı Askerlik Kanununun 89. maddesi gereğince 1.750,00 Türk lirası idari para cezası uygulanmasına dair Bingöl Sulh Ceza Mahkemesinin 11/05/2011 tarihli ve 2011/353-945 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 16.01.2012 gün ve 2384 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 07.02.2012 gün ve KYB. 2012-28789 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Bingöl Sulh Ceza Mahkemesince suç tarihi olarak kabul edilen 2003-2008 yılları arasında mahkemeye sunulan Açıköğretim Lisesi Müdürlüğünün 09/06/2009 tarihli yazısı ve sanığın savunmasında da belirttiği üzere açıköğretim lisesinde öğrenci olduğu anlaşıldığı halde, 1111 sayılı Askerlik Kanununun 34. maddesi gereğince askerliklerini ertesi seneye bırakılacağı ve hakkında idari para cezası uygulanmayacağı gözetilmeden yazılı şekilde hüküm kurulmasında, isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Bingöl Sulh Ceza Mahkemesinin 11.05.2011 gün ve 2010/353 Esas, 2011/945 sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA, hükümlünün cezasının kaldırılmasına, 16.04.2012 gününde oybirliğiyle karar verildi.
