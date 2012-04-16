@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/5490 E. , 2012/2735 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 105 ada 29 parsel sayılı 5.647,09 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın ham toprak niteliği ile davacı Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Davacı Hazine'nin temyizi, yargılama gideri ile ilgili hükme yöneliktir.
+Mahkeme hükmünden önce 19.1.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasa ile değişik 3402 Sayılı Kadastro Kanunu’nun 36/A ve geçici 11. maddelerinde “Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı Kadastro Mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz ve bu hüküm henüz infaz edilmemiş yargı kararlarına da uygulanır” hükmü öngörülmüştür.
+Bu yasal değişiklik nedeniyle davayı kazanan davacı Hazine tarafından yapılan yargılama giderlerinin Hazine üzerinde bırakılmasına dair mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.04.2012 gününde oybirliği ile karar verildi.
