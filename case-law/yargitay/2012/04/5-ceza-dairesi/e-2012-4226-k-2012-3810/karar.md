@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4226 E. , 2012/3810 K.
+
+"İçtihat Metni"Kredi kartını kullanıp yarar sağlama suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 07/07/2011 gün ve 2009/414 E. 2011/821 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
