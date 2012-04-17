@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/1887 E. , 2012/34849 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'ın, 5941 sayılı Çek Kanunu'nun 5/1, 5237 saydı Türk Ceza Kanunu'nun 52/2. maddeleri uyarınca 2.300 Türk lirası adlî para cezası ile cezalandırılmasına dair Kayseri 7. Sulh Ceza Mahkemesinin 05/11/2010 tarihli ve 2010/559-226 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 12/10/2011 gün ve 2011/12791/52587 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/01/2012 gün ve 2011/374211 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun'un 16/b-4. maddesinde yer alan "Bu suçlardan dolayı yapılan yargılamalarda 04/04/1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 225 inci maddesi uygulanabilir." şeklindeki düzenlemeye, 20/12/2009 tarihli ve 27438 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5941 sayılı Çek Kanunu'nda yer verilmemiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesi uyarınca, sanığa gelmese dahi yokluğunda duruşma yapılabileceğine dair açıklamalı davetiye gönderilmesinin yeterli olmayacağı, savunması alınmadan karar verilemeyeceği gözetilmeden, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Kayseri 7. Sulh Ceza Mahkemesinden verilen 05.11.2010 gün ve 2010/559 esas 2010/226 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 17.04.2012 gününde oybirliğiyle karar verildi.
