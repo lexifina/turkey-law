@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3855 E. , 2012/4469 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan kurulan hükmün açıklanmasının geri bırakılmasına dair Ankara 22. Asliye Ceza Mahkemesinden verilen 09.12.2009 gün ve 2009/721 Esas, 2009/1345 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan, hükmün açıklanmasının geri bırakılmasına dair karar, 5271 sayılı Ceza Muhakemesi Kanununun 231/12. maddesi uyarınca itirazı kabil kararlardan olup temyiz yeteneği bulunmadığı anlaşıldığından, sanık müdafiin temyiz isteminin aynı Kanunun 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, dosyanın inceleme yapılmaksızın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.04.2012 tarihinde oybirliğiyle karar verildi.
