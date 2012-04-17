@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/607 E. , 2012/2813 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi asıl davanın davalısı, birleşen davanın davacısı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, asıl ve birleşen dava taşınmaz üzerindeki muhdesatın tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere bir kısım davalı tanıklarının beyanları ile muhtesatın davacılar nam ve hesabına yapıldığının belirlenmiş olmasına, davalının dinlenmeyen tanıklarının inşaatta kullanılan bir kısım paranın dava dışı şirket hesabından ödendiğine tanıklık yapacağının bildirilmesinin inşaatın davacılar nam ve hesabına yapıldığı gerçeğini ortadan kaldırmayacağından dinlenmelerinde yarar bulunmamasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı-davacı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahusubu ile geriye kalan 445,00 TL harcın hükmü temyiz eden davalı-davacı ...'dan alınmasına, 17.04.2012 gününde oybirliği ile karar verildi.
