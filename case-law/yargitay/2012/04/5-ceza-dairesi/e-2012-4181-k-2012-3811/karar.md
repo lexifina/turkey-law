@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4181 E. , 2012/3811 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve ...'in yapılan yargılanmaları sırasında; Ordu 1. Asliye Ceza Mahkemesiyle Ordu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ordu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 26/09/2008 gün ve 2008/582 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 1. Asliye Ceza Mahkemesinin 08/05/2008 gün ve 2004/1178 E. 2008/229 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
