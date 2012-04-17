@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/4721 E. , 2012/6617 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı...... Tic. Ltd. Şti. ve diğerleri aleyhine 04/08/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 21/09/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ....... Tic. Ltd. Şti. ve ... vekili, duruşmasız olarak incelenmesi de davacı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 17/04/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ...... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 17/04/2012 gününde oybirliğiyle karar verildi.
