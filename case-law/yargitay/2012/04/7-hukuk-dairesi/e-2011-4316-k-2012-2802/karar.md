@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/4316 E. , 2012/2802 K.
+
+"İçtihat Metni"
+1-Dava konusu 123 ada 206, 132 ada 103, 180 ve 198, 161 ada 5, 176 ada 4 ve 5, 179 ada 30, 61 ve 113, 180 ada 68 ve 72, 191 ada 47, 53, 107, 111, 51, 57, 64, 108, 110, 52, 58, 61, 65 ve 106, 235 ada 20, 30 ve 31, 189 ada 21 ve 24, 198 ada 37, 177 ada 211, 118 ada 25 ve 62, 123 ada 87, 108, 168, 255 ve 365, 128 ada 6,333 ada 31, 137 ada 11, 138 ada 247 ve 390, 143 ada 238, 146 ada 137, 154 ada 131 ve 189, 227 ada 1 ve 297 ada 43 parsel sayılı taşınmazların tutanak asılları ve dayanağı belgelerin Kadastro Mahkemesinin 2009/54 esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Sicil Müdürlüğü'nden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması,
+2-Dava konusu taşınmazlara komşu taşınmazların kadastro tutanak örnekleri ile varsa dayanak kayıtlarının Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+3-Davanın taraflarının ortak miras bırakanı olduğu belirtilen ... ...'a ait verasete esas açık nüfus kayıtlarının Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması,
+4-Davalılar ... ..., ... ve ...'un eşleri ve çocuklarını gösterir ayrıntılı nüfus kayıt örneklerinin Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.04.2012 gününde oybirliği ile karar verildi.
