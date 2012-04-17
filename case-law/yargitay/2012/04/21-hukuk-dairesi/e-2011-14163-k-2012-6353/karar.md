@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2011/14163 E. , 2012/6353 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 56.870.00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17/04/2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat Mesut Adan ile karşı taraf vekili Avukat ... Uyar geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara toplanan delillere kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan davacının maddi ve manevi zararının giderilmesi istemine ilişkindir.
+Mahkemece yazılı maddi ve manevi tazminatların davalıdan tahsiline karar verilmiştir.maddi tazminatın kabulü doğrudur ancak davacının manevi tazminatı 20.06.2011 tarihli ıslah dilekçesiyle 70.000,00 TL olarak istediği ve nispî harç dışında başvuru harcı yatırmadığı anlaşılmaktadır.
+Mahkeme, ıslah dilekçesi ile davaya katılan manevi tazminat isteminin kısmen kabulüne karar vermiştir.HMK.’nun 176. ve devam maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya talep sonucunun değiştirebilmesi imkanını sağlamaktadır. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır. Bu bağlamda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir talepte bulunma olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de, yeni dava konusu önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur. Ancak, davacının peşin harç yanında başvuru harcını da yatırarak yeni bir talepte bulunması halinde ise bu talebin bir ek dava olarak nitelendirilme hali olayımız dışındadır.
+
+Somut olayda, davacı işçi tarafından konusu maddi tazminat olan bir dava açılmış olup, bu davanın yargılaması sırasında davacı dava dilekçesini ıslah ile maddi tazminat miktarını artırdıktan sonra ayrıca manevi tazminat isteğinde de bulunmuştur. Islahta dava konusu olmayan bir talebin dava kapsamına alınması mümkün değildir. Bu nedenle ıslah ile istenilen manevi tazminata ilişkin başvuru harcı alınmadan davaya devam edilerek manevi tazminat istemi hakkında hüküm kurulması ve söz konusu ıslaha değer verilmesi doğru bulunmamıştır.
+Mahkemece, yukarda belirtilen maddi ve hukuksal olgular gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalının manevi tazminatın miktarına yönelik temyiz itirazlarının incelenmesine yer olmadığına, davalı yararına takdir edilen 900.00 TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde davalıya iadesine,
+17/04/2012 gününde oybirliği karar verildi.
