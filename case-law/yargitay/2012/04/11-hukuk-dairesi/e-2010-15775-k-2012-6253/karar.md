@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/15775 E. , 2012/6253 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 25/05/2010 tarih ve 2009/137-2010/99 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, tanınmış ''CALGON'' markasının hem kelime hem de ambalaj deseni olarak müvekkili adına tescilli olduğunu, davalının ''PEROS'' markalı ürünlerini ambalaj ve desen olarak müvekkiline ait ürünlerle aynı ve benzer olacak şekilde piyasaya sürdüğünü, ürün kutusunun iltibasa sebebiyet verdiğini, haksız rekabet yarattığını belirterek taklit üretim ve markaya tecavüzün tespiti ve tecavüzün önlenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, ürün ambalajlarının farklı olduğunu, iltibas tehlikesinin bulunmadığını, davacının ürün ambalajı bakımından tasarım tescil belgesine sahip olmadığını ve ambalajındaki desen ve rengin davacıya inhisari hak sağlamayacağını belirterek davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre, davalıya ait ''PEROS'' markasının davacı markasına görsel ve işitsel olarak benzemediği, ancak tarafların ürün ambalajının ayırt edilemeyecek kadar benzer olup, karıştırma ihtimalinin bulunduğu gerekçesiyle davanın kısmen kabulü ile markaya tecavüze ilişkin talebin reddine, davalının ürün ambalajının davacının ürün ambalajı ile iltibas oluşturacak şekilde kullanımının haksız rekabet oluşturması nedeniyle taklit ambalaj kullanımının önlenmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 17/04/2012 tarihinde oybirliğiyle karar verildi.
