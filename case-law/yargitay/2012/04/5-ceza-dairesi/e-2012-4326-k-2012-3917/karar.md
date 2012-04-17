@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4326 E. , 2012/3917 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Mersin 11. Asliye Ceza Mahkemesi ile Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Mersin 11. Asliye Ceza Mahkemesinin görevsizlik kararını inceleyen Mersin 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği Mersin'de birden fazla Ağır Ceza Mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
