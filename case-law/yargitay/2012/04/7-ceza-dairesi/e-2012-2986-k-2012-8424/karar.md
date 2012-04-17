@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/2986 E. , 2012/8424 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'nun 118/7. maddesine aykırı davranmak eyleminden dolayı ... Pastacılık Gıda San. ve Tic. Ltd. Şti hakkında Burhaniye Trafik Tescil ve Denetleme Büro Amirliğinin 29/03/2011 tarihli ve FA 092464 sayılı trafik idari para cezası karar tutanağı ile uygulanan 290,00 Türk lirası idari para cezasına yönelik başvurunun usulden reddine dair Burhaniye Sulh Ceza Mahkemesinin 22/09/2011 tarihli ve 2011/391 değişik iş, 2011/391 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 30.11.2011 gün ve 61087 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 31.01.2012 gün ve KYB. 2011-404775 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+İdari para cezası karar tutanağının, 07/05/2011 tarihinde muteriz şirket yetkilisine tebliğine müteakip, 15 günlük itiraz süresinin son günü olan 22/05/2011 tarihinin Pazar gününe rast gelmesi sebebiyle, ilk iş günü olan 23/05/2011 Pazartesi tarihinde karara yapılan itirazın süresinde olduğu gözetilmeden, itirazın esastan incelenmesi yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Burhaniye Sulh Ceza Mahkemesinin 22.09.2011 gün ve 2011/391 değişik iş sayılı kararının CMK.nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına, 17.04.2012 günü oybirliğiyle karar verildi.
