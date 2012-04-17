@@ -1,0 +1,17 @@
+(Kapatılan)13. Ceza Dairesi 2011/30281 E. , 2012/9347 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık ve hırsızlık malı satın almak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanığın eylemine uyan 765 sayılı TCK'nın 512/1. maddesinde tanımlanan hırsızlık malını bilerek satın almak suçunun aynı Yasanın 102/4. maddesine göre 5 yıllık dava zamanaşımına bağlı olup sanığın hükümlülüğüne karar verildiği 11.07.2005 tarihinden incelemenin yapıldığı tarihe kadar zamanaşımını kesen herhangi bir işlem yapılmadan bu sürenin geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi gereğince DÜŞMESİNE,
+B- Sanıklar ... ve ... hakkında kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1- 5237 sayılı TCK'nın 7/2 ve 5252 sayılı Yasanın 9/3. maddesi uyarınca sanıklar yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1-son, 522. (pek fahiş) maddelerinde yer alan suçun öğelerinin farklı olduğu; sanıkların eylemi asma kilidin taklit anahtar veya diğer bir aletle kilit açmak suretiyle gerçekleştirmediği, sağlam ve muhkem olduğu belirlenen işyeri kepenginin asma kilitlerinin kırılarak alüminyum kapının zorlanmak suretiyle açılıp içeri girilerek gerçekleştirilen hırsızlık eyleminin, 5237 sayılı TCK'nun 142/1-b, 143, 53. maddesine uyan hırsızlığın yanı sıra, aynı Yasanın 116/2-4, 119/1-c, 53; 151/1, 53. maddelerine uyan geceleyin işyeri dokunulmazlığını bozma ve mala zarar verme suçlarını da oluşturduğu ve bu suçlar yönünden 5271 sayılı CMK'nın 253 ve 254. maddelerinde öngörülen uzlaşma hükümlerinin uygulanma olanağı değerlendirilip sonucuna göre, 765 sayılı TCK ile 5237 sayılı TCK'nın ilgili maddeleri uyarınca denetime olanak verecek şekilde ayrı ayrı uygulamalar yapılıp, cezalar belirlenip, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe olan Yasanın belirlenmesi zorunluluğu,
+2- 5271 sayılı CMK'nın 150/3. maddesi uyarınca yüklenen suçun alt sınırının 5 yıldan fazla hapis cezasını gerektirmesi karşısında; sanıklara zorunlu müdafii atanıp, hazır bulundurulmamak suretiyle 5271 sayılı CMK'nın 150/3 ve 188/1. maddesine aykırı davranılması,
+3- 5271 sayılı CMK'nın 324. maddesine aykırı olarak yargılama masrafının hükmün esasını oluşturan kısa kararda gösterilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...’nin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 17.04.2012 tarihinde oybirliğiyle karar verildi.
