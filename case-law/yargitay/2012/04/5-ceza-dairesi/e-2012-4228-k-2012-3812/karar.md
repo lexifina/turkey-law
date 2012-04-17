@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4228 E. , 2012/3812 K.
+
+"İçtihat Metni"Resmi belge sahtecilik ve dolandırıcılık suçlarından sanık ...'ün yapılan yargılanması sırasında; Uşak 2. Asliye Ceza Mahkemesiyle Uşak Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Uşak Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 2. Asliye Ceza Mahkemesinin 30/12/2011 gün ve 2010/267 E. 2011/606 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
