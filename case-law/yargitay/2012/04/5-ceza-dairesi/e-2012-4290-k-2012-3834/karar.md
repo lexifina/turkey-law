@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4290 E. , 2012/3834 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Kadıköy 3. Ağır Ceza Mahkemesiyle Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 3. Ağır Ceza Mahkemesinin 28/10/2011 gün ve 2011/325 E. 2011/290 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
