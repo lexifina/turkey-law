@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/4702 E. , 2012/8433 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'nun 65/4. maddesine aykırılıktan kabahatli ... Mağazalar A.Ş hakkında Ankara Ulaştırma Bölge Müdürlüğünün 25/07/2010 tarihli ve FO-152137 sayılı idari para cezası ile uygulanan 1.000 Türk lirası idarî para cezasına yönelik başvurunun süre yönünden reddine dair Ankara 8. Sulh Ceza Mahkemesinin 16/08/2010 tarihli ve 2011/130 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 29/11/2011 gün ve 60773 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 31/01/2012 gün ve KYB. 2011/404768 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre 06 GLK 60 plakalı araca ait tebliğ edilen evraktaki trafik ceza tutanağının ilgili şirkete ait olmadığından iade edilmesi üzerine, araç plakasının 34 GLK 60 olarak düzeltilerek 28/12/2010 tarihinde şirkete yeniden tebliğ edildiğinin anlaşılması karşısında, kabahatli vekili tarafından verilen 06/01/2011 tarihli dilekçenin, 5326 sayılı Kabahatler Kanunu'nu 27/1. maddesinde yer alan 15 günlük kanuni süre içerisinde verildiğinin gözetilmemesinde, isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Ankara 8. Sulh Ceza Mahkemesinin 16/08/2011 gün ve 2011/130 değişik iş sayılı kararının CMK'nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 17/04/2012 günü oybirliğiyle karar verildi.
