@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2012/137 E. , 2012/5911 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmazın niçin tapulama harici bırakıldığının kadastro müdürlüğünden sorulması,
+2) Davalı taşınmaz ve komşu parselleri gösteren orijinal kadastro paftasının,
+3) İzmir 10.Asliye Hukuk Mahkemesinin 2007/260-2008/592 sayılı dosyasının getirtilmesi,
+4) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının (1/5000-1/10000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+bu dosya arasına konulması; ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 17/04/2012 günü oybirliği ile karar verildi.
