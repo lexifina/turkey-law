@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2011/9833 E. , 2012/3866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 61/9. maddesinde belirtilen "adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da, hapis cezasının üst sınırından fazla olamaz" şeklindeki düzenlemenin 19/12/2006 tarihinde 5560 sayılı Kanunla yürürlüğe girdiği, bu tarihten önceki seçimlik cezalarda temel adli para cezasının alt sınırının 5237 sayılı TCK'nın 52/2. maddesi uyarınca 5 gün olduğu nazara alındığında, suç tarihi de gözönünde bulundurularak, temel ceza belirlenirken alt sınırdan uzaklaşmayı gerektirir yeterli gerekçe gösterilmeden sanık hakkında yazılı şekilde ceza tayini,
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun kamu güvenine karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan söz edilemeyeceği gözetilerek, daha önce işlediği kasıtlı bir suçtan mahkümiyeti bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, CMK'nın 231/6. maddesinde yer alan objektif ve subjektif koşullar değerlendirilmeksizin, dosya içeriğine uymayan "zarar giderme koşulları oluşmadığından..." şeklindeki gerekçe ile sanık hakkında 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Sanığa verilen adli para cezasının bir gün karşılığı olarak takdir edilen miktar belirlenirken ve adli para cezanın taksitler halinde ödenmesine karar verilirken uygulanan kanun maddelerinin hüküm fıkrasında gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Suç tarihi 02/11/2006 olduğu halde gerekçeli karar başlığında 09/08/2007 olarak yazılması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/04/2012 tarihinde oybirliğiyle karar verildi.
