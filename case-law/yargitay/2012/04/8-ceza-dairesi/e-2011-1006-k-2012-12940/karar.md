@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2011/1006 E. , 2012/12940 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Müsadere konusunda her zaman mahallinde bir karar verilmesi mümkün görülmüştür.
+
+Sanığın kişilik özellikleri ile yargılama sürecindeki tutum ve davranışlarını gözeterek edindiği kanaate göre dosya içeriğine uygun şekilde, takdirde zaafiyete düşmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar veren mahkemenin takdirinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 17.04.2012 gününde oybirliğiyle karar verildi.
