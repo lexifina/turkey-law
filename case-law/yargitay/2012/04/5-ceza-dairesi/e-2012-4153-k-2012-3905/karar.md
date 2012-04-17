@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4153 E. , 2012/3905 K.
+
+"İçtihat Metni"Çocuğun basit cinsel istirmar suçundan sanık ...'in yapılan yargılanması sırasında; Kırklareli 2. Asliye Ceza Mahkemesiyle Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırklareli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/02/2012 gün ve 2012/116 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 2. Asliye Ceza Mahkemesinin 21/11/2011 gün ve 2011/259 E. 2011/388 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
