@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4321 E. , 2012/3912 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Fatih 3. Asliye Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fatih 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 1. Asliye Ceza Mahkemesinin 26/07/2011 gün ve 2011/346 E. 2011/1160 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2012 tarihinde oybirliğiyle karar verildi.
