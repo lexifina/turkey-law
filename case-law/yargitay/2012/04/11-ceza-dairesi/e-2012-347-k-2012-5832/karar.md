@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/347 E. , 2012/5832 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Kamu davasının 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılması
+
+1-Sanık ... için 1999 ve 2000 takvim yıllarında, sanık ... için 2000 takvim yılında sahte belge düzenlemek suçlarından verilen hükümlere yönelen temyiz itirazlarının incelemesinde;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre katılan vekilinin zamanaşımının gerçekleşmediğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanıklar hakkında "sahte belge düzenlemek" suçlarından açılmış kamu davalarının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince düşürülmesi yerine, ortadan kaldırılmasına karar verilmesi yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayı Yasanın 322.maddesi gereğince karar verilmesi mümkün bulunduğundan; hüküm fıkrasından “ortadan kaldırılmasına” ibaresinin çıkartılıp yerine “düşürülmesine” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA,
+2-Sanık ... için 2001 takvim yılında sahte belge düzenlemek suçundan verilen hükme yönelen temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2001 yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, sahte faturaların gelir vergisinde kullanılması nedeniyle suç tarihinin 01.04.2002 olduğu
+maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak, inceleme tarihi itibariyle anılan sürenin gerçekleştiği anlaşıldığından aynı kanunun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 17.04.2012 gününde oybirliğiyle karar verildi.
