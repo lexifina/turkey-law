@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/13387 E. , 2012/10219 K.
+
+"İçtihat Metni"Mahkemesi :Çocuk Mahkemesi
+
+Tedbirsizlik ve dikkatsizlikle yaralamaya sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sonunda, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5 ve devamı maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 3 yıl süre ile denetim süresine tâbi tutulmasına dair Bakırköy 3. Çocuk Mahkemesinin 04/12/2008 tarihli ve 2006/1837 esas, 2008/1451 sayılı kararı ile ilgili olarak,
+Benzer bir olay sebebiyle Yargıtay 2. Ceza Dairesinin 24/09/2008 tarihli ve 2008/22700 esas, 2008/14606 sayılı ilâmında belirtildiği üzere, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesinde yer alan "Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir." seklindeki düzenleme karsısında, sanık hakkında öncelikle suçun sabit olması halinde ceza hükmü kurulması gerektiği nazara alınmadan, yazılı şekilde karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararınbozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 12/10/2011 gün ve B.03.0.CTG.0.00.00.04-105-34-7945-2011/12810/52619 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 04.01.2012 gün ve 2011/366350 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Bakırköy 3. Çocuk Mahkemesinin 04.12.2008 tarih ve 2006/1837-2008/1451 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.04.2012 tarihinde oybirliğiyle karar verildi.
