@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3066 E. , 2012/3974 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Suruç Asliye Ceza Mahkemesi ile Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 24/06/2011 gün ve 2010/776 E. 2011/272 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2012 tarihinde oybirliğiyle karar verildi.
