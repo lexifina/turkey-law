@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/586 E. , 2012/6581 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin kaldırılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı şirket temsilcisi tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, üzerinde davalı banka lehine ipotek tesis edilen taşınmazı 27.10.2010 tarihinde müvekkili tarafından satın alındığını, söz konusu taşınmazın kat irtifakı tapusunun dava dışı ... adına kayıtlı olduğunu, ancak adı geçen tarafından ipotek konusu borcun tamamen ödenmesine ve müvekkili şirket tarafından talep edilmesine rağmen taşınmaz üzerindeki ipoteğin dava dışı ... ve davalı banka tarafından kaldırılmadığını ileri sürerek taşınmaz üzerindeki ipoteğin kaldırılmasını talep ve dava etmiştir.
+Davalı banka vekili, müvekkili bankanın dava dışı ...’ın ipotek konusu borcu ödemesi üzerine, adı geçenin talebi doğrultusunda müvekkili banka lehine tesis edilen ipoteğin fekki için Sapanca Tapu Sicil Müdürlüğü’ne yazmış olduğu 04.11.2010 tarihli yazıyı elden ...’e teslim ettiğini, müvekkili bankanın üzerine düşen sorumluluğu yerine getirdiğini ileri sürerek haksız açılan davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere göre; davacının davalı bankaya ipoteğin fekki hususunda talepte bulunduğunu yazılı delille ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı şirket temsilcisi tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalı bankanın 01.11.2010 tarihli yazı ile ipoteğin fekki için Sapanca Tapu Sicil Müdürlüğü’ne hitaben yazdığı belgeyi ...’ın talebi üzerine dava dışı ...’e vermiş olmasına göre davacı şirket temsilcisinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.04.2012 gününde oybirliğiyle karar verildi.
