@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/13348 E. , 2012/10502 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle öldürme suçundan sanık ... hakkında 5237 sayılı TCK'nın 22/6. maddesi gereğince ceza verilmesine yer olmadığına, aynı Kanunun 53/6. maddesine göre 3 ay süre ile sürücü belgesinin geri alınmasına dair Arsin Asliye Ceza Mahkemesinin 16.03.2011 tarihli ve 2010/84 esas, 2011/24 sayılı kararı ile ilgili olarak;
+5237 sayılı TCK'nın 53/6. maddesi uyarınca sürücü belgesinin geri alınmasına karar verilebilmesi için belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkum olunması gerektiği gözetilmeden, hakkında ceza verilmesine yer olmadığına karar verilen sanığın 3 ay süreyle ehliyetinin geri alınmasına karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 19/10/2011 gün ve 53878 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 19/01/2012 gün ve 2011/374202 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Arsin Asliye Ceza Mahkemesinin 16/03/2011 tarihli ve 2010/84 esas, 2011/24 sayılı kararının CMUK'un 309. maddesi uyarınca istem gibi BOZULMASINA, bozma nedenine göre uygulama yapılarak; sürücü belgesinin geri alınmasına ilişkin 2. paragrafın hükümden çıkartılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/04/2012 tarihinde oybirliğiyle karar verildi.
