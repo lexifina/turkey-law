@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/2882 E. , 2012/6141 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece taşınmazın satılarak ortaklığının giderilmesine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etme ve ona satış bedelinden pay vermek mümkün değildir.
+Olayımıza gelince; dava konusu ... ada ... no’lu parsel üzerinde muhtesat niteliğinde binanın varlığı keşfen saptanmıştır. Yargılama sırasında arzın ve muhtesatların değerlerinin ayrı ayrı tespit edilerek muhdesatın toplam değere oranı konusunda bilirkişiden rapor alınmıştır. Mahkemece,satış bedelinin oran dahilinde dağıtılmasına karar verilmesi gerekirken tapudaki, ... 2 SHM 2010/1360-1265 E.K sayılı veraset ilamındaki oranlar doğrultusunda taraflar arasında dağıtılmasına karar verilmesi doğru görülmemiştir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.04.2012 tarihinde oybirliğiyle karar verildi.
