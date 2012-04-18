@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3042 E. , 2012/3966 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve hırsızlık suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Finike Asliye Ceza Mahkemesi ile Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Finike Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 23/12/2011 gün ve 2011/266 E. 2011/381 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2012 tarihinde oybirliğiyle karar verildi.
