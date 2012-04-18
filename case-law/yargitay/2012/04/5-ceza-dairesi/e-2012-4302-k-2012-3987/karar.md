@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4302 E. , 2012/3987 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesi ile Bursa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... (İstanbul 51) 5. Asliye Ceza Mahkemesinin 18/10/2010 gün ve 2010/239 E. 2010/1566 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2012 tarihinde oybirliğiyle karar verildi.
