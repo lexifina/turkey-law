@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/2310 E. , 2012/9686 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan yargılama sununda, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. ve devamı maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 3 yıl süre ile denetim süresine tâbi tutulmasına dair Bakırköy 3. Çocuk Mahkemesinin 30/12/2008 tarihli ve 2006/2011 esas. 2008/1529 sayılı kararına karşı Adalet Bakanlığının 24.10.2011 tarih ve 2011/13368/54755 sayılı Kanun Yararına bozma isteminde bulunuduğundan bu işe ait dava dosyasının Yargıtay Cumhuriyet Başsavcılığının 19.01.2012 tarih ve 2011/375341 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZHUR İHBARNAMEDE;
+Benzer bir olay sebebiyle Yargıtay 2. Ceza Dairesinin 24/09/2008 tarihli ve 2008/22700 esas, 2008/14606 sayılı ilâmında belirtildiği üzere, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesinde yer alan "Sanığa yüklenen suçlan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir-" şeklindeki düzenleme karşısında, sanık hakkında öncelikle suçun sabit olması halinde ceza hükmü kurulması gerektiği nazara alınmadan, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile hırsızlık suçundan hükümlü ... hakkında Bakırköy 3. Çocuk Mahkemesinden verilip kesinleşen 30.12.2008 tarih ve 2006/2011-2008/1529 sayılı kararın 5271 sayılı CMK'nun 309. maddesi gereğince BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine 18.04.2012 tarihinde oybirliğiyle karar verildi.
