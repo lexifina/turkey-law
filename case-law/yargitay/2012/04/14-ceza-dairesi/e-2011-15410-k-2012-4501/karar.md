@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15410 E. , 2012/4501 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve kasten yaralamaya teşebbüs suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Gölcük 2. Asliye Ceza Mahkemesinden verilen 21.04.2009 gün ve 2008/321 Esas, 2009/115 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gölcük 2. Asliye Ceza Mahkemesinin 18.02.2010 günlü yazısı ve ekinde yer alan nüfus müdürlüğünden alınan sanığa ait onaylı nüfus kayıt örneğinden, sanık ...'un hükümlerden sonra 28.12.2009 tarihinde öldüğü anlaşılmakla 5237 sayılı ...nın 64. maddesi uyarınca bir karar verilmesi lüzumu;
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davalarının 5237 sayılı ...nın 64 ve CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 18.04.2012 tarihinde oybirliğiyle karar verildi .
