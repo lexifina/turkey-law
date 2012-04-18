@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1846 E. , 2012/6068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa aykırı davranmak
+HÜKÜM : Sanık hakkında açılan kamu davasının 765 sayılı TCK.nun 102/4. maddesi aracılığıyla CMK.nun 223/8. maddesi gereğince düşme
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen Kafkas Petrol Ürünleri San. ve Tic. Ltd. Şti'nin 2002 takvim yılında muhteviyatı itibariyle yanıltıcı belge kullanması suçuna iştirak etmek suçunun cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli zamanaşımının, suç tarihinden itibaren iddianamenin düzenlendiği 28.11.2007 tarihine kadar gerçekleşmediği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı; o yer Cumhuriyet savcısının ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak; 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.01.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden; 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 18.04.2012 gününde oybirliği ile karar verildi.
