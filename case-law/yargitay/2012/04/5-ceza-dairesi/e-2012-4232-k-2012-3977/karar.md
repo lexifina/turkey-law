@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4232 E. , 2012/3977 K.
+
+"İçtihat Metni"Düzeltme ve cevap metninin yayınlanmasını talebine ilişkin ... hakkında yapılan yargılama sırasında; İstanbul 14. Sulh Ceza Mahkemesi ile Adalar Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 14. Sulh Ceza Mahkemesinin Adalar Sulh Ceza Mahkemesinin yetkili olduğu gerekçesi ile vermiş olduğu yetkisizlik kararı ile dosyanın Dairemize gönderildiği, Adalar Sulh Ceza Mahkemesince usulünce verilmiş bir karşı yetkisizlik kararının bulunmadığı bu nedenle yetki uyuşmazlığının henüz doğmadığı anlaşılmakla, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2012 tarihinde oybirliğiyle karar verildi.
