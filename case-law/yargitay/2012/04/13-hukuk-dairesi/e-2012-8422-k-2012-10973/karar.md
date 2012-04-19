@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/8422 E. , 2012/10973 K.
+
+"İçtihat Metni"...Bankası ... vekili avukat ... ... ile ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 26.4.2011 gün ve 290-263 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Gerekçeli kararın davalıya tebliğine ilişkin tebligat parçasında muhatabın ...’da çalışmakta olduğu, ne zaman döneceğinin belli olmadığı belirtilerek yeni adres bildirilmiş olmasına karşın gerekçeli karar ile temyiz başvuru dilekçesinin davalıya Tebligat Kanununun 35. maddesine göre tebliğe çıkarıldığı görülmektedir. Gerekçeli kararın tebliğine ilişkin tebligat parçasında yeni adres bildirildiğine göre davalının bildirilen bu yeni adresine gerekçeli karar ile temyiz başvuru dilekçesinin tebliğ edilip gerekli süreler beklendikten sonra dosyanın Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, peşin alınan harcın istek halinde iadesine, 19.4.2012 gününde oybirliğiyle karar verildi.
