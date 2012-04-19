@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4311 E. , 2012/4061 K.
+
+"İçtihat Metni"İtiraz eden ... ile kararına itiraz edilen ... İlçe Emniyet Müdürlüğü arasındaki idari para cezasına itiraza ilişkin yapılan yargılama sırasında; Terme Sulh Ceza Mahkemesiyle Samsun 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, atılı suçun niteliğine, idari para cezası tutanağına ve Terme Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Sulh Ceza Mahkemesinin 15/09/2011 gün ve 2011/869 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
