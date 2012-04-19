@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4215 E. , 2012/4056 K.
+
+"İçtihat Metni"Basit yaralama, mala zarar verme suçlarından sanık ... ve diğer sanıkların yapılan yargılanmaları sırasında; Ağrı Ağır Ceza Mahkemesiyle Ağrı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 1. Asliye Ceza Mahkemesinin 10/01/2012 gün ve 2012/4 E. 2012/4 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
