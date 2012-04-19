@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17841 E. , 2012/4587 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ... 'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 1. Sulh Ceza Mahkemesinden verilen 27.03.2009 gün ve 2007/1486 Esas, 2009/494 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa atılı suçun 06.12.2006 tarihinde yayımlanarak yürürlüğe giren 5560 sayılı Kanunun 24. maddesi ile değişik CMK.nın 253. maddesine göre uzlaşma kapsamında kaldığı, uzlaşmanında bir kovuşturma şartı olduğu gözetilerek 5271 sayılı CMK.nın 253 ve 254. maddeleri gereğince uzlaştırma işlemi yapılarak sonuçsuz kalması halinde sanığın savunmasında bildirdiği aile mahkemesinde görülen dava dosyası da incelenip diğer delillerle birlikte değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.04.2012 tarihinde oybirliğiyle karar verildi.
