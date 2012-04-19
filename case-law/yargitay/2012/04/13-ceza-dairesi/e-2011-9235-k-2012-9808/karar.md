@@ -1,0 +1,18 @@
+(Kapatılan)13. Ceza Dairesi 2011/9235 E. , 2012/9808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, önceden kasıtlı suçtan hükümlülükleri bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Müştekinin gündüz saat 09:00'da evinden ayrıldığı gece saat 21:00 sıralarında evine geldiğinde hırsızlık olduğunu anlayarak emniyete müracaat ettiği, sanığın da eylemi gündüzleyin gerçekleştirdiğini beyan ettiği ve eylemin gece gerçekleştiğine dair başkaca bir delil de bulunmadığının anlaşılması karşısında; eylemin gündüz sayılan zamanda gerçekleştiği gözetilmeden, sanık hakkında 5237 sayılı TCK'nın 143/1. maddesi ile yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK'nun 145. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK'nın 522. maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği de gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği gözetilmeden, somut olayda koşulları bulunmadığı halde,bu maddenin düzenleniş amacı dışında yorumlar getirilerek cezadan indirim yapılması,
+3-5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün, önceki ve sonraki kanunların ilgili bütün maddelerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilmeyip, 765 sayılı yasaya göre verilmesi gereken ceza belirlenmeden denetime olanak vermeyecek şekilde hüküm kurulması,
+
+4-5237 sayılı TCK’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eylemlerinin 142/1-b. maddesinde düzenlenen hırsızlık suçunun yanında şikayet bulunduğu için aynı Yasanın 116/1. maddesinde tanımlanan konut dokunulmazlığını bozmak ve 151/1. maddesine uygun mala zarar vermek suçlarını da oluşturduğunun gözetilmemesi,
+5-Özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanık hakkında 5237 sayılı Yasanın 53. maddesi ile uygulama yapılmaması,
+6-Sanığın, eylemine uyan 765 sayılı TCK'nın 493/1, 61, 522 (pek hafif). maddelerine göre, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 35, 53; 116/1, 53; 151/1, 53. maddelerinde öngörülen özgürlüğü bağlayıcı cezanın türü, alt ve üst sınırları bakımından anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında; 765 sayılı Yasanın sanık yararına olduğunun gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, ceza süresi bakımından kazanılmış hakkın gözetilmesine, 19.04.2012 tarihinde oybirliğiyle karar verildi.
