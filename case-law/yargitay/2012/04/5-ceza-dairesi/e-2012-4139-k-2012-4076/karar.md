@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4139 E. , 2012/4076 K.
+
+"İçtihat Metni"Kasten nitelikli yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Van 2. Ağır Ceza Mahkemesiyle Van 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 19/01/2012 gün ve 2011/383 E. 2012/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
