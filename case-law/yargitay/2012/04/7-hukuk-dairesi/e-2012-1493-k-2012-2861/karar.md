@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1493 E. , 2012/2861 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 29.11.2011 gün ve 2011/6815-2011/7419 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Karar düzeltme isteğinde bulunan davacı ... aleyhindeki 24.05.2010 gün ve 2007/628-2010/49 E.K. sayılı karara karşı temyiz yoluna başvurmadığının sözkonusu mahkeme kararı davacı yönünden kesinleşmiştir. Bu nedenle dairenin ONAMA kararına karşı karar düzeltme isteğinde bulunamaz. Bu sebeplerle davacı ...'ın karar düzeltme isteminin REDDİNE,
+2-Davacı ...'ın karar düzeltme isteğine gelince; Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacı ...'tan alınmasına, ret harcı peşin alındığından yeniden alınmasına yer olmadığına, 19.04.2012 gününde oybirliği ile karar verildi.
