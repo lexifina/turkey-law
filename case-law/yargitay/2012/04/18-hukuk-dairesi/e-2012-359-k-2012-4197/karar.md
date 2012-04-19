@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/359 E. , 2012/4197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, nüfusta sağ görünen kardeşi ...'ün ölüm kaydının düşülmesini istemiştir. Mahkemece davanın kabulü ile 05.05.1943 de öldüğünün tespitine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, dava dilekçesi ve duruşmadaki beyanı ile nüfus kayıtlarında sağ olarak görünen kardeşi ...'ün 05.05.1943 tarihinde öldüğünü bildirerek, nüfusa ölüm kaydının işlenmesini istemiş, mahkemece davanın kabulü ile ...'ün 05.05.1943'te öldüğünün tespitine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerin incelenmesinde, ölüm tarihinin tespitine karar verilen ..., nüfus kaydına göre 05.04.1943 doğum tarihli olarak 04.09.1945 tarihinde düzenlenen beyana göre 17.09.1945 tarihinde nüfusa tescil edilmiştir. Her ne kadar sağ olarak doğmuş ancak nüfus kütüğüne tescil edilmeden ölen çocuklara ait ölüm tutanakları nüfus idaresince kabul edilerek, ölüm tutanağındaki bilgilere dayanılarak doğum tutanağı tutulup her ikiside sırası ile aile kütüğüne geçirilirse de, olayımızda ölüm tutanağı düzenlenmediği dikkate alınarak, sağ çocuğun kayıtlara tescil edildiği açıktır. Bu durumda bir kimsenin tescil tarihinden önce ölmüş olduğuna karar verilmesi yaşamın olağan akışı ile bağdaşmayacağından, 04.09.1945 tarihinde nüfusa kaydı için beyan edilen kişinin bu tarihten önce 05.05.1943 tarihinde öldüğünün tespitine karar verilmesi doğru olmadığı gibi ...'ün veraset ilamı getirtilip tüm mirasçıları davaya dahil edilerek taraf teşkili de sağlanmadan davanın kabulü doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 19.04.2012 gününde oybirliğiyle karar verildi.
