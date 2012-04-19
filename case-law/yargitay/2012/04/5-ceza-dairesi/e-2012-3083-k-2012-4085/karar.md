@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3083 E. , 2012/4085 K.
+
+"İçtihat Metni"Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün B.03.0.CİG.0.00.00.07-106-02-1163-2011/133/2186 sayılı yazıyla;
+Almanya ülkesi Berlin şehrinde 15/11/1992 tarihinde ... isimli şahsın öldürülmesi olayına iştirak ettiği iddia olunan Türk vatandaşı ...'ın Türkiye'de yakalanmadığı ve Türkiye'de ikametinin de bulunmadığı belirtilerek Türkiye'de takibat yapılabilmesi için Ceza Muhakemesi Kanunu 14/3. maddesi gereğince yetkili mahkemenin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 07.03.2012 tarih 2012/52043 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Yabancı ülkede işlenen ve kanun hükümleri uyarınca Türkiye'de soruşturulması ve kovuşturulması gereken bir suç söz konusu olduğundan ve suçun sanığı da Türkiye'de yakalanmamış, yerleşmemiş veya adresi bulunmadığından 5271 sayılı CMK'nın 14/1 ve 13/3. maddeleri gözetildiğinde kamu davasının açıldığı ve yargılamanın devam ettiği yer olan Elazığ 1.Ağır Ceza Mahkemesinin yetkili kılınmasına CMK'nın 14/3. maddesi uyarınca, 19.04.2012 tarihinde oybirliğiyle karar verildi.
