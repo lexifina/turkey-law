@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/1195 E. , 2012/8183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davası ile birleştirilen kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Bedel tesbit ve tescil davasının kabulüne, el atılan taşınmaz bedelinin tahsili davasının ise karar verilmesine yer olmadığına Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini; birleştirilen dava ise kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, asıl davanın kabulüne, birleştirilen davanın konusu kalmadığından esas hakkında karar verilmesine yer olmadığına ilişkin verilen karar, davacı idare (birleştirilen dosya davalısı) vekili tarafından temyiz edilmiştir.
+Kamulaştırılan taşınmaz mal ile emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak zeminine; resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek yapılara değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, bedel tespiti ve tescil davası açıldığından konusuz kalan tazminat davasının esası hakkında karar verilmesine yer olmadığına ilişkin hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davacı (birleştirilen dosya davalısı) idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 19.04.2012 gününde oybirliğiyle karar verildi.
