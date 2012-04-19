@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/1522 E. , 2012/4149 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kat irtifaklı arsanın ifraz edilerek yeni bir parsel üretilmesi ve oluşacak fiili duruma göre arsa paylarının tashihi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ... ve ...'na mahkeme kararının, yine davalılardan ... ve ...'e temyiz dilekçesinin tebliği Tebligat Yasası'nın 21. ve Tüzüğün 28. maddesi hükümlerine uygun değildir. Bu nedenle adı geçen davalılara 7201 sayılı Tebligat Yasası ve Tüzükte öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek mahkeme kararının ve temyiz dilekçesinin tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalı ...'na temyiz dilekçesinin tebliği için çıkarılan tebligatta yakını ...'na tebliğ edildiği yazılmıştır. Tebligat Yasası'nın 16. maddesine göre kendisine tebligat yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır. Bu Yasa hükmüne göre adı geçen davalı ile yakını ...'nın aynı konutta oturdukları belirtilmediği için yapılan tebligat geçerli değildir. Bu nedenle adı geçen davalıya temyiz dilekçesinin yöntemince tebliğ edilerek cevap süresinin beklenmesinden,
+3-Davalılardan ...'e mahkeme kararı ve temyiz dilekçesi Tebligat Yasası'nın 35.maddesine göre tebliğ edilmiş ise de; bu maddeye göre tebligat yapılabilmesi muhataba daha önce aynı adreste Yasaya uygun bir tebligat yapılmış olması koşuluna bağlı olup, bu koşul gerçekleşmemiş olduğundan mahkeme kararının ve temyiz dilekçesinin tebliğ işlemi geçerli değildir.
+Bu nedenle adı geçen davalının tebligata yarar açık adresi ilgili kurumlardan ve zabıta vasıtasıyla araştırılıp, Tebligat Yasası ve ilgili Tüzük hükümlerine uygun bir şekilde mahkeme kararının ve temyiz dilekçesinin tebliğinin yapılması sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+4-Karar başlığında adı yazılı olmayan davalı ...'e mahkeme kararının ve temyiz dilekçesinin tebliğine dair belge veya bilgi dosyasında bulunmamaktadır. Tebliğ edilmiş ise tebliğ belgelerinin dosyasına konulması, yoksa gerekçeli karar ve temyiz dilekçesinin adı geçen davalıya yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.04.2012 gününde oybirliğiyle karar verildi.
