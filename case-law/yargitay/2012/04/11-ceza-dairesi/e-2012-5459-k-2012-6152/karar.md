@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/5459 E. , 2012/6152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 765 sayılı Kanunun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca kesintili zamanaşımı süresi dolmuş olduğundan düşme
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “2002 ve 2003 takvim yıllarında sahte fatura kullanmak” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, Aralık 2002 ve Ağustos 2003 suç tarihlerinden hüküm tarihine kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle ortadan kaldırılması gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5271 sayılı CMK.nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, kamu davasının kaçakçılık suçu ve vergi tekniği raporlarına uygun olarak “2002 ve 2003 takvim yıllarında sahte fatura düzenlemek” suçlarından açıldığı gözetilmeden dava konusu yapılmayan “sahte fatura kullanmak” suçundan da kamu davasının düşürülmesine karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “ve kullanmak” ibaresi çıkarılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.04.2012 gününde oybirliğiyle karar verildi.
