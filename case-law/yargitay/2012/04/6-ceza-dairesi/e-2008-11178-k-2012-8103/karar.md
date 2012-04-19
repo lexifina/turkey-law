@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/11178 E. , 2012/8103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 20/03/2012 günlü 2011/235-2012/110 E.K. sayılı kararında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; somut olayda sanığın talimatla savunmasının 13.05.2003 tarihinde savunman hazır olmadan alındığı, mahkemece 09/11/2005 tarihli duruşmada sanığa savunman atanması için baro başkanlığına yazı yazıldığı,14.11.2007 tarihli duruşmaya sanığa baro tarafından atanan Avukat ...’nın katılıp sanığın yokluğunda cezalandırılmasına karar verildiği ve adı geçen savunman tarafından süresi içerisinde temyiz edildiği, atanan bu savunmandan sanığın haberdar olmadığı anlaşıldığından, adı geçen sanığa savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Gülşehir Asliye Ceza Mahkemesinin 14/11/2007 gün 2002/101-2007/177 E.K. sayılı kararının sanığa tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile bu belge ve sunarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 19.04.2012 tarihinde oybirliğiyle karar verildi.
