@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4144 E. , 2012/4064 K.
+
+"İçtihat Metni"Davacı ... tarafından davalı ... aleyhine açılan haksız tutuklamadan dolayı tazminat davasının yargılanması sırasında; ... Ağır Ceza Mahkemesiyle Diyarbakır 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, yaptırılan zabıta araştırmasına, 5271 sayılı CMK'nın 142/2.maddesine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Ağır Ceza Mahkemesinin 27/12/2011 gün ve 2010/239 E, 2011/534 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
