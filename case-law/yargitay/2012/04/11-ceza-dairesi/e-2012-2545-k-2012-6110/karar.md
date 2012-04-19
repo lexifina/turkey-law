@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/2545 E. , 2012/6110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Pasaport, sürücü belgesi vb belgelerde sahtecilik, kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma
+HÜKÜM : 5237 sayılı TCK.nun 268/1. maddesi delaletiyle aynı Kanunun 267/1, 269/2, 50/1, 52/2. maddeleri gereğince hürriyeti bağlayıcı cezadan çevrilme 4.800.00 YTL adli para cezası
+
+1- Akhisar Cumhuriyet Başsavcılığınca düzenlenen 15.04.2005 gün ve 2005/723 esas sayılı iddianamede başka bir suç nedeniyle güvenlik güçlerince yakalanan sanığın, sahte sürücü belgesi ibraz edip, kendisini de Cafer Demir olarak tanıtmak suretiyle "pasaport, sürücü belgesi vb. belgelerde sahtecilik" ve "kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma" suçlarını işlediğinden bahisle 765 sayılı TCK’nun 343/1 ve 350. maddeleri uyarınca cezalandırılması istemiyle açılan kamu davasının yapılan yargılaması sonunda hükmün gerekçesinde; sanığın "resmi belgede sahtecilik" suçunu işlediği sonuç ve kanısına varıldığının belirtildiği ve lehe hükmün tespiti için 765 sayılı TCK’nun 350/1-3 maddesinin esas alındığı halde, hüküm kısmında "başkasına ait kimlik bilgilerini kullanmak" suçunun sabit olduğundan söz edilerek hüküm kurulması suretiyle hükmün karıştırılması,
+2- 765 sayılı TCK’nun 343/1 ve 350. maddeleri uyarınca cezalandırılması istemiyle kamu davası açılan sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK’nun 268/1. maddesi delaletiyle aynı Yasanın 267/1 ve 269/2. maddelerinin uygulanması suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.04.2012 gününde oybirliği ile karar verildi.
