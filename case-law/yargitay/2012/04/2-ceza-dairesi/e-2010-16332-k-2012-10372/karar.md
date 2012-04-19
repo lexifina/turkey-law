@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2010/16332 E. , 2012/10372 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar
+
+Dosya incelenerek gereği düşünüldü;
+Katılan sanıklardan ...’ın temyiz isteminin kendisi hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik ve süresinde olduğu belirlenerek yapılan incelemede,
+1-Katılan sanık ... hakkında kasten yaralama, katılan sanık Sebahattin Arıkan hakkında hakaret suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hakaret ve kasten yaralama suçlarından hükmolunan cezanın miktar ve türüne göre hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK.nun 305/1.maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmadığından sanıkların temyiz isteğinin aynı kanunun 317.maddesi gereğince REDDİNE,
+2-Sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik temyiz itirazının incelenmesine gelince;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre önceki mahkumiyetinin 3682 sayılı Adli Sicil Yasasının 8. Ve 5352 sayılı Adli Sicil Yasasının geçici 2.maddesi hükümleri uyarınca silinme koşullarının oluşması nedeniyle hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle
+tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda katılanın tazminat istemi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen suçtan doğan ve hakimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “katılanın zararının giderilmediği” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 19.04.2012 gününde oybirliğiyle karar verildi.
