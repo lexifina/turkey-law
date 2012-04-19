@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/5462 E. , 2012/6140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi(Şişli 2. As.CM)
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 01.05.2003 suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yazılı şekilde karar verilmesi yasaya aykırı ve “2003 takvim yılında sahte fatura kullanmak” suçu yönünden suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının 01.05.2004 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususlarda aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 19.04.2012 gününde oybirliğiyle karar verildi.
