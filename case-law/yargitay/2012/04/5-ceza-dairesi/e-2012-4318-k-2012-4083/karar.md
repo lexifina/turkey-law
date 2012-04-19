@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4318 E. , 2012/4083 K.
+
+"İçtihat Metni"Hakaret, tehdit, iş ve çalışma hürriyetinin ihlali suçlarından sanık ...'in yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Sulh Ceza Mahkemesinin 30/11/2011 gün ve 2011/1726 E, 2911/2089 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
