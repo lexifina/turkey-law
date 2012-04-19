@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3040 E. , 2012/4078 K.
+
+"İçtihat Metni" Kasten yaralama suçundan müşteki sanık ... ve diğer müşteki sanıklar ile sanıkların yargılanması sırasında; Alaşehir Ağır Ceza Mahkemesiyle Sarıgöl Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müşteki sanık ...'nun üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıgöl Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 19/10/2011 gün ve 2011/122 E, 2011/239 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
