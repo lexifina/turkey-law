@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3681 E. , 2012/4584 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; verilen kısa süreli hapis cezasının seçenek yaptırıma dönüştürmesine ilişkin kurulan hükme karşı sanık müdafiin vaki temyiz talebinin reddine dair Konya 3. Sulh Ceza Mahkemesinden verilen 12.01.2011 gün ve 2011/382 Esas, 2011/1127 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında verilen kısa süreli hapis cezasının seçenek yaptırıma dönüştürülmesine dair mahkemece verilen hüküm kesinleştikten sonra sanığın seçenek tedbire uymaması nedeniyle hapis cezasının aynen infazına dair karar infaza ilişkin olup temyizi mümkün bulunmadığından usul ve kanuna uygun olan temyiz talebinin reddine dair Ek Kararın ONANMASINA, 19.04.2012 tarihinde oybirliğiyle karar verildi.
