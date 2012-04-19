@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1416 E. , 2012/2852 K.
+
+"İçtihat Metni"
+1-Karar düzeltme isteyen davalı ...’ın 23.1.2012 havale tarihli karar düzeltme dilekçesinde imzası bulunmamaktadır. Mahkemece adı geçen davacının dilekçedeki imza eksikliğinin tamamlattırılarak dosyaya konulması,
+2-7.Hukuk Dairesinin 16.11.2011 tarih ve 2011/5950-2011/6890 E.K. sayılı ilamının, davalı ... vekili Av....’ya tebliğini içeren belge dosyada bulunmamaktadır. İlgiliye Yargıtay ilamı tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde Yargıtay İlamının adı geçen vekile 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.04.2012 tarihinde oybirliği ile karar verildi.
