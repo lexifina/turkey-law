@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4224 E. , 2012/4066 K.
+
+"İçtihat Metni"Hakaret, tehdit suçlarından sanık ...'in yapılan yargılanması sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 10/11/2011 gün ve 2011/1754 E. 2011/812 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
