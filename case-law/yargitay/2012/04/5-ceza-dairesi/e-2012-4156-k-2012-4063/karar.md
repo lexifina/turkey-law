@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4156 E. , 2012/4063 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ... ve diğer sanıkların yargılanmaları sırasında; İzmir 11. Ağır Ceza Mahkemesiyle İzmir 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderlimesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 4. Asliye Ceza Mahkemesinin 10/11/2011 gün ve 2011/1420 E, 2011/1376 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
