@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4131 E. , 2012/4079 K.
+
+"İçtihat Metni" Nitelikli tehdit, basit yaralama, bir hukuki ilişkiye dayanan alacağını tahsil amacıyla yağma suçlarından sanık ...'nin yargılanması sırasında; Akşehir Ağır Ceza Mahkemesiyle Doğanhisar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Doğanhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 20/12/2011 gün ve 2011/109 E, 2011/132 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
