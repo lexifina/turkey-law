@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3438 E. , 2012/6302 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kira Sözleşmesinin İptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira sözleşmesinin iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, akde aykırılık nedeni ile tahliye istemine ilişkindir. Mahkemece davanın kabulü ile kiralananın tahliyesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Harçlar Kanunu 17. maddesinde tahliye davalarında bir yıllık kira bedeli üzerinden harç alınması gerektiği, 28. maddesinde ise alınması gereken harcın dörtte birinin peşin alınacağı ve kalanın ise kararın verilmesinden itibaren iki ay içerisinde ödeneceği, 32.maddesinde de yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı ve 30. maddesinde ise muhakeme sırasında tespit olunan değerin dava dilekçesinde belirtilen değerden fazla olduğunun anlaşılması halinde yalnız o celse için muhakemeye devam olunacağı, takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunamayacağı hüküm altına alınmıştır.
+Olayımızda her ne kadar dava dilekçesinde değer gösterilmemiş ise de, dilekçeye ekli 01.09.2002 başlangıç tarihli ve iki yıl süreli kira sözleşmesinde yıllık kira miktarı belirgindir. Mahkemece bu husus üzerinde durulup tespit edilecek bu değer üzerinden yukarıdaki esaslara göre harcın tamamlattırılarak, ondan sonra yargılamaya devam olunması gerekirken yazılı şekilde harç tamamlattırılmadan yargılamaya devam edilmesi doğru olmadığı gibi, hükümde nisbi harca hükmedilmesi gerekirken Harçlar Kanunu 17. maddesine aykırı olarak maktu harca hükmedilmiş olması da doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HMUK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.04.2012 tarihinde oybirliğiyle karar verildi.
