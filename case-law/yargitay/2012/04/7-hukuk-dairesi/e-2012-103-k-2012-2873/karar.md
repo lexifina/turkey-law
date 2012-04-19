@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2012/103 E. , 2012/2873 K.
+
+"İçtihat Metni"
+Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+Mahkemece davanın kabulü ile mirasçılık belgesi verilmesine karar verilmiş ise de, yapılan araştırma hüküm vermeye yeterli değildir.
+4721 sayılı Türk Medeni Kanununun 575. maddesi hükmüne göre miras ölümle açılır ve ölüm tarihindeki hükümlere tabidir. Hukukumuzda çekişmesiz yargıya tabi davalarda ise re'sen araştırma prensibi egemendir.
+Somut olayda davacı Hazine yetki belgesine dayanarak 20.10.1974 tarihinde ölen miras bırakan ...'nun mirasçılık belgesini istemiştir. Miras bırakan ve çocukları ..., ..., ..., ... ve ... Bakanlar Kurulunun 06.09.1945 tarihli kararı ile vatandaşlığa alınmış ve bu karara göre nüfusa tescil edilmişlerdir. Miras bırakanın kayıtlarda evliliği görünmemektedir. Nüfus kayıtlarında murisin çocuklarından ...'nin Bakanlar Kurulunun 27.12.1972 tarih ve 7-5581 sayılı kararı ile vatandaşlıktan çıkarıldığı belirtilmiştir.
+Mahkemece miras bırakanın ölüm tarihinden önce vatandaşlıktan çıkarılan ...'nin ne gerekçe ile vatandaşlıktan çıkarıldığı, vatandaşlıktan çıkarılma nedenine göre murisin ölüm tarihi itibari ile yürürlükte olan 403 sayılı Vatandaşlık Kanununa göre mirasçı olup olamayacağı, ayrıca hangi ülke vatandaşlığına geçtiği İçişleri Bakanlığı'ndan sorulmalı, vatandaşlığa geçtiği ülke belirlendikten sonra Adalet Bakanlığı'ndan vatandaşlığa geçilen ülke ile ülkemiz arasında miras bırakanın ölüm tarihi itibariyle miras paylarının intikali yönünden hukuki ve fiili mütekabiliyet olup olmadığı araştırılmadan eksik inceleme araştırma ile karar verilmesi doğru bulunmamıştır.
+Hal böyle olunca, mahkemece yukarıdaki maddi ve hukuki olgular dikkate alınmadan eksik araştırma ile yazılı şekilde hüküm kurulması isabetsiz, davacı Hazine'nin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 19.04.2012 gününde oybirliği ile karar verildi.
