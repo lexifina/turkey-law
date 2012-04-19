@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3120 E. , 2012/4065 K.
+
+"İçtihat Metni"Hakaret, basit yaralama, mala zarar verme suçlarından sanık ... ve müşteki sanıklar ... ile ...'ın yapılan yargılanmaları sırasında; İzmir 1. Çocuk Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanık ile müşteki sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 23/06/2011 gün ve 2009/685 E. 2011/399 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
