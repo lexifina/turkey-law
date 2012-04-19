@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3073 E. , 2012/4071 K.
+
+"İçtihat Metni"Hakaret, silahla tehdit, hırsızlık ve mala zarar verme suçlarından mağdur sanık ... ile diğer müşteki sanıkların yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 14/10/2011 gün ve 2011/89 E. 2011/288 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
