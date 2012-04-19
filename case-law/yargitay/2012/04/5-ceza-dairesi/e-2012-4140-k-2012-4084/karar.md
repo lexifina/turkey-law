@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4140 E. , 2012/4084 K.
+
+"İçtihat Metni"Kasten nitelikli yaralama suçundan sanık ... ve diğer sanıkların yapılan yargılanmaları sırasında; Bartın Ağır Ceza Mahkemesiyle Bartın Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 05/12/2011 gün ve 2011/292 E. 2011/194 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
