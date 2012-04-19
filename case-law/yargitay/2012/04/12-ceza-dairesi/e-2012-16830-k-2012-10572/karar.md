@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/16830 E. , 2012/10572 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 89/1, 62/1, 52/2-4. maddeleri gereğince 1.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair, İzmir 16. Sulh Ceza Mahkemesinin 22/09/2011 tarihli ve 2009/1015 esas, 2011/1091 sayılı kararına karşı Adalet Bakanlığınca;
+"Sanık hakkında taksirle bir kişinin yaralanmasına sebep olma suçundan, 5237 sayılı Kanun'un 89/1, 62/1, maddeleri gereğince 100 gün adlî para cezası ile cezalandırılmasına, aynı Kanunun 52/2. maddesi gereğince günlüğü 20,00 Türk lirasından 100 gün karşılığı 2.000,00 Türk lirası adlî para cezası ile cezalandırılması yerine yazılı şekilde" 1000 TL adli para cezasına hükmedildiğinden bahisle, eksik ceza belirlenmesine ilişkin kesin karara karşı 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca kanun yararına bozma yasa yoluna başvurulmakla Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 05/12/2011 gün ve 2011/15610/62135 sayılı bozma talebine atfen Yargıtay Cumhuriyet Başsavcılığınınca düzenlenen 31.01.2012 gün 2011/404746 sayılı tebliğname ile gönderilen dosya incelenerek gereği düşünüldü;
+Sanık hakkında eksik ceza tayinin hesap hatasından kaynaklandığı ve sanık lehine kazanılmış hak oluşturmayacağı, bu konuda 5275 sayılı Kanunun 98. maddesine göre infaz aşamasında mahkemesinden bir karar alınabileceği gözetildiğinde, mevcut hesap hatasının 5271 sayılı CMK'nın 309/3. maddesi uyarınca kanun yararına bozmaya konu edilemeyeceği anlaşılmakla,
+Kanun yararına bozma talebinin REDDİNE, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 19.04.2012 tarihinde oybirliğiyle karar verildi.
