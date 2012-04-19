@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8942 E. , 2012/3629 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu 105 ada 18 parsel sayılı 3359,73 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve müşterekleri tapu kaydına dayanarak el atmanın önlenmesi ve tapu iptali ve tescil davası açmışlardır. Mahkemece yapılan yargılama sonunda, davacılar tarafından dayanılan tapu kaydının maliki olan Sultan'ın hayatta olduğu gerekçesi ile davanın aktif husumet yokluğu nedeni ile reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin sair temyiz itirazları yerinde değildir. Ancak yargılama giderleri davacı tarafça karşılanmış olduğu halde, "yargılama giderlerinin davacılardan alınarak davalıya verilmesine" dair hüküm kurulması isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının yargılama giderlerine ilişkin 4 numaralı bendinin hüküm fıkrasından çıkartılarak hükmün düzeltilmiş bu şekli ile ONANMASINA, 19.04.2012 gününde oybirliği ile karar verildi.
