@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/10094 E. , 2012/6109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıklar ..., ..., ..., ..., ... için; lehe olduğu değerlendirilen 765 sayılı TCK.nun 342/1, 80. maddeleri gereğince 2'şer yıl 4'er ay hapis cezası ile cezalandırılmalarına
+Sanıklar ..., ... için; beraatlerine
+
+Sanıklar ..., ..., ... ve ... müdafiinin vaki duruşmalı inceleme isteminin koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi gereğince reddine karar verilip incelenerek gereği görüşüldü.
+Gerekçeli karar başlığında sanık ...'nin kimlik bilgilerinin iki kez yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “memur olmayan kimsenin resmi belgede sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 204/1.maddesindeki ceza miktarına göre tabi olduğu aynı kanunun 66/1-e ve 67/4. maddesinde öngörülen olağanüstü dava zamanaşımının, suçun işlendiği 04.11.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ..., sanıklar ..., ..., ... ve ... müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 19.04.2012 gününde oybirliğiyle karar verildi.
