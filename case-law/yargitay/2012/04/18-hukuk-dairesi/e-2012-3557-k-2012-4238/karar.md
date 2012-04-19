@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/3557 E. , 2012/4238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece tespit edilen ve kamulaştırılan taşınmazın malikine ödenmesine karar verilen bedel 185,08 TL olup davada kendisini vekille temsil ettiren davacı idare yararına hükmedilen avukatlık ücreti ise 1.200,00 TL dir. Anayasamızın kamulaştırmayı düzenleyen 46. maddesine göre; Devlet ve kamu tüzel kişileri kamu yararının gerektirdiği hallerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmazların tamamını veya bir kısmını kamulaştırmaya yetkilidir. Bu düzenlemeden de anlaşılacağı gibi, kamulaştırma yapma yetkisine sahip kuruluşların kamulaştırma yapmaları halinde kamulaştırılan taşınmazın değerinin tam karşılığını taşınmazın malikine kural olarak ödemek zorundadırlar. Öte yandan 2942 sayılı Kamulaştırma Yasası'nın 10. maddesinin 8. fıkrasına göre; hakim, adil ve hakkaniyete uygun bir kamulaştırma bedeline hükmetmelidir. Hakim, karar verirken taşınmaz malikinin eline geçecek bedelin kamulaştırılanın değerine uygun olup olmadığını gözetmesi gerekir.
+Bu açıklamalar doğrultusunda; mahkemece, hükmolunan kamulaştırma bedeli, işin önemi ve niteliği, hükmolunan şeyin tahammülü dikkate alınarak davacı idare yararına vekalet ücretine hükmedilmemesi gerekirken, avukatlık ücreti verilmesinin kararlaştırılması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 8 numaralı bendinin metinden çıkartılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 19.04.2012 gününde oybirliğiyle karar verildi.
