@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15083 E. , 2012/4582 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; yaralama suçundan mahkûmiyetlerine dair Kars 1. Asliye Ceza Mahkemesinden verilen 27.12.2007 gün ve 2007/100 Esas, 2007/255 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddeleri ile değişik 1412 sayılı CMUK.nın 305/1-3. maddeleri gereğince 2.000,00 TL'ye kadar olan para cezaları kesin nitelikte olup, yaralama suçlarından verilen tür ve miktarı itibarıyla kesin olan ceza hükümlerinin temyizi mümkün bulunmadığından sanıkların temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 19.04.2012 tarihinde oybirliğiyle karar verildi.
