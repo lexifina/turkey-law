@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4111 E. , 2012/4057 K.
+
+"İçtihat Metni" Görevi yaptırmamak için direnme, zor yetkisine ilişkin sınırın aşılması ve hakaret suçlarından sanık ... ile diğer sanıkların yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 22/12/2011 gün ve 2011/304 E. 2011/609 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
