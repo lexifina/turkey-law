@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/157 E. , 2012/2874 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, Davanın Yargıtay Yüksek 4. Hukuk Dairesi'nin temyiz incelemesini yaptığı davada verilen yetki belgesine dayanılarak açılmış olmasına, dosya içeriğinde miras bırakanın tahrir kayıtlarında annesi olarak görülen ... ...'nin iptali istenen mirasçılık belgesinde miras bırakan ... ...'nin annesi olarak görünmemesinin diğer mirasçıların pay sahipliği ve pay oranlarını etkilememesine, davacı Hazine'nin tahrir kayıtlarında görünen ... ... ve annesinin mirasçısı olmasının mümkün bulunmamasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.04.2012 gününde oybirliği ile karar verildi.
