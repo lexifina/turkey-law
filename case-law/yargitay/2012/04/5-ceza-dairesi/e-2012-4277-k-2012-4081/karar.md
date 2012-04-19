@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4277 E. , 2012/4081 K.
+
+"İçtihat Metni" Nitelikli tehdit ve hakaret suçlarından müşteki sanık ... ve diğer müşteki sanıkların yapılan yargılanmaları sırasında; Akşehir Ağır Ceza Mahkemesiyle Doğanhisar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müşteki sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Doğanhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 22/12/2011 gün ve 2011/115 E. 2011/137 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
