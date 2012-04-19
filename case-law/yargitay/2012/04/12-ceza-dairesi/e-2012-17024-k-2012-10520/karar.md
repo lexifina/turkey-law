@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/17024 E. , 2012/10520 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde trafik kazası nedeniyle hastaneye getirilen kişinin Adli Tıp Kurumunun 17.02.2006 tarihli raporuna göre ölümünün trafik kazası sonucu genel beden travmasına bağlı çok sayıda kaburga kırıkları, kalça kemiği kırığı, kafatası kırığı , köprücük kemiği kırığı ile birlikte iç organ yaralanması ve gelişen komplikasyonlardan öldüğünün bildirilmesi, Yüksek Sağlık Şurası'nın 15-16 ocak 2009 tarihli raporunda ise sanık doktorun multipl travmalı hastaya yaklaşımının hatalı olduğu kırıkları tespit edemediği, ağır travmaya rağmen sevk etmediği , gerekli konsültasyonları yapmadan hastayı evine gönderdiği , hastanın multipldisipliner değerlendirilmediği ve tıbbın gereklerini yapmadığından kusurlu olduğunun bildirilmesi karşısında Yüksek Sağlık Şurasının raporunun bağlayıcı olmadığıda nazara alınarak, sanık tarafından gereken şekilde müdahale ve tedaviye devam edilmesi halinde yaralının kurtulmasının tıbben mümkün olup olmadığı, etkisi var ise hangi nedenlerle sorumluluk yükleneceği, özetle meydana gelen sonuçla sanığın müdahale biçimi açısından doğrudan nedensellik bağı kurulup kurulamayacağı hususlarında tüm dosya münderecatını değerlendirir şekilde Adli Tıp Kurumunun ilgili ihtisas dairesinden sorulmak suretiyle araştırılıp tespitiyle sonuca göre sanığın hukuki durumunun tayin ve tespiti gerektiği gözetilmeden duruşmaya devamla noksan araştırmaya dayalı olarak yazılı şekilde hüküm tesisi
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün isteme aykırı olarak BOZULMASINA 19/04/2012 tarihinde oybirliğiyle karar verildi.
