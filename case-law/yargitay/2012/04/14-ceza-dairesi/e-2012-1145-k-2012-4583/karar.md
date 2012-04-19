@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/1145 E. , 2012/4583 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ilişkin kurulan hükme karşı sanık müdafiin vaki temyizinin süresinde yapılmadığından bahisle talebinin reddine dair Şişli 9. Asliye Ceza Mahkemesinden verilen 06.01.2010 gün ve 2008/1098 Esas, 2009/521 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 tarih ve 233 sayılı Kararı ile Şişli İlçesi adli teşkilatı kapatıldığından dosyanın İstanbul 32. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.04.2012 tarihinde oybirliğiyle karar verildi.
