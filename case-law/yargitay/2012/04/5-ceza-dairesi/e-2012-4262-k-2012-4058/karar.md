@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4262 E. , 2012/4058 K.
+
+"İçtihat Metni" Kasten yaralama suçundan sanık ... ile diğer sanıkların yapılan yargılanmaları sırasında; Van 2. Ağır Ceza Mahkemesiyle Özalp 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 6/1. maddesine ve Özalp 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 22/09/2011 gün ve 2011/118 E. 2011/296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2012 tarihinde oybirliğiyle karar verildi.
