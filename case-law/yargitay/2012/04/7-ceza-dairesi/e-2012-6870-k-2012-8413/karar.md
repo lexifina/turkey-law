@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/6870 E. , 2012/8413 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'na muhalefet eyleminden dolayı ... hakkında aynı Kanun'un 65. maddesi uyarınca Ulaştırma Bakanlığı Adana Bölge Müdürlüğünün 21/07/2010 tarihli ve 904861 sayılı trafik idarî para cezası karar tutanağı ile uygulanan 1.000,00 Türk lirası idari para cezasına yönelik itirazın reddine dair Tarsus 2. Sulh Ceza Mahkemesinin 31/01/2011 tarihli ve 2010/1418 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06/02/2012 gün ve 6853 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 23/02/2012 gün ve KYB. 2012/53774 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 2918 sayılı Karayolları Trafik Kanunu'nun 65. maddesine göre Ulaştırma Bakanlığı Adana Bölge Müdürlüğünce 21/07/2010 tarihli ve 904861 sayılı trafik idari para cezası karar tutanağı düzenlenmiş ise de, bu tarihten önce Nevşehir 1. Noterliğinin 23/06/2010 tarihli ve 8231 yevmiye numaralı araç satış sözleşmesi ile 50 LC 188 plaka sayılı aracın el değiştirdiği gözetilmeden itirazın kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Tarsus 2. Sulh Ceza Mahkemesi'nin 31/01/2011 gün ve 2010/1418 sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA, verilen idari para cezasının CMK 309/4-d fıkrası uyarınca kaldırılmasına 19/04/2012 gününde oybirliğiyle karar verildi.
