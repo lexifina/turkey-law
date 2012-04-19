@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/27677 E. , 2012/13356 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İpsala İcra Hukuk Mahkemesi
+TARİHİ : 22/04/2011
+NUMARASI : 2010/88-2011/24
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ilamlı icra yolu ile başlatılan takipte, borçlunun, haczedilen taşınmazın haline münasip evi olduğunu belirterek haczin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, meskeniyet şikayeti kabul edilerek haczin kaldırılmasına karar verildiği görülmektedir.
+İİK.nun 82/12.maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. Mahkemece, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti, bundan fazla ise, satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirtilen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu ögeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Somut olayda, mahallinde yapılan keşif sonrası düzenlenen bilirkişi raporunda, meskeniyet şikayetine konu taşınmazın borçlunun hissesine düşen değerinin 61.029 TL, borçlunun haline uygun evi alabileceği değerin 50.000 TL olarak belirlenmesine karşın, mahkemece, mahcuzun satılarak borçlunun haline münasip evalması için gerekli olan 50.000 TL'nin kendisine, artanın alacaklıya ödenmesine, satışın borçlunun haline münasip evalabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken şikayetin kabulü ile haczin kaldırılması yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 19/04/2012 gününde oybirliğiyle karar verildi.
