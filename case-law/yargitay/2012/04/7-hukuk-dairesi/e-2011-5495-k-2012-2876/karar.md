@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/5495 E. , 2012/2876 K.
+
+"İçtihat Metni"
+1-Dava konusu 102 ada 18 parsel sayılı taşınmaza komşu 102 ada 1, 2, 3, 4, 5, 8, 16 ve 17 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterir onaylı tutanak örnekleri, kesinleşmiş ise kadastro sonucu oluşan tapu kayıt örneklerinin Tapu Sicil Müdürlüğünden,
+2-Dava konusu 102 ada 18 parsel sayılı taşınmazın batısındaki ... sınırlarında kalan komşu taşınmazların parsel numaraları belirlenerek onaylı tutanak örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Dava konusu 102 ada 18 parsel sayılı taşınmazın batısındaki ... sınırlarında kalan komşu taşınmazları gösterecek şekilde geniş sınırlı birleşik kadastro çap örneğinin Kadastro Müdürlüğünden,
+4-Davalı ... miras bırakanı ...’in aile nüfus kayıt örneğinin İlçe Nüfus Müdürlüğünden temin edilerek ...’in mirasçılarının belirlenmesi, daha sonra ... ve mirasçıları adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup gelecek cevabi yazıların dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.04.2012 gününde oybirliği ile karar verildi.
