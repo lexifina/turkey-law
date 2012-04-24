@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4200 E. , 2012/4104 K.
+
+"İçtihat Metni"Bilişim sisteminin kullanılması suretiyle hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 6. Asliye Ceza Mahkemesiyle Kaş Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaş Asliye Ceza Mahkemesinin 29/04/2011 gün ve 2010/408 E. 2011/209 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
