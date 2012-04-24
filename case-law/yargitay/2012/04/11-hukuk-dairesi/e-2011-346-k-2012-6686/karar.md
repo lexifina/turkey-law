@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/346 E. , 2012/6686 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy 5. Asliye Ticaret Mahkemesi’nce verilen 22.06.2010 tarih ve 2009/139-2010/426 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile dava dışı Aktif Medya Ltd. Şti. arasında yapılan ihale kapsamında davalı tarafça ihaleyi alan şirket lehine 19.12.2008 tarih, 4130 TM-15 sayılı ilk talepte ödeme kayıtlı, kesin teminat mektubu verildiğini, dava dışı firmanın yükümlülüklerini yerine getirmemesi sebebiyle sözleşmenin feshedilerek kesin teminat mektubunun bütçeye gelir kaydedildiğini ancak davalı tarafça ödeme talebinin reddedildiğini belirterek teminat mektubuna dayalı 100.000,00 TL alacağın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, teminat mektubunun, 100.000,00 TL'nin şube nezdinde müşteriye ait 3047969-351 nolu hesaba alacak geçmesi şartına bağlı olarak düzenlendiğini ve muhatabın mektubu teslim almak ile bu hususu kabul etmiş sayılacağının açıkça yazılı olduğunu, teminat mektubuna ilişkin olarak müşteri hesabına herhangi bir ödeme yapılmadığını, şartın gerçekleşmediğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılamaya ve tüm dosya kapsamına göre, uyuşmazlığın garanti sözleşmesi niteliğindeki şarta bağlı olarak düzenlenmiş kesin teminat mektubuna ilişkin olup, banka teminat mektubunun şarta bağlı olarak düzenlenebileceği, somut olayda teminat mektubundaki şartın gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 24.04.2012 tarihinde oybirliğiyle karar verildi.
