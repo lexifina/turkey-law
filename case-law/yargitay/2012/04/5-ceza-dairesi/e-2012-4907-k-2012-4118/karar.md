@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4907 E. , 2012/4118 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Zile Asliye Ceza Mahkemesi ile Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Zile Ağır Ceza Mahkemesinin itiraz üzerine verilen 22/11/2010 gün ve 2010/781 Değişik İş sayılı karar, zımni görevsizlik kararı olarak değerlendirilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Zile Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Asliye Ceza Mahkemesinin 11/05/2010 gün ve 2009/38 E. 2010/115 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
