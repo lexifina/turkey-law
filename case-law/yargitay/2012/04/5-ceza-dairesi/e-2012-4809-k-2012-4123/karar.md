@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4809 E. , 2012/4123 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'un yapılan yargılanması sırasında; Gaziantep 6. Asliye Ceza Mahkemesiyle Şemdinli Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şemdinli Asliye Ceza Mahkemesinin 02/02/2011 gün ve 2010/344 E, 2011/17 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
