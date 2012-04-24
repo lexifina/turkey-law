@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2010/7015 E. , 2012/9830 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanıklar hakkında kurulan hükmün temyizinin incelemesinde;
+Sanıklar hakkında TCK'nın 265/1. maddelerinden hüküm kurulurken, sadece hapis cezasına hükmedilmesi gerekirken, yasa hükmünde yer almadığı halde ayrıca adli para cezasına da hükmolunması,
+2- Sanık ... hakkında ayrıca yapılan incelemede:
+08.02.2008 tarihinde yürürlüğe giren ve TCK.nın 7/2. madde ve fıkrası uyarınca sanık yararına olan 5728 sayılı Yasanın 562. maddesinin 1.fıkrası ile CMK.nın 231/5. maddesinde öngörülen, hükmolunan cezanın geri bırakılması sınırının iki yıla çıkarılması ve anılan Yasa maddesinin 2.fıkrası ile de CMK.nın 231/14. maddesindeki suçun soruşturulması ve kovuşturulmasının şikayete bağlı olması koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılmaması,
+Yasaya aykırı ve sanıklar ... ile ...'ın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesinden başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine 24.04.2012 tarihinde oybirliğiyle karar verildi.
