@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/9211 E. , 2012/11052 K.
+
+"İçtihat Metni"... vekili avukat ... ile S.S. ... Konut ... Koop. Aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 18.5.2010 gün ve 477-276 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosya içinde bulunan belgelerin incelenmesinde, gerekçeli kararın ve davacının temyiz dilekçesinin davalı ... Konut ... Kooperatifine Tebligat Kanununun 21. maddesi uygulanmak suretiyle tebliğ edilmek istendiği ve ancak haber verildiği bildirilen komşusunun isminini tebligat evrakına yazılmadığı gibi, isim vermekten kaçındığına dair bir açıklamanın da bulunmadığı, bu haliyle tebligatın Tebligat Kanununun 21. maddesine ve Tebligat Tüzüğünün 38. maddesine uygun olarak tebliğ edilmediği anlaşılmakla, davalıya gerekçeli karar ve davacının temyiz dilekçesinin usulüne uygun olarak tebliğinin sağlanarak buna ilişkin belgelerin de eklenmek suretiyle dosyanın temyiz incelenmesi yapılmak üzere tekrar dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan şekilde işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE,24.4.2012 gününde oybirliğiyle karar verildi.
