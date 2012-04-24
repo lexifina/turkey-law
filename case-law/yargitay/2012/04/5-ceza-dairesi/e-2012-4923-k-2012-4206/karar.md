@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4923 E. , 2012/4206 K.
+
+"İçtihat Metni"Bilişim hırsızlığı suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 46. Asliye Ceza Mahkemesi ile ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 46. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 29. Asliye Ceza Mahkemesinin 25/04/2011 gün ve 2011/226 E. 2011/739 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
