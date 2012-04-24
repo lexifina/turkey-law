@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2011/9760 E. , 2012/4191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık müdafiin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dosyada mevcut tutanak suretleri ve katılan ... yazıları içeriğinden sanığın işyerinin ruhsatsız olması nedeniyle 02/05/2006 ve 15/06/2006 tarihlerinde iki kez mühürlendiğinin ve dosyada sureti bulunan ... 4. Asliye Ceza Mahkemesinin 08/05/2007 tarih ve 2006/589 Esas, 2007/418 Karar sayılı ilamıyla sanığın 02/05/2006 tarihinde konulan mührü bozması nedeniyle cezalandırıldığının anlaşılması karşısında; söz konusu mahkümiyete ilişkin dava dosyasının bu dosya içine konulmasından sonra sanığın aynı tarihli mühür bozma eyleminden dolayı açılmış mükerrer dava ve eylemler arasında zincirleme suç hükümlerinin uygulanma olanağının bulunup bulunmadığı da değerlendirilerek sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeksizin eksik inceleme ile yazılı şekilde karar verilmesi;
+Sanığın işlediği kabul edilen mühür bozma suçunun temas ettiği 5237 sayılı TCK'nın 203/1. maddesinde seçimlik ceza öngörülmesi ve aynı Kanunun 50/2. maddesinde ise, “hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse, bu ceza artık adli para cezasına çevrilmez” hükmünün yer alması nedeniyle, tercih ve tayin edilecek hürriyeti bağlayıcı ceza sonradan paraya çevrilemeyeceği için sanığa para cezası verilmesi düşünülüyor ise adli para cezasının 52 ve 61. maddelerdeki esaslara göre doğrudan tayin ve tespiti yerine anılan düzenlemelere aykırı biçimde önce hürriyeti bağlayıcı ceza verilip müteakiben 52/2. madde 50/1-a uyarınca bu cezanın paraya çevrilmesi, sanığa hapis cezası verilmesi düşünülüyor ise de aynı Yasanın 50/2. maddesindeki kısıtlama nedeniyle sanık hakkında hükmolunan kısa süreli hapis cezasının aynı maddenin 2 ve 3. fıkra hükümleri gereğince adli para cezası dışındaki seçenek yaptırımlardan birine çevrilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/04/2012 tarihinde oybirliğiyle karar verildi.
