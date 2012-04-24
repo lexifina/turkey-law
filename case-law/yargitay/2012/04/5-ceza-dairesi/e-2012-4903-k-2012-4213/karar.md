@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4903 E. , 2012/4213 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...'ın yapılan yargılanması sırasında; Silivri Ağır Ceza Mahkemesiyle Marmaraereğlisi Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Silivri Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/12/2011 gün ve 2011/1308 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Marmaraereğlisi Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 27/12/2011 gün ve 2011/1308 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
