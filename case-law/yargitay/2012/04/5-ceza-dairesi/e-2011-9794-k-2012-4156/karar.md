@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2011/9794 E. , 2012/4156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığa ait adli sicil kaydının incelenmesinde sanığın daha önce kasıtlı bir suçtan mahkûm olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılması için aranan 5271 sayılı CMK'nın 231/6. maddesinin a bendinde yazılı "kasıtlı bir suçtan mahkûm olmama" koşulunun bulunmaması nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği kabul edilerek yapılan incelemede;
+Sanığa ait adli sicil kaydında yer alan Kayseri 3. Sulh Ceza Mahkemesince verilen, 01/04/2004 gün ve 2004/353 Esas, 2004/461 Karar sayılı ilamın tekerrüre esas olduğu, bu nedenle TCK'nın 58/6-7. maddelerine göre sanığa verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın suç tarihinde ...'da çalıştığını ve buradayken eşinin elektriğin kesildiğini ve bir müddet sonra sayacı değiştirdiğini kendisine haber verdiğini, kendisinin sayaca müdahale edip elektriği bağlamadığını savunması, ayrıca mühürleme ve mühür bozma tutanaklarında sanığın imzasının bulunmaması karşısında; sanığın eşi tanık olarak dinlendikten ve sanığın suç tarihinde ...'da çalışılıp çalışmadığı araştırıldıktan sonra, sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik araştırma ve yetersiz gerekçe ile yazılı şekilde hüküm tesis edilmesi,
+5237 sayılı TCK'nın 50. maddesinin 1. fıkrasına göre; kısa süreli hapis cezası, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre, adli para cezasına veya diğer bentlerdeki tedbirlerden birine çevrilebilir biçimindeki düzenlemeler karşısında, mahkemece aynı maddenin 2. fıkrası gözetilerek adli para cezası dışındaki seçenek tedbirler yerine özgürlüğü bağlayıcı hapis cezasının 5237 sayılı Yasanın 50. maddesinin 1. fıkrasının (d) bendi uyarınca, infazda tereddüt oluşturacak, denetime imkan vermeyecek ve sanığın özgürlüğünü kısıtlar şekilde “alkollü içki satan yerlere gitmekten yasaklanması” tedbirine çevrilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/04/2012 tarihinde oybirliğiyle karar verildi.
