@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5503 E. , 2012/4671 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bakırköy 2. Sulh Ceza Mahkemesinden verilen 04.02.2010 gün ve 2008/799 Esas, 2010/112 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında hükmolunan cezanın miktar ve türü ile müsaderesine karar verilen jetonlu sigara makinesi ve sigaraların bilinen değerine göre hükmün; 21.07.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3-B ve 2. maddeleriyle değişik CMUK.nun 305/1 ve HUMK.nun 427. maddeleri gereğince hüküm tarihine göre, kesin olup temyizi kâbil olmadığından sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 24.04.2012 tarihinde oybirliğiyle karar verildi.
