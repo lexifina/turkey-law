@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/2229 E. , 2012/4318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 17.maddesi gereğince tescil istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davacı tarafın temyiz dilekçesinin temyiz defterine kayıt tarihinin mahkeme kayıtlarından araştırılarak buna ilişkin tutulacak tutanağın dosya içerisine konulmasından,
+2-Davalı ...'in mirasçılarından ...'e tebliğe çıkarılan gerekçeli karar ve temyiz dilekçesi Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21.maddesi gereğince tebliğ edilmiş ise de; tebligat yapılan adresin adı geçen davalı mirasçısının adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus Müdürlüğünden ...'in adresi sorulup belgesinin dosya içerisine konulmasından, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı bir adres ise o adrese gerekçeli karar ve temyiz dilekçesinin tebliğinin sağlanmasından veya nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurum ve zabıtadan araştırılarak gerekçeli karar ve temyiz dilekçesinin yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+3-Davalı ...'in mirasçısı ... 'e mahkeme kararı ve davacı tarafın temyiz dilekçesi Tebligat Yasası'nın 35.maddesi uyarınca tebliğ edilmiştir. Tebligat Yasası'nın 35.maddesine göre tebligat yapılabilmesi muhataba daha önce aynı adreste Yasaya uygun bir tebligat yapılmış olması koşuluna bağlı olup bu koşul gerçekleşmemiş olduğundan mahkeme kararının ve temyiz dilekçesinin tebliğ işlemi geçerli değildir. Bu nedenle adı geçen mirasçının tebligata yarar açık adresi ilgili kurum ve zabıtadan araştırılıp Tebligat Yasası ve Tüzük hükümlerine uygun bir şekilde mahkeme kararı ve temyiz dilekçesinin yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.04.2012 gününde oybirliğiyle karar verildi.
