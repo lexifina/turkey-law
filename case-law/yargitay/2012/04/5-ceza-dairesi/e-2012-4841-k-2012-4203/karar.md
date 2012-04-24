@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4841 E. , 2012/4203 K.
+
+"İçtihat Metni"Tehdit, yaralama ve suç örgütü kurma suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; İstanbul 16. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesiyle İstanbul 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Asliye Ceza Mahkemesinin 04/10/2011 gün ve 2011/56 E. 2011/426 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
