@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4879 E. , 2012/4199 K.
+
+"İçtihat Metni"Bilişim hırsızlığı suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesi ile Bursa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Asliye Asliye Ceza Mahkemesinin 21/10/2008 gün ve 2008/1199 E. 2008/1018 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
