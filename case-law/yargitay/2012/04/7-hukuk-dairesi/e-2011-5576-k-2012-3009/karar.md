@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5576 E. , 2012/3009 K.
+
+"İçtihat Metni"
+Mahkemece hakkında davaya müdahil olarak katılmasına karar verilen ...'ın müdahale için gerekli olan başvuru ve peşin harcı yatırdığına dair dosyada herhangi bir belgeye rastlanmamıştır. Katılma talebinde bulunan ...'ın başvuru ve peşin harcı yatırıp yatırmadığının tespiti ile yatırmış ise makbuz örneğinin, yatırılmamış ise söz konusu eksikliğin tamamlanması ilgilisinden istenmeli, gerektiğinde ...’a bu konuda makul bir kesin süre verilerek sonuçlarını içerir meşruhatlı davetiye tebliğ edilmesi, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.04.2012 gününde oybirliği ile karar verildi.
