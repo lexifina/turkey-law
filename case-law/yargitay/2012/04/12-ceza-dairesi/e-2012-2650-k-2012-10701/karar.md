@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/2650 E. , 2012/10701 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanıklar hakkında : 5237 sayılı TCK'nın 85/1, 62, 50/4, 52/4. maddeleri uyarınca mahkumiyet,
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında karar tarihi itibariyle yürürlükte bulunan 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231/5. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması”na ilişkin hükmün uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de, sanıklar ... ve ... hakkında, katılanların şikayetlerinin devam etmesi ve zararlarının giderilmemesi karşısında, 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (c) bendinde düzenlenen zarar giderme koşulunun sanıklar bakımından gerçekleşmemesi sebebiyle; sanık ...'nin de daha önce kasıtlı suçtan mahkumiyetinin bulunması karşısında, hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6. maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun oluşmaması nedeniyle, sanıklar hakkındaki hükümlerin açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşılmakla, yapılan incelemede,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin kusur durumuna; sanık ... müdafinin cezanın alt sınırdan uzaklaşılarak belirlenmesine, sanık ... müdafinin eksik incelemeyle hüküm verildiğine ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 24.04.2012 tarihinde oybirliğiyle karar verildi.
