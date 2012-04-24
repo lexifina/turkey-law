@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/711 E. , 2012/3050 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün onanmasına ilişkin olarak Dairemizin 27.10.2011 gün ve 2011/21 Esas 2011/1381 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, dava ve birleşen dava dilekçesinde, davalıların müvekkili kooperatifin üyesi olduğunu ve müvekkiline geçmiş dönemden birikmiş aidat borçları olduğunu ileri sürerek, bu bedelin faizi ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacı kooperatife herhangi bir borcun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın ve birleşen davanın kısmen kabulüne dair verilen karar, taraf vekillerinin temyiz istemi üzerine Dairemizin 27.10.2011 tarih ve 2011/21-2011/1381 E-K sayılı ilamıyla onanmıştır.
+Bu kez, davalılar vekili karar düzeltme isteminde bulunmuştur.
+Davalılar vekili savunmalarında, müvekkili davalıların iddia edildiği kadar borçlarının bulunmadığını savunarak elindeki belgeleri ibraz etmiş ve davacı kooperatifin noterden tasdikli olan ticari defterlerinin incelenmesini talep etmiştir. İlk alınan bilirkişi raporunda ticari defterlerin Sanayi Ticaret Bakanlığı kontrolörü...’da olması nedeniyle incelenemediği belirtilmiş, davacı vekilince kooperatifin ticari defterlerinin noter onaylı olmadığı ileri sürülmüş, bilirkişi tarafından ibraz edilen kayıtlara göre inceleme yapılmıştır. Davalılar tarafından bilirkişi raporuna itiraz edilmesine ve yapılan araştırmada ticari defterlerin noterden onaylı olduğunun anlaşılmasına rağmen, davacı tarafından ibraz edilmemiş ve onaysız defterler üzerinde yapılan inceleme sonucuna göre karar verilmiştir.
+Davalılar vekilinin bu hususu temyiz nedeni yaparak ticari defterleri ibraz etmiş olmasına göre, noterden onaylı olan ticari defterlerin akibeti araştırılarak ve davalılar tarafından ibraz edilen kayıtlar incelenerek bilirkişiden davalılar vekilinin itirazlarını da karşılar nitelikte ek rapor alınarak oluşacak uygun sonuç çerçevesinde karar vermek üzere Dairemizin 27.10.2011 tarih, 2011/21 Esas, 2011/1381 Karar sayılı ilamının kaldırılarak hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 27.10.2011 tarih, 2011/21 Esas -2011/1381 Karar sayılı kararının kaldırılarak hükmün BOZULMASINA, evvelce alınan onama harcı ile karar düzeltme harcının istek halinde davalılara iadesine, 24.04.2012 tarihinde oybirliğiyle karar verildi.
