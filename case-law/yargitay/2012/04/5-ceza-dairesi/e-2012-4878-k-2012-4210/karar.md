@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4878 E. , 2012/4210 K.
+
+"İçtihat Metni"Usulsüz hamiline çek düzenleme suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 6. Sulh Ceza Mahkemesiyle ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 07/10/2011 gün ve 2011/1566 E. 2011/1382 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
