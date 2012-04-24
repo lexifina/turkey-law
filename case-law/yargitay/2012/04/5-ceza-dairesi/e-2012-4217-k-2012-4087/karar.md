@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4217 E. , 2012/4087 K.
+
+"İçtihat Metni"Geceleyin bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık ve geceleyin işyeri dokunulmazlığını ihlal etmek suçlarından sanık ...'in yapılan yargılanması sırasında; Silivri Ağır Ceza Mahkemesi ile Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çatalca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 25/01/2012 gün ve 2012/27 E. 2012/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
