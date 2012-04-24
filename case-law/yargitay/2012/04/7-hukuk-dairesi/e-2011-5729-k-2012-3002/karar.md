@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/5729 E. , 2012/3002 K.
+
+"İçtihat Metni"
+Dava niteliğine, duruşma tutanaklarına yansıyan bilgi ve belgelere göre mahkemece verilen son hükmün Yüksek Yargıtay 16. Hukuk Dairesince incelenerek yerel mahkeme kararının bozulduğu dikkate alındığında yasa gereği inceleme görevi Yargıtay (16).Hukuk Dairesine ait bulunduğundan dosyanın görev yönünden (16).Hukuk Dairesi Başkanlığına SUNULMASINA, 24.04.2012 gününde oybirliği ile karar verildi.
