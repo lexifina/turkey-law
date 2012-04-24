@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/2689 E. , 2012/3021 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 125 ada 20 parsel sayılı 879,93 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak ve ölü olduğu belirtilmek suretiyle davalılar ... ... ve arkadaşlarının miras bırakanı ... ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava konusu taşınmazın bir bölümüne yönelik olarak tüm mirasçılar adına dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 33,60 TL harcın davacıdan alınmasına, 24.04.2012 gününde oybirliği ile karar verildi.
