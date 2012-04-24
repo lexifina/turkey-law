@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/2021 E. , 2012/6493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Davanın 5237 sayılı TCK'nun 66/1-e ve 67/3-4. maddelerinde belirtilen dava zamanaşımı süresinin dolması nedeniyle CMK'nun 223/8. maddesi gereğince düşürülmesine
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin sanığın suça konu çekleri bankaya teminat olarak verdiği 14.10.1998 şeklinde mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen resmi belgede sahtecilik suçunun, hüküm tarihinden önce yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 14.10.1998 tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden, yazılı şekilde kamu davasının düşürülmesine karar verilmesi yasaya aykırı,
+Katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak, 5237 sayılı TCK.nun 204/1. maddesindeki ceza miktarına göre tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMUK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.04.2012 gününde oybirliği ile karar verildi.
