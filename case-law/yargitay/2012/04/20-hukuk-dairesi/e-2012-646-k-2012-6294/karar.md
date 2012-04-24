@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/646 E. , 2012/6294 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar, kazandırıcı zamanaşımı zilyetliğine dayanarak 737 ada 1, 2, 3, 4 ve 5 parsellere sınır olan yaklaşık 2000 m2 yüzölçümündeki fındık bahçesi niteliğindeki taşınmazların kadastro sırasında ölçülmediğini, taşınmazların adlarına tescili talebiyle dava açmışlardır. Mahkemece, çekişmeli taşınmaza ilişkin kadastro tutanağı düzenlenmediğinden mahkemenin görevsizliğine, dosyanın görevli ve yetkili asliye hukuk mahkemesine gönderilmesine karar verilmiş; hüküm davalı Hazine vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+İncelenen dosya kapsamına göre, mahkemece dava konusu taşınmaza ilişkin kadastro tutanağı düzenlenmediğinden mahkemenin görevsizliğine, dosyanın görevli ve yetkili Kocaali Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş olup, mahkemenin görevsizliğine dair verilen kararlarda nihai karar niteliğinde bulunduğundan davalı Hazine lehine vekalet takdir edilmesi gerekirken, davalı Hazine vekili lehine vekalet ücretine hükmedilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına, “Davalı Hazine vekili lehine 3402 sayılı Yasanın 31. maddesi gereğince takdir olunan 150 YTL vekalet ücretinin davacılardan müştereken ve müteselsilin tahsili ile davalı Hazineye verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.UY.’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24/04/2012 günü oybirliğiyle karar verildi.
