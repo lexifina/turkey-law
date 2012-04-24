@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4119 E. , 2012/4110 K.
+
+"İçtihat Metni"Tehlikeli maddeleri izinsiz olarak bulundurma, kamu malına zarar verme, silahlı terör örgütüne üye olmak ve örgüte üye olmamakla birlikte örgüt adına suç işlemek suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin, görevsizlik kararına itiraz üzerine veridği 18/01/2012 tarih ve 2012/187 Değişik İş sayılı kararı zımni görevsizlik kararı olduğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 04/11/2011 gün ve 2011/913 E. 2011/668 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
