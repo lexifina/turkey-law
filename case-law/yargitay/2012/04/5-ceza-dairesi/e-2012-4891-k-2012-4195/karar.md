@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4891 E. , 2012/4195 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Milas 1. Asliye Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Milas 1. Asliye Ceza Mahkemesinin görevsizlik kararını itiraz üzerine inceleyen Muğla 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verildiği Muğla ilinde birden fazla Ağır Ceza Mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı bulunmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
