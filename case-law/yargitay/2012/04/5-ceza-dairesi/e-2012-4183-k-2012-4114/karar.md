@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4183 E. , 2012/4114 K.
+
+"İçtihat Metni"Geceleyin binadan hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; Buldan Asliye Ceza Mahkemesiyle Denizli Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı cevresinde bulunan Buldan Asliye Ceza Mahkemesiyle, Denizli Çocuk Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevili Ağır Ceza Mahkemesi olduğundan dairenin YETKİSİZLİĞİNE, gereğini yapmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
