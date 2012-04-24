@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4826 E. , 2012/4131 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme ve değiştirme suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 11/10/2011 gün ve 2010/1193 E. 2011/1035 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
