@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4881 E. , 2012/4128 K.
+
+"İçtihat Metni"Sahteliğini bilmeden kabul ettiği parayı, sahte olduğunu bilerek tedavüle koymak suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle Ergani Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ergani Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 04/03/2010 gün ve 2010/118 E. 2010/111 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
