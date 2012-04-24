@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4941 E. , 2012/4133 K.
+
+"İçtihat Metni"Sahte resmi belge kullanmak ve dolandırıcılık suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Mersin 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Ağır Ceza Mahkemesinin 31/01/2012 gün ve 2010/195 E, 2012/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
