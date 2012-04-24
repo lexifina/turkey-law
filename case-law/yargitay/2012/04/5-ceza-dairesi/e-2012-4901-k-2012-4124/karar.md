@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4901 E. , 2012/4124 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Konya 4. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Konya 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Konya ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, itirazın kaldırılmasına dair kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
