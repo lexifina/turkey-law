@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4616 E. , 2012/6268 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+3402 sayılı Yasanın ek 4. maddesi gereğince yapılan kadastro çalışmalarında ... köyü 165 ada 616 ve 617 nolu sırayla 313,74 m2 ve 237,24 m2 yüzölçümlü parseller, kullanım şerhi verilerek tarla vasfıyla Hazine adına orman sınırları dışına çıkarılmıştır. Davacı ... Yönetimi, 616 nolu parselin kısmen, 617 nolu parselin tamamının eylemli orman vasfında bulunduğunu, 2/B madde uygulama şartlarını kaybettiğini iddia ederek, belirtilen taşınmaz bölümlerinin orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir. Mahkemece, çekişmeli 165 ada 616 ve 617 nolu parseller içinde eylemli orman varlığının bulunmadığı gerekçesiyle davanın reddine ve 165 ada 616 ve 617 nolu parsellerin tespit gibi tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava 5831 sayılı Yasanın 8. maddesi ile 3402 sayılı Yasaya eklenen ek 4. madde gereğince yapılan kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 6831 sayılı Yasa gereğince yapılıp, 22.08.1988 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+Kural olarak kadastro davaları lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, Orman Yönetimince 3402 sayılı Yasanın ek 4. maddesi gereğince Hazine adına orman sınırları dışına çıkarılan taşınmazların kısmen eylemli orman vasfında bulundukları iddiasıyla açılan kullanım kadastro tespitine itiraz davası niteliğindedir. Davanın saptanan bu niteliğine göre husumetin, çekişmeli taşınmazların kadastro tutanaklarının beyanlar hanesinde ismi geçen zilyetlerine yöneltilmesi zorunludur. Bu durumun mahkemece resen gözetilmesi ve davada usulünce taraf teşkilinin sağlanması için davacı yana olanak sağlanması gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine 24/04/2012 gününde oybirliği ile karar verildi.
