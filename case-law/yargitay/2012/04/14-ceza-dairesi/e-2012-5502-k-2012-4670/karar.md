@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5502 E. , 2012/4670 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'ın yapılan yargılaması sonunda; şikâyetten vazgeçme nedeniyle kamu davasının düşürülmesine dair Manavgat 2. Sulh Ceza Mahkemesinden verilen 18.12.2009 gün ve 2009/607 Esas, 2009/1009 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Suç tarihinde 15 yaşını bitirmiş olan mağdur ... ve kanuni temsilcileri olan anne ve babasının 18.12.2009 tarihli celsede, sanıktan şikâyetçi olmadıklarını ve davaya katılmak istemediklerini beyan etmeleri karşısında, mağdure CMK.nın 234/2. maddesi uyarınca baro tarafından görevlendirilen vekilin CMK.nın 237 ve devamı maddeleri uyarınca kamu davasına katılmaya ve kurulan hükmü temyize ... bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMK.nın 317. maddesi uyarınca REDDİNE, 24.04.2012 tarihinde oybirliğiyle karar verildi.
