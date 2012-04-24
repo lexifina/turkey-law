@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4946 E. , 2012/4135 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlamak suçundan sanık ...'un yapılan yargılanması sırasında; ... 33. Asliye Ceza Mahkemesiyle ... 3. (İstanbul 42) Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. (İstanbul 42) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 33. Asliye Ceza Mahkemesinin 20/01/2012 gün ve 2011/444 E. 2012/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
