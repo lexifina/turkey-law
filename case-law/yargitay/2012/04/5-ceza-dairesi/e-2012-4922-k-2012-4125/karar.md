@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4922 E. , 2012/4125 K.
+
+"İçtihat Metni" Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama, özel belgede sahtecilik ve resmi belgede sahtecilik suçlarından sanık ...'un yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 02/11/2011 gün ve 2010/85 E. 2011/516 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
