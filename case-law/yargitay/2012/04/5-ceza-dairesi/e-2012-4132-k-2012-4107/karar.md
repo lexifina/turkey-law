@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4132 E. , 2012/4107 K.
+
+"İçtihat Metni"Bina içinden hırsızlık, tehdit ve yaralama suçlarından sanık ...'nın yapılan yargılanması sırasında; Mersin 1. Çocuk Ceza Mahkemesiyle Bozyazı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 1. Çocuk Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bozyazı Asliye Ceza Mahkemesinin 16/08/2011 gün ve 2011/337 E. 2011/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
