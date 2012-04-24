@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4280 E. , 2012/4086 K.
+
+"İçtihat Metni"Halkı kanunlara uymamaya tahrik suçundan sanık ...'in yapılan yargılanması sırasında; Erzurum 4. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi ile Tutak Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tutak Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 4. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 18/01/2012 gün ve 2011/82 E. 2012/10 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
