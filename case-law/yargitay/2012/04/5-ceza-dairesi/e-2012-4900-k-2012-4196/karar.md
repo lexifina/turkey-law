@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4900 E. , 2012/4196 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Sarıyer 3. Asliye Ceza Mahkemesiyle Beyoğlu 2 Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sarıyer 3. Asliye Ceza Mahkemesinin görevsizlik kararını itiraz üzerine inceleyen Beyoğlu 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği Beyoğlu ilçesinde birden fazla Ağır Ceza mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı bulunmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
