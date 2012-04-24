@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5535 E. , 2012/4666 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'in yapılan yargılaması sonunda; şikâyetten vazgeçme nedeniyle açılan kamu davasının düşürülmesine dair Kahramanmaraş 1. Sulh Ceza Mahkemesinden verilen 20.01.2010 gün ve 2007/607 Esas, 2010/62 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nın 237 ve devamı maddeleri uyarınca usulüne uygun olarak kamu davasına katılıp, katılan sıfatını almayan ve hüküm tarihinde 18 yaşını bitirmiş olan mağdureye yaşı nedeniyle CMK.nın 234/2. madesi uyarınca atanan zorunlu vekilin hükmü temyize ... bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 24.04.2012 tarihinde oybirliğiyle karar verildi.
