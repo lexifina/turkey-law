@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4613 E. , 2012/6272 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+3402 sayılı Yasanın ek 4. maddesi gereğince yapılan kadastro çalışmalarında ... köyü 165 ada 712 nolu 1019,51 m2 yüzölçümlü parsel kullanım şerhi verilerek tarla vasfıyla Hazine adına orman sınırları dışına çıkarılmıştır. Davacı ... Yönetimi, taşınmazın kısmen eylemli orman vasfında bulunduğunu, 2/B madde uygulama şartlarını kaybettiğini iddia ederek, taşınmazın kısmen orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir. Mahkemece, çekişmeli 165 ada 712 nolu parselin (A) ve (B) ile gösterilen bölümlerinin eylemli orman oldukları gerekçesiyle davanın kabulü ile 165 ada 712 nolu parselin bilirkişi raporuna ekli krokide (A) ile gösterilen 62 m2 yüzölçümlü bölümünün ve ayrı krokide (B) ile gösterilen 147,08 m2 yüzölçümlü bölümünün orman vasfıyla Hazine adına, 165 ada 712 nolu parselin kalan bölümünün tarla vasfıyla Hazine adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 165 ada 712 nolu parselin orman sayılmayan bölümüne yönelik olarak temyiz edilmiştir.
+Dava 5831 sayılı Yasanın 8. maddesi ile 3402 sayılı Yasaya eklenen ek 4. madde gereğince yapılan kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 6831 sayılı Yasa gereğince yapılıp 22.8.1988 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+Kural olarak kadastro davaları lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, Orman Yönetimince 3402 sayılı Yasanın ek 4. maddesi gereğince Hazine adına orman sınırları dışına çıkarılan taşınmazın kısmen eylemli orman vasfında bulundukları iddiasıyla açılan kullanım kadastro tespitine itiraz davası niteliğindedir. Davanın saptanan bu niteliğine göre husumetin, çekişmeli taşınmazın kadastro tutanağının beyanlar hanesinde ismi geçen zilyedine yöneltilmesi zorunludur. Bu durumun mahkemece resen gözetilmesi ve davada usulünce taraf teşkilinin sağlanması için davacı yana olanak sağlanması gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır
+SONUÇ : Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatırana iadesine 24/04/2012 gününde oybirliği ile karar verildi.
