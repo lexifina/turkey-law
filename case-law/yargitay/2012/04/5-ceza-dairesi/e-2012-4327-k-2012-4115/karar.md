@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4327 E. , 2012/4115 K.
+
+"İçtihat Metni"Tefecilik yapmak ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Silivri 1. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 1. Asliye Ceza Mahkemesinin 08/12/2011 gün ve 2011/466 E. 2011/472 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2012 tarihinde oybirliğiyle karar verildi.
