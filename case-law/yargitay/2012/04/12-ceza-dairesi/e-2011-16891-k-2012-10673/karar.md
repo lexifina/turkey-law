@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/16891 E. , 2012/10673 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :5237 sayılı TCK'nın 89/4, 62, 53/6, 51/1. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması, erteleme.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 226/2. maddesi uyarınca cezaya ek olarak güvenlik tedbirlerinin uygulanabileceği haller ilk defa duruşmada ortaya çıkarsa ek savunma hakkı verilmesi gerektiği, somut olayda ise sürücü belgesinin geri alınmasının yargılamanın başından beri verilen cezaya ek olarak uygulanabilir nitelikte olup ek savunma gerektirmediği anlaşılmakla tebliğnamedeki 1 nolu görüşe, sanığın sürücü belgesi UYAP'tan alınıp dosya içerisine konulmakla 2 nolu görüşe ve gerekçeli kararda müştekilerin beyanı, olayın gerçekleşme şekli nazara alındığında olay sırasında sanığa kırmızı ışığın yandığı, sanığın asli kusurlu olduğu kanaatine varılmış olduğu bildirilmiş olmakla 3 nolu görüşe iştirak edilmemiş, kırmızı ışık ihlali yaparak katılanlar ve şikayetçinin yaralanması ile sonuçlanan kazaya neden olduğu kabul edilen sanık hakkında TCK’nın 22/3. maddesi gereğince cezasında artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair itirazlarının reddine, ancak;
+Cezası ertelenen sanık hakkında denetim süresi belirlenirken uygulama maddesinin gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının (5). bendindeki "ERTELENMESİNE," kelimesinden sonra gelmek üzere “TCK’nın 51/3. maddesi, gereğince” ibaresinin eklenmesi suretiyle diğer yönleri usul ve Kanuna uygun olan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 24/04/2012 tarihinde oybirliği ile karar verildi.
