@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/6071 E. , 2012/2973 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 128 ada 3 parsel sayılı 111.21 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak ev niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazın miras bırakan ... mirasçıları adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 128 ada 3 parsel sayılı taşınmazın davalı Hazine'nin tutunduğu 08.10.1973 tarih 51 sayılı tapu kaydı kapsamında kaldığı mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 16,25 TL harcın davacı ...'den alınmasına, 24.04.2012 gününde oybirliği ile karar verildi.
