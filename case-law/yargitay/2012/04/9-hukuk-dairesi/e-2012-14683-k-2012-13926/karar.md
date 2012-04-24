@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2012/14683 E. , 2012/13926 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay Başkanlar Kurulu'nun 09.02.2012 günlü kararı ile 4857 sayılı İş Kanunu 33. maddesi uyarınca ücret garanti fonu primleri ile ilgili uyuşmazlıklara ilişkin davalar sonucunda verilen hüküm ve kararların temyiz incelemesi Yargıtay 10. Hukuk Dairesi'ne verilmiştir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın garanti fonundan ücret talebinden kaynaklanması ve Yargıtay Başkanlar Kurulu'nun anılan kararına göre dosyanın Yargıtay 10. Hukuk Dairesi'ne GÖNDERİLMESİNE, 24.04.2012 gününde oybirliği ile karar verildi.
