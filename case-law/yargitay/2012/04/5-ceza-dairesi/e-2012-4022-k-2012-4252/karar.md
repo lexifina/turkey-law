@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4022 E. , 2012/4252 K.
+
+"İçtihat Metni"4926 sayılı Yasanın 31. Maddesine görev araç müsadere talebinin yapılan yargılanması sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müsadere talebinin niteliğine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 17/10/2011 gün ve 2007/188 E. 2011/582 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
