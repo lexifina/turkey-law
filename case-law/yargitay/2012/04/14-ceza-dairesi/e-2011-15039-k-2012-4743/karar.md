@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15039 E. , 2012/4743 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bodrum 4. Asliye Ceza Mahkemesinden verilen 02.10.2007 gün ve 2006/225 Esas, 2007/287 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen ve kendisine 15.11.2007'de usulen tebliğ edilen hükmün, sanık müdafii olarak görevlendirildiğine veya vekil tayin edildiğine dair dosyada her hangi bir kayıt bulunmayan Av. Kamuran Pişirici tarafından ve aynı zamanda 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen yasal bir haftalık süreden sonra 30.01.2008 havale tarihli dilekçe ile temyiz edildiği anlaşıldığından, temyiz talebinin 5320 Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 25.04.2012 tarihinde oybirliğiyle karar verildi.
