@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3157 E. , 2012/4236 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; Büyükçekmece 2. Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 2. Asliye Ceza Mahkemesinin 02/08/2010 gün ve 2010/969 E. 2010/1026 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
