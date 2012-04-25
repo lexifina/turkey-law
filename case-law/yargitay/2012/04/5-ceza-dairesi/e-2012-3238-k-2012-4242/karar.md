@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3238 E. , 2012/4242 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Diyarbakır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Ağır Ceza Mahkemesinin 22/09/2011 gün ve 2011/381 E. 2011/347 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
