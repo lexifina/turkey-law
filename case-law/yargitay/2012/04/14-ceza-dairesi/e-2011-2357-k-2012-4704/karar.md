@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/2357 E. , 2012/4704 K.
+
+"İçtihat Metni"
+Kaçırma suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 1. Ağır Ceza Mahkemesinden verilen 13.04.2006 gün ve 2005/363 Esas, 2006/126 Karar sayılı hükmün süresi içinde yargıtayca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Mağdure vekilinin yargılama sırasında davaya katılmadığı gibi bu yönden talepte de bulunmadığı anlaşılmakla, hükmü temyize ... bulunmadığından temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin sanık müdafiin temyiziyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık hakkında 431. madde uyarınca hükmedilen 7 yıl hapis cezasından 59/2. maddesi uyarınca 1/6 oranında indirim yapılırken 5 yıl 10 ay yerine, 5 yıl 8 ay hapis cezasına hükmedilmek suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.04.2012 tarihinde oybirliğiyle karar verildi.
