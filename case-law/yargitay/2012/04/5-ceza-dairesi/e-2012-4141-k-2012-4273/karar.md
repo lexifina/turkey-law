@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4141 E. , 2012/4273 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Bartın Ağır Ceza Mahkemesiyle Bartın Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Sulh Ceza Mahkemesinin 04/05/2011 gün ve 2009/1345 E. 2011/604 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
