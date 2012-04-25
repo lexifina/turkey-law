@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/551 E. , 2012/6362 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında... köyü, 112 ada 76 ve 77 parsel sayılı sırasıyla 224,12 m2 ve 467,77 m2 yüzölçümündeki taşınmazlar, ev ve arazi niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle 76 parsel ..., 77 parsel ... adlarına tespit edilmiştir. Davacı ..., 76 parsel yüzölçümüne dahil edilen güneydoğusundaki küçük bir bölümün ve 77 parsel kuzeybatısında yol olarak bırakılan kısmın da kendisine ait olduğunu ileri sürerek, bu kısımların ayrılarak 77 parsel yüzölçümüne dahil edilerek adına tescili istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 76 ve 77 parsellerin tespitlerinin iptaline, 76 parselden (E)=6,74 m2 kısmın ayrılarak kalan kısmın 217,38 m2 olarak davalı ... adına tesciline, 76 parselden ayrılan (E)=6,74 m2 ve (F)=279,709 m2 kısımların birleştirilerek 102 ada 77 parsel olarak davacı ... adına tesciline, 77 parselden ayrılan (D)=188,061 m2 kısmın orman niteliğiyle Hazine adına tesciline, krokide (A) ve (C) ile gösterilen kısımlar için açılan davadan feragat edildiğinden feragat nedeniyle reddine, krokide (B)=18,52 m2 kısmın paftasında yol olarak bırakıldığı ve tutanak düzenlenmediğinden mahkemenin görevsizliğine, karar kesinleştiğinde, talep halinde dosyanın Osmaniye Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davalı Hazine tarafından görevsizlik kararı verilen (B) bölüme yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına ve kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 25/04/2012 gününde oybirliği ile karar verildi.
