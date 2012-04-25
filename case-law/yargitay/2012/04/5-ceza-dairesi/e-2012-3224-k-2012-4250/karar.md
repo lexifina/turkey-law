@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3224 E. , 2012/4250 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti suçundan sanık ...'ın yapılan yargılanması sırasında; Kütahya 1. Ağır Ceza Mahkemesi ile Kütahya 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 2. Sulh Ceza Mahkemesinin 01/12/2011 gün ve 2011/1008 E. 2011/985 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
