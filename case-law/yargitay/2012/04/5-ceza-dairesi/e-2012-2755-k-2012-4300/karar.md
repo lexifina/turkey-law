@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2755 E. , 2012/4300 K.
+
+"İçtihat Metni"Taahhüdü ihlal suçundan sanık ...'in yapılan yargılanması sırasında; Boyabat Asliye Ceza Mahkemesi ile Boyabat Ağır Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boyabat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Asliye Mahkemesinin 27/04/2011 gün ve 2011/41 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
