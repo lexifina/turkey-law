@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2012/3892 E. , 2012/5658 K.
+
+"İçtihat Metni"
+
+Yargıtay Cumhuriyet Başsavcılığı’nın 17.04.2012 tarih ve 2009/42100 sayılı yazısında; “Mala zarar verme” suçundan sanık ...'in TCK'nın 152/1-a, 62/1, 51/1-3. maddeleri uyarınca mahkumiyetine ve ertelemeye ilişkin Şarköy Asliye Ceza Mahkemesinin 09.07.2008 tarih ve 2007/419 esas, 2008/293 sayılı kararının temyiz incelemesi sonucunda verilen, Yargıtay 9. Ceza Dairesinin 09.02.2012 tarih ve 2010/1898 esas, 2012/1693 karar sayılı ilamında Mahkeme adının “Şarköy Asliye Ceza Mahkemesi” yerine “Şarkışla Asliye Ceza Mahkemesi” olarak yazıldığı belirtilerek, 5320 sayılı Kanunun 8/1. maddesinin son cümlesi uyarınca dairemizin sözü edilen ilamındaki maddî hatanın düzeltilmesi talep edilmiştir.
+DOSYA İNCELENEREK GEREĞİ DÜŞÜNÜLDÜ:
+Şarköy Asliye Ceza Mahkemesinin 09.07.2008 tarih ve 2007/419 esas, 2008/293 sayılı kararı ile sanık ...'in TCK'nın 152/1-a, 62/1, 51/1-3. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve cezanın ertelenmesine karar verildiği, hükmün sanık tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen tebliğnamede mahkeme adının “Şarkışla Asliye Ceza Mahkemesi” olarak yazıldığı ve “Şarköy Asliye Ceza Mahkemesi” olarak paraf edilmek suretiyle düzeltildiği ve hükmün onanmasına karar verilmesinin talep edildiği, Dairemizin 09.02.2012 tarih ve 2010/1898 esas, 2012/1693 sayılı özgün kararında mahkeme adının “Şarköy Asliye Ceza Mahkemesi” yazılmasına rağmen ilamda “Şarkışla Asliye Ceza Mahkemesi” şeklinde yazılarak maddi hata yapıldığı anlaşılmıştır.
+KARAR: Yukarıdaki nedenlerle:
+Yargıtay Cumhuriyet Başsavcılığının, 5320 sayılı Kanunun 8/1. maddesinin son cümlesi uyarınca yazıma ilişkin maddi hatanın düzeltilmesine dair talebinin kabulüne,
+Dairemizin 09.02.2012 tarih ve 2010/1898 esas, 2012/1693 karar sayılı ilamındaki “Şarkışla Asliye Ceza Mahkemesi” olarak yanlış yazılan mahkeme adının “Şarköy Asliye Ceza Mahkemesi” olarak düzeltilmesine, 25.04.2012 tarihinde oybirliğiyle karar verildi.
