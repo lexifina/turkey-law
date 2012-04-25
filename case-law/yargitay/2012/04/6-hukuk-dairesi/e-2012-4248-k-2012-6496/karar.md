@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/4248 E. , 2012/6496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş, ancak temyiz harcı eksik yatırıldığından dosya mahalline geri çevrilmiş, geri çevirme kararına göre davalıya temyiz harcının tamamlatırılması için süre verilmiş, verilen süre içinde temyiz harcı tamamlanmadığından 06.01.2012 tarihli kararla temyizden vazgeçmiş sayılmasına karar verilmiş, yasal süre içinde bu karar temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hor kullanma nedeniyle tazminat istemine ilişkindir. Tazminat isteminin kısmen kabulüne ilişkin kararın davalı tarafından temyiz edilmesi üzerine mahkemece muhtırada tanınan sürede temyiz masrafları yatırılmadığından temyiz talebinin reddine karar verilmesi üzerine davalı tarafından temyiz isteminin reddine ilişkin ek karar süresi içinde temyiz edilmiştir.
+Mahkemece davalıya muhtırada tanınan sürede temyiz masraflarını yatırmadığından temyiz istemi reddedilmiş ise de, muhtırada masrafların yatırılması için tanınan kesin süreye uyulmaması halinde neticenin ne olacağı yazılı olmadığından muhtıra sonuca etkili değildir. Bu nedenle kararın temyizi kabil olduğundan yerel mahkemenin 06.01.2012 tarih ve2009/560-2010/286 sayılı ek kararının bozularak kaldırılmasına oybirliği ile karar verilip, dosyadaki bütün kağıtlar okundu, gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 25.04.2012 tarihinde oybirliğiyle karar verildi.
