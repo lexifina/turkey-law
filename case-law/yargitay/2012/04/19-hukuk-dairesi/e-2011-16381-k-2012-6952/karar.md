@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/16381 E. , 2012/6952 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili tarafından davalı firmaya çeşitli tarihlerde dökme tatlı su satışı yapıldığını, faturadan kaynaklı alacağın tahsili için davalı aleyhine girişilen icra takibinin itiraz sonucu durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve %40'dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili ile davacı arasında yazılı şekilde yapılmış bir cari hesap sözleşmesinin mevcut olmadığını, davacının usulüne uygun şekilde müvekkilini temerrüde düşürmediğini, davacının alacağının varlığı ve miktarının yargılamaya muhtaç olup likit olmadığını belirterek, davanın reddine ve %40 kötü niyet tazminatına karar verilmesini istemiştir.
+Mahkemece, toplanan deliller ve alınan bilirkişi raporu doğrultusunda; takibin faturaya dayalı olarak yapıldığı, faturaların ve içeriğinin davalı yana teslim edildiği, davacı ticari defter kayıtlarına göre takip tarihi itibari ile 8.838,53 TL alacağın bulunduğu, davacı yanca tamamlayıcı yemin eda edildiği, takipte takip öncesi işlemiş faiz talep edilmediği gerekçeleriyle davanın kabulüne, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle takip konusu fatura ve içeriğinin davalıya tesliminin usulüne uygun delillerle kanıtlanmış bulunmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.04.2012 gününde oybirliğiyle karar verildi.
