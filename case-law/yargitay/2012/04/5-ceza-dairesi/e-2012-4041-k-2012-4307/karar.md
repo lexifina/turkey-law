@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4041 E. , 2012/4307 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Nazilli 3. Asliye Ceza Mahkemesiyle Nazilli Ağır Ceza Mahkemesi arasında oluşan zımmi görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Nazilli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 28/12/2011 gün ve 2011/2228 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atıla suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli Ağır Ceza Mahkemesinin 28/12/2011 gün ve 2011/2228 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
