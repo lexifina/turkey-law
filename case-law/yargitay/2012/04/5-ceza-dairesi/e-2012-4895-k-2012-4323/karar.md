@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4895 E. , 2012/4323 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve 5490 sayılı Yasaya aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Viranşehir Asliye Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Viranşehir Asliye Ceza Mahkemesinin görevsizlik kararını itiraz üzerine inceleyen Şanlıurfa 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği Şanlıurfa ilinde birden fazla Ağır Ceza Mahkemesi bulunduğundan ortada çözümü gereken bir görev uyuşmazlığı bulunmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
