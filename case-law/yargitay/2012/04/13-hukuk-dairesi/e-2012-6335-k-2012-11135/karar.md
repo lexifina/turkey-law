@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/6335 E. , 2012/11135 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı,davalıya satılıp ferağı verilen 9 numaralı bağımsız bölümünün satış bedelinden bakiye 25.000 ABD Dolar borcun ödenmediğini, tahsili için başlatılan icra takibine davalı borçlunun itiraz ettiğini öne sürerek, kötü niyetle yapılan itirazın iptaline ve % 40 dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-... Hukuk Genel Kurulu' nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında da belirtildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır. Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt
+2012/6335-11135
+bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 381, 388. ve 389. maddelerinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 388. maddesinin son fıkrası ile "Hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Mahkemece, kararın gerekçe kısmında davanın kısmen kabulüne karar verilmesi gerektiği belirtilmiş olmasına rağmen hüküm fıkrasında davanın reddine karar verilmek suretiyle kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Mahkemece, gerekçe ile hüküm fıkrası arasında çelişki yaratacak şekilde HUMK.nun 388.maddesine uygun şekilde hüküm kurulmamış olması usül ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 21.15 TL. temyiz harcının istek halinde iadesine, 25.4.2012 gününde oybirliğiyle karar verildi.
