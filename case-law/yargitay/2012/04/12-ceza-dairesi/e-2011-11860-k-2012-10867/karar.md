@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/11860 E. , 2012/10867 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/2-b-e, 62, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL Dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL Dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğunun belirlenmesi karşısında, 31.12.2009 tarihinde verilen 2.240 TL Adli para cezasına ilişkin mahkumiyet hükmünün kesin nitelikte olmadığı anlaşılmakla tebliğnamedeki düşünceye iştirak edilmemiştir.
+Temel cezanın 5237 sayılı TCK'nın 89/1 yerine 89/2. maddesi ile tayini mahallinde düzeltilmesi mümkün yazım yanlışı kabul edilmiş, uygulanma imkanı olmadığı halde aynı Kanunun 89/2-e bendinin gösterilmesi fazlalık olarak değerlendirilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın adli para cezasını ödeme gücünün bulunmadığına ve bilirkişi raporunun hatalı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.04.2012 tarihinde oybirliğiyle karar verildi.
