@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20890 E. , 2012/4728 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Babaeski Sulh Ceza Mahkemesinden verilen 20.02.2009 gün ve 2008/338 Esas, 2009/35 Karar sayılı kararın temyizi üzerine; katılan sıfatı bulunmadığından Mahkemece verilen aynı gün ve sayılı temyiz talebinin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi müşteki tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müşteki ...'a 20.02.2009 tarihli celsede katılma ... hatırlatıldığı halde, müştekinin açıkça davaya katılmak istemediğini belirtmesi karşısında, mahkemece gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, yerinde görülmeyen müştekinin temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 25.04.2012 tarihinde oybirliğiyle karar verildi.
