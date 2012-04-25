@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3598 E. , 2012/6525 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkeme satış suretiyle ortaklığın giderilmesine karar vermiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazların taksiminin mümkün bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak, Harçlar Yasasının 13/j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması ve aynı yasanın mükerrer 138. maddesinin sonuna eklenen fıkra gereğince, 31.12.2009 günlü Resmi gazetede yayınlanan Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesi gereğince taşınmazın satış bedeli üzerinden (binde 9.9) nisbi karar harcı alınması gerekeceği gözönünde tutulmaksızın (binde 9) harç alınması doğru değilse de;
+Bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasındaki harçla ilgili 3 nolu bendin ve 8 nolu benddeki "satış bedeli üzerinden hesaplanacak (binde 9) oranındaki harcın tapu kaydındaki hisseler oranında taraflara pay edilmesine" ilişkin kısmı çıkarılarak yerine, "satış bedeli üzerinden (binde 9.9) oranında alınacak harcın davalı Hazine payına düşen kısım çıkarıldıktan sonra geri kalan harcın payları oranında paydaşlardan alınmasına" ibaresinin eklenmek suretiyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek, HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmazın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcının davalı Hazine dışındaki temyiz edenlerden alınmasına, 25.04.2012 tarihinde oybirliğiyle karar verildi.
