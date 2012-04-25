@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/7089 E. , 2012/3244 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten insan öldürme
+HÜKÜM : 1) Sanık ... için; 5237 sayılı TCK.nun 81,53.maddeleri uyarınca müebbet hapis cezası.
+2) Sanık ... için; 5237 sayılı TCK.nun 81,53,58.maddeleri uyarınca müebbet hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Dosya içeriği, oluş ve gösterilen gerekçeye göre sanıkların, ikamet ettiği köyde gömülü şekilde değerli tarihi para bulduğunu düşündükleri maktulden bu parayı almak için, bulduğu yeri göstermesini istedikleri, maktulün define bulmadığını ve yerini bilmediğini söylemesi üzerine tekme ve tokat vurmak suretiyle onu dövdükleri, şiddete maruz kalmasına karşın kendilerini oyalayıp bulduğu defineyi kendilerine vermek istemediğini düşündükleri maktulle birlikte çevrede otomobille bir süre dolaşıp var olduğunu düşündükleri definenin yerini aradıkları ve bu şekilde maktu1ü birkaç yere götürüp definenin yerini göstermesini istedikleri, her defasında defineyi bulamayınca yine maktule vurup, gerçeği söylemesini istedikleri ancak maktulün yeri göstermeyip, kendisinde define bulunmadığını söylemesi üzerine kendisinde define veya değerli eşya bulunmadığına kanaat getirdikleri ve kafasında meydana gelen künt travma nedeniyle beyin kanaması geçiren ve bu
+nedenle yaralı bulunan maktulü, otomobillerinin bagajına koyup, ölü bulunduğu yere bıraktıkları sonrasında köyden ayrıldıkları olayda;
+Maktu1ün köyde değerli para ve benzeri tarihi eşya bulduğu veya yerini bildiği sabit olmayıp, sanıkların maktulde değerli eşya bulunduğu düşüncesiyle hareket ettikleri, gerçekte var olan eşyayı maktulden alamamaları durumundan ve "işlenmesi mümkün olan bir suç" bulunduğundan bahsedilemeyeceği, bu nedenle sanıkların bir suçu işleyememekten duydukları infial sonucu öldürme fiillerini gerçekleştirdiklerinin kabulünün mümkün olmaması karşısında mahkemenin sanıklar hakkında kasten öldürme suçundan hüküm kurmasında bir isabetsizlik bulunmadığından, tebliğnamenin suçun niteliğine yönelen ve bozma öneren düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip,sanıkların maktul ...'yı kasten öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin eksik soruşturmaya, sübuta, suçun niteliğine ve sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi bulunan hükümlerin tebliğnamadeki düşünceye aykırı olarak ONANMASINA, 25/04/2012 gününde oybirliği ile karar verildi.
