@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3213 E. , 2012/4292 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat talebine ilişkin yargılama sırasında Bursa 3. Ağır Ceza Mahkemesiyle Diyarbakır Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Bursa 3. Ağır Ceza Mahkemesinin 27/12/2011 gün ve 2011/512 E. 2011/604 K. sayılı yetkisizlik kararıyla dosyanın Diyarbakır Ağır Ceza Mahkemesine gönderilmesine karar verdiği, dosyanın Diyarbakır Ağır Ceza Mahkamesine gönderilmeden dairemize gönderildiği ortada henüz çözümü gereken bir yetki uyuşmazlığının doğmadığı anlaşıldığından dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
