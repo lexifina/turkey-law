@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3100 E. , 2012/4247 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesi ile Pazarcık Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pazarcık Sulh Ceza Mahkemesinin 28/05/2009 gün ve 2009/99 E. 2009/177 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
