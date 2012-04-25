@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4905 E. , 2012/4329 K.
+
+"İçtihat Metni"Görevini kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elmalı Sulh Ceza Mahkemesi ile Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 05/01/2012 gün ve 2012/1 E. 2012/1 K. Sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
