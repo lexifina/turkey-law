@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/5837 E. , 2012/3258 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : 5237 sayılı TCK.nun 81/1, 29, 62/1, 53, 54 maddeleri uyarınca 11 yıl 8 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık müdafiinin yasal süreden sonra olan duruşmalı inceleme isteminin CMUK.nun 318 maddesi uyarınca reddine karar verilmiştir.
+2- Müşteki ...'nin 28.04.2009 havale tarihli dilekçesi ile şikayetinden vazgeçmiş olması ve katılan sıfatının son bulması karşısında gerekçeli karar başlığında katılan olarak gösterilmesi, mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+3- Çalıştığı yurt dışından memleketine kesin dönüş yapan sanık ...'ın maktul ...'a ait su kuyusunun yakınına ancak kendi arazisi içine su depolamak için kuyu kazdığı, yakınındaki dereden kuyuya su akması için döşediği boruların aynı menbadan daha eskiden açılmış olan kendisine ait kuyuya gelen suyu azalttığı gerekçesi ile maktul ...'un buna rıza göstermediği, aralarında tartışma çıktığı, bu olaydan birgün önce ...'un da ...'ı ölümle tehdit ettiği ve bu su borularını kırdığı gerekçesiyle ...'ın Cumhuriyet Savcılığına şikayette bulunduğu, olay günü sabahın erken saatlerinde ölen ... ile oğlu...ve enişteleri ... ve ... olduğu halde yanlarına kazma kürek alarak olay yerine geldikleri, sanık ...'ın da yanında av tüfeği olduğu halde olay yerinde maktul ve
+yanındakileri görünce su borularına yeniden zarar vereceklerini düşünerek onların üzerine yürüdüğü, karşılıklı sert konuşmalardan sonra maktul ... küfür edince, sanığın tüfeğini ateşleyerek onu öldürdüğü olayda, 12 yıldan 18 yıla kadar hapis cezası öngören TCK.nun 29 maddesi uygulamasında tahrikin ulaştığı boyut gözönüne alınarak üst sınıra yakın bir ceza verilmesi gerekirken yazılı şekilde 14 yıl olarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdir ve tahrike ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin eksik incelemeye, yetersiz gerekçeye, suç vasfına, yasal savunma olmadığı takdirde yasal savunmada sınırın aşılması suretiyle kasten öldürme hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 26.04.2012 gününde oybirliği ile karar verildi.
