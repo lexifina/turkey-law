@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3176 E. , 2012/4313 K.
+
+"İçtihat Metni"Pasaport Kanununa muhalefet suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 9. Sulh Ceza Mahkemesiyle ... 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 9. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Sulh Ceza Mahkemesinin 05/06/2009 gün ve 2009/472 E. 2009/577 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
