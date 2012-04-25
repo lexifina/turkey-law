@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3161 E. , 2012/4234 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 16. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesiyle İstanbul 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Ağır Ceza Mahkemesinin 31/10/2011 gün ve 2011/378 E. 2011/300 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
