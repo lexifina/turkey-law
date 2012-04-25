@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3178 E. , 2012/4316 K.
+
+"İçtihat Metni"1632 sayılı Kanuna aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 10/01/2008 gün ve 2007/210 E. 2008/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
