@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/9460 E. , 2012/11262 K.
+
+"İçtihat Metni"MAHKEMESİ : 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı ...' in aralarında akdedilen harici satış sözleşmesi ile kocasından kalan taşınmazdaki kendi ve çocukları olan diğer davalılara isabet eden hisseleri 50.000,00 TL karşılığında kendisine sattığını, satış bedelini aldığı halde taşınmazdaki hisseleri devretmediğini, bu nedenle taşınmazın tapusunun iptali ile adına tescilini, aksi takdirde taşınmazın dava tarihi itibariyle değerinin tespiti ile davalıdan tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, tapu iptal tescil talebinin reddine, 123.480,00 TL tazminatın 10.000,00 TL sinin dava tarihi olan 29.01.2009 tarihinden itibaren, 113.480,00 TL sinin ise ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'ten tahsiline karar verilmiş; hüküm davalı ... tarafından temyiz edilmiştir.
+1.Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delilerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddi gerekir.
+2.Davacı, davalı ile akdedilen harici satış sözleşmesine göre kendisine devri vaadedilen davalıların dava konusu taşınmazdaki hisselerinin dava tarihi itibariyle hesaplanacak olan bedelini istemiş, davalı ise 03.10.2005 tarihli harici satış sözleşmesi altındaki imzayı kabul etmeyerek davacıya hisselerini devretmediğini ve satış bedelini de tahsil etmediğini savunmuştur. Mahkemece, davalının hükme dayanak yapılan sözleşmedeki imzanın kendisine ait olmadığına ilişkin savunmaları gözönüne alınarak 2012/9460-11262
+imzanın davalının eli ürünü olup olmadığı araştırılmaksızın yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+3-Mahkemece, sözleşmedeki imzanın davalının eli ürünü olup olmadığına yönelik yapılacak araştırma neticesinde imzanın davalının eli ürünü olduğu anlaşılır ise; taraflar arasında akdedilen sözleşme resmi şekilde yapılmadığından geçersiz olduğundan, geçersiz sözleşme gereği olarak tarafların sadece verdiklerini geri alabilecekleri, bu duruma göre de davacının ancak sözleşmeye göre davalıya hisse karşılığı ödediği bedeli, denkleştirici adalet ilkelerine göre talep edebileceği gözönüne alınmaksızın taşınmazın raiç değeri üzerinden hüküm tesisi usul ve yasaya aykırı olup bomayı gerektirir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. ve 3. bentlerde açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 25.4.2012 gününde oybirliğiyle karar verildi.
