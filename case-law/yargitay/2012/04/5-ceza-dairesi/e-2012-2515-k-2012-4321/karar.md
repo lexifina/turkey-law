@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/2515 E. , 2012/4321 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'ın itirazının incelenmesi sırasında; İstanbul 1. Sulh Ceza Mahkemesi ile Ankara 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Ankara 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Sulh Ceza Mahkemesinin 11/04/2011 gün ve 2011/32 E. 2011/505 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
