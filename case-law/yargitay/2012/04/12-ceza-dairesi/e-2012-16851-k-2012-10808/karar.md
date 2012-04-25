@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/16851 E. , 2012/10808 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanık ...'in 5237 sayılı Türk Ceza Kanununun 89/1, 62/1, 52/2-4, 53/6 ve 5271 sayılı Ceza Muhakemesi Kanununun 231/5-8. maddeleri gereğince 1500TL adli para cezası ile cezalandırılmasına ve sanık hakkında hükmün açıklanmasının geri bırakılmasına dair Karaman 2.Sulh Ceza Mahkemesinin 31/01/2011 tarihli ve 2010/876, 2011/87 sayılı kararı ile ilgili olarak;
+5271 sayılı CMK'nın 231/6-c maddesinde, "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekir." şeklinde düzenlenen şartın sanık tarafından yerine getirilmediği nazara alındığında, hükmün açıklanmasının geri bırakılması şartlarından birisi oluşmadığından itirazın kabulü yerine yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 22.12.2011 gün ve 65936 sayılı Kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 02.02.2012 gün ve 2012/25 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Karaman 2.Sulh Ceza Mahkemesinin 31.01.2011 tarih ve 2010/876E, 2011/87K. sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2012 tarihinde oybirliğiyle karar verildi.
