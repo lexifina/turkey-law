@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/3437 E. , 2012/11006 K.
+
+"İçtihat Metni"Davacılar ... ve diğerleri ile davalılar ... Pazarlama İth.İhr.Tic.İnşaat Malzemeleri Yatırım A.Ş. ile diğeri aralarındaki ecrimisil davasına dair ...1.Asliye Ticaret Mahkemesinden verilen 07.05.2010 günlü ve 2007/257 E-2010/224 K.sayılı hükmün Bozulması hakkında dairece verilen 17.03.2001 günlü ve 2010/10059 E-2011/3438 K. sayılı ilama karşı davalılardan ...A.Ş. Vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davalılardan ... ve Ev Gereçleri Paz.San. Ltd.Şirketine Yargıtay İlamı doğrudan muhasebecisine tebliğ edilmiş olup, bu tebligat 7201 sayılı Tebligat Kanunu'nun 12.maddesi 1. ve 2.fıkrasına, 13.maddesine ve Tebligat Tüzüğü 17. ve 18.maddesine aykırı olup usulsüzdür. Yargıtay ilamının davalılardan ... ve Ev Gereçleri Paz.San.Tic.Ltd. Şirketine usulüne uygun tebligat yapıldıktan sonra tashihi karar için makul süre beklenip Dairemize tekrar gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2012 gününde oybirliğiyle karar verildi.
