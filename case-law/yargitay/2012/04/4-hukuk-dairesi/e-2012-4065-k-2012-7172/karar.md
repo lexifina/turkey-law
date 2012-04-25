@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/4065 E. , 2012/7172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 14/09/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/11/2011 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalı ...' in diğer temyiz itirazına gelince;dava, kasten yaralama eylemi nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
+Davalı ...' in davacı ...'ya yönelik eylemi bulunmadığından bu yöndeki maddi ve manevi tazminat istemi tümden reddedilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre maddi ve manevi tazminat isteminin ayrı hukuki nedenle ret edilmiş olması durumunda ayrı ayrı vekalet ücreti takdiri yerine adı geçen davalı yararına hiç vekalet ücreti takdir edilmemiş olması doğru değildir. Ne var ki bu durum yeniden yargılamayı gerektirmediğinden karar HUMK 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle hüküm fıkrasına yeni bir bent eklenerek “...Davalı ... yararına reddedilen maddi tazminat yönünden 149TL ile reddedilen manevi tazminat istemi yönünden 1100TL vekalet ücreti takdiriyle toplam 1249TL vekalet ücretinin davacı taraftan tahsili ile adı geçen davalıya verilmesine..”sözcük dizisinin yazılıp kararın düzeltilerek ONANMASINA, davalıların diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 25/04/2012 gününde oybirliğiyle karar verildi.
