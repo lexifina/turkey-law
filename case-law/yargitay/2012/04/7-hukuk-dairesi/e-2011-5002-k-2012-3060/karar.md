@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5002 E. , 2012/3060 K.
+
+"İçtihat Metni"
+1-Dava konusu 129 ada 163 parsel sayılı taşınmaza komşu 129 ada 154, 155, 162, 164, 168 ve 167 parsel sayılı dava konusu 105 ada 63 parsel sayılı taşınmaza komşu 105 ada 24, 62, 64 ve 65 parsel sayılı taşınmazlara ait tespit tutanak örnekleri varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Davalı ...'ın miras bırakanı 1925 doğumlu ... ve tüm mirasçıları ile davalı ...'ın eşi ve eşinin annesi adına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmaz olup olmadığı Kadastro Müdürlüğü, Hukuk Mahkemeleri Yazı İşleri Müdürlüğü, Tapu Sicil Müdürlüğünden sorularak var ise kadastro tespit tutanak örnekleri ile tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.04.2012 gününde oybirliği ile karar verildi.
