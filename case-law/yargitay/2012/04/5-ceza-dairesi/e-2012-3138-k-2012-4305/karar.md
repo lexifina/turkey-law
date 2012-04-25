@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3138 E. , 2012/4305 K.
+
+"İçtihat Metni"5607 sayılı (Kaçakçılıkla Mücadele Kanunu)'na muhalefete ilişkin kabahatten yapılan yargılama sırasında; İzmir 4. Sulh Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, itiraz dilekçesinde olayın anlatılış biçimine ve İzmir 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 28/12/2011 gün ve 2011/2940 Değişik iş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
