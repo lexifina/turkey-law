@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3107 E. , 2012/4257 K.
+
+"İçtihat Metni"Terör örgütü propogandası yapmak suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 6. Ağır Ceza Mahkemesi ile Suruç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 10/01/2012 gün ve 2011/535 E. 2012/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
