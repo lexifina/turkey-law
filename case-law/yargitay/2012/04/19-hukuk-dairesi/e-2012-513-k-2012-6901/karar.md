@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/513 E. , 2012/6901 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketten davalı şirketin 18/01/2008 - 31/08/2008 tarihleri arasında et satın aldığını, davacının ödenmeyen fatura alacağına dayalı olarak başlattığı ilamsız icra takibine davalı şirketin itiraz ettiğini ileri sürerek davalının haksız itirazının reddi ile takibin devamına, davacı lehine %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının yaptığı takibin haksız ve dayanaksız olduğunu, müvekkilinin davacı şirkete herhangi bir borcunun bulunmadığını, davalının davacıya olan tüm borçlarını ödediğini, bu nedenlerle açılan davanın reddine, %40 kötü niyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen bilirkişi raporuna göre; davacı tarafın ticari defter ve belgelerinde davalıdan herhangi bir alacağının olmadığının tespit edildiği, İİK’nın 67. maddenin 2. fıkrası gereğince davacı-alacaklının kötü niyetli olarak icra takibi yaptığı ispatlanmadığı gerekçesiyle davanın ve davalı-borçlunun kötü niyet tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının alacaklı olduğunu usulüne uygun delillerle kanıtlayamamış olmasına, davacının takibinde kötü niyetli kabul edilmemesinde bir isabetsizlik bulunmamasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 25.04.2012 gününde oybirliğiyle karar verildi.
