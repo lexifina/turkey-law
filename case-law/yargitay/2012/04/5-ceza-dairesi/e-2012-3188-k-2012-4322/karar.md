@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3188 E. , 2012/4322 K.
+
+"İçtihat Metni"Nitelikli yağma, suç işlemek için örgüt kurma, örgüte yardım etme suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 12. Ağır Ceza Mahkemesinin 26/12/2011 gün ve 2011/123 E. 2011/239 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
