@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/541 E. , 2012/6360 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay .... Hukuk Dairesinin 21/09/2010 tarih ve 2010/9414 - 10893 sayılı bozma kararında özetle "Mahkemece temyize konu .... köyü 101 ada 162, 263, 116 ada 55, 123 ada 2 ve 4, 117 ada 62, 119 ada 5, 113 ada 9 ve 110 ada 2 sayılı parseller yönünden yapılan araştırma ve inceleme yeterli olmadığından, mahkemece yeniden yapılacak keşifte; eski tarihli memleket haritası, hava fotoğrafları ve amenejman planı ve orman tahdit haritası uygulanarak, taşınmazların orman niteliğinde olup olmadığının belirlenmesi, orman olmadığının saptanması halinde, 3402 sayılı Yasanın 14. maddesindeki zilyetlikle taşınmaz edinme koşullarının araştırılarak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra dava konusu... köyü 101 ada 162, 101 ada 273, 117 ada 62, 116 ada 55, 123 ada 4, 101 ada 4, 121 ada 1, 110 ada 2, 101 ada 166 sayılı parseller yönünden açılan davanın kabulü ile Hazine adına tesciline, 123 ada 2, 119 ada5, 113 ada 9 sayılı parseller yönünden davanın reddi ile tespit gibi tescillerine karar verilmiş, hüküm davacı Hazine tarafından 123 ada 2, 119 ada 5 ve 113 ada 9 parsellere yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1948 yılında orman kadastrosu yapılmış, daha sonra 1977 yılında yapılıp 03/12/1998 tarihinde ilen edilerek kesinleşen aplikasyon ve 2/B uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 25/04/2012 gününde oybirliği ile karar verildi.
