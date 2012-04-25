@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4115 E. , 2012/4281 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ... 15. Ağır Ceza Mahkemesi ile ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 28/11/2011 gün ve 2011/14 E. 2011/187 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2012 tarihinde oybirliğiyle karar verildi.
