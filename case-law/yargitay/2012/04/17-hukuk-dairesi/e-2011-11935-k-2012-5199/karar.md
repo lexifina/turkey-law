@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2011/11935 E. , 2012/5199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+-K A R A R-
+
+Mahkemece gerekçeli karar davalı ...'a Tebligat Kanununun 21.maddesine göre tebliğ edilmiş ise de 7201 sayılı Tebligat Kanunu'nun 21. maddesi ve Tebligat Tüzüğünün 28. maddesinin birinci fıkrasında belirtildiği gibi, muhatabın tebliğ adresinde ikamet etmekle birlikte, kısa ya da uzun süreli ve geçici olarak adreste bulunmadığının, tevziat saatlerinden sonra geleceğinin beyan ve bunun tevsik edilmesi halinde ancak; muhtara imza karşılığı tebliğ edilip, haber kağıdının kapıya yapıştırılması ve komşunun durumdan haberdar edilmesi işlemlerine geçilebilir. HGK 13.10.1965 gün ve 2/793-360 sayıl ve 16.9.1991 gün 7/2371-604, 29.12.1993 gün 1993/18-778-876 sayılı kararları da bu yöndedir. Tüzüğün 28. maddesinde öngörülen şekilde ve maddede belirtilen kişilere sorularak imzaları da alınmak suretiyle, şayet imzadan çekinmeleri halinde bu husus da belirtilerek; “muhatabın adreste geçici olarak bulunmama sebebi ve tevziat saatlerinden sonra geleceği” belirlenmeden Tebligat Kanunu'nun 21. maddesine göre yapılan tebligat işlemi geçersizdir.
+Bu nedenle, gerekçeli kararın davalı ...'a yöntemince tebliği ile temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.4.2012 gününde oybirliğiyle karar verildi.
