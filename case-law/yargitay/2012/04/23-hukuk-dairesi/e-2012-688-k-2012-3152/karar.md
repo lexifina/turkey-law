@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/688 E. , 2012/3152 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, satılan taşınırlar için sıra cetveli düzenlenmiş ve şikayet olunana da pay ayrılmış ise de her iki alacaklının borçlularının farklı olduğunu, şikayet olunanın daha evvel ileri sürdüğü istihkak ve muvazaa iddialarının reddedildiğini, mahcuzların borçlusuna ait olduğunu ispatlayamayan şikayet olunanın sıra cetveline alınmasının hatalı olduğunu ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan vekili, şikâyetçinin malları alacağına mahsuben değil, bedeli mukabili aldığını, ihale bedelini yatırmadığını, müvekkilinin girişimi ile paranın dosyaya getirtildiğini, aynı mallara ilişkin sıra cetvelinin daha evvel satış masraflarına münhasır olarak iptal edildiğini, şikayetçinin bu iddialarını daha evvelki yargılamada da ileri sürdüğünü fakat bunları iptal nedeni sayılmadığını, takibin ve haczin kesinleşme tarihlerinin şikayetçininkilerden daha önce olduğunu, haczin yapıldığı adresin aynı olduğunu, borçlunun farklı unvanlarla haciz baskısından kurtulmaya çalıştığını savunarak, şikayetin reddini istemiştir.
+İcra Mahkemesi’nce, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, aynı paraya ilişkin önceki sıra cetveline yönelik olarak, aynı nedene dayalı şikayetin kabul edildiği, şikayetçinin sair taleplerinin reddedilmemiş olması nedeniyle aynı iddianın yeni sıra cetveline karşı da ileri sürülebileceği, tarafların borçlularının farklı kişiler olduğu, mahcuzun şikayetçinin borçlusuna ait bulunduğu gerekçesiyle sıra cetvelinin iptaline karar verilmiştir.
+Kararı, şikayet olunan vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayet olunan vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 26.04.2012 tarihinde oybirliğiyle karar verildi.
