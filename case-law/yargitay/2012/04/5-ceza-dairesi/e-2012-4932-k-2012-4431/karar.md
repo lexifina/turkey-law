@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4932 E. , 2012/4431 K.
+
+"İçtihat Metni"Yaralama ve infaz kurumuna yasak eşya sokmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesiyle Kahramanmaraş 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin 04/11/2011 gün ve 2011/247 E. 2011/218 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
