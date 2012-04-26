@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/5032 E. , 2012/7319 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... aleyhine 09/09/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/12/2011 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince:
+Dava, haksız eylem nedeniyle manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar tarafından temyiz olunmuştur.
+Davacılar vekille temsil edilmiş olup, her biri için kısmen kabul edilen miktarlar itibariyle avukatlık ücreti takdir edilmesi gerekir. Mahkemece, davacılar yararına tek avukatlık ücreti takdir edilmesi yerinde görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün 3. bendinin çıkartılarak yerine: "3-Her bir davacı yararına ayrı ayrı takdir edilen 600,00 TL avukatlık ücretinin davalıdan alınarak davacılara verilmesine; davalı yararına takdir edilen 600,00 TL avukatlık ücretinin de davacılardan alınarak davalıya verilmesine" biçimindeki sözcük dizisinin yazılmasına; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 26/04/2012 gününde oybirliğiyle karar verildi.
