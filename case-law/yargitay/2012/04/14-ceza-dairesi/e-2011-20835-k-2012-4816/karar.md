@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20835 E. , 2012/4816 K.
+
+"İçtihat Metni"
+Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Çermik Sulh Ceza Mahkemesinden verilen 26.10.2007 gün 2007/52 Esas ve 2007/96 Karar sayılı hükümlere karşı aynı Mahkemece sanık ... hakkında 17.12.2007 günlü sanık ... hakkında ise 27.12.2007 tarihli aynı esas ve karar üzerinden verilen temyiz istemlerinin reddine dair Ek Kararların süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tayin olunan cezanın miktar ve türüne göre, hükümlerin 14.07.2004 gün ve 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305/1. maddesi gereğince kesin nitelikte olup temyizi mümkün bulunmadığından, usul ve kanuna uygun olan temyiz talebinin reddine dair Ek Kararların ONANMASINA, 26.04.2012 tarihinde oybirliğiyle karar verildi.
