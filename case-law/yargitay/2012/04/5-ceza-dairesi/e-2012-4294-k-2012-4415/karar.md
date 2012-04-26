@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4294 E. , 2012/4415 K.
+
+"İçtihat Metni"2820 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; İzmir 7. Asliye Ceza Mahkemesiyle İzmir 10 Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10 Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Asliye Ceza Mahkemesinin 01/07/2011 gün ve 2011/40 E. 2011/685 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
