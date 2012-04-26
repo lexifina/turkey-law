@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/7939 E. , 2012/11569 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+Uyuşmazlık; 5510 sayılı Kanun'un 81.maddesinin "1" bendi uyarınca Hazine tarafından ödenen %5'lik sigorta primlerinin davacı şirketin hakedişinden davalı tarafca sözleşme ve yasa hükümlerine aykırı olarak kesilmesi nedeniyle açılan alacağa ilişkin olup; dosya Yargıtay Büyük Genel Kurulunun Yargıtay iş bölümüne ilişkin 09.02.2012 tarih ve 2012/1 sayılı kararının Resmi Gazete'de yayımından sonra dairemize gelmiştir.14.02.2011 gün ve 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 09.02.2011 gün ve 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair Kanunun 8.maddesiyle Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca 01.03.2012 tarihinden itibaren uygulanmaya başlanan iş bölümü kararının Yüksek 13.Hukuk Dairesi için Borçlar Kanunun ikinci kısmında yer alan sözleşmelerden (istisna akdi hariç akdin muhtelif nevilerinden) kaynaklanan davalar bakımından Sulh ve Asliye ayrımının yapılmadığı ve incelemenin bu nedenlerle Yüksek 13.Hukuk Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13.Hukuk Dairesine gönderilmesine, 26.04.2012 tarihinde oybirliğiyle karar verildi.
