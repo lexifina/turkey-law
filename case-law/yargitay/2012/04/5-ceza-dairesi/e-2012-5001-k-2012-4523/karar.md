@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5001 E. , 2012/4523 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İnegöl 3. Asliye Ceza Mahkemesi ile Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, birleşen dosya kapsamına, sanık ...'nun uğraş alanına sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnegöl 3. Asliye Ceza Mahkemesinin 01/11/2011 gün ve 2010/57 E, 2011/369 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
