@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/2608 E. , 2012/4834 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Nevşehir 2. Asliye Ceza Mahkemesinden verilen 01.06.2011 gün ve 2010/354 Esas, 2011/171 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın dosyadaki adli sicil kaydında yer alan silahla kasten yaralama suçundan 5 ay hapis cezasının ertelenmesine ilişkin Nevşehir 1. Asliye Ceza Mahkemesinin 13.05.2008 gün ve 37/160 sayılı mahkûmiyet hükmünün yeni suçun işlendiği tarihten önce ve tekerrür süresi içerisinde 11.06.2008'de kesinleştiğinin anlaşılması karşısında, mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.04.2012 tarihinde oybirliğiyle karar verildi.
