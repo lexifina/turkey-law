@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3055 E. , 2012/4412 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ağrı 2. Asliye Ceza Mahkemesiyle Erzurum 4. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 4. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 2. Asliye Ceza Mahkemesinin 18/05/2011 gün ve 2010/76 E. 2011/277 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
