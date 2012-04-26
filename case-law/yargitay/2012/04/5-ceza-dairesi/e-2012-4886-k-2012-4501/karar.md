@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4886 E. , 2012/4501 K.
+
+"İçtihat Metni"Dernekler Kanununa muhalefet suçundan sanık ...'un yapılan yargılanması sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Ankara 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Ankara 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 4. Asliye Ceza Mahkemesinin 06/12/2011 gün ve 2009/217 E. 2011/1148 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
