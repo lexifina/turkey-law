@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4821 E. , 2012/4504 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ile diğer sanıkların yapılan yargılanmaları sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Trabzon 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Ağır Ceza Mahkemesinin 21/02/2012 gün ve 2012/60 E. 2012/59 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
