@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/5160 E. , 2012/7327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 16/06/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/12/2011 günlü kararın Yargıtay’ca incelenmesi davalı adına ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+İstem kısmen reddedilmiş olup; davalı, dava takipçisi ile temsil edilmiştir. Şu durumda, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nın 18/2. maddesi göz önünde tutulmak suretiyle, davalı yararına avukatlık ücreti takdir edilmesi gerekir. Karar, bu bakımdan yerinde görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ:Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen hüküm fıkrasına: "5-Davalı yararına takdir olunan 275,00 TL maktu avukatlık ücretinin davacıdan alınarak davalıya verilmesine" biçimindeki sözcük dizisinin eklenilmesine; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 26/04/2012 gününde oybirliğiyle karar verildi.
