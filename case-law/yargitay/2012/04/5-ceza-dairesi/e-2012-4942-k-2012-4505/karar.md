@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4942 E. , 2012/4505 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle haksız yarar sağlama suçundan sanıklar ... ile ...'un yapılan yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesi ile Mersin 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 6. Asliye Ceza Mahkemesinin 26/09/2011 gün ve 2011/335 E. 2011/1711 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
