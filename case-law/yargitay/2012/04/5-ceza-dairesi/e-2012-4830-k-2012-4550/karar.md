@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4830 E. , 2012/4550 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek suçundan sanık ...'nin yapılan yargılanması sırasında; Beyoğlu 3. Sulh Ceza Mahkemesiyle Burdur Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Sulh Ceza Mahkemesinin 02/12/2011 gün ve 2011/873 E. 2011/1112 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
