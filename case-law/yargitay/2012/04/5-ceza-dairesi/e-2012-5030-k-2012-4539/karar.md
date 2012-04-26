@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5030 E. , 2012/4539 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ...'in yapılan yargılanması sırasında; Iğdır 1. Asliye Ceza Mahkemesiyle Iğdır Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır 1. Asliye Ceza Mahkemesinin 28/12/2011 gün ve 2011/362 E. 2011/543 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
