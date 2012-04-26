@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2011/16447 E. , 2012/6398 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine ve dahili davalılar tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Yargıtayca incelenmesine gerek görülen;
+1- Çekişmeli taşınmazın bulunduğu yörede (... köyünde) 1948 yılında yapılıp kesinleşen orman kadastrosuna ve 2005 yılında yapılan aplikasyon ile orman rejimi dışına çıkarma işlemine ilişkin işe başlama, işi bitirme, çalışma ve sonuçları ilan tutanakları ile çekişmeli taşınmazın bulunduğu yeri orman sınır noktalarıyla birlikte gösterir orman tahdit haritası, aplikasyon ve orman rejimi dışına çıkarma haritalarının orijinalinden çekilmiş renkli fotokopi örnekleri Orman Yönetiminden getirtilmesi,
+2- Çekişmeli taşınmazın bulunduğu yöreye ait 1980-1985’li yıllara ilişkin memleket haritası ile bu memleket haritasının yapımında esas alınan hava fotoğrafı bulundukları yerlerden getirtildikten sonra dava dosyası hükme dayanak yapılan orman ve fen raporlarını düzenleyen bilirkişilere teslim edilerek, memleket haritası, hava fotoğrafı, kesinleşen orman tahdit haritası, aplikasyon ve orman rejimi dışına çıkarma haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parselleri birlikte gösterir şekilde kendilerinden müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+3- Davalı kişilerin tutundukları Teşrinievvel 1337 tarih 4 sıra nolu tapu kaydının ilk oluşumundan itibaren tüm gittileri ile, tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsel/parsellerin kadastro tespit tutanakları itirazsız veya kesinleşmiş ise kadastro veya hükmen oluşan tapu kayıtları, davalı iseler davalı oldukları açıklaması yazılmış kadastro tespit tutanaklarının suretleri tapu sicil müdürlüğünden sorulup istenerek,
+4- Çekişmeli taşınmaza komşu olan 126 ada 3 ve 30, 131 ada 3, 132 ada 1 parsel sayılı taşınmazların kadastro tespit tutanakları itirazsız veya kesinleşmiş iseler kadastro veya hükmen oluşan tapu kayıtları, davalı iseler davalı oldukları açıklaması yazılmış kadastro tespit tutanaklarının suretleri tapu sicil müdürlüğünden getirtilerek dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 26/04/2012 günü oybirliği ile karar verildi.
