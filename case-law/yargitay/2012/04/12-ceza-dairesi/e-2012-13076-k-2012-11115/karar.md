@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/13076 E. , 2012/11115 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 1.052,14 TL maddi, 750 TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine .
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm davalı ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu tatili, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması,
+2- Tazminat davasının dayanağını teşkil eden İzmir 27. Asliye Ceza mahkemesinin 2008/125 esas, 2008/272 karar sayılı ilamı ile beraat eden davacı lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 500,00 TL vekalet ücretinin hazineden tahsili ile davacıya verilmesine hükmedildiğinin anlaşılması karşısında maddi tazminat kapsamında aynı vekalet ücretine bir kez daha hükmedilmesi suretiyle maddi tazminatın fazla tayini,
+Kanuna aykırı olup, davalı ve davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesiyle halen yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, beraat kararının verildiği tarihte geçerli olan Avukatlık Asgari Ücret Tarifesine göre belirlenen ve dosya kapsamında bilirkişi incelemesi sonucu net asgari ücret üzerinden tespit ve kabul edilen ''552,14'' TL'ye eklenen ''500'' TL'nin maddi tazminatmiktarından düşürülmesi ile resmi tatil günleri olarak düşülen gün sayısına karşılık gelen maddi kaybın bu miktara eklenmesi sonucu hüküm fıkrasında maddi tazminatın ''653,85'' TL olarak belirlenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 26.04.2012 tarihinde oybirliğiyle karar verildi.
