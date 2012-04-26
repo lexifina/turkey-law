@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4199 E. , 2012/4413 K.
+
+"İçtihat Metni"Vahim nitelikte silah bulundurma suçundan sanık ...'nin yapılan yargılanması sırasında; Diyadin Asliye Ceza Mahkemesiyle Erzurum 4. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 4. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyadin Asliye Ceza Mahkemesinin 15/12/2011 gün ve 2011/143 E. 2011/248 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
