@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4812 E. , 2012/4426 K.
+
+"İçtihat Metni"Terör örgütüne üye olmak suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Çocuk Ağır Ceza Mahkemesiyle ... 6. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Çocuk Ağır Ceza Mahkemesinin 18/10/2011 gün ve 2011/248 E. 2011/308 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
