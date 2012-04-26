@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/5218 E. , 2012/7375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Sig. Anonim Şirketi ve diğerleri aleyhine 13/11/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/11/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... Yemek Gıda Temizlik İnş. San. Tic. Ltd. Şti. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, trafik kazası nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı ... Yemek Gıda Lt. Şti. tarafından temyiz olunmuştur.
+Davacının dava konusu yaralanması nedeniyle uğradığı sürekli işgücü kaybının belirlenmesi amacıyla ... Üniversitesi ... Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı'ndan alınan 03/02/2010 günlü rapora davalının itiraz ettiği gözetilerek, 2659 sayılı Adli Tıp Kurumu Yasası'nın 16/II-c maddesi gereğince, meslekte kazanma gücü kaybı konusunda bilimsel ve teknik görüşlerini bildirmekle görevli Adli Tıp Kurumu 3. İhtisas Kurulu'ndan alınacak raporla davacının iş göremezlik oranı belirlenerek, iş göremezlik zararının buna göre hesaplanması gerekir.
+Yerel mahkemece açıklanan yön gözetilmeden, eksik incelemeyle karar verilmiş olması doğru olmadığından, kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/04/2012 gününde oybirliğiyle karar verildi.
