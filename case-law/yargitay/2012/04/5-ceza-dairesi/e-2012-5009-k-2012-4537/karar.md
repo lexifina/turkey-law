@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5009 E. , 2012/4537 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Gölhisar Asliye Ceza Mahkemesiyle Fethiye 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fethiye 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölhisar Asliye Ceza Mahkemesinin 21/02/2011 gün ve 2011/33 E. 2011/32 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
