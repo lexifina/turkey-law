@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15452 E. , 2012/4785 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak bozma üzerine Erzurum 1. Ağır Ceza Mahkemesinden verilen 22.06.2009 gün ve 2008/93 Esas, 2009/249 sayılı Kararın Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükümlü ... ile iştiraken aynı suçu işleyen hükümlü ...'in 26.09.2005 günlü uyarlama hükmünün temyizi ile bu sanık hakkkında kurulan hükmün Yargıtay Yüksek 8. Ceza Dairesinin 08.07.2008 tarihli bozma kararı üzerine mahkemece bu sanık hakkında kurulan hükmün hükümlü ...'a da sirayet ettirerek hüküm kurulduğu gözetilmekle gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre 5237 sayılı TCK.nın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan, hükümlü müdafiin temyiz itirazlarının reddiyle kararın ONANMASINA, 26.04.2012 tarihinde oybirliğiyle karar verildi.
