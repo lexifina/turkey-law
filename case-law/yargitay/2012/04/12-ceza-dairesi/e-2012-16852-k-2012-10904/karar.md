@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/16852 E. , 2012/10904 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Taksirle ölüme sebep olma suçundan sanıklar ... ve ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 85/1. 62/1. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmalarına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince söz konusu hükümlerin açıklanmasının geri bırakılmasına dair Çatalca Asliye Ceza Mahkemesinin 28/04/2011 tarihli ve 2007/15 esas, 2011/273 sayılı kararına karşı yapılan itirazın reddine ilişkin Silivri Ağır Ceza Mahkemesinin 20/06/2011 tarihli ve 2011/610 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre; suça konu olayda sanığın katılanların zararını gidermediğinin anlaşılması karşısında 5271 sayılı Kanunun 231. maddesinin uygulanması için gerekli şartların mevcut olmadığı cihetle, itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 16.12.2011 gün ve 264449 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 02.02.2012 gün ve 2012/2643 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Silivri Ağır Ceza Mahkemesinin 20.06.2011 tarih ve 2011/610 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.04.2012 tarihinde oybirliğiyle karar verildi.
