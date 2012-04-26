@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/8871 E. , 2012/10946 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Tüm sanıklar hakkında; 5271 sayılı CMK'nın223/2-e maddesi uyarınca beraat.
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+25/04/2012 günü UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanık ...'in hükümden sonra 19/05/2009 tarihinde öldüğü anlaşılmakla, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca bu sebeple BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanığın ölmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nın 64. maddesi uyarınca DÜŞMESİNE,
+Sanıklar ..., ..., ... ve ...'e isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 74/2 maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2 maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4 maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, zamanaşımını kesen en son neden sanıkların sorguları olup, sanık ... ve ... için 13.06.2006 ... için 03.07.2006, ... için 18.04.2006 olan sorgu tarihlerinden karar tarihine kadar zamanaşımını kesen başka bir neden bulunmadığı ve CMK'nın 223/9. maddesindeki koşullarında oluşmadığı anlaşılmakla, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden,
+hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
