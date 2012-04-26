@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4889 E. , 2012/4519 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; İzmir 3. Asliye Ceza Mahkemesiyle Bismil Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bismil Asliye Ceza Mahkemesinin 14/03/2011 gün ve 2011/121 E. 2011/325 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
