@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4911 E. , 2012/4500 K.
+
+"İçtihat Metni" Dolandırıcılık, sahtecilik suçlarından sanık ... ile diğer sanıkların yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 6/1. maddesine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 17/01/2012 gün ve 2011/461 E. 2012/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
