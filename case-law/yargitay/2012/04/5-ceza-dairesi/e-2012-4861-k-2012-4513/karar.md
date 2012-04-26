@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4861 E. , 2012/4513 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...'in yapılan yargılanması sırasında; Alaşehir Ağır Ceza Mahkemesi ve Alaşehir Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Alaşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Sulh Ceza Mahkemesinin 25/01/2011 gün ve 2010/1036 E. 2011/62 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
