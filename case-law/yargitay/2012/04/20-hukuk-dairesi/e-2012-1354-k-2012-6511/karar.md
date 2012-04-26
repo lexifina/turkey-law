@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/1354 E. , 2012/6511 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm Hazine ve Orman Yönetimi vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Hükme dayanak alınan 01/09/2011 tarihli raporu düzenleyen orman bilirkişiler kurulu, raporlarında: 1958 tarihli memleket haritasını uyguladıkları halde, 1969 ilâ 1970'li yıllara ait hava fotoğrafından söz etmektedirler. Bu nedenle, öncelikle 1958 yılı memleket haritasının hazırlanmasına esas olunan hava fotoğrafları ile 1969 ilâ 1970'li yıllara ait hava fotoğraflarından elde edilen daha sonraki tarihli memleket haritası getirtildikten sonra, dosya bilirkişiler kuruluna verilerek, dava konusu taşınmazlar ile yakın çevre komşu parselleri de birlikte gösterecek şekilde aşağıda belirtilen yöntemle uygulama yapılmalıdır. Bu nedenle;
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek;
+A) Keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine ablike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi,
+B) Yine değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 26/04/2012 günü oybirliği ile karar verildi.
