@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4859 E. , 2012/4502 K.
+
+"İçtihat Metni" Dolandırıcılık, özel belgede sahtecilik suçlarından sanık ... ve diğer sanıkların yapılan yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesi ile Gebze 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 5. Asliye Ceza Mahkemesinin 21/11/2011 gün ve 2011/724 E. 2011/816 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
