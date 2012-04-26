@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5016 E. , 2012/4525 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...'in yapılan yargılanması sırasında; Hafik Sulh Ceza Mahkemesiyle Şişli 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hafik Sulh Ceza Mahkemesinin 24/07/2007 gün ve 2007/21 E. 2007/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
