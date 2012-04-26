@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4268 E. , 2012/4419 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanık ...'nun yapılan yargılanması sırasında; Muğla 2. Asliye Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Asliye Ceza Mahkemesinin 17/10/2011 gün ve 2011/353 E. 2011/366 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
