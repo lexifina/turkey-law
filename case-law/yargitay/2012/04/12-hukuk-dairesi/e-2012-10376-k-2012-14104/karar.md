@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/10376 E. , 2012/14104 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+HMK.nun 323. maddesinde avukatlık ücreti, yargılama giderleri arasında sayılmıştır. Aynı Yasanın 330. maddesinde de, yargılama gideri olarak hükmolunan avukatlık ücretinin ancak "yargılamanın tarafları" arasında geçerli olacağı belirtilmiştir.1136 Sayılı Avukatlık Yasası'nın 164/son maddesinde ise; "dava sonunda, kararla tarifeye dayanılarak karşı tarafa yüklenecek vekalet ücreti avukata aittir" hükmüne yer verilmiştir. Bu hüküm vekil ile müvekkil arasında çıkacak ve iç ilişkiden kaynaklanan uyuşmazlıkları düzenlemek amacıyla öngörülmüştür. (HGK'nun 07.04.2004 tarih ve 2004/12-213 E., 2004/215 K. sayılı kararı).
+Aynı maddenin son cümlesinde; "bu ücret, iş sahibinin borcu nedeniyle takas ve mahsup edilemez, haczedilemez" hükmü yer almaktadır. Bu durumda, ilamda şikayetçi belediye başkanlığı lehine hükmedilen avukatlık ücretinin, onun borcundan dolayı haczedilmesi yasanın anılan hükmüne aykırı olup, istemin kabulü yerine reddine karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 26.04.2012 gününde oybirliğiyle karar verildi.
