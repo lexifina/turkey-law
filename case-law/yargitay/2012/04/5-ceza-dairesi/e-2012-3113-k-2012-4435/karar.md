@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3113 E. , 2012/4435 K.
+
+"İçtihat Metni"5682 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle Van 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 04/02/2011 gün ve 2011/275 E. 2011/142 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 1. Sulh Ceza Mahkemesi yerine kurulan İstanbul 20. Sulh Ceza Mahkemesine gönderilmesi için
+Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
