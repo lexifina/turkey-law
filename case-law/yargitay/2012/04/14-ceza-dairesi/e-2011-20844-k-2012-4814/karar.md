@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20844 E. , 2012/4814 K.
+
+"İçtihat Metni"
+Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Siirt Sulh Ceza Mahkemesinden verilen 11.01.2008 gün 2007/199 Esas, 2008/29 sayılı hükme karşı yapılan temyizin müştekinin zarar görmediğinden bahisle reddine dair aynı esas ve karar üzerinden mahkemece verilen 21.02.2008 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin usulüne uygun olarak davaya katılmadığı gibi doğrudan zarar da görmemesi nedeniyle katılma ... da olmaması karşısında mahkemece verilen temyiz isteminin reddine ilişkin karar usul ve kanuna uygun olduğundan bu karara karşı müşteki vekilinin temyiz itirazlarının reddiyle Ek Kararın ONANMASINA 26.04.2012 tarihinde oybirliğiyle karar verildi.
