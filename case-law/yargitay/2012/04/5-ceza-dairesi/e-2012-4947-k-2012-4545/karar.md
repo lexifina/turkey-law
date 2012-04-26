@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4947 E. , 2012/4545 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, Ceza infaz kurumunda yasak eşya bulundurma suçlarından sanık ...'nun yapılan yargılanması sırasında; Oltu Ağır Ceza Mahkemesiyle Oltu Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Oltu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Oltu Ağır Ceza Mahkemesinin 11/03/2011 gün ve 2011/4 E. 2011/14 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
