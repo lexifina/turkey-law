@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20871 E. , 2012/4815 K.
+
+"İçtihat Metni"
+Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ünye Sulh Ceza Mahkemesinden verilen 18.03.2009 gün ve 2008/454 Esas, 2009/212 Karar sayılı hükme karşı yapılan temyizin kesin olduğundan bahisle reddine dair mahkemece aynı esas ve karar üzerinden verilen 28.05.2009 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tayin olunan cezanın miktar ve türüne göre hükmün, 14.07.2004 gün ve 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305/1. maddesi gereğince kesin nitelikte olup temyizi mümkün bulunmadığından, usul ve kanuna uygun olan sanık müdafiin temyiz talebinin reddiyle Ek Kararın ONANMASINA, 26.04.2012 tarihinde oybirliğiyle karar verildi.
