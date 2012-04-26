@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4855 E. , 2012/4515 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Burdur Ağır Ceza Mahkemesi ile Çavdır Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çavdır Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 15/02/2012 gün ve 2012/32 E. 2012/47 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
