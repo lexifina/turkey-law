@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/3056 E. , 2012/4430 K.
+
+"İçtihat Metni"Suçtan kaynaklanan mal varlığı değerlerini aklama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 8. Asliye Ceza Mahkemesi ile İstanbul 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 8. Asliye Ceza Mahkemesinin 31/05/2011 gün ve 2007/687 E. 2011/376 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
