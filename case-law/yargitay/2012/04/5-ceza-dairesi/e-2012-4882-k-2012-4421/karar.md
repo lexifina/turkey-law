@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4882 E. , 2012/4421 K.
+
+"İçtihat Metni"Ruhsatsız silahla yaralama suçundan sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 2. Ağır Ceza Mahkemesinin 11/05/2010 gün ve 2010/220 E. 2010/249 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
