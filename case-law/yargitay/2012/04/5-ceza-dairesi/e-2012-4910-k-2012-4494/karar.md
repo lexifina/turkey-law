@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4910 E. , 2012/4494 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İzmir 4. Sulh Ceza Mahkemesi ile İzmir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçlarn niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İzmir 2. Ağır Ceza Mahkemesinin 10/02/2011 gün ve 2011/61 E. 2011/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
