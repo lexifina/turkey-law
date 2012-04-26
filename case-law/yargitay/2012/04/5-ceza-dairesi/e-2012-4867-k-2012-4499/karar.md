@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4867 E. , 2012/4499 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Sivas 2. Ağır Ceza Mahkemesi ile Şarkışla Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şarkışla Asliye Ceza Mahkemesinin 22/12/2011 gün ve 2011/204 E. 2011/268 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
