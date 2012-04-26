@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5008 E. , 2012/4530 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Silivri 1. Asliye Ceza Mahkemesi ile Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Silivri Ağır Ceza Mahkemesinin itiraz üzerine verdiği 07/02/2012 gün ve 2012/75 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 1. Asliye Ceza Mahkemesinin 15/03/2011 gün ve 2010/93 E. 2011/48 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
