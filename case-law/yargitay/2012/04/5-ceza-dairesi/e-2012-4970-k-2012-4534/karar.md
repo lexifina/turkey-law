@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4970 E. , 2012/4534 K.
+
+"İçtihat Metni" Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sincan 3. Sulh Ceza Mahkemesiyle Sincan 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 3. Sulh Ceza Mahkemesinin 15/12/2011 gün ve 2011/825 E. 2011/1295 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2012 tarihinde oybirliğiyle karar verildi.
