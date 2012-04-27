@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2012/1740 E. , 2012/6994 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İSTANBUL 4.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Dava, faydalı model belgesinin hükümsüzlüğü istemine ilişkindir. Mahkemece yukarda tarih ve numarası verilen karar ile davanın kabulüne, davalı adına kayıtlı iki ayrı faydalı model belgesinin hükümsüzlüğüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiş olmakla dosya Dairemize gönderilmiş olup, bu aşamada yerel mahkemenin 02/04/2012 tarihli yazısı ekinde gönderilen 29/03/2012 tarihli müşterek imzalı dilekçe ile taraf vekillerinin varılan bir anlaşmadan söz ederek karşılıklı olarak davadan ve temyiz isteminden feragat ettiklerini bildirdikleri gözlenmiş olmakla, dosya re'sen ele alındı, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin dosyaya ekli vekaletnamesinin incelelenmesinde HMK'nun 74.maddesine uygun biçimde davadan feragat için özel olarak yetkilendirilmiş olduğu gözlenmiş, bu durumda davacı vekilinin davadan feragate ilişkin beyanının HMK'nun 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte bulunduğu anlaşılmış olmakla, Yargıtay İBK'nun 11/04/1940 gün ve 70 sayılı ve HGK'nun 21/11/1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, bozma sebep ve mahiyetine göre davalı vekilinin temyiz isteminden feragati ile ilgili bir karar verilmesine yer olmadığına, ödediği temyiz peşin harcının isteği halinde temyiz edene iadesine, 27/04/2012 tarihinde oybirliğiyle karar verildi.
