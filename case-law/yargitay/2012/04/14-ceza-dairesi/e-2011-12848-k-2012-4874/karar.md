@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/12848 E. , 2012/4874 K.
+
+"İçtihat Metni"
+Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçtan kurulan hükmün açıklanmasının geri bırakılmasına dair Manisa 1. Ağır Ceza Mahkemesinden verilen 27.10.2009 gün ve 2009/360 Esas, 2009/489 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müsadereye ilişkin kararın asıl karara bağlı güvenlik tedbiri mahiyetinde olduğu ve bu karar yönünden de hükmün açıklanmasının geri bırakılmasına karar verildiği gözetilerek yapılan incelemede;
+Sanık hakkında atılı suçtan verilen mahkûmiyet hükmünün açıklanmasının geri bırakılmasına dair karar, 5271 sayılı CMK.nın 231/12. maddesi karşında itiraza tabî olup temyizi mümkün bulunmadığı ve sanığın itirazının merciince değerlendirilip bir karar verildiği anlaşıldığından, hüküm tarihinden sonra 22.07.2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun geçici 2. maddesindeki başvuru imkanı da nazara alınarak; incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2012 tarihinde oybirliğiyle karar verildi.
