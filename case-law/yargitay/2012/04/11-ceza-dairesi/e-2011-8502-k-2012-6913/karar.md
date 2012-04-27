@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/8502 E. , 2012/6913 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul yasasına muhalefet
+HÜKÜM : 1-1999, 2000 yıllarında işlendiği iddia edilen suçlar yönünden; ortadan kaldırma kararı.
+2-2001 yılında işlendiği iddia edilen suç yönünden; mahkumiyet
+3-2002 yılında işlendiği iddia edilen suç yönünden; beraat kararı
+
+Cumhuriyet savcısının katılma kararının verildiği celsede hazır bulunduğu ve bir itirazda bulunmadığının anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+1-5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “1999-2000 takvim yıllarında vergi usul yasasına muhalefet” suçlarının kanunda öngörülen cezalarının türü ve üst sınırı itibariyle tabi oldukları ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, suç tarihlerinden hüküm tarihine kadar gerçekleştiğinden, kamu davasının zamanaşımı nedeniyle düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-2001 ve 2002 takvim yıllarında “vergi usul yasasına muhalefet” suçları ile ilgili kurulan hükme yönelen temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2001 ve 2002 takvim yıllarında vergi usul yasasına muhalefet" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27/04/2012 gününde oybirliği ile karar verildi.
