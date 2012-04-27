@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3687 E. , 2012/4865 K.
+
+"İçtihat Metni"
+Adam kaldırmak suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; eyleminin nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarını oluşturduğunun kabulü ile mahkûmiyetine dair hükmün kişiyi hürriyetinden yoksun kılma suçu yönünden bozulması üzerine Manisa 1. Ağır Ceza Mahkemesinden verilen 14.05.2009 gün ve 2009/67 Esas, 2009/258 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2012 tarihinde oybirliğiyle karar verildi.
