@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2011/30306 E. , 2012/14205 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece karar tarihinde yürürlükte olan ve uygulanması gereken, 27774 sayılı ve 03.12.2010 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren Avukatlık Ücret Tarifesinin İcra ve İflas Müdürlükleri İle İcra Mahkemelerinde Ücret başlıklı 11. maddesinin 3. fıkrasında; "İcra mahkemelerinde duruşma yapılırsa tarife gereğince ayrıca avukatlık ücreti hükmedileceği" düzenlenmiştir. Şu kadar ki bu ücret, tarifenin ikinci kısmının ikinci bölümünün iki ve üç sıra numaralarında gösterilen iş ve davalarla ilgili hukuki yardımlara ilişkin olup, tarifenin üçüncü kısmına göre belirlenecek avukatlık ücretinin bu sıra numaralarında yazılı miktarları geçemeyeceği belirtilmiş ve ekli tarifenin 2. kısım 2. bölüm 3. sırasında, icra mahkemesinde takip edilen dava ve duruşmalı işlerde 360,00 TL maktu vekalet ücretine hükmedileceği belirlenmiştir.
+Bu durumda mahkemece hüküm tarihinde yürürlükte bulunan ve yukarıda belirlenen avukatlık ücret tarifesine göre, borçlu lehine 360,00 TL maktu vekalet ücreti takdiri yerine 10.342,00 TL nispi vekalet ücreti takdiri doğru görülmemiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 27/04/2012 gününde oybirliğiyle karar verildi.
