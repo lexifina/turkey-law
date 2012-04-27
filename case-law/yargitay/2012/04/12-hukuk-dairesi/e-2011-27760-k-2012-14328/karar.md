@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2011/27760 E. , 2012/14328 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Genel haciz yolu ile ilamsız icra takiplerinde ödeme emrine karşı borçlu süresi içinde icra dairesine vereceği itiraz dilekçesi ile münhasıran icra dairesinin yetkisine itiraz edebileceği gibi, esasla birlikte yetkiye itirazda bulunabilir. Borçlu yalnız yetki itirazında bulunmuş ise alacaklı icra mahkemesinden İİK'nun 50/2. maddesi uyarınca itirazın kaldırılmasını talep eder. İtirazın kaldırılması isteminde ispat yükü alacaklıda olup, yetki itirazının haksız olduğunu İİK'nun 68/1. maddesinde sayılan belgelerle ispat etmek zorundadır.
+Somut olayda, alacaklı, borçlu hakkında enerji verimliliği hizmet sözleşmesine dayalı olarak ilamsız icra takibi başlatmış olup, borçlu ise süresi içerisinde icra dairesinde takip dayanağı sözleşmeye, sözleşmedeki imzaya dair esas hakkındaki itirazları ile birlikte yetki itirazında bulunmuş ve yetkili icra dairesinin borçlu şirket merkezinin bulunduğu Konya icra müdürlüğü olduğunu ileri sürmüştür.
+Alacaklının İcra Mahkemesine başvurarak borca ve yetkiye yönelik itirazın kaldırılmasını istediği, mahkemece yetki itirazının kaldırılmasına karar verildiği görülmüştür.
+Takip dayanağı sözleşme borçlu tarafından kabul edilmediğine göre ispat yükü kendisinde olan alacaklının, yetkiye yönelik itirazın haksızlığını İİK'nun 68/1. maddesinde yazılı belgelerle ispatlayamaması nedeniyle, yetki itirazının kaldırılması talebinin reddi yerine kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 27.04.2012 gününde oybirliğiyle karar verildi.
