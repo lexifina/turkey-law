@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/8268 E. , 2012/6926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Şişli 3. Asliye Ceza mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 765 sayılı TCK.nun 102/4,104/2 ve CMK.nun 223/8. maddeleri uyarınca Düşme
+
+Sanığa yüklenen sahte fatura kullanmak suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, sahte olduğu iddia olunan faturaların katma değer vergisinde kullanılması nedeniyle suçun işlendiği 26.01.2002 tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden, suç tarihinin belirlenmesinde hata sonucu zamanaşımının gerçekleştiğinden bahisle kamu davasının düşürülmesine karar verilmesi yasaya aykırı olup katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak anılan olağanüstü zamanaşımı süresinin temyiz incelemesinde dolduğu ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.04.2012 gününde oybirliğiyle karar verildi.
