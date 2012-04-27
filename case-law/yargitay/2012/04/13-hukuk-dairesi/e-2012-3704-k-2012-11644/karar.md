@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/3704 E. , 2012/11644 K.
+
+"İçtihat Metni"
+
+Dava, taraflar arasındaki 11/02/2008 tarihli gayrimenkul satış ve takas protokolünün feshinden kaynaklanmakta olup, asıl davada talep, sözleşmenin feshi nedeni ile daire içerisine yapılan imalatlar ile ve gayrimenkullerin devir giderleri ile takas edilen tarlanın değer kaybından kaynaklanan tazminat isteğine ilişkin olup, birleşen karşı davada ise talep, feshedilen sözleşme gereğince devri yapılan taşınmazın davalı-Karşı davacı adına olan tapusunun iptali ile davacı ... adına adına tapuya kayıt ve teciline karar verilmesine ilişkindir. Mahkemece yapılan yargılama neticesinde; tazminat isteğinin kısmen kabulüne, birleşen dosyadan açılan tapu iptal ve tescil isteğinin kabulüne karar verilmiş, karar tazminat davasının davacısı tarafından tazminat miktarına ve Tapu iptal talepli karşı davanın reddi gerektiğine hasren, birleşen dosya davacısı tarafından ise tazminat isteğine hasren temyiz edilmiştir. Davanın açıklanan bu nitelendirmesine göre, Kararın temyiz incelemesi görevi Yargıtay 1. Hukuk Dairesine aittir. Ancak aynı dairece de görevsizlik kararı verildiğinden dosyanın 1.Başkanlığına gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Birinci Başkanlığına GÖNDERİLMESİNE, 27.4.2012 gününde oybirliğiyle karar verildi.
