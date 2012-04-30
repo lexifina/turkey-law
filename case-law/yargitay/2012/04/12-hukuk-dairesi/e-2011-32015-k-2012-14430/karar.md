@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2011/32015 E. , 2012/14430 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 134/2. maddesinde ihalenin feshini isteyebilecek kişiler arasında tapu sicilindeki ilgililer de gösterilmiştir. Yasa koyucu tapu sicilindeki ilgilinin dava açma hakkı olduğunu belirleyerek bu konuda anılan hüküm dışında bir kısıtlamaya yer vermemiştir. Türk Medeni Kanunu'nun 733/l. maddesine göre cebri artırmalarda önalım hakkı da kullanılamayacağına göre, payı satış konusu olmayan diğer paydaşa fesih isteme hakkının tanınması gerekir. Şikayetçi şirket ihale konusu taşınmazda %52 oranda pay sahibi olup, onun payı satılmasa dahi, diğer pay sahibiyle ilgili ihalenin feshini istemesi anılan madde hükmüne göre mümkündür. Yerleşik Yargıtay uygulaması da bu yönde olup, mahkemece şikayetin esası incelenerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 30/04/2012 gününde oybirliğiyle karar verildi.
