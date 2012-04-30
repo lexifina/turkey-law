@@ -1,0 +1,17 @@
+(Kapatılan)14. Hukuk Dairesi 2012/4866 E. , 2012/6126 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 29.03.2010 gününde verilen dilekçe ile zorunlu su irtifakı kurulması ve elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 27.01.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı 451 parsel sayılı taşınmazını sulamak için davalı ... adına kayıtlı 450 parsel sayılı taşınmazdan mecra hakkı tesis edilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece; davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+Türk Medeni Kanununun 744. maddesi uyarınca “Her taşınmaz maliki, uğrayacağı zararın tamamının önceden ödenmesi koşuluyla su yolu, kurutma kanalı, gaz ve benzerlerine ait boruların, elektrik hat ve kablolarının, başka yerden geçirilmesi olanaksız veya aşırı ölçüde masraflı olduğu takdirde, kendi arazisinin altından veya üstünden geçirilmesine katlanmakla yükümlüdür.” Ancak, mecra geçirilmesini düzenleyen 744. maddeyi tek başına düşünmemek, yasanın “zorunlu su” başlıklı 761. maddesi ile birlikte ele almak gerekir. Bu hüküm de; “Evi, arazisi veya işletmesi için gerekli sudan yoksun olup, bunu aşırı zahmet ve gidere katlanmaksızın başka yoldan sağlayamayan taşınmaz maliki, komşusundan, onun ihtiyacından fazla olan suyu tam bir bedel karşılığında almasını sağlayacak bir irtifak kurulmasını isteyebilir. Zorunlu su irtifakının kurulmasında öncelikle kaynak sahibinin menfaati gözetilir…” şeklindedir.
+Zorunlu su mecra irtifakı kurulmasına ilişkin istemlerde; isteği öne süren kişinin zorunlu su mecra hakkı kurulmasına ihtiyacı olup olmadığının saptanması, taşınmazının bu ihtiyacını karşılama olanağı olup olmadığı hususunun açıklığa kavuşturulması, su ihtiyacı varsa bunu kendisinin aşırı zahmet ve gidere katlanarak başka yoldan sağlayıp sağlamayacağının araştırılması, bütün bunların yanında da zorunlu su irtifakı kurulacak kaynak sahibinin menfaatinin gözetilip gözetilmediği hususları üzerinde durulması gerekmektedir. O yüzden bu tür davalarda zorunlu su irtifakı kurulacak güzergâhtaki bütün taşınmaz malikleri ile kaynak sahibi davada taraf olarak yer almalıdır. Çünkü bu tür irtifakın da kesintisizlik ilkesine göre tesisi gerekir. Ayrıca mecranın niteliği, nasıl ve hangi araçlarla geçirileceği de belirlenerek kararda gösterilmelidir.
+Diğer taraftan, irtifak hakkının bedeli, taşınmazların niteliğine göre uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak saptanmalı ve bedel hükümden önce mahkeme veznesine depo ettirilmelidir.
+Bu tür davaların niteliği gereği de, yargılama giderleri davacı üzerinde bırakılmalıdır.
+Bu genel açıklamalardan sonra somut olaya gelince; mahkemece yapılan araştırma ve incelemeler hüküm kurmaya elverişli değildir. Dairemizin yukarıda belirtilen ilkeleri doğrultusunda gerekli araştırma ve incelemeler yapılarak sonucuna göre bir karar verilmesi gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine, 30.04.2012 tarihinde oybirliği ile karar verildi.
