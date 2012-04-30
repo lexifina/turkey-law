@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5407 E. , 2012/4572 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesi ile ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 20/12/2011 gün ve 2010/295 E. 2011/491 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
