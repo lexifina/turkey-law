@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/15508 E. , 2012/7287 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki çerçevesinde teminat olarak verilen senedin, mal teslimi gerçekleşmemesi nedeniyle bedelsiz kalmasına rağmen davalı tarafından takibe konulduğunu bildirerek senet nedeniyle borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, senedin teminat senedi olmadığını, davacının müvekkiline borcunu ödemediğinden takip başlatıldığını bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna göre; senette yer alan “teminattır” ibaresinin karalanmış olduğu, ancak TTK.’nün 660. maddesi gereğince yapılan bu değişikliğin borçlunun imzası yahut parafını taşımaması sebebiyle geçerlilik arz etmediği, ancak “teminattır” biçimindeki açıklamanın, neyin teminatı olduğunu açıkça belirtmediğinden, anılan senedin teminat senedi olduğunun kabulüne yeterli olmadığı, davacının, senedin taraflar arasındaki varlığı iddia edilen sözleşmeye uygun olarak doldurulmadığını yazılı delille ispatlayamadığı, ancak davalı lehdarın, senedin ticari defterlerinde yazılı alacağı karşılamak üzere düzenlendiğini beyan ettiğinden, senedin yalnızca davalının kendi ticari defterlerinde alacaklı olduğu tespit edilen miktarı karşılayacak ölçüde alacak hakkını içerdiğinin kabul edilebileceği gerekçeleriyle davanın kısmen kabulü ile davacının dava konusu bono nedeniyle 75.785.39 TL. borçlu olmadığının tespitine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.04.2012 gününde oybirliğiyle karar verildi.
