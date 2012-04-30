@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5418 E. , 2012/4578 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...' ile diğer sanıkların yapılan yargılanmaları sırasında; İstanbul 48. Asliye Ceza Mahkemesiyle Büyükçekmece 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 48. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 5. Asliye Ceza Mahkemesinin 13/05/2011 gün ve 2011/820 E. 2011/138 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
