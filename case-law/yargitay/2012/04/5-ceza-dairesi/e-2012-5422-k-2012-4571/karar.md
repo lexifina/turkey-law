@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5422 E. , 2012/4571 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Boğazlıyan Ağır Ceza Mahkemesiyle Boğazlıyan Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boğazlıyan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boğazlıyan Sulh Ceza Mahkemesinin 22/12/2011 gün ve 2011/120 E. 2011/484 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
