@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2012/7699 E. , 2012/6736 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin İş Bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı taktirde, "Yargıtay Kanunu" nun 14'ncü maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, 3402 sayılı Yasanın 41. Maddesinin uygulanması işlemine ilişkin olup belirgin şekilde 14'ncü maddenin kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay 16. Hukuk Dairesinin işbölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 16. Hukuk Dairesine GÖNDERİLMESİNE, 30/04/2012 gününde oybirliğiyle karar verildi.
