@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/2907 E. , 2012/7546 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... Giyim San.-... arasındaki dava hakkında ... İş Mahkemesinden verilen ... günlü ve .../... sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hüküm, davalılardan...'a tebliğ edilmiş ise de, kendisini bir vekil ile temsil ettirdiği anlaşılan ve dosyada ilgili vekilin istifa ettiği veya azledildiğine dair bir bilgi de bulunmayan, aleyhine hüküm kurulan adı geçen davalı hakkındaki gıyabi hükmün, vekil vasıtası ile takip edilen işlerde tebligatın vekile yapılacağına dair Tebligat Kanununun 11. maddesi gereği vekile yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 30.4.2012 gününde oybirliğiyle karar verildi.
