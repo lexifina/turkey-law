@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/4951 E. , 2012/7609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... vd. aleyhine 16/06/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; zamanaşımı nedeniyle davanın reddine dair verilen 19/01/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz olunmuştur.
+Dava konusu zararlandırıcı eylem 18/10/2004 tarihinde meydana gelmiş olup, dava ise 16/06/2010 tarihinde ikame edilmiştir. Mahkemece, fail davalının eyleminin TCK'nun 455/1. maddesi kapsamında bulunduğu ve TCK'nun 102/4. maddesi gereğince de ceza davası zamanaşımı süresinin 5 yıl olduğu gerekçesiyle yazılı biçimde karar verilmiştir. Dava tarihi itibariyle fail davalı hakkındaki ceza davası derdesttir. Davacılar, ceza davasına müdahil olarak şahsi hak isteminde bulunabileceklerine göre uzamış ceza davası zamanaşımı süresinin dolduğundan söz edilemez. Şu durumda, uyuşmazlığın esasının çözümlenmesi gerekir. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 30/04/2012 gününde oybirliğiyle karar verildi.
