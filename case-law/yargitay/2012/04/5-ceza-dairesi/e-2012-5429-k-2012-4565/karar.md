@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5429 E. , 2012/4565 K.
+
+"İçtihat Metni"Açığa imzanın kötüye kullanılması suçundan sanık ...'nun yapılan yargılanması sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 12. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Sulh Ceza Mahkemesinin 19/09/2011 gün ve 2010/1470 E. 2011/1560 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
