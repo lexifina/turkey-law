@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/528 E. , 2012/7063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi(Sarıyer 1.As. CM)
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : 4811 sayılı Yasanın 14/1. maddesi gereğince kamu davasının ortadan kaldırılmasına dair karar
+
+4811 sayılı Yasanın 14. maddesinin 31.08.2002 tarihinden önce işlenen suçlara uygulanabileceği gözetilmeden yazılı şekilde kamu davasının anılan Yasa uyarınca ortadan kaldırılmasına karar verilmesi, yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen "defter ve belgeleri ibraz etmeme" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, 02.12.2005 olan sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 30.04.2012 gününde oybirliği ile karar verildi.
