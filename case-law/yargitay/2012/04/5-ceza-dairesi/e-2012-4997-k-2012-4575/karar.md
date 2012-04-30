@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4997 E. , 2012/4575 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Konya 1. Ağır Ceza Mahkemesi ile Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 17/02/2012 gün ve 2012/96 E. 2012/71 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
