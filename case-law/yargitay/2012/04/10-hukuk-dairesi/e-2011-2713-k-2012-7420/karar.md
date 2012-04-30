@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/2713 E. , 2012/7420 K.
+
+"İçtihat Metni"... adına ... ile ... adına Av. ... arasındaki dava hakkında ... Mahkemesinden verilen 22.12.2010 günlü ve ...sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 294 ve 297. maddelerindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalı ...’na yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 30.04.2012 gününde oybirliğiyle karar verildi.
