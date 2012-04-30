@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/2973 E. , 2012/7637 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... arasındaki dava hakkında .. verilen 02.11.2010 günlü ve ... sayılı hükmün, davacı Kurum vukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Aleyhine hüküm kurulan davalılardan ...’ın nüfus kaydı ilgili yerden celbedilip, öldüğünün anlaşılması durumunda, gıyabi hükmün mirasçılarına tebliği gerekir.
+2- Bu dosyada, davalılara evvelinden usulüne uygun tebligat yapılmadığından, gıyabi hükmün doğrudan 7201 sayılı Tebligat Kanunu’nun 35. maddesine göre tebliğinin usulsüz olduğu anlaşılmaktadır.
+Yukarıdaki bentte yazılı durum da araştırılarak, gıyabî hüküm, davalıların (ölü ise davalılardan ...’un mirasçılarına, zabıta marifetiyle araştırılıp tespit edilen adrese, adresi tespit edilemediğinde nüfus müdürlüğünde kayıtlı yerleşim yeri adresine, bunun da bulunamaması durumunda ilanen tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 30.04.2012 gününde oybirliğiyle karar verildi.
