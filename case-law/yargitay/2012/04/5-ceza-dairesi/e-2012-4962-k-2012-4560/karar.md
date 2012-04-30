@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4962 E. , 2012/4560 K.
+
+"İçtihat Metni"Bilişim sisteminin kullanılması suretiyle hırsızlık ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 4. Ağır Ceza Mahkemesiyle Ankara 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 22. Asliye Ceza Mahkemesinin 01/11/2011 gün ve 2010/545 E. 2011/610 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
