@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5155 E. , 2012/7058 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik, özel belgede sahtecilik
+HÜKÜM : Resmi Belgede Sahtecilik suçundan;5237 sayılı TCK'nun 66/1-e, 67/4,Dolandırıcılık ve Özel Belgede Sahtecilik suçlarından; 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince sanık hakkında açılan kamu davalarının zamanaşımı nedeni ile düşürülmesine dair,
+
+Katılan banka vekili, 18.02.2011 tarih ve 2000/6 Esas, 2011/10 Karar sayılı hükmü, 06.04.2011 tarihli temyiz dilekçesine sadece sanık ...’in ismi yazarak temyiz ettiğinden, temyizin kapsamına göre sanık ... hakkındaki hükme yönelik yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanık ...’e yüklenen “dolandırıcılık ve özel belgede sahtecilik” suçlarının yasada gerektiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı ile “resmi belgede sahtecilik” suçu yönünden ise suç tarihinden sonra 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suçun en son işlendiği 11.02.1999 tarihinden hüküm tarihine kadar gerçekleştiğinin gerekçeleri mahkemece dosya içeriğine uygun biçimde gösterilerek kabul ve takdir kılınmış olduğundan, katılan banka vekilinin kesici işlemler nedeniyle zamanaşımının gerçekleşmediğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 30.04.2012 gününde oybirliğiyle karar verildi.
