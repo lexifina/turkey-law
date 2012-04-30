@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5386 E. , 2012/4563 K.
+
+"İçtihat Metni"Yetkisiz kimsenin vesikada sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kangal Asliye Ceza Mahkemesiyle Sivas 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kangal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Ağır Ceza Mahkemesinin 08/03/2007 gün ve 2007/31 E. 2007/45 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
