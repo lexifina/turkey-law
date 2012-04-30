@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/3408 E. , 2012/4847 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1- Dava konusu Ilıca Köyü 374 parsel sayılı taşınmazın 1/1000 ölçekli uygulama imar planı içinde olup olmadığı, imar planı içinde ise tarihi, kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine mesafesi, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının Narlıca Belediye Başkanlığından,
+2- Dava konusu Ilıca Köyü 374 parsel sayılı taşınmazın değerlendirme tarihi olan 07.03.2011 tarihi itibariyle, bilirkişi kurulunca somut emsal olarak incelenen Çekmece Köyü 6521 parsel sayılı taşınmazın ise değerlendirmeye esas alınan satış tarihi (26.09.2001) itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise ne oranda düşüldüğünün belediye imar müdürlüğü ve tapu müdürlüğünden,
+3- Dava konusu taşınmazın ve somut emsal olarak alınan Çekmece Köyü 6521 parsel sayılı taşınmazın değerlendirme tarihi olan 2011 yılındaki emlak vergisine esas asgari m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2012 gününde oybirliğiyle karar verildi.
