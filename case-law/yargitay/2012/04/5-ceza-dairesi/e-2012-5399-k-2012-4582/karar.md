@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5399 E. , 2012/4582 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 2. Ağır Ceza Mahkemesi ile Menderes Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Menderes Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 2. Ağır Ceza Mahkemesinin 12/12/2011 gün ve 2011/357 E. 2011/334 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
