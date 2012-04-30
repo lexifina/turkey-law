@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2012/1400 E. , 2012/2894 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, icra takibine itirazın iptâli, takibin devamı ve %40 icra inkâr tazminatı istemiyle açılmış, mahkemece davanın kısmen kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle takibin 43.510,50 TL alacak üzerinden %27 oranında faiz uygulanarak devamına karar verilmiş ise de TC Merkez Bankasının avans işlemlerinde uygulanan faiz oranı sabit olmayıp avans faizinin değişen oranlar nazara alınarak ve %27 oranını geçmemek koşuluyla uygulanacağının tabiî bulunmasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İtirazın iptâli davası sonucu alacaklı yararına icra inkâr tazminatına hükmedilebilmesi için İİK'nın 67/II. maddesi uyarınca borçlunun takibe karşı yaptığı itirazın haksız olması ile birlikte alacağın da likit (muayyen) olması gerekir. Davada alacak yapılan yargılama ve alınan bilirkişi raporu ile saptandığından ortada likit bir alacağın varlığından sözedilemeyeceğinden davacının icra inkâr tazminatının reddi yerine kabulüne karar verilmesi doğru olmamış, karar bu yönden bozmayı gerektirmiş ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 Sayılı HMK'nın geçici 3. maddesinin yollamasıyla 1086 Sayılı HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrası 2. bendinde yer alan “takibin durması ve koşulların gerçekleşmesi dikkate alınarak 43.510,50 TL alacağın %40'ı oranında icra inkâr tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin hüküm fıkrasından çıkartılmasına, yerine “yasal koşulları oluşmadığından davacının %40 icra inkâr tazminatı talebinin reddine” cümlesinin yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 30.04.2012 gününde oybirliğiyle karar verildi.
