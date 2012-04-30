@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/1723 E. , 2012/7161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Zamanaşımı nedeniyle ortadan kaldırma
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin suça konu son faturanın KDV'de kullanılması nedeniyle 26.01.2003 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık hakkında, 2002 yılında sahte fatura kullandığından bahisle açılan kamu davasında yapılan yargılama neticesinde; suç tarihinin, suça konu son faturanın KDV' de kullanılması nedeniyle 26.01.2003 olduğu gözetilmeden, 31.08.2002 olduğu kabul edilerek dava zamanaşımı süresi dolduğundan bahisle yazılı şekilde kamu davasının ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002 takvim yılında sahte fatura kullanma” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.01.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.04.2012 gününde oybirliği ile karar verildi.
