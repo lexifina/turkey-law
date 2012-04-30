@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5390 E. , 2012/4581 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 3. Ağır Ceza Mahkemesi ile Şişli 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve İstanbul 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şişli 10. Asliye Ceza Mahkemesinin 14/06/2010 gün ve 2010/597 E. 2010/1019 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
