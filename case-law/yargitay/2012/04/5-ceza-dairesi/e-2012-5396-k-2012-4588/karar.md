@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5396 E. , 2012/4588 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve iftira suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tarsus 2. Asliye Ceza Mahkemesi ile Tarsus Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve 5271 sayılı CMK'nın 6/1. maddesine göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 29/12/2011 gün ve 2010/205 E. 2011/404 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
