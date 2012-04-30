@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5424 E. , 2012/4558 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Edremit 2. Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Burhaniye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/02/2012 gün ve 2012/241 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 2. Asliye Ceza Mahkemesinin 04/10/2011 gün ve 2008/270 E. 2011/413 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
