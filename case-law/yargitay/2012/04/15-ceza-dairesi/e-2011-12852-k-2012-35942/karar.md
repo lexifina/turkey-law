@@ -1,0 +1,18 @@
+(Kapatılan)15. Ceza Dairesi 2011/12852 E. , 2012/35942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık ... hakkında dolandırıcılık suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Sanığın adli sicil kaydında tekerrüre esas olabilecek Adıyaman 2. Asliye Ceza Mahkemesinin 2004/430 Esas ve 2004/580 Karar sayılı 23/12/2004 tarihinde verilmiş, 31.12.2004 tarihinde kesinleşmiş erteli cezasına ilişkin sabıkası bulunmasına rağmen tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK’nun 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde TCK.nun 61.maddesindeki ölçütlere göre gerekçe gösterilmeksizin alt sınırın üzerinde 1000 gün olarak tayin edilmesi;
+Adli para cezalarının 5083 sayılı Kanun'un 1.maddesi ile 01.01.2009 tarihinde yürürlüğe giren Bakanlar Kurulu'nun 04.04.2007 tarih ve 2007/11963 sayılı kararının 1.maddesi uyarınca Türk Lirası (TL) olarak belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılık aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden; TCK.nun 157.maddesi uyarınca kurulan hükümde yer olan "YTL" ibaresinin "TL" olarak değiştirilmesi ve 1000 gün adli para cezasının 5 gün olarak tayin edilmesi ve aynı Yasanın 168/1, 62.maddeleri uygulanması ile adli para cezasının 1 güne indirilmesi, aynı yasanın 50.maddesine göre sonuç adli para cezasının 20 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanıklar ..., ... ve ... hakkıda dolandırıcılık suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükümden sonra 08.02.2008 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK.un 231. maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan,diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. un 321. maddesi uyarınca BOZULMASINA, 30/04/2012 gününde oybirliğiyle karar verildi.
