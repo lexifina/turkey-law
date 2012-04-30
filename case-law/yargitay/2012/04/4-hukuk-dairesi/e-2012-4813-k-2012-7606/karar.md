@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/4813 E. , 2012/7606 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... Sağlık Eğt. Tur. Gıda Yay. İnş. Mak. San. İç ve Dış Tic. Ltd. Şti. tarafından, davalı ... aleyhine 25/02/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve karşılık davaların kısmen kabulüne dair verilen 02/02/2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda onama harcının 42.30 TL'sinin davalı-karşı davacı ...'e, 116.19 TL'sinin de temyiz eden davacı-karşı davalı ... Sağlık Eğt. Tur. Gıda Yay. İnş. Mak. San. İç ve Dış Tic. Ltd. Şti.'ne yükletilmesine, peşin alınan harçların bundan mahsubuna 26/04/2012 gününde oybirliğiyle karar verildi.
