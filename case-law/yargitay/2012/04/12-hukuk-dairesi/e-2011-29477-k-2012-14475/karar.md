@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2011/29477 E. , 2012/14475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular hakkında ... 1. İcra Müdürlüğü’nde bir adet çeke dayanılarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş, borçlu 31.05.2010 tarihli ... İcra Mahkemesi’ne başvurusunda takibin kesinleşmesinden önce takip dayanağı çekin zamanaşımına uğradığından bahisle takibin iptaline karar verilmesini istemiştir.
+Takip dosyasının incelenmesinde, borçlu, ... 1. İcra Daire’sinde yürütülen takibe yetki yönünden itiraz etmiş, ... İcra Mahkemesi’nin 12.10.2009 tarih ve 2009/245 Esas - 2009/237 Karar sayılı yetkisizlik kararı uyarınca alacaklı vekilinin 18.05.2010 tarihinde icra dosyasında gönderme talebinde bulunduğu, bu tarihlerde icra dosyasında başkaca herhangi bir işlem yapılmadığı görülmekle, TTK.nun 726/1. maddesindeki 6 aylık zamanaşımı süresi dolmuştur. Mahkemece gerçekleşen zamanaşımı nedeniyle, zamanaşımı itirazının kabülüne karar verilmesi gerekirken yanılgılı değerlendirme ile davanın reddine dair karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 30/04/2012 gününde oybirliğiyle karar verildi.
