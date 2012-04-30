@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/12272 E. , 2012/12174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik Enerjisi Hırsızlığı
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığa atılı elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. ve 104/2. maddelerine göre hesaplanan 7 yıl 6 aylık zamanaşımı süresinin, suç tarihi ve hüküm tarihi arasında gerçekleştiği gözetilmeden, sanık hakkındaki davanın zamanaşımı nedeniyle düşürülmesi yerine yazılı şekilde hüküm kurulması yasaya aykırı olup sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle BOZULMASINA, ancak, bu aykırılığın 1412 sayılı CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8. maddesi uyarınca zamanaşımı nedeniyle istem gibi DÜŞÜRÜLMESİNE, 30.04.2012 gününde oybirliğiyle karar verildi.
