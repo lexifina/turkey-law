@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15535 E. , 2012/4901 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Aksaray 1. Asliye Ceza Mahkemesinden verilen 18.09.2008 gün ve 2008/75 Esas, 2008/575 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığın yokluğunda verilen mahkûmiyet hükümlerini içerir gerekçeli kararın sanığın 24.06.2008 tarihinde beyan etiği “Yeni hisar Didim” adresi yerine soruşturma aşamasında beyan ettiği “Helvadere Kasabası” adresine çıkarılması karşısında, sanığın karardan haberdar olduğu 10.10.2008 günlü dilekçesinin eski hale getirme yoluyla süresinde yapılmış temyiz istemi niteliğinde olduğu kabul edilerek işin esasına yönelik inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 Karar sayılı ilamında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olup, manevi zararı kapsamadığı ve olayda da şikâyetçinin dosyaya yansıyan maddi bir zararının bulunmadığı gözetilmeden, 5271 sayılı CMK.nın 231. maddesinde öngörülen diğer koşullar tartışılarak hükmün açıklanmasının geri bırakılmasına yer olup olmadığına karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.04.2012 tarihinde oybirliğiyle karar verildi.
