@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/3572 E. , 2012/7515 K.
+
+"İçtihat Metni"... adına... ile ... aralarındaki dava hakkında ... verilen 24.12.2010 günlü ve ... sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1-... sayılı dosyasının celbi ile dosyasına eklendikten sonra,
+2-Eldeki davada, davalıya evvelinden usulüne uygun tebligat yapılamaması, 7201 sayılı Kanunun 35/son fıkrasına göre de uygun olmaması nedeniyle, davalı ...'a; bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun'un 3. maddesiyle değişik 7201 sayılı Kanunun 10/2. maddesine göre, yapılacak araştırma sonucu tespit edilirse adres kayıt sistemindeki bulunan son yerleşim yeri adresinde yöntemince; tespit edilemezse gazete ilanıyla, gıyabi hükmün tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra davacı Kurum vekilinin temyiz itirazlarının incelenmesine, 30.04.2012 gününde oybirliğiyle karar verildi.
