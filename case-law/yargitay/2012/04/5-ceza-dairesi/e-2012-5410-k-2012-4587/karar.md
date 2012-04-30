@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5410 E. , 2012/4587 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Gebze Ağır Ceza Mahkemesi ile Gebze 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Asliye Ceza Mahkemesinin 27/09/2011 gün ve 2011/342 E. 2011/1225 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
