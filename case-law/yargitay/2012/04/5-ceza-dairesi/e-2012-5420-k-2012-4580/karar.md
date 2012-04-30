@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5420 E. , 2012/4580 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik ve göçmen kaçakçılığı suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle Hatay 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi Yargı Çevresinde bulunan ... 2. Asliye Ceza Mahkemesi ile Hatay 3. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
