@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/2974 E. , 2012/7638 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-....2-... 3-... vasisi ... 4-... aralarındaki dava hakkında... verilen 22.09.2010 günlü ve ...ayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+1- Davalılardan ...’a ilişkin vesayet kararının, ilgili yerden celbedilip, dosya içine konulduktan;
+2- Davaya konu iş kazası sonucu ölen sigortalının hak sahiplerinden ... gelirden çıkıp-çıkmadığı, gelirden çıktığının anlaşılması durumunda yapılan fiili ödemeler Kurum’dan celbedilip, dosya içine konulduktan;
+3- Davalılardan aleyhine hüküm kurulan ... İşhanının yönetim kurulunun bulunmadığı belirtilmiş olup; Mahkemece, gıyabi hükmün, işhanı kat malikleri yerine, işhanı yöneticiliğine tebliği usulsüz olup; gıyabi hükmün, kazanın olduğu tarihteki kat malikleri belirlenerek, ilgililerine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 30.04.2012 gününde oybirliğiyle karar verildi.
