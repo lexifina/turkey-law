@@ -1,0 +1,22 @@
+(Kapatılan)14. Hukuk Dairesi 2012/4982 E. , 2012/6011 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı vekili tarafından, davalı aleyhine 04.03.2011 ve 09.06.2011 gününde verilen dilekçeler ile geçit hakkı tesisi istenmesi üzerine yapılan duruşma sonunda; davanın reddine, birleştirilen davanın kabulüne dair verilen 16.12.2011 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 1411 parsel sayılı taşınmazı lehine kuru dere yatağından veya 1412, 1413, 1414 ve 1542 parsel sayılı taşınmazlardan geçit hakkı kurulmasını istemiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, asıl davanın reddine, birleştirilen davanın kabulü ile 1411 parsel sayılı taşınmaz lehine, 1414 ve 1542 parsel sayılı taşınmazlardan geçit kurulmasına karar verilmiştir.
+Hükmü, 1414 parsel sayılı taşınmazın maliki davalı ... temyiz etmiştir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının usulüne uygun olarak davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın
+karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak Taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilecekse, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 maddesi uyarınca tapu siciline kaydı da gereklidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Yukarıda yapılan açıklamaların ışığında somut olaya gelince; geçit davalarında uygulanan fedakarlığın denkleştirilmesi ilkesi gereğince geçit kurulurken en kısa ve ekonomik yerden geçit tesisi tercih edilmelidir. Bu itibarla bilirkişi raporu ve krokisinde batıdaki genel yola ulaşmak için güneydeki 816 ve 717 sayılı parsellerden geçit kurulup kurulamayacağı
+araştırılmalı, Dairemizin yukarıda belirtilen ilkeleri doğrultusunda gerekli incelemeler yapılarak sonucuna göre bir karar verilmelidir.
+Eksik inceleme ile verilen kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 30.04.2012 tarihinde oybirliği ile karar verildi.
