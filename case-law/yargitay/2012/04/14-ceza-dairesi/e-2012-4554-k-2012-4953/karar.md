@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/4554 E. , 2012/4953 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ... Temiz (Bozdoğan)'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine ve haklarındaki hükümlerin açıklanmasının geri bırakılmasına dair Kadirli Asliye Ceza Mahkemesinden verilen 09.12.2009 gün ve 2009/48 Esas, 2009/451 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 8. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında verilen hükümlerin açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle itiraz merciince anılan kanun hükmünde belirtilen yasal koşulların bulunup bulunmadığı değerlendirilip itiraz hakkında bir karar verilmesi gerekmekte olup, esasa ilişkin hususların bu aşamada gözetilemeyeceği nazara alınarak, dosyanın itiraz merciince CMK.nın 264. maddesi gözetilerek bir karar verilmek üzere mahalline iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2012 tarihinde oybirliğiyle karar verildi.
