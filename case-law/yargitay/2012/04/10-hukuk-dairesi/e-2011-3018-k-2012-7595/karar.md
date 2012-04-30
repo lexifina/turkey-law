@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2011/3018 E. , 2012/7595 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+No :729-620
+
+Davacılar, murislerinin davalılardan işveren yanında, 01.06.2004-27.07.2008 tarihleri arasında hizmet akdine dayalı olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacıların vekili ile, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesinin “Bu Kanunun yürürlük tarihine kadar 17.07.1964 tarihli ve 506 sayılı, 02.09.1971 tarihli ve 1479 sayılı, 17.10.1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17.10.1983 tarihli ve 2926 sayılı, 08.06.1949 tarihli ve 5434 sayılı Kanunlar ile 17.07.1964 tarihli ve 506 sayılı Kanunun geçici 20'nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” hükmü ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında, davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesidir.
+506 sayılı Yasanın 4. maddesi ile “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, hizmet tespitine yönelik davalarda, çalışma ilişkisinin nitelik ve süresinin belirlenmesinde, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işverenin kim olduğunun bilinmesinde yasal zorunluluk vardır.
+
+Davalı ...’ın, davacıların murisinin, abisi ... ile, ortak oldukları işyerinde çalıştığını bildirmesi ve Kurum kayıtlarındaki işyeri bildirgesinin ... ve ... adına verilmiş olması karşısında, tespite konu dönemde gerçek işveren veya işverenler saptanarak, davalı ... haricindeki işverenlere de usulüne uygun husumet yöneltilmesi ve davaya katılımı sağlanarak, varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacıların vekili ile, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozmanın niteliğine göre sair hususların incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davacılara iadesine, 30.04.2012 gününde oybirliğiyle karar verildi.
