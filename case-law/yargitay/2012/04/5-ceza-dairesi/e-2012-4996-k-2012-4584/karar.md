@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4996 E. , 2012/4584 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'nun yapılan yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesi ile Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 4. Ağır Ceza Mahkemesinin 24/10/2011 gün ve 2011/172 E. 2011/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/04/2012 tarihinde oybirliğiyle karar verildi.
