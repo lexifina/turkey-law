@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/15321 E. , 2012/7337 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıklar .... ve ... hakkında Taşköprü Cumhuriyet Başsavcılığının 06.10.2005 tarihli iddianamesine konu davanın her sanık yönünden ayrı ayrı CMK.nun 223/7. maddesi gereğince reddine,
+Sanıklar ... ...'in 765 sayılı TCK.nun 356, 59. maddeleri gereğince 2 Ay 15 Gün Hapis Cezası ile cezalandırılması,
+
+Sanıklar hakkında aynı eylemler nedeniyle mükerrer açılan 06.10.2005 tarihli iddianameye konu kamu davasının 5271 sayılı CMK.nun 223/7. maddesi uyarınca reddi gerektiği, sanıklar ..., ... ve ... hükümden önce vefat ettikleri nüfus kaydından anlaşıldığından haklarındaki kamu davasının 5237 sayılı TCK'nun 64/1. maddesi uyarınca düşürülmesi gerektiği ve diğer sanıklar yönünden ise 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının sanık ... hakkında 01.12.2004 sorgu tarihinden, diğer sanıklar yönünden iddianamenin düzenlendiği 11.08.2004 tarihinden hüküm tarihine kadar gerçekleştiğinden davaların zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 02.05.2012 gününde oybirliği ile karar verildi.
