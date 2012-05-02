@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/6304 E. , 2012/7186 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/1, 59 ve 647 sayılı Yasanın 6. maddesi gereğince erteli 1 yıl 8 ay hapis.
+
+Sanığın, şirket temsilcisi olduğuna ilişkin Eyüp 2. Noterliğinde 16.01.1997 günlü vekaletname düzenlettiğinden bahisle oluşa uygun olarak açılan davada suça konu belgenin 1512 sayılı Noterlik Yasasının 82. maddesi uyarınca sahteliği sabit oluncaya kadar geçerli belgelerden olup eylemin 765 sayılı TCK’nun 342/2. (5237 sayılı TCK’nun 204/1-3.) maddesindeki suç kapsamında kaldığı gözetilmeksizin yazılı şekilde hüküm kurulması yasaya aykırı,
+Ancak;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenip, 765 sayılı TCK’nun 342/2. maddesi kapsamında kaldığı anlaşılan “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 16.01.1997 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/3, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 02.05.2012 gününde oybirliğiyle karar verildi.
