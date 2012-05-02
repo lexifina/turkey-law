@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/5083 E. , 2012/14627 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Milas İcra Hukuk Mahkemesi
+TARİHİ : 28/12/2011
+NUMARASI : 2010/237-2011/320
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+4949 sayılı yasa ile değişik İİK.nun 170/3.maddesi uyarınca takip geçici olarak durdurulmuş ise itirazın reddi halinde borçlu tazminata ve para cezasına mahkum edileceği hükmü düzenlenmiştir. Somut olayda 08.09.2008 vadeli 192.000,00 TL miktarlı senede dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, alacaklı 192.000,00 TL asıl alacak üzerinden takibe geçmiş olup imzaya itiraz üzerine takip mahkemenin tensip kararıyla durdurulmuştur. Yapılan yargılama sonunda istemin mahkemece reddine karar verilmiş, ayrıca takip durdurulduğundan asıl alacak üzerinden %40 tazminata, takip konusu alacağın da %10 oranında 26.949,12 TL para cezasına mahkum etmiştir. Yukarıda anılan madde hükmüne göre para cezası asıl alacak üzerinden verilmesi gerekirken takip konusu alacağın tamamı üzerinden verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Milas İcra Mahkemesi'nin 28.12.2011 tarih ve 2010/237 E.-2011/320 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 3. paragrafındaki “Davacının, takip konusu alacağın %10'u üzerinden İcra İflas Kanunu’nun 170/3 maddesi uyarınca 26.949,12 TL para cezası ile cezalandırılmasına” ibaresinin karar metninden çıkarılmasına, yerine “Davacının, takip konusu asıl alacağın %10’u olan 19.200,00 TL para cezası ile cezalandırılmasına” kelimelerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 02/05/2012 gününde oybirliğiyle karar verildi.
