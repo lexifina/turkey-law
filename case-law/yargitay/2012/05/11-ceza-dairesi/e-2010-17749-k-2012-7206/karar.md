@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/17749 E. , 2012/7206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Dolandırıcılık suçundan; 5237 sayılı TCK'nun 157/1, 52/2, 53/1-2-3, 58/6. maddeleri uyarınca 1 yıl hapis ve 1.000 TL adli para cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+Resmi Belgede Sahtecilik suçundan; 5237 sayılı TCK'nun 204/1, 53/1-2-3, 58/6. maddeleri uyarınca 2 yıl hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+
+Sanığın ... adına sahte nüfus cüzdanı kayıp ve değiştirme belgesi ibraz ederek Koçarlı Nüfus Müdürlüğü'nden aldığı nüfus cüzdanını kullanarak Karşıyaka 2. Noterliği'nin 20.04.2009 gün ve 14951 yevmiye nolu vekaletnamesine dayanarak galerici olan şikayetçi ...'a kendisini kimlikte yazılı ... olarak tanıtıp çalıntı aracı satarak dolandırdığının ve resmi belgede sahtecilik suçunu işlediğinin iddia olunması karşısında; 5237 sayılı TCK'nun 204/1-3, 43. maddeleri kapsamında resmi belgede sahtecilik suçu yanında kamu kurumu olan nüfus idaresinin maddi varlığı olan nüfus cüzdanını kullanarak işlendiği iddia olunan nitelikli dolandırıcılık suçundan açılan davaya bakıp anılan suçları oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın nitelikli dolandırıcılık suçu nedeniyle üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, sanığın kazanılmış hakkının saklı tutulmasına, 02.05.2012 gününde oybirliğiyle karar verildi.
