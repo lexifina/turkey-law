@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1678 E. , 2012/3946 K.
+
+"İçtihat Metni"MAHKEMESİ : GAZİANTEP 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'in beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın şikayete konu 101 ada 1 ve 26 parsel sayılı taşınmazları 09.07.2008 tarihinde satmasına rağmen, İİK'nun 347. maddesinde öngörülen her halde bir yıllık süre geçtikten sonra, 14.08.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanığın beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" kısmı çıkarılarak, yerine "....İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 02.05.2012 gününde oybirliğiyle karar verildi.
