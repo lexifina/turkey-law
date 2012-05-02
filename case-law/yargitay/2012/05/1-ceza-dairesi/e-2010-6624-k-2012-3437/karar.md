@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/6624 E. , 2012/3437 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak ve yağma amacıyla öldürme suçuna ve yağmaya azmettirme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın öldürmeye azmettirme, yağmaya azmettirme, sanıklar ... ve ...'un öldürme ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ...'ın sübuta yönelen, sanıklar ... ve ... müdafıi ile sanık ...'in bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık ... hakkında 5237 sayılı TCK.nun 58. maddesinin uygulaması sırasında ... Sulh Ceza Mahkemesinin 25.09.2008 gün ve 2007/202-2008/1197 sayılı ilamı ile iki ayrı suça ilişkin verilen cezaların toplamı üzerinden tekerrür uygulaması yapıldığı görülmekle, hüküm fikrasından 58. maddenin uygulandığı mahsus bölümlerin çıkartılarak yerine "sanık hakkında tehdit suçundan ... Sulh Ceza Mahkemesinin 25.09.2008 gün ve 2007/202-2008/1197 sayılı ilamı ile verilen, 20.11.2008 tarihinde kesinleşen 10 ay hapis cezası nedeniyle 5237 sayılı TCK.nun 58/6-7 maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, sair yönleri usul ve yasaya uygun olan kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 02.05.2012 gününde oybirliği ile karar verildi.
