@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15216 E. , 2012/4995 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Torbalı 1. Asliye Ceza Mahkemesinden verilen 05.11.2007 gün ve 2006/296 Esas, 2007/461 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama sırasında sanıktan şikâyetçi olduğuna ilişkin bir beyanı olmayan ve davaya katılma talebi bulunmayan mağdur vekilinin hükmü temyize ... bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 02.05.2012 tarihinde oybirliğiyle karar verildi.
