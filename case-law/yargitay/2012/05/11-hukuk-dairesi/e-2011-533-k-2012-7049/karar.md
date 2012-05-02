@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/533 E. , 2012/7049 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak görülen davada İzmir 3. Asliye Ticaret Mahkemesi’nce verilen 04/11/2010 tarih ve 2010/391-2010/621 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili dilekçesinde, ... A.Ş. 4. Sanayi ... Şubesi'nin 2010 yılına ait Defter-i Kebir'in noter oaylı 350 sayfasının kaybolduğunu, tüm aramalara rağmen bulunamadığını, yeni defter açılması için defterin kaybına ilişkin mahkeme kararına ihtiyaç duyulduğunu belirterek mahkeme tarafından defterin kaybına dair vesika verilmesini talep etmiştir.
+Mahkemece, defterin zayi edildiği tarihin kesin olarak belli olmadığı gibi bu konuda da dilekçede bir beyan bulunmadığı, TTK'nun 68/son maddesi gereğince tacirin mükellef olduğu defter ziyaa uğrarsa bu tarihten itibaren 15 gün içinde mahkemeden bu konuda vesikanın istenebileceği ancak somut olayda 15 günlük hak düşürücü sürenin geçip geçmediğinin denetlenemediği belirtilerek, zayi olan evrakın bu kişinin kendi kusuru ile zayi edilmemesi gerektiği de dikkate alınarak dava sabit görülmemiş ve reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, TTK'nun 68/son maddesine dayalı zayi belgesi verilmesi istemine ilişkindir. Mahkemenin dava açılması için 15 günlük hak düşürücü sürenin başlangıcının tespit edilemediğinden bahisle davanın reddi gerektiğine dair gerekçesi yerinde değil ise de, TTK'nun 68. md. uyarınca tacir defterlerini saklamakla yükümlü olup defterlerin muhafazasında basiretli ve itinalı davranması gerektiğinden, davacının defterlerin ziyaında kusurlu olduğuna dair gerekçeyle davanın reddi doğru olduğundan hükmün bu gerekçeyle onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün değişik gerekçe ile ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 02/05/2012 tarihinde oybirliğiyle karar verildi.
