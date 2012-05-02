@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2008/18484 E. , 2012/9333 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıkların, yakınana ait işyerine kepenk kilidini kırmak suretiyle girmeye kalkıştıklarının anlaşılması karşısında; eylemin hırsızlığın yanı sıra 5237 sayılı TCY’nın 151/1. maddesine uyan mala zarar verme ile 116/2-4 ve 119/1-c maddelerine uyan konut dokunulmazlığını bozma suçlarını da oluşturduğunun gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+I- Sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Sanığın önceden kasıtlı suçtan hükümlülüğünün bulunması nedeniyle, 5271 sayılı CMK’nun 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağının bulunmadığı anlaşılmakla yapılan incelemede;
+Suçun 5237 sayılı Yasanın 6/1-e maddesine göre gece sayılan zaman diliminde işlendiğinin anlaşılması karşısında, sanık hakkında aynı Yasanın 143/1. maddesinin uygulanmaması, karşı temyiz bulunmadığından bozma nedeni yapılmamış, kasten işlemiş olduğu suç nedeniyle mahkum olan sanık hakkında 5237 sayılı TCY’nın 53. maddesinde belirtilen hak yoksunluklarına hükmedilmemiş ise de, hapis cezasına mahkûmiyetin kanuni sonucu olarak infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA,
+II- Sanıklar ... ve ... hakkında kurulan hükme yönelik temyiz incelemesine gelince;
+Sanık ...’in hükümlülüğüne konu 765 sayılı TCK’nun 404/2. maddesi uyarınca uyuşturucu madde kullanmak suçuyla ilgili 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun 191. maddesinde tedavi ve denetimli serbestlik tedbiri düzenlendiğinden; yapılacak uyarlama sonucu tedavi ve denetimli serbestlik tedbirine hükmedilmesi durumunda ve sanık ... yönünden ise, adli sicil kaydındaki ilamların infazına yönelik salahiyetli merci tarafından kanun dairesinde tebliğ olunan işlemin veya şahsi hürriyeti bağlayıcı cezalarda ilamın infazı için yakalamanın bulunup bulunmadığı ya da ceza zamanaşımı cereyan ettiği sırada mahkum olduğu suç cinsinden diğer bir suç daha işleyip işlemediği, varsa tarihleri araştırıldıktan sonra, suçun niteliği, cezanın türü ve süresine göre; hükümden sonra yürürlüğe giren vaki değişiklikler karşısında; 5271 sayılı CMK’nun 231. maddesi gereği sanıkların hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... ve ... savunmanının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nun 326/son maddesi uyarınca ceza süresi bakımından sanıkların kazanılmış haklarının korunmasına, 02.05.2012 tarihinde oybirliğiyle karar verildi.
