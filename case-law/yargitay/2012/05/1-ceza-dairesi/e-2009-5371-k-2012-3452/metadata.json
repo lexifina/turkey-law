@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Ceza Dairesi",
+  "chamber_as_listed": "1. Ceza Dairesi",
+  "esas_no": "2009/5371",
+  "karar_no": "2012/3452",
+  "decision_date": "2012-05-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=88828900",
+  "source_id": "88828900",
+  "source_sha256": "a40e1ea88e875717a444e9611d76e7cc9d91a90a42f58e61f2cde14c2f7bb6c6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:88828900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
