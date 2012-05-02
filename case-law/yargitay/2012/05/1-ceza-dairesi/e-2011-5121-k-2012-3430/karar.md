@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/5121 E. , 2012/3430 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten insan öldürme, kasten insan öldürmeye azmettirme, 6136 sayılı Yasaya aykırılık.
+
+TÜRK MİLLETİ ADINA
+Sanıklar ..., ... ve ... müdafiilerinin temyiz talepleri üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'un kasten adam öldürmeye azmettirme ve 6136 sayılı Yasaya aykırılık, sanık ...'ın kasten öldürme, sanık ...'in 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin duruşmalı incelemede ve temyiz dilekçesinde sübuta, eksik incelemeye vesaireye, sanık ... müdafiinin sübuta, suç vasfına vesaireye, sanık ... müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322. maddesi gereğince;
+Sanık ... hakkında adam öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerde, tekerrüre esas alınan ... Asliye Ceza Mahkemesinin 03.04.2006 tarih ve 2004/629 esas 2006/455 karar sayılı ilamıyla 765 sayılı TCK.nun 456/4, 457/1 ve 51.maddeleri uygulanmak suretiyle tayin edilen 439.TL para cezası 1412 sayılı CMUK.nun 305/1-son maddesine göre kesin nitelikte olduğundan, tekerrür hükümlerinin uygulanamayacağının gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılama gerektirmediğinden, sanık ... hakkında kurulan hükümlerden "TCK.nun 58.maddesiyle ilgili" uygulamanın çıkartılmasına karar verilmek suretiyle DÜZELTİLEN, sair yönleriyle usul ve yasaya uygun olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarına ve tutuklulukta geçen süreye göre sanık ... müdafiinin tahliye isteminin reddine, 02.05.2012 gününde oybirliği ile karar verildi.
+02/05/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ... ile ...'nin yokluklarında 03/05/2012 gününde usulen ve açık olarak anlatıldı.
