@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1599 E. , 2012/3456 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık
+
+TÜRK MİLLETİ ADINA
+1- 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm yönünde; suç tarihi itibariyle 5728 sayılı Kanunla değişik 6136 sayılı Yasanın 13/1 maddesi uyarınca temel para cezası olarak 30 ila 100 gün adli para cezası tayini yerine 450 TL adli para cezasına hükmedilerek eksik ceza tayini yasaya aykırı ise de aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ün adam öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına yönelen, müdahiller vekilinin eksik incelemeye, tahrikin bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında 5237 sayılı TCK'nun 58. madde uyarınca denetimli serbestlik tedbirine hükmolunurken, süre tayini yapılamayacağından, CMUK 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasındaki kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan mahkumiyetlerde "1 yıl süreyle" ibaresinin çıkartılmasına karar verilmek suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 02.05.2012 gününde oybirliği ile karar verildi.
