@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/10085 E. , 2012/12281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+5237 Sayılı TCK.nun 7 ve 5252 Sayılı Kanunun 9. maddeleri gözetilerek;
+Sanığa atılı hakaret suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre hesaplanan yedi yıl altı aylık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca istem gibi DÜŞÜRÜLMESİNE, 02/05/2012 gününde oybirliğiyle karar verildi.
