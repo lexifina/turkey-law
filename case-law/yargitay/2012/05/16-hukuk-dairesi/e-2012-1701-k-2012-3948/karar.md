@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1701 E. , 2012/3948 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 8. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkındaki davada İİK'nun 347. maddesi gereğince müşteki vekilinin isteminin süre yönünden reddine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın 708 ada 15 parsel sayılı taşınmazdaki 3 nolu bağımsız bölümdeki payını 18.07.2008 tarihinde satmasına rağmen, müşteki vekilinin İİK'nun 347. maddesinde öngörülen her halde bir yıllık süre geçtikten sonra 23.07.2010 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, kısa kararda İİK'nun 347. maddesi uyarınca müşteki vekilinin isteminin süre yönünden reddine, gerekçeli kararda şikayetin İİK'nun 347. maddesi uyarınca reddine karar verilerek hükümde karışıklığa neden olunması isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 02.05.2012 gününde oybirliğiyle karar verildi.
