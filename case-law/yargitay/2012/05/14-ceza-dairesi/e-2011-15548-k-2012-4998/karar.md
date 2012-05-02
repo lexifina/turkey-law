@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15548 E. , 2012/4998 K.
+
+"İçtihat Metni" Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak bozma üzerine Ödemiş Ağır Ceza Mahkemesinden verilen 18.11.2008 gün ve 2008/279 Esas, 2008/370 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, 5237 sayılı TCK.nın lehe kabul edilip, buna göre hükümlünün cezasının yeniden belirlenmesine dair hüküm usul ve kanuna uygun bulunduğundan, hükümlünün temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.05.2012 tarihinde oybirliğiyle karar verildi.
