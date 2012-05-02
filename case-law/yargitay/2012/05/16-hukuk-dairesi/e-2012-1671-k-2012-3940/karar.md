@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1671 E. , 2012/3940 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 13. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...'nin beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıkların şikayete konu 2723 ada 24 parsel sayılı taşınmaz ve 732 ada 31 parsel sayılı taşınmazdaki 8 nolu bağımsız bölümü 20.05.2009 ve 28.05.2009 tarihlerinde satmalarına rağmen, İİK'nun 347. maddesinde öngörülen bir yıllık süre geçtikten sonra, 30.06.2010 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatine" kısmı çıkarılarak, yerine "....İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 02.05.2012 gününde oybirliğiyle karar verildi.
