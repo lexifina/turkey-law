@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5541 E. , 2012/5023 K.
+
+"İçtihat Metni"Evi terk eden çocuğun ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Keşan Sulh Ceza Mahkemesinden verilen 09.09.2009 gün ve 2009/447 Esas, 2009/567 Karar sayılı hükme karşı sanığın vâki temyiz talebinin reddine dair aynı Mahkemenin 09.10.2009 gün ve 2009/447 Esas, 2009/567 Karar sayılı Ek Kararının süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 02.05.2012 tarihinde oybirliğiyle karar verildi.
