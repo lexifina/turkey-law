@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/6871 E. , 2012/7666 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No :38-147
+
+Davacı, iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26.maddesi uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatı ile davalılardan ... İthalat İhracat San. ve Tic. Ltd. Şti. ve ... avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, iş kazasından doğan rücu tazminatı istemine ilişkin davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiş olması karşısında, ilk peşin değer olarak 78.099,51 -TL’nın esas alınması gerekirken, artışları da içeren tüm tablonun ilk peşin değer olarak belirtilmesinin, iş bu davada sonuca etkili olmamasına, mahkemece tazminine hükmedilen miktarın, sigortalıya bağlanan ilk peşin sermaye değerli gelirlerin davalıların kusuru karşılığını oluşturan kısmını aşmamış bulunmasına göre ve bu durumun ileride açılacak ek rücuan tazminat davasında gözetilmesinin mümkün bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının ... İth. İhr. San. ve Tic. Ltd. Şti. ve ...'den alınmasına, 02.05.2012 gününde oybirliğiyle karar verildi.
