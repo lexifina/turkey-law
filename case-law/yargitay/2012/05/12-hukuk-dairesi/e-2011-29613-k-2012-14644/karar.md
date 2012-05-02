@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/29613 E. , 2012/14644 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 5. İcra Hukuk Mahkemesi
+TARİHİ : 02/06/2011
+NUMARASI : 2011/674-2011/938
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vasisinin, ihale konusu taşınmazın borçluya ait 3/6 hissesinin alacağa mahsuben alacaklı tarafından ihalede alındığını, müşterek mülkiyete konu taşınmazlarda hisse satın alan ihale alıcısının tek başına İİK.nun 135.maddesi gereğince tahliye emri gönderilmesini isteyemeyeceğini belirterek tahliye emrinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, ihalenin kesinleştiğinin talimat icra müdürlüğünce gönderilmediği ve hisse satın alan ihale alıcısının tek başına İİK.nun 135.maddesindeki hakkı kullanamayacağı gerekçesiyle şikayetin kabulüne karar verildiği anlaşılmaktadır.
+İİK.nun 135/2.madde hükmü gereğince “taşınmaz borçlu tarafından veya hacizden evvelki bir tarihte yapıldığı resmi bir belge ile belgelenmiş bir akde dayanmayarak başkaları tarafından işgal edilmekte ise on beş gün içinde tahliyesi için borçluya ve işgal edene bir tahliye emri tebliğ edilir. Bu müddet içinde tahliye edilmezse zorla çıkarılıp taşınmaz alıcıya teslim olunur” hükmünü içermektedir.
+Anılan hükme göre, ihalenin kesinleşmesi üzerine ihale alıcısı, icra dairesinden, taşınmazı işgal eden kişinin taşınmazdan çıkarılmasını isteyebilir.
+İşgal eden kişi, taşınmazı hacizden önceki bir tarihte yapıldığı resmi bir belge ile belgelenmiş bir akde dayanarak işgal etmekte olduğunu ispat etmekle yükümlüdür. (m.135,II c.1)) Taşınmazı işgal etmekte haklı bulunduğunu, hacizden önce yapılmış resmi bir belge ile ispat ederse, icra mahkemesi, tahliye emrinin iptaline karar verir.
+Somut olayda, taşınmazın borçluya ait ½ hissesinin ihalede alacağa mahsuben alacaklı tarafından satın alındığı, ihalenin kesinleştiği, ihale alıcısı adına tescilin yapıldığı ve taşınmazı işgal etmekte olan borçluya tahliye emri gönderildiği görülmektedir. İhale alıcısı borçluya ait hisseyi alarak müşterek malik olmuş ise de, taşınmazı işgal eden borçlu olduğundan tahliye emri gönderilmesinde yasaya uymayan bir yön bulunmamaktadır. O halde, mahkemece, şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü isabetsizdir. SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 02/05/2012 gününde oybirliğiyle karar verildi.
