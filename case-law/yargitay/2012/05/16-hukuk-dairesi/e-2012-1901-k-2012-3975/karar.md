@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1901 E. , 2012/3975 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen ek 4. madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 138 ada 2 parsel sayılı 5815,33 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ...'in kullanımında olduğu şerhi verilerek, 139 ada 5 parsel sayılı 4893,85 metrekare yüzölçümündeki taşınmaz ise beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ...'ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ... ve müşterekleri, beyanlar hanesine zilyet oldukları şerhinin verilmesi istemi ile dava açmışlardır. Yargılama sırasında taşınmazın davacıların babası ...'tan geldiği ve kullanımında olduğunun belirtildiği gerekçesi ile ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davacılardan ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.05.2012 gününde oybirliği ile karar verildi.
