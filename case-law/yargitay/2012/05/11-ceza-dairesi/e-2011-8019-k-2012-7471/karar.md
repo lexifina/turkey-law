@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2011/8019 E. , 2012/7471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 2000 takvim yılı için; Ortadan Kaldırma
+2001 takvim yılı için; Sanığın, 213 sayılı Yasanın 359/b-1, 765 sayılı Yasanın 80, 59/2, 647 sayılı Yasanın 6. maddelerine göre 17 ay 15 gün hapis cezası ile cezalandırılmasına ve verilen cezanın ERTELENMESİNE.
+
+Gerekçeli kararda yanlış gösterilen suç tarihlerinin 26.01.2001 ve 26.04.2001 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I-Katılan vekilinin “ 2000 takvim yılında sahte fatura kullanmak” suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle ortadan kaldırılmasına dair karara yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri hükmü karşısında; sanığa yüklenen "2000 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık müdafiinin “ 2001 takvim yılında sahte fatura kullanmak” suçundan sanığın mahkumiyetine dair hükme yönelik temyiz itirazlarının incelenmesinde ise ;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2001 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suçun işlendiği 26.04.2001 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde mahkumiyete karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak, gerçekleşen zamanaşımı nedeniyle sanık hakkındaki kamu davasının 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.05.2012 gününde oybirliğiyle karar verildi.
