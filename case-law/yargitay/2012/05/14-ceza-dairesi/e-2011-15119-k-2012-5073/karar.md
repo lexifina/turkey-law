@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15119 E. , 2012/5073 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ankara 26. Asliye Ceza Mahkemesinden verilen 11.06.2008 gün ve 2007/773 Esas, 2008/552 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ağır Ceza Mahkemesince yapılan suç duyurusundan sonra aslına uygunluğu onaylanmamış fotokopiden ibaret soruşturma ve kovuşturma evrakının hükme esas alınması suretiyle CMK.nın 169. maddesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.05.2012 tarihinde oybirliğiyle karar verildi.
