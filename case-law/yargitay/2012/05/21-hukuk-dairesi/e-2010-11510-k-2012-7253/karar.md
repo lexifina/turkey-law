@@ -1,0 +1,6 @@
+(Kapatılan)21. Hukuk Dairesi 2010/11510 E. , 2012/7253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+K A R A R
+Hükmün taraflara 11.12.2009 tarihinde tefhim olunduğu, temyiz eden davalılardan ... Elektrik Üretim San AŞ’nin 11.12.2009 havale tarihli dilekçe ile hükmü temyiz ettiğini bildirmesine rağmen, dilekçe üzerinde temyiz defterine kayıt şerhi bulunmadığı gibi, anılan davalının 20.01.2010 tarihinde temyiz harcı ile temyiz yoluna başvuru harcını yatırdığı dosya içerisindeki bilgi ve belgelerden anlaşılmaktadır. Hükmün temyizinin temyiz harcının yatırıldığı veya harca tabi olmayan davalarda temyiz dilekçesinin temyiz defterine kayıt edildiği tarihte yapılmış olacağı, harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında 25.01.1985 günlü 1984/5 Esas ve 1985/1 sayılı YİBK ve HUMK' nun 434/3. maddesi uyarınca işlem yapılması gerektiği açıktır. Hal böyle olunca temyiz eden davalılardan ... Elektrik Üretim San AŞ’nin temyiz dilekçesinin temyiz defterine kayıt edilip edilmediğinin ve kayıt edilmiş ise kayıt tarihinin bildirilmesi, anılan davalının 20.01.2010 tarihinden önce temyiz harcı yatırdığına ilişkin varsa harç tahsil makbuzunun eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03/05/2012 gününde oybirliğiyle karar verildi.
