@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20876 E. , 2012/5082 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ... ....'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair hükme karşı sanık müdafiin temyiz talebinin reddine ilişkin Aybastı Sulh Ceza Mahkemesinden verilen 18.12.2009 gün ve 2009/161 Esas, 2009/178 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle temyiz isteminin reddine dair ek karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle ek kararın ONANMASINA, 03.05.2012 tarihinde oybirliğiyle karar verildi.
