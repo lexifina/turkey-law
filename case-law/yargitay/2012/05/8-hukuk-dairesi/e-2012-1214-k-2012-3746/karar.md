@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/1214 E. , 2012/3746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve müşterekleri ile ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 21.09.2010 tarih ve 99/156 sayılı hükmün Dairenin 05.12.2011 gün ve 2363/6580 sayılı ilâmiyle onanmasına karar verilmişti. Davacılar vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+
+KARAR
+Dava dilekçesinde dava konusu taşınmazın değeri 1.000 TL olup, mahallinde yapılan keşifde ise nizalı taşınmazın değeri 8390 TL olarak belirlenmiştir. Mahkemece, 21.9.2010 tarihinde karar verilmiş, bu karar Dairemizin 05.12.2011 tarih 2363 Esas 6580 Karar sayılı ilâmıyla onanmıştır. Davacılar vekili 06.01.2012 tarihinde karar düzeltme talebinde bulunmuştur.
+Hüküm ve onama kararı tarihi itibariyle yürürlükte bulunan 1086 sayılı HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla “altımilyar” liraya çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek 4. maddesi gereğince karar düzeltme sınırı 01.01.2011 tarihinden itibaren 9350 TL’ye yükseltilmiştir. Yargıtay HGK’nin 23.02.2005 tarih 2005/13-32 Esas, 2005/85 Karar sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan kanun hükmü esas alınmalıdır...”. Dairemizin onamaya ilişkin karar tarihi 05.12.2011 ve dava değeri de 8390 TL olduğuna ve 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK.nun 440/III-1. maddesinde belirlenen 9350 TL’lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre davacılar vekilinin karar düzeltme talebinin değerden REDDİNE ve 43,90 TL peşin harcın istek halinde temyiz eden davacılara iadesine 03.05.2012 tarihinde oybirliğiyle karar verildi.
