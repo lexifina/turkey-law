@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5036 E. , 2012/4636 K.
+
+"İçtihat Metni"
+Suçtan kaynaklanan malvarlığı değerlerini aklama, 3628 sayılı Yasaya muhalefet, kamu görevlisinin ticareti, gerçeğe aykırı mal bildiriminde bulunma ve kamu görevine ait araç ve gereçleri suçta kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ondokuzmayıs Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ondokuzmayıs Asliye Ceza Mahkemesinin 23/11/2011 gün ve 2011/65 E. 2011/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/05/2012 tarihinde oybirliğiyle karar verildi.
