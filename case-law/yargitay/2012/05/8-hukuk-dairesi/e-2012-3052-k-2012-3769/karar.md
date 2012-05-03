@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/3052 E. , 2012/3769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ile Hazine, ... ve müşterekleri dahili davalılar ... ve müşterekleri aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 29.03.2011 tarih ve 363/101 sayılı hükmün Dairenin 27.12.2011 gün ve 6139/7744 sayılı ilâmiyle onanmasına karar verilmişti. Davalı ... (...kayyımı) vekili, davalı ... vekili, davalı ... ve bir kısım dahili davalılar ... ve müşterekleri vekili taraflarından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Dava dilekçesinde, dava değeri 205.000.000 TL olarak gösterilmiş, yargılama sırasında taşınmazın değeri 524.362.500 TL olarak belirlenmiştir. Davanın kısmen kabulüne kısmen reddine ilişkin hüküm, davalıların temyizi üzerine Dairece 27.12.2011 tarihinde onanmıştır. Davalı ...- kayyım vekili, davalı ... vekili, davalı ... ve arkadaşları vekili ile davalı ... süresinde karar düzeltme isteğinde bulunmuştur.
+HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla 6.000.000.000 TL’ye çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek 4. maddesi gereğince karar düzeltme sınırı, 01.01.2009 tarihinden itibaren geçerli olmak üzere 8.510,00 TL’ye yükseltilmiştir. Yargıtay HGK’nun 23.02.2005 tarih 2005/13-32 Esas, 2005/85 Karar sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan kanun hükmü esas alınmalıdır...”. Dairemizin onama karar tarihi 27.12.2011 ve dava değeri de 524.362.500 TL olduğuna ve HUMK.nun 440/III-1 maddesinde belirlenen 9350,00 TL’lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre davalı ...-kayyım vekili, davalı ... vekili, davalı ... ve arkadaşları vekili ile davalı ...’ın karar düzeltme taleplerinin değerden REDDİNE ve 43,90 TL peşin harcın istek halinde davalı ..., davalı ... ve bir kısım dahili davalılar ... ve müştereklerine ayrı ayrı iadesine 03.05.2012 tarihinde oybirliğiyle karar verildi.
