@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2012/5886 E. , 2012/15027 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 16. İcra Hukuk Mahkemesi
+TARİHİ : 13/04/2011
+NUMARASI : 2011/73-2011/293
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.12.2011 Tarih, 14294/29250 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü : Gölbaşı Asliye Hukuk Mahkemesi'nin 28.05.2009 tarih ve 2009/358 E. - 2009/323 K.sayılı ilamına dayalı olarak yapılan takipte, bakiye borç bildirimine ilişkin muhtıranın tebliği üzerine borçlu, alacaklıların 02.03.2010 tarihli dilekçe ile, asıl alacağın üç gün içinde defaten ödenmesi halinde, bakiye faiz alacaklarından feragat ettiklerini bildirdiklerini, buna göre, 03.03.2010 tarihinde makam olurlu yazının Mali Hizmetler Daire Başkanlığı'na ulaştırıldığını ve dilekçe doğrultusunda icra dosyasına ödemede bulunulduğunu, borcun kalmadığını belirterek icra mahkemesine şikayette bulunmuştur.
+Alacaklılar tarafından 02.03.2010 tarihli dilekçe ve içeriği uyuşmazlık konusu edilmediğine ve buna göre de 04.03.2010 tarihinde, verilen süre içerisinde ödemede bulunulduğuna göre, mahkemece talebin kabulüne karar verilmesi gerekirken, icra müdürünce tahsilat makbuzunun geç kesilmesine anlam yüklenerek paranın icra dosyasına vürudunun 09.03.2010 tarihi olduğundan bahisle yazılı şekilde hüküm tesisi isabetsiz olup, mahkeme kararının belirtilen nedenlerle bozulması gerekirken onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 19.12.2011 tarih ve 2011/14294 E. 2011/29250 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 03.05.2012 gününde oybirliğiyle karar verildi.
