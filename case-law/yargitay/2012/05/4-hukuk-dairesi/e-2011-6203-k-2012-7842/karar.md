@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/6203 E. , 2012/7842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 16/01/2006 gününde verilen dilekçe ile trafik kazasından kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/07/2010 günlü kararın Yargıtay’ca incelenmesi davacılar ve davalılar vekilleri taraflarından istenilmekle süresinde olduğu anlaşılan davalıların temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların temyiz itirazları reddedilmelidir.
+2-Davacıların temyiz itirazlarına gelince:
+Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm davacılar ve davalılar tarafından temyiz edilmiştir.
+Mahkeme ilamı, temyiz eden davacılar vekilinin bizzat kendisine 05.01.2011 gününde tebliğ edilmiş, temyiz dilekçesi ise Hopa Asliye Hukuk Mahkemesine gönderilmek üzere Bursa 4. Asliye Hukuk Mahkemesi'ne 24.01.2011 günü verilmiştir. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiş olup temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Davacıların temyiz dilekçesinin (2) numaralı bentte gösterilen nedenlerle REDDİNE davalıların temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddi ile hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine ve temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 03/05/2012 gününde oybirliğiyle karar verildi.
