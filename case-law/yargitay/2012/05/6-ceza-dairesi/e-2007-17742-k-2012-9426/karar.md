@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2007/17742 E. , 2012/9426 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi (Kapatılan Beyoğlu 2. Ağır Ceza Mahkemesi)
+SUÇ : Yağma, yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+16.09.2004 tarih ve 2004/65-280 sayılı kararın, sanık ... savunmanı olarak oturumlara katılan Av. ... ve adı geçen sanık ile diğer sanık tarafından temyizi üzerine Dairemizin 03.05.2005 gün, 2005/1511-4395 sayılı kararıyla yağma suçu yönünden onanmasına, sanık ...'nin sahtecilik suçundan kurulan hükmün bozulmasına karar verildiği, Mahkemece yağma suçundan lehe yasa uyarlaması, sahtecilik suçundan ise bozma sonrası duruşma açılarak inceleme konusu 29.11.2005 günlü kararın verildiği ve hükümlü-sanık ... savunmanı Av. ... tarafından 06.12.2005 günü temyiz yoluna başvurulduğunun anlaşılması karşısında; 1412 sayılı CMUK’nın 138 ve 5271 sayılı CMK’nın 150.maddesine göre, yağma suçu yönünden hükmün kesinleşmesiyle savunman ilişkisinin son bulması ve sonraki yargılamada sanık ... ile savunmanının karşılaşmaması nedeniyle savunmanlık ilişkisinin uyarlamada devam edip etmediği anlaşılamadığından, 29.11.2005 günlü kararın hükümlü ...’a tebliği ile buna ilişkin belge ve sunarsa temyiz dilekçesi de eklendikten, hükümlüden kararın temyizini isteyip istemediği, savunmanın temyizini onaylayıp onaylamadığı sorulduktan ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 03.05.2012 tarihinde oybirliğiyle karar verildi.
