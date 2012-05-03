@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/1134 E. , 2012/3293 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Şikayetçi, borçluya ait taşınmaz hisselerinin satışından sonra düzenlenen sıra cetvelinde üst sıraya alınan alacaklının 26.12.2001 günlü başvurusu ile ihtiyati hacizden feragat ederek teminatı geri aldığını, böylelikle 13.11.2001 günü konulan ihtiyati haczin ortadan kalktığını ve kendisinin alacaklı olduğu ... 3. İcra Müdürlüğü'nün 2002/5418 sayılı dosyasından konulan 27.05.2002 günlü haczin öncelikli olduğunu ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan vekili, müvekkilinin alacaklı olduğu dosyadan konulan ihtiyati haczin kesin (icrai) hacze dönüştüğünü, taminatın iadesi için talep açtıklarını ve kesin haczin düşmediğini savunarak, şikayetin reddini istemiştir. Karşı şikayetinde ise şikayetçinin 27.05.2002 günlü haczinin, yasal süresi içinde satış istenmemesi nedeniyle düştüğünü, 08.06.2004 günlü haczin ise yeni bir haciz olduğunu ileri sürmüştür.
+Borçlu..., cevap vermemiştir.
+İcra Mahkemesi'nce, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, şikayetçinin alacaklı olduğu ... 3. İcra Müdürlüğü’nün 2002/5418 sayılı dosyasında 13.03.2002 tarihinde yaptığı takip sonrası haciz kararı aldığı, 13.04.2004 tarihinde satış talep ettiği, ancak satış avansını yatırmadığı, bu nedenle haczin düştüğü, yeniden 04.06.2004 tarihinde haciz konulduğu, 02.02.2006 tarihinde satış talep edildiği ancak icra müdürlüğünce talebin reddedildiği, daha sonra 19.03.2007 tarihinde tekrar satış talep edildiği eksiklik bulunduğundan satış talebinin icra müdürlüğünce yine reddedildiği, en son haczin 04.06.2004 tarihi olduğu ve iki yıl içerisinde satış istenmediğinden bu haczin de 04.06.2006 tarihinde düştüğü, bu nedenle şikayetçi lehine geçerli bir haciz bulunmadığından şikâyete yetkisi ve menfaati bulunmadığı gerekçesiyle şikâyetin reddine karar verilmiştir.
+Kararı, şikâyetçi temyiz etmiştir.
+Şikayetçi hacizden sonra yasal süre içinde satış talep ederek masraf avansını yatırdığından, haczinin düştüğü söylenemez. Yasal olmayan gerekçe ile icra müdürünün avans alıp, sonrasında satış istemini reddetmesi, bu sonucu değiştirmez. Bu durumda şikayetçinin iddialarının değerlendirilmesi suretiyle bir karar verilmek gerekirken, hukuki yarar yokluğundan bahisle şikayetin reddinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenle, şikayetçinin temyiz itirazlarının kabulü ile hükmün şikayetçi yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 03.05.2012 tarihinde oybirliğiyle karar verildi.
