@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20880 E. , 2012/5078 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Maden Sulh Ceza Mahkemesinden verilen 30.11.2007 gün ve 2007/29 Esas, 2007/64 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.7.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219/3-B sayılı Kanun ile değişik CMUK.nın 305. maddesi uyarınca kesin olan hükmün, temyizi kabil olmadığından, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 03.05.2012 tarihinde oybirliğiyle karar verildi.
