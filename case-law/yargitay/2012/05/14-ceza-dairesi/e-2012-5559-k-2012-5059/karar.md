@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5559 E. , 2012/5059 K.
+
+"İçtihat Metni"1072 sayılı Kanuna aykırılık suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara (Kapatılan) 28. Asliye Ceza Mahkemesinden verilen 18.03.2010 gün ve 2009/385 Esas, 2010/310 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın temyiz isteminin 1072 sayılı Kanuna aykırılık suçundan kurulan mahkûmiyet hükmüne yönelik olduğu anlaşılmakla;
+İddianamedeki tavsif ve sevke ve temyizin kapsamına göre, Yargıtay Kanununun 14. maddesi ve 18.02.2012 tarihli Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı kararı uyarınca temyiz incelemesi yapma görevi Yargıtay 7. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.05.2012 tarihinde oybirliğiyle karar verildi.
