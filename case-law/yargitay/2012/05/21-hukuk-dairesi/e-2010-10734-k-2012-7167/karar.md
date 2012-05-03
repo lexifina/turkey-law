@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/10734 E. , 2012/7167 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetlimesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ve davalılardan ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Dava, davacıların yakınlarının iş kazası sonucu ölümü nedeniyle uğradıkları maddi ve manevi zararın giderilmesi istemine ilişkindir.
+Mahkemece istemin kısmen kabulüne karar verilmiştir.
+Zararlandırıcı olaya maruz kalarak vefat eden işçi, dava dışı Büyükşehir Belediyesinden ... otoyolunun işaret ve ışıklandırmalarını yüklenen davalı ... Elektronik Mak. İnş.san.Tic.A.Ş.'nin işçisidir. Olay günü, vefat eden işçiyle beraber diğer işçiler de gece saat 01.30 sıralararında, mola verdikleri sırada, kamyonlarını, emniyet şeridine park ederek kamyonun önünde yerde oturarak yemek yerlerken, davalı ... Turizm Otomotiv San. Tic. A.Ş.'nin maliki olduğu ve davalı ...'nın kullandığı ... plakalı araç üzerlerine gelmiş ve oluan trafik iş kazasında davacıların murisi Hüseyin Sarı hayatını kaybetmiştir.
+İnsan yaşamının kutsallığı çevresinde işveren, işyerinde işçilerin sağlığını ve iş güvenliğini sağlamak için gerekli olanı yapmak ve bu husustaki şartları sağlamak ve araçları noksansız bulundurmakla yükümlü olduğu İş Kanununun 77.maddesinin açık buyruğudur.
+Yerel Mahkemenin hükmüne esas aldığı 01.12.2009 günlü bilirkişi raporunda; olayda davalı ...'nın % 100, işçinin ve diğer davalıların ise kusursuz olduğu görüşü bildirildiğinden davalı ... Elektronik Mak. İnş.san.Tic.A.Ş.'ne yönelik dava reddedilmiştir.
+Oysa hükme dayanak alınan bilirkişi raporunda; bilirkişi, İş Kanununun 77.maddesinin öngördüğü koşulları göz önünde tutarak ve özellikle işyerinin niteliğine göre, işyerinde uygulanması gereken işçi sağlığı ve iş güvenliği tüzüğünün ilgili maddelerini incelemek suretiyle, işverenin, işyerinde alması gerekli önlemlerin neler olduğu, hangi önlemleri aldığı, hangi önlemleri almadığı, alınan önlemlere işçinin uyup uymadığı gibi hususlar ayrıntılı bir biçimde incelemek suretiyle kusurun aidiyeti ve oranı hiç bir kuşku ve duraksamaya yer vermeyecek biçimde saptamadıkları anlaşılmaktadır. Hal böyle olunca, kusur raporunun, İş Kanununun 77.maddesinin öngördüğü koşulları içerdiği giderek hükme dayanak alınacak nitelikte olduğu söylenemez.
+Mahkemece yapılacak iş; işçi sağlığı ve iş güvenliği konularında uzman bilirkişilere konuyu yeniden yukarıda açıklandığı biçimde inceletmek, verilen rapor dosyadaki bilgi ve belgeler ile işverenin risk nazariyesine göre sorumluluğunun bulunup bulunmadığı hep birlikte değerlendirilerek sonuca göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın ve özellikle, risk nazariyesine göre işverenin sorumluluğu tartışılmadan, inandırıcı güç ve nitelikte olmayan ve 77. maddenin öngördüğü koşulları içermeyen kusur raporunun hükme dayanak alınmak suretiyle yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O Halde, davacılar ile davalı ...'nın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozmanın niteliğine göre tarafların sair temyiz itirazlarının bilahare incelenmesine, temyiz harcının istek halinde temyiz edenlere iadesine, 03/05/2012 gününde oybirliğiyle karar verildi.
