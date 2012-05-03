@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5458 E. , 2012/4649 K.
+
+"İçtihat Metni"
+Suç işlemek için örgüt kurmak, Hukuka aykırı olarak kişisel verileri kaydetmek, özel hayatın gizliliğini ihlal etmek, rüşvet almak ve vermek, örgüte bilerek yardım etmek, suç işlemek amacıyla kurulan örgüte üye olmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 11. Ağır Ceza Mahkemesi ile Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 08/02/2012 gün ve 2012/36 E. 2012/27 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/05/2012 tarihinde oybirliğiyle karar verildi.
