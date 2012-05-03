@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1017 E. , 2012/7508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Şahadetnamede sahtecilik
+HÜKÜM : Beraat
+
+Katılma talebinin kabulüne karar verildiği 20.10.2005 tarihli celsede hazır bulunan sanığın herhangi bir itirazının bulunmaması karşısında; tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanık ...'a yüklenen “şehadetnamede sahtecilik” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 20.10.2005 tarihinden; diğer sanık ...'e yüklenen aynı suçun ise yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 16/ 01 /2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususlarda aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık ... hakkındaki kamu davasının 765 sayılı TCK'nun 102/4. maddesi, diğer sanık ... hakkındaki kamu davasının ise 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.05.2012 gününde oybirliğiyle karar verildi.
