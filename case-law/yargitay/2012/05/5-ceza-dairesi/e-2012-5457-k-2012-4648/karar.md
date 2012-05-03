@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5457 E. , 2012/4648 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, örgüte üye olma, örgüt adına suç işleme, resmi belgede sahtecilik, mühürde sahtecilik, hırsızlık, konut dokunulmazlığını bozma, başkasına ait kimlik bilgilerinin kullanılması ve 6136 sayılı Kanuna muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle İstanbul 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Asliye Ceza Mahkemesinin 10/01/2012 gün ve 2012/53 E. 2012/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/05/2012 tarihinde oybirliğiyle karar verildi.
