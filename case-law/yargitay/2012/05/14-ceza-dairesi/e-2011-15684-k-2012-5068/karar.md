@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15684 E. , 2012/5068 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Kocaeli Çocuk Mahkemesinden verilen 19.02.2009 gün ve 2007/203 Esas, 2009/179 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+15 yaşından büyük mağdure ....'nın 18.06.2008 tarihinde Akyazı Asliye Ceza Mahkemesi tarafından talimatla alınan beyanında, şikâyetçi olmadığını ifade etmiş olması karşısında, davaya katılma ... bulunmadığı gibi vekilinin de hükmü temyize yetkisi olmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 03.05.2012 tarihinde oybirliğiyle karar verildi.
