@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2012/2723 E. , 2012/3022 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... İnş.Turz.Tic.San.A.Ş 2-... İnş.Tic.San.A.Ş arasındaki davadan dolayı ... 23. Asliye Hukuk Hakimliğince verilen 11.05.2010 gün ve 2009/298-2010/192 sayılı hükmü onayan Dairemizin 24.11.2011 gün ve 2010/6423-2011/6796 sayılı ilamı aleyhinde davacı ve davalı ... A.Ş vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 8.408,20 TL’nin tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2010 tarihinden itibaren miktar ve değeri 8.690,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin ... Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçelerinin REDDİNE, ödedikleri karar düzeltme peşin harçlarının istek halinde karar düzeltme isteyen davacı ile davalı ... A.Ş’ye geri verilmesine, 03.05.2012 gününde oybirliğiyle karar verildi.
