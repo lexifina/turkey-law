@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/5501 E. , 2012/15049 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bodrum İcra Hukuk Mahkemesi
+TARİHİ : 06/07/2010
+NUMARASI : 2010/40-2010/503
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 11.07.2011 tarih, 2010/34060 Esas, 2011/14993 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü : Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 203,00 TL para cezasının ve tahsil edilen 38,20 TL ilam harcının mahsubu ile kalan 5,70 TL harcın karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, 04/05/2012 gününde oybirliğiyle karar verildi.
