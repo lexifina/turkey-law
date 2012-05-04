@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2012/561 E. , 2012/5139 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakanları ...'ın maliki olduğu 12 parsel sayılı taşınmazını ölünceye kadar bakma akdi ile davalı oğluna temlik ettiğini, yapılan işlemlerin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek miras payı oranında tapu iptal ve tescile karar verilmesini istemişler, yargılama sırasında davacı ... davasından feragat etmiştir.
+Davalı, murise annesinin ölümünden sonra 20 yıldır baktığını, iddiaların yerinde olmadığını belirtip davasının reddini savunmuştur.
+Davalı, ...'in davasının feragat nedeniyle reddine, diğer davacının davasının kabulüne ilişkin olarak verilen karar, dairece " davalıya yapılan temlikin diğer mirasçılardan mal kaçırma amaçlı dolayısı ile muvazaalı olmadığı, sözleşmenin bakım amacı ile yapıldığı, davalının da sözleşme tarihinden çok öncesinden beri bakım borcunu yerine getirdiği gözetilerek davanın reddine karar verilmesi" gereğine değinilerek bozulmuş, mahkemece bozma ilamına uyulmuş olmakla yapılan yargılama sonucunda, davacı tarafın iddiasının kanıtlanamadığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, davacı ... vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 4.5.2012 Cuma günü için yapılan tebligat üzerine temyiz eden Dvc. ... ve vekili Avukat ... ile temyiz edilen vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü: -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacı ...'ın temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, 21.12.2011 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz edilen vekili için 900.00.-TL. duruşma avukatlık parasının ve aşağıda yazılı 2,75 -TL bakiye onama harcının temyiz edenden alınmasına, 4.5.2012 tarihinde oybirliğiyle karar verildi.
