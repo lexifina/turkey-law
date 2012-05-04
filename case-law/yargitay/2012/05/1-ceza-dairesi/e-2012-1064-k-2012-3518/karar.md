@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/1064 E. , 2012/3518 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten insan öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+1- Oluşa, dosya içeriğine, mahkemenin kabul ve gerekçesine göre; olaydan bir gün önce top oynadıkları sırada sanık ile tanık ... arasında çıkan tartışmaya mağdur ...'in de katıldığı, sanık ve mağdurun ertesi gün buluştuklarında tartışmaya başladıkları, tartışmanın kavgaya dönüştüğü, sanığın yanında bulunan çakı bıçağı ile mağdurun batın sol üst kadran bölgesine bir ve sol lomber bölgeye dört kez vurarak, omentum yaralanmasına ve hayati tehlike geçirmesine neden olacak şekilde yaradığı, tanık ...'nun "durun yapmayın" diye bağırması, tanık ...'un sanığı tutması ve tanık ...'nin sanığın elindeki bıçağı alması nedeni ile eylemi tamamlayamadığı olayda; darbe sayısı, darbelerin şiddeti, yaşamsal bölgelerin hedef alınması ve engel hal nedeni ile eylemin tamamlanamaması göz önünde alandığında; sanığın eyleminin öldürmeye teşebbüs olarak nitelendirilmesinde isabetsizlik bulunmadığından, sanığın yaralama suçundan cezalandırılması gerektiğine yönelen tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnameye aykırı olarak (ONANMASINA), 04/05/2012 gününde oybirliği ile karar verildi.
