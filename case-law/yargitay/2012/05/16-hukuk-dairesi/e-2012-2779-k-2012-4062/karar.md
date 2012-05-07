@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/2779 E. , 2012/4062 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen ek 4. madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 143 ada 6 parsel sayılı 312.07 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 5 yıldan beri kimlik bilgileri tespit edilemeyen ...'in kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ..., beyanlar hanesindeki kimlik bilgileri tespit edilemeyen ibaresinin kaldırılarak baba adının Mülazim olarak yazılması istemi ile dava açmıştır. Yargılama aşamasında Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda Kadastro Müdürlüğü aleyhine açılan davanın husumet nedeniyle reddine; bilirkişi raporu doğrultusunda Hazine hakkındaki davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki zilyetlik şerhinin iptali ile beyanlar hanesine "iş bu taşınmaz bahçe olarak 5 yıldan beri Milazım oğlu 01.12.1946 doğumlu ...'in kullanımındadır" şerhinin verilerek taşınmazın Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 07.05.2012 gününde oybirliği ile karar verildi.
