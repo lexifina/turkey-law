@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/8887 E. , 2012/11411 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun 65/a, 5237 sayılı TCK'nın 62, 52, 51/1-3. maddeleri gereğince mahkumiyet, erteleme,
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında ceza tayin edilirken uygulanan kanun maddesinin 2863 sayılı Kanunun 65/a maddesi yerine hatalı olarak 65/2 şeklinde gösterilmesi, mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+Hüküm tarihinde yürürlükte bulunan 5728 sayılı Kanun ile değişik 5271 sayılı CMK'nın 231. maddesinin sanık hakkında uygulanıp uygulanmayacağı konusunda olumlu ya da olumsuz bir karar verilmemiş ise de, dosya içeriğine göre suça konu korunması gerekli taşınmaz kültür varlığının tamamen yıkılmış olması ve suç nedeniyle kamunun uğradığı zararın suçtan önceki hale getirme suretiyle giderilmesinin mümkün olmaması karşısında, tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkememin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Mahkemece hakkında katılma kararı verilen ...'nın 2863 sayılı Kanuna aykırılıktan doğan davalara katılma ve tesis edilen hükmü temyiz etme hak ve yetkisi bulunmadığı gözetilmeksizin, kamu davasına katılan olarak kabulü ile lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının sekizinci paragrafının "Katılan Kültür ve Turizm Bakanlığı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca tespit edilen 500 TL vekalet ücretinin sanıktan alınarak katılan kuruma verilmesine" şeklinde düzeltilmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07/05/2012 tarihinde oybirliğiyle karar verildi.
