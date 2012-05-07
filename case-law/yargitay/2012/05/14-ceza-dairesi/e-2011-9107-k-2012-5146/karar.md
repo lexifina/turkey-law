@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9107 E. , 2012/5146 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçuna teşebbüs etmekten sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Alaşehir Ağır Ceza Mahkemesinden verilen 21.07.2006 gün ve 2005/78 Esas, 2006/209 Karar sayılı hükmün Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerk gereği düşünüldü:
+Katılan vekilinin yüzüne karşı 21.07.2006 tarihinde tefhim olunan hükmü, 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 03.08.2006 havale günlü dilekçesi ile temyiz ettiği anlaşıldığından, temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 07.05.2012 tarihinde oybirliğiyle karar verildi.
