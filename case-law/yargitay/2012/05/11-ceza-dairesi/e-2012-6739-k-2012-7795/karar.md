@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6739 E. , 2012/7795 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte faturalar kullanmak
+HÜKÜM : 213 sayılı Vergi Usul Yasasının 359/b-1. maddesi gereğince sanığın 18 ay hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+Aşkaroğlu Mad. İnş. San. Ve Tic. Ltd. Şt. yetkilisi olan sanığın, sahte fatura düzenlediği tespit olunan Saniye Tömbek ve Abdullah Tömbek'ten temin ettiği sahte faturaları kullandığının iddia olunmasına göre, adı geçenler hakkında düzenlendiği anlaşılan 19.09.2007 tarih ve VDENR-2007-1716/83 sayılı ve 26.09.2007 tarih, VDENR-2007-1716/95 sayılı vergi tekniği raporlarına dayanılarak haklarında dava açılıp açılmadığı araştırılıp, açıldığının anlaşılması halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örnekleri ile yukarıda tarih ve sayıları belirtilen vergi tekniği raporlarının onaylı örneklerinin dosyaya intikalinin sağlanması, gerekirse faturalar konusu malların gerçekten alınıp alınmadığının tespiti yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri ile teslim tesellüm belgeleri, kasa mevcuduyla uyumlu ödeme belgeleri ve banka hesaplarının incelenmesinden sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 07.05.2012 gününde oybirliğiyle karar
