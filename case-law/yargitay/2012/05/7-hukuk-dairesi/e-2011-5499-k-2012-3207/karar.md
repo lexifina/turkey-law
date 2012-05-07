@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5499 E. , 2012/3207 K.
+
+"İçtihat Metni" 1-Dava konusu 105 ada 38 ve 112 ada 8 parsel sayılı taşınmazlara komşu 105 ada 24, 25, 29, 37, 39, 112 ada 5, 6, 7 ve 9 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterir onaylı tutanak örnekleri, kesinleşmiş ise kadastro sonucu oluşan tapu kayıt örneklerinin Tapu Sicil Müdürlüğünden,
+2-Dava konusu 105 ada 8 parsel sayılı taşınmazın güneyinde kalan komşu taşınmazların parsel numaraları belirlenerek onaylı tutanak örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Dava konusu 105 ada 8 parsel sayılı taşınmaz ile birlikte güneyinde kalan komşu taşınmazları da gösterecek şekilde geniş sınırlı birleşik kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.05.2012 gününde oybirliği ile karar verildi.
