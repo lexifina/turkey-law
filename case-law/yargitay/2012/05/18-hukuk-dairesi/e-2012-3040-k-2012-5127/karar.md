@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/3040 E. , 2012/5127 K.
+
+"İçtihat Metni"Davacı ... ile davalılar Nüfus Müdürlüğü vd. arasındaki davada Pasinler Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 17.03.2011 günlü ve 2010/168-2011/162 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 15.02.2012 gün ve Hukuk-2011/375666 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Pasinler Cumhuriyet Başsavcılığı tarafından davalılar Pasinler Nüfus Müdürlüğü ile Nebahat ve ... aleyhine açılan davada, davalıların müşterek çocukları Yıldız ve Sait Arpacı'nın doğum tarihleri arasında 180 günden az bir süre bulunduğu belirtilerek adı geçenlerin doğum tarihlerinin düzeltilmesinin talep edildiği, mahkemece davanın kabulü ile Yıldız'ın ay ve gün baki kalmak üzere doğum tarihinin 1994 olarak düzeltilmesine karar verildiği, hükmün temyiz edilmeksizin kesinleştiği anlaşılmaktadır.
+Mahkemece, Yıldız Arpacı'nın 26.05.1993 olan doğum tarihi 26.05.1994 olarak düzeltilmiş ise de, adı geçen kişinin nüfusa tescil tarihi 08.07.1993’tür. Bir kişinin doğmadan nüfusa tescili söz konusu olamayacağından bu şekilde bir düzeltme nüfus kayıtlarında çelişki meydana getirecektir.
+Hakim, nüfus kayıtlarında düzeltme yapılmasına karar verirken bu kayıtlar arasında çelişki meydana getirmemek ya da hayatın olağan akışına ters düşecek durumlara yol açmamaya özen göstermek zorunda olup bu hususa uyulmadan karar verilmesi usul ve yasaya aykırıdır.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK.'nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine 07.05.2012 gününde oybirliğiyle karar verildi.
