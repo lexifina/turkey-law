@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2012/1762 E. , 2012/3863 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ile Hazine aralarındaki tapu iptali ve tescil davasının kabulüne dair ... Sulh Hukuk Mahkemesinden verilen 17.10.2011 gün ve 320/1252 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı, miras, taksim ve kazanmayı sağlayan eklemeli zilyetlik hukuksal nedenlerine dayalı olarak 225 ada 17 parsel sayılı taşınmaza ait tapu kaydının iptali ile adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
+Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, davanın kabulü ile Mahzemin Köyü 225 ada 17 parselin davalı Hazineye ait tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmesi üzerine; hüküm, davalı Hazine vekili tarafından, kazanma koşullarının gerçekleşmediği ve mahkemece görevsizlik kararı verilmesi gerektiği açıklanarak temyiz edilmiştir.
+Hüküm Sulh Hukuk Mahkemesince verilmiştir. Sulh Hukuk Mahkemesinin bakacağı dava ve işler HMK.nun 4. maddesinde gösterilmiştir. Anılan maddenin 1. bendi hükmüne göre; dava konusunun değer ve miktarına bakılmaksızın mal varlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir hüküm bulunmadıkça Asliye Hukuk Mahkemesidir. Yine 1086 sayılı HUMK.nun 8. maddesine göre miktar ve değeri 7.230 TL'yi geçmeyen davalara Sulh Hukuk Mahkemesinde bakılır. HUMK.nun 1. maddesinde de görev, dava olunan şeyin değerine göre belirtilmiş ise, görevli mahkemenin tespitinde, davanın açıldığı gündeki değerin esas olduğu açıklanmıştır. T.C. Anayasasının 142. ve dava tarihinde yürürlükte bulunan HUMK.nun 1. maddesi hükmüne göre mahkemelerin görevleri kanunla belirlenir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Davacı, dava dilekçesinde uyuşmazlık konusu taşınmazın 4.000 TL değerinde olduğunu belirtmiş, 16.05.2011 tarihinde keşifte dinlenen ziraatçi bilirkişi ise, dava konusu taşınmazın dava tarihi itibariyle 7.323,31 TL değerinde olduğunu bildirmiştir. Bu halde taşınmazın keşifte belirlenen dava tarihi itibariyle gerçek değerine göre görevli mahkemenin Asliye Hukuk Mahkemesi olduğu dikkate alınarak uyuşmazlık hakkında görevsizlik kararı verilmek suretiyle dava dosyasının görevli Asliye Hukuk Mahkemesine gönderilmesi gerekirken görev hususu gözden kaçırılarak uyuşmazlığın esasının incelenmesi ve hüküm kurulması doğru olmamıştır.
+Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile usul ve yasaya aykırı hükmün 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddesi uyarınca BOZULMASINA, 07.05.2012 tarihinde oybirliğiyle karar verildi.
