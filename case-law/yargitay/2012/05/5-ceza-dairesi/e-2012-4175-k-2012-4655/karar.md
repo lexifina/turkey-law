@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4175 E. , 2012/4655 K.
+
+"İçtihat Metni"
+Edimin ifasına fesat karıştırma, ruhsatsız silah bulundurma veya taşıma ihaleye fesat karıştırma ve nitelikli yağma suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Erzurum 2. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesiyle, Erzurum 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 2. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 04/11/2011 gün ve 2011/248 E, 2011/353 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2012 tarihinde oybirliğiyle karar verildi.
