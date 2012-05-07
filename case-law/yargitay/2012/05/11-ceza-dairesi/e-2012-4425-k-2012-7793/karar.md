@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/4425 E. , 2012/7793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1,765 sayılı TCK'nun 59/1, maddeleri uyarınca 15 ay hapis cezasına dair
+
+2004 takvim yılı hesaplarının sadece katma değer vergisi yönünden incelenmesi, kullanılan ve sahte olduğu iddia ve kabul olunan son faturanın 29.11.2004 olması nedeniyle 3065 sayılı KDV Kanunun 41 ve 45. maddeleri gereğince suç tarihi 26.12.2004 olacağından, gerekçeli karar başlığında gösterilmeyen suç tarihinin 26.12.2004 olarak mahallinde yazılması olanaklı görülmüştür.
+Tahmil tahliye işinden dolayı gelir vergisi mükellefi olan sanığın, 2004 takvim yılında, sahte fatura düzenlediği iddia olunan Yüksel Toptan Gıda Nak. Tem. Ltd. Şt'den temin ettiği sahte faturaları kullandığının iddia olunmasına göre, Yüksel Toptan Gıda Nak. Tem. Ltd. Şt hakkında düzenlendiği anlaşılan 30.06.2006 gün ve VDENR-2006-V-181/15 sayılı vergi tekniği raporu ile adı geçen şirket yetkilisi hakkında dava açılıp açılmadığı araştırılıp, açıldığının anlaşılması halinde dava dosyasının getirtilip incelenmesi ve bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, gerekirse faturalar konusu mal ve hizmetlerin gerçekten alınıp alınmadığının tespiti yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri ile kasa mevcuduyla uyumlu ödeme belgelerinin ve banka hesaplarının incelenmesinden sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.05.2012 gününde oybirliğiyle karar
