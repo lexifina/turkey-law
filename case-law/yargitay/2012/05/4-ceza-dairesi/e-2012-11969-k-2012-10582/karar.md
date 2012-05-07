@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2012/11969 E. , 2012/10582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+5320 ... CYY. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1 maddesine 5560 ... Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+Yargıtay Cumhuriyet Başsavcılığının 27.4.2012 tarih ve 109252 ... yazısında, sanık ...'un 29.12.2009 tarihinde ölümü nedeniyle sanık hakkında açılan kamu davasının doğrudan düşürülmesinden önce bozma kararı verilmesi gerektiği ileri sürülerek söz konusu maddi hatanın düzeltilmesi talep edilmiştir.
+Yapılan incelemede, Dairemizin 27.3.2012 tarih ve 2010/9981-2012/7080 ... ilamında yazım yanılgısı olarak nitelenebilecek herhangi bir maddi hatanın bulunmadığı görülmüştür. Talep yazısında belirtildiği gibi kamu davalarının düşürülmesine karar verilmesinden önce yerel mahkemenin kararının bozulmasına hükmedilebilmesi için halen yürürlükte bulunan 1412 ... C.Y.Y.'nın 321.ve 322.maddelerinde de öngörüldüğü üzere yerel mahkemece verilen tarih itibariyle bir hukuka aykırılık halinin varlığının saptanması gerekmektedir. Somut olayda ise, Yerel Mahkeme hükmünün bozulmasını gerektiren herhangi bir hukuka aykırılık nedeni tespit edilememiştir. Temyiz aşamasında sanık ...'un öldüğünün dosyada mevcut kayıtlardan anlaşılmasına göre kurulduğu tarih itibariyle hükümde bu yönden bir kanuna aykırılık bulunmamaktadır. O halde, Yargıtay'ın inceleme yaptığı tarihte gerekleşen ölüm nedeniyle sanık hakkındaki kamu davasının doğrudan düşürülmesine karar verilmesine kanuni bir engel yoktur.
+Açıklanan nedenlerle istem yazısındaki düşünce yerinde görülmediğinden, 5320 ... Yasanın 8/1. maddesi uyarınca, Yargıtay Cumhuriyet Başsavcılığının Dairemizin 27.3.2012 tarih ve 2010/9981-2012/7080 ... kararıyla ilgili maddi hata düzeltme isteğinin REDDİNE, 07.05.2012 tarihinde oybirliğiyle karar verildi.
