@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/10987 E. , 2012/5192 K.
+
+"İçtihat Metni"Kişi hürriyetinden yoksun kılma suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkûmiyetine dair Balıkesir 1. Ağır Ceza Mahkemesinden verilen 02.11.2009 gün ve 2009/143 Esas, 2009/356 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık müdafiin duruşmalı inceleme talebinin, sanığa tayin olunan cezanın miktarı nazara alınarak, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık ve müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.05.2012 tarihinde oybirliğiyle karar verildi.
