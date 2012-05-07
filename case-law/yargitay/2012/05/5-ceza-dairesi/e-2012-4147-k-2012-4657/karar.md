@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/4147 E. , 2012/4657 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'nın yapılan yargılanması sırasında; İzmir 9. Ağır Ceza Mahkehmesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, mahkeme dosyasında olayın anlatılış biçimine, incelenen dosya içeriğine göre, ... 4. Asliye Ceza Mahkemesinin 26/07/2011 gün ve 2011/365-1130 sayılı görevsizlik kararı ile İzmir Nöbetçi Ağır Ceza Mahkemesine görevsizlik kararı verdiği, İzmir 9. Ağır Ceza Mahkemesinin 30/12/2011 gün ve 2011/435-462 sayılı yetkisizlik kararı ile İstanbul Ağır Ceza Mahkemesini yetkili gördüğü, ancak dosya içerisinde bu mahkemenin karşı yetkisizlik kararının bulunmadığı, dosyanın yetkili görülen mahkemeye gönderilmesi gerekirken, yargı yolunun belirlenmesi için yetki ihtilafı oluşmadan dairemize gönderildiği anlaşıldığından incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2012 tarihinde oybirliğiyle karar verildi.
