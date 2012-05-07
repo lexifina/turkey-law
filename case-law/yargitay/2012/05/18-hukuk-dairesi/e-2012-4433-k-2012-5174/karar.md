@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/4433 E. , 2012/5174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Kamulaştırma Yasası'nın 11. maddesi hükmüne göre, bedel tespit davalarında öncelikle kamulaştırılan taşınmazın değerlendirme tarihindeki vasfının (arsa veya arazi) belirlenmesi, arsa vasfında ise değerlendirme tarihinden önce özel amacı olmayan emsal satışlara göre satış değeri, taşınmaz arazi vasfında ise değerlendirme tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net geliri esas alınmak suretiyle değerinin belirlenmesi gerekir.
+Dosya içerisinde bulunan Antalya İli Alanya Belediye Başkanlığı'nın 08.09.2010 tarihli yazısı uyarınca dava konusu taşınmazın belediye sınırları dışında yer aldığı, Antalya İl Özel İdaresi'nin 21.09.2011 tarihli yazısında dava konusu taşınmazın Dim Barajı Koruma alanında yer alması nedeni ile imar verilemediği belirtilmiştir. Belirlenen bu özelliklerine göre dava konusu taşınmazın tarım arazisi niteliğinde kabulü ile buna göre değerlendirme yapılması gerekirken Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararına da aykırı olarak arsa değerlendirmesini esas alan bilirkişi raporu doğrultusunda karar verilmesi,
+Kabule göre de; Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 10. maddesinin 11.fıkrasında, kamulaştırması yapılan taşınmaz tahsis edildiği kamu hizmeti itibarıyla sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verileceği, ayrıca 11.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı Devlet Su İşleri Genel Müdürlüğü'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici 9. maddenin üçüncü paragrafında ise DSİ'nin mülkiyetinde iken 5018 sayılı Kanunun geçici 12. maddesi gereğince Hazineye devredilen ve DSİ faaliyetleri için Hazine adına
+2012/4433-5174
+kamulaştırılan Hazineye devredilen ve DSİ faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde DSİ adına re'sen tescil edileceği tescil işlemi nedeniyle hiç bir bedel ve harç alınmayacağı hükmünü içerdiğinden kamulaştırılan taşınmazın davacı Devlet Su İşleri Genel Müdürlüğü adına tesciline karar verilmesi gerekirken hazine adına tesciline karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 07.05.2012 gününde oybirliğiyle karar verildi.
