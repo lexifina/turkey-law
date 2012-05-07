@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22312 E. , 2012/5187 K.
+
+"İçtihat Metni"Evlenme akdi olmaksızın dinsel tören yapma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Nazilli 2. Sulh Ceza Mahkemesinden verilen 25.06.2009 gün ve 2009/96 Esas, 2009/638 Karar sayılı hükmün ve aynı sayılı 10.07.2009 günlü temyiz isteminin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 07.05.2012 tarihinde oybirliğiyle karar verildi.
