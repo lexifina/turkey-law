@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5579 E. , 2012/5144 K.
+
+"İçtihat Metni"Resmi evlenme olmaksızın dinsel törenle evlenme suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Şanlıurfa 2. Sulh Ceza Mahkemesinden verilen 07.10.2009 gün ve 2009/77 Esas, 2009/738 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle gereği düşünüldü:
+O Yer Cumhuriyet Savcısının CMUK.nın 310. maddesine göre yasal bir aylık süreden sonra 09.12.2009 havale tarihli dilekçeyle hükmü temyiz ettiği anlaşıldığından, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 07.05.2012 tarihinde oybirliğiyle karar verildi.
