@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Ceza Dairesi",
+  "chamber_as_listed": "7. Ceza Dairesi",
+  "esas_no": "2012/10854",
+  "karar_no": "2012/11441",
+  "decision_date": "2012-05-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1077880400",
+  "source_id": "1077880400",
+  "source_sha256": "09d7dbc4d5367e768dfabe7e88762c73161a0903d16cff58881f87d4ebea192b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1077880400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
