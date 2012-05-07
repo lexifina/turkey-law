@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2010/16640 E. , 2012/10588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Suçun oluştuğu 06.01.2004 tarihine göre temyiz süreci içinde sanık yararına olan 765 ... TCK'nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının gerçekleştiği anlaşıldığından, katılan ... vekilinin temyiz nedenleri bu sebeple yerinde bulunmakla 5271 ... CMK'nın 223. maddesi uyarınca tebliğnameye aykırı olarak KAMU DAVASININ DÜŞÜRÜLMESİNE, 07.05.2012 tarihinde oybirliğiyle karar verildi.
