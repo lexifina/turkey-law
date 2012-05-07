@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2012/5964 E. , 2012/8905 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Kocaeli 3. İcra Müdürlüğü'nün 2007/7218 esas sayılı takip dosyasının eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07/05/2012 gününde oybirliği ile karar verildi.
