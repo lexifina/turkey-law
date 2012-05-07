@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2076 E. , 2012/5197 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Mardin 2. Asliye Ceza Mahkemesinden verilen 22.03.2011 gün ve 2010/489 Esas, 2011/177 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların mağdureler ile evlenme amacıyla eylemlerini gerçekleştirdikleri beyan etmelerinin cinsel amaç taşıması nedeniyle tebliğnamedeki TCK.nın 109/5. maddesinin uygulanmaması gerektiği yönündeki düşünceye iştirak edilmemiştir.
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 07.05.2012 tarihinde oybirliğiyle karar verildi.
