@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/4611 E. , 2012/3212 K.
+
+"İçtihat Metni"Davacı ... Isı ....Hiz.İnş.San.Tic.Ltd.Şti. ile davalılar 1-... 2-... 3-... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 02.07.2009 gün ve 2008/76-2009/254 sayılı hükmü onayan Dairemizin 16.02.2011 gün ve 2009/6002-2011/887 sayılı ilamı aleyhinde davacı ile davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+... ilamında belirtilen gerektirici nedenler karşısında davacı ve davalı ...’ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ve bakiye 5,70 TL red harcının karar düzeltme isteyen davacıya, 215,00 TL para cezası ve 43,90 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 07.05.2012 gününde oybirliğiyle karar verildi.
