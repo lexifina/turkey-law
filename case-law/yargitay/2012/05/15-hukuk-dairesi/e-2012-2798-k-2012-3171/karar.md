@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2012/2798 E. , 2012/3171 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalı ... Evleri Konut ... Kooperatifi arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 27.12.2011 gün ve 555-674 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Hüküm davalı vekili Avukat ... tarafından temyiz edilmiş ise de, davacı vekili Avukat ... tarafından imzalanmış 17.04.2012 havale tarihli dilekçe ile davadan feragat ettiği ve dosyada mevcut ... 14. Noterliği'nin 15.02.2011 tarih ve 4160 yevmiye nolu vekâletnamede davacı vekili Avukat ...'ın davadan feragata yetkili olduğu ve adı geçen Avukat tarafından, Avukat ...'in 15.09.2010 tarihli yetki belgesi ile yetkili kılındığı anlaşılmıştır.
+HMK'nın 311. maddesi uyarınca feragat kat'i bir hükmün hukuki neticelerini hâsıl eder. Karar kesinleşinceye kadar davadan feragat mümkün olduğundan feragata ilişkin bir karar verilmesi için kararın bozularak dosyanın mahalline geri çevrilmesi gerekir (HGK 20.10.1981 tarih ve E.2.5, K.683 sayılı kararı).
+SONUÇ:Yukarıda açıklanan nedenlerle kararın feragat nedeniyle BOZULMASINA, bozma nedenine göre davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödediği temyiz ve ... başvurma peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 07.05.2012 gününde oybirliğiyle karar verildi.
