@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5669 E. , 2012/5167 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; eylemin kasten yaralama suçunu oluşturduğunun kabulü ile bu suçtan mahkûmiyetine ilişkin Uşak 1. Asliye Ceza Mahkemesinden verilen 31.03.2010 gün ve 2009/273 Esas, 2010/221 Karar sayılı hükme karşı sanığın vâki temyiz talebinin, hükmün ceza miktarı yönünden kesin olduğundan bahisle reddine dair aynı mahkemenin 06.04.2010 tarihli Ek Kararının süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 07.05.2012 tarihinde oybirliğiyle karar verildi.
