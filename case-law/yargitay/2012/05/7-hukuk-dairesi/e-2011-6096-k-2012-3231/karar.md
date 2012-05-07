@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6096 E. , 2012/3231 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanununun 3156 sayılı Kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Mahkemece verilen 2008/34-2011/75 E.K. sayılı 30.03.2011 tarihli kararın temyiz eden davacı ... vekili Av....'na tebliğ edildiği 21.06.2011 günü ile davacı vekili tarafından temyiz dilekçesinin mahkemeye verildiği 08.07.2011 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davacı ...'ın temyiz inceleme isteminin süre yönünden REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 07.05.2012 gününde oybirliği ile karar verildi.
