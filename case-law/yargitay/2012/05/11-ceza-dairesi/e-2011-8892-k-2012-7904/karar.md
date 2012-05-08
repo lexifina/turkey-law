@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/8892 E. , 2012/7904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği suçuna iştirak
+HÜKÜM : Beraat
+
+5237 sayılı TCK’nun 210. maddesinin ikinci fıkrasındaki düzenlemeye paralel olan 765 sayılı TCK’nun 354. maddesi, memur olmayan ya da özel yasalarına göre memur gibi cezalandırılmaları gerekmeyen doktor, eczacı veya sağlık memurunun resmî makamlara sunulmak üzere özel nitelikte sahte rapor düzenleyip vermesi ve verilen bu sahte raporların kullanılması suçlarını tanımlayıp yaptırıma bağlamıştır. memur olan ya da özel yasasına göre memur sayılan doktor, eczacı veya sağlık memurunun resmî görev ve yetkisini kötüye kullanarak sahte rapor düzenlemesi eylemleri, bu maddelerin kapsamına girmeyecek olup, suç tarihinde sanığın resmi kurum olan Ege Üniversitesi Tıp Fakültesi Hastanesinden gerçeğe aykırı rapor düzenlettirip kullandığı iddia ve kabul edilmesine göre; eylemin suç tarihinde yürürlükte olan 765 sayılı TCK’nun 339. (5237 sayılı TCK’nun 204/2) maddesinde yazılı “memurun resmi belgede sahteciliği suçuna iştirak” suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08.05.2012 gününde oybirliği ile karar verildi.
