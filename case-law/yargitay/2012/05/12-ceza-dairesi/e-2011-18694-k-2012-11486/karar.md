@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/18694 E. , 2012/11486 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3, 63 .maddeleri uyarınca mahkumiyet, erteleme.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 5271 sayılı CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de; sanığın hükmün verildiği son oturumdaki “benim ekonomik durumum iyi değildir, müştekinin ölen eşi nedeniyle kendisi ve çocukları için tazminat haklarını ödeyecek durumda değilim, bu konuda mahkemenizden süre talebim yoktur, hükmün açıklanmasının geri bırakılması müessesinden dolayı zararı karşılayamayacağımdan dolayı yararlanmak istemiyorum” şeklindeki beyanı karşısında, 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (c) bendinde düzenlenen zarar koşulunun gerçekleşmemesi sebebiyle sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşılmakla, ayrıca, 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun 7. maddesiyle 5271 sayılı CMK'nın 231. maddesinin altıncı fıkrasının sonuna eklenen "sanığın kabul etmemesi hâlinde, hükmün açıklanmasının geri bırakılmasına karar verilmez." düzenlemesi gözetilerek, bu husus bozma sebebi yapılmamış; tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusursuz olduğuna ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 08.05.2012 tarihinde oybirliğiyle karar verildi.
