@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/4551 E. , 2012/36619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu Görevlisine Karşı Görevinden Dolayı Hakaret, Kamu Malına Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Hakaret suçundan hüküm kurulurken uygulama maddesinin 5237 sayılı TCK.nun 125/3-a maddesi yerine, aynı Yasanın 125/1. maddesinin gösterilmesi,
+2- Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.06.2011 tarih 2011/9-88 esas, 2011/116 karar sayılı kararına göre, sanığın tekerrüre esas daha ağır cezayı içeren başkaca mahkumiyeti bulunmasına karşın kesin nitelikteki mahkumiyeti tekerrüre esas alınarak sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejmine göre çektirilmesine karar verilmesi,
+3- Sanık hakkında 5237 sayılı TCK'nın 53/1-2-3. madde ve fıkraları yerine TCK'nın 53. maddesinin uygulanmasına hükmolunması,
+Kanuna aykırı olup, hükümlerin bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hakaret suçundan kurulan hükümdeki "5237 Sayılı Kanunun 125/1 maddesi" yerine "5237 Sayılı Kanunun 125/3-a maddesi" yazılması, hükümdeki TCK'nın 58. maddesinin uygulanmasına ilşkin bölmün çıkarılarak yerine "Sanığın Eskişehir 4. Asliye Ceza Mahkemesinin 07.02.2003 tarihli, 556/101 sayılı 12.03.2003'de kesinleşen kararına konu 10 ay hapis cezası ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejmine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/ son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2 maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme
+süresine eklenecek miktarın Eskişehir 2. Sulh Ceza Mahkemesinin 09.02.2005 Tarih ve 2005/41 E. 2005/73 K. Sayılı ilamına konu olan 1.633 TL adli para cezası esas alınarak belirlenmesine" cümlesinin eklenmesi, hükümde yer alan "Sanık hakkında 5237 sayılı TCK'nın 53. maddenin uygulanması" ibaresinin çıkarılarak yerine "5237 Sayılı TCK'nun 53/1-2-3 madde ve fıkralarının uygulanmasına" denilmek suretiyle diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 08.05.2012 tarihinde oybirliğiyle karar verildi.
