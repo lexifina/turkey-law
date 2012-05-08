@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2008/19197 E. , 2012/10396 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : 5237 sayılı TCK.nun 149/1-c-d-h, 35/2, 62/1, 53/1-2-3, 63 Maddeleri-(2 Yıl 6 Ay Hapis Cezası ve TCK.nun 53/1. Maddesindeki Haklardan Yoksun Bırakıldıklarına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Suç tarihinin 16.05.2005 olarak gerekçeli karar başlığında yerinde düzeltilmesi olanaklı kabul edildiğinden ve 5252 sayılı Yasanın 9/3 maddesi uyarınca, sanık yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, 5237 sayılı Yasaya göre yağma suçunu oluşturan eylem nedeniyle uygulama yapılıp, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenip uygulama yapılması gerekirken, yazılı şekilde eksik ve denetime olanak vermeyecek biçimde hüküm kurulması; 5237 sayılı yasa ile yapılan uygulamanın açıkça sanıklar lehine olduğu ve sonuca etkili bulunmadığından, bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Yargılama giderlerinin her bir sanığın sebep olduğu tutar kadar ayrı ayrı yükletilmesi gerektiği gözetilmeden, “müteselsilen” alınmasına karar verilmesi suretiyle 5271 sayılı CMK’nun 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderine ilişkin “müteselsilen” sözcüğü çıkarılıp, yerine “sebep oldukları tutar kadar ayrı ayrı” ifadesinin yazılması suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.05.2012 tarihinde oybirliğiyle karar verildi.
