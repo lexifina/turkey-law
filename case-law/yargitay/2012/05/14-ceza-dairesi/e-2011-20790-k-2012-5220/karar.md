@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20790 E. , 2012/5220 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Samsun 2. Sulh Ceza Mahkemesinden verilen 09.04.2009 gün ve 2008/1249 Esas, 2009/529 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure Hüsne Sekmen vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+23.11.2008 tarihli duruşmada 15 yaşını bitiren mağdurenin açıkça şikâyetçi olmadığını beyan etmesi karşısında, hükmü temyize ... bulunmayan mağdure vekilinin temyiz isteğinin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 08.05.2012 tarihinde oybirliğiyle karar verildi.
