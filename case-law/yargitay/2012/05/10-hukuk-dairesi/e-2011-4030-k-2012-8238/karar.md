@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/4030 E. , 2012/8238 K.
+
+"İçtihat Metni"
+... Başkanlığı (devredilen SSK) adına Av.... ile 1-... Sigorta A.Ş. adına Av. ... 2-... arasındaki dava hakkında Akçakoca Asliye Hukuk (İş) Mahkemesinden verilen 17.12.2010 günlü ve 42/709 sayılı hükmün, davacı Kurum ve davalılardan ... Sigorta A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ...'a dava dilekçesinin tebliğ edildiği adresine yöntemince tebliği, edilememesi halinde 6099 sayılı Kanunun 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesi gereği, adres kayıt sistemindeki adresine, bu adreste bulunmasa dahi anılan Kanunun 21. maddesi gereği tebliğ edilerek, davalının adres kayıt sisteminde kayıtlı adresinin bulunmaması halinde ise, yine anılan Kanunun 28 ve devamı maddeleri gereği ilanen tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.05.2012 gününde oybirliğiyle karar verildi.
