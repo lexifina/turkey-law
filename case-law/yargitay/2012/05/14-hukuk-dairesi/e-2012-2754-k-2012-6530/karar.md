@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2012/2754 E. , 2012/6530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 26.03.2010 gününde verilen dilekçe ile inançlı temlik iddiasına dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın ıspatlanamadığından reddine dair verilen 27.10.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, tayin olunan 08.05.2012 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile karşı taraftan davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle gerekçeli kararda davacı olarak gösterilen ... ile ... Ltd. Şti.'nin davada taraf olmadığı görülmekle, yapılan maddi hata mahallinde düzeltilebileceğine göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 900 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalıya verilmesine, 08.05.2012 tarihinde oybirliği ile karar verildi.
