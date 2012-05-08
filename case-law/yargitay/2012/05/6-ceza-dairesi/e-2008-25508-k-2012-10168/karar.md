@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/25508 E. , 2012/10168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yakınana ait olan aracın 18.3.2005 günü çalınmasından sonra, 29.3.2005 tarihinde yapılan çalışmada, Sinop ilinde sanığın konutunun önünde bulunduğu, sanığın İstanbul'da ... Mahallesi ... Derneğine giden, araba alım satımı ile uğraşan ... isimli kişiden satın aldığını ileri sürdüğü, Sinop Cumhuriyet Başsavcılığı tarafından yetkisizlik kararı verilerek dosyanın Ümraniye Cumhuriyet Başsavcılığına gönderildiği, burada 2005/7291 hazırlık numarasını aldığı, ancak bu arada Ümraniye Cumhuriyet Başsavcılığının 2005/7472 hazırlık sayılı dosyasında da yetkisizlik kararı verilip, suç olarak sahtecilik yazılarak dosyanın Sinop Cumhuriyet Başsavcılığına gönderilmesine karar verildiği, ancak devamında aynı hazırlık numarası ve 2005/7291 hazırlık soruşturması birleştirilerek, soruşturma yapıldığının anlaşılmasına göre; öncelikle mükerrer davayı engellemek açısından 2005/7472 sayılı dosyada verilen yetkisizlik kararının sonucu araştırılıp, karar numarası alarak böyle bir işlem yapılıp yapılmadığı sorulup, yakalama kararı üzerine başka suçtan tutuklu bulunduğu ... Cezaevinden getirilip dinlenen ve yokluğunda verilen karar ... 3 numaralı Cezaevinde tebliğ edilen sanık, 21.02.2008 günlü savunmasında, sözleşme ibraz edeceğini belirtmesi nedeniyle, devam eden duruşmaya getirilip, tüm kanıtlarını sunması sağlanmadan ve satın aldığını söylediği ... bulunabileceği adreslerden araştırılıp dinlenmeden eksik incelemeyle hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'nin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 08/05/2012 tarihinde oybirliğiyle karar verildi.
