@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2012/1442 E. , 2012/6002 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Patlayıcı madde bulundurma, 6136 sayılı Kanuna muhalefet
+Hüküm : 1- TCK'nın 174/1, 3713 sayılı Kanunun 5/2, TCK'nın 62, 53 ve 58/9. maddeleri uyarınca mahkumiyet
+2- 6136 sayılı Kanunun 13/2, 3713 sayılı Kanunun 5/2, TCK'nın 62, 53 ve 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin diğer temyiz itirazlarının reddine, ancak;
+3713 sayılı Kanunun 4 ve 5. maddelerinde 5532 sayılı Kanun ile gerçekleştirilen düzenlemenin suç tarihinden sonra olduğu gözetilmeksizin, sanık hakkında 6136 sayılı Kanunun 13/2. maddesi uyarınca hükmolunan cezanın 3713 sayılı Kanunun 5532 sayılı Kanun ile değişik 5/2. maddesi uyarınca arttırılması, ayrıca patlayıcı madde bulundurma suçundan TCK'nın 174/1. maddesi gereğince hükmolunan temel cezanın da anılan maddenin 2. fıkrasına göre arttırılması yerine suç tarihi itibariyle uygulama yeri olmayan 3713 sayılı Kanunun 5/2. maddesi ile arttırım yapılması suretiyle fazla ceza tayini,Kanuna aykırı olup hükmün bu sebeplerden dolayı BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün patlayıcı madde bulundurma suçuna ilişkin A-2 bendindeki “3713 sayılı Yasanın 5/2” ibaresinin “TCK'nın 174/2” ve “2/3” yazılan arttırım oranının “1/2” olarak düzeltilmesi ve devam eden uygulamaya göre hükmolunan sonuç cezanın 3 yıl 9 ay hapis ve 100 Türk Lirası adli para cezasına, ayrıca hükmün 6136 sayılı Kanuna muhalefet suçuna ilişkin B-2 bendindeki 3713 sayılı Kanunun 5/2. maddesinin uygulanmasına ilişkin kısmın çıkartılmasıyla devam eden uygulamaya göre hükmolunan sonuç cezanın 4 yıl 2 ay hapis ve 375 Türk Lirası adli para cezasına indirilmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 08.05.2012 tarihinde oybirliğiyle karar verildi.
