@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/4467 E. , 2012/7995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet ( Sahte fatura kullanmak)
+HÜKÜM : 213 sayılı Vergi Usul Yasasının 359/b-1. maddesi, 5237 sayılı TCK.nun 62/1, 51/1. maddeleri gereğince sanığın 15 ay hapis cezası ile cezalandırılmasına. Cezanın ertelenmesine. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+1- Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen Ay Kağıt Tic. San. Ltd. Şti. hakkında ne işlem yapıldığı, vergi tekniği ve kaçakçılık suçu raporları düzenlenip düzenlenmediği ilgili vergi dairesinden sorulup, düzenlendiğinin bildirilmesi halinde aslı veya onaylı örnekleri getirtilip, anılan firma hakkında dava açılmış olup olmadığı araştırılıp, açıldığının tespiti halinde, dava dosyası celp ile incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ve toplanan tüm deliller değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde mahkümiyetine hükmolunması,
+2-Kabule göre de; 2004 takvim yılı için sanığın eylemine uyan 213 sayılı Kanunun 359/b-1. maddesi uyarınca temel ceza belirlendikten sonra 5252 sayılı Yasanın 9/3.maddesi uyarınca suç tarihinde yürürlükte olan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK uygulamalı karşılaştırma yapılmadan gerekçeden yoksun olarak denetime olanak vermeyecek şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA 08.05.2012 gününde oybirliğiyle karar verildi.
