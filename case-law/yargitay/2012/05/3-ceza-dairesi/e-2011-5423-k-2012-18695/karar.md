@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/5423 E. , 2012/18695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın, beyanlarında katılanın zararını gidermeye yönelik bir beyanı olmadığı gibi dosya kapsamında da katılanın zararı giderildiğine ilişkin bir bilgi olmadığından tebliğnamedeki bozma görüşüne iştirak olunmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 8.5.2012 gününde oy birliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
