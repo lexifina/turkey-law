@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2012/542 E. , 2012/3645 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İştirak halinde tasarlayarak insan öldürme, 6136 sayılı Yasaya Muhalefet, resmi belgede sahtecilik, ruhsatsız silah mermisi bulundurma
+
+TÜRK MİLLETİ ADINA
+1- Sanık ... müdafiinin süresinden sonra bulunduğu temyiz isteminin CMUK'nun 317. maddesi uyarınca reddine karar verilmiş, temyiz edenlerin sıfatları ve dilekçelerinin içeriklerine göre temyiz incelemesi, sanık ...'ın "tasarlayarak insan öldürme", "sahtecilik"; sanık ...'ın "tasarlayarak öldürme" ve sanıklar ..., ... ve ...'nin "6136 sayılı Kanuna Muhalefet" suçlarından kurulan mahkumiyet hükümlerine yönelik müdafiilerinin temyiz istemleri üzerine ve sanık ... yönünden ise hükmedilen ceza miktarına göre resen yapılmıştır.
+2- Sanıklar ..., ... ve ...'nin adli sicil kaydındaki sabıkalarının tekerrüre esas olup olmadığının karar yerinde tartışmasız bırakılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+3- Toplanan deliller karar yerinde incelenip, sanık ...'ın "tasarlayarak insan öldürme", "sahtecilik"; sanık ...'ın "tasarlayarak öldürme" ve sanıklar ..., ... ve ...'nin "6136 sayılı Kanuna Muhalefet" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim nedeninin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanıklar ..., ... ve ... müdafiilerinin bir sebebe dayanmayan; sanık ... müdafiinin öldürme suçu yönünden suç niteliğine, sahtecilik suçu yönünden unsurların oluşmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 08.05.2012 gününde oybirliği ile karar verildi.
