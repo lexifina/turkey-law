@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/3619 E. , 2012/7300 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 16/12/2009 gün ve 2007/817-2009/759 sayılı kararı bozan Daire’nin 20/12/2011 gün ve 2010/5957-2011/17313 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin müvekkili bankanın Aksaray/İstanbul şubesiyle 6 adet genel kredi taahhütnamesi imzaladığını ve bu taahhütnamelere istinaden bankadan nakdi kredi kullandığını, davalının borcunu ödememesi üzerine kredinin teminatı olarak verilen 2.200 TL’lik bono ve 3.000 TL’lik çekin tahsili talebiyle icra takibine girişildiğini, bu takip üzerine borçluların açmış oldukları menfi tespit davası sonucunda davalıların 2.334.98 TL yönünden borçlu olmadıklarının tespitine karar verildiği, böylece davalıların borçlarının 3.334.42 TL olduğunun ortaya çıktığını, yapılan icra takibinde, takip tarihinden itibaren % 98 oranında reeskont faizi talep edildiğini, bu nedenle anılan takipte bankanın dönemler itibariyle değişen kredi temerrüt faiz oranlarını talep edemediğini, bu nedenlerle davacı bankanın İstanbul Asliye 3.Ticaret Mahkemesi’nin 1994/793 Esas, 1995/1482 Karar sayılı menfi tespit davası ile tespit edilmiş olan alacağına, değişen oranlarda temerrüt faizi uygulanarak alacağın tahsilinin gerektiğini ileri sürerek, toplam 69.476 TL banka alacağının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce davalı yararına bozulmuştur.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, karar düzeltme isteyen davacı taraf harç ve cezadan muaf olduğundan harç ve ceza alınmasına yer olmadığına, 08/05/2012 tarihinde oybirliğiyle karar verildi.
