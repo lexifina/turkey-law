@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2011/6956 E. , 2012/4158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Tapusuz taşınmazlarda bağıştan dönme, herhangi bir şekle tabi olmasa da somut olayda bağıştan dönme sebeplerinin bulunup bulunmadığı araştırılmadığından bağışlama var ise tarihi, taşınmazların zilyetliğinin davacı ve muris eşine devredilip devredilmediği, bağış sözleşmesinin gerçekleştiğinin ispatlanması halinde davalı ...'ın ne zaman bağıştan rücu ettiği ve bağış tarihi ile bağıştan rücu tarihi arasında 20 yıllık sürenin geçip geçmediği hususlarının araştırılması" gereğine işaret edilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 105 ada 36, 84, 134; 106 ada 11, 22; 107 ada 24 parsel ile 120 ada 17 parselin 07.06.2011 tarihli fen bilirkişi raporuna ekli krokide (B) harfiyle gösterilen kısmının ... mirasçıları adına miras payları oranında tesciline, 17 parselin kalan kısmının tespit gibi tesciline, 105 ada 119 parsel 12 pay kabul edilmek suretiyle 4'er payının davalılar ... ve ... adına, 3 payın davacı ... adına, 1 payının davacının kızı ... adına tesciline karar verilmiş; hüküm, davalılardan 120 ada 17 nolu parselin tespit maliki olan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 08.05.2012 gününde oybirliği ile karar verildi.
