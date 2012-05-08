@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2012/16119 E. , 2012/13173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik Enerjisi Hırsızlığı
+
+Dosya incelenerek gereği düşünüldü;
+Sanığa atılı elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 Sayılı TCK.nun 102/4. maddesine göre hesaplanan beş yıllık zamanaşımının sorgu (14.06.2006) ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 08.05.2012 gününde oybirliğiyle karar verildi.
