@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15201 E. , 2012/5219 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda, atılı suçtan mahkûmiyetine dair ... 4. Asliye Ceza Mahkemesinden verilen 26.11.2008 gün ve 2008/710 Esas, 2008/871 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+26.11.2008 tarihli duruşmada 15 yaşını bitiren mağdurun şikâyetçi olup katılmak istemediğini beyan etmesi karşısında, hükmü temyize ... bulunmayan mağdur vekilinin temyiz isteğinin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 08.05.2012 tarihinde oybirliğiyle karar verildi.
