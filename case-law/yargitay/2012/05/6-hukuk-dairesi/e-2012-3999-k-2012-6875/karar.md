@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3999 E. , 2012/6875 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elbirliği mülkiyetinin paylı mülkiyete çevrilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan ... adına çıkartılan karar ekli tebligat adresinden ayrılması sebebiyle tebliğ edilemeden iade olunmuş, adı geçene yeniden tebligat çıkartılmamıştır. Ayrıca davalılardan ..., ..., ..., ..., ..., ..., ..., ..., ...'a hükmün tebliği, Tebligat Yasasının 21.maddesine göre yapılmış ise de, 19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasa ile değiştirilen Tebligat Yasasının 21/2.maddesi gereğince, tebligat yapılan adreslerin tarafların adres kayıt sistemindeki yerleşim yeri adresi olduğu anlaşılamadığından adı geçen davalılara yeniden adres kayıt sistemindeki en son adreslerinde hükmün tebliğinin yapılması yine davalılardan ... adına çıkartılan tebligatın da aynı konutta daimi çalışanı şerhi ile Toki Yönetim Kurulu başkanı Mustafa Yüksel imzasına tebliğ edildiği görüldüğünden, bu tebliğin de usulsüz olduğu anlaşıldığından adı geçen davalıya hükmün tebliğ edilmesinin sağlanması, temyiz süreleri beklendikten sonra tüm tebliğ belgelerinin evraka eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.05.2012 tarihinde oybirliğiyle karar verildi.
