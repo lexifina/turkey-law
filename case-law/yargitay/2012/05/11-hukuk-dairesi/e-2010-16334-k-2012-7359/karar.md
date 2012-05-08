@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2010/16334 E. , 2012/7359 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Denizli 2. Asliye Hukuk Mahkemesi’nce verilen 29/07/2010 tarih ve 2005/547-2010/283 sayılı kararın Yargıtayca incelenmesi davalı Banka vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin milli piyangodan çıkan ikramiyesini davalı Banka'nın Denizli Şubesi'ndeki hesaba yatırdığını, dönem faizini almak üzere 18.03.2005 tarihinde davalı Banka'ya müracaat ettiğinde hesaptaki tüm paranın 28.02.2005 tarihinde vadesi bozularak Av. Dündar Akergül isimli şahıs tarafından çekildiğini öğrendiğini, müvekkilinin söz konusu avukatı tanımadığı gibi ona vekaletname de vermediğini, olayın meydana gelmesinde davalıların kusurunun bulunduğunu belirterek 122.504,30 TL'nın reeskont faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı Banka vekili, olayın meydana gelmesinde müvekkilinin kusurunun bulunmadığını belirterek davanın reddini istemiştir.
+Diğer davalı vekili, müvekkilinin görevini ifa ederken gerekli ihtimam ve özeni gösterdiğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda iddia, savunma ve tüm dosya kapsamına göre, davalı Banka'nın hesabın açılması sırasında alınan nüfus cüzdanı fotokopisi ile vekaletname arkasındaki nüfus cüzdanı örneğini ve vekaletnamedeki imza ile davacının hesap kartonundaki imzasını karşılaştırmaması, ayrıca hesap üzerinde bloke kaydı bulunmasına rağmen paranın çekilmesinden evvel hesap sahibinin haberdar edilmemesi suretiyle paranın ödenmesi kapsamında oluşan zarardan sorumlu olduğu, davalı noterin vekalet verirken gerekli çabayı gösterdiği, bankanın ağır kusur teşkil eden davranışları sebebiyle davalı noterin vekalet tanzimi şeklindeki fiili ile zarar arasındaki illiyet bağının kesildiği gerekçesiyle davalı noter aleyhine açılan davanın reddine, davalı Banka aleyhine açılan davanın kabulüne karar verilmiştir.
+Kararı, davalı Banka vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı Banka vekilinin tüm temyiz itirazları yerinde
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Banka vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 5.477,75 TL temyiz ilam harcının temyiz edenden alınmasına, 08/05/2012 tarihinde oybirliğiyle karar verildi.
