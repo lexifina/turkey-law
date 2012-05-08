@@ -1,0 +1,28 @@
+(Kapatılan)22. Hukuk Dairesi 2011/16434 E. , 2012/9258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin iş sözleşmesinin geçerli neden olmadan işverence feshedildiğini ileri sürerek; feshin geçersizliğine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücretinin belirlenmesini istemiştir.
+Davalılar ayrı ayrı, davacının iş sözleşmesinin haklı olarak feshedildiğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece iş sözleşmesinin davalı şirket tarafından geçerli neden olmadan feshedildiği gerekçesi ile davanın kabulüne karar verilmiştir.
+Karar davalılar vekilleri tarafından temyiz edilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli nedene dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı Kanun’un 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+4857 sayılı Kanun’un 18. maddesi bakımından işçinin davranışlarından kaynaklanan sebepler, işçinin aynı Kanunun 25/II. maddesinde öngörülen sebepler niteliğinde ve ağırlığında olmayan, işyerinde işin görülmesini önemli ölçüde olumsuz etkileyen, sözleşmeye aykırı davranışlarıdır. İşçinin davranışı ancak işyerinde olumsuzluklara yol açması halinde geçerli sebep olabilir. İşçinin sosyal açıdan olumsuz bir davranışı, toplumsal ve etik açıdan onaylanmayacak bir tutumu işyerinde üretim ve iş ilişkisi sürecine herhangi bir olumsuz etki yapmıyorsa geçerli sebep sayılamaz.
+4857 sayılı Kanun’un 20. maddesinin ikinci fıkrasına göre feshin geçerli nedene dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Dosya içeriğine göre işyerinde güvenlik görevlisi olarak çalışan davacının iş sözleşmesi, görev esnasında kurması gereken bekçi tur kontrol saatlerini 15.01.2010 ve 22.01.2010 tarihlerinde okutmayarak görevini yerine getirmediği, yazılı sözlü uyarılara rağmen görevini yapmadığından haklı nedenle feshedilmiştir. İş akdinin feshi ile ilgili eşitlik ilkesine aykırı şekilde karar verilmiş olması feshi haksız hale getirir ise de, davacının davranışları iş akışını bozucu niteliktedir. Artık işverenden iş ilişkisini devam ettirmesi normal ölçülerde beklenemez. Fesih geçerli nedene dayanmaktadır. Davanın reddi gerekirken yazılı şekilde kabul edilmesi hatalı olup bozmayı gerektirmiştir.
+Belirtilen nedenlerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM : Yukarıda açıklanan gerekçe ile;
+1. Mahkeme kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2. Davanın REDDİNE,
+3. Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4. Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 93,20 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5. Karar tarihinde yürürlükte bulunan tarifeye göre 1.200,00 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine,
+6. Peşin alınan temyiz harcının isteği halinde davalıya iadesine,
+Kesin olarak 08.05.2012 gününde oybirliği ile karar verildi.
