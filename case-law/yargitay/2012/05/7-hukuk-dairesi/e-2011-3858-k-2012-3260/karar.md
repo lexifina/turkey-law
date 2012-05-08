@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3858 E. , 2012/3260 K.
+
+"İçtihat Metni" Dava,haksız fiilden kaynaklanan ve diğer davalılarla birlikte komşuluk mali mesuliyet sigorta sözleşmesi nedeniyle sorumlu olduğu öne sürülen sigorta şirketine karşı yöneltilen tazminat istemine ilişkin olup, yerel mahkemece davanın reddi yönünde verilen karar davacı tarafından temyiz edilmiştir.
+Davanın açıklanan bu niteliğine göre, verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (11). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 08.05.2012 tarihinde oybirliğiyle karar verildi.
