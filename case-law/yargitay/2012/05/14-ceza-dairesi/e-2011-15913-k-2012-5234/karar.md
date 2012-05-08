@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15913 E. , 2012/5234 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; çocuğun kaçırılması eylemi hürriyeti tahdit kabul edilerek mahkûmiyetine dair Ereğli (Konya) 2. Asliye Ceza Mahkemesinden verilen 03.12.2008 gün ve 2008/414 Esas, 2008/355 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa uygun kabule göre, sanığın işlediği hürriyeti tahdit suçunun 5237 sayılı TCK.nın 7/2. maddesi gereğince zamanaşımı süresi yönünden lehe olan kanunda öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nın 102/4, 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave dava zamanaşımına tâbi bulunduğu, suç tarihi olan 09.08.2003'ten inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 08.05.2012 tarihinde oybirliğiyle karar verildi.
