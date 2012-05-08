@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1164 E. , 2012/4127 K.
+
+"İçtihat Metni"MAHKEMESİ : KOCAELİ 3. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ..., ... ve ...'ın beraatlerine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Gerçeğe aykırı beyanda bulunmak suçuna yönelik olarak kurulan hükmün temyiz incelemesi sonunda;
+Ortakların borçlu şirkete olan sermaye borcu, şirket iç ilişkisi olması nedeniyle haczedilmesinin, eş anlatımla bu borcundan dolayı üçüncü şahıs sayılamayacaklarından birinci haciz ihbarnamesi gönderilmesinin yasal dayanağı bulunmamakta ise de, sanıkların şirkete olan şahsi borçlarının haczedilmesi mümkün olduğu dikkate alındığında, birinci haciz ihbarnamesinin gönderilmesinde usul ve yasaya aykırılık bulunmamaktadır. Hal böyle olunca birinci haciz ihbarnamesinin tebliğ tarihi itibariyle sanıkların borçlu şirkete sermaye borcu dışında haczi kabil bir borçlarının bulunup bulunmadığı yönünde defter ve kayıtlar ile banka hesapları üzerinde karşılaştırmalı şekilde bilirkişi incelemesi yaptırılarak, sonucuna göre sanıkların hukuki durumlarının takdiri gerekirken eksik inceleme ile ve yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün isteme aykırı olarak BOZULMASINA,
+2-Tazminat talebine yönelik kurulan hükmün temyiz incelemesi sonunda;
+Müşteki vekili şikayet dilekçesinde sanıkların İKK'nun 89/4. maddesi uyarınca tazminata da mahkum edilmesini istediği halde, bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 08.05.2012 gününde oybirliğiyle karar verildi.
