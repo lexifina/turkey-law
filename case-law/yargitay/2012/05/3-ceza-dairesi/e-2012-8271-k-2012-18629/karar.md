@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/8271 E. , 2012/18629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... müdafiinin temyiz talebinin yapılan incelenmesinde:
+Sanık müdafiinin 19.02.2010 gününde tefhim edilen hükme karşı 1412 sayılı CMUK'un 310. maddesinde öngörülen bir haftalık süre geçtikten sonra yaptığı temyiz isteğinin aynı kanunun 317. maddesi uyarınca REDDİNE,
+2) Katılan vekilinin temyiz talebinin yapılan incelenmesinde:
+Soruşturma aşamasındaki ifadelerinde komşuları olan ... ve eşi ...”in üzerlerine sigara attığı, ...”e dolandığı ve evlerine baktığı gerekçesiyle 26.05.2005 tarihinde hakkında Cumhuriyet Başsavcılığına suç duyurusunda bulunduklarını bu nedenle aralarında husumet bulunduğunu belirtmesi karşısında; ilgili soruşturma evrakı veya kamu davası açılmış ise dosyası getirtilip incelenerek olay yerinde olmayan sanıklar Ayhan ve Zülfü”nün kardeşleri olan diğer sanıklar ... ve ...”i azmettirip azmettirmedikleri de araştırılarak sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken eksik araştırma ve inceleme ile sanıkların atılı suçtan beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 08.05.2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
