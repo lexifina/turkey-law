@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/11522 E. , 2012/7578 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, emekli aylığından kesilen yersiz sosyal güvenlik destek primi 2.300,00 TL'nin tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının yaşlılık aylığından kesilen 2.300,00 TL sosyal güvenlik destek priminin yasal faiziyle birlikte davalı Kurumdan tahsili istemine ilişkindir.
+Mahkemece, davanın kabulü ile, davacının yaşlılık aylığından kesilen 2.300,00 TL sosyal güvenlik destek priminin dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınmasına karar verilmiş ise de davacının çalışması olup olmadığının yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmediği anlaşılmaktadır.
+1479 sayılı Yasa'nın Ek 20.maddesine göre bu Kanuna göre yaşlılık aylığı bağlananlardan, 24 üncü maddenin (l) numaralı bendinde belirtilen çalışmalarına devam edenlerin veya daha sonra çalışmaya başlayanların, sosyal yardım zammı dahil tahakkuk eden aylıklarından, aylığın bağlandığı veya tekrar çalışmaya başlanıldığı tarihi takip eden aybaşından itibaren, çalışmalarının sona erdiği ay dahil % 10 oranında sosyal güvenlik destek primi kesilir. Diğer sosyal güvenlik kanunlarına göre yaşlılık ve malullük aylığı bağlananlardan, 24 üncü maddenin (I) numaralı bendinde belirtilen kapsamda çalışmaya başlayanlar, çalışmaya başladıkları ayı takip eden ay başından itibaren, çalışmalarının sona erdiği ay dahil, bu Kanunun 50 nci maddesine göre belirlenen onikinci gelir basamağının %10'u oranında sosyal güvenlik destek primi öderler.
+1479 sayılı Yasa'nın Ek 20.maddesinde belirtilen "çalışmanın" kanıtlanmasında vergi, Oda, Esnaf ve Sicil Memurluğu kayıtları ile Ticaret ve Sanayi Odası ve benzeri kayıtlar çalışmanın devam ettiğine dair karine teşkil etmekle birlikte aksinin kanıtlanması da mümkündür. Yasa'ya göre sosyal güvenlik destek primi, Yasa'nın 24 üncü maddenin (l) numaralı bendinde belirtilen çalışmaları devam edenlerden kesileceğinden, belirtilen kayıtlar bulunmakla birlikte gerçekte çalışması bulunmayanlardan sosyal güvenlik destek primi kesilmesi mümkün değildir.
+Somut olayda, davacıya 01/112/1995 tarihinden itibaren 1479 sayılı Yasa kapsamında yaşlılık aylığı bağlandığı, 12/08/1966-02/01/2003 tarihleri arası otomobilciler ve şoforler odası 24/01/1984-16/01/2003 tarihleri arasında Esnaf ve Sanatkar Sicili kaydının bulunduğu dosyadaki bilgi ve belgelerden anlaşılmaktadır.
+Yapılacak iş, zabıta araştırması yaptırılarak davacının fiilen çalışıp çalışmadığını tespit etmek, davacının nakliyecilikten vergi kaydı bulunduğuna göre ilgili emniyet biriminden davacı adına kayıtlı nakliye işine uygun araç bulunup bulunmadığı araştırılarak tüm deliller birlikte değerlendirilip sonucuna göre karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın eksik inceleme ve araştırma sonucunda yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 08/05/2012 gününde oybirliğiyle karar verildi.
