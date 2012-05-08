@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/4203 E. , 2012/6900 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, tahliye taahhüdü nedeniyle yapılan icra takibine itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, karar taraflarca temyiz edilmiştir.
+1-Davalı vekilinin temyiz itirazları yönünden yapılan incelemede; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalı vekilinin temyiz itirazlarının reddine.
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince; takibe esas alınan ve davanın dayanağı durumundaki 14.9.2009 başlangıç tarihli ve 2 yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Takip, noterce re'sen düzenlenen 15.9.2009 tanzim tarihli tahliye taahhütnamesine dayanmıştır. Bu taahhütnamede kiralananın 15.9.2011 tarihinde tahliye edileceği taahhüt edilmiştir. İİK.'nun 275/2 maddesinde; "tahliye talebi, noterlikçe re'sen tanzim veya tarih ve imzası tasdik edilmiş, yahut ikrar olunmuş bir mukaveleye müstenit olup da, kiracı kiranın yenilendiğine veya uzatıldığına dair aynı kuvvet ve mahiyette bir vesika gösteremezse itiraz kaldırılır." hükmü öngörüldüğünden, noterce re'sen düzenlenen tahliye taahhütnamesi gözetilerek, itirazın kaldırılması ve tahliyeye karar verilmesi gerekirken, istemin reddine karar verilmesi doğru görülmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 08.05.2012 tarihinde oybirliğiyle karar verildi.
