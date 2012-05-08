@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2011/3055 E. , 2012/15996 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili kararı temyiz etmiş ise de, davacı asilin 18.04.2012 havale tarihli dilekçesi ile temyiz isteminden feragat ettiği anlaşıldığından HUMK’nun 432/1. maddesi yollamasıyla 426/İ maddesi uyarınca temyiz isteminin REDDİNE, nisbi temyiz harcının istek halinde temyiz edene iadesine, 08.05.2012 gününde oybirliği ile karar verildi.
