@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3759 E. , 2012/6856 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar kayyımı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı ..., ... ve ... kayyımı vekili tarafından temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+2- Davalılar kayyımı vekilinin vekalet ücretine yönelik temyiz itirazlarına gelince;
+Ortaklığın giderilmesi davalarının niteliği gereği yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir. Mahkemece davada davalılar ..., ... ve ... kayyımı kendisini vekille temsil ettirmesine rağmen davalılar kayyımı yararına da vekalet ücreti takdir edilmesi gerekirken yazılı şekilde sadece davacı yararına vekalet ücreti verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasından vekalet ücretine ilişkin 5 nolu bendin çıkarılarak yerine "davada kendisini vekille temsil ettiren davacı ve davalılar ..., ... ve ... kayyımı yararına 825'er TL. maktu vekalet ücreti takdiri ile payları oranında taraflardan tahsiline" ibarelerinin eklenmesi suretiyle hükmün 6100 sayılı ...ya 6217 sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.'nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve taşınmazın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenlerden alınmasına, 08/05/2012 tarihinde oybirliğiyle karar verildi.
