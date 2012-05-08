@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2011/3342 E. , 2012/8295 K.
+
+"İçtihat Metni"
+... (devredilen SSK) adına Av. ... ile ...Trafik Elek. ve İnş. Müh. San. Tic. Ltd. Şti. aralarındaki dava hakkında Kartal 2. İş Mahkemesi'nden verilen 29.12.2010 günlü ve 398/1323 sayılı hükmün, temyizen incelenmesi, davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Tebligat Kanununun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebligat Nizamnamesinin 18. maddesinde de; selahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi lüzumu hüküm altına alınmıştır. Davalı işveren şirkete “Şirket Çalışanı ...” imzasına tebliğ şerhli gıyabi karar tebligatının yukarıda açıklanan ilke ve esaslara uygun olmayıp usulsüz bulunduğu sonucuna varılmıştır.
+
+Mahkemece, adı geçen davalıya, yöntemince gerekçeli karar tebliğ edilerek, temyiz süresi geçtikten sonra, gerekirse 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 08.05.2012 gününde oybirliğiyle karar verildi.
