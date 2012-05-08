@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1691 E. , 2012/4140 K.
+
+"İçtihat Metni"MAHKEMESİ : AFYONKARAHİSAR 1. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma - düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın gerçeğe aykırı beyanda bulunduğu ileri sürülen mal beyanını 17.07.2008 tarihinde İcra Müdürlüğüne vermesine rağmen, İİK'nun 347. maddesinde belirtilen her halde bir yıllık süre geçtikten sonra 25.08.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanığın beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" kısmı çıkartılarak yerine "....İİK’nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 08.05.2012 gününde oybirliğiyle karar verildi.
