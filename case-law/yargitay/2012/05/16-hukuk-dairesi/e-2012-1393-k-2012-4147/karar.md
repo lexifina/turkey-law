@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1393 E. , 2012/4147 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 5. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ... ve ...'ın beraatlerine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun işlendiğinin 13.09.2010 tarihinde yapılan haciz işlemi sırasında alacaklı temsilcisi aracılığıyla öğrenilmesine rağmen, İİK'nun 347. maddesinde düzenlenen üç aylık süre geçtikten sonra 16.12.2010 tarihinde şikayette bulunması nedeni ile müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatlerine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatlerine" kısmı çıkartılarak, yerine "....İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanunun 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi uyarınca hükmün düzeltilerek ONANMASINA, 08.05.2012 gününde oybirliğiyle karar verildi.
