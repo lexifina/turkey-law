@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3682 E. , 2012/7002 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve Tahliye
+
+Davacı alacaklı tarafından, davalı borçlu aleyhine, kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine itiraz üzerine, davacı alacaklı icra mahkemesine başvurarak, itirazın kaldırılması ve davalının kiralanandan tahliyesi isteminde bulunmuştur. Mahkemece, davanın kısmen kabulüne, itirazın 880 TL üzerinden kaldırılmasına ve taşınmazın tahliyesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir. Mahkemece, 02/02/2012 gün ve 2012/2-24 sayılı ek kararla alacak miktarının temyiz sınırının altında kalması nedeniyle temyiz isteminin reddine karar verilmiştir.
+Mahkemece, davacının temyiz istemi kararın alacak miktarının temyiz sınırının altında kalması nedeniyle reddedilmiş ise de; davacı alacaklı tahliye istekli bir takip başlatıp, icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş, mahkemece tahliye isteminin kabulüne karar verilmesi karşısında kararın temyizi kabil olması nedeniyle Mahkemenin temyiz isteminin reddine ilişkin 2.12.2012 gün ve 2012/2-2012/24 sayılı ek kararının kaldırılmasına oybirliğiyle karar verildikten sonra dosyadaki bütün kağıtlar okundu. Gereği görüşülüp düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09/05/2012 tarihinde oybirliğiyle karar verildi.
