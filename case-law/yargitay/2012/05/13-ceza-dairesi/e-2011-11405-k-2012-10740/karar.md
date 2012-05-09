@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/11405 E. , 2012/10740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlünün daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 sayılı CMK'nın 231/6. maddesinin a bendinde yazılı ''kasıtlı bir suçtan mahkum olmama'' koşulunun bulunmaması nedeniyle hükümlü hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiğinin ve 5237 sayılı TCK’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK.'nın 492/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı yasanın 116/2-4. maddesine uyan geceleyin işyeri dokunulmazlığını bozma ve 151/1. maddesine uyan mala zarar verme suçlarını da oluşturduğunun karar yerinde tartışılmaması, her durumda 765 sayılı TCK’nın lehe olması nedeniyle sonuca etkili görülmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre hükümlü ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün tebliğname gibi ONANMASINA, 09.05.2012 tarihinde oybirliğiyle karar verildi.
