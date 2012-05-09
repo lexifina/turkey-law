@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/8978 E. , 2012/11691 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun 65/b, TCK'nın 52, 53, 51. maddeleri gereğince mahkumiyet, erteleme,
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, tapuda Maliye Hazinesi adına kayıtlı, 1. derece doğal sit alanı olan taşınmaz üzerindeki doğal örtüyü kaldırıp tarım yapmak suretiyle bu alana fiziki müdahalede bulunduğu ve eylemi nedeniyle kamunun uğradığı zararı giderdiğine dair bir savunması ya da dosya içinde buna ilişkin bir bilgi mevcut olmadığı anlaşıldığından, mahkemece sanık hakkında 5271 sayılı CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesinde isabetsizlik görülmemiş olup, tebliğnamede bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eyleminin suç teşkil etmediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 09/05/2012 tarihinde oybirliğiyle karar verildi.
