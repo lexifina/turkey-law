@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2011/5373 E. , 2012/15798 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan hükümlü ... hakkında Adalet Bakanlığı'nın kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının ihbarnamesi ile Yargıtay 8. Ceza Dairesinin 16.12.2008 gün ve 2008/12725 esas, 2008/14237 sayılı kararı ile bozulmakla yeniden yapılan inceleme sonunda; hükmün açıklanmasının geri bırakılmasına dair (SANDIKLI) Sulh Ceza Mahkemesinden verilen 13.05.2008 gün ve 2008/27 esas, 2008/200 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Adalet Bakanlığı'nın kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının ihbarnamesi üzerine Dairemizin 16.12.2008 tarih, 2008/12725 esas ve 2008/14237 karar sayılı ilamı ile Sandıklı Asliye Ceza Mahkemesinin 06.06.2008 gün ve 2008/95 Değişik İş numaralı kararının bozulmasına karar verilmesi nedeniyle anılan mahkeme tarafından bir karar verilmesi gerekirken, Sandıklı Sulh Ceza Mahkemesinin 09.03.2008 tarihinde verdiği 2008/27 esas ve 2008/200 sayılı itirazın reddi ile dosyanın asliye ceza mahkemesine gönderilmesine ilişkin ek kararı hukuki değerden yoksun olup bu hükme karşı temyiz olanağı bulunmadığından, sanığın temyiz isteğinin CMUK.nun 317. maddesi uyarınca (REDDİNE), 09.05.2012 gününde oybirliğiyle karar verildi.
