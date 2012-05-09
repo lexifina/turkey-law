@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2012/595 E. , 2012/3251 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, İİK'nın 67. maddesine dayalı olarak açılmış olup; icra takibine takip borçlusu davalının vâki itirazının iptâli istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş ve verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekmiştir.
+2-Davalı vekilinin sair temyiz itirazlarının incelenmesine gelince;
+İİK'nın 67'nci maddesi gereğince, itirazın iptâli davasında davası kabul edilen alacak üzerinden davacı yararına icra ve inkâr tazminatına hükmedilebilmesi için anılan Yasa hükmünde öngörülen tüm yasal koşulların birlikte gerçekleşmesi ve bu kapsamda alacağın takip borçlusu tarafından belirlenebilir yani likid olması zorunludur. Somut olayda ise, davası kabul edilen alacak miktarı, bilirkişi incelemesi yaptırılmak suretiyle mahkemece belirlenmiş olduğundan likid değildir. O halde, mahkemece davacı yararına icra ve inkâr tazminatına hükmedilmesi doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de; mahkemece düşülen bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden 6100 Sayılı HMK'nın geçici 3. maddesinin yollamasıyla 1086 Sayılı HUMK'nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte belirtilen nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bentte açıklanan sebeplerle kararın hüküm fıkrasının; “Asıl alacağın %40'ına tekabül eden 4.745,72 TL icra inkâr tazminatının davalıdan alınarak davacıya verilmesine” içerikli 2. bendinin hüküm fıkrasından çıkarılmasına ve kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 09.05.2012 gününde oybirliğiyle karar verildi.
