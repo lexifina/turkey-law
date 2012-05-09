@@ -1,0 +1,6 @@
+4. Ceza Dairesi 2012/11443 E. , 2012/11198 K.
+
+"İçtihat Metni"5320 ... CYY Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1 maddesine 5560 ... Yasa ile eklenen son cümlesinde "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili Ceza Dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+Yargıtay Cumhuriyet Başsavcılığının 13.04.2012 tarih ve 46738 ... yazısında yerel mahkemenin kararının temyizi üzerine Dairemizin 2010/5004 Esas ve 2012/6054 Karar ... 14.03.2012 tarihli ilamı ile verilen onama kararının düzeltilmesi gerektiği ileri sürülmüştür.
+Yapılan incelemede Dairemizin 14.03.2012 tarih ve 2010/5004 Esas ve 2012/6054 Karar ... ilamın hüküm fıkrasında "...HÜKMÜN..." yazılması gerekirken, yazım yanılgısına düşülerek "...MUKİMİN..." kelimesinin yazıldığı,
+Anlaşıldığından istem yazısındaki düşünce yerinde görülmekle, 5320 ... Yasanın 8/1. maddesi uyarınca, Yargıtay Cumhuriyet Başsavcılığının Dairemizin, 14.03.2012 tarih ve 2010/5004 Esas ve 2012/6054 Karar ... ilamıyla ilgili maddi hata düzeltme isteğinin KABULÜ, ile sözkonusu ilamın hüküm fıkrasındaki "...MUKİMİN..." kelimesinin çıkarılarak yerine "...HÜKMÜN..." kelimesinin eklenmesi suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 09.05.2012 tarihinde oybirliğiyle karar verildi.
