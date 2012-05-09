@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/89 E. , 2012/3771 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+1- Sanığın mağdur çocuğa av tüfeği ile en az dört el ateş etmesi sonucu, mağdurun sağ ve sol uyluk ile sağ el bölgelerinden aldığı saçma isabetleri sonucunda sağ el 2,3,4. parmaklarının koptuğu, sol bacakta femur diafiz kırığı, sağ femur defektli çok parçalı kırık, sağ el parmaklarında çok sayıda falanks ve metakarp kırığı meydana geldiği, ameliyata alınarak femoral arter ve ven tamiri yapıldığı, yaralanma nedeniyle mağdurun yaşamsal tehlike geçirdiği, kemik kırıklarının hayat fonksiyonlarını (AĞIR) 6 derecede etkileyecek nitelikte olduğu, sağ el parmaklarındaki fonksiyonel kaybın duyularından veya organlarından birinin işlevinin yitirilmesine neden olduğu olayda; teşebbüs nedeniyle ağırlaştırılmış müebbet hapis cezası yerine 13 yıldan 20 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35 maddesinin uygulanması sırasında, meydana gelen zararın ağırlığına göre üst sınıra yakın bir ceza yerine 15 yıl hapis cezasına hükmedilerek yazılı şekilde eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten çocuk yaştaki mağduru öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 09.05.2012 gününde oybirliği ile karar verildi.
