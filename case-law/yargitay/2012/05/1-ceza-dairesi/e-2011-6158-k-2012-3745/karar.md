@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/6158 E. , 2012/3745 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten insan öldürme, bu suça azmettirme, 6136 SYM
+
+TÜRK MİLLETİ ADINA
+1)Sanık ...'in mağdur ...'a hakaret suçundan kurulan hükümde, CMK.nun 231/5 maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin karar aynı Yasanın 231/12 maddesi uyarınca itiraza tabi kararlardan olduğundan ve itiraz merciince incelenerek reddedilmiş olup bu durumda, sanık ...'in maktule karşı eylemi nedeniyle kurulan hükmü temyize yetkisi bulunmadığından, müdahil ... vekilinin temyiz talebinin CMUK.nun 317. maddesi uyarınca REDDİNE karar verilmiştir.
+2)Toplanan deliller karar yerinde incelenip, sanık ...'un kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'in maktulü öldürmeye azmettirme suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin temyiz dilekçesinde ve duruşmalı incelemede eksik soruşturmaya, delillerin takdirinde hata yapıldığına, tahrik nedeniyle azami indirim uygulanması gerektiğine, yasal savunma veya sınırın aşılması koşullarının oluştuğuna vesaireye ilişen, müdahil ... vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/05/2012 gününde oybirliği ile karar verildi.
+09/05/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...'nun yokluğunda 10/05/2012 gününde usulen ve açık olarak anlatıldı.
