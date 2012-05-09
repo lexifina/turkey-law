@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/5038 E. , 2012/7379 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 3.Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 22.04.2009 tarih ve 2007/11 - 2009/82 sayılı kararı bozan Daire’nin 20/12/2011 gün ve 2010/277-2011/17292 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinden ..., ... ve ...'in babaları ...'ın "Sarıhan Kardeşler İşkembe Salonu" adıyla 13.08.1988 yılında ticari faaliyete başladığını ve ölümünden sonra mirasçıları olan müvekkillerinin aynı faaliyeti sürdürüğünü, yine müvekkili Ziya'nın "Sarıhan Kardeşler Özel İşkembe Salonu" ismi ile 16.10.1993 yılında faaliyete başlayıp 21.01.1998 tarihinde diğer müvekkili şirketi kurduğunu, "Sarıhan" markasını yiyecek ve içecek sağlanması hizmetleri alanında ilk defa müvekkillerinin kullandığını bildiği halde, davalının müvekkillerinin markası ve ticaret unvanıyla iltibas oluşturacak şekilde "Sarıhan İşkembe Salonu" ve "Sarıhan Day&Night+Şekil" markalarını adına tescil ettirdiğini ileri sürerek, davalı markalarının hükümsüzlüğüne ve hüküm özetinin ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2010/277 E, 2011/17292 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 09/05/2012 tarihinde oybirliğiyle karar verildi.
