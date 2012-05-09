@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/1396 E. , 2012/3713 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Adam öldürmek, kasten annesini öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK.nun 449/1, 51/1, 81/1, 450/1,62,51/1,81/1,6136 sayılı Yasanın 13/1, 765 sayılı TCK.nun 81/1 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümde düzeltme nedenleri dışında kanuna aykırı cihet görülmediğinden, hükümlü müdafiinin tahrik ve teşebbüs nedeniyle azami indirim uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+Dairemizce de benimsenen Ceza Genel Kurulu'nun 2006/5-147-149 sayılı 30/05/2006 tarihli kararı uyarınca, 765 sayılı TCK döneminde işlenen suçlarda 5237 sayılı TCK.nun 58. maddesi uygulanamayacağından, kasten insan öldürme, kasten annesini öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerde, 5237 sayılı TCK.nun 58. maddesinin uygulanmasına karar verilmesi bozmayı gerektirmekte ise de, bu husus yeniden yargılamayı gerektirmediğinden, "5237 sayılı TCK.nun 58. maddesinin uygulanmasına" ilişkin bölümlerin hüküm fıkrasından çıkarılmasına karar verilmesi suretiyle CMUK.nun 322 maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/05/2012 gününde oybirliği ile karar verildi.
