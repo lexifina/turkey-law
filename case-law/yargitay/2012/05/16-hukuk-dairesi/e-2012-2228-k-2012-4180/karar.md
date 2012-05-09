@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2228 E. , 2012/4180 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 6. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... hakkında beraat kararı verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın talimatla alınan 27.10.2010 tarihli savunmasında suça konu olan 34 FK 7163 plakalı aracının çalındığını ve aracın dört kapısı, arka ve ön sağ koltukları ile şanzımanı sökülü, dikiz aynası ve panjurun alınmış bir şekilde Karabük Emniyeti tarafından bulunduğunu ve aynı gün Karabük Beşbinevler karakolunda ifade verdiğini bildirmesi karşısında, suç kastının tayini açısından söz konusu soruşturma evrakının getirtilerek, haczin yapıldığı 24.08.2010 tarihinden önceki tarihte aracın çalındığı ihbarında bulunup bulunmadığının saptanması, ihbarda bulunmadığının anlaşılması halinde atılı suçun oluştuğunun kabulünün gerekmesi nedeniyle, eksik inceleme ile verilen beraat kararı isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 09.05.2012 gününde oybirliği ile karar verildi.
