@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2011/3007 E. , 2012/3265 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı ... vekilİ ile davalı vekili tarafından istenmiş ise de miktar itibariyle duruşma isteğinin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava; davalı tarafından 29.12.1995 tarihli sözleşme uyarınca inşa olunan binada sonradan ortaya çıkan gizli ayıplı imalâtın giderilme bedelinin tahsili istemiyle açılmış olup, davacı ...'ın açmış olduğu davanın husumet yokluğu nedeniyle reddine, diğer davacıların açmış olduğu davanın tamamen kabulüne dair verilen karar, davacı ... ile davalı şirket tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 20.10.1998 tarihli iskân raporu ile bina teslim edilmiş olup, bu tarih ile davanın açıldığı tarih arasında BK'nın 126/IV. maddesinde belirtilen on yıllık zamanaşamı süresinin dolmamış olmasına ve davada talep edilip hüküm altına alınan miktara göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Davacı ...'ın temyiz itirazlarına gelince; bu davacı, davalı ile imzalanan 29.12.1995 tarihli sözleşmenin tarafı olup, sözleşmenin ifa edilmemesinden veya dava konusu olayda olduğu gibi ayıplı ifasından doğan alacak haklarını sözleşmeye dayanarak talep edebileceğinden davacı sıfatı bulunmaktadır. Bu nedenle ... açtığı davanın da esasının incelenerek sonuçlandırılması yerine husumet yokluğundan dolayı reddi doğru olmamıştır.
+Davalı şirketin diğer temyiz itirazları incelendiğinde; davacı ... dahil bu davada tahsili istenen miktar 7.000,00 TL'dir. Mahkemece Yaşarı'ın açtığı dava reddedildiğine göre kabul şekli bakımından ... payına düşen miktar düşülerek kalanına hükmedilmesi gerekirken talebin tümünün tahsiline karar verilmesi doğru olmamıştır.
+Karar belirtilen sebeplerle bozulmalıdır.
+SONUÇ:Yukarıda 1. bentte açıklanan sebeplerle davalı yüklenici şirketin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün davalı şirket ve 3. bent gereğince de davacı ... yararına BOZULMASINA, ödedikleri temyiz peşin harçlarının istek halinde temyiz eden davacı ... ile davalıya geri verilmesine, 09.05.2012 gününde oybirliğiyle karar verildi.
