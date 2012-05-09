@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/2305 E. , 2012/3731 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, 6136 SKM
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmeye teşebbüs, olası kastla yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'nün mağdur ...'a karşı yasal savunma şartları altında müsnet eylemde bulunduğu kabul ve takdir kılınmış, toplanan delillere göre bu takdirde herhangi bir isabetsizlik görülmemiş, mağdur ...'i olası kastla yaralama suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin suç kastı bulunmadığına, yasal savunma koşullarının oluştuğuna, teşebbüs nedeniyle fazla ceza verildiğine vesaireye ilişen, Cumhuriyet Savcısının sanık ... hakkında mahkumiyet kararı verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ... müdafiinin tahliye talebinin REDDİNE, 09/05/2012 gününde oybirliği ile karar verildi.
