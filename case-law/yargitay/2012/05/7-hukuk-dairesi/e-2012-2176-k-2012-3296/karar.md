@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2176 E. , 2012/3296 K.
+
+"İçtihat Metni" Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya Dairemize gönderilmiştir.
+Dava konusu 148 ada 7 parsel sayılı taşınmazın Kadastro Mahkemesinin 2009/55 Esas sayılı dava dosyasında davalı olduğuna dair şerh verdirilerek tespit tutanak aslı ile varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden, başka dosyalardan dava konusu ise dava dosyalarının mahkemesinden getirtilerek, dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.05.2012 gününde oybirliği ile karar verildi.
