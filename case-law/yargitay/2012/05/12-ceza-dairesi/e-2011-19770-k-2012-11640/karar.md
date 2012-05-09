@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/19770 E. , 2012/11640 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama, kasten yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62, 52/2-4 , 86/2, 62, 52/2-4. maddeleri uyarınca mahkumiyet.
+
+Taksirle yaralama ve kasten yaralama suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca Hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. Dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL. Dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu, 11.02.2010 tarihinden verilen mahkumiyet hükümlerine karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından kasten yaralama suçundan 2000 TL ve taksirle yaralama suçundan 1500 TL'den ibaret mahkumiyet hükümlerine yönelik sanığın temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE 09.05.2012 tarihinde oybirliği ile karar verildi.
