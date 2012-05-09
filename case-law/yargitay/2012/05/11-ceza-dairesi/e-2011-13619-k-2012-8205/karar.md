@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13619 E. , 2012/8205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Yüze karşı verilen 06.04.2009 gün ve 2007/612 esas, 2009/227 sayılı mahkumiyet hükmünü, sanığın 07.04.2009 tarihinde süresinde temyiz ettiği anlaşılmakla, mahkemece yasal olmayan gerekçe ile verilen, yüze okunduğundan bahisle gerekçeli kararın tebliğine yer olmadığına ve süre tutum talebinin reddine dair 21.04.2009 günlü ek karar yok hükmünde olup kaldırılarak, 06.04.2009 gün ve 2007/612 esas, 2009/227 sayılı hükme yönelen sanığın temyiz itirazlarının yapılan incelemesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2001 takvim yılında KDV indiriminde sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.12.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.05.2012 gününde oybirliği ile karar verildi.
