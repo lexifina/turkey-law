@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5399 E. , 2012/5261 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; kasten yaralama suçundan mahkûmiyetine dair Kırşehir 1. Asliye Ceza Mahkemesinden verilen 20.01.2009 gün ve 2008/235 Esas, 2009/3 Karar sayılı hükme karşı sanığın vâki temyiz talebinin reddine dair 20.05.2010 gün ve aynı sayılı Ek Kararının süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 09.05.2012 tarihinde oybirliğiyle karar verildi.
