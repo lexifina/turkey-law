@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1764 E. , 2012/3770 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Annesini öldürme, tasarlayarak öldürme, ruhsatsız silah taşıma, 6136 sayılı Yasaya muhalefet
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten maktüle annesi ... ile ...'ı tasarlayarak öldürme ve 6136 sayılı kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin tasarlama bulunmadığına ve tahrike indirim oranına, katılan vekilinin eksik incelemeye vesaireye, Cumhuiyet Savcısının tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK'nun 322.maddesi gereğince; adam öldürme ve 6136 sayılı kanuna aykırılık suçlarında TCK'nun 58.maddesi ile uygulama yapılırken hangi ilamın esas alındığının gösterilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasında 58.madde ile ilgili yapılan uygulmanın bulunduğu bölümdeki "tekerrür" ibaresinden önce gelmek üzere "... Asliye Ceza Mahkemesinin tarih ve 2007/545 esas ve 2008/269 karar sayılı ilamı ile genel güvenliği kasten silahla tehlikeye sokma suçundan verilen 5 ay hapis cezası tekerrüre esas olduğundan" ibarelerinin hükümlerin mahsus bölümüne eklenmek suretiyle DÜZELTİLEN vesair yönleriyle usul ve yasaya uygun olan, adam öldürme suçları yönünden re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/05/2012 gününde oybirliği ile karar verildi.
