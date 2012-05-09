@@ -1,0 +1,18 @@
+(Kapatılan)13. Ceza Dairesi 2011/15624 E. , 2012/10829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, resmi evrak tanzimi sırasında yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında resmi evrak tanzimi sırasında yalan beyanda bulunmak suçundan kurulan hükmün temyiz incelenmesinde;
+Sanığa yüklenen suçunun gerektirdiği cezanın türü ve süresine göre 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının, suç tarihi olan 02/09/2002 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK' nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasasının 141, 1412 sayılı CMUK'un 32, 260, 308/7. maddeleri (5271 sayılı CMK'nun 34/1, 223/2, 230/2, 289/1-9. maddeleri) uyarınca mahkeme kararlarının; sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve de Yargıtay denetimine olanak verecek biçimde olması, Yargıtay’ın gerekçelerle tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için; mahkemenin ulaştığı sonuçların, iddianın, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerektiği gözetilmeden ve bu ilkelere uyulmadan yazılı biçimde hüküm kurulması,
+2-5252 sayılı yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiğinin ve 5237 sayılı TCK'nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 5237 sayılı TCK'nın 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı yasanın 116/2-4, 119/1-c maddelerine uyan birden fazla kişiyle geceleyin işyeri dokunulmazlığını bozma ve yakınma devam ettiğinden 151/1. maddesine uyan mala zarar verme suçlarını da oluşturduğunun gözetilmemesi,
+3-Gerekçeli karar başlığında suçun işlendiği yer ve zaman dilimi ile sanığın göz altında ve tutuklu kaldığı süre ve tarihlerin gösterilmeyerek 5271 sayılı CMK'nın 232. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın ceza süresi yönünden kazanılmış hakkının korunmasına, 09/05/2012 tarihinde oy birliğiyle karar verildi.
