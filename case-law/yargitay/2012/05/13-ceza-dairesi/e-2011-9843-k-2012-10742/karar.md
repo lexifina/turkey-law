@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/9843 E. , 2012/10742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, yakalanamayan şahısla birlikte müştekinin evinden içinde para bulunan cüzdan, müştekinin aracına ait oto teybi kafası ve tv kumandasını da çaldıkları ve yakalanan sanık üzerinde yapılan üst aramasında da bu eşyaların elde edilememiş olması karşısında, suçun tamamlandığı gözetilmeden, tam kalkışma aşamasında kaldığı kabul edilerek yazılı şekilde hüküm kurulması karşı temyiz olmadığından ve müştekiye ait evden hırsızlık yapan sanığın evden çalmış olduğu anahtarla evin önünde park halinde bulunan müştekiye ait aracı açıp içine yakalanamayan şahısla birlikte çaldıkları eşyayı koyduktan sonra aracı çalıştırmaya uğraştıkları sırada aracın alarmının çalması ve ardından kollukça yapılan araştırma sonucunda sanığın yakalanması şeklindeki olayda sanık eyleminin 5237 Sayılı TCK'nın 142-2/d maddesine uyduğu gözetilmeden TCK'nın 142/1-b maddesiyle uygulama yapılması ve sanık lehine olan yasanın belirlenmesi amacıyla yapılan karşılaştırmada, suç tarihi itibarıyle uzlaşmaya tabi mala zarar verme ve konut dokunulmazlığını ihlal suçları nedeniyle taraflara uzlaşma teklif edilmemiş ise de uzlaşma sağlansa bile hükümlülüğün yasal sonucu olan TCK'nın 53. maddesinin uygulanması nedeniyle her halde 765 Sayılı TCK ile yapılan uygulamanın sanık lehine olması nedeniyle bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 09.05.2012 tarihinde oybirliğiyle karar verildi.
