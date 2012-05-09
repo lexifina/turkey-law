@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/4279 E. , 2012/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmaz üzerindeki paydaşlığının giderilmesine ilişkindir. Mahkemece taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilmesi üzerine hüküm davalılardan ... ve ... tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde, müvekkilinin borçlu davalı ...'den olan alacaklarının tahsili için yapılan icra takiplerinde borçlu davalının ... parsel üzerindeki 8/27 payının haczedilerek haklarında ortaklığın giderilmesi davası açılması yönünden icra mahkemesinden yetki alındığını belirterek, taşınmazların satışı suretiyle ortaklığın giderilmesini talep etmiştir. Davalılardan ..., ...,..., ... taşınmazın satılmasını istemediğini belirtmiş, diğer davalılar duruşmalara katılmamış ve bir beyanda bulunmamışlardır.
+Borçlu ortağın alacaklısı İcra Hakimliği’nden İcra İflas Kanunu’nun 121. maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Bunun için icra hakiminden yetki belgesi alınması zorunludur. İcra hakiminden yetki belgesi almadan doğrudan doğruya veya yetkisi olmayan İcra Müdürünün verdiği yetki belgesine dayanılarak dava açılması halinde dava hemen ret edilmeyip icra hakiminden yetki belgesi almak üzere önel verilmelidir.
+Bu şekilde açılacak davada borçlu ortak dahil tüm ortakların davaya dahil edilmeleri zorunludur.
+Olayımıza gelince ; dava konusu edilen ve satışına karar verilen ... Köyü ... parsel No’lu tarla vasıflı taşınmazda borçlu davalı ...'in 8/27 oranında hissedar olduğu,bu haliyle taşınmaz paylı mülkiyet hükümlerine tabi olup borçlu olduğu iddia edilen ...'in müstakil payı bulunduğu görülmektedir. Bağımsız olarak payın haczi ve satışı mümkün olduğundan mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09.05.2012 tarihinde oybirliğiyle karar verildi.
