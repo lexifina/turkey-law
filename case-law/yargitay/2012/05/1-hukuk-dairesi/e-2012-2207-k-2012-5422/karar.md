@@ -1,0 +1,25 @@
+1. Hukuk Dairesi 2012/2207 E. , 2012/5422 K.
+
+"İçtihat Metni"
+MAHKEMESİ : AKÇAABAT 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 01/06/2011
+NUMARASI : 2010/168-2011/275
+
+Davacı tarafından davalılar aleyhine açılan tapu iptali ve tescil davasının yapılan yargılamasında mahkemece davanın kabulüne dair verilen kararın davalı Hazine temsilcisi tarafından süresinde temyizi üzerine dosya incelendi, Tetkik Hakimi nın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü.
+Dava, tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan deliller ile yenileme kadastrosunun 20.6.2002 tarihinde yapıldığı, 105 ada 6 parselin davacı adına, 105 ada 7 parselin ise davalı Hazine adına kayıtlı olduğu sabittir.
+Davacı, maliki olduğu 1164 parsel sayılı taşınmazın bir bölümünün yenileme kadastrosu ile davalı Hazineye ait 7 parsele dahil edildiğini yeni oluşan çap kaydının fiili duruma uygun olmadığını ileri sürerek eldeki davayı açmıştır.
+Bilindiği üzere; tapulama ve kadastro çalışmaları sırasında taşınmazların hukuksal ve geometrik durumlarını tesbit eden görevlilerin, ölçü hesaplama ve çizimlerde hata yaptıkları, kadastral kroki ve paftaların her zaman mülkiyet durumunu doğru olarak yansıtmadığı uygulamada bilinen bir gerçektir. Zamanımızda, kadastral ölçü ve hesaplamalarda kullanılan araç, gereç ve cihazların çok gelişmiş olmasına rağmen bu tür hatalara yine rastlanılmaktadır. İşte bu hataların düzeltilmesi zorunluluğu karşısında daha önce bazı yasal düzenlemeler yapılmışsa da; yetersiz kaldığından 25.6.1983 tarihinde 2859 Sayılı Tapulama ve Kadastro paftalarının yenilenmesi hakkındaki yasa yürürlüğe konulmuştur.
+Söz konusu yasanın 1. maddesinde belirtildiği üzere “teknik nedenlerle yetersiz kalan uygulama niteliğini kaybeden veya eksikliği görülen ve en az bir mevki ya da ada biriminde zemindeki sınırları gerçeğe uygun göstermediği tespit edilen tapulama ve kadastro paftaları...” yenilenir.
+Yenilemenin yapılış biçimi uygulanacak teknik yöntemler uygulanması gereken usul ve kurallar ise bu yasanın 6. maddesi hükmü uyarınca çıkarılan yönetmelikte daha detaylı olarak açıklanmıştır.
+Hemen belirtmek gerekir ki; yenileme işlemi, önceki kadastro ile saptanan mülkiyet ve geometrik durumu yok sayan veya tamamen hükümsüz kılan yeni bir kadastro çalışması değil mümkün olduğu ölçüde aslına sadık kalınarak onun eksikliklerini tamamlayan sınırlarında ve yüzölçümlerinde görülen yanlışlıkları “orantı” ve “dengeleme” kurallarına göre düzelten bir önceki kadastroya ek bir işlemdir.
+Zorunlu sebepler (parsel köşe noktalarının kaybolması, röperlerin bozulması gibi) sonucu ortaya çıkan sınır değişiklikleri, her zaman mülkiyet değişikliği niteliğinde değildir. İlk kadastronun aslına bağlı kalınmakla beraber kimi yasa ve yönetmelikte gösterilen bilimsel ve teknik verilere uygun olarak yapılan ölçümlere rağmen elde olmayan zorunlu sebepler sonucu ortaya çıkan değişiklik ve buna bağlı geometrik durumun kabulünde zaruret vardır.
+Ayrıca, ilk kadastro ile yenileme sonucu üretilen paftalar ve buna bağlı parseller ya da parsel topluluğu arasındaki fark yada farklar tecviz dışı ise parsel yüzölçümlerinin yukarıda değinildiği şekilde dengeleme ve orantı yoluyla düzeltileceği, bu suretle meydana gelen haksızlıkların da önlenebileceği kuşkusuzdur.
+Bu durumda, sağlıklı bir sonuca varılabilmesi için öncelikle sınırların değişip değişmediğinin belirlenmesi zorunludur. Zira, sınırların değişmesi halinde uygulanacak hükümle, değişmemesi halinde uygulanacak hükümleri birbirinden farklıdır.
+Eğer sınırlarda bir değişiklik yoksa eski sınırlara itibar edileceği, sınırlarında ve yüzölçümlerinde bir yanlışlık ve eksiklik bulunmayan parsellerin yenileme dışı bırakılacağı tabiidir.
+Sınırlarda değişiklik mevcut ise, tapulama haritaları ile yenileme haritalarının çakıştırılıp uygulanması, bu uygulamada özellikle parsel köşelerinin hesaplanacak koordinatlarına göre tersim edilmesi, sınırların tespit edilememesi halinde sabit noktalardan (sınırlardan) yararlanılması, tüm bulguların arz üzerinde işaretlenip rapor edilmesi ve gerekçelerin gösterilmesi asıldır.
+Diğer bir nokta ise, taşınmazda kadastro çalışmalarındaki hatalı tespitler dışında fiili kullanım sonucu ortaya çıkan yeni oluşum, yeni bir mülkiyet değişikliği niteliğinde olup, yenileme paftalarında nazara alınmaz.
+Somut olaya gelince; mahkemece yeterli araştırma yapıldığı ve bilirkişi raporununda hüküm kurmaya elverişli olduğundan söz edilemez.
+Hal böyle olunca; üç kişilik bilirkişi heyeti ile yeniden keşif yapılarak yukarıda değinilen ilkelere uygun şekilde bir inceleme ve değerlendirme yapılması, tespit edilecek hususların duraksamaya yer bırakmayacak şekilde rapor ve krokiye yansıtılması, hasıl olacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yetinilerek yazılı şekilde hüküm kurulması doğru değildir.
+Davalı Hazinenin temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, 09.05.2012 tarihinde oybirliğiyle karar verildi.
