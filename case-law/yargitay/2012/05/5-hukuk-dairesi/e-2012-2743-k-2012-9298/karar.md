@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2012/2743 E. , 2012/9298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan ... Mahallesi 11 ada 82 parsel sayılı taşınmazın, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtildikten,
+2-Değerlendirme tarihi olan 2009 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırıldıktan,
+3-Dava konusu taşınmaza ilişkin dosya içerisinde Belediye Başkanlığından gelen imar yazıları eklenmek suretiyle, taşınmazların değerlendirme tarihi olan 16.11.2009 gününde belediye imar planı içinde olup olmadığı, değil ise mücavir alan sınırları içinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı, meskun mahalde olup olmadığı, Suruç Belediyesine ilişkin imar paftası üzerinde işaretlettirilmek suretiyle ilgili Belediye Başkanlığından yeniden sorulduktan,
+Sonra, alınacak cevapla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.05.2012 gününde oybirliğiyle karar verildi.
