@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1202 E. , 2012/4212 K.
+
+"İçtihat Metni"MAHKEMESİ : KONYA 2. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'ın İİK'nun 338. maddesi gereğince 1.800,00 TL para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ :
+Mal beyanı İİK'nun 74. maddesinde düzenlenmiş olup buna göre borçlunun borcu karşılayacak miktarda mal beyanında bulunması yeterli olup, 1.808,66 TL miktarındaki borç için sanığın 11.05.2010 tarihli mal bildiriminde 117 dekar tarlasının olduğunu bildirmesine ve 26.10.2010 tarihli duruşmadaki savunmasında da bu hususu beyan etmesine rağmen, mahkemece bu husus tapu sicil müdürlüğünden sorulmadan ve varsa üzerindeki hacizli dosya alacaklarının ve taşınmazın değeri saptanarak, taşınmazın değerinin hacizli dosya alacakları ile bu dosya borcunu karşılamaya yeterli olup olmadığı yönünde araştırma yapılarak, borcu karşıladığının saptanması halinde atılı suçun oluşmayacağı gözetilmeden, eksik inceleme ile sanığın mahkumiyetine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 09.05.2012 gününde oybirliğiyle karar verildi.
