@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2011/31395 E. , 2012/16112 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ümraniye 1. İcra Hukuk Mahkemesi
+TARİHİ : 04/10/2011
+NUMARASI : 2011/384-2011/1007
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu adına gönderilen ödeme emri tebligat parçaları ile birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09/05/2012 gününde oybirliğiyle karar verildi.
