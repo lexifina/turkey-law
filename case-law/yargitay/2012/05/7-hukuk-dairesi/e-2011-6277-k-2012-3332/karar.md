@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6277 E. , 2012/3332 K.
+
+"İçtihat Metni" 1-Davacı Hazine'nin tutunduğu 22.02.1978 tarih ve 139 sayılı tapu kaydının başka taşınmazlara revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden,
+2-Davacı Hazine'nin tutunduğu 22.02.1978 tarih ve 139 sayılı tapu kaydının dayanağını oluşturan Asliye Hukuk Mahkemesinin 27.01.1978 tarih ve 1978/53-14 E.K. sayılı dava dosyasının getirtilmesi, dava dosyası bulunamadığı takdirde, söz konusu mahkeme ilamının kesinleşmiş, onaylı bir örneğinin getirtilerek,
+3-Kırklareli Kadastro Mahkemesi'nin 2005/107- 2007/11 E.K. sayılı dava dosyasının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.05.2012 gününde oybirliği ile karar verildi.
