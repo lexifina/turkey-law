@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/538 E. , 2012/3355 K.
+
+"İçtihat Metni" Birleşen dava davacısı ...'a mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Yönetmeliği uyarınca yöntemine uygun şekilde tebliği edilerek tebliğ evrakının dosyaya konulması, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
