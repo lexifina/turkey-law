@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1608 E. , 2012/3344 K.
+
+"İçtihat Metni" Karar düzeltme isteyen davacı ...'ın 27.12.2011 havale tarihli karar düzeltme dilekçesinde imzası bulunmamaktadır. Mahkemece adı geçen davacıya dilekçedeki imza eksikliği tamamlattırılarak dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.05.2012 gününde oybirliği ile karar verildi.
