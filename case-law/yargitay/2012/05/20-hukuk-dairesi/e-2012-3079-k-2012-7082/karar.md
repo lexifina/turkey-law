@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/3079 E. , 2012/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar.... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, davacı tarafın duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar ..... ve ..., 13.08.2010 tarihli dilekçeyle, ..... köyü 209 ada 10 sayılı parselin, tapuda kendileri adlarına kayıtlı olduğunu, taşınmazın Hazine ve orman ile ilgisi olmadığını iddia ederek, tapu kaydının beyanlar hanesine yazılan "6831 sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığı"na ilişkin yasal dayanağı kalmayan şerhin silinmesini istemiştir. Mahkemece, davanın REDDİNE karar verilmiş, hüküm davacılar ..... ve ... tarafından temyiz edilmiştir.
+Dava, tapu kaydının beyanlar hanesinde yer alan 2/B şerhinin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1946 yılında yapılıp kesinleşen orman kadastrosu ile daha sonra 1744 sayılı Yasaya göre 1976 yılında yapılıp 24.03.1976 tarihinde ilan edilerek dava tarihinden önce kesinleştiği anlaşılan aplikasyon ve 2. madde uygulaması vardır.
+26.04.2012 gün ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe giren 19.04.2012 tarihli ve 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Yasanın “2/A veya 2/B belirtmelerinin terkini ve iade edilecek taşınmazlar” başlıklı 7. maddesinin birinci fıkrasının (a) bendinde, tapu ve kadastro veya imar mevzuatına göre ilgilileri adına oluşturulan ve tapuda halen kayıtlı olan taşınmazlardan Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle tapu kütüklerine 2/A veya 2/B belirtmesi bulunan veya konulan taşınmazların tapu kayıtlarının bedel alınmaksızın geçerli kabul edileceği ve tapu kütüklerindeki 2/A veya 2/B belirtmelerinin terkin edilerek tescillerinin aynen devam edeceği,...” öngörülmüştür. Sözü edilen 6292 sayılı Yasanın 7. ve 9. maddelerinde öngörülen hükümler çerçevesinde değerlendirme yapılması ve davacıya haklarını kullanma imkânı tanınması için temyiz edenin sıfatına bakılmaksızın yerel mahkeme hükmünün bozulması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar ...ve ...'in temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatıranlara iadesine 10/05/2012 günü oybirliği ile karar verildi.
