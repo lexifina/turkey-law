@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/6463 E. , 2012/3352 K.
+
+"İçtihat Metni" Davacının kök miras bırakanı ve babaannesi ... ile miras bırakan ...'in annesi ...'nin babası ... ile annesi ...'nin nüfusa tescile dayanak belgelerin onaylı suretlerinin ilgili Nüfus Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.05.2012 gününde oybirliği ile karar verildi.
