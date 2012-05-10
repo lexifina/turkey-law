@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2011/7478 E. , 2012/4072 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ile Kazantaş Köyü Tüzel Kişiliği ve dahili davalı Hazine aralarındaki tescil davasının kabulüne dair ... Sulh Hukuk Mahkemesinden verilen 11.08.2011 gün ve 321/315 sayılı hükmün Yargıtay'ca incelenmesi dahili davalı Hazine vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı, kazanmayı sağlayan zilyetlik ve harici satın alma hukuksal nedenlerine dayanarak 149 ada 3 parsel ile 191 ada 112 parsel arasında bulunan ve kadastro çalışmaları sırasında yol olarak tescil harici bırakılan taşınmazın adına tapuya tesciline karar verilmesini istemiştir.
+Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur.
+Davalı ... kişiliğini temsilen köy muhtarı duruşmalara katılmış, bir diyeceğinin olmadığını bildirmiştir.
+Mahkemece, davanın kabulüne, teknik bilirkişinin 30.03.2011 tarihli raporunda A harfi ile gösterilen 27,36 m², B harfi ile gösterilen 58,34 m²'lik taşınmaz bölümlerinin davacı adına tapuya tesciline karar verilmiştir. Hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Toplanan deliller tüm dosya kapsamından; tespit dışı bırakılma işleminin yapıldığı tarihten sonraki kazanmayı sağlayan zilyetliğe dayanılması halinde, kural olarak taşınmaz üzerinde zilyetliğin kurulduğu tarihten itibaren kazanma süresi ve koşullarının başlatılması ve diğer şartların varlığı halinde davanın kabul edilebilmesi için tespit dışı bırakılma tarihinden dava tarihine kadar en az 20 yıllık sürenin geçmiş olması gerekir. Tespit öncesi nedenlere dayalı olarak açılan tescil davalarında ise tespit dışı bırakılma tarihinden itibaren makul süre içerisinde açılan davalarda, tespit dışı bırakılma tarihinden önceki zilyetliğin, kazanma bakımından nazara alınacağı kuşkusuzdur. Hukuk Genel Kurulunun 27.02.2002 gün, 2002/8-141 Esas, 2002/132 Karar sayılı hükmünde de belirtildiği gibi, tespit dışı bırakma tarihi, bitişik ya da komşu parsellere ilişkin kadastro tutanağının düzenlendiği tarihtir. Buna göre; somut olayda dava konusu taşınmaz, davacıya ait 149 ada 3 parsel sayılı taşınmaza ait kadastro tutanağına göre 28.01.2007 tarihinde yapılan kadastro çalışmaları sırasında paftasında yol niteliği ile bırakılmış olup; 3402 sayılı Kadastro Kanununun 7/4. maddesine göre kadastro tutanağı düzenlenmeyen bu yerle ilgili olarak kadastroya tabi olması yolunda herhangi bir iddia vaki olmamış ve dava tarihi olan 27.07.2010 tarihine kadar geçen süre içerisinde hak arama yoluna başvurulmamıştır. Davanın, makul sürede açılmadığı ve dava konusu taşınmazın paftasında yol olarak gösterildiği tarihten dava tarihine kadar 20 yıl geçmediği de dikkate alınarak davanın reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmiş olması doğru olmamıştır
+Davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle usul ve kanuna aykırı görülen yerel mahkeme hükmünün 6100 sayılı HMK.nun Geçici 3. maddesi uyarınca uygulanacak olan 1086 sayılı HUMK.nun 428. maddesi gereğince BOZULMASINA, 10.05.2012 tarihinde oybirliğiyle karar verildi.
