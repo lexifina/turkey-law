@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/3053 E. , 2012/7104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın İptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, takibin yetkisiz yerde yapıldığı gerekçesi ile istemin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+İİK.nun 50. maddesi hükmüne göre, takip hukukunda, HUMK.nun yetkiye dair hükümleri kıyas yoluyla uygulanır. Buna göre ilamsız icra takiplerinde genel yetkili icra dairesi borçlunun yerleşim yerindeki icra dairesidir. İcra takibinde, borçlu tarafından yetki itirazı ile birlikte borcun esasına da itiraz edilmiş ise mahkemece öncelikle yetki itirazının incelenerek karara bağlanması gerekir.
+Olayımızda davacı tarafından ... 3.İcra Müdürlüğü'nün 2010/10158 sayılı dosyası üzerinden davalı borçlu hakkında kira alacağına yönelik icra takibi başlatılmış olup borçlu tarafından süresinde yetki itirazı ile birlikte borcun esasına da itiraz edilmiştir. Mahkemece her ne kadar borca itiraz dilekçesi ekinde bulunan vekaletnamede borçlu şirketin adresinin “... Belediye Binası yanı No: ... .../....” olduğu gerekçesi ile yetki itirazı yönünden davanın esasa girilmeden reddine karar verilmiş ise de davacı vekili temyiz itirazında; davalı şirketin 17.12.2009 tarihini itibariyle “... Mah. ... sok No: ... .../...” adresine taşındığını belirterek buna ilişkin ticaret sicil gazetesi nüshasını temyiz dilekçesine eklemiştir. Şu durumda mahkemece takip tarihi itibariyle davalı şirketin yerleşim yerinin ticaret sicil memurluğundan sorularak gelen cevaba göre bir karar verilmesi gerekirken vekaletnamedeki adres esas alınmak suretiyle yazılı şekilde karar verilmesi hatalı olmuştur.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 10.05.2012 tarihinde oybirliğiyle karar verildi.
