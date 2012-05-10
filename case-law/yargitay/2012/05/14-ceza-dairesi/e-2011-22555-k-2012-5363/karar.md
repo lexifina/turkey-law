@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22555 E. , 2012/5363 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sincan 3. Asliye Ceza Mahkemesinden verilen 17.11.2009 gün ve 2008/708 Esas, 2009/803 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen hükmün 22.01.2010 tarihinde tebliğ edildiği, sanığın yasal bir haftalık süreden sonra, 01.02.2010 havale tarihli dilekçeyle kararı temyiz ettiği anlaşıldığından, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
