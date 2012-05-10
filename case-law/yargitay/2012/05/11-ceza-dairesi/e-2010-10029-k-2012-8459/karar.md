@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2010/10029 E. , 2012/8459 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İlmuhaberde sahtecilik (Resmi belgede sahtecilik suçundan yürütülen davada değişen suç vasfına göre)
+HÜKÜM : 765 sayılı TCK.nun 355, 80, 59/2. maddeleri ile 5237 sayılı TCK.nun 53. maddeleri ve 5271 sayılı CMK.nun 231/6-a, 231/8. maddeleri gereğince 4 ay 25 gün hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk konusundaki hükmün açıklanmasının geri bırakılması ve 5 yıl denetim süresi uygulan- masına dair kararın temyizinin itiraz olarak kabulü ile reddine dair aynı Mahkeminin 07/05/2008 tarihli ek kararı ile itiraz inceleme merci sıfatıyla inceleme yapan Nevşehir Ağır Ceza Mahkemesi'nin 29/05/2008 gün ve 2008/562 D.İş sayılı red kararıHükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK. nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraza tabi olduğu ve merciin de itirazı karara bağlandığı anlaşılmakla, sanık müdafiinin temyiz isteminin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK. nun 317. maddesi uyarınca REDDİNE, 10/05/2012 günü oybirliğiyle karar verildi.
