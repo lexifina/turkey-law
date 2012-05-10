@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2011/8293 E. , 2012/19102 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Temyiz isteminin reddi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık müdafiinin temyiz isteğinin CMUK'un 315. maddesi uyarınca reddine ilişkin kararda usul ve yasaya aykırı bir yön bulunmadığından temyiz itirazlarının reddi ile red’de ilişkin 23.01.2009 tarih ve 2007/394 E., 2008/423 K. sayılı ek kararın ONANMASINA, 10.05.2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
