@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2011/9195 E. , 2012/5002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 14/06/2011 gün, 2011/2-60-126 sayılı ilamında ayrıntıları belirtildiği üzere; 647 sayılı Yasanın 6. maddesi uyarınca erteli olan hükümlülüğün deneme süresi içinde ve 5237 sayılı TCK döneminde yeni bir suç işlenmesi durumunda tekerrüre esas olabileceği ve tekerrür hükümlerinin uygulanması açısından 765 sayılı TCK'nın 95. maddesinde belirtilen deneme sürelerinin gözönünde bulundurulması gerektiği dikkate alındığında ve sanığa ait sabıka kaydının incelenmesinde, Akşehir Asliye Ceza Mahkemesinin 11/07/2006 gün ve 2006/269 Esas, 2006/386 Karar sayılı ilamı ile sanığın görevli memura direnme suçundan 1.620,00 TL adli para cezasına ilişkin mahkümiyetinin bulunduğu, bu cezanın 647 sayılı Yasanın 6. maddesine göre tecil edildiği ve sanığın deneme süresi içinde 30/06/2007 günü iş bu davaya konu suçu işlediği anlaşıldığına göre; sanık hakkında tekerrüre esas ilam nedeniyle TCK'nın 58/6. maddesinin uygulanmaması ve seçimlik olarak öngörülen cezalardan anılan Kanunun 58/3. maddesi uyarınca hapis cezasının seçilmesi gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'da geçmişteki para cezalarına dair ilamların aynen infazına yönelik herhangi bir düzenleme bulunmayıp, aynı Kanunun 51/7. madddesinde belirtilen ertelenen cezanın aynen infazına dair düzenlemenin ancak hapis cezalarına yönelik olarak kurulan hükümle ilgili olarak uygulanabileceğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca hükümden "Karar kesinleştiğinde sanık hakkındaki Akşehir Asliye Ceza Mahkemesinin 2006/269 Esas, 2006/386 Karar sayılı ilamı ile verilen erteli adli para cezasının aynen infazına" ibaresinin çıkartılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10/05/2012 tarihinde oybirliğiyle karar verildi.
