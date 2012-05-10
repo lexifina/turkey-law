@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20762 E. , 2012/5333 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine ilişkin hükme karşı sanıklar müdafiin vaki temyiz talebinin reddine dair Yenice (Çanakkale) Asliye Ceza Mahkemesinden verilen 04.12.2009 gün ve 2008/39 Esas, 2009/142 sayılı Ek kararın süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 10.05.2012 tarihinde oybirliğiyle karar verildi.
