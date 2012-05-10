@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5252 E. , 2012/5360 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Antalya 14. Asliye Ceza Mahkemesinden verilen 26.07.2010 gün ve 2009/1571 Esas, 2010/450 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, hakaret ve tehdit suçlarından yapılan temyiz kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
