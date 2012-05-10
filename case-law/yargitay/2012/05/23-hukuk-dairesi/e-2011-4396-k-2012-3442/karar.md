@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2011/4396 E. , 2012/3442 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+KARAR
+
+1-Şikayete konu sıra cetvelinin düzenlendiği ... 5. İcra Müdürlüğü'nün 2005/2291 sayılı dosyası temyize konu dosya içerisine getirtilmiş ise de; icra dosyası incelendiğinde, şikayetçiye sıra cetvelinin tebliğ edildiğine dair evraka rastlanmamıştır. İİK'nun 142. maddesinde, "Cetvel suretinin tebliğinden yedi gün içinde her alacaklı takibin icra edildiği mahal mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel münderecatına itiraz edebilir." hükmüne yer verilmiştir. 142'nci maddede öngörülen süre hak düşürücü süre olup re'sen gözetilmesi gerektiğinden, şikayetin süresinde olup olmadığının tespiti için tebliğ evrakının incelenmesi icap etmektedir.
+2-Şikayetçi vekilinin sırasına itiraz ettiği ... 5. İcra Müdürlüğü'nün 2005/2488 sayılı dosyasında borçlu tarafından 14.09.2007 tarihinde ödeme yapılması üzerine alacaklı vekilinin veya alacaklının sıra cetveli düzenlenen gayrimenkul veya tüm gayrimenkullerin üzerindeki haczin kaldırılması için bir talebinin olup olmadığı, varsa buna ilişkin belgenin eklenmesi, talep yoksa haczin kaldırılması için icra müdürlüğü tarafından re’sen yazı yazılıp yazılmadığı, yazılmışsa bu belgenin, aynı tarihte alacaklı vekilinin yeniden haciz isteminde bulunması üzerine tapu kaydına yeniden haciz konulup konulmadığının araştırılarak, bu yazılar sonucu tapuda nasıl bir işlem yapıldığını gösterecek şekilde taşınmazın tapu kaydının üzerindeki tüm işlemleri gösterecek şekilde ve Heyetçe incelenmesine gerek görülen ... 5. İcra Müdürlüğü'nün 2005/2488 sayılı icra dosya aslı ile birlikte gönderilmesi gerekmektedir
+Bu durumda, cetvelinin tebliğ edilip edilmediğinin tespiti, şikayet edenlere tebliği yapılmış ise tebliğ tarihinin saptanması amacıyla İcra Müdürlüğü ve posta idaresi kayıtları üzerinde gerekli incelemenin yapılarak tebliğ tarihinin bildirilmesi, tebliğ evrakı mevcut ise dosyaya eklenmesi ve 2 no’lu bentte belirtilen belgeler ve icra dosyası için dosyanın yerel İcra Mahkemesine çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
