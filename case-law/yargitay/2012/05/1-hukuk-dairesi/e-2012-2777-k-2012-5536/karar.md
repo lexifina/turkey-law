@@ -1,0 +1,23 @@
+1. Hukuk Dairesi 2012/2777 E. , 2012/5536 K.
+
+"İçtihat Metni"
+MAHKEMESİ : DİKİLİ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 08/12/2011
+NUMARASI : 2010/389-2011/398
+
+Taraflar arasında görülen davada;
+Davacı, miras bırakanı babası İbrahim'in maliki olduğu 779 parsel sayılı taşınmazı davalı oğluna ölünceye kadar bakım akti ile temlik ettiğini, temlikin muvazaalı olduğunu ileri sürerek, miras payı oranında iptal ve adına tescile karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, çekişme konusu taşınmazın temlikinin bağış amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, çekişme konusu 779 parsel sayılı taşınmazın, miras bırakan i.tarafından 19.07.1974 tarihli ölünceye kadar bakım akdi ile davalıya temlik edildiği, miras bırakanın 15.08.1989 tarihinde öldüğü, davacının çekişme konusu taşınmazın temlikinin muvazaalı olduğu iddiası ile eldeki davayı açtığı anlaşılmaktadır.
+Bilindiği üzere, Ölünceye kadar bakıp gözetmek sözleşmesi basitçe taraflarına karşılıklı hak ve borçlar yükleyen, bazı yönleri itibarıyla talih ve tesadüfe, ayrıca şekle bağlı bir sözleşme şeklinde tanımlanabilir. Nitekim, söz konusu sözleşme B.K.nun 511. maddesinde, “kaydı hayat ile bakma mukavelesi, akitlerden birinin diğerine ölünceye kadar bakmak ve onu görüp gözetmek şartıyla bir mamelek yahut bazı malların temlikini iltizam etmesinden ibaret olan bir akit” olarak tarif edilmiştir.
+Anılan yasanın bu ve devamı maddelerinin açık hükümlerin de belirtildiği gibi ölünceye kadar bakım sözleşmesi ile, bakım alacaklısı sözleşmeye konu olan mamelek veya bazı mallarının mülkiyetini bakım borçlusuna geçirme, bakım borçlusu da kural olarak bakım alacaklısını kendi ailesi içerisine alıp, ona özenle ölünceye kadar bakıp gözetmek yükümlülüğü altına girer. Hemen belirtmek gerekirki, bakım borçlusunun bakıp gözetmek yükümlülüğü, aksi kararlaştırılmadığı sürece bakım alacaklısını ailesi içerisine alıp, ikametini temin etme yanında, besleme giydirme hastalığında hekime götürüp, gerekli ihtimamı gösterme, manevi yönden her türlü yardım ve desteği sağlama gibi ödevleri de içerisine alır. Kuşkusuz bakım borçlusu yükümlülüklerini yerine getirirken, aldığı malların kıymetine, bakım alacaklısının önceden sahip olduğu içtimai mevkiine
+ve hakkaniyet kurallarına göre hareket etmek zorundadır. Öte yandan, yükümlülüklerin yerine getirilmemesinin sonuçları BK.nun 5l7. maddesinde açıklanmış sözleşmeden doğan ödevlere aykırılık yüzünden ilişki çekilmez olmuşsa, ya da başka önemli nedenlerle ilişkinin sürdürülmesi aşırı ölçüde güçleşmiş veya olanaksız hale gelmişse taraflardan herbirinin tek yanlı olarak sözleşmeyi fesh etme, verdiği şeyi geri alma hatta karşı tarafın kusurlu olması halinde tazminat isteme hakkı tanınmıştır. O halde, yükümlülüklerini yerine getirmeyen bakım borçlusuna karşı bakım alacaklısı her zaman fesih hakkını kullanabilmekte, fesih geçmişe etkili (makable şamil) olmak üzere sözleşmeyi sona erdirdiğinden verdiği şeyi de geri isteyebilmektedir.
+Öte yandan, BK.nun 517/son maddesi hükmüne göre; Hakim mukaveleyi feshedecek yerde, iki taraftan birinin talebi ile yahut re’sen artık birlikte yaşamalarına nihayet verip buna mukabil alacaklıya kaydı hayat ile bir irat tahsis edebilir.”
+Uyuşmazlığın değinilen hüküm (BK.nun 517/son maddesi) uyarınca çözüme bağlanması; bakım yükümlülüğünün bir arada yaşamak suretiyle yerine getirilmesi imkanlarının ortadan kalktığı yada büyük ölçüde sınırlandığı haller için düşünülmelidir. Bunun yanısıra, takdir edilecek irat, yanların özel ve ekonomik durumlarına uygun ve adil olmalıdır.
+Somut olayda, temlik tarihinde murisin 60 yaşında olduğu, akdin yapıldığı 1974 yılından 1989 yılında ölene kadar bakılmadığı yönünde dava açmadığı, bu durumda davalının bakım borucunu yerine getirdiğinin kabulü zorunlu olup, somut olgulara göre temlikin mal kaçırma amaçlı ve muvazaalı olduğunu söyleyebilme olanağı yoktur.
+Hal böyle olunca, davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı olduğu şekilde karar verilmiş olması doğru değildir.
+Davalının temyiz itirazının kabulü ile hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 10.05.2012 tarihinde oybirliğiyle karar verildi.
