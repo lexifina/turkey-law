@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/4931 E. , 2012/5307 K.
+
+"İçtihat Metni" 6136 sayılı Kanuna muhalefet suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Antalya 2. Ağır Ceza Mahkemesinden verilen 23.03.2010 gün ve 2009/522 Esas, 2010/103 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyiz dilekçe içeriğine ve Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulunun Yargıtay işbölümüne ilişkin 09.02.2012 tarih ve 2012/1 sayılı Kararına göre temyiz incelemesi yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
