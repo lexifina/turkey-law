@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/6168 E. , 2012/3297 K.
+
+"İçtihat Metni"Davacı ... İnş.San ve Tic.Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 31.03.2011 tarih ve 2009/352-2011/142 sayılı hüküm duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat .... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkemenin 30.10.2010 tarihli oturumunda bilirkişi kurulundan alınmasına karar verilen ve hükme esas alındığı anlaşılan bilirkişiler Selahattin Likoğlu, Ufuk Beyazıt ve Ünsal Soygür tarafından düzenlenmiş ek rapor dosyada bulunmadığından sözkonusu raporun taraflardan temin edilip eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.05.2012 gününde oybirliğiyle karar verildi.
