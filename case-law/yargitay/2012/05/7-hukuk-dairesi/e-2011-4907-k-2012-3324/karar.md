@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2011/4907 E. , 2012/3324 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı davacı ve davalılardan ... Genel Müdürlüğü temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delilerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalının diğer temyiz itirazına gelince; davacı, davalılardan ... Genel Müdürlüğünün yüklenicisi diğer davalının eliyle yürütmüş olduğu atıksu-kanalizasyon çalışmaları sırasında davacı kurumun yer altı kablolarına ve tesislerine hasar verildiğini belirterek meydana gelen zararının giderimini istemiştir.
+Mahkemece hükme dayanak yapılan bilirkişi raporunda, hasarın onarım gideri yanında satılamayan enerji bedeli de hesaplanmış ve hüküm altına alınmıştır.
+Hukukumuzda gerçek zarar ilkesi geçerlidir. Zarar gören ancak haksız fiil nedeniyle uğradığı gerçek zararını haksız fiil sorumlusundan isteyebilir.
+Tüketilmeyen elektrik, santrallerde otomatik olarak üretilmeyip ancak kullanıldığı anda üretilerek enerji nakil hatları üzerinden dağıtılan bir enerji türüdür. Kullanılan enerji miktarı günün değişik saatlerinde farklı olduğundan, kesinti (ınkıta) süresi belirlenemez ve bu nedenle de satılamayan enerji bedeline hükmedilemez.
+Anılan yön gözetilmeden satılamayan enerji bedeli için hesaplanan miktarında hüküm altına alınması usul ve yasaya aykırı olduğundan kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının tüm, davalının diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacı taraftan alınmasına, peşin alınan harcın istek halinde davalı ... Genel Müdürlüğü'ne iadesine, 10.05.2012 gününde oybirliği ile karar verildi.
