@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/72 E. , 2012/8451 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte resmi evrak tanzimi, sahte mühür ve kaşe tanzimi
+HÜKÜM : Mühür ve kaşe tanzimi suçundan; sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında ortadan kaldırma
+Resmi evrakta sahtecilik suçundan; sanıklar ..., ..., ..., ..., ... ve ...; Beraat
+
+I- Katılan vekilinin, sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında “mühürde sahtecilik” suçundan açılan kamu davasının dava zamanaşımı nedeniyle ortadan kaldırılması hükmüne yönelik temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen “mühürde sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı suçun işlendiği 18.12.1996 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle ortadan kaldırılması gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Katılan vekilinin, sanıklar ..., ..., ..., ..., ... ve ...'in "resmi belgede sahtecilik"suçundan beraatlerine dair hükme yönelik temyizlerine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında sanıklara "resmi belgede
+sahtecilik" suçunun ise yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK’nun 66/1-e ve 67/4 maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihi olan 18.12.1996'dan temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan,sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 10.05.2012 gününde oybirliğiyle karar verildi.
