@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13446 E. , 2012/8416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 sayılı Yasaya muhalefet, özel belgede sahtecilik
+HÜKÜM : Kamu davalarının 765 sayılı TCK'nun 102/4, 104/2 ve CMK'nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle düşürülmesi
+
+Bartın Cumhuriyet Başsavcılığının 28.04.2004 gün ve 2004/339 esas sayılı iddianamesiyle sanıklar hakkında özel belgede sahtecilik ve sanık ... yönünden ayrıca 213 sayılı Yasaya muhalefet suçlarından açılan kamu davasına ... adına hazine vekilinin 01.07.2004 havale tarihli dilekçesiyle vaki katılma isteminin, yalnızca sanık ... hakkındaki 213 sayılı Yasaya muhalefet suçu ile sınırlı olduğu, sanıklar hakkında özel belgede sahtecilik suçu yönünden katılma isteminde bulunulmadığı, hazine vekilinin vaki temyiz isteminin de 213 sayılı Yasaya muhalefet suçu yönünden verilen düşme hükmüne yönelik olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “213 sayılı Yasaya muhalefet” suçunun kanunda öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı, suç tarihinden hüküm tarihine kadar gerçekleştiğinden, 213 sayılı Yasaya muhalefet suçundan açılan kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.05. 2012 gününde oybirliğiyle karar verildi.
