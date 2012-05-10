@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/11347 E. , 2012/7794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalıların tüm, davacıların aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava iş kazası sonucu vefat eden sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Sigortalının, davalı işverenlerin işçisi olarak çalışırken 07.08.2003 tarihinde gerçekleşen iş kazasında ölümü nedeniyle hak sahibi eş ve çocuklar için maddi tazminat ile davacı eş için 15.000 TL; davacı çocuk için 10.000,00.- TL; anne ve babanın her biri için 2.500,00.- TL ve kardeşlerin her biri için 2.500,00.-TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalılardan dayanışmalı olarak tahsilini istemiş, davalılarca davanın reddi savunulmuştur.
+Mahkemece davacıların SGK'nca karşılandığından maddi tazminat taleplerinin reddine, manevi tazminat taleplerinin ise kısmen kabulüyle, davacı eş için 8.000,00.- TL, davacı çocuk için 7.000,00.- TL ; davacı anne ve babanın her biri için 2.000,00.-TL ve kardeşlerin her biri için 1.500,00.-TL manevi tazminatın kaza tarihinden tibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazla istemin reddine karar verilmiştir.
+İş kazasında vefat eden sigortalı % 30 oranında kusurlu bulunmuş ise de, B.K.’nun 47.maddesinde, Hakimin, olayın özelliklerini göz önünde bulundurarak zarar görene adalete uygun bir miktar paranın manevi tazminat olarak ödenmesine karar vereceği öngörülmüştür. Anılan maddedeki bedensel bütünlük kavramının fiziksel bütünlük yanında ruhsal bütünlüğü ve sağlığı da kapsadığı tartışmasızdır. Olayın özelliklerinin neler olduğu 22.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nda açıklanmıştır. Bunlar her olayda değişebildiğinden Hakimin, kararında bu özellikleri, objektif ölçülere göre göstermesi gerekir.
+Öte yandan manevi tazminatın tutarını belirleme görevi, Hakimin taktirine bırakılmış ise de, hükmedilen tutarın uğranılan manevi zararla orantılı olması gerekir. Hakimin bu konudaki taktir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumu, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, işçinin yaşı ve olay tarihi gibi durumları göz önünde tutması gerektiği söz götürmez.
+Olayın oluş şekline, husule gelen elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, paranın alım gücüne, özellikle 26.06.1966 gün ve 1966/7-7 sayılı içtihadı birleştirme kararının içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine, hak ve nesafet kurallarına göre davacı eş yararına hükmedilen manevi tazminatın az olduğu açıktır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacılar vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalılara yükletilmesine, 10/05/2012 gününde oy birliği ile karar verildi.
