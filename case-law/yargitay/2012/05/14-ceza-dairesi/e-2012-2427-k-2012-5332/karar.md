@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2427 E. , 2012/5332 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Samsun 4. Asliye Ceza Mahkemesinden verilen 26.04.2011 gün ve 2009/84 Esas, 2011/314 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar ... ve .... ile sanıklar ...an ve ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yasal süre içinde temyiz başvurusunda bulunmayan sanıklar .... ve .... ile sanıklar ... ve ... müdafiin bu konudaki isteğinin 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte olan CMUK.nın 317. maddesi gereğince REDDİNE, 10.05.2012 tarihinde oybirliğiyle karar verildi.
