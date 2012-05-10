@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3986 E. , 2012/4228 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- 6.6.2008 gün ve 26898 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanun'un 11. Maddesi ile 492 sayılı Harçlar Kanunu'nda değişiklik yapılmıştır. Buna göre 06.06.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından ayrıca 60,00 TL (2008 yılı itibariyle) olarak belirlenen maktu başvuru harcı alınacaktır. Yapılan incelemede hükmü temyiz eden bir kısım taraflardan yasanın öngördüğü bu harç ile birlikte diğer yasal temyiz harçlarının (maktu temyiz karar harcı) ilgililerinden alınmadığı anlaşıldığından, bu eksiklikler giderilmek ve gerektiğinde ilgili taraflar hakkında Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi gereğince işlem yapılması,
+2- Dosyada bulunan 13.03.2008 tarihli Sayman Mutemedi Alındı belgesiyle ...'den maktu temyiz harcı tahsil edildiği görülmekle yapılan incelemede adı geçen şahıs adına verilmiş bir temyiz dilekçesine rastlanılmamıştır. Bahse konu durumun araştırılarak sonucunun tutanakla belgelendirilmesi,
+3- Sarıoğlan Sulh Hukuk Mahkemesi'nin 1983/80 Esas sayılı dava dosyasının,
+4- Davacının dayanağı olan Temmuz-312 tarih 20 numaralı (cilt:25, sayfa:94) tapu kaydının ilk tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı (daktilo ya da bilgisayar kullanılması suretiyle çıkartılarak) kayıtlar ile kroki ve haritalarının Tapu Arşiv Daire Başkanlığı ve Mahalli Tapu Müdürlüğünden ayrı ayrı sorularak celbi ile dosyasına konulması, bundan sonra dava dosyasının, Hukuk Usulü Muhakemeleri Kanunu’nun 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliği'nin 25. maddesine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.05.2012 gününde oybirliği ile karar verildi.
