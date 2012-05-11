@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/4998 E. , 2012/5092 K.
+
+"İçtihat Metni"
+
+Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, parada sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle İstanbul 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü.
+İncelene dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine, suç tarihlerine, sanıkların farklı olmasına, dosyaların geldikleri safahata göre, davaların birlikte yürütülmesinde yarar görülmediğinden, ... 3. Ağır Ceza Mahkemesinin 2011/102 Esas sayılı dava dosyası ile İstanbul 1. Ağır Ceza Mahkemesinin 2006/84 Esas sayılı dava dosyaların BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 3. Ağır Ceza Mahkemesinin 20/01/2012 gün ve 2011/102 E. 2012/11 K. Sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2012 tarihinde oybirliğiyle karar verildi.
