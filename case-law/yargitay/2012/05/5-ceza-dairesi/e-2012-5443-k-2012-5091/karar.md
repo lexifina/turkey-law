@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5443 E. , 2012/5091 K.
+
+"İçtihat Metni"
+Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Mersin 1. Asliye Ceza Mahkemesiyle Mersin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimlerine, her iki mahkemenin dava dosyaları arasında bir kısım sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 1. Asliye Ceza Mahkemesinin 2011/573 Esas sayılı dava dosyası ile Mersin 2. Ağır Ceza Mahkemesinin 2008/399 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Mersin 2. Ağır Ceza Mahkemesi dosyası üzerinde yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2012 tarihinde oybirliğiyle karar verildi.
