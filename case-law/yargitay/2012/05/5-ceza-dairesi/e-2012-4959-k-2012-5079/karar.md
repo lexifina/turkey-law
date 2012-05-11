@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/4959 E. , 2012/5079 K.
+
+"İçtihat Metni"
+1918 sayılı Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 1. Asliye Ceza Mahkemesiyle Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü.
+23 Nisan 1999 tarihine kadar işlenen suçlardan dolayı şartla salıvermeye, dava ve cezaların ertelenmesine dair 4616 sayılı Kanun uyarınca davanın kesin hükme bağlanmasının Kocaeli 1. Asliye Ceza Mahkemesince ertelenmiş olmasının davayı kesin olarak sonuçlandıran bir karar niteliğinde olmadığı, bu nedenle görev uyuşmazlığının doğduğu kabul edilerek yapılan incelemede iddianamede içeriğine, sevke Kocaeli 1. Asliye Ceza Mahkemesinin gerekçesine göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesinin 26/02/2004 gün ve 2002/181 E. 2004/37 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2011 tarihinde oybirliğiyle karar verildi.
