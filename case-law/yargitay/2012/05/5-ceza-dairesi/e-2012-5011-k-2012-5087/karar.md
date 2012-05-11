@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/5011 E. , 2012/5087 K.
+
+"İçtihat Metni"
+
+Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık .........., ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Ağır Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine, suç tarihlerine, sanıkların farklı olmasına, dosyaların geldikleri safahata göre, davaların birlikte yürütülmesinde yarar görülmediğinden, ... 5. Ağır Ceza Mahkemesinin 2010/271 Esas sayılı dava dosyası ile ... 3. Ağır Ceza Mahkemesinin 2010/201 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 5. Ağır Ceza Mahkemesinin 20/02/2012 gün ve 2010/271 E, 2012/23 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2012 tarihinde oybirliğiyle karar verildi.
