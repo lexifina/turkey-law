@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1761 E. , 2012/8483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Beraat
+
+Defter belgeleri gizlemek suçunda, suç tarihi defter ve belgelerin ibraz edilmesi isteğini içeren yazının tebliğ edildiği 01.07.2008 tarihinden 213 sayılı Vergi Usul Kanununun 14. maddesi uyarınca belirlenen 15 günün sonrası olan 17.07.2008 olduğu ve bu tarih itibariyle tabi olduğu 5237 sayılı TCK'nun 66/1-e, 67/son maddelerinde öngörülen dava zamanaşımının gerçekleşmediği anlaşılmakla tebliğnamedeki düşünceye iştirak edilmemiştir.
+Sanık hakkında defter ve belgeleri ibraz etmeme suçu nedeniyle açılan davada, sanığın savunmasında 2006 yılına kadar olan defter ve belgelerin yandığını ve aynı suç nedeniyle Bakırköy 3. Asliye Ceza Mahkemesi'nin 2007/878 Esas sayılı dosyasında yargılandığını belirtmesi karşısında; öncelikle Bakırköy 3. Asliye Ceza Mahkemesi'nin 2007/878 Esas sayılı dava dosyasının celp edilerek, derdest olması halinde davaların mükerrer olup olmadığının kesin surette belirlenmesi ve denetime olanak sağlanması bakımından ilgili dava dosyasının aslı ya da onaylı suretinin dosya arasına alınarak mükerrerlik hususu değerlendirilip mükerrer olmadığının anlaşılması halinde yangın olayına ilişkin soruşturma evrakı asılları veya onaylı fotokopileri getirtilip, suça konu defter ve belgelerin yangında zayi olup olmadığının tespiti ile sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/05/2012 gününde oybirliğiyle karar verildi.
