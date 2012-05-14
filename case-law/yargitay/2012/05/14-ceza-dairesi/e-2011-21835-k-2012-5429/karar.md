@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/21835 E. , 2012/5429 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Şereflikoçhisar Asliye Ceza Mahkemesinden verilen 16.02.2010 gün ve 2006/317 Esas, 2010/58 Karar sayılı hükme karşı sanık müdafiin vâki temyiz talebinin, hükmün açıklanmasının geri bırakılmasına ilişkin kararların itiraza tâbi olduğundan bahisle reddine dair aynı Mahkemenin 24.02.2010 tarihli Ek Kararının süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 14.05.2012 tarihinde oybirliğiyle karar verildi.
