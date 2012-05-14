@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/13148 E. , 2012/8578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 207/1, 62, 50/1-a,52/2, 52/4 maddeleri gereğince 6.000,00 YTL adli para cezası, bu cezanın 10 eşit taksitte tahsili
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Sanığın sabıkasına esas teşkil eden 3167 sayılı Yasanın 13/1 ve 16/1. maddeleri uyarınca mahkumiyetlerine ilişkin karar örneklerinin getirtilip hükümden sonra 03.02.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ve 20.12.2009 tarih ve 27438 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “çekle ödemelerin düzenlenmesi ve çek hamillerinin korunması hakkında kanun”un yürürlükten kaldırılmış olduğu ve değişiklik hükümleri de dikkate alınıp infaz ve silinme koşullarının oluşup oluşmadığı araştırılmak suretiyle sonucuna göre, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ve sanığın lehine sonuç doğuran 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılmasının” takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 14.05.2012 gününde oybirliğiyle karar verildi.
