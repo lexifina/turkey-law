@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15906 E. , 2012/5428 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Ankara 20. Asliye Ceza Mahkemesinden verilen 21.10.2010 gün ve 2009/407 Esas, 2010/1224 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında 5271 sayılı CMK.nın 231/5. maddesi gereğince verilen hükmün açıklanmasının geri bırakılmasına dair karar aynı Kanunun 231/12. maddesine göre, itirazı kabil olup temyiz yeteneğinin bulunmadığı anlaşıldığından, sanık müdafiin temyiz isteminin itiraz niteliğinde kabulü ile CMK.nın 264. maddesi gözetilerek itiraz merciince bir karar verilmek üzere dosyanın mahalline iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.05.2012 tarihinde oybirliğiyle karar verildi.
