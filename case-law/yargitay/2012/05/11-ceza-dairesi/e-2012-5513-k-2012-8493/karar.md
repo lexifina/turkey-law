@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5513 E. , 2012/8493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Hükümlü hakkında mahkemenin 27.09.2001 tarih ve 2001/14-220 sayılı 765 sayılı TCK'ya göre verilen mahkumiyet hükmünün lehe olup 5237 sayılı TCK hükümlerinin sanığın aleyhine olduğundan yeniden hüküm kurulmasına yer olmadığına
+
+Bozma sonrası yapılan yargılamada, usulüne uygun duruşma açılarak 765 sayılı TCK'nun 342/1 ve 59. maddeleri gereğince cezalandırılmasına ilişkin kesinleşmiş mahkumiyet hükmü ile sonradan 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasanın somut olaya uygulanması gereken hükümlerinin karşılaştırılması sonucunda, 5237 sayılı Yasanın sanık aleyhine sonuç doğurduğu tespit edilip, sanığın sabıkalı kişiliği ve bir daha suç işlemeyeceği konusunda olumlu kanaat oluşmadığı gerekçesiyle hükmün açıklanmasının geri bırakılması ve erteleme hükümlerinin uygulanmasına yer olmadığına karar veren mahkemenin, önceki kesinleşmiş kararın aynen infazına dair kararında bir isabetsizlik bulunmadığından tebliğnamedeki düşünceye iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasanın somut olaya uygulanması gereken hükümlerinin sanık aleyhine sonuç doğurduğu tespit edilip, önceki kesinleşmiş kararın aynen infazına karar verilmiş ve incelenen dosya içeriğine göre, verilen kararda bir isabetsizlik görülmemiş olduğundan hükümlü müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 14.05.2012 gününde oybirliğiyle karar verildi.
