@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12756 E. , 2012/8583 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : 5237 sayılı TCK.nun 206/1, 62. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılması, 53/1-3. maddesinin uygulanması
+
+Sanığın Seyhan Nüfus Müdürlüğü’ne giderek kardeşi ...'ın kimlik bilgileri ile nüfus cüzdanı talep formuna kendi fotoğrafını yapıştırıp nüfus cüzdanı tanzim ettirerek işlediği bir suç nedeniyle yakalanıp tutuklandığında bu nüfus cüzdanını kullanarak kardeşi adına cezaevine alındığı, cezaevinde işlenen bir başka suçtan yapılan soruşturma sırasında şüpheli sıfatıyla alınan beyanında kendini yine ... olarak tanıttığı, Köyceğiz Cumhuriyet Başsavcılığınca sahte nüfus cüzdanı çıkartıp kullanmak eyleminden dolayı soruşturma evrakının tefrik edildiği anlaşılmakla; kardeşi adına soruşturma yapılmasına sebebiyet vermesi şeklinde anlatılan eyleminin 5237 sayılı TCK'nun 268/1. maddesi yollaması ile 267/1. maddesinde düzenlenen iftira suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli Asliye Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakların saklı tutulmasına, 14.05.2012 gününde oybirliği ile karar verildi.
