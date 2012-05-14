@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2012/1454 E. , 2012/7996 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yerel mahkemenin yargılamayı sonuçlandırdığı kısa kararda "... %40 oranında inkar tazminatı ..." denildiği halde, gerekçeli kararda "...asıl alacak üzerinden %40 inkar tazminatı ..." denilmiştir. Böylece tefhim edilen kısa karar ile gerekçeli karar arasında çelişki yaratılmıştır. Bu hal, HUMK.nun 381/2. (HMK m.298/2) maddesine aykırılık teşkil ettiğinden, 10.4.1992 gün ve ... sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca bir hüküm kurulmak üzere kararın bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin incelenmesine şimdilik yer olmadığına, peşin harcın istek halinde iadesine, 14.05.2012 gününde oybirliğiyle karar verildi.
