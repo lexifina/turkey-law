@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2012/9878 E. , 2012/13685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, Kasten yaralamaya teşebbüs, Hakaret, Tehdit
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık ... hakkında sanık ...'u kasten yaralama, sanık ...'i tehdit ve hakaret suçları ile sanıklar ... ve ... hakkında sanık ...'e hakaret suçlarından verilen kararlara yönelik katılan sanık ...'nin temyiz isteminin incelenmesinde;
+Katılan sanık ...'nin sanıklar ... ile ... ve ...'ye atılı suçlardan doğrudan doğruya zarar görmediği ve bu suçlar yönünden katılan sıfatı bulunmadığından temyiz isteminin 1412 sayılı CMUK'nın 317.maddesi uyarınca REDDİNE,
+II- Sanık ... hakkında sanık ...'i tehdit ve hakaret, sanıklar ... ve ... hakkında sanık ...'e hakaret suçlarından verilen kararlara yönelik katılan sanık ...'un temyiz isteminin incelenmesinde;
+Katılan sanık ...'in hükme yönelik temyiz dilekçesini 16.04.2007 tarihinde sanık sıfatıyla verdiği ve sanıklar ..., ... ve ... hakkında verilen hükümlere yönelik anılan dilekçede temyiz isteminin bulunmadığı sonradan katılan sanık sıfatıyla verdiği 10.05.2007 tarihli temyiz dilekçesinin ise 1412 sayılı CMUK'nın 310/1.maddesinde öngörülen bir haftalık temyiz süresinden sonra verildiği anlasıldığından katılan sanık ...'in temyiz isteminin aynı kanunun 317.maddesi uyarınca REDDİNE,
+III- Katılan sanıklar ... ve ... hakkında sanık ...'yi kasten yaralamaya teşebbüs, katılan sanık ... hakkında sanık ...'yi kasten yaralama ve sanık ... hakkında katılan sanık ...'yi tehdit suçlarından verilen kararlara yönelik katılan sanıklar ..., ... ve ...'un temyiz istemlerinin incelenmesinde;
+Katılan sanıklar ... ve ... hakkında sanık ...'yi kasten yaralamaya teşebbüs, katılan sanık ... hakkında sanık ...'yi kasten yaralama ve sanık ... hakkında katılan sanık ...'yi tehdit suçlarından hükmolunan cezaların miktar ve türüne göre hükmün 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK'nın 305/1.maddesi gereğince hüküm tarihine göre temyizi mümkün olmadığından katılan sanıklar ..., ... ve ...'un temyiz istemlerinin aynı kanunun 317.maddesi uyarınca REDDİNE,
+IV- Katılan sanık ... hakkında sanık ...'e hakaret, sanık ... hakkında katılan sanık ...'ye hakaret suçlarından verilen kararlara yönelik katılan sanıklar ... ve ... 'un temyiz istemlerinin incelenmesinde;
+Katılan sanıklar ... ve ...'ye atılı hakaret suçlarının gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK'nın 102/4.maddesine göre hesaplanan beş yıllık zamanaşımının 12.04.2007 tarihli katılan sanık ... hakkında verilen ıskat ve sanık ... hakkında verilen mahkumiyet kararları ile inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak katılan sanıklar ... ve ... hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 14/05/2012 tarihinde oybirligiyle karar verildi.
