@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/12614 E. , 2012/8673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Suçtan doğrudan doğruya zarar gören ve davaya katılma talebi hakkında karar verilmeyen hazine adına vekilinin 5271 sayılı CMK'nun 260/1. maddesi uyarınca temyiz hakkı bulunduğunun kabulü ile yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002 takvim yılında sahte fatura kullanmak” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 2002 takvim yılı hesaplarının sadece katma değer vergisi yönünden incelenmiş olmasına ve kullanılan son fatura tarihine göre 3065 sayılı KDV Kanunun 41 ve 45. maddeleri gereğince, en son kullanılan sahte faturanın 25.12.2002 tarihli olması nedeniyle suç tarihi 26.01.2003 olacağından, suçun işlendiği bu tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve hazine vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 14.05.2012 gününde oybirliğiyle karar verildi.
