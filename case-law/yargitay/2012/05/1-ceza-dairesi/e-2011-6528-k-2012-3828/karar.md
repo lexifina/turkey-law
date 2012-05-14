@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6528 E. , 2012/3828 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Olası kastla insan öldürme.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in olası kastla öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede eksik soruşturmaya, suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, yaş küçüklüğü nedeniyle indirim yapılırken TCK.nun 31/3. maddesinin son cümlesi uyarınca verilecek cezanın 12 yıldan fazla olamayacağının gözetilmemesi Yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden; CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, TCK.nun 31/3. maddesi uyarınca belirlenen “13 yıl 4 ay” hapis cezasının “12 yıl”, aynı Yasanın 62/1. maddesinin tatbiki ile 1/6 oranında indirim yapılarak belirlenen sonuç cezanın ise "11 yıl 1 ay 10 gün” yerine "10 yıl” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık müdafiinin tahliye talebinin reddine, 14 / 05 / 2012 gününde oybirliği ile karar verildi.
+14/05/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'in yokluğunda 17/05/2012 gününde usulen ve açık olarak anlatıldı.
