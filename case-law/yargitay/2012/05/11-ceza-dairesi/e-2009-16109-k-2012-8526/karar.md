@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2009/16109 E. , 2012/8526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve suç eşyasının kabul edilmesi
+HÜKÜM : Sanık ... hakkında 5237 sayılı TCK.nun 204/1 ve 43/1. maddeleri uyarınca 2 yıl 6 ay hapis cezası ve hak yoksunluğu
+2-Sanık ... hakkında suç eşyasının kabul edilmesi suçu nedeniyle açılan davadan beraatine,
+
+I-Sanık ... hakkında kurulan beraat hükmüne yönelik şikayetçi vekilinin temyiz itirazlarının incelenmesinde;
+03.05.2007 tarihinde talimatla alınan beyanında sanıktan şikayetçi olduğunu ancak davaya katılmak istemediğini beyan ederek hüküm tarihinde yürürlükte bulunan CMK’nun 238. maddesi uyarınca sanık hakkında açılan kamu davasına usulüne uygun şekilde katılma isteminde bulunup bu sıfatı kazanmayan şikayetçinin temyize yetkisi bulunmadığı cihetle; vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken aynı Yasanın 317. maddesi uyarınca REDDİNE,
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+1-5237 sayılı TCK'nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın aynı araca ait suça konu sahte plaka ve motorlu araç trafik ve tescil belgelerini düzenlemek şeklinde gerçekleşen eylemi nedeniyle, belgelerin farklı tarihlerde yapıldığına dair kesin delil bulunmayıp, TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı cihetle sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayini gerektiği gözetilmeden, yazılı şekilde suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+2-Sanığa yüklenen suçun kanıtı bulunan sahte araç trafik belgesi ile plakaların dosyada delil olarak saklanması yerine, TCK’nun 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 14.05.2012 gününde oybirliği ile karar verildi.
