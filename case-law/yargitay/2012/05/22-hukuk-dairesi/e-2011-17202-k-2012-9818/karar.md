@@ -1,0 +1,29 @@
+(Kapatılan)22. Hukuk Dairesi 2011/17202 E. , 2012/9818 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacı işçinin iş sözleşmesinin davalı banka tarafından geçerli neden olmadan feshedildiğini, feshin son çare olması ilkesine uyulmadığını, çıkarmada objektif kriterlere uyulmadığını belirterek; feshin geçersizliğine ve davacı işçinin işe iadesine karar verilmesini talep etmiştir.
+Davalı işveren vekili, davacının iş sözleşmesinin ekonomik krize karşı tedbir olarak rekabet edebilirliğin geliştirilmesi, verimliliğin ve karlılığın düşmesinin önlenmesi amacı ile bir dizi önlemin yanı sıra personel azaltılması yolu ile iş gücü maliyetlerinin düşürülmesine karar verildiğini, feshedildiğini, feshin işletme ve işyeri gereklerine dayandığını, feshin geçerli nedene dayandığını, davanın reddi gerektiğini savunmuştur.
+Mahkemece ekonomik krizin önlenmesi için diğer tedbirler dışında doğrudan feshin düşünüldüğü, feshin son çare olması ilkesine uyulmadığı, feshin geçerli nedene dayanmadığı gerekçesi ile davanın kabulüne karar verilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli nedene dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı Kanun’un 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+İşletmenin, işyerinin veya işin gereklerinden kaynaklanan sebepler; sürüm ve satış imkanlarının azalması, talep ve sipariş azalması, enerji sıkıntısı, ülkede yaşanan ekonomik kriz, piyasada genel durgunluk, dış pazar kaybı, ham madde sıkıntısı gibi işin sürdürülmesini olanaksız hale getiren işyeri dışından kaynaklanan sebeplerle yeni çalışma yöntemlerinin uygulanması, işyerinin daraltılması, yeni teknolojinin uygulanması, işyerinin bazı bölümlerinin kapatılması ve bazı iş türlerinin kaldırılması gibi işyeri içi sebeplerdir.
+İşletmenin, işyerinin ve işin gereklerinden kaynaklanan sebeplerle sözleşmeyi feshetmek isteyen işverenin fesihten önce fazla çalışmaları kaldırmak, işçinin rızası ile çalışma süresini kısaltmak ve bunun için mümkün olduğu ölçüde esnek çalışma şekillerini
+geliştirmek, işi zamana yaymak, işçileri başka işlerde çalıştırmak, işçiyi yeniden eğiterek sorunu aşmak gibi varsa fesihten kaçınma olanaklarını kullanması, kısaca feshe son çare olarak bakması gerekir.
+4857 sayılı Kanun’un 20. maddesinin ikinci fıkrasına göre feshin geçerli nedene dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Dosya içeriğine göre, davalı bankanın Yönetim Kurulunun 24.11.2008 ve 280/02 sayılı karar ile “Ekonomik krize bağlı olarak piyasalardaki durgunluğun bankacılık sektörünü etkilemesi nedeni ile rekabet edebilirliğin geliştirilmesi, verimliliğin ve karlılığın düşmesinin önlenmesi amacı ile bir dizi önlemin yanı sıra personel azaltılması yolu ile iş gücü maliyetlerinin düşürülmesine” yönelik işletmesel karar aldığı, aldığı karar sonrasını takip eden tarihlerde bazı bölümlerde kadroları iptal ettiği, yeniden yapılandığı ve organizasyonda değişiklikler yaptığı, keza şube kapatma ve birleştirme kararı aldığı, bunun sonucunda 4857 Sayılı Kanun’un 29. maddesindeki toplu işçi çıkarma kuralı gereğince 25.11.2008 tarihinde Bölge Çalışma Müdürlüğüne 26.12.2008 tarihinde yüzyetmiş altı işçinin iş sözleşmesinin feshedileceğini, keza 17.02.2009 tarihli bildirim ile de 17.03.2009 tarihinde atmışbir kişinin daha işten çıkarılacağını bildirdiği, davalı işverenin bu kararı aldığı 24.11.2008 tarihinden sonra yeni işçi almadığı, 2008 yılında atmış olan şube sayısının bu kararlar sonrası kırkdört şubeye düştüğü, 200’ün üzerinde işçi çıkartıldığı,yüzotuz yedi işçinin nakle tabi tutulduğu, nakillerin “1/3 ünün genel müdürlükten yapıldığı, nakiller nedeni ile şubelerde istihdam fazlalığı meydana geldiği, davalı işvereni işten çıkarılanların belirlenmesinde bağlayan bir kural bulunmadığı ve bu yönde bir uygulamaya da gitmediği anlaşılmaktadır.
+Kurucu nitelikte alınan kararlar nedeni ile ekonomik kriz içinde olup olmadığı önem taşımayan davalı bankada, yeniden yapılanma, birim ve kadro iptali, şube kapatma ve birleştirme kararları sonrası istihdam fazlalığı meydana geldiği açıktır. İstihdam fazlası olarak iş sözleşmesi feshedilen davacının, yeni işçi alınmaması, toplu işçi çıkartılması ve nakiller nedeni ile başka bölümde değerlendirme olanağı da bulunmamaktadır. Çıkarılan işçilerin belirlenmesinde veya naklinde işvereni bağlayan bir kural ve karar bulunmadığından, davacının iş sözleşmesinin feshi, işletme ve işyeri gereklerinden kaynaklanmaktadır. Geçerli neden kanıtlanmıştır. Davanın reddi yerine yazılı şekilde kabulü hatalıdır.
+4857 sayılı Kanun'un 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Yukarda açıklanan gerekçe ile;
+1. Mahkeme kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2. Davanın REDDİNE,
+3. Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4. Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 55 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5. Karar tarihinde yürürlükte bulunan tarifeye göre 1.200,00 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine,
+6. Peşin alınan temyiz harcının isteği halinde davalıya iadesine, kesin olarak 14.5.2012 gününde oybirliği ile karar verildi.
