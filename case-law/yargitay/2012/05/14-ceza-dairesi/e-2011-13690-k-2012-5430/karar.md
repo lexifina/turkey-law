@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/13690 E. , 2012/5430 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nin yapılan yargılaması sonunda; eylemin kasten yaralama suçunu oluşturduğunun kabulü ile bu suçtan mahkûmiyetine dair Adana 12. Asliye Ceza Mahkemesinden verilen 10.02.2009 gün ve 2006/1314 Esas, 2009/164 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305/1. maddesi uyarınca 2000 TL'ye kadar olan adli para cezalarına ilişkin hükümler kesin nitelikte olup, sanık hakkında kasten yaralama suçundan 5237 sayılı TCK.nın 86/2, 62 ve 52/2. maddeleri gereğince tayin olanan 200 TL adli para cezasına ilişkin hükmün temyizi kabil olmadığından, sanık müdafiin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 14.05.2012 tarihinde oybirliğiyle karar verildi.
