@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/4911 E. , 2012/7202 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 06/02/2012 tarih ve 2011/13264 Esas 2012/1410 Karar sayılı geri çevirme kararı ile belirtilen diğer sebeplerin yanında, davaya konu ... Köyü ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsel sayılı taşınmazların güncel tapu kayıtlarının ilgili tapu sicil müdürlüğünden getirtilerek dosyasına eklenmesi, paydaş ... oğlu ...’ın mirasçılık belgesinin de ilgilisinden temini ile dosyasına eklenerek ondan sonra temyiz incelemesi için dosyanın gönderilmesi hususunda dosyanın mahalline geri çevrilmesine karar verilmesine rağmen geri çevirme kararı sonrasında dosya arasına getirtilen tapu kayıtları arasında ... köyü ... ada ... parsel nolu taşınmazın tapu kaydına rastlanmamış, bunun yerine dava dışı ... adına kayıtlı ... ada ... nolu parselin tapu kaydının bulunduğu görülmüştür. Geri çevirme kararı ile istenen ...’ın mirasçılık belgesine ise dosya arasında rastlanmamıştır.
+Mahkemece geri çevirme kararı gereklerinin titizlikle yerine getirilerek davaya konu edilen ve satışına karar verilen ... köyü ... ada ... parsel nolu taşınmazın güncel tapu kaydının ilgili tapu sicil müdürlüğünden temini ile dosyasına eklenmesi, ... oğlu ...’ın mirasçılık belgesinin de ilgilisinden temin edilerek dosya arasına konulması, ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.05.2012 tarihinde oybirliğiyle karar verildi.
