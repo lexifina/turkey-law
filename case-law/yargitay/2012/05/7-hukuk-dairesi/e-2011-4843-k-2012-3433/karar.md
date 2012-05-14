@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4843 E. , 2012/3433 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 165 ada 131 parsel sayılı 5338,17 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ... ve ... adlarına tespit ve tescil edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 165 ada 131 parsel sayılı taşınmazın davacı Hazine'nin tutunduğu 18.9.1944 tarih 19 sayılı tapu kaydı kapsamında kalmadığı davalı tarafın tutunduğu 11.10.1939 tarih 8 sayılı sicilden gelen 04.02.1955 tarih ve 4 sayılı tapu kaydı kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.05.2012 gününde oybirliği ile karar verildi.
