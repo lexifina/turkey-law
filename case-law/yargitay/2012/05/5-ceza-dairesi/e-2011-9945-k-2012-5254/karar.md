@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2011/9945 E. , 2012/5254 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın savunmasında ve temyiz dilekçesinde; TEDAŞ görevlilerinin borcunu öde, daha sonra elektriğini açabilirsin demeleri üzerine, borcu ödeyip elektriği açıp kullandığını savunması karşısında; sanığın 09/03/2007 tarihli mühürleme tutanağı ile tespit edilen elektrik borcunu ödeyip ödemediği, ödemişse hangi tarihte ödediği, ayrıca elektriğin açılması için TEDAŞ'a müracaat edip etmediği, müracaatı varsa yetkililerin sanığa elektriği kullanıma kendisinin açması yönünde bir talimat verip vermediği hususları araştırılarak sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanığın adli sicil kaydında yer alan sabıkasına esas 3167 sayılı Kanunun 16/1. maddesine muhalefet suçunun 03/02/2012 tarihinde yürürlüğe giren 6273 sayılı Kanunun 3. maddesi ile suç olmaktan çıkarılmış olması, ayrıca 5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun kamu güvenine karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan söz edilemeyeceği gözetilerek sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, CMK'nın 231/6. maddesinde yer alan objektif ve subjektif koşullar değerlendirilmeksizin, dosya içeriğine uymayan "sanığın elektrik borcunu ödememesi, daha önce kasten suç işlemesi, tekrar suç işlemeyeceği yönünde olumlu kanaat
+oluşmaması..." şeklindeki gerekçe ile sanık hakkında 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/05/2012 tarihinde oybirliğiyle karar verildi.
