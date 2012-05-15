@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/6273 E. , 2012/8538 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 16/02/2009 gününde verilen dilekçe ile kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 16/12/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili ve duruşmasız olarak davacı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 15/05/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı asil ... ve vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacı yararına takdir olunan 900,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 360,00 TL'sinin davalıya, 21,15 TL'sinin de davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 15/05/2012 gününde oybirliğiyle karar verildi.
