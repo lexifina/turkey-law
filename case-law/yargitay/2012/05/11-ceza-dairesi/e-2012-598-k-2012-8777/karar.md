@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/598 E. , 2012/8777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK nun 204/1, 62/1, 53/1 ( 2'şer kez ) mad uyarınca 2 yıl 1 ay hp, hak yoksunluğu ( 2 kez )
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın ve üst Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında çıkan yakalama emrinden kurtulmak için 02.01.2008 tarihinde kolluk tarafından yapılan kimlik kontrolünde üzerinde kendi fotoğrafı olan kardeşi Harbi Çelik' e ait nüfus cüzdanını ibraz etttiği, yapılan üst aramasında ise üzerinde kardeşine ait fotoğrafın yapıştırıldığı ancak sanık adına düzenlenmiş nüfus cüzdanının aynı anda ele geçmesinden ibaret eylemde, 5237 sayılı TCK'nun 43/1. maddesinde “değişik zamanlarda” denilmesi ve sanığın suça konu sahte nüfus cüzdanlarını değişik zamanlarda düzenlendiğine dair bir tespitin bulunmaması nedeniyle, aynı anda birden fazla sahte belgenin kullanılması halinde zincirleme suç hükümlerinin uygulanamayacağından sanık hakkında tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği, ancak birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden yazılı şekilde iki ayrı resmi belgede sahtecilik suçundan hüküm kurularak fazla ceza tayini,
+Yasaya aykırı, sanığın ve üst Cumhuiyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 15.05.2012 gününde oybirliğiyle karar verildi.
