@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2012/4304 E. , 2012/6211 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... Satış ve Dağ. A.Ş arasındaki dava hakkında Bakırköy 3.Asliye Ticaret Mahkemesinden verilen 22.06.2010 gün ve 2008/1104 E, 2010/413 K sayılı hüküm Dairenin 8.12.2011 gün ve 2010/8552-2011/11930 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+Davacı vekili, müvekkiline ait yolcu otobüsüne davalı şirketin işleteni olduğu aracın çarparak hasarladığını belirterek 11.573 TL hasar bedeli, 9.004 TL kazanç kaybı ve 500 TL çekici giderinin davalıdan kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kısmen kabulü ile, 10.570 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş, hükmün davalı vekili tarafından temyizi üzerine, Dairenin 08.12.2011 gün ve 2010/8552 Esas, 2011/11930 Karar sayılı ilamı ile karardaki avans faiz ibaresi yasal faiz olarak değiştirilmek suretiyle hükmün düzeltilerek onanmasına karar verilmiş ve davacı vekili karar düzeltme talebinde bulunmuştur.
+TTK 3.maddesi uyarınca davalı taraf ticari şirket olup meydana gelen trafik kazası da ticari işletmesi ile ilgili olduğundan araç özel otomobil olsa dahi avans faizine hükmedilmesi gerekir. Bu nedenle davacı vekilinin karar düzeltme isteği yerinde görülerek Dairemizin 08.12.2011 gün ve 2010/8552 Esas, 2011/11930 Karar sayılı ilamının ortadan kaldırılmasına, dosyanın esastan incelenmesi sonucunda, mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmama-
+sına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, tashihi karar peşin harcının istek halinde temyiz eden davacıya geri verilmesine 15.5.2012 tarihinde oybirliğiyle karar verildi.
