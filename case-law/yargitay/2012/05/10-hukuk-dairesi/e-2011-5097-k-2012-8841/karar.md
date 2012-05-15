@@ -1,0 +1,27 @@
+10. Hukuk Dairesi 2011/5097 E. , 2012/8841 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+No :101-3
+
+Dava, 506 sayılı Yasanın 26. maddeleri kapsamında rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+
+Hükmün, davacı Kurum ile davalı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki belgeler okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi
+
+Dava, 07.05.2007 tarihli iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelirler ile yapılan ödemelerin rücuan tahsili istemine ilişkin olup, 5510 sayılı Yasanın 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Yasanın yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde davanın yasal dayanağı 506 sayılı Yasanın 26 maddesidir.
+
+Mahkemece, kusur oranının tespiti için aldırılan 01.08.2010 tarihli rapor incelendiğinde, davalı işveren şirketin gerekli iş güvenliği ve işçi sağlığı tedbirlerini almaması dolayısıyla %80 oranında kusurlu olduğu, işveren vekili davalı ...'nın kusurunun işveren şirket kusuru içinde değerlendirilmesi gerektiği ve ... işçinin de ihmalkar davranışları nedeniyle %20 oranında kusurlu olduğunun bildirildiği ve bu kusur oranları esas alınarak hüküm tesis edildiği görülmüştür.
+
+Dosya incelendiğinde; Soma Asliye Ceza Mahkemesinin 2008/25E. 2010/460 K. sayılı dosyasında , şirket müdürü ...'nın birinci derecede asli kusurlu olduğu tespit edilerek , bu sanık hakkında tedbirsizlik ve dikkatsizlik sonucu ölüme sebebiyet vermek suçundan mahkumiyet kararı verildiği anlaşılmaktadır.
+
+Borçlar Kanununun, ceza hukuku ile medeni hukuk arasında münasebet başlıklı 53. maddesine göre, "Hakim, kusur olup olmadığına ... karar vermek için ceza hukukunun mesuliyete dair ahkamıyla bağlı olmadığı gibi, ceza mahkemesinde verilen beraat kararıyla da mukayyet değildir. Bundan başka ceza mahkemesi kararı, kusurun takdiri ve zararın miktarını tayin hususunda dahi hukuk hakimini takyit etmez." Bu hükümden çıkan genel sonuç, hukuk hakiminin genelde ceza mahkemesinden verilen "hükümlülük" kararı ile bağlı olmasıdır. Şüphe yoktur ki, bu kararın "kesin nitelikte" bir karar olması gerekir. Bu durumda, halledilmesi gereken sorun, bağlılığın kapsamının ne olması gerekeceğidir. Başka bir anlatımla, ceza mahkemesinin kesinleşen hükümlülük kararında, öncelikle maddi olguların saptanması, bu olgulara bağlı olarak suç teşkil eden bir fiilin, yada, kusurlu hareketin var olup olmadığı, varsa, kusurun derecesi ve bunun sonucunda doğan zarar miktarının ne olduğu söz konusudur. Saptanacak maddi olgulara göre, ceza mahkemesince kusurun varlığı kabul edildiğinde, "bu kusurun" suç teşkil edip etmeyeceğinin taktirinin, Ceza Hukukunun mesuliyete ilişkin esas ve ilkeleriyle yapılabileceği ortadadır. Diğer taraftan, saptanacak her kusurlu hareketin hukuki yönden sorumluluk gerektirdiği de söylenemez. Giderek, Ceza Hukuku yönünden suç teşkil etmeyen "kusur" halinin, genel anlamda Medeni Hukuk yönünden sorumluluğu gerektirebileceği de açıktır. Bu nedenle; hukuk hakiminin "...kusur mevcut olup olmadığına ..." karar verebilmesi için ceza hükmü ile bağlı olmayacağı ilkesinin sebebi ortadadır. Bu ilkenin tabii sonucu olarak da, kusur derecesinin takdiri ve bundan doğacak "... zarar miktarının tayini..." hususlarında da hukuk hakiminin ceza mahkemesi kararı ile bağlı olmayacağı ilkesinin nedeni yasada kabul edildiği şekilde açıktır.
+
+Ne var ki, ceza mahkemesi, kendine has usuli kurallar nedeniyle, hükme esas aldığı maddi olayların varlığını saptamada daha geniş yetkilere sahiptir. Bu nedenle, ceza mahkemesinde saptanacak maddi olayın yargısal bir kararla saptanmış olması gerçeğinin hukuk hakimini de bağlaması gerekir. Bu hal, Kamunun yargıya olan güveninin korunmasının bir gereği olduğu gibi, söz konusu Borçlar Kanununun 53. maddesinde öngörülen kuralında doğal bir sonucudur. Nitekim, bu husus Yargıtayın yerleşmiş ve kökleşmiş görüşleri ile de, kabul edilmiş bulunmaktadır. Şu halde, hukuk hakimi ceza mahkemesince saptanan maddi olaylarla bağlı olup, orada belirlenen kusur oranlarıyla bağlı değildir.
+
+Yapılan açıklamalar çerçevesinde; öncelikle, Soma Asliye Ceza Mahkemesinin 2008/25E. 2010/460 K. sayılı dosyası getirtilmeli, ceza dosyasının sonucu beklenmeli, kesinleştikten sonra bu şahısların cezalandırılmalarına karar verilmiş olması halinde, işçi sağlığı ve iş güvenliği konularında uzman bilirkişiler kurulu aracılığı ile yeniden kusur incelemesi yaptırılarak, davalıların zararlandırıcı sigorta olayının oluşumunda, maddi olgular çerçevesinde kusur oran ve aidiyetlerinin belirlenmesi ve sonucuna göre karar verilmesi gerekir.
+
+Mahkemece, yukarıda açıklanan esaslar doğrultusunda inceleme yapılarak elde edilecek sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davacı Kurum ile davalı ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ya iadesine, 08.05.2012 gününde oybirliğiyle karar verildi.
