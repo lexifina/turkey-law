@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5204 E. , 2012/3452 K.
+
+"İçtihat Metni" İddia ve savunmaya, mahkemece toplanıp değerlendirilen delillere göre dava, kadastro sonrası nedenden kaynaklanan ortak sınırın tesbiti istemine ilişkindir.
+Dosya içeriğindeki bilgi ve belgelerden davacı kadastro öncesi nedene dayanmadığı gibi kadastro sonrasında yapılan toprak tevzii komisyonu çalışmasından kaynaklanan hataya dayalı olarak dava açmıştır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (14). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 15.05.2012 tarihinde oybirliğiyle karar verildi.
