@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/1833 E. , 2012/7804 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Akhisar Sulh Hukuk Mahkemesi’nce verilen 07/12/2010 tarih ve 2006/18-2010/1720 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından Akhisar merkez ve çevre köyleri Tütün Tarım Satış Kooperatifine 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri kredi sözleşmesine dayanılarak 550.000 TL tutarında kredi açıldığını, kooperatif tarafından kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, temlik eden alacaklının da tasarruf hak ve yetkisinin bulunmadığını, dolayısıyla borçlunun, borcundan kurtulması için kural olarak borcunu yeni alacaklıya ödemesinin gerektiğini, kooperatif ortakları ile müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlenen sözleşmelerde bu hususun belirtildiğini ileri sürerek 2.632 TL'nın dava tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, müvekkillerinin borçlarını dava dışı kooperatife ödediklerini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, dava dışı TEKEL tarafından gönderilen cevabi yazıda, söz konusu kesintilerin, dava dışı kooperatifin 1581 sayılı Tarım Kredi Kooperatifleri ve Birlikleri Kanunu gereği Tekel'e gönderdiği 13.01.2000 tarih ve 2000/292 sayılı rehin işlemleri konulu yazıya istinaden kooperatif adına, üretici-kooperatif üyesi borçlulardan yapıldığı, aynı şekilde özel şirketlerinde, TEKEL'in Tüccar Tütünleri Taşıma belgesini alabilmeleri için kooperatif adına üretici kooperatif üyesi davalılardan bu kesintileri yaptıkları, kesinti yoluyla yapılan bu ödemelerin borcu fazlasıyla karşıladığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı taraf harçtan muaf olduğundan harç alınmasına mahal olmadığına, 15/05/2012 tarihinde oybirliğiyle karar verildi.
