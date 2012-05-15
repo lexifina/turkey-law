@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2010/7126 E. , 2012/19646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığa verilecek cezada, mağdurun kemik kırığı oluşacak şekilde yaralanması sebebiyle arttırım yapılırken uygulanan yasa maddesinin 5237 sayılı TCK'nin 87/3. maddesi yerine aynı yasanın 87/1. maddesinin gösterilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükmün 1. maddesinin 2. paragrafındaki "87/1" ifadesinin çıkarılıp yerine "87/3" ifadesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15.05.2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
