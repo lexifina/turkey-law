@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/5580 E. , 2012/7772 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 16/12/2009 gün ve 2008/730-2009/749 sayılı kararı bozan Daire’nin 14/12/2011 gün ve 2010/6374-2011/16973 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinden... ve ...'in oğlu, diğerlerinin kardeşi olan ...'in 12.01.1999 tarihinde geçirdiği tren kazası sonucu sağ ayağını kaybettiğini, kusur ve maluliyet oranlarının daha önce açılan davada belirlendiğini ileri sürerek, anne ve baba olan müvekkilleri... ve ... için ayrı ayrı 1.500 TL, diğer müvekkilleri için ayrı ayrı 1.250 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesi istenmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, dosya kapsamına göre, BK'nun 47. maddesi gereğince manevi tazminat isteme hakkının kişiye sıkı surette bağlı haklardan olduğu, talep hakkının cismani zarara uğrayan kişiye ölüm halinde ise ölünün ailesine düşeceği, zarar görenin maluliyet ve kazadaki kusur oranı da göz önüne alındığında davacıların ruhsal ve sinirsel sağlık bütünlüğünün ağır bir şekilde bozulduğunun kabul edilmesinin mümkün görülmediği gerekçesiyle davanın reddine dair tesis edilen karar, davacılar vekilinin temyizi üzerine, Dairemizce ilamda belirtilen nedenlerle bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 15/05/2012 tarihinde oybirliğiyle karar verildi.
