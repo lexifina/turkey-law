@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15779 E. , 2012/5447 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Bakırköy 26. Asliye Ceza Mahkemesinden verilen 13.01.2009 gün ve 2008/1257 Esas, 2009/8 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan açılan davada, bu suçtan müdahil sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan, Türk Hava Yolları Anonim Ortaklığının usulsüz olarak müdahilliğine karar verilmesi hükmü temyiz ... vermeyeceğinden, vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 15.05.2012 tarihinde oybirliğiyle karar verildi.
