@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15968 E. , 2012/5451 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Aliağa Asliye Ceza Mahkemesinden verilen 08.06.2009 gün ve 2009/45 Esas, 2009/520 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kovuşturma aşamasında sanıktan şikâyetçi olmadığını belirten reşit olan mağdurun, sonradan şikâyetçi olduğunu bildirmesinin hukukî sonuç doğurmayacağı gözetilmeyerek usulsüz olarak müdahilliğine karar verilmesi hükmü temyize hak vermeyeceğinden vekilinin, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 15 .05.2012 tarihinde oybirliğiyle karar verildi.
