@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/5622 E. , 2012/5313 K.
+
+"İçtihat Metni"
+
+2313 sayılı Kanuna aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 7. Ağır Ceza Mahkemesiyle Ankara 12. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Dairemizin 15/08/2011 gün ve 2011/10921 E, 2011/20373 K. sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay C.Başsavcılığının 2012/71121 sayılı tebliğnamesiyle daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 15/08/2011 gün ve 2011/10921 E, 2011/20373 K. sayılı ilamında dosya numarası sehven yanlış yazılmak suretiyle maddi hata yapıldığı anlaşılmakla 5560 sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince düzeltilmesi uygun görüldüğünden; incelenen dosya içeriğine göre, ilamda geçen "Ankara 7. Ağır Ceza Mahkemesinin 01/07/2010 gün ve 2010/283 E, 2010/210 K sayılı" ibaresinin "Ankara 7. Ağır Ceza Mahkemesinin 24/06/2011 gün ve 2011/214 E, 2011/176 K. sayılı" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/05/2012 tarihinde oybirliğiyle karar verildi.
