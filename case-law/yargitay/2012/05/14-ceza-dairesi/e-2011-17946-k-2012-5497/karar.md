@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17946 E. , 2012/5497 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkoyma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ilişkin kurulan hükme karşı sanığın vâki temyiz talebinin reddine dair Göle Sulh Ceza Mahkemesinden verilen 04.02.2009 gün ve 2007/95 Esas, 2008/130 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+04.02.2009 tarihli Ek Kararın yanlızca sanık ... hakkında olup sanık ...'ın bu kararı temyize ... bulunmadığından, temyiz isteminin CMUK.nın 317. maddesi uyarınca reddine, temyiz incelemesinin sanık ... hakkında verilen Ek Karara yönelik olarak yapılmasına karar verilerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 15.05.2012 tarihinde oybirliğiyle karar verildi.
