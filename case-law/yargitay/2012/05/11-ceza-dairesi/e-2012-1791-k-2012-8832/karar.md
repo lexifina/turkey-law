@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1791 E. , 2012/8832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 4811 sayılı Yasanın 14, CMK.nun 223/8. maddeleri gereğince davanın düşürülmesine dair.
+
+2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek suçlarından açılan kamu davaları ile ilgili olarak mahkemece her zaman bir karar verilmesi mümkün görülmüştür.
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, kamu davasının kaçakçılık suçu ve vergi tekniği raporlarına uygun olarak 2002 takvim yılında “sahte fatura düzenlemek” suçundan açıldığı ve sahte fatura düzenlemek fiili hakkında 4811 sayılı Yasanın 14. maddesinin uygulanamayacağı gözetilmeden, yazılı şekilde hüküm kurulması yasaya aykırı ise de, sanığa yüklenen " 2002 takvim yılında sahte fatura düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.05.2012 gününde oybirliğiyle karar verildi.
