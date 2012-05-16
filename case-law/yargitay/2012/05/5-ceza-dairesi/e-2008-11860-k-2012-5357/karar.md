@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2008/11860 E. , 2012/5357 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli zimmet
+HÜKÜM : Sanıkların beraetlerine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamelerdeki anlatıma ve dosya içeriğine göre katılan kooperatifin yönetim kurulu başkanı ve üyesi olan sanıklar ..., ... ve ... ile kooperatifin inşaat işini yapan yüklenici şirketin ortağı ve temsilcisi sanık ...'nın iştirak halinde 05/06/1996 tarihinde usulsüz karar alarak kooperatifi borçlu gösteren beş milyar liralık senet düzenledikleri, bankadan kredi alıp müteahhide verdikleri ve yasal gider belgesi almadan 31/05/1995 tarihli tutanağı düzenleyerek 57.630.000 lirayi gider gösterdikleri iddia edilmiş ve sevk maddesi olarak da 765 sayılı TCK'nın 202/1-2 maddeleri gösterilmiş ise de; iddia edilen fiillerin kooperatif kayıtlarının incelenmesi, yapılan ödemelerle, sözleşme şartları ve alınan mal ve hizmetlerin değerinin karşılaştırması suretiyle belirlenebilir nitelikte olması nedeniyle sübutu halinde basit zimmet suçunu oluşturacağı, bu suça TCK'nın 202/1. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Yasanın 102/3. maddesinde belirlenen on yıllık asli zamanaşımına tabi olduğu, en son zamanaşımını kesen 01/10/1999 ve 07/03/2000 günlü sorgu işlemleriyle inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK'nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 16/05/2012 tarihinde oybirliğiyle karar verildi.
