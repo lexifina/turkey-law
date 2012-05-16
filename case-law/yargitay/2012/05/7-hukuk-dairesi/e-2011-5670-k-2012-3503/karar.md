@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/5670 E. , 2012/3503 K.
+
+"İçtihat Metni" Dava konusu 288 ada 1 parsel sayılı taşınmaza komşu aynı ada 20 parsele revizyon gören 23.04.1998 tarih 1 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle varsa haritası ile birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.05.2012 gününde oybirliğiyle karar verildi.
