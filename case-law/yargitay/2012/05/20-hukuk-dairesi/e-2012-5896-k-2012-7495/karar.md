@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/5896 E. , 2012/7495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... ilçesi, ... köyü 147 pasel sayılı 10137,51 m2 yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 1948 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını belirterek davalı adına olan tapu kaydının iptali ile orman niteliğiyle Haizne adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin (A) ile gösterilen 1914,19 m2'lik bölümünün tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline, bu kısma yönelik elatmanın önlenmesine karar verilmiş, hüküm davacı ... Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1948 yıılnda 3116 sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosu, 1976 yılında yapılan ve kesinleşen aplikasyon ve 1744 sayılı Yasa ile değişik 2. madde uygulaması ve 1997 yılında yapılan ve kesinleşen 3302 sayılı Yasa ile değişik 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu içinde - kısmen orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve yatırdığı peşin temyiz harcının istek halinde iadesine, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 16/05/2012 gününde oybirliği ile karar verildi.
