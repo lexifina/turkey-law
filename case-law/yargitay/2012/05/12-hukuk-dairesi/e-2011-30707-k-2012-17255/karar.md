@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2011/30707 E. , 2012/17255 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 8. İcra Hukuk Mahkemesi
+TARİHİ : 16/11/2011
+NUMARASI : 2011/683-2011/1079
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile yapılan ilamsız takip üzerine, borçlu, 10.06.2011 havale tarihli dilekçesi ile icra müdürlüğünde borcun tamamına itiraz etmiş, icra müdürlüğünce 13.06.2011 tarihli kararla takibin durdurulmasına karar verilmiş, alacaklı icra mahkemesine başvurusunda, borçluya ödeme emrinin 01.06.2011 tarihinde tebliğ edildiğini, itirazın süresi geçtikten sonra yapılmasına rağmen icra müdürlüğünce takibin durdurulmasına karar verildiğini belirterek icra müdürlüğü işleminin iptali ile takibin devamına karar verilmesini talep etmiş, mahkemece şikayetin kabulüne karar verilmiştir.
+Takip dosyasında bulunan ödeme emri tebligat parçasında tebliğ tarihinin gün hanesinin okunamadığı, mahkemece PTT Genel Müdürlüğü Yenimahalle Dağıtım ve Toplama Merkezi Müdürlüğü'nden ödeme emrinin tebliğ tarihinin sorulması üzerine verilen 26.09.2011 tarihli cevap yazısında, ödeme emrinin 01.01.2011 tarihinde tebliğ edildiğinin bildirildiği, mahkemece yazı cevabı doğrultusunda şikayetin kabulüne karar verildiği, bilahare PTT Genel Müdürlüğü Yenimahalle Dağıtım ve Toplama Merkezi Müdürlüğü'nün 18.11.2011 tarihli yazısı ile, tebliğ tarihinin işlerin yoğunluğu nedeni ile sehven 01.01.2011 olarak bildirildiğinin, ödeme emrinin borçluya 04.06.2011 tarihinde tebliğ edildiğinin bildirildiği anlaşılmıştır. Bu durumda borçlunun icra müdürlüğündeki borca itirazı süresinde olup durdurma kararı hukuka uygun olduğundan ve dolayısıyla şikayetin reddi gerektiğinden, mahkeme kararının bozulması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 16/05/2012 gününde oybirliğiyle karar verildi.
