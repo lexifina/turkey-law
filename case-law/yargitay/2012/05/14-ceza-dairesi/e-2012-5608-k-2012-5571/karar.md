@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5608 E. , 2012/5571 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...'ın yapılan yargılaması sonunda; sanığın atılı suçtan mahkûmiyetine dair İzmir 2. Sulh Ceza Mahkemesinden verilen 06.10.2009 gün ve 2008/1971 Esas, 2009/1636 Karar sayılı hükme yönelik olarak sanık müdafiin vaki temyiz talebinin reddine dair 17.11.2009 gün ve aynı sayılı ek kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle iş bu red kararının ONANMASINA, 16.05.2012 tarihinde oybirliğiyle karar verildi.
