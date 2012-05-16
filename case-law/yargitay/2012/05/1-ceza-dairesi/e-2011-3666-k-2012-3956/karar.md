@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/3666 E. , 2012/3956 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, izinsiz silah taşıma, suç üstlenme, kasten öldürme suçuna yardım etme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın maktul ...'yı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında adam öldürme ve suç üstlenme, sanıklar ... ve ... haklarında adam öldürmeye yardım suçlarından açılan davalarda elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin yasal savunma koşullarının bulunduğuna, 5237 sayılı TCK.nun 27/2. maddesinin uygulanması gerektiğine, suç vasfına, tahrik bulunduğuna vesaireye, müdahil ... vekilinin beraat eden sanıklar yönünden sübuta, eksik incelemeye, suç vasfına, TCK.nun 62. maddesinin uygulanmasının isabetsizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, ceza miktarına ve tutuklulukta geçen süreye göre sanık ... müdafiinin tahliye isteminin reddine, 16/05/2012 gününde oybirliği ile karar verildi.
