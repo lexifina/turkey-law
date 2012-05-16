@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/5245 E. , 2012/8913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet, CMK'nun 231. maddesinin uygulanmasına yer olmadığına
+
+2004 takvim yılında birden fazla sahte fatura düzenlenmesi halinde zincirleme suç hükmünün uygulanması, fatura sayısı ve miktarına göre de temel cezanın alt sınırdan uzaklaşılarak tayini gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp, cezaların kişiselleştirilmesinden sonra sonuç cezalar birbirleriyle karşılaştırılmak suretiyle lehe yasanın tespiti gerektiği ve 5237 sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanması gereken hak yoksunlukları nedeniyle 5237 sayılı TCK.nun sanık aleyhine olduğunun gözetilmemesi yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi olanaklı olduğundan, hüküm fıkrasındaki “5237 sayılı TCK.nun 62. maddesine ilişkin ibare çıkartılarak yerine 765 sayılı “TCK.nun 59. maddesi”, “TCK.nun 51. maddesi” ibaresi çıkarılarak yerine “647 sayılı Yasanın 6. maddesi” ibaresinin eklenmesi suretiyle eleştirilen husus dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.05.2012 günü oybirliğiyle karar verildi.
