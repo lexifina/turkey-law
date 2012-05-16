@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/2292 E. , 2012/17301 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Tatvan İcra Hukuk Mahkemesi
+TARİHİ : 14/06/2011
+NUMARASI : 2010/27-2011/17
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlular vekilinin, icra mahkemesine başvurusunda, takibe dayanak senetlerin tahrif edildiği, tahrifat öncesi keşide tarihine göre çekin yasal süresinde bankaya ibraz edilmediği ve kambiyo senedi vasfını yitirdiği gerekçesiyle takibin iptalini istediği, mahkemece de, borçlu isteminin kabul edilerek icra takibinin iptal edildiği görülmektedir. Bu durumda iptal kararının yasal dayanağı İİK.nun 170/a maddesi olup, bu maddede tazminat ve para cezası öngörülmediği halde alacaklı aleyhine tazminata ve para cezasına hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Tatvan İcra Mahkemesinin 14.06.2011 tarih ve 2010/27 esas- 2011/17 karar sayılı kararının hüküm bölümünün 1. paragrafının 2. satırında yer alan "İİK'nun 170 ve 169/a-4 maddeleri'' ibaresinin karar metninden çıkartılarak, yerine "İİK'nun 170/a maddesi" ibaresinin yazılmasına ve tazminatla ilgili üçüncü paragraf olan "İİK'nun 170/4 maddesi gereğince 2.600,00 TL tazminatın davalıdan alınarak davacılar N.Ü. ve S.B.'ya verilmesine" cümlesi ile para cezası ile ilgili dördüncü paragraf olan "İİK'nun 170/4 maddesi gereğince 1.300,00 TL para cezasının davalıdan alınarak hazineye irat kaydına'' cümlesinin karar metninden tamamen çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/05/2012 gününde oybirliğiyle karar verildi.
