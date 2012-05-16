@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/3126 E. , 2012/12358 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 46.243 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması taraflarca istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden Davacı Vek.Av.... geldi. Davalı Vek.Av.... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 16.05.2012 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen her iki taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 'er TL vekalet ücretinin diğer taraftan alınarak taraflara verilmesine, 519.85 TL fazla alınan temyiz harcının istek halinde temyiz eden davacıya iadesine, 1.685.55 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 16.05.2012 günü oybirliğiyle karar verildi.
