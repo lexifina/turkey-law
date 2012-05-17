@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/2919 E. , 2012/9169 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nüfus cüzdanında sahtecilik ve dolandırıcılık
+HÜKÜM : 1)Nüfus cüzdanında sahtecilikten 765 sayılı TCK.nun 350/1-3. maddesi uyarınca 2 yıl hapis,
+2) Dolandırıcılıktan 5237 sayılı TCK.nun 157/1. maddesi uyarınca 1 yıl hapis, 6.000,00 TL adli para cezası, 5237 sayıılı TCK .nun 53/a, b, c, d, maddesi uyarınca belli hakları kullanmaktan yoksun bırakılma, 63. maddesi uyarınca mahsup
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “nüfus cüzdanında sahtecilik ve dolandırıcılık” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 09.12.2003 ve 16.12.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.05.2012 gününde oybirliğiyle karar verildi.
