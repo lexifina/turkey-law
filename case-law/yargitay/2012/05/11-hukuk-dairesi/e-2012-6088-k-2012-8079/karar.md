@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/6088 E. , 2012/8079 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İskenderun 1. Asliye Hukuk Mahkemesi’nce verilen 25/06/2009 gün ve 2008/289-2009/171 sayılı kararı bozan Daire’nin 19/09/2011 gün ve 2010/1156-2011/10487 sayılı kararı aleyhinde davalılar vekilleri tarafından ayrı ayrı karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin çalışanı bulunduğu İsdemir A.Ş.’nin davalı ...Ş.’ye devri ile ilgili olarak Özelleştirme Yüksek Kurulu’nca şirketin %11 payının çalışanlarına bedelsiz olarak dağıtılması kararı alındığı ve bu amaçla davalı vakfın kurulduğunu, ancak bu konuda çıkarılan yönetmelikte hisse senetlerine sadece 01.06.2002 tarihinde İsdemir’de çalışanların hak kazanacağı hükmüne yer verilerek müvekkillerinin yararlandırılmadığını ileri sürerek, muarazanın giderilmesini ve bedelsiz hisselerden müvekkillerinin de hak sahibi olduğunun tesbitini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı, davanın reddini istemişlerdir.
+Mahkemece, bir kısım davacının 08.02.2001 tarihinde ve sonrasında İsdemir A.Ş.’de çalışıyor oldukları, bir kısım davacıların taşeron işçisi statüsünde oldukları, ancak bu durumda olan kişilerin aslında İsdemir A.Ş.’nin işçisi olduklarına ilişkin kesinleşmiş adli ve idari yargı kararlarının bulunduğu, bu nedenle taşeron işçi statüsündeki davacıların da 08.02.2001 tarihinde İsdemir A.Ş. çalışanı oldukları gerekçesiyle davanın kabulüne ve davacıların hisse devir sözleşmesinde belirtilen %11 bedelsiz intifa senedinden yararlanma hakkının bulunduğunun tesbitine dair verilen karar davalılar vekilleri tarafından ayrı ayrı temyizi üzerine Dairemizin 19.09.2011 tarihli kararı ile bozulmuştur.
+Davalılar vekilleri ayrı ayrı karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin ayrı ayrı karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90'ar TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00'ar TL para cezasının karar düzeltilmesini isteyenlerden ayrı ayrı alınarak Hazine’ye gelir kaydedilmesine, 17/05/2012 tarihinde oybirliğiyle karar verildi.
