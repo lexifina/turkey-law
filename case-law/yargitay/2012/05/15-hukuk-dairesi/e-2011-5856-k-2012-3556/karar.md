@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/5856 E. , 2012/3556 K.
+
+"İçtihat Metni"Davacı ... ile davalı... Teknolojisi ve Dış Tic.Ltd.Şti. birleşen 2007/181 Esas sayılı davada davac.... Teknolojisi ve Dış Tic.Ltd.Şti. ile davalı ... . arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 20.05.2009 gün ve 2006/535-2009/215 sayılı hükmü onayan Dairemizin 06.07.2011 gün ve 2010/4428-2011/4437 sayılı ilamı aleyhinde davacı-k.davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 5,70 TL red harcının karar düzeltme isteyen davacı-k.davalı ... ’e yükletilmesine, 17.05.2012 gününde oybirliğiyle karar verildi.
