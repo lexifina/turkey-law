@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/1801 E. , 2012/5733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ...'ın gerçek anne ve babasının Ali ve ... olduğundan nüfus kaydının düzeltilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Davalılardan ... ve ...'ye mahkeme kararı ve davacı tarafın temyiz dilekçesi Tebligat Yasası'nın 21. maddesi gereğince yapılmışsa da, yapılan tebligatlar adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan Tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30. maddesine göre tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini ve imzasını alarak bildirecektir. Bunların hiç birine uymadığı görülmüştür.
+Buna göre mahkemece, yukarıda açıklanan esaslar gözönünde tutularak mahkeme kararı ve temyiz dilekçesi adı geçen davalılara usulüne uygun olarak tebliğ edilip temyiz ve cevap süresi de beklenmesinden ve ayrıca yapılan tebligatların usulüne uygun olup olmadığının hakimlikçe de denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.05.2012 gününde oybirliğiyle karar verildi.
