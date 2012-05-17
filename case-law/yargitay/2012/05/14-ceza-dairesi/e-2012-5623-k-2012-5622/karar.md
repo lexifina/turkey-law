@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5623 E. , 2012/5622 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Çorlu 1. Sulh Ceza Mahkemesinden verilen 26.03.2009 gün ve 2007/1405 Esas, 2009/291 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Nüfus kaydına göre, 18.01.1993 doğumlu olan mağdurun, 15 yaşını bitirmesinden sonra, 24.10.2008 tarihli duruşmadaki beyanında sanıklardan şikâyetçi olmadığını ve davaya katılmak istemediğini bildirmesi karşısında, hükmü temyize ... olmayan mağdur vekilinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 17.05.2012 tarihinde oybirliğiyle karar verildi.
