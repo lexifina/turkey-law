@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/2525 E. , 2012/3572 K.
+
+"İçtihat Metni" Diyabakır 1. Sulh Hukuk Mahkemesinin 1978/1035- 1979/779 E.K. sayılı dosyasında verilen kararın Yargıtay 2. Hukuk Dairesi tarafından bozulmakla 1980/292 Esas numarası aldığı bildirilen dava dosyasının gönderilmesi, bulunamaması halinde kesinleşme şerhi içerir karar örneğinin eklenerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.05.2012 gününde oybirliği ile karar verildi.
