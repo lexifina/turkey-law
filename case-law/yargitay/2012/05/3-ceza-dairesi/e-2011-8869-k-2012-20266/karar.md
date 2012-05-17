@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/8869 E. , 2012/20266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Gerekçeli karar başlığında suç tarihinin hatalı yazımı mahallinde düzeltilmesi mümkün görülmekle, kabul ve uygulamaya göre suç tarihi itibariyle temel para cezasının eksik tayini temyiz edenin sıfatı nedeniyle bozma sebebi yapılmamıştır.
+Mahkemenin kabul ve uygulamasına, suç tarihine göre 5728 sayılı Kanun ile yapılan değişiklikten önceki 6831 Sayılı Kanun hükümlerinin sanık lehine olduğu anlaşılmakla tebliğnamede yazılı bozma düşüncesine iştirak olunmamıştır.
+Sanık müdafiinin temyiz itirazları, oluşa, bozma üzerine yapılan yargılamaya, toplanan delillere, gerekçeye ve uygulamaya göre yerinde görülmediğinden, reddiyle hükmün ONANMASINA, 17/05/2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
