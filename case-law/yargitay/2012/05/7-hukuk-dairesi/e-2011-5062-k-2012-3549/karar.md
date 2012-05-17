@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/5062 E. , 2012/3549 K.
+
+"İçtihat Metni" Davalılardan ... Endüstriyel Holding A.Ş.'nin vekili Av. ...'a karar tebliği üzerine anılan avukat 2007 yılında davalı şirketin vekilliğinden istifa ettiğini bildirdiğinden istifa etmiş ise durumun belgelendirilmesi, istifanın belgelendirilmesi halinde kararın davalı şirkete tebliğ edilerek temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.05.2012 gününde oybirliği ile karar verildi.
