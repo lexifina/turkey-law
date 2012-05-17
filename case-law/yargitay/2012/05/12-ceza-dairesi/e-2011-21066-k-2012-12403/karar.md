@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/21066 E. , 2012/12403 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme, 6136 sayılı Kanunamuhalefet
+Hüküm : Beraat
+
+Taksirle öldürme ve 6136 sayılı kanuna muhalefet suçlarından, sanığın beraatine ilişkin hüküm, Üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 06.11.2007 gün ve 167/222 sayılı kararında belirtildiği üzere Ağır Ceza Mahkemesi nezdindeki C. savcılarının yargı çevresindeki Asliye ve Sulh Ceza Mahkemelerinin hükümlerine karşı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi gereğince tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı 23.03.2010 tarihinde verilen hükme karşı 06.05.2010 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, Üst C. Savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca REDDİNE, 17.05.2012 tarihinde isteme uygun olarak oybirliğiyle karar verildi.
