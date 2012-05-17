@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/7189 E. , 2012/12612 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 15.10.2010 gününden başlayarak aylık 13.200,00 TL olarak tesbiti istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 17.05.2012 günü oybirliğiyle karar verildi.
