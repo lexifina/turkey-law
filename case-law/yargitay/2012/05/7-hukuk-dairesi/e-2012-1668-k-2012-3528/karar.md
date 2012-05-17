@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1668 E. , 2012/3528 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 22.10.2010 gün ve 2009/7927-2010/6030 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... Reformu Genel Müdürlüğü tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, davacı ... Reformu Genel Müdürlüğü harçtan muaf olduğudan ret harcı alınmasına yer olmadığına, 17.05.2012 gününde oybirliği ile karar verildi.
