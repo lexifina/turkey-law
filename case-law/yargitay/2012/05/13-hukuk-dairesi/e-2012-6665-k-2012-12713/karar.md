@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/6665 E. , 2012/12713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalıya ait yatılı ilköğretim okulunun kullandığı su sayaçları nedeniyle, tüketim bedellerini ödemediğinden bahisle hakkında icra takibi yapıldığını bildirerek, itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın feragat nedeniyle reddine,sulh anlaşmasında kararlaştırılan 20.414,72 TL ücreti vekaletin davalıdan tahsiline karar verilmiş,hüküm davalı tarafından temyiz edilmiştir.
+1-3533 sayılı kanunun 1. maddesi "Umumi, mülhak ve hususi bütçelerle idare edilen daireler ve belediyelerle sermayesinin tamamı Devlet'e veya belediyelere veya hususi idarelere ait olan daire ve müesseseler arasında çıkan ihtilaflardan adliye mahkemelerinin vazifesi dahilinde bulunanlar 3533 sayılı Mecburi Tahkim Kanununda yazılı tahkim usulüne göre halledilir" hükmünü içermektedir.Bir uyuşmazlığa 3533 sayılı yasa hükümlerine göre bakılabilmesi için, davanın her iki tarafının da yasanın birinci maddesinde sayılan kamu kurumundan olması gerekir. Taraflardan birisi yasada belirtilen kamu kuruluşu değilse, davaya mecburi hakem sıfatıyla bakılamaz. Somut olayda davacının ve davalının 3533 sayılı yasada belirtilen kamu kurumu olduğu konusunda duraksama yoktur.3533 sayılı yasanın 4. maddesi gereğince hakem sıfatıyla bakılacak davalarda o yerin yüksek dereceli hukuk mahkemesi başkanı veya hakimi davaya bakmakla görevlidir.Mahkemece davanın mecburi hakem sıfatıyla bakıldığına ilişkin bir karar bulunmamaktadır.Buna göre 3533 sayılı kanunun 4.maddesi hükmü uyarınca o yerin en yüksek dereceli hukuk mahkemesi başkanı veya hakimi tarafından mecburi hakem sıfatıyla ve 3533 sayılı kanun hükümlerine göre tahkim usulüne göre bakılması gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın davalı yararına BOZULMASINA,2.bentte açıklanan nedenle davalının sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 17.5.2012 gününde oybirliğiyle karar verildi.
