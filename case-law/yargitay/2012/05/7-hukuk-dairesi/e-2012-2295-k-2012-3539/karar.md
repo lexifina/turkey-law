@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2295 E. , 2012/3539 K.
+
+"İçtihat Metni" 1-Davalı ... yargılama sırasında Hazine vekili Av. ... tarafından temsil edildiği halde Yargıtay ilamının Mal Müdürü V. ...’a tebliğ edildiği anlaşılmakla yapılan tebligat geçersizdir. Bu nedenle Yargıtay ilamının davalı ... vekiline 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, karar düzeltme süresinin beklenilmesi,
+2-Hükme esas alınan 4.1.2002 havale tarihli teknik bilirkişi ek rapor ve haritasının dosyada mevcut olmadığı anlaşılmakla, hükme esas alınan ek rapor ve haritanın getirtilerek,
+3-Bulanık Kadastro Mahkemesinin 2004/2-2006/1 E.K. sayılı dava dosyasının aslı ile Bulanık Asliye Hukuk Mahkemesinin 1959/7-1962/114 E-K sayılı dava dosyasının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.05.2012 gününde oybirliği ile karar verildi.
