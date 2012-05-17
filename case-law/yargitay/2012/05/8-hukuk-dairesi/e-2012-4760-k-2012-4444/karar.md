@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/4760 E. , 2012/4444 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+
+Tapu iptali ve tescil davasında Orman İdaresi taraf olup, uyuşmazlık konusu taşınmazın bulunduğu yörede orman kadastro çalışmaları yapılmış olduğuna ve hüküm Orman İdaresi tarafından da temyiz edilmiş bulunduğuna göre, hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (20.) Hukuk Dairesine ait olmakla gereği için dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 17.05.2012 tarihinde oybirliğiyle karar verildi.
