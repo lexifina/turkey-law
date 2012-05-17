@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2012/5689 E. , 2012/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 24.10.2007 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.10.2011 günlü hükmün Yargıtayca incelenmesi davalılar ... ve ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 22.02.1978 tarihli satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalılar ... ve ... davanın reddini savunmuşlar, diğer davalılar savunmada bulunmamışlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalılar ... ve ... temyiz etmişlerdir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Taşınmaz mal satış vaadi sözleşmesine dayanan tescil isteminin hüküm altına alınabilmesi için sözleşmede kararlaştırılan bedel ödenmiş olmalıdır. Ancak, bedelden ödenmeyen bir kısım var ise, bu bedel Borçlar Kanununun 81. maddesi uyarınca depo ettirilmelidir.
+Türk Ticaret Kanununun 621.maddesine göre, muhatap ancak senetleri öderken hamilinden ibra şerhi alarak senedin kendisine verilmesini veya ödenen senetlere karşılık makbuz vermesini isteyebilir. Aksi takdirde, ödemeler senede karşı yapılmış sayılmaz.
+Somut olayda; dosya içerisinde bulunan 22.02.1978 tarihli satış vaadi sözleşmesi incelendiğinde satış bedelinin 200.000 TL olduğu 50.000TL kısmının peşin ödendiği, kalan 150.000 TL'nin ise 10.000TL'lik taksitlerle ödeneceğinin kararlaştırıldığı görülmektedir. Satış vaadinde bulunan ... mirasçıları davalılar satış bedelinin tamamının ödenmediğini savunmuşlar, satış vaadi alacaklısı ... mirasçıları davacılar ise dosyaya ibraz ettikleri bono niteliğindeki belge fotokopileri ile satış bedelinin tamamının ödenerek senetlerin geri alındığını ifade etmişlerdir. Bu durumda davacıların satış bedeline ilişkin ödemelerini dosyaya ibraz ettikleri senetler karşılığında yapıldığını ispat etmeleri gerekir. Davacılar bu hususu kanıtlayamadıkları takdirde dava konusu taşınmazın dava tarihindeki rayiç değeri hesaplanarak davalılar tarafından ödendiği kabul edilen 70.000TL, taşınmazın değerine oranlanıp hesaplanmalı, ödenmeyen kısım davacılar tarafından depo edildiğinde dava kabul edilmelidir.
+Açıklanan hususlar bir yana bırakılarak yazılı şekilde hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 17.05.2012 tarihinde oybirliğiyle karar verildi.
