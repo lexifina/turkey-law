@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/6286 E. , 2012/7519 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Kıyıcık köyü, 211 ada 46 parsel 42679,92 m² yüzölçümündeki taşınmaz, belgesizden fındık bahçesi niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece; davanın kısmen kabulüne ve dava konusu parselin 33835,37 m²'lik bölümünün son parsel numarası ile tespit malikleri adına tapuya kayıt ve tesciline, kalan bölümün orman niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına göre mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; kadastro hakimi düzenli sicil oluşturmak zorunda olduğundan dava konusu parselin orman olarak tesciline karar verilen kısmının yüzölçümünün yazılmaması doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2. bendinde yer alan “Bakiye alanın” kelimelerinin çıkarılarak bunun yerine" ... bilirkişi krokisinde (A2) ile gösterilen 8848,26 m²'lik bölümün” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın değişik 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının temyiz eden Orman Yönetimine yükletilmesine 17/05/2012 günü oybirliği ile karar verildi.
