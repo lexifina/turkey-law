@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2011/9001 E. , 2012/12492 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 1- Sanıklar ... ve ... hakkında; 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat,
+2- Sanık ... hakkında; 2863 sayılı Kanunun 67, 5237 sayılı TCK'nın 62/1, 50/1-a, 52/2-4, 54/1, 63. maddeleri uyarınca mahkumiyet, müsadere,
+
+2863 sayılı Kanuna aykırılık suçundan, sanıklar ... ve ...'ın beraatlerine, sanık ...'ın mahkumiyetine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanıklar ... ve ...'ın beraatlerine ilişkin hükme yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılama sonunda yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, sanıkların üzerlerine atılı suçu işlediklerine dair cezalandırılmalarına yeterli delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, hukuki sebeplerin değerlendirilmesinde ve uygulanmasında hata yapıldığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA,
+2- Sanık ...'ın mahkumiyetine ilişkin hükme yönelik temyize gelince;
+Hükümden sonra 5728 sayılı Kanunun 562. maddesiyle değişik CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenleme yürürlüğe girmiş ise de, sanığın geçmişinde kasıtlı suçtan hükümlülük bulunması karşısında, anılan düzenlemenin sanık hakkında uygulanamayacağı anlaşılmakla, tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, hukuki sebeplerin değerlendirilmesinde ve uygulanmasında hata yapıldığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 2863 sayılı Kanun'un 23. maddesi kapsamında müzelik değer taşıyan, tasnif ve tescile tabi taşınır kültür varlıklarının Müze Müdürlüğü'ne teslimine karar verilmesi ile yetinilmesi gerektiği gözetilmeksizin, ayrıca 5237 sayılı TCK'nın 54. maddesi uyarınca zoralımına da karar verilmesi,
+2- Katılan kurum lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerektiği gözetilmeksizin, dilekçe yazma vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının sekizinci bendinden “TCK'nın 54/1. maddesi uyarınca müsaderesi ile” cümlesinin çıkarılması ile onuncu bendinin “Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre tespit edilen 450 TL vekalet ücretinin sanıktan alınarak katılan kuruma verilmesine” şeklinde düzeltilmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17/05/2012 tarihinde oybirliğiyle karar verildi.
