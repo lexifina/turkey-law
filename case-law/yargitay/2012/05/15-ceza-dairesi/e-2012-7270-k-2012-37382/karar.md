@@ -1,0 +1,5 @@
+(Kapatılan)15. Ceza Dairesi 2012/7270 E. , 2012/37382 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...’ın yapılan yargılaması sonunda Antalya 5.Asliye Ceza Mahkemesinin 2001/389 Esas, 2002/79 sayılı kararı ile gelen dosya Dairemizin 14.03.2012 gün ve 2012/1065 Esas, 2012/31684 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2011/320278 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 14.03.2012 gün ve 2012/1065 esas, 2012/31684 karar sayılı ilamda, karar başlığında ek karar tarihi olan 06.02.2006 yazılması gerekirken, sehven karar tarihi olan 05.10.2010 yazılması suretiyle maddi hata yapıldığı anlaşılmakla, 5560 Sayılı Yasanın 29.maddesi ile değişik 5320 sayılı Yasanın 8.maddesinin 1.fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamda karar başlığındaki karar tarihinin 06.02.2006 olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.05.2012 tarihinde oybirliğiyle karar verildi.
