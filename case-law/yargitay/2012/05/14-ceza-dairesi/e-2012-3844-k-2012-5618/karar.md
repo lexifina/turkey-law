@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3844 E. , 2012/5618 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 4. Asliye Ceza Mahkemesinden verilen 01.10.2009 gün ve 2007/96 Esas, 2009/414 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin 20.03.2008 tarihli oturumda açıkça davaya katılmak istemediğini beyan etmesi karşısında, 11.11.2008 tarihinde müştekinin ve müşteki vekilinin katılmasına dair verilen karar hukuki dayanaktan yoksun olup hükmü temyize yetki vermeyeceğinden, müşteki vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi gereğince REDDİNE, 17.05.2012 tarihinde oybirliğiyle karar verildi.
