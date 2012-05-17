@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1116 E. , 2012/3566 K.
+
+"İçtihat Metni" Dava konusu 2873 ada 3 parsel sayılı taşınmaza ait kadastro tutanağı ve dayanağı belgelerin Tapu Sicil Müdürlüğünden, taraflar arasında ortaklığın giderilmesi davasına ait Yalova Sulh Hukuk Mahkemesi'nin 2009/1638 E. sayılı dosyasının onaylı suretinin ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.05.2012 gününde oybirliği ile karar verildi.
