@@ -1,0 +1,5 @@
+15. Ceza Dairesi 2012/7269 E. , 2012/37381 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve sahtecilik suçlarından sanık ...'un yapılan yargılaması sonunda Denizli 5.Asliye Ceza Mahkemesinin 2009/109 Esas, 2010/129 sayılı kararı ile gelen dosya Dairemizin 02.04.2012 gün ve 2012/2295 Esas, 2012/33449 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2012/19341 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 02.04.2012 gün ve 2012/2295 esas, 2012/33449 karar sayılı ilamda karar başlığında sanık isminin "....," olan sanık adının sehven "....," olarak yazılması suretiyle maddi hata yapıldığı anlaşılmakla, 5560 Sayılı Yasanın 29.maddesi ile değişik 5320 sayılı Yasanın 8.maddesinin 1.fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamda karar başlığındaki sanık isminin "....," olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17/05/2012 tarihinde oybirliğiyle karar verildi.
