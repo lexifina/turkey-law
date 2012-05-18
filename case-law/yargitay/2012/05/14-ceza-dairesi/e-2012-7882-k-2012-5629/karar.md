@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7882 E. , 2012/5629 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 1. Asliye Ceza Mahkemesinden verilen 04.02.2011 gün ve 2010/520 Esas, 2011/105 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 Karar sayılı kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 15. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2012 tarihinde oybirliğiyle karar verildi.
