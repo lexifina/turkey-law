@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/1246 E. , 2012/4035 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, konut dokunulmazlığını bozma ve hakaret
+
+TÜRK MİLLETİ ADINA
+Dosyanın incelenmesinde; Dairemizin 07/06/2010 gün ve 2009/4497 esas, 2010/4186 karar sayılı ilamı ve 05/10/2011 gün ve 2011/483 esas, 2011/5744 sayılı ilamında açıkça belirtildiği halde, katılan ... vekiline tebligat çıkartılmayarak karar gereğinin yerine getirilmediği görülmekle; Anayasa'nın 40/2, 1412 sayılı CYUY.nın halen yürürlükte bulunan 310. ve 5271 sayılı CUY.nın 231,234 ve 34/2 maddeleri uyarınca ilgililere yasa yolu, mercii, süresi ve şeklinin tefhimi yanında, bu hususlara kararda da yer verilmesi gerektiği halde, hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği saptandığından, aynı Yasanın 40. Maddesi uyarınca eski hale getirme yoluna başvurulabilmesi açısından, gerekçeli kararın katılan ... vekili avukat ...'e CYY.nın 291. Maddesi uyarınca "hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla temyiz edebileceği"ni gösterir açıklamalı bildirimle birlikte tebliği ile verildiği takdirde temyiz dilekçesi ve bu durumda düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/05/2012 gününde oybirliği ile karar verildi.
