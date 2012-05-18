@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7877 E. , 2012/5630 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bursa 10. Asliye Ceza Mahkemesinden verilen 17.01.2011 gün ve 2010/1059 Esas, 2011/8 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 karar sayılı kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2012 tarihinde oybirliğiyle karar verildi.
