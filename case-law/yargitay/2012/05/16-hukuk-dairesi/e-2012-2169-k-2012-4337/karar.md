@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/2169 E. , 2012/4337 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça kadastro sonucu oluşan tapu kaydındaki zilyetlik şerhine ilişkin olarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen ek 4. madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 101 ada 1562 parsel sayılı 1046,67 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ve üzerindeki meyve bahçesinin ...'nin kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., beyanlar hanesindeki zilyetlik şerhinin iptali ile kendisi adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki zilyetlik şerhinin iptali ile beyanlar hanesine "bu taşınmaz ve üzerindeki meyve bahçesi ... kullanımındadır." şerhinin düşülmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.05.2012 gününde oybirliği ile karar verildi.
