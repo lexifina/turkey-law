@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3487 E. , 2012/4353 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 129 ada 5 parsel sayılı 495.46 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve zilyetlikle iktisap edilemeyeceği iddiası ile Hazine adına tapuya tescil istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 129 ada 5 sayılı parselin ham toprak vasfıyla Hazine adına tesciline, taşınmaz içerisindeki iki katlı kargir ev ile 25 yaşlarındaki 7 adet kiraz ağacı, 10 yaşlarındaki 2 adet ceviz, 6 adet kiraz, 5'er adet elma ve armut ağacı ve 1 adet kavak ağacının davalı ...'e ait olduğunun kütüğün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve taşınmazın öncesi yayla olup temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.05.2012 gününde oybirliği ile karar verildi.
