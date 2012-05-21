@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3345 E. , 2012/9472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin 26.12.2001 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığa yüklenen defter ve belgeleri ibraz etmemek suçunun işlendiği tarih, defter ve belgeleri isteme yazısının tebliğ edildiği 10.12.2001 gününden, 213 sayılı VUK.nun 14/2 madde ve fıkrası uyarınca belirlenen 15 günün sonrası olan 26.12.2001 tarihi olduğu ve 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “defter ve belgeleri ibraz etmemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.12.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 21.05.2012 gününde oybirliğiyle karar verildi
