@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/10407 E. , 2012/11793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Adli sicil kaydına göre kasıtlı suçtan hükümlülüğü bulunan sanık hakkında, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231/5-14. maddesinin uygulama olanağı bulunmadığı kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Kanunun 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın adli sicil kaydında yazılı mahkumiyetlerinin içinde en ağırının Konya 4.Asliye Ceza Mahkemesi'nin 15.10.2003 gün 2003/325 Esas, 2003/787 sayılı kararına konu olan 765 sayılı TCK'nın 492/6, 81/2, 40. maddeleri gereğince hükmedilen 4 yıl 8 ay hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiğinin karar yerinde gösterilmemesi suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanık ... müdafıinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "58/6-7. maddesinin uygulanmasına" ilişkin bölüm çıkarılarak, yerine "5237 sayılı TCK'nın 58/6-7. maddesi gereğince, sanık hakkında hükmolunan cezanın, Konya 4. Asliye Ceza Mahkemesi'nin 15.10.2003 gün 2003/325 Esas, 2003/787 sayılı ilamı ve bu ilamdaki 765 sayılı TCK'nın 492/6, 81/2, 40. maddeleri gereğince verilen önceki hükümlülüğü nedeni ile mükerrirlere özgü infaz rejimine göre çektirilmesine, infazdan sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına" cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.05.2012 tarihinde oybirliğiyle karar verildi.
