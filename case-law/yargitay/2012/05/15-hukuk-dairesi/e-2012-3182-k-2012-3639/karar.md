@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2012/3182 E. , 2012/3639 K.
+
+"İçtihat Metni"Davacı .... Sanayi ve Tic. A.Ş. ile davalı ... İnş. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 13.05.2010 gün ve 2009/35-2010/261 sayılı hükmü onayan Dairemizin 18.10.2011 gün ve 2010/7312-2011/6013 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 8.674,00 TL ve icra inkâr tazminatının tahsili talep edilmiş, 8.674,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2011 tarihinden itibaren miktar ve değeri 9,350,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin ... Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 21.05.2012 gününde oybirliğiyle karar verildi.
