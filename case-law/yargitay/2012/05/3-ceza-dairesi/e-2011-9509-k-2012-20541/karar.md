@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/9509 E. , 2012/20541 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Müsadereye dayanak olarak ayrıca 5237 sayılı TCK'nin 54. maddesinin gösterilmemesi 6831 sayılı Yasanın 93/3. maddesinde bu maddeye atıfta bulunulduğundan bozma nedeni olarak değerlendirilmemiştir.
+Sanığın temyiz itirazları, oluşa, yapılan yargılamaya, toplanan delillere, gerekçeye ve uygulamaya göre yerinde görülmediğinden, reddiyle hükmün istem gibi ONANMASINA, 21.05.2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
