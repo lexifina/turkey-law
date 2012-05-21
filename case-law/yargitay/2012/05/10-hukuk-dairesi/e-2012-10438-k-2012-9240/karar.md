@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/10438 E. , 2012/9240 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... Sigorta A.Ş. 3-... Sigorta A.Ş. 4-...arasındaki dava hakkında İznik Asliye Hukuk(İş) Mahkemesinden verilen 03.12.2009 günlü ve 147/223 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dairemizin geri çevirme kararı ile davalılardan davalılardan ... Sigorta A.Ş.’nin 05.10.2004 tarihinde saat 16.05’de iflasına karar verildiği belirtildiğinden, öncelikle, Ticaret Sicil kaydından, şirketin iflas edip etmediği araştırılmalı, iflas etti ise, şirketi temsil yetkisinin iflas idare memurlarına, tasfiyeye girdi ise tasfiye memurlarına ait olduğu gözetilerek, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 21.05.2012 gününde oybirliğiyle karar verildi.
