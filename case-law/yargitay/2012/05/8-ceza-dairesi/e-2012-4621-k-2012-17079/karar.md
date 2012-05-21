@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/4621 E. , 2012/17079 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Kadastro çalışmaları sırasında tescil dışı bırakılan suça konu taşınmazın, mahalli bilirkişi ve tanık beyanlarına göre köylünün öteden beri hayvan otlatmak için ortak olarak kullandıkları yerlerden olduğunun anlaşılması karşısında, suçun oluştuğu gözetilmeden sanığın mahkumiyeti yerine dosya içeriğine uygun olmayan gerekçeyle yazılı şekilde beraat kararı verilmesi,
+
+Yasaya aykırı, katılan temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebebten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 21.05.2012 gününde oybirliğiyle karar verildi.
