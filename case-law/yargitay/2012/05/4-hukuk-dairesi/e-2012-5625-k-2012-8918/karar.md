@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/5625 E. , 2012/8918 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/03/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 29/11/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı üniversitenin gerçekleştirdiği iddia olunan bölüm adı değişikliği nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, davanın reddine karar verilmiş; karar, davacı tarafından temyiz edilmiştir.
+Davalı ..., 2547 sayılı Yükseköğretim Yasası gereğince kurulmuş bir vakıf üniversitesi olup vakıf üniversiteleri Anayasa'nın 130 ve 2547 sayılı Yükseköğretim Yasası'nın Ek 2. maddesi gereğince kamu tüzel kişisidir. Kamu tüzel kişiliği bulunan davalı Üniversite'nin sorumluluğu kamu hizmeti ile ilgili ve hizmet kusuruna ilişkindir. Hizmet kusuru nedeniyle uğranılan zararın 2577 sayılı İdari Yargılama Usulü Yasası'nın 2/1-b maddesi gereğince tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir. Yerel mahkemece uyuşmazlığın çözümünde idari yargı yerinin görevli olduğu benimsenerek yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, davanın esası incelenerek reddine karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 21/05/2012 gününde oybirliğiyle karar verildi.
