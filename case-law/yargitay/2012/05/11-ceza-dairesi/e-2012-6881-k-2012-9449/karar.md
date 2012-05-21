@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6881 E. , 2012/9449 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı VUK.nun 359/b-1; 5237 sayılı TCK.nun 62, 51. maddeleri gereğince erteli 15 ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp, cezaların kişiselleştirilmesinden sonra sonuç cezalar birbirleriyle karşılaştırılmak suretiyle lehe yasanın tespiti gerektiği ve 5237 sayılı TCK.nun 53. maddesindeki hak yoksunlukları nedeniyle aleyhe olduğu gözetilmeden, takdiri indirimin 5237 sayılı TCK.nun 62. maddesi, ertelemenin ise 647 sayılı Yasanın 6. maddesi gereğince yapılması suretiyle karma uygulama yapılması yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi olanaklı olduğundan, hüküm fıkrasının 2. bendindeki “TCK.nun 62. maddesi” ibaresinin karardan çıkarılarak yerine “765 sayılı TCK.nun 59/2. maddesi” ibaresinin eklenmesine sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.05.2012 gününde oybirliğiyle karar verildi.
