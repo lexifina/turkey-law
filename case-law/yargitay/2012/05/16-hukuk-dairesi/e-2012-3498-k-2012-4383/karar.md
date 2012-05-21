@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/3498 E. , 2012/4383 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 154 ada 29 ve 36 parsel sayılı 358,18 ve 219.95 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adına tespit edilmiştir. Davacılar ..., ... ve ... yasal süresi içerisinde çekişmeli 154 ada 36 parsel sayılı taşınmazın köy boşluğu olduğu iddiasıyla dava açmışlar, daha sonra dava ettikleri taşınmazın 154 ada 29 parsel sayılı taşınmaz olduğunu belirtip davayı ıslah etmişlerdir. Hazine, çekişmeli parsellerin orta malı olduğunu, devletin hüküm ve tasarrufu altında bulunduğunu ve zilyetlikle kazanılamayacağını belirtip davaya müdahale etmiştir. Mahkemece yapılan yargılama sonunda davacılar ..., ... ve ...'nun açtığı davanın aktif husumet yokluğu nedeniyle reddine, Hazinenin davasının kısmen kabulüne ve 154 ada 29 parselin hükme dayanak yapılan fen bilirkişisi raporunda (A) harfi ile gösterilen 95,39 metrekarelik bölümünün Hazine adına, kalan 262.79 metrekarelik bölümü ile 154 ada 36 parselin tespit gibi tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.05.2012 gününde oybirliği ile karar verildi.
