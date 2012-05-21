@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/21028 E. , 2012/11013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün maddelerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilmeyip, 5237 sayılı yasaya göre verilmesi gereken ceza denetime olanak sağlayacak biçimde belirlenmeden hüküm kurulmuş ise de, 765 sayılı Yasa lehe olduğu anlaşılmakla yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre sanık ... ve savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 21.05.2012 tarihinde oybirliğiyle karar verildi.
