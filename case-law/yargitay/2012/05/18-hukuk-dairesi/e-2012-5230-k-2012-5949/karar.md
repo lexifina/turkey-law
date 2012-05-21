@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5230 E. , 2012/5949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik 11.maddesinin 1.fıkrasının (f) bendi uyarınca; bilirkişi kurulu arazi niteliğindeki taşınmazın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak değerini tespit etmelidir. Yargıtay’ın yerleşmiş uygulamalarında ise, özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Bu itibarla;
+Dosyaya getirtilen gıda, tarım ve hayvancılık il müdürlüğü verilerine göre mısırın dekara ortalama verimi 875 kg ve pamuğun dekara ortalama verimi 360 kg olduğu halde, 1.bilirkişi raporunda mısır için 900 kg, pamuk için 500 kg, 2.raporda ise sırasıyla 900 kg. ve 424 kg alındığı ve mahkemece de her iki raporun ortalaması alınmak suretiyle değer belirlenmiş olması,
+2-Davada kendisini vekille temsil ettiren davacı yararına vekalet ücretine hükmedilmemesi,
+2012/5230-2012/5949
+3-2942 sayılı Yasanın 4650 sayılı Yasayla değişik 15. maddesinin son fıkrası uyarınca, bilirkişilerce yapılan değer tespitinde, idarece belgelerin mahkemeye verildiği gün (dava tarihi) esas tutulur. Buna göre tarım arazisi olan dava konusu taşınmazın değerlendirme tarihindeki (2011 yılı) mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirinin tespitinde, münavebeye alınacak ürünlerin 2011 yılına ait dekar başına ortalama verimi ve üretim giderleri ile kg. başına toptan satış fiyatlarının esas alınması gerekir. Kural böyle iken, bilirkişilerce düzenlenen raporda gıda, tarım ve hayvancılık il müdürlüğünce 2010 yılı veri listesindeki buğday, buğday samanı, mısır, pamuk için kilogram satış fiyatının, dekar başına ortalama verim miktarı alınıp bulunan değere toptan eşya fiyat endeksi uygulanarak 2011 yılı değerlerinin bulunması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 21.05.2012 gününde oybirliğiyle karar verildi.
