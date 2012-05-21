@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/3218 E. , 2012/9404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibariyle yanıltıcı belge düzenlemek
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığındaki suç tarihinin 13.12.2004 olarak mahallinde düzeltilmesi mümkün görülmüş bu tarih itibariyle 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının gerçekleşmediği anlaşıldığından tebliğnamedeki zamanaşımının gerçekleştiğine ilişkin görüşe iştirak edilmemiştir.
+Tasfiye Halinde Çubuklu Tur. Petrol Nak. Ve Tic. Ltd. Şti. (Mutlukent Tur. Pet. Nak. Ltd. Şti.)'nin ortağı ve yetkilisi olan sanığın 2004 takvim yılında Çanakkale Diyaliz, Sağlık, Yardım ve Kültür Vakfına muhteviyatı itibariyle yanıltıcı faturalar düzenlediğinin iddia olunması, sanığın 2004 yılında şirketin ortağı ve yetkilisi olduğunu beyan etmesi karşısında; sanığın şirketteki görev ve ortaklığının ne zaman başladığı ve düzenlenen fatura tarihleri itibariyle temsil yetkisinin bulunup bulunmadığı ticaret sicilinden araştırılıp, faturaların düzenlendiği Çanakkale Diyaliz, Sağlık, Yardım ve Kültür Vakfı hakkında düzenlenen Başbakanlık Vakıflar Genel Müdürlüğü Başmüfettişliğinin 10.06.2004 tarih 55-30/29 sayılı raporu getirtilip gerektiğinde vakfın defter ve belgelerinde karşıt inceleme yaptırıldıktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken bilirkişi raporuna ekli sanığın 14.12.2004 tarihinden itibaren şirkete 10 yıl süre ile müdür olarak atandığına ilişkin 17.12.2004 tarihli Ticaret Sicil Gazetesi fotokopisine dayanılarak faturaların düzenlendiği tarih itibariyle temsile yetkili olmadığından bahisle beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21.05.2012 gününde oybirliğiyle karar verildi.
