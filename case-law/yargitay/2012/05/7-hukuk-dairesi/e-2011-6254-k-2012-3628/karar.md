@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/6254 E. , 2012/3628 K.
+
+"İçtihat Metni" Dava konusu 101 ada 139 parselin paydaşlarından ...'ın 22.12.2007 tarihinde öldüğü anlaşıldığından mahkeme hükmünün mirasçılarına 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.05.2012 tarihinde oybirliğiyle karar verildi.
