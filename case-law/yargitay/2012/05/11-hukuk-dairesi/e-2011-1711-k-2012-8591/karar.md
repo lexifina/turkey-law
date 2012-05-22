@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/1711 E. , 2012/8591 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınai Hakalr Hukuk Mahkemesi’nce verilen 19/07/2010 tarih ve 2009/210-2010/350 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 1998/03658 sayılı ''NİLYA'' ibareli markası dayanak gösterilerek davalı şirketin 29. sınıfta yer alan emtialar yönünden tescilini talep ettiği 2008/02700 sayılı ''nilyum'' ibareli marka başvurusuna itiraz edilmiş ise de, itirazın reddedildiğini, müvekkil markası ile davalı marka başvurusunun görsel ve işitsel açıdan benzer olup, karıştırılma ihtimalinin bulunduğunu, müvekkili markasının tanınmış marka olduğunu belirterek YİDK kararının iptaline, başvurunun tescil edilmiş olması halinde hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, davalı marka başvurusu ile davacı markasının ayırt edilemeyecek kadar benzer olmadığını, iltibas tehlikesinin bulunmadığını belirterek davanın reddini istemiştir.
+Diğer davalı vekili, davacı markası ve davalı marka başvurusu arasında görsel ve işitsel anlamda büyük farklılıklar bulunduğu, benzer olmadıklarını, karıştırılma ihtimalinin bulunmadığı belirterek davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre, tarafların farklı sektörlerde üretim yaptıkları, davacının ana faaliyet sahasının dondurulmuş gıdalar, davalının ise yumurtacılık sektörü olduğu, karıştırılmaya yol açacak şekilde benzerlik bulunmadığı, sırf marka başvurusunda bulunmanın haksız rekabet teşkil etmeyeceği, başvurunun kötüniyetle yapıldığını kanıtlayan hiçbir delil sunulamadığı gibi, davacı markasının tanınmış marka olduğuna ilişkin yeterli delil de bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 22/05/2012 tarihinde oybirliğiyle karar verildi.
