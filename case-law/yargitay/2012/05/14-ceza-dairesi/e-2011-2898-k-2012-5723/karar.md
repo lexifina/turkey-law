@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/2898 E. , 2012/5723 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Şanlıurfa 2. Ağır Ceza Mahkemesinden bozma üzerine verilen 24.10.2007 gün ve 2004/252 Esas, 2007/275 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... müdafii 04.01.2008 günlü temyiz dilekçesiyle sanık hakkında alıkoyma suçundan kurulan mahkûmiyet hükmünü temyiz etmesine rağmen 01.04.2008 gün ve 5-2008/63664 sayılı tebliğnamede bu hususda görüş bildirilmediği anlaşıldığından açıklanan noksanlığın giderilip Ek Tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.05.2012 günü oybirliğiyle karar verildi.
