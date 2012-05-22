@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/6700 E. , 2012/9078 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... Ziraat Bankası Gölbaşı Şubesi vekili Avukat ... tarafından, davalı ... aleyhine 24/08/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 29/12/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 22/05/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalı asil ... vekili Avukat ... ile karşı taraftan davacı banka vekili Avukat Saniye Uslu geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-)Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre
+aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-) Diğer temyiz itirazlarına gelince;
+Dava, davacı bankanın çalışanı olan davalıdan, haksız eylem sonucu oluşan banka zararının tahsili istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamına göre, dava konusu tazminat davalının haksız eyleminden kaynaklanmakta olup, yasal faiz yürütülmesi gerekir. Mahkemece, bu yön gözönünde tutulmaksızın 4489 sayılı Yasanın 2/2 maddesi gereğince işleyecek faiz ve BSMV ile birlikte tahsiline hükmedilmesi doğru görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün 2 numaralı bendinde yer alan “…4489 sayılı kanunun 2/2 maddesi gereğince işleyecek faiz ve BSMV..." kelimelerinin çıkarılarak yerine “…yasal faizi…” kelimelerinin yazılmasına; diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalı yararına takdir olunan 900,00 TL duruşma avukatlık ücretinin davacıya yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 22/05/2012 gününde oybirliğiyle karar verildi.
