@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/5261 E. , 2012/3702 K.
+
+"İçtihat Metni" 1-Davacı ...'ın verasete esas açık nüfus kayıtlarının Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması,
+2-Davacı ...'ın getirtilecek nüfus kayıtlarına göre belirlenecek mirasçılarından adlarına mahkeme hükmünün tebliğ edilmediği mirasçılar var ise söz konusu bu mirasçıların tespiti ile adlarına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+3-Davacı ...'ın verasete esas açık nüfus kayıtları Nüfus Müdürlüğü'nden getirtilmek suretiyle tespit edilecek mirasçıları adına mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi,
+4- Davacı ...'ın dayanağı olan Mart 1946 tarih 95 sayılı tapu kaydının ilk oluştuğu günden itibaren tüm tedavüllerinin ve anılan kaydın revizyon görüp görmediğinin, revizyon görmüş ise revizyon gördüğü dava dışı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanak kayıtlarının Tapu Sicil Müdürlüğü'nden getirtilmesi, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.05.2012 gününde oybirliği ile karar verildi.
