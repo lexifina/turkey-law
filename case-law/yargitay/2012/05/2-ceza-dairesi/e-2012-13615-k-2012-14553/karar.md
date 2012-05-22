@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2012/13615 E. , 2012/14553 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında, ...' e karşı hakaret suçundan kurulan 26.05.2008 tarihli mahkumiyet hükmünün sanık müdafii tarafından temyizi üzerine, Dairemizin 17.12.2009 tarihli ilamı ile sanık hakkında ...' e karşı hakaret suçundan açılan bir dava bulunmadığı gözetilmeden, mahkumiyetine karar verilmesi nedeniyle bozulmasına karar verildikten sonra, 5320 sayılı Yasının 8. maddesi gereğince halen yürürlükte bulunan, 1412 sayılı CMUK' nın 326. maddesi uyarınca taraflar çağrılıp, duruşma açılarak bozmaya uyulup uyulmayacağı konusunda bir karar verilmesi, bozmaya uyulmasına karar verilmesi halinde ise sanık hakkında ...' e karşı hakaret suçundan açılan bir dava bulunmadığı gözetilerek, “bir karar verilmesine yer olmadığına, gereğinin takdir ve ifası için Cumhuriyet Başsavcılığına bildirimde bulunmasına” karar verilmesi gerekirken, bozmadan sonra duruşma açılmadan, dosya üzerinden bozmaya uyulduğu belirtilerek verilen, 15.02.2010 tarihli beraat hükmünün hukuki değerden yoksun olduğu anlaşılmakla, Dairemizin 17.12.2009 tarihli bozma ilamı üzerine, 1412 sayılı CMUK' nın 326. maddesinde öngörülen hükümler doğrultusunda işlem yapılmak üzere dosyanın incelenmeksizin mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.05.2012 gününde oybirliğiyle karar verildi.
