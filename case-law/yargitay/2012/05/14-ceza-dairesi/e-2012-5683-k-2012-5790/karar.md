@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5683 E. , 2012/5790 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Turhal Asliye Ceza Mahkemesinden verilen 30.03.2010 gün ve 2009/389 Esas, 2010/154 Karar sayılı hükmün Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 06.11.2007 gün ve 2007/3-167 Esas, 2007/222 sayılı Kararında açıklandığı üzere, Cumhuriyet Savcısının, 30.03.2010 günlü hükmü CMUK.nın 310. maddesinde yer alan bir aylık süre içinde temyiz etmesi gerekirken yasal süreden sonra 05.05.2010 tarihinde temyiz ettiği anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 22.05.2012 tarihinde oybirliğiyle karar verildi.
