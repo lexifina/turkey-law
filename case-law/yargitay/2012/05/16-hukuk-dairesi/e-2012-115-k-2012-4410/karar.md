@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/115 E. , 2012/4410 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Davacı ..., tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak; kadastro sırasında paftasında 112 ada 1 ve 122 ada 5 parsel sayılı taşınmazlar arasında yol olarak gösterilen 283,86 m2 yüzölçümündeki taşınmaz bölümünün adına tescili istemi ile dava açmıştır. Yargılama sırasında ... tapu kaydı kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ... tarafından açılan davanın reddine, müdahil davacı ... tarafından açılan davanın kabulüne, taşınmazın fen bilirkişisinin rapor ve krokisinde kırmızı renk ile gösterilen bölümünün 112 ada 1 parsel sayılı taşınmaza ilave edilmek suretiyle müdahil davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.05.2012 gününde oybirliği ile karar verildi.
