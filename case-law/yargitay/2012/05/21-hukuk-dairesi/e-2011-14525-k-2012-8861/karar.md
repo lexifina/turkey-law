@@ -1,0 +1,23 @@
+(Kapatılan)21. Hukuk Dairesi 2011/14525 E. , 2012/8861 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 56.501.58 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün davacı vekilince süresi dışında, davalı vekilincede süresinde duruşmalı olarak temyiz edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22.05.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... geldi. Davacı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1-Davacının temyizi yönünden;
+Hüküm, İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre ise İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm 24.06.2011 tarihinde temyiz eden davacı vekilinin yüzüne karşı tefhim edilmiş, temyiz ise 25.08.2011tarihinde vukubulmuştur. Şu duruma göre 5521 sayılı İş Mahkemeleri Kanununda katılma yoluyla temyize ilişkin bir hüküm de bulunmadığına göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O halde, 1.6.1990 Tarih ve 1989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak davacı vekilinin temyiz dilekçesinin süre aşımı yönünden reddine karar vermek gerekmiştir.
+2-Davalının temyizine gelince;
+a)Dosyadaki yazılara toplanan deliller ile hükmün dayandığı yasal gerektirici nedenlere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+b)Dava zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Davacı, davalı işverenin işçisi olarak çalışırken 01.07.2004 tarihinde gerçekleşen iş kazası nedeniyle büyük oranda iş göremez duruma geldiğini ileri sürerek ıslah talebiyle birlikte 26.200.14.- TL maddi, 150.000,00.- TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalıdan tahsilini istemiştir.
+Mahkemece 21.500.00-Tl maddi ve 35.000.00-TL manevi tazminatlın olay tarihinden işleyecek yasal faizi ile davalıdan tahsile karar verilmiştir.
+Olayda davacı % 17 oranında sürekli iş göremezliğe uğramıştır. Davalı işverenin iş kazasında % 90 ve davacının da %10 oranında kusurlu olduğu anlaşılmaktadır.
+B.K.’nun 47.maddesinde, bedensel bütünlüğün bozulması halinde, Hakimin, olayın özelliklerini göz önünde bulundurarak zarar görene adalete uygun bir miktar paranın manevi tazminat olarak ödenmesine karar vereceği öngörülmüştür. Bedensel bütünlük, eş değişle vücut bütünlüğü kavramının fiziksel bütünlük yanında ruhsal bütünlüğü ve sağlığı da kapsadığı tartışmasızdır. Olayın özelliklerinin neler olduğu 22.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nda açıklanmıştır. Bunlar her olayda değişebildiğinden Hakimin, kararında bu özellikleri, objektif ölçülere göre göstermesi gerekir.
+Öte yandan manevi tazminatın tutarını belirleme görevi, Hakimin taktirine bırakılmış ise de, hükmedilen tutarın uğranılan manevi zararla orantılı ve duyulan üzüntüyü hafifletecek nitelikte olması gerekir. Hakimin bu konudaki taktir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumu, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, işçinin sürekli iş göremezlik oranı, yaşı ve olay tarihi gibi durumları göz önünde tutması gerektiği söz götürmez.
+Olayın oluş şekline, müterafık kusur oranlarına, maluliyet oranına, husule gelen elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, paranın alım gücüne, özellikle 26.06.1966 gün ve 1966/7-7 sayılı içtihadı birleştirme kararının içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine, hak ve nesafet kurallarına göre hükmedilen 35.000.00-TL manevi tazminatın bir miktar fazla olduğu açıktır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, davalı yararına takdir edilen 900.000 TL. duruşma Avukatlık parasınını karşı tarafa yükletilmesine, temyiz harcının istek halinde temyiz edenlere iadesine, 22/05/2012 gününde oybirliğiyle karar verildi.
