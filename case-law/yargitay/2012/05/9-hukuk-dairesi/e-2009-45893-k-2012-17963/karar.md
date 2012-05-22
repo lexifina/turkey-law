@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2009/45893 E. , 2012/17963 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVA :Taraflar arasındaki, ihbar ve kötüniyet tazminatı, izin ücreti, ücret ile iş gezisi masraflarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davalı avukatı tarafından duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22.05.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1- Davacı temyizi açısından;
+5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesine göre iş mahkemelerinden verilen kararlar tefhim veya tebliğden itibaren 8 gün içinde temyiz olunabilirler. Gerekçeli karar davacı vekiline 01.11.2009 tarihinde tebliğ edildiği halde, 8 günlük temyiz süresi geçtikten sonra davalının temyizi üzerine 18.11.2009 tarihinde ve katılma yoluyla karar temyiz edilmiştir. 5521 sayılı İş Mahkemeleri Kanunu’nda katılma yoluyla temyize yer verilmediğinden davacının temyiz isteğinin HUMK’nun 432/4.maddesi uyarınca süre aşımı sebebiyle REDDİNE, nisbi temyiz harcının isteği halinde davacıya iadesine,
+2- Davalının temyizine gelince:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 900.00 TL.duruşma avukatlık parası ile aşağıda yazılı temyiz giderinin davalıya yükletilmesine, 22.05.2012 gününde oybirliğiyle karar verildi.
