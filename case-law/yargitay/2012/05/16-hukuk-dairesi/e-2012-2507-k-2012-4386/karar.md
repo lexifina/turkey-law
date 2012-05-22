@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/2507 E. , 2012/4386 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... geldi. Aleyhine temyiz istenilen ... geldi. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1 - Çekişmeli 135 ada 3 parsel sayılı taşınmaza ait kadastro tutanağı aslı dosya içinde bulunmamaktadır. Kadastro davalarında kadastro tutanağı aslının dosya içinde bulunması zorunlu bulunduğundan; çekişmeli 135 ada 3 parsel sayılı taşınmaza ait kadastro tutanağı aslının getirtilerek dosya içine konulması; aynı taşınmaz hakkında açılmış başka bir dava olup olmadığı araştırılarak durumunun düzenlenecek tutanakla saptanması ile varsa diğer dava dosyası veya dosyalarının getirtilerek dosya içine konulması,
+2 - Tarafların miras bırakanları olan ... T.C. kimlik numaralı... ile ... T.C. kimlik numaralı ...'ın baba ve anneleri olan ...'a ait veraset ilamları veya veraset ilamlarına esas olacak şekilde düzenlenmiş nüfus kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.05.2012 gününde oybirliğiyle karar verildi.
