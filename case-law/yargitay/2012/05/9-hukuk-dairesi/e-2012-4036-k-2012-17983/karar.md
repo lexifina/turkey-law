@@ -1,0 +1,35 @@
+9. Hukuk Dairesi 2012/4036 E. , 2012/17983 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+DAVA :Davacı, belediyenin sendika adına kestiği aidatları süresi içerisinde ödemediğini belirterek fazlaya ilişkin haklarının saklı kalmak kaydıyla 2.000,00TL aidat alacağının kesildikleri aylardan bir ay sonra başlayacak en yüksek işletme kredisi faizi ile birlikte tahsiline, karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, Belediye’nin Sendika adına kestiği aidatları süresi içerisinde ödemediğini belirterek 2.000,00TL aidat alacağının kesildikleri aylardan bir ay sonra başlayacak en yüksek işletme kredisi faizi ile birlikte tahsilini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı cevap dilekçesi vermemiş, ıslah dilekçesine karşı beyanında alacakların zamanaşımına uğradığını belirterek davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, Belediye’nin Sendika adına işçilerden kestiği aidatları 2821 sayılı yasa uyarınca bir ay içerisinde Sendikaya göndermemesi nedeniyle davalının temerrüde düştüğünü belirterek davanın kabulüne karar vermiştir.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Dava, 2821 Sendikalar Kanunun 61. Maddesi uyarınca açılmış bulunan sendika üyelik aidat alacağının tahsili istemine ilişkindir.
+Sendikalar Kanunu'nun 61. maddesinin birinci fıkrasında: "İşyerinde uygulanan toplu iş sözleşmesini tarafı olan işçi sendikasının, toplu iş sözleşmesi yapılmamışsa veya sona ermişse yetki alan işçi sendikasının yazılı talebi ve aidatı kesilecek sendika üyesi işçilerin listesini vermesi üzerine, işveren sendika tüzüğü uyarınca üyelerin sendikaya ödemeyi kabul ettikleri üyelik aidatını ve Toplu İş Sözleşmesi Grev ve Lokavt Kanunu
+
+gereğince sendikaya ödenmesi gerekli dayanışma aidatını, işçilere yapacağı ücret ödemesinden kesmeye ve kestiği aidatın nevini belirterek tutarını ilgili sendikaya göndermeye mecburdur." Aynı maddenin ikinci fıkrasında ise, "Yukarıdaki fıkra gereğince sendika tüzüğüne uygun olarak kesilmesi istenen aidatı kesmeyen işveren ilgili sendikaya karşı kesmediği veya kesmesine rağmen bir ay içinde ilgili kuruluşa göndermediği miktar tutarınca genel hükümlere göre sorumlu olduktan başka aidatı sendikaya verinceye kadar bankalarca işletme kredilerini uygulanan en yüksek faizi ödemek zorundadır" denilmektedir.
+O halde; 2821 sayılı Sendikalar Kanunu'nun 61/1.maddesine göre bir işyerinde veya işletmede toplu iş sözleşmesi yapmak için 2822 Sayılı Toplu İş Sözleşmesi Grev ve Lokavt Kanununun 16. Maddesi uyarınca yetki belgesi alan işçi sendikası, yetki belgesine konu işyeri veya işletmede çalışan üyesi işçilerin listesini, sendika tüzüğüne göre üyelerin sendikaya ödemeyi kabul ettikleri üyelik aidatını ve sendikanın banka hesap numarasını işverene bildirmesi ve bu listeye göre üyelik aidatını kesilmesini ve sendikanın banka hesabına yatırmasını istemesi gerekir.
+Borçlar Kanunu'nun "Borçlunun temerrüdü" başlıklı 101. maddesinin birinci fıkrasında "Muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur. " İkinci fıkrasında ise "Borcun ifa edileceği gün müttefikan tayin edilmiş veya muhafaza edilen bir hakka istinaden iki taraftan birisi bunu usulen ihbarda bulunmak suretiyle tespit etmiş ise, mücerret bu günün hitamı ile borçlu mütemerrit olur. " hükümleri yer almaktadır.
+Toplu İş Sözleşmelerinde kesilen aidatın ne zaman sendikaya yatırılacağı hususu düzenlenmiş ise ayrıca ihtara gerek kalmadan bu tarihlerden itibaren faize karar verilmeli, düzenlenmemiş ise taraf sendikanın işvereni temerrüde düşürmesi gerekir. Dava tarihinden önce sendika tarafından işverenin temerrüde düşürülmesi söz konusu değil ise dava ve ıslah tarihi temerrüt tarihini oluşturmaktadır.
+Ayrıca 2821 Sayılı Sendikalar Kanunun madde 61/2. fıkrasında sendika üyelik aidatının bir ay içerisinde sendikaya gönderilmesi öngörülmüş ise de yukarıda açıklandığı şekilde kanunda işverene bir aylık ödeme süresi öngörülmesi temerrüt için yeterli görülmemiş, işverenin ayrıca temerrüde düşürülmesi gerektiği kabul edilmiştir
+Dosyaya getirtilen, sendika ile işveren arasında imzalanan Toplu İş Sözleşmeleri’nde sendika aidatlarının ne şekilde ve hangi sürede davacı Sendika adına yatırılacağı ayrıntılı ve açık şekilde düzenlenmiştir. Ancak dosya kapsamından; davacı Sendikanın her toplu iş sözleşmesi döneminde yasa ve toplu iş sözleşmeleri uyarınca üyesi olan işçilerin listesi ve banka hesap numarasını davalı işverene gönderip göndermediği anlaşılamamaktadır. Mahkemece yapılacak araştırma sonucuna göre Sendika tarafından, açıklanan belge ve bilgilerin işverene gönderilmediği tespit edilir ise, Toplu İş Sözleşmeleri’nde belirtilen tarihten itibaren faize karar verilemeyeceği için, dava tarihinden önce gönderilen 10.01.20 03... .01.2006 tarihli ihtarnameler uyarınca davalının temerrüde düşürüldüğünün kabulü gerekir. Bu ihtarnamelerin kapsadığı dönem için temerrüt tarihinden itibaren, temerrüt olmayan dönem için ise dava tarihinden, ıslahla artırılan kısım için ıslah tarihinden itibaren faiz yürütülmesi gerekir.
+Öte yandan davalı işverenin ıslah dilekçesine karşı verdiği dilekçesiyle süresi içinde zamanaşımı savunmasında bulunmuştur. Bu savunmanın dikkate alınmaması hatalıdır. Anılan alacaklar Borçlar kanununun 126. maddesi uyarınca 5 yıllık zamanaşımına tabi olup, bu sürenin ıslah tarihinden itibaren geriye doğru hesap edilmesi gerekir.
+Sonuç itibarıyla davalının zamanaşımı savunmasına ilişkin olumlu ya da olumsuz bir karar verilmemesi hatalıdır.
+
+Davacı, 2004 yılında Belediye’nin Sendikaya yazdığı yazı nedeni ile zamanaşımı savunmasının yersiz olduğunu, bu belgenin borç ikrarı mahiyetinde olduğunu zamanaşımı definden örtülü feragat anlamına geldiğini belirtmiş ise de, Dairemizin ilke kararı “...Zamanaşımı süresinin dolmasından sonra alacaklıya yöneltilen borç ikrarının, zamanaşımı definden zımni (örtülü) feragat anlamına geldiği, öğretideki baskın görüşlerle ve yargı inançlarıyla da doğrulanmaktadır (Yargıtay Hukuk Genel Kurulu'nun 19/11/1963 T. 5924-6419 sayılı kararı). Dahası, zamanaşımı süresinin dolmasından sonra alacaklıya karşı bir borç ikrarında bulunan borçlunun, bu borç ikrarına dayanılarak açılan davada zamanaşımı defini ileri sürmesi, çelişkili davranış yasağını oluşturur. Bu durum Medeni Kanunun 2 nci maddesine aykırı olup, hukuken korunamaz ( HGK. 23.02.2000 gün ve 2000/15-71 E, 2000/116 K)…” şeklinde olup Belediye yazısının tarihinin 2004 yılı olması ve henüz o tarihte Zamanaşımı süresinin dolmaması sebebi ile davacının bu iddiası yerinde değildir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 22.05.2012 gününde oybirliğiyle karar verildi.
