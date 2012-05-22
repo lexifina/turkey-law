@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/16 E. , 2012/4121 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan; katılanlar vekilinin suçun tasarlanarak işlendiğine, tahrik bulunmadığına ve takdiri indirim uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; suçta kullanılan bıçağın maktule ait olup bizzatihi suç teşkil etmeyen bıçağın, maktulün mirasçılarına iadesi yerine müsaderesine karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden; hüküm fıkrasının müsadere ile ilgili kısmında yer alan, "Emanetin ... sırasında kayıtlı bıçağın TCK.nun 54. maddesi gereğince müsaderesine" ibaresinin çıkartılarak yerine "Emanetin ... sırasında kayıtlı bıçağın maktulün mirasçılarına iadesine" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 22/05/2012 gününde oybirliği ile karar verildi.
