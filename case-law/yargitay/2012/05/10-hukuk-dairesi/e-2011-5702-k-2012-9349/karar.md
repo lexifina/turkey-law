@@ -1,0 +1,25 @@
+10. Hukuk Dairesi 2011/5702 E. , 2012/9349 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 144-168
+
+Davacı, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin ve yapılan diğer sigorta yardımlarının 506 sayılı Kanunun 10. ve 26. maddeleri uyarınca tazminine karar verilmesini istemiştir.
+
+Mahkemece, ilamında belirtildiği üzere davanın reddine karar verilmiştir.
+
+Hükmün, davacı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-506 sayılı Kanunun kusur sorumluluğunu esas alan 26. maddesine dayanan rücu davalarında kusurun belirlenmesinde, zararlandırıcı sigorta olayının ne şekilde oluştuğunun dosya içeriğindeki tüm deliller takdir olunarak belirlenmesi ve kabul edilen maddi olgular doğrultusunda işçi sağlığı ve iş güvenliği mevzuatı açısından uzman sayılacak kişilerden oluşturulacak bilirkişi heyetinden kusur oran ve aidiyeti konusunda rapor alınması gereklidir. Değerlendirmede, işverenin işçiyi gözetim ödevi ve insan yaşamının üstün değer olarak korunması gereğinden hareketle; salt mevzuatta öngörülen önlemlerle yetinilmeyip, bilimsel ve teknolojik gelişimin ulaştığı aşama uyarınca alınması gereken önlemlerin de işveren tarafından alınmasının zorunlu kılındığı gözetilmelidir. İş kazasının oluşumuna etken kusur oranlarının saptanmasına yönelik incelemede; ihlal edilen mevzuat hükümleri, zararlı sonuçların önlenmesi için koşulların taraflara yüklediği özen ve dikkat yükümüne aykırı davranışın doğurduğu sonuçlar ayrıntılı olarak irdelenip, kusur aidiyet ve oranları gerekçeleriyle ortaya konulmalıdır.
+
+Davalıya ait tescilsiz, su motoru ile tarla sulama işlerinin yapıldığı işyerinde, suyun çekildiği gölette kazalının ölü olarak bulunması şeklinde beliren somut olay hakkında işbu davada kusur raporu alınmadığı, karar tarihinde derdest olduğu anlaşılan tazminat dosyasında alınmış, işverene bir kusur yüklemeyen ve birbiri ile örtüşen kusur raporlarının hükme esas alındığı anlaşılmaktadır.
+
+506 sayılı Kanunun 26. maddesindeki “Halefiyet” ilkesi uyarınca, Kurumun rücu alacağı, hak sahiplerinin tazmin sorumlularından, isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken; Anayasa Makemesinin 23.11.2006 gün ve 2003/10 Esas ve 2006/106 sayılı kararı ile anılan yasa maddesinin birinci fıkrasında yer alan “...sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere...” bölümünün Anayasa’ya aykırılık nedeniyle iptalinden sonra bu madde uyarınca açılan davalarda artık “halefiyet ilkesi’ne” dayanılamayacağı, kurumun rücu hakkının hukuki temelinin (halefiyet değil) bundan böyle; yasadan doğan, sigortalı ya da hak sahibi kimselerin alacaklarından bağımsız, kendine özgü “Basit Rücu” hakkına dönüşmüş olması gözetildiğinde; sigortalı veya hak sahipleri tarafından tazmin sorumluları aleyhine açılan tazminat davalarında alınan kusur tespitine ilişkin bilirkişi raporunun, rücu davasında bağlayıcı niteliği bulunmamakla birlikte güçlü delil olduğunun kabulü gerekir.
+
+Mahkemece, aynı olay nedeniyle çelişkili kararların verilmesi olasılığının ortadan kalkması, hak ve adalet kurallarına aykırı bir sonuç ortaya çıkmaması, yargıya olan güvenin sarsılmaması yönü gözetilerek, sigortalının hak sahipleri tarafından davalı hakkında açılan, aynı mahkemenin 2007/181 – 2010/26 sayılı tazminat dosyasının sonucu beklenerek, ilgili kararın kesinleşmesinden sonra, tarafların iddia ve savunmaları değerlendirilip, zararlandırıcı sigorta olayındaki tarafların kusur oran ve aidiyetleri belirlenip, hasıl olacak sonuca göre karar verilmesi gereğinin gözetilmelidir.
+
+2- 506 sayılı Kanunun 10. maddesine dayalı tazmin sorumluluğu hâlinde ise; aynı Kanunun 26. maddesine ilişkin davalardaki tazmin sorumluluğundaki gibi haksahiplerine bağlanan gelirlerin ilk peşin sermaye değeri ile yapılan masraf ve ödemeler toplamının tazmin sorumlularının kusurlarının karşılığı miktarla sınırlanması kuralının kıyas yoluyla uygulanması gerektiği, ancak 10. maddenin öngördüğü sorumluluk hâlinin 26. maddeye oranla farklı ve daha ağır bir sorumluluk hâlini öngörmüş olması nedeniyle işverenin, 506 sayılı Kanunun 9 ve 10. maddesi kapsamındaki sorumluluk sınırını oluşturan miktar belirlenirken, işkazasında işverenin kabul edilmesi gereken % 100 oranında kusurundan, BK. 43, 44. maddeleri uyarınca sigortalının müterafik kusurunun % 50 sinden az olmayacak şekilde bir hakkaniyet indirimi uygulanmamak suretiyle hesaplama yapılmasının, Yargıtay’ın konuya ilişkin yerleşik içtihatlarının gereği olduğu dikkate alınmalıdır.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilerek bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli, hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 22.5.2012 gününde oybirliğiyle karar verildi.
