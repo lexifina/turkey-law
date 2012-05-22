@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/19623 E. , 2012/12751 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet,
+
+Taksirle yaralama suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusursuz olduğuna ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın taksirli eylemi sonucunda, mağdurun vücudunda kemik kırılmasına sebebiyet vermesi karşısında, sanık hakkında 5237 sayılı TCK'nın 89/1. maddesi uyarınca belirlenen temel cezanın, aynı Kanunun 89/2-b maddesi gereğince yarısı oranında arttırılması yerine, bir kat arttırım yapılmak suretiyle sanığa fazla ceza verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanığın TCK'nın 89/1. maddesi uyarınca 90 gün karşılığı adli para cezası ile cezalandırılmasına, hükmolunan temel cezada TCK’nın 89/2-b maddesi uyarınca 1/2 oranında arttırım yapılarak 135 gün karşılığı adli para cezası ile cezalandırılmasına, tayin olunan cezadan TCK'nın 62. maddesi ile 1/6 oranında indirim yapılarak 112 gün karşılığı adli para cezası ile cezalandırılmasına, sanık hakkında belirlenen 112 tam günün, TCK'nın 52/2. maddesi uyarınca, bir gün karşılığı olarak takdir edilen 20,00 TL ile çarpılması suretiyle sanığın 2.240,00 TL adli para cezası ile cezalandırılmasına karar verilmek suretiyle, diğer yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.05.2012 tarihinde oybirliğiyle karar verildi.
