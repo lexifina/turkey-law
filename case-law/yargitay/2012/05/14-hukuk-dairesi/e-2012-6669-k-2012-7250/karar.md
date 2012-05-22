@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2012/6669 E. , 2012/7250 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.12.2010 gününde verilen dilekçe ile geçit hakkı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.01.2012 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 109 ada 84 parsel sayılı taşınmazı yararına davalılara ait 109 ada 82 ve 83 parsel sayılı taşınmazlardan geçit hakkı kurulmasını istemiştir.
+Davalı ... ve ... davanın reddini savunmuş, diğer davalı ... duruşmalara katılmamış ve cevap dilekçesi vermemiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı 109 ada 83 parsel sayılı taşınmaz paydaşı ... temyiz etmiştir.
+Ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi geçit davalarının nedenidir. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Dosya içindeki bilgi ve belgeler ile hükme esas alınan 18.07.2011 tarihli fen bilirkişi raporuna ekli krokinin incelenmesinden davacıya ait 109 ada 84 parsel sayılı taşınmazın güneyindeki kadastrol yola cepheli olduğu anlaşılmaktadır. Yukarıda açıklandığı üzere geçit hakkı ile genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazların genel yola bağlantısının sağlanması gerekir. Davaya konu olayda, teknik bilirkişi güneydeki kadasrol yol ile davacı taşınmazı arasında kot farkı bulunduğunu bildirmiş ise de davacı taşınmazından iş makinalarıyla makul süre çalışma ve masraf yapılmak suretiyle yola çıkma olanağı bulunup bulunmadığını ayrıntılı şekilde açıklamamıştır.
+Bu durumda mahkemece, mahallinde teknik bilirkişiler aracılığı ile yeniden keşif yapılarak bilirkişilere davacıya ait taşınmazda teknik araçlarla (greyder vb.) çalışma yapılmak suretiyle güneydeki yola çıkış olanağının bulunup bulunmadığı hususu açıklattırılmalı, gerekirse fotoğrafları da çektirilmek suretiyle keşfi izlemeye elverişli rapor ve kroki düzelttirilerek sonucuna göre bir karar verilmelidir.
+Mahkemece bu yönler araştırılmadan ve davacıya ait parselin mutlak geçit ihtiyacı içinde olup olmadığı kesin olarak saptanmadan davanın kabulüne karar verilmesi doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ : Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 22.05.2012 tarihinde oy birliği ile karar verildi.
