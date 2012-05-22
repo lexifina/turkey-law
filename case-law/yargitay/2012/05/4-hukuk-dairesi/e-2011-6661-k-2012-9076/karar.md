@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/6661 E. , 2012/9076 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Göçeklioğlu ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 03/11/2009 gününde verilen dilekçe ile ölümlü trafik kazasına dayalı maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 24/01/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar ... ve Detay Trafik Sis. İnş. San. Ve Tic. Ltd. Şti. vekili, duruşmasız olarak incelenmesi de davacılar vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 22/05/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... ile karşı taraftan davacılar vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacılar yararına takdir olunan 900,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 16.722,00 TL'sinin temyiz eden davalılara, 21,15 TL'sinin de temyiz eden davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 22/05/2012 gününde oybirliğiyle karar verildi.
