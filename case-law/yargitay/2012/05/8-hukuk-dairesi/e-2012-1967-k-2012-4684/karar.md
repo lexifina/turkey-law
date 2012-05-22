@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/1967 E. , 2012/4684 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve müşterekleri, müdahil davacı Hazine ile ... ve müşterekleri, ...Mirasçıları; ...ve müşterekleri aralarındaki tapu iptali ve tescil davasının reddine dair .. (.. Asliye Hukuk Mahkemesinden verilen 24.03.2011 gün ve 480/216 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili,duruşmasız olarak incelenmesi ise, müdahil davacı Hazine vekili taraflarından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13.12.2011 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacılar vekili Avukat ..., müdahil davacı Hazine vekili Avukat ... ve karşı taraftan davalı ... vekili Avukat ... geldiler. Başka gelen olmadı. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek dosyanın incelenmesi sonucu görülen eksikliklerin ikmali için dosyanın mahal mahkemesine iadesine karar verilmesini takiben eksiklik tamamlanmış olmakla dosya yeniden incelendi gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 825 TL avukatlık ücretinin davacıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalı ...'e verilmesine aşağıda dökümü yazılı 18,40 TL peşin harcın onama harcına mahsubu ile kalan 2,75 TL'nin temyiz eden davacılardan alınmasına ve 2588 sayılı Kanunla eklenen 492 sayılı Harçlar Kanununun 13/j maddesi uyarınca Hazineden harç alınmasına mahal olmadığına 22.05.2012 tarihinde oybirliğiyle karar verildi.
