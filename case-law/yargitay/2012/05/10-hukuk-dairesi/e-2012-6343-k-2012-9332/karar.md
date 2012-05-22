@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/6343 E. , 2012/9332 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... Sigorta A.Ş. adına Av. ... 2-... Toprak San. Tic. A.Ş. adına Av. ... 3-... arasındaki dava hakkında Salihli 1. Asliye Hukuk (İş) Mahkemesinden verilen 02.11.2011 günlü ve 428/729 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan ... Sig. AŞ (Yaşar Dış Tic. A.Ş.) vekilleri Av. ... - Av. ...’ye 27.07.2010 tarihli dilekçelerinde bildirdikleri “... Beyoğlu/İstanbul” Adreslerinde yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı SGK Başkanlığı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 22.05.2012 gününde oybirliğiyle karar verildi.
