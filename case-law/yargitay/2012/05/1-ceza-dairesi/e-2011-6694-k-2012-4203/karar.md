@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/6694 E. , 2012/4203 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten öldürmeye teşebbüs, kasten yaralama
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ...'ın maktül ...'i kasten öldürme, mağdur ...'nu kasten öldürmeye teşebbüs ve mağdur ...'ı kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, mağdur ...'nu kasten öldürmeye teşebbüs suçu yönünden tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiinin duruşmalı incelemede ve temyiz dilekçesinde sanık ... yönünden sübuta, sanık ... yönünden maktül ... ve mağdur ...'e karşı eylemden sübuta, tahrik bulunduğuna, mağdur ...'e karşı eyleminden suç vasfına, tahrik nedeniyle daha fazla indirim yapılması gerektiğine, TCK.nun 62. maddesinin uygulanması gerektiğine vesaireye, sanık ... müdafiinin sübuta, maktül ... ve mağdur ...'e karşı eylemden tahrik bulunduğuna, mağdur ...'e karşı eyleminden tahrik nedeniyle daha fazla indirim yapılması ve TCK.nun 62. maddesinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA 23.05.2012 gününde oybirliği ile karar verildi.
+23.05.2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nın huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ve ... müdafii Avukat ...’un yokluğunda 24.05.2012 gününde usulen ve açık olarak anlatıldı.
