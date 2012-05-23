@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15630 E. , 2012/5799 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Hakkari Asliye Ceza Mahkemesinden verilen 26.02.2009 gün ve 2007/181 Esas, 2009/40 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğinden sanığın suçu cinsel maksatla işlediği anlaşıldığı halde, hakkında TCK.nın 109/5. maddesinin uygulanmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükmünün ONANMASINA, 23.05.2012 tarihinde oybirliğiyle karar verildi.
