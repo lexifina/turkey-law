@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2012/1690 E. , 2012/3765 K.
+
+"İçtihat Metni"Davacı-k.davacı ... Ltd.Şti ile davalı-k.davacılar .... Donatanına izafeten kendi adına asaleten ... vs. arasındaki davadandolayıİstanbul ... İhtisas Mahkemesince verilen 27.05.2010 gün ve 2009/462-2010/242 sayılı hükmün Yargıtayca incelenmesi davalı-k.davacılar vekili tarafındanistenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosya içerisindeki ... Yüksek 11.Hukuk Dairesinin 14.02.2008 gün 2007/14896 Esas, 2008/1578 karar sayılı bozma ilamı üzerine dava Denizcilik İhtisas Mahkemesince görülüp sonuçlandırılmıştır. Gerek dosyada Yüksek 11. Hukuk Dairesinin bozma ilamının bulunması ve gerekse bu bozma ilamı üzerine davanın Denizcilik İhtisas Mahkemesince sonuçlandırılması dikkate alındığında, dosyanın temyiz incelemesini yapma görevi ... Yüksek 11. Hukuk Dairesine aittir. Ancak anılan Yüksek Daire tarafından da gönderme kararı verildiğinden temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için dosyanın ... Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için dosyanın ... Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 23.10.2012 gününde oybirliğiyle karar verildi.
