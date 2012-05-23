@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2011/7270 E. , 2012/3741 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 21.06.2011 gün ve 2010/193-2011/128 sayılı hükmün Yargıtayca incelenmesi davalı-k.davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Temyiz eden davalı-karşı davacıdan 90,00 TL temyiz yoluna başvurma harcı, 18.40 TL maktu harç olmak üzere toplam 108,40 TL harç alınmıştır. Asıl davada 11.412,27 TL'ye hükmedildiği ve bu kısımla ilgili de temyiz isteminde bulunulduğundan temyiz harcının nisbi olarak alınması gerekmektedir. Mahkemece noksan harcın temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiştir. Bu durumda nisbi harca tâbi olmasına rağmen eksik harç alınarak temyiz defterine kaydedilen temyiz dilekçesi hakkında yatırılması gereken nisbi temyiz harcının mahkeme kalemince hesaplanıp temyiz edenlerden istendiğinin belgelendirilmesi, tamamlanmaması halinde HUMK'nın 434/III. maddesi uyarınca işlem yapılması gerekir.
+SONUÇ: Anılan usul hükmü gereğince işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.05.2012 gününde oybirliğiyle karar verildi.
