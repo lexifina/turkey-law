@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2051 E. , 2012/7851 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü, 116 ada 3, 6, 20, 118 ada 1, 2 ve 121 ada 19 parsel sayılı sırasıyla 321,08 m², 642,11 m², 178,01 m², 576,02 m², 352,13 m² ve 4293,61 m² yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı gerçek kişiler adına tespit edilmiştir. Davacı Hazine, davalıların yaşı ... olduğundan 20 yıllık zilyetlik süresinin dolmadığı iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu ... köyü, 116 ada 3 ve 6 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile taşınmazların orman vasfıyla Hazine adına, 116 ada 20, 118 ada 1, 2 ve 121 ada 19 parsel sayılı taşınmazların ise tespit gibi tescillerine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 116 ada 20, 118 ada 1,2 ve 121 ada 19 sayılı parsellerin orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalılar yararına 3402 sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi uyarınca harç alınmasına yer olmadığına 23/05/2012 gününde oybirliği ile karar verildi.
