@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/4834 E. , 2012/10627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Bilirkişi raporunda değerlendirmede esas alınan ayvanın dekar başına verim miktarının İlçe Tarım Müdürlüğünden, değerlendirme tarihi olan 2011 yılı üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatlarının, ilgili resmi kuruluşlardan sorulmasından,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.05.2012 gününde oybirliğiyle karar verildi.
