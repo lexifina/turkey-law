@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/3416 E. , 2012/5821 K.
+
+"İçtihat Metni"Müstehcen içerikli CD satmak suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İstanbul 13. Asliye Ceza Mahkemesinden verilen 25.01.2007 gün ve 2006/731 Esas, 2007/58 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, yerinde görülmeyen, sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında belirlenen gün para cezasının adli para cezasına çevrilmesi sırasında uygulama maddesinin gösterilmemesi suretiyle CMK.nın 232/6. maddesine aykırılık yapılması,
+16.10.2006 tarihli tutanakta porno olduğu belirtilen 200 adet VCD ve 200 adet DVD'nin bir kısmı üzerinde inceleme yapılıp, çoğunluğunun incelenmemiş bulunması ve tamamının bandrolsüz olup olmadığının anlaşılamaması karşısında, incelemeye konu olmayan tüm VCD ve DVD'lerin bilirkişi tarafından incelenerek tamamının müstehcen nitelikte ve bandrolsüz olup olmadıkları saptandıktan sonra bu VCD ve DVD'ler ile ilgili olarak müsadere kararı verilip verilemeyeceği hususunun tayin ve takdiri gerekirken eksik incelemeyle tamamının zoralımına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 23.05.2012 tarihinde oybirliğiyle karar verildi.
