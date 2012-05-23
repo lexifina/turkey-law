@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/6722 E. , 2012/4213 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Olası kastla öldürme, 6136 sayılı Yasaya Muhalefet, genel güvenliğin kasten tehlikeye sokulması
+
+TÜRK MİLLETİ ADINA
+1- Sanığın düğünde ruhsatsız tabanca ile atışı sonucu maktülün göğsünden isabet alarak yaralanmasından ve eylemini tamamlanmasından sonra tabancası ile havaya tekrar 7-8 el ateş ettiği olayda; sanığın olası kast ile adam öldürme suçundan sonra tabanca ile havaya ateş ederek genel güvenliği tehlikeye sokma suçunu işlediği anlaşılmakla, sanığın eylemine uyan 5237 sayılı TCK'nun 170/1-c maddesi uyarınca mahkumiyet hükmü kurulmasında isabetsizlik görülmediğinden, tebliğnamedeki TCK'nun 44 maddesi uyarınca genel güvenliği tehlikeye sokma suçundan mahkumiyet hükmü kurulmaması gerektiğinden bahisle bozma öneren düşüncesine iştirak edilmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'un olası kast ile adam öldürme, genel güvenliği kasten tehlikeye sokma ve 6136 sayılı
+Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, duruşmalı incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, suç vasfına, TCK'nun 50, 51, CMK'nun 231. Maddelerinin uygulanması gerektiğine yönelen, Cumhuriyet Savcısının suç vasfına, TCK 44 maddesi uyarınca 170 maddesinin uygulama yeri olmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, olası kast ile adam öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA, 23.05.2012 gününde oybirliği ile karar verildi.
+23.05.2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 24.05.2012 gününde usulen ve açık olarak anlatıldı.
