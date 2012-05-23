@@ -1,0 +1,9 @@
+Hukuk Daireleri Başkanlar Kurulu 2012/499 E. , 2012/1628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Özel Daireler arasında meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu'nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, davacının davalı vakıftaki çalışmalırının tespiti istemine ilişkindir.
+Yargıtay Kanunu'nun 6110 sayılı Kanunla değişik 14.maddesi gereğince uyuşmazlığın aslına bakan daire tazminat konusundaki uyuşmazlıklar da inceleyecektir.
+Uyuşmazlığın bu niteliği itibariyle hükmün temyiz inceleme görevi 18.Hukuk Dairesine aittir.
+SONUÇ: 18.Hukuk Dairesinin görevsizlik kararının KALDIRILMASINA, dosyanın bu Daireye gönderilmesine, 23.5.2012 gününde oybirliği ile karar verildi.
