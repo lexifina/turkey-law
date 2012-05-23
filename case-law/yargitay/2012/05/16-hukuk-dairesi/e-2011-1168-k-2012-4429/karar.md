@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1168 E. , 2012/4429 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Davacının dayandığı 13.07.1995 tarih 3 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavülleri ile birlikte ve revizyon görüp görmediği sorulup saptanarak, revizyon görmüş ise revizyon gördüğü taşınmaza ait kadastro tespit tutanağının onaylı örneğinin Tapu Sicil Müdürlüğünden, varsa tapu kaydının tesisine esas alınan ilamın dava dosyasının Mahkemesinden,dava konusu taşınmaza komşu 110 ada 1 sayılı parsele revizyon gören 16.04.2004 tarih 5, 10, 11, 12, 13, 14, 18, 19, 21, 22, 25, 26, 27, 28, 29, 30 sıra numaralı tapu kayıtlarının ilk tesisinden itibaren tapu kayıtlarının Tapu Sicil Müdürlüğünden; dava konusu taşınmazın güneyinde bulunan ... Köyü sınırları içinde kalan taşınmaz ya da taşınmazlarla ilgili kadastro çalışması yapılıp yapılmadığı, yapılmışsa ada ve parsel numaraları belirlenerek taşınmaz ya da taşınmazlara ait onaylı kadastro tutanağı örnekleri ile varsa dayanağı kayıt ve belgelerinin merciinden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.05.2012 gününde oybirliğiyle karar verildi.
