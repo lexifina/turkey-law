@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2011/7636 E. , 2012/4423 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Davacının dayanağı olan 07.09.1995 tarih 1 numaralı tapu kaydının kadastro sırasında revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü parsellere ait kadastro tutanaklarının onaylı örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+2- Çekişmeli taşınmaza komşu olan 104 ada 15, 17, 18 ve 19 sayılı parseller ile Aşıkşenlik Köyü kadastro çalışma alanı içinde kalıp yine çekişmeli parsele komşu olan 147 ada 122, 129, 130, 131, 132, 133, 134 ve 135 sayılı parsellerin kadastro tespitlerinin kesinleşme durumları belirtilecek şekilde kadastro tutanaklarının onaylı örneklerinin, var ise dayanakları olan belgelerin, kesinleşmiş iseler kadastro tespiti ile oluşan tapu kayıtlarının, hükmen kesinleşmiş iseler mahkeme ilamlarının, onaylı örneklerinin çıkartılarak dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.05.2012 gününde oybirliğiyle karar verildi.
