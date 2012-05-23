@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8424 E. , 2012/4433 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacı tarafça bildirilen tanıkların dinlenilmemesi nedeniyle davacıya davasını ispat etmek imkanı verilmemesinin doğru olmadığı; doğru sonuca varılabilmesi için mahallinde tarafsız, yöreyi iyi bilen ve elverdiğince yaşlı kişiler arasından seçilecek yerel bilirkişiler ile davacı tanıkları, teknik bilirkişiler ile yeniden keşif yapılması, yerel bilirkişi ve tanıklardan taşınmazın geçmişte kime ait olduğu, kimden nasıl intikal ettiği, kim tarafından ne zamandan beri ne şekilde kullanıldığı hususlarında bilgilerinin sorulması, fenni bilirkişiden keşfi takibe imkan verir rapor alınması, sonucuna göre hüküm kurulması" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda; davanın kabulüne ve çekişme konusu 103 ada 28 sayılı parselin tespitinin iptali ile davacı ... adına tesciline, taşınmazın beyanlar hanesine "Kocatepe tarihi sit alanı içerisinde kalmaktadır' ibaresinin eklenmesine karar verilmiş; hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 23.05.2012 gününde oybirliği ile karar verildi.
