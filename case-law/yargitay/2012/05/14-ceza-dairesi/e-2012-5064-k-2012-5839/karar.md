@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5064 E. , 2012/5839 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat isteminde bulunan davacı ...'ın tazminat talebinin kısmen kabulüne ve kısmen reddine dair Elazığ 2. Ağır Ceza Mahkemesinden verilen 29.09.2010 gün ve 2010/141 Esas, 2010/220 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi davalı ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyiz kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yüksek 12. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 23.05.2012 tarihinde oybirliğiyle karar verildi.
