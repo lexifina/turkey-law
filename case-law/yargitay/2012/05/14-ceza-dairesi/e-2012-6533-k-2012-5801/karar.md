@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/6533 E. , 2012/5801 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bakırköy 1. Sulh Ceza Mahkemesinden verilen 06.04.2010 gün ve 2009/79 Esas, 2010/473 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece 06.04.2010 tarihinde yokluğunda verilip, kendisine 17.05.2010 günü usulüne uygun şekilde tebliğ edilen hükmü CMUK.nın 310/1. maddesinde öngörülen kanuni bir haftalık süreden sonra 25.05.2010 havale tarihli dilekçeyle vakî, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 23.05.2012 tarihinde oybirliğiyle karar verildi.
