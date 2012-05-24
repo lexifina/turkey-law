@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/4964 E. , 2012/8816 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 10. Sulh Hukuk Mahkemesi’nce verilen 15.02.2010 tarih ve 2009/123-2010/89 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin uhdesinde bulunan toplam 269 adet çekin müvekkiline ait işyerinden çalındığını, yapılan soruşturma neticesinde çalınan çeklerin bir kısmının bulunduğunu ve müvekkiline iade edildiğini, dava konusu T.İş Bankası Tepeüstü Şubesi’ne ait 3.000 TL bedelli çekin de aralarında bulunduğu bir kısım çeklerin ise çekler üzerinde ödeme yasağı olmasına rağmen icra takibine konu edildiklerini, söz konusu çek bedelinin icra yoluyla keşideciden tahsil edildiğini, müvekkili şirketin tahsil edilen çekin gerçek hamili olduğunu, keşideci ile müvekkili arasında ticari ilişki bulunduğunu, çek bedeli ile keşideci tarafından icra dosyasına ödenen feri alacakların müvekkili tarafından keşideciye ödendiğini ileri sürerek, 3.000 TL’nin faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı şirketin dava konusu çekin hamili olduğunu ve müvekkilinin bu çeki kötüniyetli olarak iktisap ettiğini ispat etmesinin gerektiğini, çekteki ciro silsilesine göre müvekkilinin yasal hamil olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davalının söz konusu çekin yasal hamili olduğu, çeki iktisapta kötüniyetli olduğunun ispat edilemediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 24.05.2012 tarihinde oybirliğiyle karar verildi.
