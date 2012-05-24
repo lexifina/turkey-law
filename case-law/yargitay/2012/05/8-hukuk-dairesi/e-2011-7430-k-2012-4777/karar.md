@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2011/7430 E. , 2012/4777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve ... ile Hazine ve Ayaklıalan Köyü Tüzel Kişiliği aralarındaki tapu iptali ve tescil davasının reddine dair Kavak Asliye Hukuk Mahkemesinden verilen 03.02.2011 gün ve 9/34 ... hükmün Yargıtay'ca incelenmesi davacılar ve davalı Hazine vekili taraflarından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Hüküm Asliye Hukuk Mahkemesince verilmiştir. Temyiz tarihi itibariyle yürürlükte bulunan 1086 ... HUMK.nun 432.maddesi hükmüne göre temyiz süresi onbeş gündür. Aynı Kanunun 434.maddesinin 2.fıkrası hükmüne göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte yapılmış sayılır. Somut olayda, hüküm davacılara 30.03.2011 tarihinde tebliğ edilmiş, davacılar tarafından verilen temyiz dilekçesi 20.04.2011 tarihinde hakimlikçe havale edilmiş, alınması gerekli temyiz harçları ise 03.05.2011 tarihinde tahsil edilmiştir. Hükmün tebliğ tarihi ile harçların alındığı tarihe kadar onbeş günlük temyiz süresi geçmiş bulunduğundan mahkemenin 29.04.2011 tarihli ek kararıyla davacıların temyiz talebinin reddine karar verilmiş, temyiz talebinin süreden reddine ilişkin ek karar süresinde davacılar tarafından temyiz edilmiştir. Hükmün davacılara tebliğ tarihine, süresinden sonra yapılan temyiz istemi geçersiz bulunduğuna ve HUMK.nun 432/4 maddesi hükmüne göre temyiz talebinin süreden reddine ilişkin ek kararda isabetsizlik bulunmamıştır. Davacıların ek kararının temyiz istemleri açıklanan nedenlerle yerinde bulunmadığından REDDİNE,
+Davalı Hazine vekilinin hükmün vekalet ücretine ilişkin bölümüne dair temyiz itirazlarına gelince; dava redle sonuçlandığına, davalı Hazine yargılamada vekil ile temsil olunduğuna göre, davalı Hazine yararına hüküm tarihindeki Avukatlık Ücreti Tarifesi hükümleri uyarınca; avukatlık ücreti takdir ve tayini gerekirken bu hususta olumlu veya olumsuz bir karar verilmemiş olması kanuna aykırıdır.
+Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının kabulüyle usul ve yasa hükümlerine uygun bulunmayan hükmün vekalet ücretine ilişkin bölümünün 6100 ... HMK.nun Geçici 3. maddesi yollamasıyla HUMK.nun 428.maddesi gereğince BOZULMASINA, HUMK.nun 388/4 (HMK.m 297/ç) ve HUMK.nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 36,80 TL peşin harcın istek halinde temyiz eden davacılara iadesine 24.05.2012 tarihinde oybirliğiyle karar verildi.
