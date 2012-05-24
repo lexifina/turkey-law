@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/6371 E. , 2012/9597 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1-... 2-... Turizm Tic. ve San.A.Ş. 3-... Turizm Yatırım ve İşletme A.Ş. adlarına Av. ... 4-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında Antalya 1. İş Mahkemesince verilen 30.12.2010 günlü ve 521/483 sayılı hükmün, temyizen incelenmesi davalı Kurum ile davalılardan ... ve ... Turizm Tic. ve San.A.Ş. vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Gıyabi hükmün, aleyhine hüküm kurulan davalı ... Turizm Yatırım ve İşletme A.Ş.'ne yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra dosyanın gönderilmesi,
+2-Öte yandan, davalılar "... Turizm Tic.ve San.A.Ş." ile "... Turizm Yatırım ve İşletme A.Ş." aralarındaki hukuki ilişkinin varlığının tespiti ile aynı tüzel kişilik olup olmadığının denetlenmesi açısından; her iki davalı Anonim Şirkete ait kuruluş ve ortaklarını gösterir ticaret sicil kayıtlarının Ticaret Sicil Memurluğundan celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 24.05.2012 günü oybirliği ile karar verildi.
