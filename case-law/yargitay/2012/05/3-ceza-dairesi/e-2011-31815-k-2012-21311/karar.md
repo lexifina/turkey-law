@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/31815 E. , 2012/21311 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanıkların birbirlerinin zararlarını tazmin suretiyle gidermedikleri ve bu yönde bir taleplerinin olmadığının dosya içeriğinden anlaşılması karşısında yasal ve yeterli gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı ONANMASINA, 24/05/2012 gününde oy birliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
