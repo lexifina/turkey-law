@@ -1,0 +1,27 @@
+(Kapatılan)22. Hukuk Dairesi 2011/18112 E. , 2012/11091 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+İş sözleşmesinin haklı ve geçerli bir sebep olmadan feshedildiğini belirten davacı işçi, feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Davalı vekili, davacının geçici işçi pozisyonunda çalıştığını, 5620 sayılı Kanun gereğince yılda beş ay yirmidokuz günden fazla çalıştırılamayacak olması sebebi ile süre sonunda iş sözleşmesinin askıya alındığını ve iş sözleşmesinin feshedilmediğini belirterek, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davalı tarafından eylemli olarak yapılan iş sözleşmesinin feshi işleminin usul ve kanuna aykırı olduğu ve feshin geçerli bir sebebe dayanmadığı gerekçeleri ile davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+5620 sayılı Kanun'un 1. maddesinde bazı kamu kurum ve kuruluşlarında çalışan geçici işçilerin sözleşmeli personel pozisyonlarına veya sürekli işçi kadrolarına geçirilme koşul ve yöntemi düzenlenmiştir. Buna göre maddede belirtilen kamu kurum ve kuruluşlarında çalışan işçinin sürekli işçi kadrosuna geçirilmesi için 2006 yılı içerisinde usûlüne uygun olarak vizesi yapılmış geçici iş pozisyonlarında toplam altı ay veya daha fazla süreyle geçici işçi olarak çalışmış olmak gerekir. Aynı düzenlemede 2005 veya 2006 yıllarında aynı şartlarda çalışıp da askerlik, doğum veya sağlık kurulu raporuyla belgelendirilen sağlık sorunları sebebiyle iş sözleşmeleri askıda kalanların da bu hüküm kapsamında değerlendirileceği öngörülmüştür.
+Sözü edilen Kanun'un 3. maddesine göre bu kanunun yayımı tarihinden itibaren 1. madde kapsamındaki idare, kurum ve kuruluşlarda geçici iş pozisyonlarında işçi çalıştırılamaz. Ancak mevsimlik ve kampanya işleri ile orman yangınıyla mücadele hizmetlerinde bir malî yılda altı aydan az olmak üzere vize edilecek geçici iş pozisyonlarında işçi çalıştırılabilir.
+5620 sayılı Kanun'un Geçici 1. maddesine göre ise, kanunda belirtilen şartları taşımadıkları için sürekli işçi kadrolarına veya sözleşmeli personel statüsüne geçişi yapılamayan ve bu Kanun'un 3. maddesi kapsamına girmeyen geçici işçiler, ilgili idare, kurum ve kuruluşlarda bir mali yılda altı aydan az olmak üzere bu Kanun'un 3. maddesinde belirtilen usule göre vizesi yapılacak geçici iş pozisyonlarında çalıştırılmaya devam olunabilir.
+4857 sayılı İş Kanunu'nun 18, 19, 20 ve 21. maddelerinde öngörülen iş güvencesi hükümleri feshe karşı işçiyi korumayı sağlamak üzere kabul edilmiştir. “Fesih” olarak nitelendirilemeyecek askıya alma hallerinde, işçinin iş güvencesi hükümlerinden yararlandırma olanağı bulunmamaktadır. İşveren tarafından iş sözleşmesinin 5620 sayılı Kanun'un yukarıda belirtilen hükümleri çerçevesinde bir mali yılda altı aydan az çalıştırılmak üzere askıya alınması halinde, askıya almanın tek taraflı olduğundan söz edilerek “fesih” mahiyetinde olduğu kabul edilemez. Zira kanuna dayanılarak yapılan bu tür bir işlemde işçinin muvafakatinin alınmasına gerek yoktur. Esasen işverenin de bu noktada serbest irade ile hareket ettiği söylenemez. Başka bir anlatımla, askıya alma işleminde davalı idarenin inisiyatifi bulunmadığından tek taraflı yapıldığı şeklinde nitelendirilmesi mümkün değildir. Ancak, işçinin sürekli işçi kadrosuna geçirilme koşullarını taşımasına rağmen iş sözleşmesinin askıya alınması durumunda askıya almanın kanuni şartları taşımadığı da dikkate alınarak “tek taraflı” işveren feshi olarak değerlendirilmesi gerekecektir.
+Somut olayda, davacının davalı işveren idarede geçici işçi statüsünde çalıştığı anlaşılmaktadır. Davacının iş sözleşmesinin askıda olduğu dönemlerde ayrı bir tüzel kişiliği olan taşeron firmada çalışması davalı işverenle olan ilişkisine etkili değildir. Davalı işveren davacının iş sözleşmesinin feshedilmeyip askıya alındığını ileri sürmüştür. Gerçekten dosyada davacının iş sözleşmesinin askıya alındığını belirtir işveren yazısı bulunmaktadır. Davacı, iş sözleşmesinin askıya alındığına ilişkin bildirimi fesih olarak nitelemekte ise de askıya alma, fesih işlemi değildir. İş sözleşmesinin feshinden söz edilemeyeceğinden iş güvencesi hükümlerinin uygulanması mümkün değildir. Bu sebeple davanın reddine karar verilmelidir. Davanın reddi yerine yazılı gerekçe ile davanın kabulü doğru olmamıştır.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 30,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.200,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının isteği halinde davalıya iadesine, kesin olarak 24.05.2012 tarihinde oybirliği ile karar verildi.
