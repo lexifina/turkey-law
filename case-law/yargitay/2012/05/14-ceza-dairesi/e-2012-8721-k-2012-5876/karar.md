@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8721 E. , 2012/5876 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'nun yapılan yargılaması sonunda; atılı suçlardan beraatine dair Kırıkkale 1. Asliye Ceza Mahkemesinden verilen 03.06.2010 gün ve 2010/13 Esas, 2010/341 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin 08.04.2010 tarihli celsede davaya katılmak istemediğini beyan etmesi karşısında katılan sıfatı bulunmaması sebebiyle hükümleri temyiz etmeye ... bulunmadığından, müştekinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek, CMUK.nın 317. maddesi uyarınca REDDİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
