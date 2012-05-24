@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5587 E. , 2012/5904 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’in yapılan yargılaması sonunda; sanık hakkındaki kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına dair İstanbul 5. Ağır Ceza Mahkemesinden verilen 14.09.2010 gün ve 2005/328 Esas, 2010/307 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ve Asliye Ceza Mahkemesinin görevsizlik kararı içeriğine, sevke, hükme, temyizin kapsamına ve Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesine göre temyiz incelemesi yapma görevi Yargıtay Yüksek 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
