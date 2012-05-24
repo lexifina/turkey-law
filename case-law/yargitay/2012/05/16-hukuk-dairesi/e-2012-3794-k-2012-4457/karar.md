@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3794 E. , 2012/4457 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında 105 ada 76 ve 77 parsel sayılı 263,42 ve 123,39 metrekare yüzölçümündeki taşınmazlar, tapu kaydı nedeniyle davacı Hazine adına tespit ve tescil edilmiş, 117 ada 79 parsel sayılı 290,42 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda 117 ada 79 sayılı parsele yönelik Örtülü Köyü adına olan tapu kaydının iptali ile davacı Hazine adına tesciline, üzerindeki binanın köye ait olduğunun beyanlar hanesinde gösterilmesine, 105 ada 76 ve 77 sayılı parsellere yönelik davanın reddine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.05.2012 gününde oybirliği ile karar verildi.
