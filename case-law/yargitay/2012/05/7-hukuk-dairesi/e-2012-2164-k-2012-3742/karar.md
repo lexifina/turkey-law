@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2164 E. , 2012/3742 K.
+
+"İçtihat Metni" 1-Davacı ... vekili Av....’a mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenilmesi, vekil davadan çekilmiş ise durumun belgelendirilmesi,
+2-Davacı ... vekilinin davadan çekildiğinin belirlenmesi halinde davacı ...'ya daha önce yapılan tebligat usulüne uygun olmadığından mahkeme hükmünün davacı ...’ya 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.05.2012 tarihinde oybirliği ile karar verildi.
