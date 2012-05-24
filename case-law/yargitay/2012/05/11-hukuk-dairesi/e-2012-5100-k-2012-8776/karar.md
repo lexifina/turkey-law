@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2012/5100 E. , 2012/8776 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Aliağa Asliye Hukuk Mahkemesi’nce verilen 15.05.2009 gün ve 2005/404-2009/228 sayılı kararı onayan Daire’nin 21.12.2011 gün ve 2010/6409-2011/17382 sayılı kararı aleyhinde feri müdahil vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dairemizin 21.12.2011 günlü, 2010/6409 Esas-2011/17382 Karar sayılı ilamına karşı karar düzeltme isteminde bulunan Karahüseyinoğlu Gemi Söküm Demir Çelik Nak...Ltd.Şti.’nin davanın tarafı olmayıp, davalı taraf yanında davaya katılarak feri müdahil sıfatını almış ve lehine katıldığı tarafın mahkemece verilen kararı temyiz etmesi nedeniyle kendisi de katıldığı tarafla birlikte hükmü temyiz etme hakkını kullanmış ancak bu kez tek başına karar düzeltme isteminde bulunmuştur.
+Davanın tarafı olmayan, bu nedenle taraflara tanınmış hakları tek başına kullanma yetkisi bulunmayıp, ancak lehine katıldığı tarafla birlikte hareket etme yetkisine sahip olan feri müdahilin lehine katıldığı davalı tarafın karar düzeltme yoluna başvurmaması karşısında tek başına karar düzeltme yoluna başvurma hakkı bulunmamaktadır.Bu durumda tek başına karar düzeltme yoluna başvuru hakkı olmayan feri müdahilin karar düzeltme isteminin bu nedenle reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle feri müdahil Karahüseyinoğlu Gemi Söküm Demir Çelik Nak...Ltd.Şti. vekili tarafından yapılan karar düzeltme isteminin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 24.05.2012 tarihinde oybirliğiyle karar verildi.
