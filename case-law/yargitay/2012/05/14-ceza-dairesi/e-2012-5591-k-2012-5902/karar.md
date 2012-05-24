@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5591 E. , 2012/5902 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 4. Ağır Ceza Mahkemesinden verilen 17.02.2010 gün ve 2007/190 Esas 2010/30 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ve Asliye Ceza Mahkemesinin görevsizlik kararı içeriğine, sevke, hükme, temyizin kapsamına ve Yargıtay Kanununun 6110 sayılı Kanunun 8. madddesi ile değişiklik 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
