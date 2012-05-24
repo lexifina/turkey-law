@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/13897 E. , 2012/7905 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... köyü 143 ada 32 parsel sayılı 3659,61 m² yüzölçümündeki taşınmaz, senetsizden kazandırıcı zamanaşımı zilyetliği nedeniyle beyanlar hanesinde 1. derecede doğal sit alanında kaldığı şerh verilerek davalı adına tesbit edilmiştir. Davacı Hazine vekili, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın KABULÜNE ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline, tapunun beyanlar hanesine 1. derecede doğal sit alanında kaldığından korunması gerekli kültür ve tabiat varlığı olduğunun şerhine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 sayılı Yasaya göre 02.06.1948 tarihinde yapılıp kesinleşen orman kadastrosu, 3302 sayılı Yasaya göre 01.02.2001 tarihinde yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması ile 2008 yılında 4999 sayılı Yasayla değişik 6831 sayılı Yasanın 9. maddesine göre yapılan fenni hataların düzeltilmesi çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla 1086 sayılı H.Y.U.Y.nın 438. maddesi gereğince ONANMASINA 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve peşin alınan temyiz harcının istek halinde iadesine 24/05/2012 günü oybirliği ile karar verildi.
