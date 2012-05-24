@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3969 E. , 2012/5872 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...’nun yapılan yargılaması sonunda; eyleminin şantaj suçunu oluşturduğunun kabulü ile mahkûmiyetine dair Kocaeli 2. Ağır Ceza Mahkemesinden verilen 20.08.2010 gün ve 2010/6 Esas, 2010/263 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyiz kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemsi yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, sair yönleri incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
