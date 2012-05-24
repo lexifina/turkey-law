@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/6173 E. , 2012/3784 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-... ile davalılar 1-..., 2-..., 3-..., 4-..., 5-... (...), 6-..., 7-..., 8-..., 9-..., 10-... (...) ..., 11-..., 12-..., 13-..., 14-..., 15-..., 16-..., 17-... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 21.04.2009 gün ve 2002/530-2009/134 sayılı hükmü bozan Dairemizin 14.04.2011 gün ve 2009/7347-2011/2295 sayılı ilâmı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 5,70 TL red harcının karar düzeltme isteyen davacılara yükletilmesine, 24.05.2012 gününde oybirliğiyle karar verildi.
