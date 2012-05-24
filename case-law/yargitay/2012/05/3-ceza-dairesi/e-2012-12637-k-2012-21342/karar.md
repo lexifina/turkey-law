@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2012/12637 E. , 2012/21342 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Bozma ilamına uyulması karşısında 5728 Sayılı Kanun ile özel nitelikteki 6831 Sayılı Kanuna getirilen değişikliklerin değişiklik öncesi kanunlar ile değişiklik sonrası kanunların bir bütün halinde somut olaya uygulanması ile bir hüküm kurulması gerekirken değişiklik öncesi ve sonrası kanunların karma olarak sanık lehine uygulanması aleyhe temyiz isteği olmadığından bozma nedeni yapılmamıştır.
+Sanık müdafiinin temyiz itirazları, oluşa, yapılan yargılamaya, toplanan delillere, gerekçeye ve uygulamaya göre yerinde görülmediğinden, reddiyle bozmaya uyularak verilen hükmün ONANMASINA, 24.05.2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
