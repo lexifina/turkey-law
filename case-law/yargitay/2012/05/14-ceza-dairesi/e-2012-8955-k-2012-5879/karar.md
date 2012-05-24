@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8955 E. , 2012/5879 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Dörtyol Sulh Ceza Mahkemesinden verilen 04.02.2009 gün ve 2007/330 Esas, 2009/74 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece sanığın yokluğunda verilen 04.02.2009 tarihli hükmün 24.07.2009 günü usulüne uygun şekilde tebliğ edilmesinin ardından sanığın anılan hükmü CMUK.nın 310/1. maddesinde öngörülen kanuni bir haftalık süre geçtikten sonra 24.08.2009 tarihinde temyiz ettiği anlaşıldığından, vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
