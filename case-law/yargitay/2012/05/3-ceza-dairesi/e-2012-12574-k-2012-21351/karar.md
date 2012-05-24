@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2012/12574 E. , 2012/21351 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, tecil
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Uyarlama talebinin 5728 sayılı Yasanın gecici 1. maddesine göre yapıldığı anlaşıldığından, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 98 ve 101. maddesi uyarınca karar itiraza tabi olduğundan hükümlü müdafiinin temyiz itiraz dilekçesi olarak değerlendirilmesi için dosyanın tetkiksiz mahalline İADESİNE, 24.05.2012 tarihinde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
