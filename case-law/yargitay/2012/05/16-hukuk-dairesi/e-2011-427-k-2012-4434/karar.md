@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/427 E. , 2012/4434 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava ve temyize konu 128 ada 5 parsel sayılı 242434,12 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan, ekonomik yarar sağlanması mümkün yerlerden olduğundan ve kimsenin mülkiyet iddiasında bulunmadığından söz edilerek ham toprak niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. ... Dinçer'e vesayeten davacı ... tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tapu kaydı kapsamında kalan bölümlerinin kadastroca oluşan tapu kaydının iptali ve ... adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişi krokisinde (A) ve (B) harfleri ile gösterilen bölümlerinin tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu taşınmaz üzerinde davacı ... yararına 3402 sayılı Yasa'nın 14. maddesinde öngörülen edinme koşullarının gerçekleşmiş olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.05.2012 gününde oybirliği ile karar verildi.
