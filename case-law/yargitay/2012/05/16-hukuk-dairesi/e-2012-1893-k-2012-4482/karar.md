@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/1893 E. , 2012/4482 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ(MÜSTEMİR YETKİLİ)
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında 2386 ada 7 parsel sayılı 141,12 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ...'ın kullanımında olduğu şerhi verilerek arsa niteliği ile Hazine adına tespit edilmiştir. Davacı Hazine vekili, beyanlar hanesindeki zilyetlik şerhinin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın davalının kullanımında olduğu kabul edilmek sureti ile davanın reddine karar verilmiş ise de hüküm tarihi olan 20/12/2011 tarihinden sonra 26/04/2012 tarih ve 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 Sayılı Kanun'un 9. maddesinin 2. bendinde; Hazine tarafından kişiler aleyhine açılan davaların durdurulacağı belirtilmiştir. Sözü edilen yasa maddesi uyarınca işlem yapılmak üzere hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine şimdilik yer olmadığına, 24.05.2012 gününde oybirliğiyle karar verildi.
