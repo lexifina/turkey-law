@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/5772 E. , 2012/3797 K.
+
+"İçtihat Metni" Davalılardan ...’a aleyhindeki mahkeme hükmünün tebliğ edildiğine dair tebligat belgesi dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ evrakının dosyaya eklenmesi, aksi takdirde aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde adı geçene tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.05.2012 gününde oybirliği ile karar verildi.
