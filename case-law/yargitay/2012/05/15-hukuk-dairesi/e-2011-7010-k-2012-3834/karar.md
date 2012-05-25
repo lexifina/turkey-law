@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/7010 E. , 2012/3834 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. Gıda Pet. Turz. .... Tük. Malları İth. İhr. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 12. Asliye Hukuk Hakimliğince verilen 19.04.2011 gün ve 2008/190-2011/162 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı ... İnşaat Ltd. Şti.'nin ... tarafından verilen cevap dilekçesinde iflas ettiği belirtildiğinden mahkemece adı geçen şirketin iflas edip etmediğinin gerektiğinde taraflardan bilgi alınarak araştırılması, iflas etmiş ise mahkeme kararının iflas idaresine tebliği, iflas etmemiş ise davalı şirketin adresinin ticaret sicili müdürlüğünden sorulması, gelecek cevaba göre mahkeme kararının ve davacının temyiz dilekçesinin öncelikle normal yoldan tebliğe çıkartılması, tebliğ edilememesi halinde Tebligat Kanunu'nun 35. maddesine göre tebliğ edilip temyiz süresi de beklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.05.2012 gününde oybirliğiyle karar verildi.
