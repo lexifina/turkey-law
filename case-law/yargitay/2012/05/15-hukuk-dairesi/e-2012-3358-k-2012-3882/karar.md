@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2012/3358 E. , 2012/3882 K.
+
+"İçtihat Metni"Davacı... San. ve Tic. ...ile davalı T.C ...’nı Temsilen ... Muhakemat Müdürlüğü arasındaki davadan dolayı ... 6. Asliye Hukuk Hakimliğince verilen 04.03.2010 gün ve 2007/286-2010/56 sayılı hükmü bozan Dairemizin 19.12.2011 gün ve 2010/5322-2011/7680 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+1-Davada 45.000,00 TL.nın tahsili talep edilmiş, 2.404,94 TL’ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasa’nın 2 A-e maddesiyle değiştirilen HUMK’nın 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 9.350,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin ... Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE
+2-Davacının karar düzeltme istemi yönünden; ... ilamının karar düzeltme isteyen tarafa 19.03.2012 gününde tebliğ edilmiş ve karar düzeltme dilekçesinin 13.04.2012 gününde kaydedilmiş olmasına göre HUMK’nın 440. maddesindeki 15 günlük sürenin geçmiş bulunması nedeniyle dilekçenin REDDİNE, 25.05.2012 gününde oybirliğiyle karar verildi.
