@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/5832 E. , 2012/3796 K.
+
+"İçtihat Metni" Hükmü temyiz eden davacılar vekili Av....’a mahkemenin gerekçeli kararının tebliğ edildiğine dair tebligat belgesi dosyada bulunmadığından temyiz isteminin süresinde olup olmadığı anlaşılamamaktadır. Adı geçene hükmün tebliğine ilişkin belgenin evraka eklenmesi ya da tebliğ tarihinin belgelendirilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.05.2012 gününde oybirliği karar verildi.
