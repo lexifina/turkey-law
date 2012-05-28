@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7574 E. , 2012/6007 K.
+
+"İçtihat Metni"Sarkıntılık suçlarından sanıklar ... ve ...'nın bozma üzerine yapılan yargılamaları sonunda; atılı suçlardan görülen kamu davalarının zamanaşımı nedeniyle düşmesine dair Kırklareli 1. Sulh Ceza Mahkemesinden verilen 24.09.2010 gün ve 2010/56 Esas, 2010/528 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerin, O Yer Cumhuriyet Savcısı tarafından CMUK.nın 310/3. maddesinde öngörülen ve tefhimden başlayan bir aylık süreden sonra 01.11.2010 havale tarihli dilekçeyle temyiz edildiği anlaşıldığından, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi
