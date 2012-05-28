@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/11280 E. , 2012/12443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlü hakkında kurulan ... 2. Asliye Ceza Mahkemesinin 30/01/2001 tarih ve 2000/1733-2001/734 sayılı önceki hükmünün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.9.2007 gün ve 2007/125-2007/186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeden kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez. Aynı dosyada sanık olan ...'a ilişkin ilk hükmün, anılan sanık ... müdafi tarafından temyiz edilmesi ve Yargıtay 10. Ceza Dairesinin 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için kararı bozması üzerine, hakkındaki hüküm kesinleşmiş olan ... tekrar yargılanma sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukukî değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle; hükümlü ... hakkında yeniden kurulan 2. hükme yönelik, konusu bulunmayan adı geçen hükümlü ... müdafiinin temyiz itirazının 5320 Sayılı Kanun’un 8/1. maddesi yollaması ile CMUK'nun 317. maddesi uyarınca, isteme aykırı olarak REDDİNE, 5252 sayılı Kanun’un 9/3. maddesine göre, gereğinin taktiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 28/05/2012 tarihinde oybirliğiyle karar verildi.
