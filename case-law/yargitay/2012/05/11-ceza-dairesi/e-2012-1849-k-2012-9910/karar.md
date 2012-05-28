@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/1849 E. , 2012/9910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılığa teşebbüs
+HÜKÜM : 765 sayılı TCK'nun 102/4,104/2 ve 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri uyarınca zamanaşımı nedeniyle ortadan kaldırma
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "resmi belgede sahtecilik" suçu yönünden 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 16.10.1997 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürüldüğü, "nitelikli dolandırıcılığa teşebbüs" suçu yönünden ise, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, suçun tavsifinde ve zamanaşımı konusunda eksik inceleme ile ortadan kaldırma kararı verildiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.05.2012 gününde oybirliği ile karar verildi.
