@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5289 E. , 2012/9784 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanığın dolandırıcılık suçundan beraatine,
+Sahtecilik suçundan 765 sayılı TCK.nun 342/1, 59/2. maddeleri gereği 2 yıl 1 ay hapis cezası ile cezalandırılmasına dair.
+
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen "resmi belgede sahtecilik" suçunun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş, hükmolunan ceza miktarı itibari ile sanık hakkında 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşılmış, “nitelikli dolandırıcılık” suçu yönünden ise elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun gerekçeleri gösterilerek kabul ve takdir kılınmış ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebep içermeyen, katılan vekilinin dolandırıcılık suçunun oluştuğuna, indirim maddelerinin uygulanmaması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 28.05.2012 gününde oybirliğiyle karar verildi.
