@@ -1,0 +1,27 @@
+(Kapatılan)21. Hukuk Dairesi 2012/9827 E. , 2012/9206 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+Dava, iş kazası nedeni ile bakiye 5.070,00 TL maddi tazminatın olay tarihinden itibaren tahsili ve dava tarihi itibariyle manevi tazminat yönünden birikmiş faiz toplamı olan 9.920.00 TL'nin tahsili istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Uyuşmazlık; kısmi davada zarar miktarı belirlenmiş iken, bakiye maddi tazminat istemiyle açılan eldeki davada yeni verilere göre hesaplama yapılarak sonucuna göre karar verilip verilmeyeceği, belirtilen bu yöntemin, kesin hükmün ve usulü kazanılmış hakkın ihlali niteliğinde olup olmadığı, manevi tazminat yönünden faiz alacağı noktasında toplanmaktadır.
+Taraflar arasında, aynı maddi ve hukuki olgulara dayalı olarak açılıp sonuçlanan (kısmi) tazminat davasında istek kısmen hüküm altına alınmış ve kesinleşmiştir.
+Kural olarak; tam ya da kısmi olarak açılan her eda davası, birisi tespit, diğeri edaya ilişkin olmak üzere iki bölüm isteği kapsar.
+Kısmi dava sonucunda, davanın reddine ya da kabulüne karar verilmiş olması halinde, taraflar arasındaki borç ilişkisinin varlığı ya da yokluğu da tespit edilmiş olur. Bu tespit zorunlu olarak borç ilişkisinin tamamını kapsar. Bu nedenle; kısmi dava sonucu verilen ve kesinleşen kararın tespite ilişkin bölümü, aynı maddi ve hukuki sebebe dayanan, sonradan açılan ek dava için kesin hüküm oluşturur.
+Kesin hüküm bulunan bir konuda ise, mahkemenin, bu yönün doğruluğunu yeniden inceleme ve araştırma konusu yapmasına hukuken olanak bulunmamaktadır. Başka bir anlatımla, ek davaya bakan mahkeme, kısmi dava sonucu verilen ve kesinleşen hükmün tespite ilişkin bölümüyle bağlıdır. Bu yön kamu düzenine ilişkin olup, resen göz önünde bulundurulur.
+Anılan kısmi tazminat davasında, davalıların kusurlu eylemleriyle zararlandırıcı olayın meydana geldiği ve iş kazası niteliğinde bulunduğu yönündeki faile ve fiile (tespite) ilişkin olgular ile tazminatın hüküm altına alınan (eda) bölümü kesinleşmiştir.
+Belirtilen olgular dışında, tazminatın saklı tutulan fazlaya ilişkin ve bu nedenle da hüküm altına alınmayan bölümü ile hesap raporunun buna yönelik bölümünün kesinleştiğinden söz edilemez. Yerel mahkeme, aynı maddi ve hukuki olgulara dayalı olarak açılacak olan ek davada, kesinleşen olguları gözeterek hüküm kurmak, kesinleşmeyen olgular yönünden ise, taraf istem ve beyanlarını gözeterek araştırma yapmak durumundadır.
+Bu araştırma yapılırken, gerçek zarar miktarının belirlenebilmesi için hüküm tarihine en yakın tarihteki verilerin göz önünde tutulması gerekir.
+506 sayılı Sosyal Sigortalar Kanununa 4447 sayılı Kanunun 16. maddesi ile eklenen ve 4759 sayılı Kanunun 2. maddesi ile değiştirilen Ek 38. maddesi ile davacının gelirlerinde, her ay ödeme tarihlerinde bir önceki aya göre Devlet İstatistik Enstitüsü tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları indeksi artış oranı kadar telafi ödemelerde bulunuluyor olması karşısında, bu ödemelere ilişkin peşin sermaye değerinin de belirlenmesinde yasal zorunluluk bulunmaktadır (Hukuk Genel Kurulunun 22.12.2004 gün ve 2004/21-725 Esas ve 751 sayılı Kararı).
+Bu nedenle, hak sahiplerinin zararı belirlendikten sonra, mükerrer ödemeyi ve haksız zenginleşmeyi önlemek için, hüküm tarihine en yakın tarihte yürürlükte bulunan katsayı ile hak sahiplerinin gelirlerindeki artışların saptanmak suretiyle tazminattan indirilmek gerektiği açıktır (Hukuk Genel Kurulunun 11.7.2007 gün ve 2007/21-542 Esas ve 2007/549 sayılı kararı da aynı yöndedir). Oysa mahkemece kesinleşen dosyada hesaplanan tazminattan kısmi davada hüküm altına alınan miktar indirilmek suretiyle hüküm kurulmuştur.
+Yapılacak iş, hüküm tarihine en yakın tarihte belli olan veriler dikkate alınarak yeniden sigortalının tazminatını belirlemek ve belirlenen bu zarardan 4447 sayılı Yasanın ek 38. maddesi gereğince hüküm tarihine en yakın tarihte belli olan verilere göre hesaplanarak kurumca bildirilen peşin sermaye değeri indirilmek ek dava konusu yapılan miktarı geçmemek üzere karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yeniden hesap yapılmadan ve hüküm tarihine en yakın tarihteki verilere hesaplanacak peşin sermaye değerleri getirtilerek hesaplanan miktardan indirilmeden, kısmi davada belirlenen tazminattan hüküm altına alınan miktarların indirilmesi suretiyle yazılı şekilde karar verilmesi, ayrıca dava tarihinden önce yapılan manevi tazminat ödemelerinde ise ihtirazi kayıt bulunup bulunmadığının araştırılarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28/05/2012 gününde oybirliğiyle karar verildi.
