@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/1254 E. , 2012/4621 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 1. İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememeleri suçundan sanık ...'in beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ :
+Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179 ve TTK’nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenmesini meteakip şirketin iflasının istenmesi şartlarının bulunup bulunmadığı saptanmalıdır. Takibin ve şikayetin ... Motorlu Araçlar Servis Hiz.San. ve Tic. Ltd. Şti. ile ... Otomotiv Yedek Parça Nakl. İnş. Malz. Turizm Gıda San. ve Tic. Ltd. Şti. hakkında olmasına rağmen, şirketlerin muhasebecisinden her iki şirkete ait defter ve belgeler temin edilmeden sadece ... Motorlu Araçlar Servis Hiz. San. ve Tic. Ltd. Şti.nin ... Vergi Dairesine verdiği bilanço üzerinden yapılan incelemeye dayalı bilirkişi raporuna dayanılarak yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 28.05.2012 gününde oybirliğiyle karar verildi.
