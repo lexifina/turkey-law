@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/3079 E. , 2012/6022 K.
+
+"İçtihat Metni"Kaçırma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 01.05.2006 gün ve 2005/111 Esas, 2006/181 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.05.2012 tarihinde oybirliğiyle karar verildi.
