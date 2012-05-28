@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/6215 E. , 2012/3988 K.
+
+"İçtihat Metni" Dava ve temyize konu 108 ada 9 parsel sayılı taşınmazın tutanak aslının Kadastro ve Tapu Sicil Müdürlüğünden, başka dosyada da davalı ise derdest veya kesinleşmiş dava dosyasının mahkemesinden, onaylı tutanak örneğinde davalı olduğu bildirilen Kadastro Mahkemesinin 1997/98 Esas sayılı dava dosyasının mahkemesinden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.05.2012 gününde oybirliği ile karar verildi.
