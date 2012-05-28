@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/1403 E. , 2012/4647 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 5. İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememeleri suçundan sanıklar ..., ... ve ...'nun beraatlerine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Sanıklardan ... ve ... hakkında verilen hükmün temyiz incelemesi sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına ve ... Ticaret Sicili Memurluğunun 09.11.2009 tarih ve 3341 sayılı yazısına göre sanıklardan ... ve ...'nun şirketin yetkili temsilcisi olmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2- Sanıklardan ... hakkında verilen hükmün temyiz incelemesi sonunda;
+Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179 ve TTK’nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenmesini müteakip, şirketin iflasının istenmesi şartlarının bulunup bulunmadığı saptanmalıdır. Mahkemece borçlu şirketin muhasebecisinden şirkete ait ticari defterler ve bilançolar getirtilerek birlikte karşılaştırmalı olarak bilirkişi incelemesine tabi tutulduktan sonra sonucuna göre şikayet tarihi itibariyle sanığın hukuki durumunun takdiri gerekirken, sadece ... Vergi Dairesi Müdürlüğünden gönderilen 2008 yılı bilançosuna göre düzenlenen yetersiz bilirkişi raporuna göre yazılı şekilde beraat kararı verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 28.05.2012 gününde oybirliğiyle karar verildi.
