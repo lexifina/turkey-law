@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/6651 E. , 2012/6040 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve yaralama suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan ayrı ayrı mahkûmiyetine ilişkin hükme karşı sanık müdafiin vâki temyiz talebinin reddine dair Bakırköy 4. Asliye Ceza Mahkemesinden verilen 04.11.2011 gün ve 2011/154 Esas, 2011/740 Ek Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin, 19.01.2012 tarihinde tebliğ olunan hükmü, 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 27.01.2012 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
