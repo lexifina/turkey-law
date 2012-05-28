@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2012/2302 E. , 2012/4316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kastı aşan insan öldürme, yaralama, hakaret
+
+TÜRK MİLLETİ ADINA
+1 - Sanık ... müdafii ve sanık ...'in, ceza miktarı itibariyle yasal şartları taşımayan duruşma taleplerinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2- Sanıklar ... ve ... hakkında mağdur ...'ya yönelik hakaret suçundan verilen beraat kararları ile sanıklar ..., ... ve ... hakkında mağdur ...'ya yönelik hakaret suçundan haklarında verilen düşme kararlarını, temyizlerinde hukuki yararları bulunmadığından, sanıklar ... ve ... ile sanıklar müdafiilerinin bu hükümlerin gerekçelerine yönelik olmayan temyiz istemlerinin CMUK.nun 3 17. maddesi gereğince reddine karar verilmiştir.
+3- Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ...'in, kasten yaralama sonucu öldürme, sanık ...'in, mağdur ...'ya yönelik kasten yaralama ve hakaret suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, sanıklar, ... ve ... hakkında mağdur ...'ya yönelik hakaret suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, tahrikin varlığına, teşdiden ceza tayininin yersizliğine, sanık ... ve müdafiinin sübuta vesaireye yönelen, sanık ... ve müdafinin bir sebebe dayanmayan, katılanlar vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında sanık ...'in tahliye talebinin reddine 28/05/2012 gününde oybirliği ile karar verildi.
