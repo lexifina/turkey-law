@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/22849 E. , 2012/5980 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 7. Ağır Ceza Mahkemesinden verilen 03.06.2010 gün ve 2010/167 Esas, 2010/166 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin temyiz isteminin kasten yaralama suçundan kurulan mahkûmiyet hükmüne yönelik olduğu anlaşılmakla;
+İddianamedeki tavsif ve sevke ve temyizin kapsamına göre, Yargıtay Kanununun 14. maddesi ve 18.02.2012 tarihli Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı kararı uyarınca temyiz incelemesi yapma görevi Yargıtay 3. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
