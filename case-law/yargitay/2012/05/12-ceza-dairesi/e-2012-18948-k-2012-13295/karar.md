@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18948 E. , 2012/13295 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama, Kasten yaralama, Hakaret
+Hüküm : 765 sayılı TCK'nın 102/4, 104/2, CMK'nın 223/8. maddeleri uyarınca davanın düşmesine.
+
+Taksirle yaralama, hakaret ve kasten yaralama suçlarından, sanık hakkındaki davanın zamanaşımı nedeniyle düşürülmesine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkındaki davada zaman aşımının soruşturma izni talep tarihi olan 16.01.2004 tarihinden Bölge İdare Mahkemesi tarafından soruşturma izni verilen 13.07.2004 tarihine kadar zamanaşımı süresinin durması karşısında karar tarihi olan 12.02.2009 tarihi itibariyle zaman aşımının gerçekleşmediği anlaşılmış isede;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 459/2, 482/3, 456/4. maddelerinde yaptırıma bağlanmış olup, anılan suçlar aynı Kanunun 102/4 maddesi uyarınca 5 yıllık zamanaşımına tabidir.Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 24.09.2002 tarihinden itibaren durma nedenlerindeki sürede ilave edildiğinde 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
