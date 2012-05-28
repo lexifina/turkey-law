@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/7472 E. , 2012/9918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1-Katılan vekilinin, sanıklar ..., ... ve ... hakkında kurulan beraat hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, elde edilen delillerin mahkumiyete yeterli olmamasına, mahkemenin soruşturma sonunda oluşan inanç ve takdirine, göre, katılan vekilinin yetersiz bilirkişi raporuna dayanarak eksik inceleme sonucunda sanıklar hakkında beraat hükmü kurulduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle bu sanıklar yönünden kurulan beraat hükümlerinin istem gibi ONANMASINA,
+2-Katılan vekilinin, sanık ... hakkında kurulan beraat hükmüne yönelen temyiz itirazlarına gelince;
+Maco Gıda İç ve Dış Tic. Şti tarafından Ambarlı Gümrük İdaresine ibraz edilen gümrük giriş beyannamesinin ekinde bulunan faturaların sahte olduğu ve düşük kıymet ihtiva ettiği iddiasıyla açılan kamu davasında, beyanname ekinde ibraz edilen faturalara ilişkin olarak Gümrük Kontrolörleri Başkanlığı aracılığıyla ABD Gümrük Makamları nezdinde yapılan sorgulama neticesinde, ABD Gümrük İdaresinin 26.07.2004 ve 08.10.2004 tarihli yazılarından ve ekinde bulunan belgelerden, Magic Seasoning Blends, Agrilik Food İnc., NPD National Parts Depot, Bald Mountain Maple İnc. ve Ocean Spary firmalarına ait olan ve Maco Gıda İç ve Dış Tic. Ldt. Şti. tarafından gümrük giriş beyannamesi ekinde ibraz edilen faturaların sahte olduğunun anlaşılması karşısında, sanığın yetkili temsilcisi olduğu ve işlemlerini yürüttüğü firma adına ithalatını gerçekleştirdiği ürünlere ilişkin olarak daha az vergi ve harç ödemek maksadı ile sahte olarak düzenlenen faturaları gümrük idaresine ibraz ederek resmi belge niteliğinde olan içeriği itibariyle sahte gümrük giriş beyannamesi düzenlettiği ve üzerine atılı bulunan resmi belgede sahtecilik suçunun unsurlarının oluştuğu gözetilmeden, mahkumiyeti yerine yetersiz bilirkişi raporuna dayanarak yazılı şekilde beraat hükmü tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanık ... hakkında kurulan beraat hükmünün bu sebepten dolayı 5320 sayılı Yasının 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.05.2012 gününde oybirliğiyle karar verildi.
