@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6382 E. , 2012/3984 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 210 ada 12, 104 ada 6, 111 ada 2, 139 ada 6 ve 210 ada 18 parsel sayılı taşınmazlar üzerinde tespit tarihinde zilyet davalı ... ve arkadaşları yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.05.2012 gününde oybirliği ile karar verildi.
