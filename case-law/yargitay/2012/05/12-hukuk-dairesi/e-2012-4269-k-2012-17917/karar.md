@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/4269 E. , 2012/17917 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bergama İcra Hukuk Mahkemesi
+TARİHİ : 06/10/2011
+NUMARASI : 2011/198-2011/316
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+5582 Sayılı yasanın 35. maddesi ile 3065 Sayılı KDV Kanunu’nun 17. maddesinin 4. fıkrasına eklenen (ş) bendi uyarınca; "2499 Sayılı Sermaye Piyasası Kanununun 38/A maddesinde tanımlanan konut finansmanı amacıyla teminat gösterilen veya ipotek konulan konutun, konut finansman kuruluşları, Toplu Konut İdaresi Başkanlığı, ipotek finansmanı kuruluşları ya da üçüncü kişilere teslimi (müzayede mahallinde yapılan satışlar dahil) ile bu şekilde alınan konutun, konut finansman kuruluşları, Toplu Konut İdaresi Başkanlığı veya ipotek finansmanı kuruluşları tarafından teslimi (müzayede mahallinde yapılan satışı dahil)" KDV’den istisna tutulmuştur.
+Somut olayda, ihalesi yapılan taşınmazın, konut finansmanı amacı ile teminat gösterilen ve üzerine ipotek konulan taşınmaz olduğu hususu taraflar arasında tartışma konusu değildir. Bu durumda, sözü edilen konut satışının, yukarıda açıklanan yasal düzenleme kapsamında Katma Değer Vergisine tabi olmadığı ve bu vergiden istisna tutulduğu halde, bunun ilan ve şartnameye geçirilmemesi ve satış ilanı ve şartnamesinde Katma Değer Vergisine tabi olacağının belirtilmesinin talep ve talibi menfi yönde etkileyeceği kuşkusuzdur (HGK’nun 1991/12-98 Esas alıcı çıkmadığı, 2. açık artırma günü ise satışa yalnızca alacaklı bankanın iştirak ettiği ve aynı gün alacağa mahsuben taşınmazın adı geçene ihale edildiği de düşünüldüğünde 3. kişilerin ihaleye rağbeti ve katılımının olumsuz yönde etkilendiği sonucuna varılmalıdır.
+O halde mahkemece, açıklanan yasaya aykırı durum nedeni ile ihalenin normal şartlar altında yapılmadığı ve zarar unsurunun varlığı da kanıtlanmış olduğu değerlendirilerek ihalenin feshine karar verilmesi gerekirken, yazılı şekilde şikayetin reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/05/2012 gününde oybirliğiyle karar verildi.
