@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7904 E. , 2012/6037 K.
+
+"İçtihat Metni"Resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Büyükçekmece 2. Sulh Ceza Mahkemesinden verilen 10.12.2009 gün ve 2008/166 Esas, 2009/1003 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik CMUK.nın 305/1-3. maddesi gereğince 2000 TL'ye kadar olan para cezaları kesin nitelikte bulunup, tür ve miktarı itibarıyla verildiği tarihte kesin olan hükmün temyiz kabiliyeti bulunmadığından, CMUK.nın 317. maddesi uyarınca sanığın temyiz isteminin REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
