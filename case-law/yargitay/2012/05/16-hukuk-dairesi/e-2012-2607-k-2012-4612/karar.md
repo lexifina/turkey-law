@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2607 E. , 2012/4612 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında 3402 sayılı yasanın Ek. 4. maddesi uyarınca yapılan kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen Ek 4. madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 170 ada 23 parsel sayılı , 758,22 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve Salih oğlu ...'nun zilyetliğinde olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., baba adının ... olduğu halde yanlışlıkla ... olarak yazıldığını, hatalı yazılan baba adının doğru şekilde ... olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli parselin kadastro tespit tutanağının beyanlar hanesindeki “Bu taşınmaz .. oğlu ...'nun zilyetliğindedir” yazılı zilyetlik şerhinin iptali ile; tutanağın beyanlar hanesine “Bu taşınmaz ... oğlu 1973 doğumlu ... 'nun zilyetliğindedir” şerhinin yazılmasına ve taşınmazın kadastro tespiti gibi aynı ada ve parsel numarası ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.05.2012 gününde oybirliği ile karar verildi.
