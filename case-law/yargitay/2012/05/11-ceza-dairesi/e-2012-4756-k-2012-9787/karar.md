@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/4756 E. , 2012/9787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Karar başlığında yanlış gösterilen suç tarihinin mahallinde 01.05.2005 olarak düzeltilmesi mümkün görülmüştür.
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen “T.H. Antalya Profil İnş. Malz. ve Yapı Kim. San. Tic. Ltd. Şti.” hakkında düzenlenen 14.02.2008 tarih ve VDNR-2008-743/1, “T.H.Batıhan İnş. Taah. Tur. San. Tic. Ltd. Şti.” hakkında düzenlenen 05.03.2008 tarih ve VDNR-2008-VI-224/6 sayılı vergi tekniği raporları ve ekleri dosyaya getirtilip, ilgili firma yetkilileri hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akibeti araştırılıp bu dava ile birleştirilmemesi halinde, dava dosyaları celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteciliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.05.2012 gününde oybirliğiyle karar verildi.
