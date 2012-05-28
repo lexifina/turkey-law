@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2605 E. , 2012/4611 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında 3402 sayılı yasanın Ek. 4. maddesi uyarınca yapılan kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen Ek 4. madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 116 ada 2 parsel sayılı, 4.929,06 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve "parsel 1954 doğumlu ... oğlu ...'ın kullanımındadır" şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ... yasal süresi içerisinde çekişmeli taşınmazı 1978 yılında ... ve...'dan satın aldığını, o tarihten bu yana da kullandığını belirtip adına tescilini talep ve dava etmiştir. Mahkemece yargılama sonunda, Hazine ve Orman Genel Müdürlüğü yönünden davanın husumet nedeni ile reddine, davalı ... yönünden davanın kabulü ile; çekişmeli 116 ada 2 parsel sayılı taşınmazın ... oğlu ... tarafından kullanıldığına ilişkin tespitin iptaline, taşınmazın davacı ... Ziya oğlu ... 'nın kullanımında olduğunu tespitine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.05.2012 gününde oybirliği ile karar verildi.
