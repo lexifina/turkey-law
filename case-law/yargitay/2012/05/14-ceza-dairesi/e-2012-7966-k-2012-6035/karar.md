@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7966 E. , 2012/6035 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ... ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Adana 1. Çocuk Mahkemesinden verilen 21.01.2011 gün ve 2009/106 Esas, 2011/37 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün, O Yer Cumhuriyet Savcısı tarafından CMUK.nın 310/3. maddesinde öngörülen ve tefhimden başlayan bir aylık süreden sonra 10.03.2011 havale tarihli dilekçeyle temyiz edildiği anlaşıldığından, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
