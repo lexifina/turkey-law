@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2010/17250 E. , 2012/12542 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun niteliği, ceza türü, süresi ve tarihine göre dosya görüşüldü:
+Temyiz dilekçesinin süresi içinde verilmediği anlaşıldığından, 5320 ... Yasanın 8/1 ve 1412 ... CMUK’nın 317.maddesi uyarınca sanık ...'ın tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
