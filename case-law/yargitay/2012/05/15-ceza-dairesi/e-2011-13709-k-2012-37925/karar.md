@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/13709 E. , 2012/37925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 12.12.2006 gün ve 2006/11301 esas, 2006/296 sayılı kararında da açıklandığı üzere "belli hakları kullanmaktan yoksun bırakılma" başlığı altında yeni sistemde güvenlik tedbiri olarak düzenlenmiş bulunan ve hapis cezası mahkumiyetinin yasal sonucu olan hak mahrumiyetleri kararda gösterilmemiş olsa bile 5237 sayılı TCK.nun 53. maddesinin infaz sırasında dikkate alınması mümkün görülmüştür.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda;Katılanın yanında işçi olarak çalışan sanığın mezbahaneye götürmek için katılana ait kamyonete yüklenen hayvanları kimliği belirlenemeyen kişilere satıp kaçması şeklinde gerçekleşen olayda hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine,Ancak;
+1-Sanık hakkında belirlenen temel gün adli para cezasının para cezasına çevrilmesi sırasında uygulanan yasa maddesinin gösterilmemesi suretiyle CMK'nun 232/6.maddesine aykırılık oluşturulması,
+2-Adli para cezalarının 5083 sayılı Kanun'un 1.maddesi ile 01.01.2009 tarihinde yürürlüğe giren Bakanlar Kurulu'nun 04.04.2007 tarih ve 2007/11963 sayılı kararının 1.maddesi uyarınca Türk Lirası(TL) olarak belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,hükümde adli para cezası gün karşılığının belirlendiği kısımlara ''TCK'nun 52/2 maddesi uyarınca''ibaresi eklenmesi ,hükümde yer olan "YTL" ibaresinin "TL" olarak değiştirilmesi suretiyle ;sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,28.05.2012 gününde oybirliğiyle karar verildi.
