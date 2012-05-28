@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/4319 E. , 2012/9845 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 347, 59/2, 647 sayılı Yasanın 4. maddeleri gereğince 100.- YTL adli para cezası ile cezalandırılması, 6. madde uyarınca cezanın ertelenmesi
+
+Yerel mahkemenin 05.12.2008 tarihli hükmünün, katılan ve vekilinin yüzüne karşı tefhim edildiği, tefhim tarihine göre 1 haftalık temyiz süresinin 12.12.2008 tarihinde sona ereceği, katılan ve vekilinin temyiz dilekçesinin tarihinin ise 15.12.2008 olduğu, her ne kadar 01.12.2008 gün ve 14331 sayılı Başbakanlık Genelgesinde, 12.12.2008 Cuma günü kamuda çalışan memur, işçi ve diğer personelin idari izinli sayılacakları belirtilmiş ise de; belirtilen günde resmi daire ve kuruluşların tatil edileceklerinden söz edilmediği, aksine söz konusu genelgede "hizmetlerin aksatılmaması, kurum yöneticilerince gerekli tedbirlerin alınması ve zorunlu hizmetlerin yürütülmesi için asgari seviyede eleman bulundurulması" belirtilmek sureti ile, 12.12.2008 tarihinde tüm resmi daire ve kuruluşların açık olduğu ve bu günün tatil edilmediği hususunun açıkça vurgulandığı, bu nedenle katılan ve vekilinin hükmü 12.12.2008 Cuma günü mesai bitimine kadar temyiz etmesi gerekirken 15.12.2008 tarihinde ve yasal süresinden sonra temyiz ettikleri anlaşıldığından,
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 15.12.2008 tarihinde hükmü temyiz eden katılan ve vekilinin temyiz isteminin aynı Kanunun 317. maddesi uyarınca istem gibi REDDİNE, 28.05.2012 gününde oybirliğiyle karar verildi.
