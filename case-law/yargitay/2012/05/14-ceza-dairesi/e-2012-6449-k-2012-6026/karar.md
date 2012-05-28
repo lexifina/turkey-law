@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/6449 E. , 2012/6026 K.
+
+"İçtihat Metni"Cinsel tâciz suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 14. Sulh Ceza Mahkemesinden verilen 07.06.2010 gün ve 2010/74 Esas, 2010/1326 Karar sayılı hükmün Yargıtayca incelenmesi sanık ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305/1. maddesi uyarınca kesin olan hüküm temyizi kabil olmadığından, sanık ve O Yer Cumhuriyet Savcısının temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
