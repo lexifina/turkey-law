@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/12191 E. , 2012/21848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hüküm fıkrasında uygulama maddesinin TCK'nin 62/1. maddesi yerine 765 sayılı TCK'nin 59/2.maddesi gösterilmesi mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın itirazlarının reddiyle hüküm 5320 sayılı Yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi ONANMASINA, 28/05/2012 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
