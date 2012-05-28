@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2012/3648 E. , 2012/12531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın olay tarihinde gece vakti saat 21:45 sıralarında yakınan şirketin ... ili ... Beldesindeki baz istasyonuna haksız yere elinde bulundurduğu anahtarla kapıyı açarak girip, içerideki klimayı çalması şeklinde gerçekleşen eyleminin, 765 sayılı TCK'nın 493/2. (5237 sayılı TCK'nın 142/2-d) maddelerindeki suça uyduğu, sanığın üzerine atılı eyleme uyan 765 sayılı TCK'nın 493/2. maddesinde tanımlanan suçun gerektirdiği cezanın türü ve üst sınırına göre; aynı Kanunun 102/3 ve 104/2. maddelerine göre 10 yıllık asli zamanaşımı süresi ile 15 yıllık genel dava zamanaşımı süresinin öngörüldüğü, yine 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/2-d. maddesinin gerektirdiği cezanın türü ve üst sınırına göre; aynı Kanunun 66/1-d ve 67/4. maddelerine göre 15 yıllık asli zamanaşımı süresi ile 22 yıl 6 aylık genel dava zamanaşımı süresinin öngörüldüğü ve gerek asli, gerek genel dava zamanaşımı sürelerinin gerçekleşmediği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 28.05.2012 tarihinde oybirliğiyle karar verildi.
