@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1870 E. , 2012/5953 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Düzce 1. Asliye Ceza Mahkemesinden verilen 02.02.2010 gün ve 2008/859 Esas, 2010/63 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama aşamasında vekili bulunmayan sanığa 15.06.2010 tarihinde tebliğ edilen hükmü, sanık müdafiin 1412 sayılı CMUK.nın 310/2. maddesinde belirtilen yasal 1 haftalık süreden sonra 21.10.2010 tarihinde temyiz ettiği anlaşıldığından, süresinde yapılmayan temyiz itirazlarının 5320 sayılı Kanunun 8/1. maddesi ve CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliği ile karar verildi.
