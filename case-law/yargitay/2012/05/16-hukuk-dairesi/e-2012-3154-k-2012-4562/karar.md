@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3154 E. , 2012/4562 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Yasa'ya 5831 sayılı yasayla eklenen ek 4.madde kapsamında 6831 sayılı Yasa'nın 2/B maddesi gereğince yapılan kadastro sırasında 310 ada 5 parsel sayılı 620.15 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde "6831 sayılı yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı "şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacılar taşınmazın kendilerinin kullanımında olduğu iddiası ile bu yönde beyanlar hanesinde şerh verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda kadastro tespitinin kesinleşmediği belirtilerek mahkemenin görevsizliğine, karar kesinleştiğinde dosyanın yetkili ve görevli Sultanbeyli Kadastro Mahkemesine gönderilmesine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.05.2012 gününde oybirliği ile karar verildi.
