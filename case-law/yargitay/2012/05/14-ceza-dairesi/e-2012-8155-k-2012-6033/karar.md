@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8155 E. , 2012/6033 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Düzce 2. Sulh Ceza Mahkemesinden verilen 17.02.2011 gün ve 2010/600 Esas, 2011/93 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, yüzüne karşı verilen hükmü 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 25.02.2011 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.05.2012 tarihinde oybirliğiyle karar verildi.
