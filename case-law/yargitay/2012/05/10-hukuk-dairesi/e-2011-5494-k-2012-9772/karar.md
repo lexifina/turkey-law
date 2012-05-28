@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/5494 E. , 2012/9772 K.
+
+"İçtihat Metni"
+Sosyal Sigortalar Kurumu Başkanlığı (devredilen SSK) adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında Antalya 1. İş Mahkemesinden verilen 07.07.2010 günlü ve 87/247 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 294 ve 297. maddelerindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalı ...'ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 28.05.2012 gününde oybirliğiyle karar verildi.
