@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/11975 E. , 2012/13244 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Uygulama : TCK'nın 89/4, 62/1-2, 50/4, 52/2-son. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükme esas alınan 24.11.2008 tarihli bilirkişi raporunda, dosya kapsamındaki tüm bilgi, belge, tutanaklar, ifade beyanları, tahkikat evrakı ve tanzim edilen kaza tespit tutanağı ile keşif mahallinde yapılan ölçüm ve tespitlere göre, her ne kadar her iki sürücü de yeşil ışıkta geçtiklerini beyan etmişler ise de, katılan ...'ın kullandığı kamyonetin daha önceden kavşağı terk ettiği bu esnada kazanın meydana geldiği, bu nedenle halk otobüsü sürücüsü olan sanığın kavşaklarda geçiş önceliğine riayet etmediği, kavşaklara girerken hızını azaltıp yola ve kavşak içerisinde dönüş yapan araca da dikkatini iyi vererek geçişini güvenli yapması gerekirken bunlara riayet etmeyerek kazanın oluşumunda tamamen kusurlu olduğu belirtilmiş olup, meskun mahalde, gece, kavşağa yaklaşırken hızını azaltmayan ve kaza anında katılan ...'ın geçişini tamamlamak üzere olması nedeni ile kavşaklarda geçiş önceliğine uymayan ve kendi geçiş güvenliğini sağlamak için zamanında yeterli ve etkili tedbirleri almayan sanığın neden olduğu olayda tam kusurunun bulunduğu kanaatine ulaşıldığından, tebliğnamenin eksik incelemeye ilişkin bozma düşüncesine iştirak edilmemiştir.
+Kırmızı ışık ihlali yaptığı ve tam kusurlu olduğu kabul edilen sanık hakkında bilinçli taksir hükümlerinin uygulanmaması ve temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik incelemeye, kusurunun bulunmadığına ilişkin temyiz itirazlarının reddiyle; hükmün isteme aykırı olarak ONANMASINA, 28/05/2012 tarihinde oybirliğiyle karar verildi.
