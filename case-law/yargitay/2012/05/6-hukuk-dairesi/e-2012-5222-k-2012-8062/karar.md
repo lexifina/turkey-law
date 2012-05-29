@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/5222 E. , 2012/8062 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1- 06.06.2008 tarihinde yürürlüğe giren 5766 sayılı Amme Alacaklarının Tahsili Usulü Hakkında ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Yasanın 11.maddesinin (d) bendinde Yargıtay'a yapılacak temyiz başvurularında 90,00 TL temyiz harcı ile ayrıca alınması gereken (18,40 TL) temyiz harcının alındığına dair herhangi bir belge dosyada bulunmamaktadır. Temyiz harcının temyiz eden taraftan alınıp alınmadığının araştırılması, alınmışsa bu belgenin dosyasına konulmasından sonra dosyanın gönderilmesi, sözü edilen temyiz harcı alınmamışsa 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.'nın 434/3. maddesi uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanması ve belgenin dosyaya konulması,
+2- Hükmün, davalılardan ... ile ...'a tebliğ edildiğine ilişkin bilgi ve belgeye dosya içinde rastlanmamıştır. Yine, ...'a hükmün tebliği için çıkartılan tebligatın yapılamadan iade edildiği halde yeniden usulüne uygun tebligatın çıkartılmadığı anlaşılmıştır. Adı geçenlere hükmün, Tebligat Kanunu ve Tüzüğü hükümlerine göre usulüne uygun tebliğ edilip temyiz süreleri de beklenildikten sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2012 gününde oybirliğiyle karar verildi
