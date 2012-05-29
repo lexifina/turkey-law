@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1106 E. , 2012/4022 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 29.05.2012 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhtesatın aidiyetinin tespiti ile beyanlar hanesindeki şerhin iptali ve tescili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından tarafların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 965,77 TL harcın davalıdan alınmasına, peşin alınan harcın mahsubu ile fazla alınan 300,85 TL harcın istek halinde davacı tarafa iadesine, 29.05.2012 gününde oybirliği ile karar verildi.
