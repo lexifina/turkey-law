@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/12487 E. , 2012/9498 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 17/01/2006-29/09/2006 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacının davalı bakanlığa bağlı Düzce İl Tarım Müdürlüğü'nde 506 sayılı Yasa kapsamında 17/01/2006-29/09/2006 tarihleri arasında 187 gün çalıştığının tespiti yönünden davalı Kurum vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+2-Davacının 5620 sayılı Yasa'nın 1. maddesi uyarınca geçici işçi kadrosundan sürekli işçi veya sözleşmeli personel statüsüne alınması gerektiğine ilişkin istemine gelince;
+5620 sayılı Kanunun 1. maddesinde bazı kamu kurum ve kuruluşlarında çalışan geçici işçilerin sözleşmeli personel pozisyonlarına veya sürekli işçi kadrolarına geçirilme koşul ve yöntemi düzenlenmiştir. Buna göre maddede belirtilen kamu kurum ve kuruluşlarında çalışan işçinin sürekli işçi kadrosuna geçirilmesi için 2006 yılı içerisinde usulüne uygun olarak vizesi yapılmış geçici iş pozisyonlarında toplam 6 ay veya daha fazla süreyle geçici işçi olarak çalışmış olmak gerekir.
+Sözü edilen Kanunun 3. maddesine göre bu Kanunun yayımı tarihinden itibaren 1 inci madde kapsamındaki idare, kurum ve kuruluşlarda geçici iş pozisyonlarında işçi çalıştırılamaz. Ancak mevsimlik ve kampanya işleri ile orman yangınıyla mücadele hizmetlerinde bir malî yılda 6 aydan az olmak üzere vize edilecek geçici iş pozisyonlarında işçi çalıştırılabilir. Bu şekilde çalıştırılacak işçiler için her malî yılda maddede belirtilen mercilerden geçici iş pozisyon vizesi alınması zorunludur. Söz konusu vize işlemi yapılmaksızın geçici işçi çalıştırılamaz ve herhangi bir ödeme yapılamaz. İl özel idareleri ile bunların müessese ve işletmelerinde (Türk Ticaret Kanunu hükümlerine göre kurulmuş olan şirketler hariç) bu fıkra hükümlerine göre geçici işçi çalıştırılabilmesine ilişkin usûl ve esaslar İçişleri Bakanlığı tarafından belirlenir.
+Kanunun geçici 1. maddesine göre “kanunda belirtilen şartları taşımadıkları için sürekli işçi kadrolarına veya sözleşmeli personel statüsüne geçişi yapılamayan ve bu Kanunun 3.maddesi kapsamına girmeyen geçici işçiler, ilgili idare, kurum ve kuruluşlarda bir mali yılda 6 aydan az olmak üzere bu Kanunun 3.maddesinde belirtilen usule göre vizesi yapılacak geçici iş pozisyonlarında çalıştırılmaya devam olunabilir”.
+Kadro tahsisi idari bir işlemdir. İdari işlem tesis edecek şekilde yargı kararı verilemez. İdarenin 5620 sayılı yasa kapsamında sürekli işçi veya sözleşmeli personel statüsüne geçirilmesi için düzenlediği kadro tahsis işlemi bir idari işlem olup, bu işlemin iptaline yönelik uyuşmazlığın, kısaca sürekli işçi kadrosunda bulunması gerektiği yönündeki istemin idari yargı yerinde çözülmesi gerekir. Zira 5620 sayılı yasadan kaynaklanan düzenleyici işlem niteliğindeki uyuşmazlığın çözüm yeri idari yargıdır.
+Davalı kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 29/05/2010 gününde oybirliğiyle karar verildi.
