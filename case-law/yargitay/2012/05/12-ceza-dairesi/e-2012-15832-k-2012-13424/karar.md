@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/15832 E. , 2012/13424 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : 765 sayılı TCK 102/4, CMK 'nın 223/8 . maddeleri gereğince düşme
+
+2863 sayılı Kanuna muhalefet suçundan, sanık hakkında açılan davanın zamanaşımı nedeni ile düşmesine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihi ile dava tarihi arasında zamanaşımı dolduğu gerekçesiyle davanın düşmesine karar verilmesinde isabetsizlik görülmediğinden, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29/05/2012 tarihinde oybirliğiyle karar verildi.
