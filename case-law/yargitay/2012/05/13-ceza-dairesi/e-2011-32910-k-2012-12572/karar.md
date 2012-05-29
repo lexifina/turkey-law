@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/32910 E. , 2012/12572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında TCK’nın 53. maddesi ile uygulama yapılırken, her bir suç nedeniyle verilen cezanın yasal sonucu olarak her suç için ayrı ayrı anılan maddenin uygulanması gerektiğinin gözetilmemesi, TCK'nun 53. maddesinde belirtilen haklardan yoksun kılınma kararının hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni yapılmamıştır.
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.04.2008 gün ve 2008/1-157 Esas, 2008/74 Karar sayılı ilamında açıklandığı üzere; tekerrür uygulamasına esas alınacak hükümlülüklerin ve sonraki suç tarihinin 01.06.2005 tarihinden önce olması halinde; 5237 sayılı TCK.nun lehe kabulü ile yapılan uygulamalarda aynı Kanunun 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, hükümlü ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki “sanığın tekerrüre esas sabıkaları bulunduğundan infazın TCK 58. madde hükümlerine göre yapılmasına” ilişkin bölümün karardan çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2012 gününde oybirliğiyle karar verildi.
