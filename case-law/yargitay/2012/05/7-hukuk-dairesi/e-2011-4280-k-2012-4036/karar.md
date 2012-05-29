@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/4280 E. , 2012/4036 K.
+
+"İçtihat Metni" Hasarın meydana geldiği yere ilişkin olarak davalı iş sahibi ... Park. G. Menkul Yat. Or.İş. ve Tic.A.Ş. ile diğer davalı yüklenici ... İnş. Nak. Oto. Tic. ve San. Ltd. Şti. arasında düzenlenen ”kazı çalışmaları” işine ait sözleşmenin ve eki idari ve teknik şartnamelerin aslı ya da onaylı örneğinin getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.05.2012 gününde oybirliği ile karar verildi.
