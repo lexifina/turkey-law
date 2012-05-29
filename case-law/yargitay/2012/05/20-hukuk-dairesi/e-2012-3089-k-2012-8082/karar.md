@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/3089 E. , 2012/8082 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan .... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, dava konusu ..... köyü 101 ada 7 nolu 23224,27 m2 yüzölçümlü ve 101 ada 10 nolu 152069,19 m2 yüzölçümlü taşınmazlar, hali arazi niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., zilyetliğe dayanarak, çekişmeli taşınmazların kendisine ait bölümlerinin adına tesciline karar verilmesini istemiştir. Davacı ..., zilyetliğe dayanarak, çekişmeli 101 ada 7 nolu taşınmazın adına tesciline karar verilmesini istemiştir. Mahkemece, 101 ada 10 nolu parsel yönünden açılan dava tefrik olunarak yapılan yargılama sonunda, çekişmeli 101 ada 7 nolu taşınmazın, (A) ile gösterilen bölümünün zilyetlikle kazanılması mümkün olmayan hali arazi olduğu, (D) ile gösterilen bölümünün orman sayılan yerlerden olduğu, zilyetlik yoluyla ormandan yer kazanılamayacağı, davacı yararına zilyetlikle mülk edinme koşullarının oluşmadığı, davacı ...'ın keşif sırasında davasından feragat ettiği gerekçesiyle davanın reddine ve 101 ada 7 nolu taşınmazın, bilirkişi raporuna ekli krokide (A) ile gösterilen 168,24 m2 yüzölçümlü bölümünün tespit gibi, hali arazi vasfıyla Hazine adına tesciline, aynı krokide (D) ile gösterilen 23056,03 m2 yüzölçümlü bölümün orman vasfıyla Hazine adına tesciline karar verilmiş, hüküm davacılardan ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 29/05/2012 gününde oybirliği ile karar verildi.
