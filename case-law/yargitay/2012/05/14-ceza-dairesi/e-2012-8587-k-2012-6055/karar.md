@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8587 E. , 2012/6055 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Erdek Sulh Ceza Mahkemesinin 22.10.2009 gün ve 2009/235 Esas, 2009/723 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin Erdek Sulh Ceza Mahkemesinden verilen 07.01.2010 gün ve 2009/235 Esas, 2009/723 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 29.05.2012 tarihinde oybirliğiyle karar verildi.
