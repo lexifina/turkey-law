@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/20466 E. , 2012/13376 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 22/3, 53/6, 63/1. maddeleri uyarınca mahkumiyet
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeyle hüküm verildiğine ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Dosya içeriği ve mahkemenin kabulüne göre, sanığın yönetimindeki kamyonla ışık kontrollü kavşakta kırmızı ışıkta durmayarak 65 km. hızla seyrine devam etmesi üzerine, gidişine göre sağ taraftan, yeşil ışıkta hareketle kavşağa giriş yapan sürücü ... idaresindeki otomobile çarpması sonucu mağdur ...'in yaşamını tehlikeye sokacak ve kemik kırığı oluşacak, aracında yolcu olarak bulunan mağdur ...'nın basit tıbbi müdahale ile giderilebilir şekilde yaralanmalarına sebebiyet vermesi şeklinde gelişen olayda, mağdurlardan ...'nın 16.02.2010 tarihli oturumda sanığa yönelik şikayetinden vazgeçmesi ve sanığın vazgeçmeyi kabul etmediğine dair açık bir beyanının bulunmaması karşısında, sanığın mağdur ...'e yönelik bilinçli taksirle yaralama suçundan dolayı 5237 sayılı TCK'nın 89/1, 22/3, 89/2-b-e maddeleri gereğince cezalandırılmasına, karar verilmesi gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek, sanık hakkında 5237 sayılı TCK'nın 89/4. maddesi uyarınca yazılı şekilde mahkumiyet kararı verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 29.05.2012 tarihinde oybirliğiyle karar verildi.
