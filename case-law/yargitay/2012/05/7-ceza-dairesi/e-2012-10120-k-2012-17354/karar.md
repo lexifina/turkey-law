@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/10120 E. , 2012/17354 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 1632 Sayılı kanuna muhalefet
+HÜKÜM : Görevsizlik
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5326 sayılı Kabahatler Kanunu`nun 24.maddesinde, "kovuşturma konusu fiilin kabahat oluşturduğunun anlaşılması halinde mahkeme tarafından idari yaptırım kararı verilir" kuralı getirilmiş olup, bu yasal düzenleme karşısında mahkemece yargılama devamla kabahat fiilinden dolayı bir karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, yerel Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK`nun 321.maddesi uyarınca istem gibi BOZULMASINA, 29.05.2012 günü oybirliğiyle karar verildi.
