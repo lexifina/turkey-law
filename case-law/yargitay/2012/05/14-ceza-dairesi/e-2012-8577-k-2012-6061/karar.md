@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8577 E. , 2012/6061 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırmak suçundan sanık Yüksel Özer'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İskilip Sulh Ceza Mahkemesinden verilen 31.12.2009 gün ve 2009/320 Esas, 2009/282 Karar sayılı hükmüne karşı sanığın temyiz talebinin reddine ilişkin Mahkemeden verilen 07.01.2010 gün ve aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 29.05.2012 tarihinde oybirliğiyle karar verildi.
