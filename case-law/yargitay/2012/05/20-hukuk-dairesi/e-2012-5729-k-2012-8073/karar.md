@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/5729 E. , 2012/8073 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, dava konusu ... köyü 110 ada 35, 36, 37 ve 38 parsel sayılı sırasıyla 5391,57 m2, 10020,44 m2, 5694,47 m2 ve 6957,91 m2 yüzölçümlü taşınmazlar, vergi kayıt miktarı fazlası olarak mera niteliği ile sınırlandırılmış, 7 nolu parsel vergi kaydına dayalı olarak ... ve müşterekleri adına tespit edilmiştir. Davacılar, bulgaristan göçmeni olduklarını, 1870'li yıllarda çekişmeli taşınmazların ev yeri olarak kendilerine verildiğini, daha sonra buradaki evlerin yıkılarak köyün biraraya getirildiğini, ayrıca ... adına tespit edilen 110 ada 6 nolu parselin bir bölümünün, 110 ada 7 nolu parsel içinde kaldığını iddia ederek, tespitin iptali ile adlarına tesciline karar verilmesini istemişlerdir. Mahkemece, çekişmeli 7 nolu taşınmaza karşı açılan davanın hasımsız açıldığı, usulünce bu parsele karşı açılmış bir dava bulunmadığı gerekçesiyle davanın reddine, tespit gibi tesciline, diğer parsellerin davacılar adına tespit edilen dava dışı 110 ada 9, 10, 11 ve 12 parsellere uygulanan vergi kayıt miktar fazlalığı olduğu, miktar fazlasının meradan açılmış olduğu, meraların zilyetlikle kazanılamayacağı gerekçesiyle bu parseller yönünden davanın reddine ve 110 ada 35, 36, 37 ve 38 nolu taşınmazların tespit gibi mera olarak sınırlandırılmasına karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 6831 sayılı Yasa gereğince yapılıp 18.09.1981 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına ve kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 29/05/2012 gününde oybirliği ile karar verildi.
