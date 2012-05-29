@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/894 E. , 2012/4348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+
+TÜRK MİLLETİ ADINA
+1.a-Oluşa ve dosya kapsamına göre; sanık ile mağdur arasında önceye dayalı husumetin bulunduğu, olay günü sanığın mağdura küfretmesi üzerine aralarında kavganın başladığı, kavga sırasında sanığın olay yerinden ele geçirdiği sopa ile mağdur ...'nin kafasına vurması sonucu mağdurda travmatik sak açık deprese fraktür ile alında solda saçlı deriye uzanan 7x0,5 cm lik nedbe ve alın solda 5x5 cm lik altında kemik olmayan çökme alanı oluştuğu, meydana gelen kemik kırıklarının hayat fonksiyonlarına etkisinin orta (2) derecede etkileyecek nitelikte olduğu dikkate alındığında; darbenin şiddeti ve yaralamanın özelliği dikkate alındığında suçta kullanılan ancak ele geçirilemeyen sopanın saldırıda kullanılmaya elverişli bir özelliğe sahip olduğu anlaşıldığından, bu sopanın silahtan sayılması suretiyle, sanık hakkında TCK.nun 86/1-3-e maddesi gereğince karar verilmesi gerekirken, eylemin TCK.nun 86/1 maddesi kapsamında kaldığından bahisle yazılı şekilde hüküm kurularak eksik ceza tayini,
+b-Sanığın adli sicil kaydına göre ... Asliye Ceza Mahkemesinin 2005/63 Esas 2006/192 karar sayılı adli para cezasına ilişkin ilamın 03/05/2006 tarihinde kesinleştiğinin anlaşılması karşısında, sanık hakkında TCK.nun 58. madde hükmünün uygulanıp uygulanmayacağının tartışılmaması,
+Aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş olup, incelenen dosyaya göre verilen hükümde isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle; hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 29/05/2012 gününde oybirliği ile karar verildi.
