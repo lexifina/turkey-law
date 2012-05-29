@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2012/1836 E. , 2012/6954 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalıya ait olup müvekkili şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın karıştığı kaza nedeniyle zarar gören aracın kasko sigortasına poliçe limiti dahilinde ödeme yapıldığını, davalıya ait araç sürücüsünün kaza sırasında sürücü belgesinin bulunmaması nedeniyle ZMSS poliçe genel şartları gereğince rücu hakkının doğduğunu belirterek 4.800 TL. tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, aracın bilgisi dışında sürücü belgesi bulunmayan kişi tarafından kullanıldığını belirterek davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü İle;4.800 TL. sı tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir
+2-Dava TTK.1301.maddesinden kaynaklanan halefiyete dayalı olarak hasar bedelinin zarar verenden tahsili için açılan rücuen tazminat davası olup, sigorta ettirenin kendisine zarar verene açacağı davanın, onun halefi sıfatıyla sigortacı tarafından açılmasıdır. Sigorta ettirenin dava hakkı, tazmin ettiği bedel nispetinde sigortacıya intikal
+eder. Dolayısıyla, öncelikle riziko karşılığının sigortalıya ödenmesi gerekir. Ödeme tarihi aynı zamanda üçüncü şahsa rücu edebilme tarihidir. Bu nedenle işletenin faizden sorumluluğunun başlangıcının, halefiyet başlangıcı olan ödeme tarihi olarak kabulü gerekir. Dosyada mevcut ödeme belgelerine göre 1.531 TL.nın 12.2.2009 tarihinde 2.458 TL. nin 12.3.2009 tarihinde 850 TL.nın 17.4.2009 tarihinde, ödendiği anlaşılmakla bu tarihlerden itibaren faiz uygulanması gerekirken yazılı şekilde infazda tereddüt yaratacak şekilde karar verilmesi doğru değil bozma nedeni ise de yapılan yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK.nun Geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK.nun 438/7.maddesi gereğince hükmün düzeltilmesi uygun görülmüştür.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün ikinci bendinde yazılı “ödeme tarihinden” ibaresinin hükümden çıkarılarak yerine “1.500 TL. için 12.2.2009 tarihinde 2.450 TL. için 12.3.2009 tarihinde 850 TL. için 17.4.2009 tarihinden “cümlesinin yazılarak düzeltilmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 29.5.2012 gününde oybirliğiyle karar verildi.
