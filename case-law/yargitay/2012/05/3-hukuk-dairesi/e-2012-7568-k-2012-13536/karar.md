@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/7568 E. , 2012/13536 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde muarazanın önlenmesi ve kat malikleri kurulu kararının iptali istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacılar vekili dava dilekçesinde, 01.11.2009 tarihinde alınan kat malikleri kurulu kararlarının iptali ile muarazanın giderilmesi talep edilmiş, mahkemece; davanın kabulüne karar verilmiş, hükmü davalılar vekili temyiz etmiştir.Dava konusu sitenin birden çok parsel üzerinde kurulu olduğu tapu kaydından ve yönetim planından anlaşılmaktadır.5711 sayılı kanun ile değişik 634 sayılı ...nun 66.maddesine göre birden çok parsel üzerinde kurulu sitede toplu yapı yönetimine geçilmediği için uyuşmazlığın KMK'na dayalı olarak çözümlenmesi doğru değildir.
+Davada, kat malikleri kurulu kararlarının iptali ve muarazanın giderilmesi talep edilmektedir.
+Davanın bu niteliği itibariyle HUMK.nun 8.maddesinde sayılan Sulh Hukuk Mahkemesinin bakabileceği dava türlerinin dışında, miktar ve değeri belirli olmayan taleplerle ilgili bulundğundan, davanın genel hükümlere göre asıl görevli mahkeme olan Asliye Hukuk Mahkemesinde bakılmak üzere, mahkemece; görevsizlik kararı verilmesi gerekirken yazılı şekilde davanın esası hakkında hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 29.05.2012 tarihinde oybirliğiyle karar verildi.
