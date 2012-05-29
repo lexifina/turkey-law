@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/2355 E. , 2012/6077 K.
+
+"İçtihat Metni" Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Tekirdağ Ağır Ceza Mahkemesinden verilen 03.05.2006 gün ve 2006/59 Esas, 2006/178 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 29.05.2012 tarihinde oybirliğiyle karar verildi.
