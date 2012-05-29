@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1107 E. , 2012/4021 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelemesi istenilmekle, duruşma için tebliğ edilen 29.05.2012 günü belirlenen saatte temyiz eden asil ... ve aleyhine temyiz istenilen ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dilendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi.
+Dava, taşınmaz üzerindeki muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı ... yararına takdir ve tespit olunan 900,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, 29.05.2012 gününde oybirliği ile karar verildi.
