@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7954 E. , 2012/6087 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; ceza verilmesine yer olmadığına dair Balıkesir 1. Ağır Ceza Mahkemesinden verilen 04.05.2011 gün ve 2011/12 Esas, 2011/88 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmü temyiz eden katılanlar vekilinin 10.05.2011 havale tarihli dilekçesinde, kişiyi hürriyetinden yoksun kılma suçundan verilen hükmü de temyiz ettiği, ancak tebliğnamede bu suçtan görüş bildirilmediği anlaşıldığından, bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2012 tarihinde oybirliğiyle karar verildi.
