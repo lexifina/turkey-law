@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2012/19072 E. , 2012/21885 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Red
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanıkların temyiz isteğinin CMUK'un 315. maddesi uyarınca reddine ilişkin kararda usul ve yasaya aykırı bir yön bulunmadığından temyiz itirazlarının reddi ile red'de ilişkin 26.02.2010 tarih ve 2009/677 Esas -2009/1305 sayılı ek kararın istem gibi ONANMASINA, 29/05/2012 gününde oybirliğiyle karar verildi
+
+...
+...
+...
+...
