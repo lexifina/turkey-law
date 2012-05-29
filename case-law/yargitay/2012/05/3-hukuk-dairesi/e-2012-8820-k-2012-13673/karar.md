@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/8820 E. , 2012/13673 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki vasiyetnamenin iptali davasına dair ... 12.Asliye Hukuk (Kapatılan ... 3.Asliye) Mahkemesinden verilen 16.09.2010 günlü ve 2006/251 E-2010/445 K. sayılı hükmün Onanması hakkında dairece verilen 27.09.2011 günlü ve 2011/1743 E-2011/14015 K. sayılı ilama karşı davacı ve davalı vekilleri tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440.nci maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE ve 203.00'er TL.para cezası ile 5.70'er TL bakiye karar düzeltme harcının mahallinde düzeltme isteyenlerden alınarak hazineye gelir kaydettirilmesine, 29.05.2012 gününde oybirliğiyle karar verildi.
