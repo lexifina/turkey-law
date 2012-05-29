@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2011/7098 E. , 2012/3960 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, itirazın iptâli, icra takibinin devamı, icra inkar tazminatının tahsili istemleriyle açılmış, mahkemece itirazın iptâline, icra takibinin devamına, icra inkar tazminatı isteminin reddine karar verilmiş, karar davalı ... sahibi kooperatif vekili tarafından temyiz edilmiştir.
+Davacı yüklenici vekili ... 7. İcra Müdürlüğü'nün 2004/12612 sayılı takip dosyası ile başlattığı icra takibinde, 21.000,00 TL ... bedelinin tahsili isteminde bulunmuştur. ... sahibi kooperatif vekili icra dosyasına verdiği itiraz dilekçesinde, icra müdürlüğünün yetkisine itiraz etmiştir. İcra takibinin durması sonucu yüklenici vekili tarafından dava ... Asliye Hukuk Mahkemesi'nde açılmıştır.
+İcra takibinin yapıldığı icra dairesinin yetkisine itirazda bulunulduğuna göre, itirazın iptâli davasına bakan mahkemenin öncelikle icra dairesinin yetkisine yapılan itiraz konusunda karar vermesi gerekir. Mahkemece bu konuda açık bir karar verilmemiş, ancak yargılama sürdürülüp davanın esası hakkında hüküm oluşturulduğuna göre, yetki itirazının reddedildiği kabul edilmiştir.
+Taraflar arasındaki ilişki eser sözleşmesine dayanmaktadır. Davacı yüklenici ... bedelinin ödenmeyen kısmının tahsilini istemiştir. HUMK'nın 9. maddesi, temyiz incelemesinin yapıldığı tarihte yürürlükte olan HMK'nın 6. maddesi uyarınca, genel yetkili mahkeme ve buna bağlı olarak yetkili icra müdürlüğü davalının ikametgâhındaki icra müdürlüğü ve mahkemedir. Ayrıca HUMK'nın ve HMK'nın 10. maddesine göre sözleşmenin icra yeri de yetkili kabul edilmiştir.
+Somut olayda, işin yapıldığı yer ..., davalı kooperatifin ikametgâhı ise ...'dır. İcra takibi bu yetkili yerlerin birisinde yapılmamıştır. İcra takibinin yapıldığı ... İcra Müdürlüğü yetkili olmadığından, geçerli bir icra takibinin varlığından söz edilemez. Taraflar arasındaki ilişki eser sözleşmesine dayandığından, BK'nın 73. maddesinin de uygulanması mümkün değildir.
+Bu durumda, yetkili icra müdürlüğünde başlatılmış icra takibinin bulunmadığı dikkate alınarak davanın reddine karar verilmesi gerekirken, işin esası incelenerek hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı ... sahibi kooperatif yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 29.05.2012 gününde oybirliğiyle karar verildi.
