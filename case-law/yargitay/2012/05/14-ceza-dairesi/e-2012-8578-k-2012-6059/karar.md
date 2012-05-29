@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8578 E. , 2012/6059 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırmak suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İskilip Sulh Ceza Mahkemesinden verilen 12.11.2009 gün, 2009/246 Esas, 2009/260 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin 04.02.2010 gün ve aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 29.05.2012 tarihinde oybirliğiyle karar verildi.
