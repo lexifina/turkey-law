@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2012/59 E. , 2012/11518 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, Kasten yaralama, 6136 sayılı yasaya aykırı davranmak
+HÜKÜM : Kısmen Mahkumiyet, Kısmen Beraat
+
+Yerel Mahkemece verilen hüküm sanık ... savunmanı tarafından duruşmalı olarak temyiz edilmekle;
+Sanık ve savunmanının duruşma gününden usulen haberdar edildikleri halde geçerli mazeretleri bulunmadan duruşmaya gelmedikleri anlaşılmakla adı geçen sanık yönünden duruşmasız olarak yapılan inceleme sonunda; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü;
+1-Sanık ... hakkında katılan ...'a karşı Yağma suçundan ve 6136 Sayılı Yasaya Muhalefet suçundan kurulan hükümlerin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre sanık ... savunmanının ve katılan ... vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA,
+2-Sanıklar ... ve ... hakkında katılan ...'e karşı yağma ve kasten yaralama suçlarından kurulan hükümlerin incelenmesinde;
+Olay ve dosya içeriğine göre katılan ...'in suç tarihinde gece 01:30 sıralarında yönetimindeki ... plaka sayılı ticari araç ile ... ilçesi ... yolu üzerinde seyrederken sanıklar ... ve ...'un müşteri olarak araca bindikleri, Sanık ...'in ön koltuğa, sanık ...'ın arka sağ koltuğa oturduğu, sanık ...'in arkadaşlarımızı alıp ...'e gideceğiz dediği, taksiyi ..., ..., ... bölgesinde gezdirdikleri, arkadaşlarını bulamadıklarını belirtip tekrar ... mahallesi ... istikametine doğru gittikleri, bu sırada önde oturan sanık ...'in evden para alacağım ineyim deyip taksiyi çıkmaz bir sokağa soktuğu, sanık ...'in üzerinden çıkardığı bıçakla katılana vurarak “önce canını sonra paranı”diyerek saldırısına devam ettiği, katılanın kendisini savunmak için bıçak çıkarıp direnmesi üzerine sanık ...'in araçtan inip kaçtığı, katılanın basit tıbbi müdahale ile giderilmeyecek şekilde yaralandığı, diğer sanık ...'ın yürümede problemi olması sebebiyle kaçamadığı ve katılanın onu kaçmasına izin vermeden kolluğa teslim ettiğinin anlaşılması karşısında; sanıklara yüklenen suçun sübut bulduğu gözetilmeden kanıtların takdirinde yanılgıya düşülerek sanık ...'ın beraatına, sanık ... hakkında ise eylemin ikiye bölünüp yağma suçundan beraat kasten yaralama suçundan yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının, katılan ... vekilinin ve sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 29.05.2012 gününde oybirliğiyle karar verildi.
