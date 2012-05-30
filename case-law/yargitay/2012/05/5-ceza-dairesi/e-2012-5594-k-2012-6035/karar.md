@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/5594 E. , 2012/6035 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesiyle İstanbul 9. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimlerine, her iki mahkemenin dava dosyaları arasında bir kısım sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gebze Ağır Ceza Mahkemesinin 2011/178 Esas sayılı dava dosyası ile İstanbul 9. Ağır Ceza Mahkemesinin (CMK'nın 250. maddesi ile görevli) 2011/34 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 9. Ağır Ceza Mahkemesi (CMK'nın 250. maddesi ile görevli) dosyası üzerinde yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2012 tarihinde oybirliğiyle karar verildi.
