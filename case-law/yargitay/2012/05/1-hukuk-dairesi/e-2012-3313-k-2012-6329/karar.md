@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2012/3313 E. , 2012/6329 K.
+
+"İçtihat Metni"
+MAHKEMESİ : HENDEK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 28/01/2011
+NUMARASI : 2009/303-2011/22
+
+Yanlar arasında elatmanın önlenmesi, eski hale getirme, ecrimisil davasının yargılanması sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalılar vekilleri tarafından yasal süre içerisinde duruşmalı temyiz edilmiş olmakla, duruşma günü olarak saptanan 15.11.2011 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat M.S. G. geldi, davetiye tebliğine rağmen temyiz edilenler vekili Avukat gelmedi, yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:Dava, çaplı taşınmaza el atmanın önlenmesi, ecrimisil ve eski hale iade isteklerine ilişkindir.
+Mahkemece, elatmanın önlenmesi ve ecrimisil isteminin kabulü ile eski hale getirme bedelinin tahsiline karar verilmiştir.
+Dosya içeriğinden ve toplanan delillerden; davalıların çekişme konusu 593 parsel sayılı taşınmaza haklı ve geçerli bir nedeni olmaksızın müdahale ettikleri keşfen saptanarak el atmanın önlenmesi ve bilimsel verilere uygun olarak hesaplanan ecrimisile karar verilmiş olmasında bir isabetsizlik yoktur. Davalıların bu yöne değinen temyiz itirazları yerinde değildir, reddine.
+Nevarki, eski hale getirme bedeli infaz aşamasında gözetilecek bir husus olup, üstelik davacının öncelikli isteğinin eski hale getirme olduğu da göz önüne alınarak mahkemece el atmanın önlenmesi ile birlikte eski hale getirilmesi yönünde karar verilmesi gerekirken infaz aşamasında belli olacak eski hale getirme bedelinin hüküm altına alınmış olması doğru olmadığı gibi, harçtan muaf olan davalı Karayolları Genel Müdürlüğü aleyhine harca hükmedilmeside isabetli değildir.
+Davalıların bu yöne ilişkin temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 03.12.2010 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden vekili için 825.00.-TL. duruşma avukatlık parasının temyiz edilenden alınmasına, 30.5.2012 tarihinde oybirliğiyle karar verildi.
