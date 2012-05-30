@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20867 E. , 2012/6147 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çayıralan Asliye Ceza Mahkemesinden verilen 21.04.2008 gün ve 2005/56 Esas, 2008/13 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 30.05.2012 tarihinde oybirliğiyle karar verildi.
