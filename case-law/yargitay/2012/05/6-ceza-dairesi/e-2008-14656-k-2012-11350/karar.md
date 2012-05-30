@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2008/14656 E. , 2012/11350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, İşyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I- Hükümlüler ..., ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+Hükümlüler ..., ... ve ... hakkında kurulan Seferihisar Asliye Ceza Mahkemesinin 18.10.2004 gün ve 2002/175 esas 2004/238 karar sayılı mahkumiyete ilişkin önceki hükmünün ... ve ... tarafından temyiz edilmeksizin, hükümlü ...'e 02.05.2006 tarihinde tebliğ edilen mahkumiyet kararının yasal temyiz süresinden sonra 24.06.2005 tarihinde temyiz edilmesi nedeniyle kesinleştiğinin anlaşılması karşısında;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 tarih ve 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeden kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Hükümlüler hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ...'a ilişkin ilk hükmün, anılan sanık ve savunmanı tarafından temyiz edilmesi ve Yargıtay Cumhuriyet Başsavcılığınca, 5320 sayılı Kanunun 8/2. maddesinin verdiği yetki çerçevesinde iadesi üzerine, hakkında hüküm kesinleşmiş olan sanıkların tekrar yargılanma sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukukî değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle; ..., ... ve ... hakkında yeniden kurulan 2. hükme yönelik, konusu bulunmayan temyiz itirazının 5320 sayılı Kanun’un 8/1. maddesi yollaması ile CMUK’nın 317. maddesi uyarınca, isteme aykırı olarak REDDİNE;
+5252 Sayılı Kanun’un 9/3. maddesine göre, gereğinin taktiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II- Sanık ... hakkında kurulan hükümlerin incelenmesine gelince,
+1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY.nın 7/2 ve 5252 sayılı TCK.nın Yürürlük ve Uygulama Şekli Hakkında Yasanın 9/3. maddeleriyle Yargıtay İçtihadı Birleştirme Kurulu’nun 23.02.1938 günlü 1937/23–1938/9 sayılı, Yargıtay Ceza Genel Kurulu’nun 25.05.1999 günlü 133/142 sayılı kararları ışığında, somut olayla ilgili sanığın eylemine uyan 765 sayılı TCK.nın 492/1, 102/4 ve 104/2. maddeleriyle 5237 sayılı TCK.nın 142/1-b,116/4, 66/1-e, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucunda; zamanaşımı hükümleri yönünden 765 sayılı Yasa hükümlerinin sanık yararına bulunduğunun anlaşılmasıyla yapılan incelemede;
+Sanık hakkında hırsızlık suçundan eylemlerine uyan, 765 sayılı TCK.nın 492/1 maddesinde öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık genel dava zamanaşımının, suç tarihi olan 05.11.2002 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 30.05.2012 tarihinde oybirliğiyle karar verildi.
