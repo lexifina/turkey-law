@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/4109 E. , 2012/8123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Dava, paydaşlar tarafından açılan ecrimisil alacağına ilişkin olup, taraflar arasında kira ilişkisi bulunmamaktadır.
+Bu durumda temyiz incelemesi dairemizin görevi dışında bulunduğundan dosyanın görevli Yargıtay 3. Hukuk Dairesine gönderilmesine, 30.05.2012 tarihinde oybirliğiyle karar verildi.
