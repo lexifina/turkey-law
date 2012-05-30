@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5471 E. , 2012/6041 K.
+
+"İçtihat Metni"
+Vücutta kemik kırığı oluşturacak şekilde kasten yaralama ve hakaret suçlarından müşteki sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Mersin 11. Asliye Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müşteki sanıklar üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin'de birden fazla Ağır Ceza Mahkemesi bulunmakla; Mersin 11. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Mersin 3. Ağır Ceza Mahkemesinin kararının kesin nitelikte olduğu, bu nedenle ortada çözümü gereken uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2012 tarihinde oybirliğiyle karar verildi.
