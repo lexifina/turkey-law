@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/9561 E. , 2012/13528 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hükü : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 52/2,51/1-3 maddeleri gereğince mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, taşınmaz kültür varlığı olarak tescilli olan yapıda izinsiz inşai ve fiziki müdahalede bulunması karşısında, eyleminin 2863 sayılı Kanunun 65/a maddesinde düzenlenen suçu oluşturduğunun gözetilmemesi, sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafii ile katılan vekilinin yerinde görülmeyen sair itirazlarının reddine, ancak;
+1- 5237 sayılı TCK'nın 51/3. maddesi gereğince cezası ertelenen sanık hakkında, mahkum olunan ceza süresinden az denetim süresi belirlenemeyeceği gözetilmeden; hükmolunan 1 yıl 8 ay hapis cezası ertelenen sanığın, denetimli serbestlik hükümlerinin uygulanmasına karar verilmiş olması,
+2- Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, denetim ile ilgili 6. paragrafında yer alan “denetimli serbestlik hükümlerinin uygulanmasına” ibaresinin “1yıl 8 ay denetim süresi belirlenmesi” şeklinde düzeltilmesi, hükme, yargılama giderlerinden önce gelmek üzere “kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu 500 TL vekalet ücretinin sanıktan alınarak katılana verilmesine” cümlesinin eklenmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.05.2012 tarihinde oybirliğiyle karar verildi.
