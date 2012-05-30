@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9260 E. , 2012/6196 K.
+
+"İçtihat Metni"Çocuğun kaçırılıp alıkonulması suçundan sanık ...'in yapılan yargılası sonunda; kamu davasının şikâyet yokluğu nedeniyle düşmesine dair Denizli Çocuk Mahkemesinden verilen 14.07.2010 gün ve 2009/247 Esas, 2010/346 Karar sayılı hükme yönelik temyiz talebinin reddine dair aynı Mahkemenin 10.08.2010 gün ve aynı sayılı Ek Kararının süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, mağdur vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle temyizin reddine dair Ek Kararın ONANMASINA, 30.05.2012 tarihinde oybirliğiyle karar verildi.
