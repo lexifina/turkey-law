@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6403 E. , 2012/10080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memura kimliği hakkında yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Sanığın sorgusunda bildirdiği adresine kanunun gösterdiği usullere göre yapılmış bir tebligat bulunmadığından, Tebligat Kanununun 35. maddesi uyarınca yapılan tebligat usulsüz olup, mahkumiyetine dair 21.12.2006 gün ve 2005/186 Esas, 2006/1257 Karar sayılı hüküm henüz kesinleşmediği cihetle; mahkemece verilen 06.06.2008 gün ve 2005/186 Esas, 2006/1257 Karar sayılı ek karar yok hükmünde olduğundan, 21.12.2006 tarihli ilk hüküm incelenerek gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "memura kimliği hakkında yalan beyanda bulunmak" suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan mahkumiyet hükmünün verildiği 21.12.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.05.2012 gününde oybirliği ile karar verildi.
