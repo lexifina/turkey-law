@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/13563 E. , 2012/38081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın dükkanından zaman zaman bilgisayar malzemesi satın alması nedeni ile katılanla tanışmakta olan sanığın, olay günü üçüncü şahsa satmak üzere katılandan iki adet dizüstü bilgisayar ile bir adet masaüstü bilgisayarı teslim alması, katılanın parayı peşin istemesi üzerine sanığın parayı bilgisayarları satacağı şahıstan tahsil edip ödeyeceğini söylemesi, sanığa inanan katılanın tanıdığı bir taksici ile sanığı göndermesinin ardından, sanığın bir pasajda inip taksiciye bilgisayarları teslim edip geleceğini söylemesine rağmen geri dönmeyerek ortadan kaybolması şeklinde gelişen olayda, mahkemenin dolandırıcılık suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki 365 gün karşılığı adli para cezası yerine sanığın 5 gün karşılığı adli para cezası ile cezalandırılmasına, 7.300,00 TL adli para cezası yerine sanığın 100.00-TL. adli para cezasıyla cezalandırılmasına ibarelerinin eklenmesi, suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.05.2012 tarihinde oybirliğiyle karar verildi.
