@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/3714 E. , 2012/13882 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 9840 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava, çalıştığı kurum tarafından re’sen emekli edilen davalının mahkeme kararı ile işine dönmesi nedeniyle emekli olduğu dönemde davacı tarafından ödenen emekli aylıklarının geri alınması istemine ilişkindir. Davacının sosyal güvenlik kurumu olduğu, davalının ise davacı kurumun sigortalısı olduğu, uyuşmazlığın sosyal güvenlik hukukundan kaynakladığı anlaşılmaktadır. 5521 sayılı İş Mahkemeleri Yasasının 1.maddesinde iş mahkemesinin görevi açıklanmaktadır. Görev kamu düzeni ile ilgili olup, re’sen gözetilmelidir. Somut uyuşmazlık iş ve sosyal güvenlik hukukuna ilişkin bulunmakla İş Mahkemesinde sonuçlandırılması gerekmektedir. Mahkemece görev yönü gözetilmeden işin esasının incelenmesi bozma nedenidir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 30.05.2012 tarihinde oybirliğiyle karar verildi.
