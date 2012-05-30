@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/5484 E. , 2012/6038 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Burdur Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine, suç tarihlerine, bir kısım sanıkların farklı olmasına, dosyaların geldikleri safahata göre, davaların birlikte yürütülmesinde yarar görülmediğinden, Burdur Asliye Ceza Mahkemesinin 2009/277 Esas sayılı dava dosyası ile ... Ağır Ceza Mahkemesinin 2009/74 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Burdur Asliye Ceza Mahkemesinin 27/02/2012 gün ve 2009/277 E. 2012/18 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2012 tarihinde oybirliğiyle karar verildi.
