@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/31215 E. , 2012/22297 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanığın, tekerürüre esas alınan 5237 sayılı TCK'nin 86/2. maddesince doğrudan para cezası olarak verilen önceki mahkumiyeti, CMUK'un 305/1. maddesi gereğince miktar itibariyle kesin olmasına, 01.06.2005 tarihinde yürürlüğe giren 5320 sayılı yasanın 8/1 maddesi hükmü gözetilerek CMUK'un 305/son maddesine göre, miktar itibariyle kesin olan adli para cezalarının tekerrür uygulamasına esas alınamayacağının belirtilmiş olmasına göre, sanık hakkında TCK'nin 58. maddesinin uygulanma imkanı bulunmadığı halde yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanığın ve sanık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak sanığın tekerrüre esas başka bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasının tekerrür ile ilgili “Karaman Asliye Ceza Mahkemesinin 18.01.2002 ... ve 2001/931 esas - 2002/19 Karar sayılı ilâmı ile cezalandırıldığı ve hüküm 02.03.2004 tarihinde kesinleştiği, 05.04.2005 tarihinde infaz edildiğinden, TCK’nin 58. maddesine göre, sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” şeklinde değiştirilmesi ancak tekerrüre esas alınacak ceza miktarında CMUK'un 326/son maddesinin gözetilmesi ve diğer kısımların aynen bırakılması suretiyle usul ve yasaya uygun hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 30.05.2012 gününde oybirliğiyle karar verildi.
