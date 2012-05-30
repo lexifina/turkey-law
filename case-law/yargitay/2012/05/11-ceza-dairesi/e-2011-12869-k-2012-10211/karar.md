@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/12869 E. , 2012/10211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve memurun resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık ve memurun resmi belgede sahteciliği” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun dolandırıcılık suçu için 102/4, sahtecilik suçu içinse 102/3. maddelerinde öngörülen asli dava zamanaşımlarının, dolandırıcılık suçu yönünden kesici son usuli işlem olan sanıkların sorgularının yapıldığı 04.05.2001, 12.09.2000, 21.09.2001, 26.09.2001 tarihlerinden hüküm tarihine, sahtecilik suçu yönünden ise bu tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/3, 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.05.2012 gününde oybirliğiyle karar verildi.
