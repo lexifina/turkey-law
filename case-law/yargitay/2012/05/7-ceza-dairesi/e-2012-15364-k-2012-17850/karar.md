@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/15364 E. , 2012/17850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 2499 sayılı kanuna muhalefet
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sermaye Piyasası Kurulunun 22.12.2008 tarihli raporuyla ... Ticaret ve Sanayi İşletmeleri T.A.Ş. hisse senetlerinde 26.01.2006 ile 27.01.2006 tarihleri arasında görülen olağan dışı fiyat ve miktar hareketlerine ilişkin yapılan incelemelerde sanıkların 2499 sayılı yasanın 47/A-2 maddesine aykırılıktan dolayı cezalandırılmaları istemiyle kamu davası açıldığı cihetle, sanık ...'in kısa zaman aralığında ... Managemet Service İnc. Şirketi adına gerçekleştirdiği mülkiyet değişikliği yapmayan kendinden kendine alım satım işlemlerin değişik aracı kurumlar kullanarak yapılmasının olağan kabul edilip edilemeyeceğinin tespiti, sanık ...'nin alım satım işlemlerine finansman sağlayıp sağlamadığının, sanıkların birlikte hareket edip etmediklerinin belirlenmesi, inceleme döneminden önce ... Ticaret Şirketinin hisse senetlerinin ortalama işlem hacmi ile inceleme dönemindeki büyük işlem hacmi farkının hangi sebepten kaynaklandığı, meydana gelen işlem hacmi fazlalığının diğer yatırımcılarda aktif bir piyasa intibaı oluşturup oluşturmayacağının sermaye piyasası hukukunda uzman bilirkişi kurulundan rapor aldırılması yerinde, hangi alanda uzman olduğu açıklanmayan bilirkişilerin yetersiz ve dosya kapsamına uymayan raporuna itibar edilerek eksik inceleme ile sanıkların beraatına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 31.05.2012 günü oybirliğiyle karar verildi.
