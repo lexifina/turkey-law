@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/3503 E. , 2012/10414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 62/1, 53, 63. maddeleri uyarınca 1 yıl 8 ay hapis, hak yoksunluğu, tutukluluğun mahsubu
+
+Davanın görüldüğü yer mahkemesinin yargı çevresi dışında başka bir suçtan hükümlü bulunan sanığın, istinabe suretiyle Eskişehir 1. Asliye Ceza Mahkemesince sorgusu yapılırken ifadesini esas mahkemesi huzurunda vermek istediğine ilişkin bir isteminin bulunmadığı gibi duruşmadan vareste tutulmayı talep ettiği ve yargılamaya konu suç için yasada öngörülen hapis cezasının alt sınırının beş yıldan az olduğu anlaşılmakla, sanığın savunmasının istinabe yoluyla alınmasının savunma hakkının kısıtlanması niteliğinde olmadığı cihetle tebliğnamede bu yöndeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suça konu nüfus cüzdanı ile ilgili hazırlanan ekspertiz raporunda belge üzerinde fotoğraf değişikliği yapıldığının belirtilmesine karşın soğuk damga izinin bulunup bulunmadığına ilişkin bir tespitte bulunulmaması, sanığın kendi fotoğrafını yapıştırarak belgeyi kullandığını savunması karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, adli emanetin 2007/6309 sırasında kayıtlı suça konu nüfus cüzdanı getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması ve denetime olanak verecek şekilde dosya arasında bulundurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 31.05.2012 gününde oybirliğiyle karar verildi.
