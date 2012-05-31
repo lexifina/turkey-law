@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/4000 E. , 2012/4736 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 111 ada 47 parsel sayılı 4.349,21 metrekare yüzölçümündeki taşınmaz, genel harman yeri olarak tespit edilmiştir. Davacı ..., ... ve arkadaşları, kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Yargılama sırasında ... ve arkadaşları, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parselin tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve ... ile müdahil ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak; hüküm fıkrasının ikinci bendinde kamu orta malı niteliğindeki çekişmeli 111 ada 47 sayılı parselin "tesciline" karar verilmesi isabetsiz olup, bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının ikinci bendinden "tesciline" ibaresinin çıkarılarak yerine "harman yeri olarak sınırlandırılmasına" ibaresinin eklenmesine ve hükmün düzeltilmiş bu hali ile ONANMASINA, 31.05.2012 gününde oybirliği ile karar verildi.
