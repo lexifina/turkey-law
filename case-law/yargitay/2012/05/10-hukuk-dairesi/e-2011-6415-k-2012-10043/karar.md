@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2011/6415 E. , 2012/10043 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :483-818
+
+Dava, icra takibine vaki itirazın iptali ve % 40 icra inkar tazminatı istemine ilişkindir.
+Mahkeme,ilamında belirtildiği şekilde davanın reddine karar vermiştir.
+
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 381. (6100 sayılı Hukuk Muhakemeleri Kanununun 294.) maddesi gereğince mahkeme, hazır olan tarafların iddia ve savunmalarını dinledikten sonra yargılamanın sona erdiğinin bildirerek kararını tevhim eder. Kararın tevhimi hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 388-son (6100 sayılı Hukuk Muhakemeleri Kanununun 297) maddesi gereğince de istek sonuclarından herbiri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Yine aynı Kanunun 389. maddesinde de hüküm kısmında iki tarafa yükletilen hak ve borçların tereddüte yer vermeyecek şekilde belirtilmesi zorunluluğu tekrarlanmıştır. Aynı maddenin son fıkrası gereğincede zorunlu nedenlerle yalnız hüküm sonucunu tevhim edildiği hallerde gerekçeli kararın sonradan belli bir süre içinde yazılması mümkündür. Bu gibi hallerde de Hukuk Usulü Muhakemeleri Kanununun 388. maddesine uygun olarak tarafların hak ve yükümlülüklerini açıkça gösteren kısa karar ile daha sonra yazılan gerekçeli kararın birbirine uygun olması zorunludur. Esasen kısa kararı yazıp, tevhim etmekle davadan elini çekmiş olan hakimin artık bu kararının değiştirmesine yasal olanakta yoktur. Öte yandan, kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tevhim olunmasına ilişkin Anayasanın 141. maddesi ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun (6100 sayılı Hukuk Muhakemeleri Kanununun) yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi kanun ile hakime yükletilmiş bir görevdir.
+
+Somut olayda yaşlılık aylığı, tahsis talep tarihi itibariyle işten ayrılma koşulunu yerine getirmemiş olması nedeniyle başlangıç tarihinden itibaren iptal edilen davalıya yersiz ödenen aylıkların tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali davasında, hükmün esasını oluşturan ve tefhimle geçerlilik kazanan 23.09.2010 tarihli kısa kararda, alacağın likit olması nedeniyle asıl alacak üzerinden hesaplanacak %40 icra inkar tazminatının gerekçeli kararda açıklanmasına karar verildiği halde, gerekçeli kararda bu kez alacağın likit olmadığından bahisle icra inkar tazminatı istemine yönelik talebin reddine karar verilmesi, yukarıda açıklanan kısa kararda gerekçeli kararın birbirine uygun olması gerektiğine ilişkin usul ve kanun hükümlerine aykırı olup, kararın bozulmasını gerektirir. Mahkemece 10.04.1992 tarih ve 1991/7 Esas-1992/4 sayılı ictihadı birleştirme kararında benimsendiği gibi, kısa karar ile bağlı kalınmadan, ancak kısa karar ile gerekçeli karar arasındaki çelişki giderilecek şekilde yeniden bir karar verilmelidir.
+
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ:Temyiz edilen hükmün sair hususlar incelmeksizin yukarda açıklanan nedenlerle, BOZULMASINA, 31.05.2012 gününde oybirliğiyle karar verildi.
