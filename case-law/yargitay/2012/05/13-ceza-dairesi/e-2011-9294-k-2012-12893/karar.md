@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2011/9294 E. , 2012/12893 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemes
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlü ... hakkında kurulan ... 1. Asliye Ceza Mahkemesi'nin 03/10/2003 günlü, 2002/786 – 2003/840 sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurul'unun 18/09/2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere, adı geçen hükümlü hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep halinde ya da resen uyarlama yargılamasına konu edilmesinin mümkün olduğu, hükümlü hakkında kurulan ilk hükmün kesinleşmesinden sonra, aynı dosyada sanık ... hakkında kurulan ilk hükmün sanık müdafisi tarafından temyiz edilmesi üzerine dosyanın Yargıtay 6. Ceza Dairesi'nin 23/05/2007 tarih, 2005/2356 – 2007/6329 sayılı ilamı ile bozulmasına karar verilerek mahalline iade edildiği, iade sonrasında dosyanın yeniden ele alınıp hükümlü ... hakkında yeniden kurulan hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu anlaşıldığından, hükümlü ...'in yeniden kurulan hükme yönelik temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 317. maddesi uyarınca isteme aykırı olarak REDDİNE, hükümlü hakkında kurulan ilk hükümle ilgili uyarlamanın mahallinde yapılması için dosyanın gereği yapılmak üzere İADESİNE, 31/05/2012 tarihinde oy birliğiyle karar verildi.
