@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2012/2477 E. , 2012/18692 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tapu Kanunu'nun 26. maddesi ve TMK.nun 1009. maddesİ uyarınca kişisel hak mahiyetinde olan satış vaadi sözleşmesine dayalı hak, tapu kaydına işlenmekle ayni etkinlik ve aleniyet kazanır. Tapu Kanunu'nun 26. maddesine göre bu hak 5 yıl süreyle 3.kişilere karşı ileri sürülebilir.
+Somut olayda; takip borçlusu ... İnş.Taah.Tur.San.ve Tic.AŞ.nin noterlikçe yapılan 02.02.2009 tarihli satış vaadi sözleşmesi ile ...'e, şikayet konusu taşınmazların satışını vadettiği ve bu satış vaadi sözleşmesinin tapu kaydına 28.01.2009 tarihinde şerh verildiği, şikayetçi tarafından 05.03.2009 tarihinde ve 5 yıllık süre içerisinde tapu maliki aleyhine tapu iptali ve tescil davası açıldığı, ilgili mahkemece 10.06.2009 tarihinde davanın kabulüne karar verildiği, 11.03.2009 ve 09.11.2009 tarihlerinde haciz konulduğu ve ilamın 22.07.2009 tarihinde kesinleştiği görülmüştür.
+Bu durumda, satış vaadi şerhinden sonra konulan haciz sonuç doğurmayacağından ve 5 yıllık süre içerisinde tescil davası açıldığından, mahkemece şikayetin kabulü ile icra müdürlüğünce tapu kaydına konulan haciz şerhinin kaldırılmasına karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 31/05/2012 gününde oybirliğiyle karar verildi.
