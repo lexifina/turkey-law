@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3349 E. , 2012/4104 K.
+
+"İçtihat Metni" Her ne kadar davacı tapu iptali ve tescil davası açmış ise de mahkemece dava men'i müdahale davası olarak nitelendirilerek buna göre sonuçlandırılmıştır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (1). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 31.05.2012 tarihinde oybirliğiyle karar verildi.
