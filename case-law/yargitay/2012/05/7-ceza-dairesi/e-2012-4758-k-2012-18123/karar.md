@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/4758 E. , 2012/18123 K.
+
+"İçtihat Metni"
+
+... Gazetesinin 29/12/2010 tarihli nüshasının 1 ve 16. sahifelerinde yayımlanan "Darbeci Baro'dan Balyoz'a tam destek" başlıklı yazı sebebiyle ilgilisi ... tarafından yapılan tekzip talebinin kabulü ile cevap ve düzeltme metninin yayımlanmasına dair Beyoğlu 5. Sulh Ceza Mahkemesinin 26/01/2011 tarihli ve 2011/22 değişik iş sayılı kararına yönelik itirazın reddine ilişkin Beyoğlu 2. Asliye Ceza Mahkemesinin 17/03/2011 tarihli ve 2011/32 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 07/02/2012 gün ve 6933 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 21/02/2012 gün ve KYB. 2012/46709 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+5187 sayılı Basın Kanunu'nun 14. maddesi uyarınca kullanılan düzeltme ve cevap hakkının, kişilik haklarına saldırı ve gerçeğe aykırı yayın yapılmasına karşı düzenlenmiş bir hak olduğu, ancak bunun haber verme hakkının sınırlanmasına yol açacak yaygınlıkta kullanılamayacağı gözetilmeden, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Beyoğlu 2. Asliye Ceza Mahkemesinin 17/03/2011 gün ve 2011/32 değişik iş sayılı kararının CMK' nun 309. maddesi uyarınca BOZULMASINA, 31/05/2012 günü oybirliğiyle karar verildi.
