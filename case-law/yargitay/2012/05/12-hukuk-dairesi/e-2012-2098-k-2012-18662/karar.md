@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2012/2098 E. , 2012/18662 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle, borçlu vekilince TTK.nun 726, İİK.nun 71 ve 33/a maddeleri uyarınca icra mahkemesinden icranın geri bırakılmasına karar verilmesinin istendiği, mahkemece borçlu tarafından açılan menfi tespit davası nedeniyle zamanaşımının kesildiğinden bahisle istemin reddine karar verildiği görülmektedir.
+TTK.nun 726. ve 730. maddesinin göndermesi ile uygulanması gereken aynı kanunun 662 ve 663. maddelerinde zamanaşımını kesen sebepler sınırlı olarak sayılmıştır. Hukuk Genel Kurulunun 1996/654-805 sayılı ve 21.11.1996 tarihli kararında da belirtildiği üzere borçlu tarafından açılan menfi tespit davasında, alacaklı durumundaki davalı, iddiasını def'i yolu ile ileri sürdüğü için borçlunun açtığı menfi tespit davası zamanaşımını keser. Borçlu tarafından icra mahkemesine yapılan itiraz ve şikayet ise takibi durdurmayacağından zamanaşımını kesmez.
+İcra mahkemesinin yukarıdaki kuralı tekrarlayan gerekçesi yasaya uygundur. Ancak, borçlunun açtığı ... 2. Asliye Ticaret Mahkemesinin 2008/726 esasında kayıtlı menfi tespit davasının HUMK.nun 409/5. maddesi gereğince açılmamış sayılmasına karar verilmiş olup, bu durumda, anılan davanın zamanaşımının kesilmesi yönünde takibe bir etkisinin bulunduğundan söz edilemez.
+O halde mahkemece şikayetin kabulüne karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 31/05/2012 gününde oybirliğiyle karar verildi.
