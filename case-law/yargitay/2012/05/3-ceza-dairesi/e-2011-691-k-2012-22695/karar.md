@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2011/691 E. , 2012/22695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Silahtan sayılan tahra ile yüzde sabit iz oluşturacak şekilde katılanı yaralayan sanık hakkında 5237 Sayılı TCK'nin 86/1 maddesinden temel hapis cezası tayin ve takdir olunduktan sonra 86/3-e ve 87/1-c ve 87/1-son maddelerinin tatbik edilmesi suretiyle hapis cezasının hesaplanması gerektiği gözetilmeden yazılı şekilde hüküm kurulması aleyhe temyiz bulunmaması nedeniyle bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun ONANMASINA, 31/05/2012 gününde oy birliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
