@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8946 E. , 2012/6238 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkân sağlama suçundan sanık ...’nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Denizli 1. Sulh Ceza Mahkemesinden verilen 10.11.2009 gün ve 2008/680 Esas, 2009/1009 Karar sayılı hükme yönelik temyiz isteminin reddine dair 05.03.2010 tarih ve aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen, sanığa tayin edilen ceza miktarı 2000 TL’den az olduğundan, CMUK.nın 305/1. maddesi uyarınca temyiz isteminin reddine dair karar aleyhine ileri sürdüğü nedenler yerinde görülmediğinden, sanığın temyiz isteminin reddine ilişkin Ek Kararın ONANMASINA, 31.05.2012 tarihinde oybirliğiyle karar verildi.
