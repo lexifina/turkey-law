@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/12240 E. , 2012/10318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi(Fatih 4. Asliye Ceza Mahkemesi)
+SUÇ : Ruhsatname ve mühürde sahtecilik, cürüm eşyasını satın almak
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca sanığa yüklenen “ruhsatnamede sahtecilik", "mühürde sahtecilik" ve cürüm eşyasını satın almak" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 31.05.2012 gününde oybirliğiyle karar verildi.
