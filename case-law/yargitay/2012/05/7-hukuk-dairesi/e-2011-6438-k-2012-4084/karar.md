@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/6438 E. , 2012/4084 K.
+
+"İçtihat Metni" Davalı ... vekili olarak hükmü temyiz eden Av....’in vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa baro pulu yapıştırılmış aslının ya da harçlandırılmış onaylı örneğinin getirtilerek dosyaya konulması, aksi takdirde aleyhindeki mahkeme hükmünün davalı ...'a 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.05.2012 tarihinde oybirliği ile karar verildi.
