@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/81 E. , 2012/10467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK 66/1-e maddesi gereğince davanın düşürülmesine
+
+Sanıklara yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, 5237 sayılı TCK'nun 66/1-e. maddesinde öngörülen asli dava zamanaşımının Gebze Cumhuriyet Başsavcılığının 22/11/2007 tarih ve 2007/4950 esas numaralı iddianamesinin zamanaşımını kesmesi sebebiyle suç tarihleri olan 03/05/1999, 26/08/1999, 16/12/1999'dan hüküm tarihine kadar gerçekleşmediği gözetilmeden kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi, yasaya aykırı ve katılan vekilin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihleri olan 03/05/1999, 26/08/1999, 16/12/1999'dan temyiz inceleme tarihine kadar gerçekleştiği anlaşılıp bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.05.2012 gününde oybirliğiyle karar verildi.
