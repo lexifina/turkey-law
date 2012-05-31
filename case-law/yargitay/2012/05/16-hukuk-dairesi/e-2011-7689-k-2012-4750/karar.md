@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7689 E. , 2012/4750 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 101 ada 563; 146 ada 12 ve 149 ada 5 parsel sayılı sırasıyla 3626,96, 2329,70 ve 4227,81 m2 yüzölçümündeki taşınmazlar hibe nedeniyle, 109 ada 58 ve 145 ada 13 parsel sayılı 901,17 ve 647,13 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 109 ada 50 parsel sayılı 6120,78 m2 yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle eşit hisse ile ... ve ... adına tespit edilmiştir. Davacılar ..., ... ve ..., irsen intikal nedenine dayanarak dava açmışlar, yargılama sırasında davacılardan ... davasından feragat etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 101 ada 563, 109 ada 58, 145 ada 13, 146 ada 12, 149 ada 5 parsel sayılı taşınmazın, 8 pay kabul edilerek birer payının davacılar Haydar ve ... adına, altı payının ise davalı ... adına, çekişmeli 109 ada 50 parsel sayılı taşınmazın 8 pay kabul edilmek suretiyle birer payının davacılar ... ve ... adına, üçer payının ise davalı ... ve ... adlarına tescillerine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.05.2012 gününde oybirliği ile karar verildi.
