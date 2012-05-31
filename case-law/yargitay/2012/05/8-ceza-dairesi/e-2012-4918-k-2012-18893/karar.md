@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/4918 E. , 2012/18893 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırı davranmak suçundan sanık ...'in, anılan Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 31/3 ve 62. maddeleri uyarınca 6 ay 20 gün hapis ve 250,00 Türk lirası adli para cezası ile cezalandırılmasına, 5237 sayılı Kanun'un 50/1-d maddesi gereğince hapis cezası yerine 10 ay internet cafelere gitmekten yasaklanmasına dair (ANKARA) 1. Çocuk Mahkemesinin 23.01.2008 tarihli ve 2007/131 esas, 2008/17 sayılı kararını kapsayan dosya incelendi.
+
+5237 sayılı Türk Ceza Kanunu'nun 50/1-d maddesi uyarınca sanığa verilen kısa süreli hapis cezasının en fazla ceza süresi kadar seçenek yaptırıma çevrilebileceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 08.12.2011 gün ve 63049 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 02.02.2012 gün ve KYB-2012/2623 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı Türk Ceza Kanunu'nun 50/1-d maddesi uyarınca mahkum olunan cezanın yarısından bir katına kadar süreyle, belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanmasına karar verilebileceği kabul edilmekle, yasaklama süresinin bir kat olmayıp bir katına kadar olabileceği öngörüldüğünden, yaşı küçük sanık hakkında 6136 sayılı Yasanın 13/1 maddesine aykırılık suçundan verilen 6 ay 20 gün hapis cezasının 5237 sayılı Yasanın 50/1-d maddesi uyarınca 10 ay internet kafelere gitmekten yasaklanmasına karar verilmiş olmasında bir isabetsizlik bulunmadığından, Adalet Bakanlığının kanun yararına bozma istemine dayalı Yargıtay C.Başsavcılığınca düzenlenen ihbarname içeriği yerinde görülmediğinden kanun yararına bozma isteminin (REDDİNE), müteakip işlemlerin mahallinde yapılmasına, evrakın Adalet Bakanlığına gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 31.05.2012 gününde oybirliğiyle karar verildi.
