@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/2827 E. , 2012/10460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+I-Katılan vekilinin 2004 takvim yılına ilişkin verilen mahkumiyet kararına karşı, sanığın 2005 takvim yılına ilişkin verilen beraat kararına karşı temyiz itirazları yönünden yapılan incelemede;
+2004 takvim yılında sahte fatura kullanmak suçu bakımından, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı-azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın ve 2005 yılında yılında sahte fatura kullanmak suçu bakımından, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanığın 2003 takvim yılına ilişkin verilen mahkumiyet kararına karşı temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2003 takvim yılında sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.'nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.'nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.05.2012 gününde oybirliğiyle karar verildi.
