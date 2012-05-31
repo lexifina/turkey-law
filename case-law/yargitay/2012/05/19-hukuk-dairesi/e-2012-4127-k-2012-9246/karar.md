@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4127 E. , 2012/9246 K.
+
+"İçtihat Metni"Davacı ...vek.Av. ... ile davalı ... İnşaat San.ve Tic.Ltd.Şti. arasında görülen dava hakkında .... Asliye Ticaret Mahkemesinden verilen 11.11.2010 gün ve ... sayılı hükmün onanmasına ilişkin Dairemizin 17.10.2011 gün ve ... sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 17.10.2011 günlü kararı ile onanmış olup, bu karara karşı davacı vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+Finansal Kiralama Kanunu'nun "Sözleşmenin İhlali" yan başlıklı 23.maddesinde aynen;
+"Kiralayan finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içnide de ödenmemesi halinde, sözleşmeyi feshedebilir. Ancak sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz.
+Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hallerde, bu aykırılık nedeniyle diğer tarafın sözleşmeyi devam ettirmesinin beklenemeyeceği durumda, sözleşme feshedilebilir." hükmü yer almaktadır.
+Somut olayda dava, Finansal Kiralama Kanunu'nun 23/1.maddesine göre değil, sözleşmenin çekilmez bir hal aldığı iddiası ile 23/2.maddesine dayanılarak sözleşmenin feshi ile kiralamaya konu malın iadesi istemli olarak açılmıştır.
+Hal böyle olunca, mahkemece Finansal Kiralama Kanunu'nun 23/2.maddesi üzerinde yeterince durulup, karar yerinde gerekçeleri de gösterilerek tartışılmak suretiyle bir karar verilmesi gerekirken, eksik inceleme ile aynı Kanun'un 23/1.maddesi hükmüne göre karar oluşturulması doğru olmayıp, bu nedenle kararın bozulması gerekirken, karada yazılı gerekçelerle kararın onandığı anlışılmakla davacı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 17.10.2011 gün ve 2011/2290 Esas, 2011/12707 Karar sayılı onama kararının kaldırılmasına ve yerel mahkeme hükmünün BOZULMASINA, evvelce alınan onama harcı ile karar düzeltme harcının istek halinde iadesine, 31.05.2012 gününde oybirliğiyle karar verildi.
