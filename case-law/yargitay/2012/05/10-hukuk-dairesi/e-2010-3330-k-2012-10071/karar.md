@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2010/3330 E. , 2012/10071 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+No :510-4
+
+Dava, hak sahibi konumunda yer alan davacıya bağlanan ölüm geliri ve aylığın 5510 sayılı Yasa hükümlerine göre kesilmesi yönündeki davalı Kurum işleminin iptali ile kesilme tarihi itibarıyla yeniden gelir ve aylık bağlanması gerektiğinin tespiti istemine ilişkindir.
+
+Mahkeme, ilâmında belirtildiği şekilde davanın reddine karar vermiştir.
+
+Hükmün, davacı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacıdan alınmasına, 31.05.2012 gününde oybirliğiyle karar verildi.
