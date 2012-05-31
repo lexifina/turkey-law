@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6495 E. , 2012/4046 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, alınması gereken 21,15 TL harcın davacı ...'den alınmasına, 31.05.2012 gününde oybirliği ile karar verildi.
