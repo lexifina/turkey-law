@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6204 E. , 2012/10250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sahte olduğu ileri sürülen faturaları düzenleyen firma veya şirketler hakkında düzenlendiği anlaşılan vergi tekniği ve vergi inceleme raporlarının aslı veya onaylı örnekleri getirtilerek, anılan raporlarla ilgili olarak ilgili firma veya şirket yetkilileri hakkında dava açılmış olup olmadığının kayıtlı oldukları vergi dairelerinden araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, birleştirme olanağının bulunmaması durumunda bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikali, faturaları düzenleyen firma veya şirket yetkililerinden, suça konu faturaları hangi hukuki ilişkiye dayanarak verdikleri, bedelini ne suretle tahsil ettikleri hususunda beyanlarının tespit edilmesi, faturaların gerçek mal alım-satımı karşılığı olup olmadığının belirlenmesi yönünden gerektiğinde ilgili firma ve şirketlerin defter ve belgeleri üzerinde inceleme yaptırılarak, malın sevki ve bedelinin tahsiline ilişkin belgelerin var olup olmadığı, faturaları düzenleyen firma veya şirketlere yeterli mal girişi veya üretimi olup olmadığı da araştırılıp, toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 31.05.2012 gününde oybirliğiyle karar verildi.
