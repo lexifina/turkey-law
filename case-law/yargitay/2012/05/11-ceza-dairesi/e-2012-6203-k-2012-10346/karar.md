@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/6203 E. , 2012/10346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 2004 yılı suçuna yönelik sanıkların ayrı ayrı beraatlarına dair,
+
+Uyulmasına karar verilen Dairemizin 11.10.2010 gün ve 2009/16230 esas 2010/10966 karar sayılı bozma ilamında belirtilmesine rağmen şikayetçi idare vekilinin 11.07.2005 havale tarihli katılma talebi ile ilgili bir karar verilmeksizin dosya neticelendirilmiş ise de; istemin CMK’nun 237 ve devamı maddelerine uygun olması nedeniyle aynı Yasa ve maddesinin 2. fıkrasının verdiği yetkiye dayanılarak şikayetçi idarenin katılma talebinin kabulüyle vekilinin temyiz dilekçesi gereğince yapılan incelemede:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 06.12.2005 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 31.05.2012 gününde oybirliğiyle karar verildi.
