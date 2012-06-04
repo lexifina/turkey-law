@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6414 E. , 2012/6134 K.
+
+"İçtihat Metni"5271 sayılı CMK.nın 141. maddesi gereğince maddi ve manevi tazminat talebine ilişkin yapılan yargılama sırasında; Diyarbakır 1. Ağır Ceza Mahkemesiyle Iğdır Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, davacıların davalarının niteliğine, dava dilekçesinde olayın anlatılış biçimine CMK.nın 18. maddesine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Ağır Ceza Mahkemesinin 27/12/2011 gün ve 2009/384 E. 2011/535 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
