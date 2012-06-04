@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5376 E. , 2012/6899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacı ... Karayolları Genel Müdürlüğü olduğu halde gerekçeli karar başlığında ...’nın gösterilmiş olması ve 13.07.2010 tarihinde yürürlüğe giren 6001 sayılı Karayolları Genel Müdürlüğü Teşkilat ve Görevleri Hakkındaki Kanun’un 22. maddesinin (1) nolu bendi “Genel Müdürlük, görev alanına giren her türlü karayolunun yapımı, geliştirilmesi, çevresinin korunması ve düzenlenmesi ve/veya tesislerin yapımı için gerekli taşınmazları kamulaştırma yetkisine sahiptir” hükmünü ve aynı Kanunun Geçici 1. maddesinin (5) nolu bendi ise "Genel Müdürlüğün mülkiyetinde iken 5018 sayılı Kanunun Geçici 12 nci maddesi gereğince Hazineye devredilen taşınmazlardan satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyeti, bu Kanunun yayımı tarihinden itibaren üç ay içinde Genel Müdürlüğe devredilir” hükmünü içermekte olup, bu yasal düzenlemeye göre kamulaştırılan taşınmazın davacı Karayolları Genel Müdürlüğü adına tesciline (talep halinde terkinine) karar verilmesi gerekirken, yol olması nedeni ile tapu sicilinden terkinine karar verilmesi doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın başlık kısmında yer alan “...”ndan sonra gelmek üzere “Karayolları Genel Müdürlüğü” ibaresinin eklenmesi, gerekçeli kararın hüküm fıkrasının birinci bendindeki “yol olması nedeni ile tapu sicilinden terkinine” sözcüklerinin metinden çıkarılarak yerine "Karayolları Genel Müdürlüğü adına tesciline” sözcükleri yazılmak suretiyle kararın düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 04.06.2012 gününde oybirliğiyle karar verildi.
