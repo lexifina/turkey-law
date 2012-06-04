@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6397 E. , 2012/6140 K.
+
+"İçtihat Metni"Suç işlemek için örgüt kurmak, örgüte üye olmak ve resmi belgede sahtecilik suçlarından sanık Hulis Kızılaslan ve suç ortaklarının yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle Gaziantep 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 17. Asliye Ceza Mahkemesinin 09/11/2010 gün ve 2010/773 E. 2010/800 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
