@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2846 E. , 2012/8432 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, kadastro mahkemesine açtığı dava ile davalılar adına tapuda kayıtlı bulunan 128 ada 25 nolu taşınmazın, 2859 sayılı Yasa gereğince yapılan yenileme çalışmalarında, kesinleşen orman kadastrosu sınırları içinde bulunduğu halde, orman sınırları dikkate alınmadan tesbit edildiğini iddia ederek, orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir. Mahkemece, yapılan yenileme çalışmalarının 2859 sayılı Yasa hükümlerine uygun yapıldığı, davacının tapunun iptaline yönelik talebi yönünden kadastro mahkemesinin görevli bulunmadığı gerekçesiyle, davacı ... Yönetiminin, çekişmeli taşınmazda yapılan yenileme çalışmasının iptaline yönelik davasının reddine, tapu iptali ve tescile yönelik talebi yönünden görevsizliğe karar verilmiş, kararın kesinleşmesiyle, davacının tapu iptali ve tescile yönelik talebi yönünden açılan davaya sulh hukuk mahkemesinde devam olunmuştur. Mahkemece, taşınmazın kesinleşen orman sınırları dışında bulunduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 sayılı Yasa gereğince 03.05.1953 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman sınırları dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/06 /2012 gününde oybirliği ile karar verildi.
