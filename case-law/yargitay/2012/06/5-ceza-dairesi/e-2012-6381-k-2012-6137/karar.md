@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6381 E. , 2012/6137 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçun sanık ...'nun yapılan yargılanması sırasında; Çanakkale Ağır Ceza Mahkemesiyle Ayvacık Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığınn üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvacık Asliye Ceza Mahkemesinin 04/10/2011 gün ve 2011/217 E. 2011/229 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
