@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/23051 E. , 2012/13189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Daha önceden kasıtlı suçtan kesinleşmiş mahkumiyeti bulunan sanık hakkında CMK'nın 231. maddesi gereğince uygulama yapılamayacağı anlaşılmakla yapılan incelemede;
+Sanık hakkında, TCK'nın 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de; hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden, yine sanığın eyleminin TCK'nın 142/1-e maddesine uyan suçu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'nin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve yasaya uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 04.06.2012 gününde oybirliğiyle karar verildi.
