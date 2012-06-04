@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2563 E. , 2012/6293 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 24.05.2011 gün ve 2011/103 Esas, 2011/152 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazının reddiyle hükmün ONANMASINA, 04.06.2012 tarihinde oybirliğiyle karar verildi.
