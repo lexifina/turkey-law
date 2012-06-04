@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/5231 E. , 2012/8252 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava konusu edilen ve satışına karar verilen taşınmazın satış bedelinin tapu ve mirasçılık belgesindeki payları oranında dağıtılmasına karar verilmesi gerekirken, davalı ... hissesine düşen paydan öncelikle ... İcra Müdürlüğü'nün 2008/2051 Esas Sayılı dosya borcunun ödenmesine, artan kısım olması halinde ...'ya ödenmesine ilişkin infazda tereddüt yaratacak şekilde karar verilmesi doğru değilse de, bu yanlışlığın düzeltilmesi için kararın bozularak yeniden yargılama yapılmasında yarar görülmediğinden hükmün altıncı fıkrasında yazılı "satış bedelinin tapu kaydındaki hisseler oranında paydaşlara dağıtılmasına ancak davalı ... hissesine düşen paydan öncelikle ... İcra Müdürlüğü'nün 2008/2051 Esas Sayılı dosya borcunun ödenmesine artan kısmın olması halinde ...'ya ödenmesine" ibaresinin kaldırılarak yerine "satış bedelinin tapu ve mirasçılık belgesindeki payları oranında paydaşlara aidiyetine" ibaresinin eklenmek suretiyle hükmün düzeltilerek ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 04.06.2012 tarihinde oybirliğiyle karar verildi.
