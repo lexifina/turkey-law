@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6324 E. , 2012/6108 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'in yapılan yargılanması sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesinin 14/03/2012 gün ve 2007/59 E. 2012/61 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
