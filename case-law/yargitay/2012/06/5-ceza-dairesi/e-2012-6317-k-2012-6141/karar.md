@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6317 E. , 2012/6141 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının ihalesine fesat karıştırma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çaycuma Sulh Ceza Mahkemesiyle Zonguldak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çaycuma Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zonguldak 2. Ağır Ceza Mahkemesinin 05/01/2011 gün ve 2011/10 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
