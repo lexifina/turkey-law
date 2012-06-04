@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/6483 E. , 2012/4136 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 149 ada 2 parsel sayılı 1.299,21 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ...adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın devletin hüküm ve tasarrufu altında olan yerlerden olduğunu öne sürerek adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Mahkemece davacı Hazine'nin davasının reddine, dava konusu 149 ada 2 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş, davacı Hazine'nin temyizi üzerine 27.9.2011 tarihli ek karar ile davacı hazinenin temyiz istemi süreden reddedilmiştir.
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanunun 3156 sayılı Kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden davacı Hazine'ye hükmün tebliğ edildiği 26.8.2011 günü ile temyiz dilekçesinin mahkemeye verildiği 20.9.2011 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davacı Hazine'nin süre yönünden temyiz isteminin reddine ilişkin 27.9.2011 tarihli ek karara yönelik temyiz itirazlarının reddi ile ek kararın ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.06.2012 gününde oybirliği ile karar verildi.
