@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/3703 E. , 2012/19079 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ceyhan İcra Hukuk Mahkemesi
+TARİHİ : 04/07/2011
+NUMARASI : 2011/60-2011/93
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından Ceyhan 2. Asliye Hukuk Mahkemesinin 04.12.2008 tarih ve 2009/207 Esas, 2010/102 Karar sayılı, ayıplı aracın ayıpsız misli ile değiştirilmesine ilişkin kararının ilamlı takip konusu yapıldığı, borçlu vekilinin şikayetinde dayanak ilamda dava konusu aracın ayıpsız misli ile değişimine karar verildiği ilamda, faiz hükmünün yer almadığı, tebliğ edilen icra emrinde ise, aracın değiştirilmesi, bu mümkün olmadığı taktirde satım tarihi itibariyle bedelinin yasal faizi ile birlikte tahsilinin talep edildiğini belirterek ilama aykırı olarak düzenlenen icra emrinin iptali istemi ile icra mahkemesine başvurduğu görülmektedir.
+Dayanak ilamın aynen ifası mümkün olmadığından, İİK'nun 24. maddesi uyarınca tespit edilecek araç değerinin tahsili gerekmektedir. İlamda faize ilişkin bir hüküm ve dolayısıyla faizin başlangıç tarihi yer almadığına göre, borçlunun temerrüde düşürüldüğü tarih faiz isteminin başlangıç tarihi olacaktır. Anılan madde hükmü uyarınca aracın değeri icra müdürlüğünce belirlendikten sonra, bu değerin ödenmesi amacıyla alacaklının talebi üzerine icra müdürlüğünce borçluya gönderilecek muhtıranın tebliğ tarihi itibariyle faiz istenebilir. Bu durumda mahkemece borçluya muhtıra tebliğ edilip edilmediğinin tespiti ile muhtıra tebliğ edilmiş ise faiz isteminin buna göre değerlendirilmesi ve gerektiğinde bilirkişiden rapor alınarak denetime olanaklı hüküm verilmesi gerekirken, yazılı gerekçe ile eksik inceleme ile şikayetin reddine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/06/2012 gününde oybirliğiyle karar verildi.
