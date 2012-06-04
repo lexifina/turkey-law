@@ -1,0 +1,26 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/15062 E. , 2012/14607 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki abonelik sözleşmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, Yenimahalle Alacatlı mahallesi, 43673 ada 7 parsel sayılı taşınmazdan daire satın aldığını, su aboneliği için davalı idareye müracaat ettiğinde, Belediye Gelirleri Kanunu'nun 87 ve 88. maddelerine göre 2.973,31 TL kanalizasyon ve su tesislerine katılma payının ödenmesi şartı ile aboneliğin yapılacağının bildirildiğini belirterek, kanal katılım ve şebeke hissesi ödenmeksizin su abonesi yapılmasına karar verilmesini istemiştir.
+Davalı, davacıya ait meskenin olduğu yere kanalizasyon hizmeti getirdiğini, Belediye Gelirleri Kanunu 87 ve 88. Maddeleri ve ASKİ Tarifeler Yönetmeliğinin 39. maddesi gereğince davacının kanal katılım payı ödemesi gerektiğini savunarak davanın reddini dilemiştir.
+Mahkemece, davacının iskan izni alınmış binadan daire satın aldığını, kanalizasyon ve su bağlantısı yapılmayan binaya iskan izni verilmeyeceği, iskan izni alınan binadaki kanalizasyon hizmeti için katılım payının önceden ödenmiş olması gerektiği, davacıdan yeniden katılım payı istenemeyeceği gerekçesiyle davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+
+2011/15062 2012/14607
+2464 Sayılı Belediye Gelirleri Kanununun Kanalizasyon Harcamalarına Katılma Payı başlığı altında 87.maddesi "Belediyelerce ve belediyelere bağlı müesseselerce, aşağıdaki şekilde kanalizasyon tesisi yapılması halinde, bunlardan faydalanan gayrimenkullerin sahiplerinden, kanalizasyon harcamalarına katılma payı alınır:
+a)Kanalizasyon tesisi yapılması,
+b)Mevcut tesislerin sıhhi ve fenni şartlara göre ıslah edilmesi iki ve daha fazla yol kenarında bulunan gayrimenkuller hangi yoldaki kanalizasyona bağlanmış ise, payın hesabında yola ait kanalizasyon giderleri nazara alınır. " düzenlemesi getirmiştir. Aynı yasanın 88.maddesi su tesisleri için 87.maddeye paralel bir düzenleme öngörmüştür.
+2464 Sayılı belediye Gelirleri Kanununun 89.maddesine göre de, Harcamalara katılma paylan, bir program dahilinde veya istek üzerine doğrudan doğruya yapılan işlerde, bu hizmetler dolayısıyla yapılan giderlerin tamamıdır. Şu kadar ki yapılacak giderler peşin ödendiği takdirde bu paylar ilgililerden yüzde yirmibeş noksanı ile alınır. Ancak, bu tür hizmet giderleri Bayındırlık ve İskan Bakanlığı ile İller Bankası tarafından tespit edilen ve yayınlanan rayiç ve birim fiyatlara göre hesaplanan tutarları aşamaz.
+Özel Devlet yardımları, karşılıksız fon tahsisleri, bu işler için yapılacak bağış ve yardımlar ve istimlak bedelleri giderler tutarından indirilir.
+Harcamalara katılma payları bina ve arsalarda vergi değerinin yüzde 2'sini geçemez. ASKİ Tarifeler Yönetmeliğinin 39.maddesi "2464 Sayılı Belediye Gelirleri Kanunun 87. Ve 88.maddeleri gereği bir programa göre yapılacak yani; içme, kullanma, endüstri suyu ve kanalizasyon yatırımları ile mevcutların genişletilmesi (tevzi), iyileştirilmesi (ıslahı) amacıyla yapılan harcamalar ve istek üzerine ASKİ Genel Müdürlüğünce yapılacak işlerin toplam yatırım giderleri tesislerin hizmet edeceği saha dahilindeki gayrimenkullerin sahiplerinden su ve kanalizasyon tesisleri harcamalarına katılma payı alınır.
+Su ve Kanalizasyon şebekelerine katılma paylarının binasız arsanın vergi değeri payına isabet eden kısmı, inşaat ruhsatının alınması aşamasında avans olarak tahsil edilir.
+Bina tamamlandıktan sonra bağımsız bölümlere veya binanın tamamına tahsis aboneliği verilmesi sırasında arsa değeri üzerinden alınan avans düşülerek, yapı değerinin ... vergi beyanı üzerinden ayrıca %2 oranından fazla olmamak üzere katılım payı tahsil edilir" düzenlemesini getirmiştir.
+Mahkemece, yaptırılan bilirkişi incelemesinde, davalı kurum tarafından dava konusu konutun bulunduğu mahalde yeni 2011/15062 2012/14607
+bir kanal çalışması veya mevcut kanal şebekesinin ıslahının yapılmadığı, iskan verilmesinden önce bu bedellerin ödenmesinin gerektiği, buna göre davacıdan kanal katılım ve şebeke bedeli istenemeyeceği belirtilmiş ise de, aynı yerle ilgili olarak, Dairemizin 2012/12586 esasında temyiz incelemesine konu dava dosyasında, bilirkişi tarafından 1957,05 TL katılım bedeli hesaplanmıştır. Öyle olunca mahkemece bu konuda mahallinde bilirkişi heyeti oluşturulmak suretiyle keşif yapılmak suretiyle inceleme ve araştırma yapılmalı ve özellikle anılan konut alanında ada içi ve ada dışı tesislerin kim tarafından yapıldığı, ayrıca yeni tesis veya ıslah çalışması yapılıp yapılmadığı ayrıntılı olarak araştırılmalı, ıslah çalışması yapılmadığının saptanması durumunda şimdiki gibi karar verilmeli, aksi halde, dosyada mevcut bulunan tüm bilgi ve belgeler değerlendirilmek suretiyle katkı payı belirlenmelidir. Bu nedenle eksik incelemeyle yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı lehine BOZULMASINA, peşin alınan harcın istek halinde iadesine, 4.6.2012 gününde oybirliğiyle karar verildi.
