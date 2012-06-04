@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6412 E. , 2012/6106 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ...'in yapılan yargılanması sırasında; Isparta Ağır Ceza Mahkemesiyle Isparta 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 2. Asliye Ceza Mahkemesinin 30/12/2011 gün ve 2011/266 E. 2011/770 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
