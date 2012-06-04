@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/767 E. , 2012/9343 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; davalı şirketin müvekkil şirket aleyhine çeke dayalı icra takibinde bulunduğunu, takibe konu çek üzerindeki imzanın (keşideci) müvekkil şirket yetkilisi ...'e ait olmadığını, bu çekin kaybolduğuna ilişkin Cumhuriyet Başsavcılığına müracaatta bulunulduğunu, icra takibindeki faiz oranının fahiş olduğunu ileri sürerek icra takibi nedeni ile müvekkilinin davalıya borçlu olmadığının tespitine ve davalı alayhine kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili; takip ve davaya konu çekin, davacının satın aldığı sulama sistemleri ve tarımsal ürünlerin karşılığı olarak dava dışı ...'a verildiğini, ondan da ciro yolu ile çekin müvekkil şirkete devredildiğini, çekin davacının rızası ile şirket temsilcisi olarak hareket eden ... tarafından keşide edildiğini, beyan ederek davanın reddine, takibin devamına ve davacı aleyhine %40 icra inkar tazminatına karar verilmesini talep etmiştir.
+Mahkemce; davaya konu çek üzerindeki keşideci sıfatı ile atılan imzanın davacı şirket temsilcisine ait olup olmadığı, yönünden anılan bilirkişi raporu hükme esas alınarak, davacı şirket temsilcisi tarafından dava ve takibe konu çekin imzalandığı, gözetilerek davanın kısmen kabulüne ve dava konusu itibari ile yargılamayı gerektirdiğinden davacının icra inkar tazminat talebinin reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 04.06.2012 gününde oybirliğiyle karar verildi.
