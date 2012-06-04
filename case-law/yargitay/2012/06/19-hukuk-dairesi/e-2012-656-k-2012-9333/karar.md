@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/656 E. , 2012/9333 K.
+
+"İçtihat Metni"Davacı ... Güven Sağlık Hizm.San.ve Tic.Ltd.Şti.vek.Av.... ile davalı ... Sağlık Hizm.Eğt.ve Dan.Ltd.Şti.vek.Av.... aralarındaki menfi tespit davası hakkında ... Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi sıfatıyla) verilen 29.07.2011 gün ve 105-394 sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacı vekili temyize cevap dilekçesi ile birlikte temyiz itirazlarını da bildirmiş ise de temyiz ve temyiz başvuru harcını yatırmadığı görülmüştür. Öte yandan hükmü temyiz eden davalı vekilince önce maktu temyiz harcı yatırılmış ve mahkemece çıkarılan muhtıra üzerine eksik temyiz harcı tamamlattırılmış ise de temyiz başvuru harcının yatırıldığına dair bilgi ve belgeye rastlanılmamıştır. Harç yatırılmadıkça ve eksik temyiz harcı tamamlanmadıkça temyiz incelemesi yapılamayacağından yukarıdaki noksanlıkların tamamlanması yönünde HUMK.nun 434/3.maddesi uyarınca işlem yapıldıktan sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2012 gününde oybirliğiyle karar verildi.
