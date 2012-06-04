@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6336 E. , 2012/6225 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme, tehdit, silahla tehdit ve hakaret suçlarından sanıklar ... ve ....'un yapılan yargılanmaları sırasında; Beyşehir Asliye Ceza Mahkemesiyle Seydişehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Seydişehir Ağır Ceza Mahkemesinin itiraz üzerine verdiği 28/03/2012 gün ve 2012/387 D.İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Beyşehir Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir Ağır Ceza Mahkemesinin 28/03/2012 gün ve 2012/387 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
