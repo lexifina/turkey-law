@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6367 E. , 2012/6125 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kulanılması suretiyle yarar sağlama suçundan sanık ... Turgut ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 4. Asliye Ceza Mahkemesiyle Mersin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Asliye Ceza Mahkemesinin 30/12/2011 gün ve 2010/585 E. 2011/957 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2012 tarihinde oybirliğiyle karar verildi.
