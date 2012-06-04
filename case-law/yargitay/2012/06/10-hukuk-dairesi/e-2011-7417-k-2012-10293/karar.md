@@ -1,0 +1,28 @@
+10. Hukuk Dairesi 2011/7417 E. , 2012/10293 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 319-211
+
+Davacı, davalılardan işveren yanında, 14.04.2005-15.02.2010 tarihleri arasında hizmet akdine dayalı olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle yargılama aşamasında tavzih edilen talebe göre davanın kabulüne, davacının 14.04.2005-02.08.2007 tarihleri arasında davalı işveren yanında çalıştığının tespitine karar verilmiştir.
+
+Hükmün, davalıların vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesinin “Bu Kanunun yürürlük tarihine kadar 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17/10/1983 tarihli ve 2926 sayılı, 8/6/1949 tarihli ve 5434 sayılı Kanunlar ile 17/7/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” hükmü ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında, davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+
+Eldeki dava dosyasına konu olayda, mahkemece yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece, dinlenen tanık beyanlarına göre hüküm kurulmuş ise de, tanıkların bu döneme yönelik çalışma olgusu konusundaki beyanları, soyut nitelikte olup herhangi bir somut veriye dayanmadığından hüküm kurmaya yeterli ve elverişli değildir. Hal böyle olunca, Mahkemece, öncelikle, işveren şirketin, Ticaret Sicil Memurluğundan celp edilecek kayıtlarla hangi tarihte kurulduğu, Vergi Dairesinden celp edilecek kayıtlarla hangi tarihten itibaren gelir getirici faaliyete başladığı belirlenmeli, işverenin Kurum nezdindeki ihtilaf konusu döneme ait tüm dönem bordroları getirtilerek, dava konusu dönemde davacı ile birlikte çalışan ve işverenin bordrolarında kayıtlı kişiler ile aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler resen zabıta marifetiyle saptanarak, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince tespit edilerek, davalı işyerinde tespiti istenen dönemde Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa, belgeler getirtilmeli, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde; iş yerinin kapsamı, kapasitesi ile işin ve işyerinin niteliği nazara alınmalı, böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuca göre bir karar verilmelidir.
+
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması isabetsizdir.
+
+2-Kabule göre de; Yargılama giderleri (hüküm tarihinde yürürlükte bulunan) Hukuk Usulü Muhakemeleri Kanununun 423. maddesinde sayılmış olup anılan maddenin 6. bendinde vekâlet ücretine yer verilmiştir. 29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden (resen) hükmedilmesi gerekir.
+
+Kural olarak yargılama giderleri, davada haksız çıkan, aleyhine hüküm verilen tarafa yükletilir (HUMK m. 417/I c.1). Bir davada her iki taraf da kısmen haklı çıkarsa, mahkeme, yargılama giderlerini haklı çıkma oranına göre taraflar arasında paylaştırır (HUMK m. 417/ I c.2).
+
+Hukuk Usulü Muhakemeleri Kanununun 417. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur.
+
+Eldeki davada; 14.04.2005-15.02.2010tarihleri arasındaki süreye yönelik çalışmaların tespiti talep edildiği halde, 14.04.2005-02.08.2007 tarihleri arasındaki çalışmaların tespitine karar verilmiş olmakla, davacı kısmen haksız çıkmıştır. Bu nedenle de, kısmen haklı çıktığı belirgin olan davalılar lehine, avukatla temsil edildiklerinden, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekalet ücretine karar verilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+
+O hâlde, davalıların vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı Şirkete iadesine, 04.06.2012 gününde oybirliğiyle karar verildi.
