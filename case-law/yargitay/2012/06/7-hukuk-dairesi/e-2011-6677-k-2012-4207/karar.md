@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/6677 E. , 2012/4207 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin süresinde olduğu anlaşılmış ise de duruşma masrafları yatırılmadığından duruşma isteminin reddine, dosyanın duruşmasız olarak incelenmesine karar verildi. Gereği görüşüldü:
+Kadastro sırasında dava konusu 122 ada 36, 41, 42, 46 ve 86 parsel sayılı sırasıyla 1440 m2, 6278 m2, 6398 m2, 6052 m2, ve 14832 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar İsmail Karataş ve paydaşları adına tespit edilmiştir. Davacılar ... ... ve arkadaşları satın almaya, tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... arkadaşları tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,05 TL harcın hükmü temyiz eden davacılardan alınmasına, 04.06.2012 gününde oybirliği ile karar verildi.
