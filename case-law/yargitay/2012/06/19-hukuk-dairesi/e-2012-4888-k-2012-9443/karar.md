@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4888 E. , 2012/9443 K.
+
+"İçtihat Metni"Davacı ... Petr. Tar. Gıda Teks. San. Ltd. Şti. Vek. Av. ... ile davalı ... Müdürl. vek. Av. ... aralarındaki menfi tespit davası hakkında ... Asliye Hukuk Mahkemesinden verilen 28.12.2011 gün ve 16-1152 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmü temyiz eden davalı vekiline kararın tebliğ edildiğine ilişkin belgeye dosyada ratlanılmadığı, PTT veri tabanından yapılan sorgulama sonucunda alınan dökümanın bulunduğu anlaşılmakla, adı geçene yerel mahkeme hükmünü tebliğ tarihinin ilgili kurumdan sorularak saptanması, bu belirlemeye göre temyizin süresinde olmadığı sonucuna varıldığı takdirde HUMK'un 432/4 maddesi uyarınca bir karar verilmesi, aksi halde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ve ayrıca tavzih kararının taraflara tebliğinin sağlanması için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2012 gününde oybirliğiyle karar verildi.
