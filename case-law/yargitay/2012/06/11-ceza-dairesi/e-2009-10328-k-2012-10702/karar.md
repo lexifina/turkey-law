@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/10328 E. , 2012/10702 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : Lehe olduğu değerlendirilerek 765 sayılı TCK'nun 355, 59, 72, 647/4-6. maddeleri uyarınca 916 şar YTL adli para cezası ile cezalandırılmalarına,cezanın ertelenmesine.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yürürlükte bulunan 1587 sayılı Nüfus Kanunu ile sonradan yürürlüğe giren 5490 sayılı Nüfus Hizmetleri Kanununun 31. maddesi uyarınca köyde meydana gelen ölüm olaylarını nüfus idaresine bildirmekle ödevli bulunan köy muhtarı sanık ...’nın, doksan yaşını aştığı halde kayden sağ görülenlerin ölüp ölmediklerinin tespiti amacıyla Nüfus Müdürlüğü tarafından yürütülen çalışma sırasında, köyü nüfusuna kayıtlı ... isimli şahsın gerçekte ölmediği halde 8.7.1960 tarihinde öldüğü şeklinde tutanak düzenlemek, köy halkından olan diğer sanıkların da bu tutanağı tanık olarak imzalamak suretiyle adı geçenin ölümünü nüfus kaydına tescil edilmesini sağlayarak sahte nüfus kütüğü oluşturulmasına sebebiyet verdiklerinin anlaşılması karşısında; eylemlerinin 765 sayılı TCK’nun 339/1. (5237 sayılı TCK’nun 204/2.) maddesinde düzenlenen "memurun resmi belgede sahteciliği" suçunu oluşturduğu gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, sonuç ceza yönünden kazanılmış haklarının saklı tutulmasına, 05.06.2012 gününde oybirliğiyle karar verildi.
