@@ -1,0 +1,22 @@
+(Kapatılan)14. Hukuk Dairesi 2012/7168 E. , 2012/8002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 18.06.2010 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.02.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, geçit hakkı kurulması isteğine ilişkindir.
+Davalı, davanın reddini istemiştir.
+Mahkemece davanın kabulüne, davacının 17 sayılı parseli lehine, tapuda davalı adına kayıtlı 18 parsel sayılı taşınmaz üzerinden geçit kurulmasına karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli
+ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilecekse, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 maddesi uyarınca tapu siciline kaydı da gereklidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Somut olayda, mahkemece yapılan araştırma ve incelemeler hüküm kurmaya yeterli değildir. Aleyhine geçit kurulan 18 parsel sayılı taşınmazın genel yola çıkışında bir elektrik direği mevcut olduğu anlaşılmaktadır. Mahkemece, belirtilen yerden geçit kurulmasına karar verilmiş ise de bu direğin araç giriş ve çıkışına engel olup olmayacağı tespit edilmiş değildir.
+Ayrıca, davalı vekili tarafından 16 sayılı parselin de davacı tarafından satın alınmış olduğu ileri sürüldüğü halde, bu taşınmazın tapu kaydı getirtilerek davalı vekilinin belirttiği husus açıklığa kavuşturulmamıştır.
+Bu itibarla mahkemece, öncelikle geçit kurulan yerin çıkışındaki elektrik direğinin araçların genel yola çıkışına engel olup olmayacağı yeniden keşif yapılarak belirlenmeli, engel olacağının tespit edilmesi halinde bu seçenekten geçit kurulması mümkün bulunmadığından, 16 sayılı parselin mülkiyet durumu da açıklığa kavuşturulduktan sonra bilirkişi raporu ve krokisinde kırmızı renkle ve (B) ile gösterilen seçenek dışında başka yerlerden de geçit kurulmasının mümkün olup olmadığı araştırılarak, tüm seçenekler yeniden birlikte değerlendirilerek bir karar verilmelidir.
+Kararın açıklanan nedenlerle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 05.06.2012 tarihinde oybirliğiyle karar verildi.
