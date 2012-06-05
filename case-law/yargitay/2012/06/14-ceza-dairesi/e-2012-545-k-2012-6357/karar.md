@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/545 E. , 2012/6357 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 3. Sulh Ceza Mahkemesinden verilen 29.07.2009 gün ve 2007/634 Esas, 2009/656 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Nüfus kaydına göre 01.06.2001 doğumlu olan ve hüküm tarihi itibarıyla sekiz yaş bir aylık olması nedeniyle beyanı alınmayan mağdurenin zorunlu vekilinin şikâyetçi olduğuna dair bir beyanda bulunmaması ve müdahil sıfatını almamış olması nedeniyle zorunlu vekilinin hükmü temyize ... bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.06.2012 tarihinde oybirliğiyle karar verildi.
