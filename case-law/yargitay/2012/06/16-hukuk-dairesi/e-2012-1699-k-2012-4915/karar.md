@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1699 E. , 2012/4915 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : SARIKAMIŞ İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ın İİK.'nun 331/1, TCK'nun 62, 52/2 ve 50/1-a maddeleri gereğince 3000 ve 80 TL adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Her ne kadar, sanığın üzerine atılı bulunan alacaklıdan mal kaçırmak kastiyle mevcudunu eksiltmek suçunun yaptırıma bağlandığı İİK'nun 331. maddesinin birinci fıkrasında takipten iki yıl önceki eyleminin suça konu edilebileceği şeklinde düzenleme bulunmakta ise de, aynı Yasanın 16. babında yer alan ve şikayete bağlı suçların şikayet sürelerini öngören ve dava açma şartı olması nedeniyle öncelikle gözetilmesi gereken İİK'nun 347. maddesinde suçun işlenildiğini öğrenme tarihinden itibaren üç ay ve her halde bir yıl içerisinde şikayette bulunulmadığı takdirde şikayet hakkının düşeceği hüküm altına alınmıştır. Hal böyle olunca, suçun işlendiği 09.07.2008, 08.09.2008 ve 18.11.2008 tarihlerinden itibaren her halde bir yıllık süre içinde şikayetin yapılmadığının anlaşılması karşısında, sanık hakkında açılan davada İİK'nun 347. maddesi gereğince “müştekinin şikayet hakkının düşürülmesine” karar verilmesi gerekirken, sanığın cezalandırılmasına karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 05.06.2012 gününde oybirliğiyle karar verildi.
