@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/9239 E. , 2012/9764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat....tarafından, davalı ... aleyhine 15/03/2010 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/03/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre
+davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyizine gelince:
+Dava, Sulama Birliği alacağından kaynaklanan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Mahkemece, davanın ispatlanamamış olduğundan esastan reddine karar verilmiş olması nedeniyle, davada kendisini vekille temsil ettiren davalı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesi uyarınca nisbi vekalet ücretine hükmedilmesi gerekirken, davalı yararına vekalet ücretine hükmedilmemiş olması doğru değildir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK’nun 438/7. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hükmün 2. bendinden sonra gelmek üzere ayrı bir paragraf olarak “Davalı kendisini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi uyarınca 6.205,16 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” söz dizisinin eklenmesine, davacının tüm, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 05/06/2012 gününde oybirliğiyle karar verildi.
