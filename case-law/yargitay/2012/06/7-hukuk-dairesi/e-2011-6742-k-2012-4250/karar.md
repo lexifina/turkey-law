@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6742 E. , 2012/4250 K.
+
+"İçtihat Metni"
+1-Dava konusu taşınmaza komşu olan 107 ada 353, 302, 303, 308, 314, 315, 343, 300, 337, 330, 329, 339, 342, 326, 289 ve 291 parsel sayılı taşınmazlara ait kadastro tutanak aslı ile dayanağı belgelerin, kesinleşmiş iseler oluşan tapu kayıt örneklerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+2-Davacı ...'ün bayii ..., davacı ...'un miras bırakanı ... ve davacı ...'un miras bırakanı ... adlarına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle başkaca taşınmaz mal tespit ya da tescil edilip edilmediğinin Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorularak cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.06.2012 tarihinde oybirliğiyle karar verildi.
