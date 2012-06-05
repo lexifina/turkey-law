@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/2140 E. , 2012/4572 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81/1, 35/2, 29/1, 62, 53 Maddeleri gereğince 5 yıl 5 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+Sanık hakkında Kasten İnsan Öldürmeye Teşebbüs suçundan kurulan 26.05.2010 tarihli hüküm 31.05.2010 tarihli dilekçeyle sanık müdafii tarafından temyiz edilmiş ise de, sanığın 01.08.2011, 22.08.2011 ve 17.11.2011 tarihli dilekçeleriyle cezanın onaylanmasına yönelik istemi Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 05/02/2008 gün ve 2008/1-9-15 sayılı kararında da açıklandığı üzere temyizden vazgeçme olarak kabul edildiğinden, sanık müdafiinin temyiz isteminin reddiyle, katılan vekilinin temyiz istemi üzerine yapılan incelemede;
+1 -) Oluşa, dosya içeriğine ve gösterilen gerekçeye göre; köpeklerini çevredeki insanlara tehlike yaratacak şekilde başıboş bırakan mağdurun, bu konuda kendisini sertçe uyaran sanığa yumruk atarak kavganın başlamasına neden olması, daha sonra kendisinin sopayla yanındaki Nevzat ile birlikte sanığa saldırarak basit tıbbi müdahaleyle giderilebilecek şekilde yaralamalarından ibaret tahrik oluşturan eylemlerinin ulaştığı boyut dikkate alındığında, verilecek cezanın dörtte birinden dörtte üçüne kadarı indirim öngören 5237 sayılı TCK.nun 29. maddesinin uygulanması sırasında sanığın cezasından 1/2 oranında indirim yapılmasında isabetsizlik görülmediğinden, en alt oranda indirim yapılması gerektiği yönüyle bozma isteyen tebliğnamedeki düşünce benimsenmemiştir.
+2-) Toplanan deliller karar yerinde incelenip, sanığın "Kasten İnsan Öldürmeye Teşebbüs" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, katılan vekilinin suç vasfına, haksız tahrik hükmünün uygulanmasının yersizliğine, hükmolunan cezanın azlığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), 05/06/2012 günü oybirliği ile karar verildi.
