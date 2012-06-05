@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2012/1478 E. , 2012/12015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi, davalılar vekili tarafından verilen dilekçe ile istenilmiş olmakla duruşma için belirlenen 05.06.2012 günü, temyiz eden davalılar vek.Av....'un yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden, aleyhine temyiz olunan davacı idare vekilinin yokluğunda duruşmaya başlanarak temyiz isteminin süresinde olduğu görülüp, davalılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+Dava konusu taşınmaz arsa niteliğindedir. Kamulaştırma Kanununun 11/1-g maddesi uyarınca, arsalara, kamulaştırma gününden önceki özel amacı olmayan satışlara göre değer biçilmesi gerekir.
+Bilirkişi raporunda, somut emsal alınan taşınmazlardan, 2490 ada 7 parsel sayılı 114 m²'lik kârgir apartman vasfındaki taşınmazın 4/36 payının davacı idareye yapılan satışı, emsal alınmak suretiyle değer belirlenmiştir. Bu kadar küçük bir pay satışının gerçeği yansıtmayacağı ve yanıltıcı sonuçlara götürebileceği gibi, emsal olarak alınan 2493 ada 8 parsel sayılı taşınmaz ile dava konusu taşınmazın emlak vergi değerleri karşılaştırıldığında, aynı değerde oldukları anlaşılmasına rağmen, emsalin dava konusu taşınmazdan daha değerli kabul edildiği hususu da dikkate alındığında, raporun hükme esas alınması mümkün değildir.
+Bu nedenle taraflara emsal göstermeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve dava konusu taşınmaz değerinin emsal karşılaştırması suretiyle tesbiti için yeniden oluşturulacak bilirkişi kurulu eşliğinde keşif yapılarak, alınacak rapor sonucuna göre hüküm kurulması gerekirken, geçersiz rapora göre eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Davalılar vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalılar yararına yürürlükte bulunan Avukatlık Ücret Tarifesi uyarınca takdir olunan 900,00 TL. vekalet ücretinin karşı tarafa yükletilmesine, 05.06.2012 gününde oybirliğiyle karar verildi.
