@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/9757 E. , 2012/14376 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin tenfizi ve tescili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, vasiyetnamenin tenfizi ile davacı adına tapuya kayıt ve tescili talep edilmiştir. Davalı taraf yetki itirazında bulunmuş, mahkemece yetki itirazı kabul edilmeyerek davanın kabulüne karar verilmiştir.Vasiyetnamenin yerine getirilmesine yönelik davaya miras bırakının yerleşim yeri mahkemesinde bakılması gerekir. Bu yetki kesindir. Yargılamanın her aşamasında hakim tarafından kendiliğinden dikkate alınması da zorunludur (TMK.m.576, HUMK. 1.md.)
+Vasiyetname, ... Noterliğinde düzenlenmiştir. Adres olarak da Ankara gösterilmiştir. Muris tarafından 2006 yılında düzenlenen vasiyetname de ... Sulh Hukuk Mahkemesinde açılmıştır. Ancak, vasiyetçinin nüfusa kayıtlı olduğu yer ... ’dır.Öyle ise mahkemece, murisin ölmeden önceki son ikametgahının belirlenerek, yetki itirazının halledilmesinden sonra,davanın esası hakkında bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.06.2012 tarihinde oybirliğiyle karar verildi.
