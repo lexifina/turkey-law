@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/15395 E. , 2012/9460 K.
+
+"İçtihat Metni"Davacı Tasfiye halinde ... Giyim San. Tic. A.Ş vek. Av. ... davalı ... Tekel Ür. San. Tic. Ltd. Şti. vek. Av. ... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 25.07.2011 gün ve 597-540 sayılı hükmün taraf vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Temyiz talebinde bulunan davalı vekilinin 22.09.2011 havale tarihli temyiz dilekçesinin imzasız olduğu anlaşılmakla, imza eksikliğinin tamamlanmasından sonra; temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2012 gününde oybirliğiyle karar verildi.
