@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5987 E. , 2012/10762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : 765 sayılı TCK'nun 345/1, 80. maddeleri gereğince 2 yıl 4 ay hapis cezası
+
+Sanığın fotoğrafı yapıştırılmış katılana ait kimlikle ile Antalya İl Telekom Müdürlüğü'ne müracaat ettiği, ... kimliği ile suça konu adli emanetin 2009/3239 sırasında kayıtlı abonelik sözleşmelerini 04.05.2004 tarihinde imzaladığı, sözleşmeler kapsamında 311 67 03 ve 311 67 30 numaralı hatları tesis ettirdiği, 311 67 03 numaralı telefon hattından 2.761 TL, diğer hattan da 1.059 TL görüşme yaparak kurumu dolandırdığından bahisle açılan davada, şikayet tarihinin 28.09.2007 olması karşısında, suç tarihinin kesin olarak belirlenip, 01.06.2005 tarihinden önce ise 765 sayılı TCK nun 504/3, sonra olması halinde eylemin özel belgenin dolandırıcılık suçunda kullanılması nedeniyle 5237 sayılı TCK.nun 158/1-d. maddesinde öngörülen kamu kurumlarından olan nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanı kullanılmak suretiyle dolandırıcılık ve özel belgede sahtecilik suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 05.06.2012 gününde oybirliğiyle karar verildi.
