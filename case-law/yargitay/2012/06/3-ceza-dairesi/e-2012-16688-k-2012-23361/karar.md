@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2012/16688 E. , 2012/23361 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanununun 86/2, 29, 62 ve 52/2. maddeleri gereğince 1500 Türk Lirası adli para cezası ile cezalandırılmasına, aynı Kanunun 52/4. maddesi uyarınca cezasının birer ay vade ile 2 eşit taksitte tahsiline dair Akdağmadeni Asliye Ceza Mahkemesinin 07.09.2011 tarihli ve 2011/30 Esas, 2011/3 sayılı kararına karşı Adalet Bakanlığının 03.04.2012 tarih ve 2012/5478-19749 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25.04.2012 tarih ve 2012/110019 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5237 sayılı Türk Ceza Kanununun 52/4. maddesinde yer alan “taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz” şeklindeki amir hüküm karşısında, sanık aleyhine olacak şekilde para cezasının birer ay vade ile 2 eşit taksitte tahsiline karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ileri sürülen düşünceler yerinde görüldüğünden Akdağmadeni Asliye Ceza Mahkemesinin 07.09.2011 ... ve 2011/30-2011/3 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin ( d ) bendi gereğince kanun yararına BOZULMASINA, hükmün sanık ... ile ilgili kısmının 5. paragrafının “.....4 eşit taksitte....” şeklinde düzeltilip; infazın bu şekilde yapılmasına, hükmün diğer kısımların aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.06.2012 gününde oybirliğiyle karar verildi.
