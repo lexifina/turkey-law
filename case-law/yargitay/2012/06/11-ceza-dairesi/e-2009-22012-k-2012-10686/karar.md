@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2009/22012 E. , 2012/10686 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik, dolandırıcılık
+HÜKÜM : Tüm sanıklar hakkında: 765 sayılı TCK'nun 342/1. maddesi gereği 2 yıl hapis cezası
+Sanık ... hakkında: 5237 sayılı TCK'nun 158/1-f, 52, 53. maddesi gereği 2 yıl hapis cezası, güvenlik tedbiri uygulaması, 1.000 YTL a.p.c.
+
+1-Sanık ... hakkında resmi evrakta sahtecilik suçundan kurulan hükmün temyizinde;
+Suçtan önce kasıtlı bir başka suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında dolandırıcılık suçundan kurulan hükmün temyizinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+3-Sanıklar ..., ... ve ... haklarında sahtecilik suçundan kuralan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar ... ve ... ile sanık ... müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince, "hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 05.06.2012 gününde oybirliğiyle karar verildi.
