@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2012/1962 E. , 2012/7317 K.
+
+"İçtihat Metni"
+Davacı 3.kişi ... ile davalı alacaklı ... ve Tekstil Ltd ve borçlu ... Giyim Ltd arasındaki dava hakkında Şişli 2.İcra Mahkemesinden verilen 27.07.2010 gün ve 2008/1914 Esas ve 2010/1060 Karar sayılı hükmün Dairenin 14.11.2011 gün ve 2011/5379-2011/10449 sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davacı 3.kişi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve borçlu tarafından davacı adına kesilmiş 07.11.2008 tarihli fatura işyeri devri niteliğinde olup davacı 3.kişi BK'nun 179.maddesine gereğince borçlardan sorumlu bulunmasına göre 6100 sayılı HMK’nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK’nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna 5.6.2012 tarihinde oybirliğiyle karar verildi.
