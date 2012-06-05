@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4261 E. , 2012/6413 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 2. Ağır Ceza Mahkemesinden verilen 02.05.2007 gün ve 2005/250 Esas, 2007/84 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı ... Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.06.2012 tarihinde oybirliğiyle karar verildi.
