@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/2210 E. , 2012/3933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün onanmasına ilişkin olarak Dairemizin 20.02.2012 gün ve 2011/3198 Esas 2012/1196 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+
+- KARAR -
+
+Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduklarını, inşaatı tamamlanan konutların 2003, 2004, 2005 ve 2006 yıllarında kooperatife ait ısı santrallerinden yararlanmaya başladığını, müvekkillerinin ısıtma sisteminden yararlanmaya başlamamasına rağmen aidatın bir kısmının yakıt gideri olarak harcanması sebebiyle alınmayan hizmetin bedelinin ödenmiş olduğunu ileri sürerek, davacı ...'in ödediği 14.700,00 TL’ nin ve davacı ...'in ödediği 3.000,00 TL nin faiziyle istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kooperatif binalarının merkezi ısıtma sistemi ile inşa edildiğini, yapılan genel kurullarda tapuların teslimine kadar merkezi ısıtma sisteminin çalıştırılmasına ve ısıtma giderlerinin tüm diğer giderler gibi aidatlardan karşılanmasına karar verildiğini, giderlerin kooperatif bütçesinde gösterildiğini ve yönetim kurulunun ibra edildiğini, bu husustaki genel kurul kararlarının iptali için açılan davanın reddedildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davalı kooperatifin 29.04.2000 ve 24.11.2002 tarihlerinde alınan genel kurul kararlarının kooperatif ana sözleşmesine aykırı olduğunun iddia ve ispat edilemediği, 24.11.2002 tarihli genel kurul gündeminin 5. maddesinde yakıt giderlerinin harcanması yönünde yönetim kuruluna yetki verilmesine ilişkin kararın iptali için bir kısım ortaklar tarafından açılan davanın reddine karar verildiği, 18.05.2003, 09.05.2004, 15.05.2005 ve 15.05.2006 tarihli genel kurullarda aidatlara ilişkin aynı yönde kararlar alındığı ve kooperatif yönetiminin genel kurullarda ibra edildiği, davalı kooperatifçe yapılan işlemlerin kooperatif genel kurulunda alınan kararlara uygun olduğu ve alınan kararların davacılar için bağlayıcı olduğu gerekçesiyle davanın reddine karar dair verilen karar davacılar vekilinin temyiz istemi üzerine Dairemizin 20.02.2012 tarih 2011/3198 Esas 2012/1196 Karar sayılı ilamıyla onanmıştır.
+Bu kez, davacılar vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nun 440. Maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 406,00TL (203 x 2) para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 05.06.2012 tarihinde oybirliğiyle karar verildi.
