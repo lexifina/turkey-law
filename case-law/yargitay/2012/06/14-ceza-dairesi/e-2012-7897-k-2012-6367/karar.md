@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7897 E. , 2012/6367 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 1. Sulh Ceza Mahkemesinden verilen 10.06.2009 gün ve 2008/2383 Esas, 2009/875 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki kurum Sosyal Hizmetler İl Müdürlüğü tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Usulüne uygun çağrıldığı halde duruşmaya gelmeyen ve davaya katılma talebi de bulunmayan müşteki kurumun hükümleri temyize yetkisi olmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.06.2012 tarihinde oybirliğiyle karar verildi.
