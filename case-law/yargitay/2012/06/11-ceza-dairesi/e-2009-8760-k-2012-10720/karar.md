@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2009/8760 E. , 2012/10720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1-3, 62, 53/1, 54. maddeleri gereğince; 2 yıl 6 ay hapis ve yasada sayılı haklardan yoksun bırakılmasına, sürücü belgesinin müsaderesine.
+
+Adli sicil kaydında tekerrüre esas sabıkası olduğu halde tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanığın yakalandığında suça konu sürücü belgesinin sahte olduğunun kolluk görevlilerince anlaşılamaması ve belge ile ilgili bilirkişi raporundaki açıklamalar karşısında; tebliğnamedeki 3 nolu bozma isteyen düşünceye iştirak edilmemiştir.
+Ertelemeye engel geçmiş hükümlülüğü bulunan sanık hakkında; yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+1- Suça konu sahte sürücü belgesinin kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olmadığı gözetilmeden, 5237 sayılı TCK.nun 204/3. maddesinin uygulanması suretiyle fazla ceza tayini,
+2- 5237 sayılı TCK’nun 53. maddesinin 1. fıkrasının (c) bendinde yer alan kendi alt soyu üzerindeki hak yoksunluğunun koşullu salıverilme tarihine kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm tesisi,
+3- Suça konu sahte sürücü belgesinin delil olarak dosyada saklanması yerine, müsaderesine karar verilmesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından TCK.nun 204/3. maddesi çıkartılıp TCK. nun 204/1. maddesi uyarınca temel cezanın 2 yıl hapis, TCK. nun 62. maddesi uyarınca 1/6 indirilerek sonuç hapis cezasının 1 yıl 8 ay hapis cezası olarak belirlenmesine, hükmün 6. fıkrasında yer alan suça konu sürücü belgesinin “TCK 54 maddesi gereğince müsaderesine” ibaresi çıkartılıp yerine “dosyada delil olarak saklanmasına” ibaresinin yazılmak, 5237 sayılı TCK'nun 53. maddelerinin uygulanmasına ilişkin bölümün
+çıkartılarak yerine “sanığın 5237 sayılı TCK'nun 53. maddesinin 3. fıkrası uyarınca 1. fıkranın (c) bendine yer alan kendi alt soyu üzerindeki haklarından koşullu salıverilme tarihine, 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına” denilmek suretiyle sair yönleri eleştiri dışında usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.06.2012 gününde oybirliği ile karar verildi.
