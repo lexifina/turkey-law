@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2011/2697 E. , 2012/13627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yaralama
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Kararda öngörülen cezanın nitelik ve niceliğine göre hüküm tarihi itibariyle hükmün temyiz edilemez olduğu,
+Anlaşıldığından, 5320 sayılı Yasanın 8/1 ve 1412 sayılı CYY'nın 317.maddesi uyarınca sanık ... müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE, 05.06.2012 tarihinde oybirliğiyle karar verildi.
