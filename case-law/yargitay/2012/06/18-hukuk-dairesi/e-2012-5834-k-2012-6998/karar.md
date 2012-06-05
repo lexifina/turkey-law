@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5834 E. , 2012/6998 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalı ... arasındaki davada Keşan 1. Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 30.06.2010 günlü ve 2010/221-2010/251 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 11.05.2012 gün ve Hukuk-2012/100123 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacılar ... ve ...'ın davalı ... aleyhine açtıkları davada, davacıların müşterek çocukları Keziban 08.12.1993 olan doğum tarihinin 08.12.1992 olarak düzeltilmesini istedikleri, mahkemece davanın kabulüne karar verildiği ve hükmün temyiz edilmeksizin kesinleştiği anlaşılmaktadır.
+Dava nüfus kaydının düzeltilmesine ilişkindir. 5490 sayılı Nüfus Hizmetleri Kanununun 36/1-a maddesi hükmüne göre, kayıt düzeltme davalarının Cumhuriyet Savcısı ve nüfus müdürü veya görevlendireceği nüfus memuru huzuru ile görülüp karara bağlanması zorunludur. İncelenen dosyadan, kararın davalı ... temsilcisinin yokluğunda verildiği anlaşılmıştır.
+Mahkemenin oluşumuna ilişkin açıklanan Yasa hükmü dikkate alınmadan, nüfus idaresi temsilcisi yokluğunda yargılama yapılarak hüküm kurulması usul ve yasaya aykırı bulunmuştur.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK.'nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 05.06.2012 gününde oybirliğiyle karar verildi.
