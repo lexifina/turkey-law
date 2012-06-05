@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/8555 E. , 2012/10749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK'nun 204, 62, 53/1-a,b,d, 63. maddeleri uyarınca 1 yıl 8 ay hapis cezası
+
+Tekerrüre esas sabıkası bulunan sanık hakkında tekerrür hükümlerinin uygulanmaması ve sanığın İbrahim Ünalan isimli şahsın kimlik bilgilerini kullanarak Şehitler Mahallesi muhtarlığına müracaatla 31.08.2005 tarihli “nüfus cüzdanı talep belgesi” ni alıp bu belge ile Konak İlçe Nüfus Müdürlüğüne müracaat ederek 01.09.2005 tarihinde üzerinde kendi fotoğrafı bulunan, ...ın kimlik bilgilerini içeren nüfus cüzdanını düzenlettiğinin ve bu tarihten, nüfus cüzdanının sanığın yakalanması sonucunda ele geçirildiği 13.07.2006 tarihine kadar kullandığının iddia ve kabul olunması karşısında, sanık hakkında 43. maddenin uygulanmaması isabetsizlikleri aleyhe temyiz olmadığından bozma nedeni yapılmamış, temel cezanın belirlenmesi sırasında uygulama maddesinin TCK'nun 204/1. maddesi olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+Suçtan önce kasıtlı başka suçlardan mahkumiyetleri bulunması nedeniyle hakkında 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 05.06.2012 gününde oybirliğiyle karar verildi.
