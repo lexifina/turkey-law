@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/4697 E. , 2012/4697 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık.
+HÜKÜM : TCK.nun 81,53.maddeleri uyarınca müebbet hapis cezası; 6136 sayılı yasanın 13/1 veTCK.nun 52,53.maddeleri uyarınca 2 yıl hapis ve 1.000.TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ve tahrike ilişen cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın akıl hastası olduğuna ve cezai ehliyeti bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında 5237 sayılı TCK.nun 53.maddesi uygulamasında, TCK.nun 53/3.madde fıkrası uyarınca TCK.nun 53/1-c madde fıkrası bendinde yer alan haklardan sadece kendi alt soyu üzerinde koşullu salıverme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken, tüm kişiler yönünden "TCK.nun 53/1-c bendinde belirtilen hakları kullanmaktan koşullu salıverme süresine kadar yoksun bırakılmasına" karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, sanığın, "5237 sayılı TCK.nun 53/1-c madde fıkrasında yer alan hakları kendi alt soyu üzerinde kullanmaktan aynı yasanın 53/3. madde fıkrası uyarınca koşullu salıverilme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" şeklinde DÜZELTİLEN ve sair yönleri usul ve yasaya uygun olan, kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/06/2012 gününde oybirliği ile karar verildi.
