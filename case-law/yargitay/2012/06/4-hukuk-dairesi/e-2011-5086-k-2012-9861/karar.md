@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/5086 E. , 2012/9861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Elektrik Dağıtım AŞ. Genel Müdürlüğü vekili Avukat .... tarafından, davalı ... aleyhine 12/08/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/12/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davacı tarafından ödenen elektrik tüketim teşvik bedelinin rücu yolu ile geri alınması istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı, teşvik belgesi sahibi olan dava dışı bir şirkete, davalının yazısı üzerine indirimli tarife yerine normal tarife uygulanması nedeniyle dava dışı şirketin açtığı dava sonunda, normal tarife ile indirimli tarife arasındaki farkı ödemek zorunda kaldığını belirterek, ödediği tutarın, ödemeye yol açan davalıdan rücu yolu ile alınmasını istemiştir.
+Davalı ise, zamanaşımı savunmasında bulunarak istemin reddedilmesi gerektiğini ileri sürmüştür.
+Dosya içeriğinden, icra dosyasına 29.08.2006, 19.03.2007 ve son olarak 09.05.2007, tarihlerinde ödeme yapan davacının, eldeki davayı 12.08.2009 gününde açtığı anlaşılmaktadır. Rücu davalarında zamanaşımı süresi ödeme tarihinden itibaren bir yıldır.
+Dava dilekçesi davalıya 21/08/009 tarihinde tebliğ olunmuş ve davalı da 17/09/2009 tarihli cevap dilekçesi ile zamanaşımı definde bulunmuştur. Her ne kadar süresi geçtikten sonra zamanaşımı definde bulunulmuş ise de, davacı 12/10/2009 havale tarihli replik dilekçesiyle zamanaşımı defini içeren savunmaya acıkça karşı çıkmamıştır. Bu nedenle davalının zamanaşımı defi süresinde kabul edilmelidir.
+Mahkemece, davanın açıldığı günde, ödeme tarihlerinden itibaren bir yıllık zamanaşımı süresinin geçmiş olduğu gözetilerek, istemin zamanaşımı nedeniyle reddedilmesi gerekirken, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle davalı yararına BOZULMASINA, bozma nedenine göre davacının tüm, davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 06/06/2012 gününde oybirliğiyle karar verildi.
