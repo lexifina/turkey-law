@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5745 E. , 2012/4301 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucundan verilen hükmün Yargıtayca incelenmesi istenilmekle asıl kararın davalılar vekiline 04.03.2011 günü tebliğ edildiği, davalıların temyizinin son günü tatil gününe tesadüf etmesi nedeniyle süresinde olduğu anlaşıldığından yerel mahkemenin 25.01.2011 tarih 2010/170-2011/2 E.K. sayılı ek kararının kaldırılmasına, temyiz isteminin süresinde olduğunun kabulüne karar verildi. Dosya incelendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davalılar ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davalılardan alınmasına, 06.06.2012 gününde oybirliği ile karar verildi.
