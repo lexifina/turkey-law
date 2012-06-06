@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/15499 E. , 2012/9564 K.
+
+"İçtihat Metni"Davacı ...vek.Av.... ile davalılar 1-... 2-... vek.Av.... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 23.02.2010 gün ve 325-94 sayılı hükmün davalılar vekilince duruşmalı, davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek.Av. ... ve davalılar vek.Av....'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+492 Sayılı Harçlar Kanununda değişiklik yapan ve 06/06/2008 tarihinde yürürlüğe giren 5766 sayılı Kanunun 11. maddesinin d. Bendi uyarınca Yargıtay temyiz başvurularında temyiz başvuru harcı alınması gerektiğinden ve bu harç ödenmedikçe müteakip işlem olan temyiz incelemesine başlanamayacağından HUMK’un 434/3. maddesi gereği işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, peşin harcın istek halinde iadesine, 05.06.2012 gününde oybirliğiyle karar verildi.
