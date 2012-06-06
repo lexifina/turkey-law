@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2012/2037 E. , 2012/9626 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; taraflar arasındaki ticari ilişki kapsamında beş adet fatura içerğindeki akaryakıtın müvekkilince davalıya satılarak teslim edilmiş ise de bedelinin ödenmediğini, aleyhine girişilen takibe itiraz edildiği gün davalı yanca takibe konu 39.911.56 TL ödenmiş ise de ödeme tarihi itibarıyla icra masrafları, ödeme tarihine kadar işlemiş faiz tutarı ve vekalet ücretinden kaynaklanan 6.338,05 TL'nin ödenmeyerek takibe itiraz edldiğini bildirmek suretiyle itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir
+Davalı vekili; davacı yanın borcun vadesi gelmeden müvekkilinin aleyhine takip başlattığını ve müvekkilince takibe itirazın yapıldığı aynı gün takibe konu asıl alacak tutarının ödendiğini, başkaca alacağı kalmadığını bildirmek, davanın reddini istemiştir.
+Mahkemece; takibe konu edilen 39.911,56 TL tutarındaki borcun davalı yanca ödemiş olup davacının bu davayı açmakta hukuki yararı bulunmadığından bahisle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı vekili; 39.911,56 TL asıl alacağın takip tarihinden itibaren icra giderleri vekalet ücreti ve asıl alacağa değişen oranlardaki avans faiziyle birlikte BK 84.maddesine göre tahsili istemiyle davalı borçlu aleyhine icra takibine girişmiştir.
+Davalı borçlu süresinde takibe itiraz etmekle birlikte takip de talep edilen 39.911,56 TL'yi aynı gün ödemiş ancak borcun fer'ileri yanında herhangi bir ödeme yapmadığından davacı yanca takipten itibaren işleyecek faiz, icra giderleri ve icra vekalet ücretine yönelik olmak üzere iş bu itirazın iptali davası açılmıştır.
+İtirazın iptali davasının amacı itiraz üzerine durmuş bulunan icra takibinin devamını sağlamaktır. Borçlu tarafından takipte talep edilen asıl alacak tutarı ödenmiş olmakla birlikte fer'ileri ödenmediğinden ve fer'iler yönünden takibe devam edilebilmesi için mahkemece bu konuda bir karar verilmesi gerektiğinden davacının istemi doğrultusunda araştırma ve inceleme yapılarak varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken yanılgılı gerekçeyle yazılı şekilde hüküm tesisinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 06.06.2012 gününde oybirliğiyle karar verildi.
