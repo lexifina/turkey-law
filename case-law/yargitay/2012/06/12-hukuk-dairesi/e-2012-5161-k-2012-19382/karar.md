@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2012/5161 E. , 2012/19382 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Nurdağı (İcra Hukuk) Asliye Hukuk Mahkemesi
+TARİHİ : 17/11/2011
+NUMARASI : 2011/6-2011/27
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla takibe karşı, borçlunun, satış ilanı tebligatının usulüne uygun yapılmadığını belirterek yapılan ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece, satış ilanının usulüne uygun olarak tebliğ edildiği gerekçesi ile şikayetin reddine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 12. maddesine göre, hükmi şahıslara tebligat, selahiyetli mümessillerine, bunlar birden fazla ise yalnız birine yapılır. Aynı kanunun 13. maddesine göre de, tebliğ yapılacak bu kişiler, herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğ orada hazır bulunan memur ve müstahdemlerinden birine yapılır. Tebligat Tüzüğünün 18. maddesinde de, tüzel kişi adına, tebligatı kabul edecek kişi herhangi bir sebeple mutad iş saatlerinde bulunmadığı veya o sırada evrakı bizzat alamayacak durumda olduğu takdirde tebliğin, orada hazır bulunan memur veya müstahdemlerinden birine yapılacağı, kendisine tebliğ yapılacak memur veya müstahdemin tüzel kişinin o yerdeki teşkilatı veya personeli içinde vazife itibariyle tüzel kişinin yetkilisinden sonra gelen kimse veya evrak müdürü gibi esasen bu kabil işlerle vazifelendirilmiş biri olması gerektiği, bunların da bulunmadığı tebliğ mazbatasında tespit edilmek şartıyla, tebliğin o yerdeki diğer memur veya müstahdemlerinden birine yapılacağı hüküm altına alınmıştır.
+Somut olayda, borçlu şirkete yapılan satış ilanı tebliğine ilişkin belgenin incelenmesinde, tebligatın, Tebligat Kanunu'nun 12 ve 13.maddeleri ile Tüzüğün 18.maddesine aykırı şekilde, “birlikte çalışan işçisi imzasına” şerhi ile yapıldığı, yine gerçek kişi borçlulara ise Tebligat Kanunu'nun 17.maddesine aykırı şekilde, muhatabın tebliğ sırasında orada bulunmadığına dair bir meşruhat yazılmaksızın, “birlikte çalıştığını beyan eden imzasına” şerhi ile tebliğ edildiği görülmektedir.
+Dairemizin süreklilik arzeden içtihatlarına göre, borçluya satış ilanının usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde, mahkemece, ihalenin feshine karar verilmesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/06/2012 gününde oybirliğiyle karar verildi.
