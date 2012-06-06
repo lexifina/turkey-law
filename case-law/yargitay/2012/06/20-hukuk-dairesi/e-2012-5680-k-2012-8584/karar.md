@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/5680 E. , 2012/8584 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman tahdidine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 05.11.2009 gün ve 12938-16281 sayılı bozma kararında özetle: " Davacının ... köyü 33, 56, 59, 74, 84, 88, 95, 105, 110, 111, 112, 115, 118, 120, 127, 142, 147, 239, 261, 286, 288, 291, 358, 444, 463, 466, 477, 514, 738, 756 ve 99 sayılı parseller hakkında açtığı orman tahdidine itiraz davasının ayrılarak her bir parsel için bir dava dosyası düzenlendiği ve mahkemece keşif gideri yatırılmadığı gerekçesiyle davanın reddine karar verildiği, anılan karar usul ve yasaya uygun olmadığından verilen önel ve kesin önelin H.Y.U.Y.'nın 414 ve 163. maddesi açısından sonuç doğurmayacağı, birbirine komşu durumda olan dosyalar birleştirilerek yeniden yargılama yapılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu 291 sayılı parsele ilişkin 6831 sayılı Yasaya göre yapılan kadastro tespitinin iptali ile bu yerin orman sınırı dışına çıkarılmasına karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6 aylık sürede orman tahdidine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 20.02.2007 tarihinde ilan edilen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu 1977 yılında kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 291 sayılı parselin orman sayılmayan yerlerden olduğu belirlenerek yazılı şekilde karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/06/2012 gününde oybirliği ile karar verildi.
