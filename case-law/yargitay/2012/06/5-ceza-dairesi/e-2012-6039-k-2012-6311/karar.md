@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6039 E. , 2012/6311 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 24. Asliye Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 24. Asliye Ceza Mahkemesinin 28/02/2012 gün ve 2012/329 E. 2012/231 K. sayılı görevsizlik kararına sanık ... tarafından 15/03/2012 havale tarihli dilekçeyle itiraz edildiği, Ankara 4. Ağır Ceza Mahkemesince "görev uyuşmazlığının itiraza tabi olmadığı" gerekçesiyle itiraz hakkında bir karar verilmemiş olduğu, bu itibarla henüz görevsizlik kararının kesinleşmediği anlaşıldığından, itiraz hakkında bir karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/06/2012 tarihinde oybirliğiyle karar verildi.
