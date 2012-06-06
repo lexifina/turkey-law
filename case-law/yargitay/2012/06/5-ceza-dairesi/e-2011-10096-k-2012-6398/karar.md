@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2011/10096 E. , 2012/6398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 58/3. maddesinin “Tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur” hükmü uyarınca adli sicil kaydına nazaran mükerrir olan sanık hakkında hapis cezasının tercih edilmesi ve tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından, 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek şekilde ve somut gerekçeler de gösterilmek suretiyle ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması zorunluluğuna uyulmayarak, olayın oluşumu ve cereyan tarzına uygun düşmeyecek biçimde ve takdire dayalı olduğu da belirtilmeden, adli para cezasının gerekçesiz olarak alt sınırdan uzaklaşılmak suretiyle belirlenmesi ise Yargıtay Ceza Genel Kurulu'nun Dairemizce de belimsenen 04/03/2008 gün ve 2008/6-47, 2008/43 sayılı Kararında vurgulandığı gibi yanılgılı uygulama nedeniyle bir kez daha sanık lehine atıfet tanınamayacağından bu hususlar bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözününde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 06/06/2012 tarihinde oybirliğiyle karar verildi.
