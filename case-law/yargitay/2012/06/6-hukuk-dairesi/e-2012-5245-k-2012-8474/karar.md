@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/5245 E. , 2012/8474 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmaz mal ortaklığının giderilmesi istemine ilişkindir. Mahkeme davanın reddine karar vermiş, hükmü davacı vekili temyiz etmiştir.
+Davacı vekili,dava dilekçesinde davalılardan ...'nun adresini daha sonra bildireceğini belirterek bir adet taşınmazın satılarak ortaklığının giderilmesini istemiştir. Mahkemece HMK 119. maddesi gereği bu davalının adresini bildirmek üzere davacı vekiline kesin süre verilmesi üzerine davacı vekili tarafından süresinde davalının adresi bildirilmiştir. Mahkeme davalının bildirilen adresine dava dilekçesini tebliğe çıkarmış ancak davalının adresten ayrıldığından bahisle tebligat iade olunmuştur. Bu durumda mahkemece 7201 sayılı tebligat yasasındaki düzenlemeler gözetilerek sırasıyla mernis adresi, adres araştırması ve ilanen tebligat yöntemleri uygulanmak suretiyle davalının adresi resen tespit edilerek taraf teşkili sağlanıp ondan sonra işin esası hakkında bir karar verilmesi gerekir.Davacı vekilinin kesin süre içerisinde davalının adresini bildirmek suretiyle HMK.nun 119. maddesi uyarınca mahkemece verilen kesin sürenin gereğini yerine getirdiği gözardı edilerek yazılı gerekçeyle davanın reddine karar verilmiş olması doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda, açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 06.06.2012 tarihinde oybirliğiyle karar verildi.
