@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6047 E. , 2012/6306 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ... ile .... Tekstil Turizm Sanayi ve Ticaret Ltd. Şti'nin yapılan yargılanmaları sırasında; Antalya 1. Ağır Ceza Mahkemesi ve Antalya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5271 sayılı CMK'nın 6/1. maddesine göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 05/10/2010 gün ve 2008/499 E. 2010/409 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/06/2012 tarihinde oybirliğiyle karar verildi.
