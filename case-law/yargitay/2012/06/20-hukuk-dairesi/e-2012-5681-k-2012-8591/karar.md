@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/5681 E. , 2012/8591 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Yargıtay 20 Hukuk Dairesinin 05.11.2009 gün ve 12926 - 16270 sayılı bozma kararında özetle; "Davacının ... Köyü 33, 56, 59, 74, 84, 88, 95, 105, 110, 111, 112, 115, 118, 120, 127, 142, 147, 239, 261, 286, 288, 291, 358, 444, 463, 466, 477, 514, 738 ve 756 ve 99 sayılı parseller hakkında açtığı orman kadastrosuna itiraz davasında, tek bir dava dilekçesi ile tüm parseller hakkında açılan dava ayrılarak her bir parsel için bir dava dosyası düzenlendiği, daha sonra davacıya keşif masraflarını yatırması için meşruhatlı davetiye tebliğ edildiği ve süresi içinde masrafların yatırılmamış olması nedeniyle davanın reddine karar verildiği, anılan karar usul ve yasaya uygun olmadığından verilen önel ve kesin önelin HYUY 163 ve 414. maddeleri açısından sonuç doğurmayacağı, ayrıca birbirine komşu durumda olan parsellerin dosyalarının birleştirilerek yargılama yapılması" gereğine değinilmiştir.
+Mahkemece bozma kararına uyulduktan sonra 33, 59/B, 99/B1 - B2 bölümlerine ilişkin talebin kabulü ile orman sınırları dışına çıkarılmasına, 59/A, 56, 99/A1 - A2 bölümlerine ilişkin talebin reddine karar verilmiş, hüküm davacı ... ve davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, 6 aylık askı ilan süresi içinde açılan orman kadastrosu ve 2/B madde uygulamasına itiraza ilişkindir.
+Yörede 1977 yılında yapılan genel kadastro çalışması ile 20.02.2007 tarihinde ilan edilen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 33, 59/B, 99/B1 - B2 parsellerin orman sayılmayan; 56, 59/A, 99/A1 - A2 parsellerin ise orman sayılan yerlerden olduğu belirlenerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmadığına göre, hükme yöneltilen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 06/06/2012 gününde oybirliği ile karar verildi.
