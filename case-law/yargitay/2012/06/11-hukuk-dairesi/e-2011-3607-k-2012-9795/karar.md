@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/3607 E. , 2012/9795 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+BİRLEŞEN DAVA : İzmir (Kapatılan) 13. Sulh Hukuk Mahkemesi 2010/901 Esas
+
+Taraflar arasında görülen davada İzmir(Kapatılan) 13. Sulh Hukuk Mahkemesi’nce verilen 07.12.2010 tarih ve 2010/900-2010/1347 sayılı kararın Yargıtayca incelenmesi davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava HUMK.nun 3494 sayılı kanunla değişik 348/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verildikten, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili asıl ve birleşen davada, müvekkili şirketin davalıya ait malları Çin'den Türkiye'ye taşıdığını, ancak davalının taşıma ilişkisinden kanaklanan bakiye cari hesap borcunu ödemediği gibi, başlatılan icra takiplerine de haksız ve kötüniyetli olarak itiraz ederek takipleri durdurduğunu ileri sürerek, davalının itirazının iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, icra dairesi ve mahkemenin yetkisiz olduğunu, takibe konu çeklerin teminat olarak verilmiş olup, ticari bir alacağa bağlı olmadığını savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre,takip konusu alacağın denizyolu taşımacılığından kaynaklandığı, TTK'nun "Deniz Ticareti" başlıklı 4. kitabında yer alan hükümlerin uygulanması gerektiği, bu durumda dava değerine bakılmaksızın görevli mahkemenin Denizcilik İhtisas Mahkemesi olduğu gerekçesiyle, asıl ve birleşen davanın görevsizlik nedeni ile reddine, talep halinde dosyanın Denizcilik İhtisas Mahkemesi sıfatı ile İzmir 1. Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davalı temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, davalının bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 23,90 TL temyiz ilam harcının temyiz edenden alınmasına, 06.06.2012tarihinde oybirliğiyle karar verildi.
