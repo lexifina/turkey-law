@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/4941 E. , 2012/9875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalı-karşı davacı ... aleyhine 11/06/2009 ve 18/09/2009 gününde verilen dilekçelerle haksız şikayet nedeniyle manevi tazminat, karşı dava ile hakaret nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen 30/12/2010 günlü kararın Yargıtay’ca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız şikayet nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı-karşı davacı tarafından temyiz edilmiştir.
+Dosya kapsamından davalının, cevap dilekçesi ile hakaret nedenine dayalı manevi tazminat istemli karşı dava açtığı, davacı ...'nın yanı sıra dava dışı Mevlüt Bayraktar'ı da davalı olarak gösterdiği anlaşılmaktadır. Mahkemece, Mevlüt Bayraktar hakkında hüküm kurulmamıştır.
+Hukuk Muhakemeleri Usulü Kanunu'nun 388 ve 01/10/2011'de yürürlüğe giren HMK'nın 297. maddesi uyarınca, "Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir." Bu madde hükmüne aykırı olarak davalı Mevlüt Bayraktar hakkında hüküm kurulmaması usul ve yasaya uygun olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 06/06/2012 gününde oybirliğiyle karar verildi.
