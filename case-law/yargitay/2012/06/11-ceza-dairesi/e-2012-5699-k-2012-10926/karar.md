@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5699 E. , 2012/10926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 2001 yılında işlediği suçtan: 765 sayılı TCK.nun 102/4, 104/2. maddeleri gereğince zamanaşımı nedeniyle düşürülme
+2002 yılında işlediği suçtan: Mahkumiyet
+
+Sanığa yüklenen “2001 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, 01.12.2001 suç tarihinden iddianameyle kamu davasının açıldığı 29.11.2006 tarihine kadar gerçekleşmediği gözetilmeden, asli zamanaşımının dolduğundan bahisle yazılı şekilde ortadan kaldırma hükmü kurulması, yasaya aykırı, “2002 takvim yılında sahte fatura düzenlemek ” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 01.12.2002 suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta, 2001 takvim yılı için süre inceleme tarihi itibariyle dolduğundan aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 06.06.2012 günü oybirliğiyle karar verildi.
