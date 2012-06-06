@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/4493 E. , 2012/7059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, galleye müstahak vakıf evladı olduklarının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, davacıların Hacı ... oğlu ... Hacı ... ... Vakfı’nın galleye müstahak vakıf evladı olduklarının tespiti istemine ilişkin olup, mahkemece davanın kabulüne karar verilmiştir.
+Vakıftan galle fazlasının alınabilmesi için öncelikle vakfeden ile kan bağının ispatlanması sonra da bu hususta vakfiyede öngörülen şartların gerçekleşmesi gerekir. Dava konusu vakfın 1110 tarihli senedinde galle fazlasının batın şartı getirilmeden ve kız-erkek ayrımı yapılmadan evlada bırakıldığı anlaşılmaktadır.
+Bu durumda davacıların veya murislerinin daha önce vakıftan galle fazlası almış olmaları kendilerinin de galle fazlası almasına yeterli olmayıp galle fazlasına müstahak vakıf evladı olduklarını kanıtlamaları gerekir. Bu konuda geçerli kanıtlar, davacıların vakfedenle kan bağını gösteren nüfus kayıtları, kendilerinin mahkeme kararı ile galle fazlasına müstahak vakıf evladı olduğunu gösteren vakıf evlatları ile irs ilişkisi içinde olduğunu belirleyen belgeler ve daha önce vakıftan galle fazlası alıyor ve bu husus bir defter ile belirlenmiş ise bu defterin dayanağını teşkil eden belgeler ve maddi olgulardır.
+Bu davanın niteliği ve dosya içeriği dikkate alındığında mahkemece yapılacak iş, davacıların ve sulbünden geldiği kişilerin galle fazlası almalarının dayanağı olan defterde inceleme yapılarak buradaki düzenlemenin maddi dayanakları da belirlenip, davacıların vakfın galle fazlasına müstahak vakıf evladı olup olmadıklarını tespit etmek ve davacılardan varsa kan bağı ile bağlı olduğu kişilere ait aynı vakıftan galle ödenmesine ilişkin kesinleşmiş mahkeme kararlarının ibrazını istemek suretiyle bu delil ve belgeler birlikte değerlendirilerek oluşacak sonuç doğrultusunda karar verilmesi gerekirken eksik araştırma ve yetersiz bilirkişi raporuna göre hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.06.2012 gününde oybirliğiyle karar verildi.
