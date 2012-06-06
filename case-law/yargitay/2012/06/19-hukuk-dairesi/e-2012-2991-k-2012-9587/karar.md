@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/2991 E. , 2012/9587 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkili ile davalı ... Sistem A.Ş. arasında akdedilen finansal kiralama sözleşmesinde diğer davalının müşterek borçlu müteselsil kefil sıfatıyla yer aldığını, kiralanan malın sigorta ettirilmesinden kaynaklanan sigorta prim borçlarının sözleşme uyarınca kiracı tarafından ödeneceğini, sigorta prim borçlarının ödenmemesi üzerine alacağın tahsili için başlatılan takibe davalıların itiraz ettiğini belirterek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalılar davaya cevap vermemiştir.
+Mahkemece; taraflar arasındaki ihtilafın sigorta prim borçlarından kaynaklandığı, davalıların finansal kiralama sözleşmesine göre aylık kira bedellerini düzenli olarak ödediği, davalıların sigorta prim borçlarından da sorumlu olacakları, bilirkişi raporunun hükme esas alındığı gerekçesiyle davanın kısmen kabulüne, davalıların 6.059.18 TL. asıl alacak 1.090.65 TL. işlemiş faiz olmak üzere toplam 7.149.83 TL. alacak için takibe olan itirazlarının iptaline, asıl alacağa takip tarihinden itibaren yıllık %60 oranında işleyecek temerrüt faizi uygulanarak takibin devamına, asıl alacağın %40’ı oranında icra inkar tazminatının davalılardan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.06.2012 gününde oybirliğiyle karar verildi.
