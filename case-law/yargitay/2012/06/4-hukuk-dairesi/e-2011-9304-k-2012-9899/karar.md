@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/9304 E. , 2012/9899 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ..... tarafından, davalı ... aleyhine 11/02/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 27/04/2011 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince:
+Dava, yasak avlanma nedeni ile uğranılan maddi zararın tahsili istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; karar, davalı tarafından temyiz edilmiştir.
+492 sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca Genel Bütçeye dahil idarelerin Kanunun 1 ve 3 sayılı tarifelerine giren bütün işlemleri harçtan müstesnadır ve harçların Genel Bütçeye dahil idarelerin haklılığı nispetinde karşı taraftan tahsiline ilgili merciince karar verilir. Buna göre karar ve ilam harcının hesaplanarak davalıya yüklenmesi gerekir. Davacı kurumun harçtan muaf olması Harçlar Kanunu uyarınca sonuca etkili olmadığından Mahkemece harç alınmasına yer olmadığına karar verilmiş olması uygun görülmemiştir. Ne var ki; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/7 maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte açıklanan nedenle; hüküm bölümünün harca ilişkin 2. bendinde yer alan "Davacı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına" ifadesinin silinerek yerine "492 sayılı yasa uyarınca alınması gereken 475,20 TL karar ve ilam harcının davalıdan alınarak Hazineye irat kaydına" ifadesinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimiyle ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 06/06/2012 gününde oybirliğiyle karar verildi.
