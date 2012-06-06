@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2011/2020 E. , 2012/4698 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, tehdit, hakaret, yaralama
+HÜKÜM : Sanık ...: 5237 sayılı TCK'nun 81/1, 35, 62, 53 maddeleri uyarınca 10 yıl hapis cezası
+Sanık ...: 5237 sayılı TCK'nun 81/1, 35, 62, 53 maddeleri uyarınca 10 yıl hapis cezası, 86/2, 62, 53 maddeleri uyarınca 3 ay 10 gün hapis cezası (iki kez), 125/1-4, 62, 53 maddeleri uyarınca 2 ay 27 hün hapis (iki kez), 106/1-1, 62, 53 maddeleri uyarınca 5 ay hapis cezası (iki kez)
+
+TÜRK MİLLETİ ADINA
+
+A-) Sanık ...'ün mağdur ...'e yönelik hakaret içeren sözlerinin tanıklar ... ve ... ile mağdur ... tarafından da duyulduğu ve mağdurun bu suçtan açılan davanın 07.04.2010 tarihli duruşmasında katılma talebinde bulunduğu dolayısı ile hakaret suçu için yasada öngörülen yasal şikayet şartlarının gerçekleştiği anlaşıldığından tebliğnamedeki bu yönde bozma öneren düşünceye iştirak edilmemiştir.
+B-) Sanık ...'ın mağdur ...'e yönelik öldürmeye teşebbüs, sanık ...'ün mağdur ...'e yönelik öldürmeye teşebbüs ve hakaret, mağdur ...'a yönelik yaralama, hakaret ve tehdit suçları ile mağdur ...'e yönelik yaralama suçlarından kurulan mahkumiyet hükümlerinin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'e yönelik öldürmeye teşebbüs, sanık ...'ün mağdur ...'e yönelik öldürmeye teşebbüs ve hakaret, mağdur ...'a yönelik yaralama, hakaret ve tehdit suçları ile mağdur ...'e yönelik yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, tahrike ilişen cezayı azaltıcı bir sebep bulunmadığı, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç vasfına, haksız tahrik bulunduğuna vesaireye yönelen, sanık ... müdafiinin suçların sübutuna, öldürmeye teşebbüs suçunun vasfına, haksız tahrik bulunduğuna, TCK 50. ve 51. maddesi hükümlerinin uygulanması gerektiğine vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),
+C-) Sanık ...'ün mağdur ...'e yönelik tehdit suçundan kurulan mahkumiyet hükümlerinin incelenmesinde;
+Sanık ... 'ün mağdur ...'i beş metre yüksekliğindeki duvardan aşağıya attıktan sonra aşağıya doğru bakarak "seni öldüreceğim, yaşatmayacağım"şeklinde bağırmak suretiyle tehdit ettiği , düşme sonucu mağdurun beyninde ödem oluştuğu ve yaşamsal tehlike geçirdiği olayda; tehdit içeren sözlerin sanığın öldürme kastını ortaya koyduğu anlaşıldığından sanık hakkında tehdit suçundan açılan davada ceza verilmesine yer olmadığına karar verilmesi yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin ve Cumhuriyet Savcısı'nın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün, tebliğnamedeki düşünce gibi (BOZULMASINA), 06/06/2012 gününde oybirliği ile karar verildi
