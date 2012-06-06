@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/2992 E. , 2012/9588 K.
+
+"İçtihat Metni"Davacı ... Bankası A.Ş. vek. Av. ... ile davalılar 1-... 2-... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 13.06.2011 gün ve 627/327 sayılı hükmün davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmü temyiz eden davalılar tarafından ortak imzalı olarak verilen temyiz dilekçesi temyiz defterine kaydedilmiştir. Dosyada yer alan 14.10.2011 tarihli temyiz harcına ilişkin sayman mutemedi alındısında her iki davalının da ismi yer almaktadır. Davalılar ortak imzalı temyiz dilekçesi ile hükmü temyiz etmişlerse de, temyiz itirazlarının incelenebilmesi için her iki davalının da ayrı ayrı temyiz harcını yatırması gerekmektedir. Bu durumda mahkemece, 14.10.2011 tarihli temyiz harcının hangi davalı tarafından yatırıldığı tespit edilip, harç yatırmayan davalıya temyiz harcının yatırılması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2012 gününde oybirliğiyle karar verildi.
