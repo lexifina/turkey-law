@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/9605 E. , 2012/10895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası
+
+Sürücü belgesinde sahtecilik yaptığı iddia olunan sanığın savunmasında pazarlamacılık yaparken bulduğu suça konu sürücü belgesindeki fotoğrafı çıkartıp kendi fotoğrafını yapıştırdığını, kendi kimlik bilgilerine göre düzenlediğini savunmasına, dosya arasında mevcut sürücü belgesinin ...adına olup baba ve anne adının belge üzerine kağıt parçasına yazılıp yerine yapıştırıldığının ve belgede soğuk mühür izinin hangi kurumca düzenlendiği anlaşılamayacak şekilde sadece bir izden ibaret bulunmasına, dosya arasında mevcut ekspertiz raporunda da anılan hususlara yer verilmesine göre, belgelerde yapılan sahteciliğin aldatma yeteneği bulunup bulunmadığının takdir ve tayini hakime ait olup; suça konu belge duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan sonra belgenin aldatıcı nitelikte olup olmadığı belirlenerek hükmün gerekçe bölümünde tartışılmadan ve gerektiğinde Adli Tıp Kurumu’ndan yeniden rapor alınıp sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yetersiz ekspertiz raporuna dayalı olarak eksik soruşturma ve yetersiz gerekçe ile yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.06.2012 gününde oybirliğiyle karar verildi
