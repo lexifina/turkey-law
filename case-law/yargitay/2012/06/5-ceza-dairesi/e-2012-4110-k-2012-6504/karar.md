@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4110 E. , 2012/6504 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı ve suç işlemek için kurulan örgüte üye olma suçlarından sanıklar ... ve....'nın yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle Ayvalık 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvalık 2. Asliye Ceza Mahkemesinin 03/11/2011 gün ve 2011/1768 E. 2011/336 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
