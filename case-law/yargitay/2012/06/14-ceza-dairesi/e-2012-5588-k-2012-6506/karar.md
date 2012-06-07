@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5588 E. , 2012/6506 K.
+
+"İçtihat Metni" Efrada kötü muamelede bulunmak suçundan sanıklar ..., ..., ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 1. Asliye Ceza Mahkemesinden verilen 18.12.2003 gün ve 2003/162 Esas, 2003/683 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.06.2012 tarihinde oybirliğiyle karar verildi.
