@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/6558 E. , 2012/10963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 53/1-2-3. maddeleri uyarınca 2 Yıl Hapis Cezası
+
+Hükümde başvurulabilecek yasa yolunun ne olduğu, mercii ve süresinin açık biçimde gösterildiği her ne kadar başvuru şekli gösterilmemiş ise de; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 17.03.2009 gün ve 269/65 sayılı kararında açıklandığı üzere temyiz süresi ile ilgili olarak herhangi bir eksiklik veya yanılgıya neden olabilecek bir ifade bulunmadığından bu durumun eski hale getirme nedeni oluşturmayacağından tebliğnamedeki düşünceye iştirak olunmamıştır.
+Sanığa yokluğunda verilen 05.02.2008 günlü hükmün 7201 sayılı Tebligat Yasasının 16. maddesi uyarınca yapılan tebliğ işleminin tebligat mazbatasında kendisine tebligat yapılan kişinin muhatapla aynı konutta oturduğu belirtilmediğinden usulsüz olup kesinleştirmenin geçersiz olduğu belirlenmiş ise de; 5271 sayılı CMK.nun 231. maddesinde değişiklikler getiren 5728 sayılı Yasanın yürürlüğe girmesi üzerine verilen 17.07.2008 günlü ek kararın 26.08.2008 tarihinde usulüne uygun olarak tebliğ olunması ile sanığın en geç bu tarihte önceki hükmü öğrendiği anlaşılmakla; sanık müdafiinin 5271 sayılı CMK.nun 41/1. maddesinde belirtilen 7 günlük yasal süre geçtikten sonra 12.03.2009 havale tarihle dilekçesiyle vaki önceki hükme yönelik eski hale iade ile birlikte temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE, 07.06.2012 gününde oybirliğiyle karar verildi.
