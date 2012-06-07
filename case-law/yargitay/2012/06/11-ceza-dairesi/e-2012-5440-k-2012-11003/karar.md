@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5440 E. , 2012/11003 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 204/3, 62. maddeleri uyarınca 3 yıl 9 ay hapis cezası ile cezalandırılması
+
+Sanığa yüklenen “kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli resmi belgede sahtecilik” suçu için suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 102/3, 104/2 ve 5237 sayılı TCK’nun 66/1-d ve 67. maddelerinde öngörülen zamanaşımı sürelerinin suçun işlendiği 08.05.1998 tarihinden temyiz inceleme tarihine kadar gerçekleşmediği cihetle; tebliğnamedeki zamanaşımı nedeniyle kamu davasının düşürülmesi gerektiğine ilişen düşünceye iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunma inandırıcı gerekçelerle reddedilmiş, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasaların ilgili bütün hükümleri somut olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun unsurlarının bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.06.2012 gününde oybirliğiyle karar verildi.
