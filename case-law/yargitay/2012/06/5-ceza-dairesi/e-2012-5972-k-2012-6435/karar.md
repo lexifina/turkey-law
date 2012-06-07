@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5972 E. , 2012/6435 K.
+
+"İçtihat Metni"Yaralama, tehdit ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 1. Ağır Ceza Mahkemesiyle Diyarbakır 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Ağır Ceza Mahkemesinin 23/03/2012 gün ve 2012/98 E. 2012/155 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
