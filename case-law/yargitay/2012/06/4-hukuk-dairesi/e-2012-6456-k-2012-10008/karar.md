@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/6456 E. , 2012/10008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... ve diğeri aleyhine 29/11/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/12/2011 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, haksız eylem nedeni ile uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz olunmuştur.
+HMK’nın 326/2. maddesine göre, davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştıracaktır.
+Yerel mahkemece istemin bir bölümünün kabulüne karar verilmiş olduğundan kabul ve reddedilen tutarlar yönünden yargılama giderlerinden olan vekalet ücretine taraflar yararına hükmedilmiş ise de davacı, kendisini vekil ile temsil ettirmediğinden davacı yararına vekalet ücretine hükmedilmesi doğru olmamıştır. Ancak bu yanılgının giderilmesi için yeniden yargılama yapılmasına gerek bulunmadığından Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle hüküm fıkrasının 3 numaralı bendinin ilk cümlesi olan “Avukatlık Asgari Ücret Tarifesi gereğince kabul edilen miktar üzerinden hesaplanan 1.200 TL vekalet ücretinin davalıdan alınıp davacıya verilmesine” biçimindeki sözcük dizisinin tümden silinmesine; kararın düzeltilmiş bu biçiminin ONANMASINA, diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 07/06/2012 gününde oybirliğiyle karar verildi.
