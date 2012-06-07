@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/5791 E. , 2012/4741 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, tehdit, mala zarar verme, konut dokunulmazlığını bozma.
+HÜKÜM : TCK.nun (81, 35, 58, 53), (116/4, 119/1-c, 58, 53), (151/1, 58, 53), (106/1, 58, 53) maddeleri uyarınca (15 yıl hapis cezası), (4 yıl hapis cezası), (1 yıl hapis cezası), (10 ay hapis cezası)
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, mağdur ...'a yönelik tehdit, mala zarar verme ve konut dokunulmazlığını bozma ve mağdure ...'yi kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezalarını azaltıcı bir nedenin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, mükerrir olan sanık hakkında, TCK.nun 58.maddesi gereğince, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesiyle yetinilmesi gerekirken, ayrıca infazı kısıtlar şekilde, infazdan sonra 1 yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak; hüküm fıkralarındaki, "5275 sayılı Yasanın 108/4.maddesi uyarınca infazın tamamlanmasından sonra işlemek üzere takdiren 1 yıl denetimli serbestlik rejimine tabi tutulmasına" cümlesindeki, "takdiren 1 yıl" ibaresinin çıkartılmasına, karar verilmek suretiyle DÜZELTİLEN, sair yönleri usul ve yasaya uygun bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 07/06/2012 gününde oybirliği ile karar verildi.
