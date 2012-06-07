@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5655 E. , 2012/6436 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nun yapılan yargılanması sırasında; Hüyük Asliye Ceza Mahkemesiyle Seydişehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hüyük Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir Ağır Ceza Mahkemesinin 06/12/2011 gün ve 2011/121 E. 2011/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
