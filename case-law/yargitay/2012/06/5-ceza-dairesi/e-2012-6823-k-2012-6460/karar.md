@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6823 E. , 2012/6460 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...'ın yapılan yargılanması sırasında; İzmir 7. Sulh Ceza Mahkemesiyle ... 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Sulh Ceza Mahkemesinin 19/08/2010 gün ve 2010/1732 E. 2010/1366 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
