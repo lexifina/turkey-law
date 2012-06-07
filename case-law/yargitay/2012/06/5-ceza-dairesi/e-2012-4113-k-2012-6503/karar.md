@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4113 E. , 2012/6503 K.
+
+"İçtihat Metni"Kaçakçılığın men ve takibine dair kanuna muhafelet suçundan sanık Mehmet Eraslan ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle İstanbul 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. Ağır Ceza Mahkemesinin 07/10/2011 gün ve 2009/221 E. 2011/293 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
