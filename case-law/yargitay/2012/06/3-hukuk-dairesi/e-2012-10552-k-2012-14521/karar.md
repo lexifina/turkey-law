@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/10552 E. , 2012/14521 K.
+
+"İçtihat Metni"Davacı ... Kurumu Genel Müdürlüğü ile davalılar ..., ..., Kültür Bakanlığı ve Hazine aralarındaki alacak davasına dair ... 7.Asliye Hukuk Mahkemesinden verilen 30/12/2010 günlü ve 2009/253 E.- 2010/495 K. sayılı hükmün Bozulması hakkında dairece verilen 25/01/2012 günlü ve 2011/19027 E.- 2012/1670 K. Sayılı ilama karşı davalı ... Belediyesi tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+HUMK.nun 440/III-3 md. gereğince görevsizlik veya yetkisizlik kararının onanması veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme dilekçesinin reddine karar verilmelidir.Sonuç: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 07/06/2012 gününde oybirliğiyle karar verildi.
