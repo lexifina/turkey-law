@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9253 E. , 2012/6537 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 7. Asliye Ceza Mahkemesinden verilen 22.06.2010 gün ve 2005/860 Esas, 2010/577 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün mahiyetine göre sanığın duruşmalı inceleme isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca; hakkında verilen beraat hükmünün gerekçesine yönelik olmayan temyizinde sanığın hukuki yararı bulunmadığından, temyiz isteminin de CMUK.nın 317. maddesi gereğince REDDİNE, 07.06.2012 tarihinde oybirliğiyle karar verildi.
