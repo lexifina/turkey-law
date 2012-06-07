@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2012/3830 E. , 2012/6807 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ANAMUR ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 20/05/2011
+NUMARASI : 2010/822-2011/379
+
+Yanlar arasında görülen tapu iptali, tescil, alacak davası sonunda, yerel mahkemece davanın, reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+Dava, yolsuz tescil hukuksal nedenine dayalı tapu iptal-tescil ve alacak isteklerine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+İcra takibi sırasında yapılan fazla ödemenin iaedesi amacıyla açılan alacak davası bakımından, fazla ödemenin ilgili icra dairesinden her zaman istenmesi mümkün olduğuna göre reddedilmesinde bir isabetsizlik yoktur. Davacının bu yöne ilişkin temyiz itirazları yerinde değildir. Reddine.
+Davacının iptal tescil davası bakımından temyiz isteğine gelince; mahkemece tapu iptal ve tescil isteğinin de icra hukuku hükümleri çerçevesinde çözümlenmesi gerektiği görüşüyle davanın reddine karar verilmiştir.
+Hemen belirtmek gerekir ki; İİK.' nun 18. inci maddesi uyarınca icra yargılaması basit yargılama usulüne tabidir. Aynı yasanın 134. maddesinin ikinci fıkrasında ise, "ihalenin feshi, BK.' nun 226. maddesinde yazılı sebepler de dahil olmak üzere,….. yalnız tetkik merciinden şikayet yoluyla ihale tarihinden itibaren yedi gün içinde istenebilir. İlgililerin ihale yapıldığı ana kadar cereyan eden muamelelerdeki yolsuzluklara en geç ihale günü ıttıla peyda ettiği kabul edilir" hükmü öngörülmüştür. Görüldüğü üzere, bu hükümler icra hukuku ile sınırlı ve basit yargılamayı ve ihalenin hazırlanış ve ifası ile sonuçlandırılması sırasında vuku bulan icra tetkik merciinden şikayet yoluyla istenebilen fesihleri tanımlamaktadır. Bu çerçevede kalan bir soruşturma ve değerlendirmenin mülkiyet hakkının illetini teşkil eden nedenin varlığına ya da yokluğuna delalet edemeyeceği kabul edilmelidir. Türk hukuk sisteminde, tapu kayıtlarının oluşumunda illilik prensibi esastır. İhalenin feshi isteklerinin reddedilmiş olması keyfiyeti temelde yolsuz tescil nedenini ortadan kaldırmaz.
+Eldeki davada, yukarıda açıklanan iddianın içeriği ve ileri sürülüş biçimi itibariyle davanın, çekişme konusu taşınmaz kaydının davalı taraf adına oluşumunun illetten yoksun olduğu, bu nedenle yolsuz tescil niteliğinde bulunduğu iddiasına dayalı olduğu, bu tür davaların, mülkiyet hakkına dayalı olarak her zaman açılabileceği de açıktır.
+O halde, yolsuz tescil iddiasına dayalı olarak tarafların iddiaları ve savunmaları doğrultusunda tüm delillerin toplanması, soruşturmanın eksiksiz tamamlanması, satış dosyasının incelenmesi ile davacı iddiaları, tanık beyanları ve diğer iddiaların da irdelenerek sonucuna göre bir karar verilmesi gerekirken noksan soruşturma ile yetinilerek yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir.
+Davacının temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenler yönünden (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 07.06.2012 tarihinde oybirliğiyle karar verildi.
