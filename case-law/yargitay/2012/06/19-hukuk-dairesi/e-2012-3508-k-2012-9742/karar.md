@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3508 E. , 2012/9742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında ticari ilişki olduğunu, davalının bakiye borcunu ödememesi üzerine icra takibi başlatıldığını, davalının bu takibe haksız olarak itiraz ettiğini belirterek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirketin davalıya olan borcunu ödediğini belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davalı tarafça davacı şirkete takibin yapıldığı gün olan 02.01.2009 tarihinde 90.000 TL ödendiği, ancak bu ödemenin takipten sonra yapıldığının kabul edilmesi gerektiği, davalının takibin yapılmasına sebebiyet verdiği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazlarının reddi gerekmiştir.
+2-Davacı vekili, dava dilekçesinde icra inkar tazminatı talebinde bulunmamış, 24.10.2011 tarihli dilekçesinde bu yönde bir talepte bulunmuştur. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nun 448.maddesi uyarınca “bu kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhal uygulanır.” Bu durumda 24.10.2011 tarihli dilekçesindeki iddianın genişletilmesi niteliğindeki talep yönünden 6100 sayılı HMK hükümlerinin uygulanması gerekmektedir. Anılan Kanunun 141/1.maddesinde ön inceleme aşamasının tamamlanmasından sonra iddia veya savunmanın genişletilemeyeceği yahut değiştirilemeyeceği hükme bağlandıktan sonra aynı maddenin 2.fıkrasında iddia ve savunmanın genişletilip değiştirilmesi konusunda ıslah ve karşı tarafın açık muvafakatı hükümlerinin saklı olduğu hüküm altına alınmıştır.
+Somut olayda davalının, davacı tarafın icra inkar tazminatı yönünden iddiasını genişletmesine karşı açık muvafakatı bulunmadığı anlaşıldığından bu yöndeki talebin reddi gerekirken mahkemece yazılı şekilde hüküm kurulması doğru görülmemiştir
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 07.06.2012 gününde oybirliğiyle karar verildi.
