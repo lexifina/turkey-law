@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5990 E. , 2012/6431 K.
+
+"İçtihat Metni"Yaralama, hakaret ve silahla tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sivas 2. Ağır Ceza Mahkemesiyle Sivas 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 3. Asliye Ceza Mahkemesinin 06/12/2011 gün ve 2011/684 E. 2011/513 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
