@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6818 E. , 2012/6454 K.
+
+"İçtihat Metni"Yoklama kaçağı suçundan sanık ...'in yapılan yargılanması sırasında; Konya 1. Sulh Ceza Mahkemesiyle Cumra Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Cumra Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Sulh Ceza Mahkemesinin 17/03/2010 gün ve 2010/407 E. 2010/364 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
