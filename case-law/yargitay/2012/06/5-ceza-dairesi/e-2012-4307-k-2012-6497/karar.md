@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/4307 E. , 2012/6497 K.
+
+"İçtihat Metni"Mühür bozma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Burhaniye Ağır Ceza Mahkemesiyle Ayvalık 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ayvalık 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 02/09/2010 gün ve 2010/289 E. 2010/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
