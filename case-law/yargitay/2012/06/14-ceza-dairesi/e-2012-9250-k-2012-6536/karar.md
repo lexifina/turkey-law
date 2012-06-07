@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9250 E. , 2012/6536 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanıklar ... ve ...’ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 5. Asliye Ceza Mahkemesinden verilen 07.05.2010 gün ve 2007/811 Esas, 2010/624 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, hükme, temyizin kapsamına ve Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.06.2012 tarihinde oybirliğiyle karar verildi.
