@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/6098 E. , 2012/9683 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... (temlik alan ... Varlık Yönetimi A.Ş vek. Av. ...) ve davaya ihbar olunanlar 1- ... 2- ... Gıda Tem. Taş. Kuy. San. ve Tic. Ltd. Şti. 3- ... Testil Kimya İnş. Mak. San. ve Dış Tic. Ltd. Şti. arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 31.12.2010 gün ve 266-824 sayılı hükmün onanmasına ilişkin Dairemizin 17.01.2012 gün ve 6243-298 sayılı ilamına karşı davalı ... Varlık Yönetimi A.Ş vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ... Varlık Yönetimi A.Ş vekilinin karar düzeltme isteminin REDDİNE, takdiren 203.00 TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 07.06.2012 gününde oybirliğiyle karar verildi.
