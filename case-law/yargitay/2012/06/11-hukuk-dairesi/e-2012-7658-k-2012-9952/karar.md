@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/7658 E. , 2012/9952 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Denizli Asliye Ticaret Mahkemesi’nce verilen 07/04/2010 tarih ve 2009/403-2010/131 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkili şirketin ortağı olduğunu, şirket ana sözleşmesine davalının ¼ sermaye koyma borcunu yerine getirmediğini, bunun üzerine davalı aleyhine icra takibi başlattıklarını, icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin sermaye koyma borcunu yerine getirdiğini savunarak davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamı ve toplanan delillere göre, davalının şirket ana sözleşmesinin 6.maddesinde belirtilen sermaye koyma borcunu yerine getirmediği gerekçesiyle davacının davasının kısmen kabulü ile, davalının takip dosyasına konu alacağa yönelik itirazlarının kısmen iptali ile takibin asıl alacak yönünden ve takip tarihinden itibaren asıl alacağa %20 oranını geçmemek üzere yıllık temerrüt faizi uygulanmak suretiyle devamına, davacının işlemiş faize ilişkin talebinin reddine, davalının takibe konu asıl alacağın %40’ı oranında olmak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 259,50 TL temyiz ilam harcının temyiz edenden alınmasına, 07/06/2012 tarihinde oybirliğiyle karar verildi.
