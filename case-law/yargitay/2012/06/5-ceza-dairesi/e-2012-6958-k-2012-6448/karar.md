@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6958 E. , 2012/6448 K.
+
+"İçtihat Metni"Suç işlemek için örgüt kurma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle İstanbul 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 25/04/2012 gün ve 2012/852 E. 2012/800 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
