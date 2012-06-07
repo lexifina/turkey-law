@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/4187 E. , 2012/4363 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli değildir.
+Öğretide ve uygulamada kararlılık kazanan görüşlere göre davada yöntemine uygun biçimde taraf koşulunun oluşturulmamış olması başlı başına bozma nedenidir. Muhtesat aidiyetinin tespiti davalarında ortaklığın giderilmesi davasının yargılaması sırasında muhtesatın davacı tarafça meydana getirildiği açıkça kabul edenler dışında kalan ve muhtesatın üzerinde bulunduğu taşınmazda paydaş olan tüm tapu maliklerinin davada taraf olmaları zorunludur.
+Dosya içeriğindeki tapu kaydı ve mirasçılık belgesi içeriğinden, dava konusu muhdesatların üzerinde yer aldığı 1937 parsel sayılı taşınmazın maliki ... ...'in eşi ...'ın ilk eşinden olma çocukları ... ve ...'in davaya dahil edilmediği anlaşılmaktadır. Hal böyle olunca, taraf koşulu kamu düzenine ilişkin olup mahkemece kendiliğinden araştırılması gerekir. Mahkemece taraf koşulu oluşturulmadan eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz, davalıların temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine şimdilik yer olmadığına, peşin alınan 1203,75 TL harcın istek halinde ilgilisine iadesine, 07.06.2012 gününde oybirliği ile karar verildi.
