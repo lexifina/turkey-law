@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/5973 E. , 2012/6442 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... yapılan yargılanması sırasında; İzmir 7. Sulh Ceza Mahkemesiyle Akçakale Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale Sulh Ceza Mahkemesinin 18/11/2011 gün ve 2011/205 E. 2011/445 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2012 tarihinde oybirliğiyle karar verildi.
