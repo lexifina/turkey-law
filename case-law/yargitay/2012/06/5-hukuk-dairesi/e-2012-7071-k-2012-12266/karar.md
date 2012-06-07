@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/7071 E. , 2012/12266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 23.11.2011 gün ve 2011/16370 Esas - 2011/18723 Karar sayılı ilama karşı davacılardan ... vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalılardan... vekilinin aşağıdaki bent dışında kalan sair karar düzeltme istekleri H.U.M.K.'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Bozma kararında, 4303, 4321, 4322 ve 4323 parsel sayılı taşınmazlarla ilgili davacılardan...'na kamulaştırma tebligatının yapıldığı, fakat, 4320 parsel ile ilgili hiçbir davacıya tebligat yapılmadığı belirtildiği halde, davacılar...'na bu parsel yönünden de tebligat yapılmış gibi bozma yapıldığı bu kez yapılan incelemede anlaşılmakla,
+Davacılar... vekilinin karar düzeltme isteminin kabulü ile Dairemizin 23.11.2011 gün ve 2011/16370-18723 sayılı bozma kararının 1. bendinin 2. paragrafının çıkarılmasına, yerine “Bu durumda, kendilerine Kamulaştırma Kanununun 14. maddesi uyarınca kamulaştırma tebligatı yapıldığı halde, 14. maddede yazılı 30 günlük hak düşürücü süre içerisinde dava açmayan...’nun 4303, 4321, 4322 ve 4323 parsel sayılı taşınmazlar yönünden açtıkları davanın reddine, 4320 parsel sayılı taşınmaz yönünden kabulüne karar verilmesi gerekirken, gerekçesi gösterilmeden tüm parseller yönünden kabul kararı verilmesi” cümlesinin yazılmasına, diğer bozma nedenlerinin aynen muhafazasına, bu düzeltmenin Dairemizdeki karar aslına da işlenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı ... vd. den alınan karar düzeltme ve temyiz harçlarının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 07.06.2012 gününde oybirliğiyle karar verildi.
