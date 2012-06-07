@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/10838 E. , 2012/23699 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Beraat
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine; Ancak;
+1) Sanıklardan ....in, dava konusu emvali 2004 yılında ...’ndan ihaleyle ... Ltd.Şti. adına aldığını ; duruşmada dinlenilen tanıklardan.... firması sahibi ... da ... Ltd.Şti.nden tomruk aldıklarını, yolda jandarmaca el konulduğunu beyan etmelerine göre dosyaya celbedilen ihale evrakları ile ibraz edilen nakliye tezkerelerinin asılları ve dayanağı belgeleri de getirtilerek; ... tarafından gönderilen 4/6/2008 tarihli yazı ekindeki 17/3/2005 tarihli faturada emvalin çeşitli ağaç odunu ; sanık tarafından ibraz edilen 31/3/2002 tarihli faturada da emvalin yakımlık odun; ... Ltd.Şti.tarafından ... Ticarete kesilen 13/6/2005 tarihli faturada ise ... ihalesinden alınan çam kereste olarak gösterilmesine;suça konu emvalin ise kızılçam tomruğu olarak tesbit edilmesine göre belgeler üzerinde uzman bir bilirkişi vasıtasıyla inceleme yaptırılarak, suça konu emvalin ihale yoluyla alınan emval ile kesim tarihi, miktarı, cinsi, vasfı ve diğer özellikleri itibariyle uygun olup olmadığının, sanığın ticari defterlerine usulüne uygun olarak işlenip işlenmediğinin, dolayısıyla emvalin menşeinin kaçak olup olmadığının tesbitinden ; emvalin menşeinin kaçak olmadığının tesbiti halinde sanıkların eylemlerinin 6831 sayılı Kanunun 100/son maddesinde yazılı suçu oluşturup oluşturmadığının da değerlendirilmesinden sonra sanıkların hukuki durumlarının tayini gerektiğinin gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde hüküm tesisi,
+2) Kabul ve uygulamaya göre de ; yediemine alınan nakil vasıtası ve emval hakkında bir karar verilmemesi,
+Bozmayı gerektirmiş m.idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 07.06.2012 gününde oybirliğiyle karar verildi.
