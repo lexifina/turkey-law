@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/8134 E. , 2012/11109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira, trafik güvenliğini tehlikeye düşürmek
+HÜKÜM : 1-5237 sayılı TCY'nın 204/1, 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası, CMK.nun 231. maddesinin uygulanmaması
+2-5237 sayılı TCY'nın 267/1, 269/1, 62. maddeleri uyarınca 2 ay hapis cezası, CMK.nun 231. maddesinin uygulanmaması
+
+Sanığın gerçek kimliğinin kullandığı çekicinin içinde bulunan yükün sahibi olan şirket yetkililerinin müracaatı üzerine anlaşılmış olmasına rağmen hakkında TCK.nun 269. maddesinin uygulanması, kabule göre de gerçek kimliğinin kovuşturma başlamadan önce tespit edilmesi nedeniyle TCK.nun 269/2. yerine 269/1. maddesinin uygulanması suretiyle eksik ceza tayin edilmesi ve tekerrüre esas sabıkasının bulunduğunun gözetilmemesi hususları aleyhe temyiz bulunmadığından bozma nedeni yapılmamış,Yargıtay Ceza Genel Kurulunun 12.12.2006 gün ve 301/296 sayılı kararında da açıklandığı üzere; “belli hakları kullanmaktan yoksun bırakılma” başlığı altında yeni sistemde güvenlik tedbiri olarak düzenlenmiş bulunan ve hapis cezasına mahkûmiyetin yasal sonucu olan hak mahrumiyetleri kararda gösterilmemiş olsa bile kazanılmış hakka konu olamayacağından, 5237 sayılı TCK'nun 53. maddesinin infaz sırasında dikkate alınması mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı arttırıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 07.06.2012 gününde oybirliğiyle karar verildi.
