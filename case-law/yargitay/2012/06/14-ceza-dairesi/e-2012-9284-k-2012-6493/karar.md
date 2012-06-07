@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9284 E. , 2012/6493 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 29.06.2010 gün ve 2009/254 Esas, 2010/511 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı ... Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+29.06.2010 günü yokluğunda verilen hükmün 26.08.2010 tarihinde sanığa tebliğinden itibaren başlayan temyiz süresinin adli tatil içinde son bulması nedeniyle CMK.nın 331.maddesi uyarınca tatilin bittiği tarihten itibaren üç gün uzatılmış sayıldığı gözetildiğinde belirtilen yasal süre geçtikten sonra 27.09.2010 tarihinde temyiz başvurusunda bulunan sanığın bu konudaki isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 07.06.2012 tarihinde oybirliğiyle karar verildi.
