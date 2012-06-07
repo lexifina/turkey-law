@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/5137 E. , 2012/8558 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, davanın kabulüne, itirazın kaldırılmasına ve tahliyeye karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, tarafların iddia ve savunmalarına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalı borçlunun alacağa ilişkin karara yönelik temyiz itirazları yerinde değildir.
+2-Davalı borçlunun tahliyeye ilişkin karara yönelik temyiz itirazlarına gelince;
+Alacaklı vekili tarafından kiracı borçlunun 2010 yılı Ağustos ila 2011 yılı Mayıs ayları arasında ödenmeyen toplam 14.000 TL kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 no.lu ihtarlı ödeme emrinin davalı borçluya 03/06/2011 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K. 269/1 maddesi göndermesi ile BK.'nun 260.maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı tarafından icra mahkemesinden tahliye isteminde bulunulamaz. Alacaklı vekili tarafından 30 günlük ödeme süresi dolmadan 30/06/2011 tarihinde icra mahkemesinden tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) No.lu bentte açıklanan nedenlerle alacağa ilişkin kararın ONANMASINA, (2) No.lu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın tahliyeye yönelik olarak BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.06.2012 tarihinde oy birliğiyle karar verildi.
