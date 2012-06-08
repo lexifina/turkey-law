@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2011/9628 E. , 2012/10083 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Konya 2. Asliye Hukuk Mahkemesi’nce verilen 31/05/2011 tarih ve 2009/223-2011/276 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 08/06/2012 günü hazır bulunan davacı vekili Av. .... ile davalı vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Almanya Duisburg Asliye Mahkemesi tarafından verilen 20.10.2006 tarihli 6 O 403/05 numaralı kararın kesinleştiğini ileri sürerek, tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre tenfizi istenen kararın 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi'nde belirtilen usulde tebliğ edilmediği, doğrudan posta yolu ile tebligatın yapıldığı, bu itibarla kesinleşmiş bir kararın mevcut olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, yabancı mahkeme kararının tenfizi istemine ilişkin olup, mahkemece, tenfizi istenilen kararın Türkiye ile Almanya arasında 28.04.1972 tarihinde yürürlüğe giren 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi hükümlerine göre yapılmadığı, adi posta yolu ile kararın davalıya tebliğ edildiği, dolayısı ile kararın usulünce kesinleşmediği, kesinleşmeyen yabancı mahkeme kararının tenfizinin mümkün bulunmadığ gerekçesiyle yazılı şekilde hüküm tesis edilmiştir.
+Oysa, dosya içinde tercümesi mevcut Duisburg Asliye Hukuk Mahkemesi’nin vermiş olduğu kararda, kararın bir suretinin davalıya 14.11.2006 tarihinde tebliğ edildiği ve kararın kesinleşme tarihinin 15.01.2007 olduğu yazılı olup, mahkemece kararın davalıya posta yolu ile tebliğ edildiğinin kabulü ile yazılı şekilde hüküm tesis edilmiş ise de, tenfizi istenen mahkeme kararının davalıya hangi usulle tebliğ edildiği anlaşılamadığı gibi dosya içinde davalıya tebligatın nasıl yapıldığına ilişkin de herhangi bir belge mevcut değildir.
+Bu itibarla, mahkemece davaya konu kararın tebliğine ilişkin belgeler dosyaya getirtilerek oluşacak sonuca göre bir karar verilmesi gerekirken, eksik incelemeye dayalı yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarda 1 nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın, davacı yararına BOZULMASINA, takdir olunan 900.00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 08/06/2012 tarihinde oybirliğiyle karar verildi.
