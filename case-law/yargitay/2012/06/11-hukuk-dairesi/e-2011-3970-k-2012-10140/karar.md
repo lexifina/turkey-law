@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2011/3970 E. , 2012/10140 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yozgat 1. Asliye Hukuk Mahkemesi’nce verilen 20/01/2011 tarih ve 2010/537-2011/24 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Federal Almanya Cumhuriyeti Stuttgart Eyalet (İstinaf ) Mahkemesi 5. Hukuk Senatosunun 5 U 48/08 numaralı ve 05/05/2008 tarihli kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, tenfize konu yabancı mahkeme kararının aslı ile onaylı tercümesinin bulunduğu, kendisine karşı tenfiz istenen davalının mahkemeye usulünce çağrıldığı ve kararın usulünce davalıya tebliğ edilmiş olduğu, bu nedenlerle de kamu düzenine aykırılık oluşmadığı gerekçesi ile Federal Almanya Cumhuriyeti Stutgart Eyalet (İstinaf) Mahkemesi 5. Hukuk Senatosunun 5 U 48/08 numaralı ve 05/05/2008 tarihli kararının tenfizine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent dışındaki sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir.
+Dairemizce tenfiz davalarının nitelikleri itibariyle eda davası değil, tespit davası mahiyetinde kabul edilmesi nedeniyle, bu davalarda maktu harç ve vekalet ücretine hükmedilmesi gerekirken, nispi harç ve vekalet ücretine hükmedilmesi doğru görülmemiş, kararın bu nedenle temyiz eden yararına bozulması gerekmiş ise de, kanuna aykırı olan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın HUMK'nun 438/7. maddesi uyarınca aşağıda yazılı olduğu şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle, davalı vekilinin temyiz itirazının kabulü ile kararın hüküm bölümünde yer alan 2. fıkrasının hükümden çıkarılarak yerine “Alınması gereken 17,15 TL maktu harcın peşin alınan 865,70 TL harçtan mahsubu ile fazla alınan 848,55 TL harcın karar kesinleştiğinde istek halinde davacıya iadesine” cümlesinin
+konulmasına, 3. fıkrasındaki “ ... 6.533,64 TL ...” ibaresinin hükümden çıkarılarak yerine “ ... 1.000 TL ...” ibaresinin yazılmasına, 4. fıkranın hükümden çıkarılarak yerine, “davacılar tarafından ödenen 17,15 TL başvuru harcı ile 17,15 TL maktu karar harcı ve 10 TL tebligat gideri olmak üzere toplam 44,30 TL yargılama giderinin davalıdan alınarak davacıya verilmesine” cümlesinin konulmasına, kararın düzeltilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 08/06/2012 tarihinde oybirliğiyle karar verildi.
