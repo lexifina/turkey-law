@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/15467 E. , 2012/9836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mah.Sıfatıyla)
+
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili müvekkilinin davalı şirketten 26.06.2008 tarihli sözleşme ile enerji satın aldığını, davalı şirketin enerji birim fiyatlarına 01.07.2008 tarihinde zam yaptığını ve bu tarihten sonra uygulanması gereken zamlı tarifeyi 01.07.2008’den önce tüketilen elektriğe uyguladığını ve itirazın red edilmesi sonucu çekince kaydı koyarak faturaların ödendiğini, fazladan ödenen 665.138,85 TL’nin tahsilini talep ve dava etmiştir.
+Davalı vekili, sözleşme ve zamlı tarife öncesi tüketilen enerjinin kendilerince okunmadığını ve ortalama alınarak fatura düzenlendiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, uyuşmazlığın tespiti yönünde alınan iki bilirkişi raporunun birbirini doğruladığı ve davalının fazla tahsilat yaptığının anlaşıldığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 01.07.2008 tarihindeki zammın daha önce tüketilen elektriğe uygulanamayacak olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900,00 TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.06.2012 gününde oybirliğiyle karar verildi.
