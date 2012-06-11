@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2012/1421 E. , 2012/5212 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SAMSUN 1. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ..., ... ve ...'nun beraatlerine, İİK'nun 89/4. maddesi uyarınca tazminat isteminin reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Gerçeğe aykırı beyanda bulunmak suçuna yönelik olarak kurulan hükmün temyiz incelemesi sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2- Tazminat talebine yönelik kurulan hükmün temyiz incelemesi sonunda;
+İİK'nun 89/4. maddesindeki "Üçüncü şahıs, haciz ihbarnamesine müddeti içerisinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın 338. maddesinin birinci fıkrası hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder. "şeklindeki düzenleme karşısında, haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu iddiası nedeniyle üçüncü kişinin cezalandırılması isteği, cezanın kişiselliği prensibi de dikkate alınmak suretiyle ayrı bir yargılama usulüne tabi olup, tazminat istemi yönünden davanın genel hükümlere göre çözümlenmesi gerekmektedir. Ceza verilememesi hali, tazminata hükmedilmesinden bağımsız bir konu olduğu ve tazminat yönünden bağlayıcılığı bulunmadığı gözetilmeksizin ve borçlu olup olmadıkları incelenmeksizin gerekçeden de yoksun olarak tazminat davasının da reddine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 11.06.2012 gününde oybirliğiyle karar verildi.
