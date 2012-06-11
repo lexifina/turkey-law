@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2009/8512 E. , 2012/11305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : ...: Beraat
+... ve ...: TCK.nun 204/1, 53/1-3 maddesi uyarınca 1 yıl 8 ay hapis.
+
+I-Sanık ... hakkında kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanık hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilininin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanıklar müdafilerinin resmi belgede sahtecilik suçundan; sanık ... ve sanık ... hakkında mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesine gelince;
+Sahtecilik suçundan tekerrüre esas sabıkası bulunan sanık ... hakkında, 5237 TCK'nun 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1- Sanık ... hakkında ...'in eski eşi ...'ya ait çek defterini bilgisi ve rızası dahilinde kullandığını, çekteki yazı ve imzaların da kendisine ait olduğunu, suça konu çeki borcuna karşılık aralarında önceden de ticari ilişki bulunan işyeri komşusu sanık ...'e verdiğini beyan etmesi karşısında; çek hesap sahibi ...'nın tanık olarak dinlenerek kendisine ait çek defterinin sanık ... tarafından kullanılıp kullanılmadığının sorulması, sanık ... ile ... arasında daha önceden de ticari ilişki bulunup bulunmadığı, suça konu çek dışında keşide edilen çek olup olmadığı, varsa karşılıklarının ödenip ödenmediği tespit edilerek toplanan deliller bütün halinde değerlendirilip, sonuca göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde hüküm kurulması,
+2-Sanık ... hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+a)5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, temel cezanın asgari hadden verilmesi nedeniyle 765 sayılı TCK'nun 342/1 ve 5237 sayılı TCK'nun 204/1. maddeleri gereğince hükmolunan sonuç cezalar eşit ise de; 5237 sayılı TCK’nun uygulanması durumunda hapis cezasına mahkumiyetin doğal sonucu olarak anılan Yasanın 53. maddesindeki hak yoksunluğunun da uygulanması nedeniyle 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı,
+b)Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince, “hükmün açıklanmasının geri bırakılmasına” karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.06.2012 gününde oybirliğiyle karar verildi.
