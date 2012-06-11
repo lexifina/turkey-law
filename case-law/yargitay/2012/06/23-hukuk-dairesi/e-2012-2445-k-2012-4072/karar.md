@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/2445 E. , 2012/4072 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün bozulmasına ilişkin olarak Dairemizin 09.03.2012 gün ve 2012/148 esas 2012/1839 karar sayılı ilamının karar düzeltme yoluyla incelenmesi taraf vekillerince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Şikayetçi vekili, müvekkilinin ... 1. İcra Müdürlüğü’nün 2010/2881 sayılı dosyasındaki alacağı nedeniyle borçlunun taşınmazlarını haczettiğini, taşınmazların satışı sonrası düzenlenen sıra cetvelinde dağıtıma konu miktarın tamamının şikayet olunana ait ... 2. İcra Müdürlüğü’nün 2006/10527 sayılı dosyasına ödenmesine karar verildiğini, ancak satış tarihi itibariyle şikayet olunanın haciz ve takibinin düştüğünü, takibin yenilenmesi isteminde bulunmadan sadece haciz yenileme isteminde bulunulamayacağını ileri sürerek, şikayet olunanın 2006/10527 Esas sayılı dosyasının sıra cetvelinden çıkarılarak, satış bedelinden müvekkilinin 2010/2881 Esas sayılı dosyasına aktarılmasına karar verilmesini talep etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+İcra mahkemesince, şikayetin reddine dair verilen karar, şikayetçi vekilin temyiz istemi üzerine, Dairemiz 09.03.2012 tarih, 2012/148 E. 1839 K. sayılı ilamıyla, diğer temyiz itirazları reddedilerek, “İcra ve İflâs Kanunu'nun 100 üncü maddesinin 2. bendine göre dava veya takip başlamadan önce açılmış bir dava üzerine alınan ilama dayanan alacaklının, ilk hacze iştirak hakkı bulunmaktadır. Şikayetçinin açtığı dava 04.07.2005 tarihli olup dava ve karar tarihi şikayet olunanın takip tarihi olan 02.11.2006 tarihinden öncedir. İcra Mahkemesi'nce anılan yasal düzenleme kapsamında tarafların hukuki durumunun değerlendirilerek bir karar verilmesi” gerekçesiyle bozulmuştur.
+Bu kez, taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre İİK’nun 366.maddesi ve HUMK’nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin karar düzeltme isteminin REDDİNE, alınması gereken harçlar peşin yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 203,00'er TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 11.06.2012 tarihinde oybirliğiyle karar verildi.
