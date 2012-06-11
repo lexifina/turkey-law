@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/2398 E. , 2012/4086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinin tespiti davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, hakkında aidat borcunu ödememesi nedeni ile ortaklıktan çıkarma kararı verildiğini, ihraç işlemi tamamlandıktan sonra şifahi görüşmeler sonucunda kooperatife olan aidat borçlarından bir kısmını ödediğini, kooperatifin bu paraları almasına rağmen müvekkilinin üyelik kaydını yapmadığını ileri sürerek, müvekkilinin davalı kooperatife ortak olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı hakkında verilen ortaklıktan çıkarma kararının kesinleştiğini, hissesinin açık artırma ile satıldığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının ortaklıktan çıkarma kararının kesinleşmesinden sonra iki kez ödemede bulunduğu, çıkarma konusu ihtarlarda borcun 527,54 TL olduğu, davacının 100,00 TL ödemede bulunduğu, ihraç kararının yerinde olduğu gerekçesiyle davanın reddine dair verilen karar, Yargıtay 11. Hukuk Daire'sinin 24.05.2010 tarih, 2010/6329 Esas, 2010/5729 Karar sayılı kararı ile kooperatif yönetim kurulunca ayrıca bir karar ile ortaklığa kabul edilip, karar ve ortaklar defterine kayıt edilmese dahi, kooperatife ödenen aidatların tahsil edilmesi durumunda, artık ortaklığın zımnen benimsendiğinin kabülü gerektiği, somut olayda davalı kooperatifin aidat ödemelerini kabul etmekle zımnen ihraç kararından vazgeçtiğini gösterdiği, mahkemece bu hususun nazara alınmayarak talebin reddedilmesinin doğru olmadığı gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak, çıkarma işleminin kesinleşmesinden sonra davacı tarafından kooperatif hesabına yatılan paraların kooperatif tarafından kabul edilmesi ile ortaklığın zımnen benimsenerek ihraç kararından vazgeçildiği gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 11.06.2012 tarihinde oybirliğiyle karar verildi.
