@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6347 E. , 2012/11283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : Sanığın beraatine dair
+
+Sanığın sahibi olduğu ST Bilgi Teknolojileri Danışmanlık Ltd. Şti'ne ait IP adresinden, katılan şirkete ait internet sitesine girmek suretiyle tüm bilgilerin silindiği, sitenin kullanılmaz hale geldiği ve bir süre sonra da aynı eylemin tekrarlandığı ancak güvenlik duvarının katılan şirket tarafından artırılması nedeniyle sisteme girilemediğinin iddia olunması, sanığın kendi şirketine ait bilgisayarın dışa açık olduğu ve bu şekilde girilerek eylemin gerçekleştirilmiş olduğunu savunması, 03.02.2006 tarihli bilirkişi raporunda, sanığa ait olan ve proxy hizmeti veren bilgisayardan internete bağlanan şahısların loglarının(kayıtlar) kayıt altına alınması gerektiğinin belirtilmesi karşısında; öncelikle mümkün ise sanığa ait bilgisayarın getirtilip loglarının kayıt altına alınıp alınmadığının incelettirilmesi, bilgisayarın bulunamaması halinde sanığın savunmasında bahsettiği hususların teyidi açısından bilirkişiden görüş sorulması, savunmanın doğru olmadığının belirlenmesi halinde sanığın kendi uhdesinde bulunan bilgisayarından katılan şirkete ait internet sitesine girmek suretiyle kullanılmaz hale getirdiğinin kabulü ile mahkumiyeti yerine eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11.06.2012 gününde oybirliği ile karar verildi.
