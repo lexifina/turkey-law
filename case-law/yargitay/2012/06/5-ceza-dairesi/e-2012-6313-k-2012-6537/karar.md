@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6313 E. , 2012/6537 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; ... 20. Asliye Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yüklenen suçların niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine göre, ... 20. Asliye Ceza Mahkemesinin 29/11/2011 gün ve 2009/575 E. 2011/586 K. sayılı görevsizlik kararının itirazen ... 15. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve ...'de birden fazla Ağır Ceza Mahkemesi bulunması gözetildiğinde ... 15. Ağır Ceza Mahkemesinin kararının kesin nitelikte olmasına göre, ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
