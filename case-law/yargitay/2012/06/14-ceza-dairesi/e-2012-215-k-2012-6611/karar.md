@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/215 E. , 2012/6611 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...'ın yapılan yargılaması sonunda; kamu davasının ortadan kaldırılmasına dair ... Asliye Ceza Mahkemesinden verilen 22.03.2011 gün ve 2010/324 Esas, 2011/96 Karar sayılı hükmün Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında açılan kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK.nın 223/8. maddesi uyarınca düşmesi yerine ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “ortadan kaldırılmasına” ibaresinin çıkartılarak yerine “5271 sayılı CMK.nın 223. maddesi uyarınca düşmesine” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11.06.2012 tarihinde oybirliğiyle karar verildi.
