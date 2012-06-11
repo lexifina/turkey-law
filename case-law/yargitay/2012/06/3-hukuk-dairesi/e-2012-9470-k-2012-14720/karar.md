@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/9470 E. , 2012/14720 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 01.01.2012 gününden başlayarak aylık 1.900,00 TL olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü ile aylık kira parasının 1.650,00 TL olarak tesbiti cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin vekalet ücretine ilişkin temyiz itirazları dışındaki sair temyiz itirazları yerinde değildir.Dava; kira tespiti talebine ilişkindir. Avukatlık Asgari Ücret Tarifesinin 9. maddesine göre kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Mahkemece tarifede yazılı oranın yanlış uygulanması suretiyle tarifedeki orana göre daha fazla miktarda vekalet ücreti takdiri doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 3. fıkrasından "2.376,00 TL" rakamı çıkartılarak yerine "550,00 TL" rakamı ilave edilmek suretiyle hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 11.06.2012 tarihinde oybirliği ile karar verildi.
