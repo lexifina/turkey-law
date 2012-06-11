@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6883 E. , 2012/6599 K.
+
+"İçtihat Metni"Hırsızlık, silahla tehdit ve işyeri dokunulmazlığının ihlali suçlarından sanıklar Aykut, Mustafa ve Efecan Demir'in yapılan yargılanmaları sırasında; İzmir 1. Çocuk Ağır Ceza Mahkemesiyle İzmir 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 2. Çocuk Mahkemesinin 23/02/2012 gün ve 2011/214 E. 2012/112 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
