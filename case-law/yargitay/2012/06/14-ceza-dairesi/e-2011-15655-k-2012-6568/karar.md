@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15655 E. , 2012/6568 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan hükümlü ...'ın yapılan yargılaması sonunda; yargılamanın yenilenmesi talebinin reddi ile ilk hükmün onaylanmasına dair ... Asliye Ceza Mahkemesinden verilen 14.07.2010 gün ve 2006/2 Esas, 2006/12 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, hükümlü müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle, yargılamanın yenilenmesi talebinin reddine ve ilk hükmün onaylanmasına dair hükmün ONANMASINA, 11.06.2011 tarihinde oybirliğiyle karar verildi.
