@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/1006 E. , 2012/11296 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59. maddeleri gereğince 1 yıl 8 ay hapis cezası
+
+Sanığın üzerinde kendi fotoğrafı bulunan yakınan Ali Kuyucu adına düzenlenmiş sahte kimlikle çek hesabı açtırarak aldığı çek karnesinden suça konu çeki düzenleyip tedavüle koyduğu iddiası ile açılan kamu davasında; 18.05.2008 tarihli bilirkişi raporunda ''çek üzerindeki imzaların sanığın elinden çıktığının kuvvetle muhtemel olacağı'' şeklindeki belirsiz tespite ve (3) numaralı bendinde, ''dosyada fotokopisi bulunan ve bankaya çek hesabı açtırma esnasında verildiği anlaşılan 14.10.2000 tarihli ikametgah ilmuhaberinin üzerindeki fotoğraf ile sanığın fotoğrafının, adı geçen belgenin aslının temin edilmesi durumunda karşılaştırılarak; bankada çek hesabı açan kişinin sanık olup olmadığının tespit edilebileceğinin'' belirtilmesi karşısında; öncelikle suça konu çekin ön yüzündeki yazı ve imzaların sanığın el ürünü olup olmadığı konusunda Adli Tıp Kurumundan yeni bir rapor aldırılması, çek hesabı açtırılırken kullanılan ikametgah ilmuhaberindeki fotoğrafın sanığa ait olup olmadığının araştırılması ve ciranta zincirinde yer alan kişilerin tanık sıfatıyla dinlenerek çeki kimden ve ne şekilde aldıkları sorulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde karar verilmesi ,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321 nci maddesi uyarınca BOZULMASINA, 11.06.2012 gününde oybirliği ile karar verildi.
