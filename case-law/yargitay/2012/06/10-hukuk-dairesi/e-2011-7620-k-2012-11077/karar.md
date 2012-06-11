@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/7620 E. , 2012/11077 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Paz. Araştırma Merkezi Ltd. Şti. adına Av. ... 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında Ankara 4. İş Mahkemesinden verilen 28.09.2010 günlü ve 290/309 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davacı ...’ın 02.04.2012 havale tarihli dilekçesinin içeriğinden, temyiz dilekçesi olduğu kanaatine varıldığından temyiz harç ve masraflarının yatırılmadığı anlaşılmaktadır.
+
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak beyan dilekçesi adı altında hükmü temyiz eden davacı ... vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davacı ... vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.06.2012 gününde oybirliğiyle karar verildi.
