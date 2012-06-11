@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6999 E. , 2012/6602 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Akçakoca Asliye Ceza Mahkemesiyle Kocaali Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaali Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakoca Asliye Ceza Mahkemesinin 18/11/2011 gün ve 2011/310 E. 2011/413 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
