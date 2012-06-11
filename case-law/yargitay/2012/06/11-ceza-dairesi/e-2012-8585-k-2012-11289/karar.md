@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8585 E. , 2012/11289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın katılan ile birlikte ortak olduğu limited şirketinin karar defterinde aldıkları 25/04/1998 gün ve 8 no'lu, 03/04/2000 gün ve 10 no'lu, 02/03/2001 gün ve 11 no'lu kararlara katılan yerine imza atmak ve bu kararlar kapsamında işlem tesis etmek şeklinde gerçekleşen eyleminin ''özel belgede sahtecilik'' suçunu oluşturduğu, değişen suç vasfı nedeniyle sanığa yüklenen "özel belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu ve suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli zamanaşımının, suçun işlendiği tarihten iddianamenin düzenlendiği 10.12.2007 tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 11.06.2012 gününde oy birliği ile karar verildi.
