@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5896 E. , 2012/6566 K.
+
+"İçtihat Metni"Çocuğun nitelikli cinsel istimarı ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 1. Ağır Ceza Mahkemesinden verilen 03.02.2012 gün ve 2011/375 Esas, 2012/49 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelendi:
+Sanık müdafiin süresi içinde yapılmayan duruşmalı inceleme talebinin sanığa tayin edilen ceza miktarları da nazara alınarak 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.06.2012 tarihinde oybirliğiyle karar verildi.
