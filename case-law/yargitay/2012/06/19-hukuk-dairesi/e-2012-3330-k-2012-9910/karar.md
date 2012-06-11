@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3330 E. , 2012/9910 K.
+
+"İçtihat Metni"Davacılar 1- ... Demir Döküm Makine Ener.San. Ltd.Şti. 2- ... vek.Av.... ile davalı ... Asya San.ve Tic.Ltd. Şti.vek Av.... aralarındaki menfi tespit davası hakkında ... Asliye Ticaret Mahkemesinden verilen 01.11.2011 gün ve 316-411 sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacılar vekili hükmü temyize cevap dilekçesi ile katılma yoluyla temyiz etmiş ise de; dosyada davalı vekilinin temyiz dilekçesinin davacılar vekiline tebliğine ilişkin tebligat parçasına rastlanılmadığından, tebligat yapılmışsa, tebliğ tarihinin bildirilmesi ve katılma yoluyla temyiz dilekçesinin temyiz defterine kaydı saptanarak temyizin süresinde olduğunun saptanması durumunda temyiz harcı ve temyiz başvurma harcının yatırılması için HUMK'nun 434/3. md. uyarınca işlem yapıldıktan sonra yeniden Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 11.06.2012 gününde oybirliğiyle karar verildi.
