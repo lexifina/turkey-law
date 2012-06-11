@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/4418 E. , 2012/4395 K.
+
+"İçtihat Metni"
+1-Aktarılan davanın davalıları Sivas Valiliği, Divri Tapu Sicil Müdürlüğü komşu parsel malikleri ..., ..., ... ve ...'e mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun biçimde tebliği, temyiz süresinin beklenilmesi,
+2-Dava konusu taşınmazın bulunduğu kadastro çalışma alanı içerisinde davacı ... ve babası ... adlarına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.06.2012 tarihinde oybirliğiyle karar verildi.
