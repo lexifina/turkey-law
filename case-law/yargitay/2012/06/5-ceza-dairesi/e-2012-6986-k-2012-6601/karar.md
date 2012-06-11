@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6986 E. , 2012/6601 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ....'un yapılan yargılanması sırasında; İzmir 23. Asliye Ceza Mahkemesiyle Honaz Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Honaz Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 23. Asliye Ceza Mahkemesinin 15/04/2011 gün ve 2011/232 E. 2011/286 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
