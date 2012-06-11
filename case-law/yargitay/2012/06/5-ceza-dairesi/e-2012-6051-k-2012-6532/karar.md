@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6051 E. , 2012/6532 K.
+
+"İçtihat Metni"Suç uydurma suçundan sanık ... Yumşak'ın yapılan yargılanması sırasında; Osmaniye 3. Asliye Ceza Mahkemesiyle Osmaniye 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Osmaniye 3. Asliye Ceza Mahkemesinin 17/01/2012 gün ve 2011/346 E. 2012/24 K. sayılı görevsizlik kararının itirazen Osmaniye 2. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Osmaniye’de birden fazla Ağır Ceza Mahkemesi bulunması gözetildiğinde Osmaniye 2. Ağır Ceza Mahkemesinin kararının kesin nitelikte olmasına göre, ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
