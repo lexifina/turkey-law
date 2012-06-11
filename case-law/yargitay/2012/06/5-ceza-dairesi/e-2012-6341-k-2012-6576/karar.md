@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6341 E. , 2012/6576 K.
+
+"İçtihat Metni"Zimmet ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Eskişehir 2. Asliye Ceza Mahkemesiyle Eskişehir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 2. Ağır Ceza Mahkemesinin 04/11/2011 gün ve 2011/260 E. 2011/236 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
