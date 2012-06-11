@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/16833 E. , 2012/14649 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 411,11 TL maddi, 1.700 TL manevi tazminatın davalıdan alınarak davacılara verilmesine.
+
+Davacının tazminat talebinin kısmen kabul kısmen reddine ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davaya dayanak teşkil eden mahkeme kararının tasdikli bir suretinin dosya içerisinde bulunması, 16.04.2009 tarihli dosya inceleme tutanağının denetime elverişli olması ve davacının tutuklandığı tarihten itibaren zararının doğduğunun kabul edilmesi gerektiği, talebinin de bu yönde olduğunun anlaşılması karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında yapılan hesaplamada hafta sonu tatili, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere: haksız tutuklamadan kaynaklanan tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunacağından, davanın kısmen kabulü halinde davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi,
+Kanuna aykırı olup, davalı ve davacı vekilinin sair temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasındaki maddi tazminatın 482,61 TL'ye çıkartılması ve hüküm fıkrasından davalı idare lehine hükmedilen vekalet ücretine ilişkin kısmın çıkarılması suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün isteme aykırı şekilde DÜZELTİLEREK ONANMASINA, 11.06.2012 tarihinde oy birliğiyle karar verildi.
