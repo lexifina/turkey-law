@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/10719 E. , 2012/11244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 62/1, 58, 53/1. maddeleri uyarınca 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine, denetimli serbestlik tedbiri uygulanmasına dair
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın, 18.04.2005 tarihinde Dumlupınar Mahalle Muhtarlığına, kendisine ait fotoğrafı yapıştırıp ... Adına nüfus cüzdanı talep belgesi düzenletmek, 19.04.2005 tarihinde Afyonkarahisar Nüfus Müdürlüğüne müracaat ederek aynı isim adına suça konu nüfus cüzdanını tanzim ettirmek ve yakalandığı 06.03.2008 tarihine kadar da bu nüfus cüzdanını kullanmak eylemlerinin bir bütün halinde “müteselsilen resmi belgede sahtecilik” suçunu oluşturacağı cihetle, soruşturma aşamasında, sahte nüfus cüzdanı talep belgesi ve sahte nüfus cüzdanı tanzim ettirmek eylemlerinden dolayı Keçiborlu Cumhuriyet Başsavcılığı tarafından verilen 24.06.2008 tarih, 2008/279 Soruşturma No, 2008/29 Karar No sayılı yetkisizlik kararının akıbetinin araştırılarak, bu eylemlerden dolayı kamu davası açılmışsa, mümkün olduğu takdirde davaların birleştirilmesi, mümkün değilse ilgili evrakların onaylı örneklerinin dosyaya intikali sağlanarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.06.2012 gününde oybirliğiyle karar verildi.
