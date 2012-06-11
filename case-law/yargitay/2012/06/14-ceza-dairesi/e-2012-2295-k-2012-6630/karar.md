@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2295 E. , 2012/6630 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; şikâyetten vazgeçme nedeni ile kamu davasının düşürülmesine dair ... Sulh Ceza Mahkemesinden verilen 02.04.2010 gün ve 2009/116 Esas, 2010/13 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcıları tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın huzurunda yapılan şikâyetten vazgeçmeyi kabul etmediğine dair beyanda bulunmadığı gibi hükmü temyiz de etmeyerek vazgeçmeyi zımmen kabul ettiğinin anlaşılması karşısında, vazgeçmeye karşı ayrıca diyeceklerinin sorulmaması bozma nedeni sayılmamıştır.
+Gerekçesi gösterilmek suretiyle verilen, kamu davasının düşmesine dair karar usul ve kanuna uygun olduğundan, yerinde görülmeyen O Yer Cumhuriyet Savcılarının temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.06.2012 tarihinde oybirliğiyle karar verildi.
