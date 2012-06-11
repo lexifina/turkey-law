@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2011/8095 E. , 2012/5143 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Dava konusu taşınmaza komşu 22, 35 ve 36 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanakları olan belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin,
+2- Dava konusu taşınmazın batısındaki yoldan sonra gelen parsellerin kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanakları olan belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin ve çekişmeli parsel ile bu parselleri birlikte gösterir kadastro pafta örneğinin,
+3- Davacı Hazinenin dayanağı olan 18.06.1984 tarih ve 29 sıra numaralı tapu kaydının ilk tedavülü olan 28.04.1975 tarih ve 47 sıra numaralı ... Belediyesi adına kayıtlı tapu kaydının oluşumuna esas olan belgelerin ve haritasının tüm tedavülleri ile birlikte getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2012 gününde oybirliğiyle karar verildi.
