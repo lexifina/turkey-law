@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6830 E. , 2012/6587 K.
+
+"İçtihat Metni"Açığa imzanın kötüye kullanılması suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Nazilli Ağır Ceza Mahkemesiyle Nazilli 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 2. Sulh Ceza Mahkemesinin 25/03/2011 gün ve 2011/229 E. 2011/194 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
