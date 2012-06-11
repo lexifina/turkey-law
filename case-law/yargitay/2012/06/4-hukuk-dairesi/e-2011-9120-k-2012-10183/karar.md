@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/9120 E. , 2012/10183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve..... vekili Avukat ..... tarafından, davalı ... ve diğerleri aleyhine 06/11/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/04/2011 günlü kararın Yargıtay’ca incelenmesi davacılar ve davalı ... vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince:
+Dava, yaralamalı trafik kazasına dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar ve davalı ... tarafından temyiz edilmiştir.
+Dava dosyasının incelenmesinde, davalı ... tarafından dosyaya ibraz edilen belgeden davalı ... isviçre AŞ. tarafından dava konusu kaza nedeniyle davacılara 5.300,00 TL ödeme yapıldığı anlaşılmaktadır. Davalı şirket tarafından yapılan ödeme mahkemece araştırılmamıştır. Sigorta şirketi tarafından yapılan ödeme araştırılarak sonucuna göre, sigorta ödemesinin yapıldığı tarihten rapor tarihine kadar işlemiş yasal faizi de hesaplattırılıp sigorta ödemesinin işlemiş yasal faizi ile birlikte güncellenerek hesaplanan destek tazminatından düşülmesi gerekir. Anılan yön gözetilmeden verilen karar usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalı yararına BOZULMASINA; davacıların tüm, davalının diğer temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddine ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 11/06/2012 gününde oybirliğiyle karar verildi.
