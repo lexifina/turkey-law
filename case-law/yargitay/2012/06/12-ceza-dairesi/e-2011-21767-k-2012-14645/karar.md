@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/21767 E. , 2012/14645 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 60 TL maddi, 180 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacının tazminat talebinin kısmen kabulüne kısmen reddine ilişkin hüküm davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mahkemece yapılan hesaplamada asgari ücret üzerinden, hafta sonu tatili, dini ve milli bayram tatilleri nedeniyle indirim yapılmayarak maddi tazminatın dairemizce benimsenen görüşe uygun olarak tespit edilmesi nedeniyle ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu,üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı,tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul ve makbul bir miktar olarak tayin ve tesbit edildiğinden tebliğnamedeki düşünceye iştirak edilmemiştir.
+Davacının 11.09.2007 tarihinde tutuklandığı zararın da bu tarihten itibaren oluştuğunun anlaşılması karşısında talebe uygun şekilde anılan tarihten itibaren yasal faizin işletilmesi gerektiğinin gözetilmeden dava tarihinden itibaren faize hükmedilmesi ve ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere: haksız tutuklamadan kaynaklanan tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunacağından, davanın kısmen kabulü halinde davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle BOZULMASINA, bu cihetin yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının faize ilişkin kısımdan “dava” ibaresinin çıkartılarak,
+yerine “ gözaltına alınma” ibaresinin eklenmesi ve hüküm fıkrasından davalı idare lehine hükmedilen vekalet ücretine ilişkin kısmın çıkartılması, suretiyle sair yönleri usul ve kanuna uygun olan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 11/06/2012 tarihinde oybirliğiyle karar verildi.
