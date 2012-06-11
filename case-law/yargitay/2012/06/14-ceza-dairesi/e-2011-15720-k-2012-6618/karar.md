@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15720 E. , 2012/6618 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak .... Ağır Ceza Mahkemesinden bozma üzerine verilen 24.05.2010 gün ve 2002/179 Esas, 2002/224 sayılı Kararın Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, 5237 sayılı TCK.nın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan, hükümlü müdafiin temyiz itirazlarının reddiyle kararın ONANMASINA, 11.06.2012 tarihinde oybirliğiyle karar verildi.
