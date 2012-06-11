@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/4258 E. , 2012/4378 K.
+
+"İçtihat Metni"
+Mahkeme hükmünün aleyhlerine karar verilen tespit maliki ...’ın mirasçısı ... (... ve ... kızı, 1950 doğumlu) ve ... (... ve ... kızı, 1947 doğumlu)’ye tebliğ edildiğine dair tebliğ belgeleri dosya içerisinde bulunmamaktadır. Mahkeme hükmünün adı geçenlere tebliğ edilmiş ise, tebliğ belgelerinin dosya içerisine konulması, tebliğ edilmediğinin anlaşılması halinde ise, 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.06.2012 gününde oybirliği ile karar verildi.
