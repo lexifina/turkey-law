@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2011/2249 E. , 2012/5182 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 179 ada 1, 6, 181 ada 6, 197 ada 2 parsel sayılı 1096.75, 1742.56, 3695.27 ve 11771.56 metrekare yüzölçümündeki taşınmazlar ifraz, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ... 179 ada 1, 6 ve 181 ada 6 parsel sayılı taşınmazlara yönelik, davacı ... ise 197 ada 2 parsel sayılı taşınmaza yönelik ortak muristen geldiği ve taksim edilmediği iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davacı ...'ın davasının feragat nedeniyle reddine, çekişmeli 197 ada 2 parsel sayılı taşınmazın tespit gibi tesciline, davacı ...'in davasının kabulüne ve 179 ada 1, 6 ve 181 ada 6 parsel sayılı taşınmazların ortak muris ...mirasçıları adlarına payları oranında tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+1- Çekişmeli 197 ada 2 parsel sayılı taşınmaz davalı ... adına tespit edilmiş, bu taşınmaz hakkında davacı ... tarafından açılan davanın feragat nedeniyle reddine ve taşınmazın davalı ... adına tescil edilmesine karar verilmiş olduğuna göre, aleyhine bir durum yaratılmayan davalı ...'in 197 ada 2 parsel ile ilgili hükmü temyizde hukuki yararı bulunmadığından bu parsele yönelik temyiz inceleme isteğinin REDDİNE,
+2-Davalı ...'in 179 ada 1, 6 ve 181 ada 6 parsel sayılı taşınmazlara yönelik temyizine gelince; dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin taktirinde bir isabetsizlik bulunmamasına göre davalının yerinde bulunmayan temyiz itirazlarının reddi ile 179 ada 1, 6 ve 181 ada 6 parsel sayılı taşınmazlarla ilgili hükmün ONANMASINA, 11.06.2012 gününde oybirliğiyle karar verildi.
