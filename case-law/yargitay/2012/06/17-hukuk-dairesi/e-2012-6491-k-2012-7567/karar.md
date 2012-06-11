@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2012/6491 E. , 2012/7567 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki memur işlemini şikayet davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı 3.kişi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Hükmüne uyulan Dairemizin bozma ilamında özetle, istihkak ve şikayet davaları süre,harç,yargılama prosedürü ve temyiz inceleme yeri yönünden farklı usule tabi olduğundan mahkemece davacı 3.kişi tarafından açılan istihkak davası ile alacaklı tarafından açılan şikayet davasına ayrı ayrı bakılması gerekirken davaların birleştirilmesinin doğru olmadığı, mahkemece davalar tefrik edilerek yargılamaya istihkak ve memur muamalesini şikayet olarak ayrı ayrı bakılması ve sonucuna göre ayrı ayrı karar verilmesi gereğine değinilmiştir.
+Mahkemece iddia, savunma,toplanan deliller ve bozma ilamı gereğince; davacı 3. kişi tarafından açılan istihkak davası ile alacaklı tarafından açılan şikayet davası tefrik edilmiş, şikayet davası sonunda, 16.10.2009 tarihli haciz sırasında 3.kişi şirket yetkilisinin yedieminliği kabul etmediğinden haczedilen mahcuzların alacaklı tarafın muhafaza talebi doğrultusunda işlem yapmak gerekirken usul ve yasaya aykırı olarak muhafaza talebinin reddi yönündeki memur muamelesinin doğru olmadığı gibi İİK 96 ve 97.maddelere göre yapılması gerektiği halde İİK 99.maddeye göre yapılmasının usul ve yasaya uygun görülmediğinden icra memurunun bu yöndeki 16.10.2009 tarihli kararının kaldırılması ve istihkaka yönelik mahkemenin ayrılan 2011/754 esas sayılı dosyasında da karar verildiği gerekçesiyle davanın
+kabulü ile ... 21. İcra Müdürlüğünün 2009/1399 esas sayılı takip dosyası üzerinden yapılan 16.10.2006 tarihli işlemin iptaline karar verilmiş; hüküm, davalı 3. kişi vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı 3. kişi vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 97,05 TL kalan onama harcının temyiz eden davalı 3.kişiden alınmasına 11.6.2012 gününde oybirliğiyle karar verildi.
