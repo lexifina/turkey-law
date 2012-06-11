@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/11472 E. , 2012/14706 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 3.872,20 TL alacağın tahsili için başlatılan takibe vaki itirazın iptali ile icra inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü ile itirazın iptali, icra inkar tazminatının ise reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Tebligat Kanununun 21. maddesine göre, kendisine tebliğ yapılacak kimse gösterilen adreste bulunmaz veya tebellüğden çekinirse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar kurulu üyelerinden birine veyahut zabıta amir veya memuruna imza karşılığında teslim eder ve alanın adresini kapsayan ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber tebliğ olunacak kimseye keyfiyetin haber verilmesini mümkün oldukça en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır.
+Tebligat Tüzüğünün 28/1. maddesi uyarınca da tebliğ memuru adreste bulunmama sebebini bilmesi muhtemel olan kimselerden komşu, kapıcı gibi kimselerden veya o yerin amir ve memurlarından soruşturarak beyanı tebliğ mazbatasına yazıp altını imzalatması gerekir. Gösterilen şekil geçerlilik koşuludur.İlam ile karşı tarafın temyiz dilekçesinin tebliği için davalı tarafa çıkartılan davetiyelerde; muhatabın adreste bulunmama sebebi komşudan sorulmuş, ancak komşunun imzası alınmadığı gibi imzadan imtina ettiğine dair bir beyanda tevsik edilmemiştir.
+Bu haliyle yapılan tebligatlar usulüne uygun olmadığından, ilam ile karşı tarafın temyiz dilekçesinin davalı tarafa tebliğ edilerek temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2012 gününde oybirliğiyle karar verildi.
