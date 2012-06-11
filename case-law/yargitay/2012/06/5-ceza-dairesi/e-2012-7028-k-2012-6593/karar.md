@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7028 E. , 2012/6593 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; Bursa 2. Çocuk Mahkemesiyle Bursa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 2. Çocuk Mahkemesinin 23/01/2012 gün ve 2011/1064 E. 2012/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
