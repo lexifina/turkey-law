@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2012/2085 E. , 2012/13705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+29/12/2011 tarih ve 28157 sayılı R.G'de yayımlanan Anayasa Mahkemesinin 20/10/2011 tarih ve 2011/54 E, 2011/142 sayılı Kararı ile 31.3.2011 günlü, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 13. maddesiyle, 2.7.1964 günlü, 492 sayılı Harçlar Kanunu'nun; Değiştirilen "IV. Temyiz, istinaf ve itiraz harçları" kısmının "Yargıtay ceza dairelerine yapılacak temyiz başvurularında 40 TL" biçimindeki (b) fıkrasının Anayasa'ya aykırı olduğuna ve iptaline, değiştirilen "IV. Temyiz, istinaf ve itiraz harçları" kısmının (b) fıkrasının iptal edilmesi nedeniyle, Anayasa'nın 153. maddesinin üçüncü fıkrasıyla, 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 66. maddesinin (3) numaralı fıkrası gereğince “iptal hükmünün, kararın Resmî Gazete'de yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine karar verildiği ve iptal kararının halen yürürlüğe girmediği gözetildiğinde;
+Dosya içeriğine ve gerekçeye göre, sanık ...’in temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan 11.11.2011 tarih ve 2009/1637 E. - 2011/688 K. sayılı temyiz talebinin reddine ilişkin ek kararın tebliğnameye aykırı olarak ONANMASINA, 11.06.2012 tarihinde oybirliğiyle karar verildi.
