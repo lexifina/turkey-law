@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6831 E. , 2012/6608 K.
+
+"İçtihat Metni"Hırsızlık ve mala zarar verme suçlarından sanık ...'nın yapılan yargılanması sırasında; Kırşehir 1. Asliye Ceza Mahkemesiyle Kırşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir 1. Asliye Ceza Mahkemesinin 05/05/2011 gün ve 2010/291 E. 2011/142 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/06/2012 tarihinde oybirliğiyle karar verildi.
