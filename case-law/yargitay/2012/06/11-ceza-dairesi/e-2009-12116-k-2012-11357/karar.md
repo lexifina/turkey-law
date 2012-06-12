@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2009/12116 E. , 2012/11357 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 53. mad.ge.2'şer sene hapis cezasına ilişkin.
+
+Toplanan delilleri karar tarihinde yürürlükte olan 5271 sayılı CMK’nun 217. maddesine uygun olarak duruşmada edindiği kanaate göre değerlendirerek sanık ...’ın resmi belgede sahtecilik suçunun sübutunu kabul eden mahkemenin takdirinde isabetsizlik görülmediğinden tebliğnamedeki bu yöne ilişen bozma düşüncesine iştirak edilmemiştir.
+I-Sanık ... hakkındaki hükmün temyizinde;
+Daha önce kasıtlı suçtan mahkûmiyetinin bulunması nedeniyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK’nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK’nun 342/1 ve 5237 sayılı TCK’nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de 5237 sayılı TCK’nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK’nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “5237 sayılı TCK’nun 204/1”, ibaresi çıkartılıp yerine “765 sayılı TCK’nun 342/1” ibaresi eklenmek, 5237 sayılı TCK’nun 53. maddesinin uygulanmasına ilişkin bölüm tümden çıkarılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık ... hakkındaki hükme yönelik temyiz itirazlarına gelince;
+1- Temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK’nun 342/1 ve 5237 sayılı TCK’nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de 5237 sayılı TCK’nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK’nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı,
+2- Hükümden sonra 08.02.2008 gün ve 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince, "hükmün açıklanmasının geri bırakılması'na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.06.2012 gününde oybirliğiyle karar verildi.
