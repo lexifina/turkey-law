@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2012/3658 E. , 2012/7749 K.
+
+"İçtihat Metni" Davacı alacaklı ... Tekstil San. Ltd. şirketi ile davalı 3.kişi ... Örme Sanayi Ltd şirketi ve borçlu ... Tekstil Ltd arasındaki dava hakkında Denizli 3. İcra Mahkemesinden verilen 11.06.2010 gün ve 2009/798 Esas ve 2010/517 Karar sayılı hükmün Dairenin 15.11.2011 gün ve 2011/5569-2011/12336 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı 3.kişi ... Örme Sanayi Ltd şirketi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-KARAR-
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve haciz borçlu şinketin adresi olmamakla birlikte borçlu şurket temsilcisi huzurunda yapılmış ve davalı 3.kişi şirketin borçlu adresinde de faaliyeti bulnudğunun anlaşılmış bulnmasına göre 6100 sayılı HMK’nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK’nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00 TL para cezasının davalı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna 12.6.2012 tarihinde oybirliğiyle karar verildi.
