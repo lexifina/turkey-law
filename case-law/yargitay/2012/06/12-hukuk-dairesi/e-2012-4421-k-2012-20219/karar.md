@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2012/4421 E. , 2012/20219 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 21. İcra Hukuk Mahkemesi
+TARİHİ : 29/11/2011
+NUMARASI : 2011/291-2011/450
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda senedin vade tarihinde tahrifat yapıldığı nedeniyle takibin iptalini talep ettiği anlaşılmıştır.
+Mahkemece tahrifat konusunda yaptırılan bilirkişi incelemesi sonucu grafolog bilirkişi Dr. C. A..tarafından düzenlenen 18.11.2011 tarihli raporda, bononun ön yüzünde bulunan tediye tarihi bölümünün gün hanesinin “05” iken, “15” e dönüştürüldüğü belirlenmiştir.
+HUMK.nun 298. maddesinde: “senette mevcut bulunan çıkıntı ve kezalik senedin metninde veya hamişindeki hak ve silinti ayrıca tasdik edilmemiş ise inkar halinde keenlemyekündur” hükmü yer almaktadır. Senedin tediye tarihindeki düzeltmenin yanında keşideciye ait herhangi bir paraf ya da imza mevcut değildir.
+Yine 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 207. maddesinde "Senetteki çıkıntı, kazıntı veya silinti ayrıca onanmamışsa, inkar halinde göz önünde tutulmaz. Bu tür çıkıntı, kazıntı veya silinti mahkemece senedin geçerliliğine ve anlamına etkili olacak nitelikte görülürse, senet kısmen veya tamamen hükümsüz sayılabilir." hükmü yer almaktadır (1086 Sayılı HUMK 298. madde). Buna göre mevcut olan çıkıntı veya senet metni altındaki hak ve silinti ayrıca tasdik edilmemiş ise inkar halinde yok hükmündedir. Bir başka anlatımla senet üzerinde yapılan değişikliklerin geçerli olabilmesi için, düzenleyen tarafından imza ve paraf edilmek suretiyle onaylanması gerekir. Onaylanmamış çıkıntı, kazıntı veya silintinin tespit edilmesi halinde, senedin düzeltme öncesi durumuna göre değerlendirme yapılır. Senedin tediye tarihindeki düzeltmenin yanında keşideciye ait herhangi bir paraf ya da imza mevcut değildir. Bu nedenle yapılan düzeltme geçersiz olduğundan, tediye tarihinin 05.07.2011 olduğunun kabulü gerekir.
+Bu durumda, takip dayanağı senette vade tarihinin, rakamla "15.07.2011", yazı ile "05.07.2011" olarak yazıldığı görülmektedir. T.T.K.nun 690. maddesi göndermesi ile bonolar hakkında da uygulanması gereken T.T.K.nun 615. maddesine aykırı olarak çift vadeli olarak düzenlenen senetler, bono vasfında sayılamaz.
+O halde, mahkemece İİK.nun 170/a maddesi gereğince takibin iptaline karar verilmesi gerekirken bu hususun gözardı edilerek istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/06/2012 gününde oybirliğiyle karar verildi.
