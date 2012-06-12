@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5063 E. , 2012/4415 K.
+
+"İçtihat Metni"
+Dairemizce, davanın haksız fiilden kaynaklanan tazminat istemine ilişkin olması, kararı temyiz eden davalı ...’nün tacir sıfatının bulunmaması nedeniyle dosya 4.Hukuk Dairesine gönderilmiştir. 4.Hukuk Dairesi ise, davanın Dairemizin görevi kapsamına girdiğini açıklamış, dosyayı Yargıtay Hukuk Daireleri Başkanlar Kurulu’na göndermesi gerekirken Dairemize geri göndermiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 12.06.2012 tarihinde oybirliğiyle karar verildi.
