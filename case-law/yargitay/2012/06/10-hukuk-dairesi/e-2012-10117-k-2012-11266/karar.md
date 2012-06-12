@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/10117 E. , 2012/11266 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... İnş. San. Tur. ve Tic. A.Ş. adına Av. ... 2-... 3-... arasındaki dava hakkında Çorlu İş Mahkemesinden verilen 14.10.2010 günlü ve 476/614 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1- Gıyabi hükmün, davalılardan ...’ye, aralarında menfaat çatışması bulunan davalılardan ... İnş. San. Tur. Tic. A.Ş. adresinde şirkete yapılan tebligatın usulsüz olduğu, Dairemizin geri çevirmeye ilişkin önceki kararında da belirtildiği halde, geri çevirme gereği yerine getirilmemiş ve davalı ... hakkındaki gıyabi hüküm, yine usule aykırı olarak, anılan şirketin çalışanına tebliğ edilmiştir.
+Gıyabi hükmün, davalılardan ...’ye, tebliğde usulsüzlüğe meydan verilmeksizin, 7201 sayılı Yasaya göre usulünce tebliğ edilerek, temyiz süreleri geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten;
+2- Dairemizin, önceki geri çevirme kararında da belirtilen Çorlu Asliye Hukuk Mahkemesi’nin 2002/796 Esas sayılı dava dosyası, mahkemesinden celbedilip, dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 12.06.2012 gününde oybirliğiyle karar verildi.
