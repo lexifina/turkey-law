@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5852 E. , 2012/6646 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, tehdit, yaralama ve hakaret suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair .... 5. Asliye Ceza Mahkemesinden verilen 25.04.2011 gün ve 2010/315 Esas, 2011/373 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmü temyiz eden O Yer Cumhuriyet Savcısının sanıklar hakkındaki beraat hükümlerini temyiz ettiği; ancak 26.03.2012 tarihli 14/2011/251306 sayılı tebliğname içeriğinden sanık ...'le ilgili görüş bildirilmediği anlaşıldığından, açıklanan noksanlığın giderilip tebliğname düzenlenmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.06.2012 günü oybirliğiyle karar verildi.
