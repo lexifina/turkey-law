@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/5958 E. , 2012/19090 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+29.11.2007 tarih ve 2006/1306 esas, 2007/1237 karar sayılı ilam sanığın yokluğunda verilmiş olup "... Mah. ... Sok. No:... ... İstanbul" adresine Tebligat Kanunu 35.maddesine göre tebliğ edilmiştir. Söz konusu adrese daha önce yapılmış usulüne uygun bir tebligatın bulunmaması sebebiyle Tebligat Kanunu 35.maddeye göre tebligat yapılmayacağı, geçersiz yapılan karar tebliği nedeniyle söz konusu 29.11.2007 tarih ve 2006/1306 esas, 2007/1237 karar sayılı ilamı henüz kesinleşmeden, tebliği aşamasında Mahkemece dosyanın yeniden ele alınması sonucu kurulan ikinci hüküm yok hükmünde olduğundan ve sanığın kararı öğrenme tarihi tebliğ tarihi ve temyizin de ilk hükme yönelik olduğu kabul edilerek yapılan temyiz incelemesinde;
+Hükümden sonra 08.02.2008 gün ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Yasayla, 5846 sayılı Fikir ve Sanat Eserleri Kanununda yapılan esaslı değişiklikler ile 5237 sayılı TCK.nun 7.maddesi birlikte değerlendirilerek bir karar verilmesinin gerekmesi ve aynı yasanın 562.maddesiyle değişik 5271 sayılı CMK.nun 231.maddesinin 5 ve 14.fıkraları uyarınca hükmün açıklanmasının geri bırakılmasına karar verilebilmesi mümkün hale geldiğinden yerel mahkemece anılan maddedeki yasal koşulların oluşup oluşmadığının belirlenmesi ve sonucuna göre uygulama yapılıp yapılmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün sair yönleri incelenmeksizin istem gibi BOZULMASINA, 12.06.2012 gününde oybirliği ile karar verildi.
