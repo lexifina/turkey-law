@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/9302 E. , 2012/10264 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat.... tarafından, davalı ... aleyhine 07/09/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 05/04/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yolu ile hakaret nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davaya konu yazının eleştiri sınırları içerisinde kaldığı kabul edilerek davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosya içeriğinden, davaya konu olay nedeniyle Bakırköy 2. Asliye Ceza Mahkemesinin 2010/1048 Esas sayılı dosyası ile açılmış olan bir ceza davasında bulunduğu, ancak henüz kesinleşmediği anlaşılmaktadır. Borçlar Kanununun 53. maddesi uyarınca ceza mahkemesinin kararı hukuk hakimini bağlamaz ise de somut olayın özelliği itibariyle maddi vakıanın tespiti açısından ceza davasının sonucu önem arz etmektedir. Bu nedenle sözü edilen ceza davasının kesinleşmesi beklenmeli, bundan sonra tüm deliller birlikte değerlendirilerek varılacak sonuca göre bir karar verilmelidir. Yerel mahkemece bu yönler üzerinde durulmadan yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/06/2012 gününde oybirliğiyle karar verildi.
