@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/10778 E. , 2012/14903 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 35.935 TL ecrimsilin, faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Hukuk Genel Kurulunun 08.06.2011 tarih ve 2011/3-243 E.-392 K.sayılı kararında belirtildiği üzere; mahkeme kararıyla kayyım olarak atanan ve gaip kişi adına yaptığı bu iş ve işlemler nedeniyle, 3561 sayılı Kanun kapsamında yönetim kayyımı olan Defterdar; burada Hazineyi temsil etmemekte, aksine kayyımlık görevi gereği gaip kişinin anılan taşınmazdaki hak ve menfaatlerini korumaktadır. Hazine avukatının davayı takip etmiş olmasıda harçtan muaf olması gerektiği sonucunu oluşturmaz.O halde, taşıdığı kayyımlık sıfatı ile açtığı eldeki dava yönünden 492 sayılı harçlar Kanunu kapsamında harçtan muaf değildir. 3561 sayılı Kanunun 2/son maddesinde “Kayyımlıkla ilgili işlemler her türlü vergi, resim, harç, katkı payı gibi mali yükümlülüklerden müstesnadır” hükmüne yer verilmiş ise de burada yargı harçlarından bağışıklığa dair özel bir düzenleme bulunmamaktadır.Açıklanan nedenlerle davacı Deftardarlık yönünden, HUMK'nun 434.maddesinin 3.fıkrasına göre temyiz harcının harcın alınmasına ve harç makbuzunun dosyaya konmasına ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2012 gününde oybirliğiyle karar verildi.
