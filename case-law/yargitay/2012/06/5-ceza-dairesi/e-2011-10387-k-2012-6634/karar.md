@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2011/10387 E. , 2012/6634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya içeriğinden suça konu yer hakkında davaya konu tutanaklar dışında 26/12/2006, 10/04/2007 ve 25/08/2007 tarihli tutanakların da bulunduğunun ve bu tutanaklarla ilgili olarak 23/10/2007 tarih ve 2007/22738 sayılı iddianame ile sanık hakkında dava açıldığının anlaşılması karşısında; bu davanın akıbetinin araştırılıp yargılamasının sürmesi halinde, kişisel ve eylemsel bağ nedeniyle bu dosya ile birleştirilmesi, buna olanak yoksa denetime imkan sağlamak için dosyanın aslının veya onaylı suretinin bu dosya arasına konulup, iddianame tarihlerine göre hukuki kesintinin gerçekleşip gerçekleşmediği de belirlenerek, sonucuna göre zincirleme suç hükümlerinin uygulanıp uygulanmayacağının tartışılması gerekirken, eksik soruşturma ile karar verilmesi,
+Kabule göre de;
+TCK'nın 62. maddesi uyarınca sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama süresindeki davranışları, cezanın failin geleceği üzerindeki etkileri gibi hususları içeren takdiri indirim nedenlerinin varlığı tartışılıp kararda gösterilmeden, "takdiren" biçimindeki yasal olmayan yetersiz gerekçe ile anılan maddenin uygulanmasına yer olmadığına karar verilmesi,
+Hükümden önce 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK'nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK'nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesinde soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, 6008 sayılı Kanunun 7. maddesi hükmü gözetilerek, kayden sabıkasız olan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, CMK'nın 231/6. maddesinde yer alan objektif ve subjektif koşullar değerlendirilmeksizin, "takdiren" şeklindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321 ve 326/son maddesi uyarınca BOZULMASINA, 12/06/2012 tarihinde oybirliğiyle karar verildi.
