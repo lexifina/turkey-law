@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/20360 E. , 2012/14689 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkûmiyet.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A) Sanık müdafinin temyiz isteminin incelenmesinde;
+Sanık müdafii tarafından süresinde verilen süre tutum dilekçesi ile sanık hakkında verilen hükmün temyiz edildiği, ancak akabinde sanığın tutuklu bulunduğu Trabzon E Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığıyla mahkemeye gönderdiği dilekçesinde, hakkında verilen mahkûmiyet hükmünün Yargıtay'a gönderilmeden yerel merci tarafından onaylanarak tarafına müddetname verilmesini ve dosyasının onaylanmasını talep ettiğini belirtmiş olduğu anlaşılmakla, sanığın bu talebinin temyiz isteminden vazgeçme olarak kabulü ile sanık müdafinin temyiz istemi hakkında İNCELEMEYE YER OLMADIĞINA,
+B) Katılanlar vekilinin temyiz itirazlarının incelenmesine gelince;
+Olay günü sanığın idaresindeki minibüs ile tek yönlü yolda, seyri sırasında, sevk ve idare hatası ile seyrine göre yolun sağındaki bankette, park halindeki maktül ... Kitapçı'nın otomobiline, ... sürücüsü ile birlikte inip aracın yanında beklemekte olan yayalara çarpması nedeniyle asli kusurlu olduğu, ölen sürücü Şenol Kitapçı'nın ise kusurunun bulunmadığı, gerek kaza tespit tutanağı, gerekse 12.07.2011 tarihli bilirkişi raporu gerekse de Adli Tıp Kurumu raporunda belirtilmiş olmakla, asli ve tamamen kusurlu olduğu belirtilen sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş şekli biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, asli ve tam kusurlu olarak meydana getirdiği kaza sonucu aynı aileden üç kişinin ölümüne ve birden çok kişinin yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde eksik cezaya hükmolunması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12/06/2012 tarihinde oybirliğiyle karar verildi.
