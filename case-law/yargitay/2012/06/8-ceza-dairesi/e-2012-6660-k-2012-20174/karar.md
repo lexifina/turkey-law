@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/6660 E. , 2012/20174 K.
+
+"İçtihat Metni"
+
+Genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 08.06.2010 tarihli hükmün açıklanmasının geri bırakıl- masına ilişkin karar kaldırılarak hükmün açıklanmasına ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçundan hükümlülüğüne dair; (SORGUN) Asliye Ceza Mahkemesinin 17.05.2011 gün, 2010/340 esas, 2011/209 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yük- lenen suçun yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 06.01.2009 tarihi itibariyle durduğu, sanığın denetim süresi içerisinde işlediği kasıtlı suç nedeniyle yeniden işlemeye başlayarak suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmekle sair yönler incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nede- niyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜ- ŞÜRÜLMESİNE), 12.06.2012 gününde oybirliğiyle karar verildi.
