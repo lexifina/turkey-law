@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6974 E. , 2012/6618 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde satın almak suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Hatay 2. Ağır Ceza Mahkemesiyle Samandağ Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samandağ Sulh Ceza Mahkemesinin 25/10/2011 gün ve 2011/101 E. 2011/415 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2012 tarihinde oybirliğiyle karar verildi.
