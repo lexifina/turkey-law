@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/13550 E. , 2012/14794 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması
+Hüküm : Beraat
+
+Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçundan sanığın beraatine ilişkin hüküm C.Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; sanığın, bayan kuaför salonunda çalışmakta olup, işvereni Duygu ile aynı işi yapan katılan arasında ticari rekabet bulunduğu, olay tarihinde, ceketinin cebine, ses kaydetme fonksiyonu açık halde cep telefonu bırakıldığından habersiz, katılanın iş yerine ziyarete giden sanığın, katılanla konuşmaya başladıkları, daha sonra kendi iş yerine dönen sanığın, bilgisi dışında, ceketinin cebinde bulunan cep telefonu alınarak, kaydedilen konuşmaların işvereni tarafından CD'ye aktarılıp, katılanın hakaret içerir sözlerinin ispatı olarak CD'nin katılana verildiği olayda, sanığın, kendisine ait olmayan telefonun, aynı işyerinde çalıştığı Miyase tarafından habersizce cebine konulup, bilgisi dışında cebinden alındığına dair savunması, savunmayı doğrular mahiyetteki, sanığın işvereni Duygu'nun soruşturma aşamasında alınan beyanı karşısında, savunmanın aksine, dosyaya yansıyan bir delil bulunmadığı, tanık anlatımı ve maddi delille doğrulanmayan iddianın soyut aşamada kaldığı anlaşılmakla; yapılan yargılama sonucunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, C.Savcısının sübuta ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 12.06.2012 tarihinde oybirliğiyle karar verildi.
