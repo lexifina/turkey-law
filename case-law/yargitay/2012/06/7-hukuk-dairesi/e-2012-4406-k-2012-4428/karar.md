@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/4406 E. , 2012/4428 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle duruşma için tebliğ edilen 05.06.2012 günü belirlenen saatte temyiz edenler ... vekili Av.... ve ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harçların mahsubu ile geriye kalan 2,75'er TL harcın davacı ve davalı taraftan ayrı ayrı alınmasına, Yargıtay duruşmasında kendilerini vekille temsil ettiren taraflar yararına ayrı ayrı takdir ve tespit olunan 900,00’er TL vekalet ücretinin taraflardan alınarak karşı tarafa verilmesine, 12.06.2012 gününde oybirliği ile karar verildi.
