@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/6738 E. , 2012/7660 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili,davalıların işleteni ve sürücüsü olduğu aracın müvekkili şirkete kasko sigortalı araca çarpması nedeniyle araçta meydana gelen 8.253 TL. hasar bedelinin sigortalıya ödendiğini, 4.253 TL. tazminatın tahsili için yapılan icra takibine davalıların itiraz ettiğini belirterek itirazın iptaline, takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kusuru oranını ve tazminat miktarını kabul etmediklerini belirterek davanın reddini istemiştir.
+Mahkemece Yargıtay bozma ilamına uyularak yapılan yargılama sonunda; toplanan deliller ve benimsenen bilirkişi raporuna göre davalıların icra takip dosyasına yaptığı itirazın kısmen iptali ile takibin 2.734,87 TL. üzerinden devamına, icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece davanın kısman kabulüne karar verildiğine göre reddedilen miktar üzerinden kendilerini vekille temsil ettiren davalılar yararına karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre vekalet ücretine hükmedilmesi gerekirken bu hususta olumlu ya da olumsuz bir karar verilmemiş olması doğru değil bozma nedeni ise de yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 HMK.nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.nun 438/7. maddesi gereğince düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle hüküm fıkrasına “davalılar kendilerini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre davanın reddedilen miktarı gözetilerek 275 TL. vekalet ücretinin davacıdan tahsili ile davalılara ödenmesine” ibaresinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 12.6.2012 gününde oybirliğiyle karar verildi.
