@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/6780 E. , 2012/4526 K.
+
+"İçtihat Metni"
+1-Davacıların tutunduğu Kanuni evvel 1303 Daimi 12 sayılı tapu kaydının ilk oluştuğu günden itibaren açıkta pay kalmayacak şekilde tüm tedavüllerinin Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması,
+2-Davacıların tutunduğu Kanuni evvel 1303 Daimi 12 sayılı tapu kaydında malik olarak gözüken Mustafa kızı Hamide'nin ölüm tarihini gösterir nüfus kayıt örneğinin Nüfus Müdürlüğü'nden, kayıt malikinin ölüm tarihi veya kim olduğunun Nüfus Müdürlüğü'nden belirlenememesi halinde kolluk aracılığı ile taşınmazın bulunduğu mahalde araştırma yaptırılarak karşılık cevabi yazıların dosyaya konulması,
+3-Dava konusu taşınmaza komşu 106 ada 94, 99, 89, 53 parsel sayılı taşınmazlara ait kadastro tutanak örneklerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+4-Davacıların tutunduğu Kanuni evvel 1303 Daimi 12 sayılı tapu kaydının revizyon görüp görmediğinin, revizyon görmüş ise revizyon gördüğü dava dışı taşınmazların kadastro tutanak örneklerinin Tapu Sicil Müdürlüğü'nden, revizyon gördüğü taşınmazlar ile komşu taşınmazları gösterir birleşik haritanın ise Kadastro Müdürlüğü'nden getirtilmesi,
+5-Davacıların dilekçelerinde tapu kayıt malikinin doğru ismi olduğunu belirttikleri miras bırakan ...'in ölüm tarihini gösterir onaylı nüfus kayıt örneğinin Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.06.2012 gününde oybirliği ile karar verildi.
