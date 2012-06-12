@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6898 E. , 2012/6632 K.
+
+"İçtihat Metni"Esrar yapmak için kenevir ekmek, kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'nın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle Alaca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Alaca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 06/10/2010 gün ve 2010/103 E. 2010/99 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2012 tarihinde oybirliğiyle karar verildi.
