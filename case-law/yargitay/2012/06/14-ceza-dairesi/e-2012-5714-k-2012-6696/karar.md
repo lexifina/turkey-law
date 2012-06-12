@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5714 E. , 2012/6696 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ... ve kişiyi hürriyetinden kılma ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılamaları sonunda; davanın reddine dair .... Ağır Ceza Mahkemesinden verilen 28.10.2010 gün ve 2010/11 Esas, 2010/235 Karar sayılı hükmün Yargıtayca incelenmesi için mahkemece re'sen istenilmekle dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içerisinde hükme karşı taraflarca yapılmış usulüne uygun bir temyiz talebini havi dilekçe bulunmadığı gibi hükmün CMUK.nın 305/1. maddesinde belirtilen re'sen temyize tâbi kararlardan da olmadığı anlaşılmakla dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.06.2012 tarihinde oybirliğiyle karar verildi.
