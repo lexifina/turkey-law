@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6825 E. , 2012/6616 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle ... 3. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Çocuk Mahkemesinin 09/11/2010 gün ve 2010/849 E. 2010/1175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/06/2012 tarihinde oybirliğiyle karar verildi.
