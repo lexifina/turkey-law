@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21869 E. , 2012/11457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resme belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43, 62, 53. maddelerine göre 2 yıl 2 ay 20 gün hapis cezası
+
+14.08.2006 günü ilçe emniyet müdürlüğü ekipleri Şanlıurfa yolunda araçları durdurarak usulüne uygun şekilde arama yaptıkları, sanığın aracını durdurduklarında aracın içerisinde üzerinde damga ve mühürleri tam olan ve sanığa ait resim bulunan ..., ... ve ...' ya ait sahte kimliklerin çıktığından bahisle resmi belgede sahtecilik suçundan üç kez cezalandırılması için açılan kamu davasında; 5237 sayılı TCK.nun 43. maddesinde “değişik zamanlarda” denilmesi karşısında aynı anda işlenen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından suça konu belgelerde isimleri geçen şahısların gerçekte var olan kişiler olması halinde eylemin adına sahte belge düzenlenen kişi sayısına göre 5237 sayılı Yasanın 204/1. maddesinde öngörülen üç ayrı bağımsız resmi belgede sahtecilik suçunu oluşturacağının gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin niteliği takdir kılınmış ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin fazla ceza verildiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 13.06.2012 gününde oybirliğiyle karar verildi.
