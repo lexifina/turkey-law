@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2011/10276 E. , 2012/6757 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianame ve gerekçeli karar başlıklarında suç tarihi 12/07/2005 olarak yazılmışsa da sanık hakkında kesilen elektriği açtığına ilişkin düzenlenen kaçak/usulsüz elektrik tespit tutanağı tarihinin 12/07/2006 olduğu, “12/07/2005 tarihinde mühür bozma suçundan sanık olan 125990 abone nolu ... hakkında suç tarihinden önce düzenlenen mühürleme belgesi bulunup bulunmadığının tespiti” şeklinde mahkemece yazılan 16/07/2008 tarihli yazıya TEDAŞ tarafından verilen cevapta “mühürleme işleminin abonelik sözleşmesini müteakip yapıldığı, istenilen mühürleme tutanağının abonenin dosyasında bulunmadığı” belirtilmişse de gerek suç tarihinin yanlış bildirilmiş olması ve gerekse dosya içinde sanık hakkında düzenlenmiş 03/08/2005 ve 05/07/2006 tarihli mühürleme belgeleri olması dikkate alınarak sözkonusu mühürleme belgeleri örnekleri eklenmek suretiyle TEDAŞ'a tekrar yazı yazılarak 12/07/2006 tarihinden önce sanığa ait elektrik sayacının mühürlenip mühürlenmediğinin sorulması, mühürlenmişse mühürleme belgelerinin onaylı örneklerinin istenmesi, 03/08/2005 ve 05/07/2006 tarihli mühürleme belgeleri mümzilerinin beyanlarının alınması ve ayrıca savunma dikkate alınarak atılı suç tarihinde sanığın işyerini kiracı olarak kullanıp kullanmadığının araştırılarak tespit edilmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/06/2012 tarihinde oybirliğiyle karar verildi.
