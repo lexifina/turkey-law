@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/7581 E. , 2012/8841 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK 27.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; Davalılardan ...'in adresinin tespit edilememesi nedeniyle dava dilekçesinin ilanen tebliğ edilmiş olduğu, geri çevirme kararımız üzerine adı geçen davalıya dava dilekçesinin ilanen tebliğine ilişkin mahkeme divanhanesinde ilan yapıldığına dair askı ilan tutanağının bulunmadığı bildirilmiştir. Bu durumda Tebligat Kanunu'nun 29 ve Tebligat Tüzüğünün 47. maddeleri gereği usulüne uygun şekilde ilanen tebligat yapıldığından söz edilemez. Mahkemece adresi bulunamayan davalı ... 'e Tebligat Kanunu'nun 29 ve Tebligat Tüzüğünün 47. maddeleri uyarınca ilanen tebligat yapılarak taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken usulüne uygun taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.06.2012 tarihinde oybirliğiyle karar verildi.
