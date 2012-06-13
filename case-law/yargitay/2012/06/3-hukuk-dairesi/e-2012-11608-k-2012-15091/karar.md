@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/11608 E. , 2012/15091 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 6175 TL tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı ... İş Ortaklığı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, teşeron olan davacıya ait total station makinesine davalı ... ortaklığının işçisi olan diğer davalı ...'ın ayağının çarpması sonucu düşerek arızalanması nedeniyle uğradığı zararın tahsili ile makine için taşeronluk sözleşmesi gereğince ödenmeyen ocak ayından 275 TL, şubat ve mart aylarından toplam 1500 TL kira bedelinin davalılardan müteselsilen tahsili talep edilmiştir.
+Mahkemece,davanın kısmen kabulü ile davalı ... yönünden 1320 TL'nin, davalı ... yönünden 1740 TL'nin 19.01.2010 tarihinden yasal faizi ile birlikte tahsiline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.Somut olayda, alacaklı tarafından borçlu ... aleyhine dava açıldığı duruşma gün ve saatini bildirir davetiyenin de ... adına tebliğe çıkarıldığı anlaşılmaktadır.
+BK. 520.maddesine göre adi ortaklığın tüzel kişiliği yoktur. Adi ortaklığa karşı açılmış olan dava, diğer ortakların tümüne karşı yöneltilmiş demektir. Bu nedenle, davacıya dava edilen adi ortaklığın bütün ortaklarının isim ve adresi açıklattırılarak, davaya bu ortakların huzuru ile devam edilmelidir. Mahkemece, bu yönün gözardı edilerek davanın kabulüne karar verilmiş olması usul ve yasaya aykırıdır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine,13.06.2012 tarihinde oybirliğiyle karar verildi.
