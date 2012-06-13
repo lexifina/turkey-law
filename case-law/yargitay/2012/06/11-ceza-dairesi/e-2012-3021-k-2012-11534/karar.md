@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3021 E. , 2012/11534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport ve ruhsatnamelerde sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 350/1-3. maddeleri gereğince 1 yıl 6 ay hapis cezası
+
+Sanığın yokluğunda verilen 13.01.2005 tarihli kararın yargılama sırasında bildirdiği ikamet adresine Tebligat Kanunu'nun 21. maddesine göre 12.06.2008 günü tebliğ edildiği, ancak Cezaevi Müdürlüğü'nün cevabi yazısından sanığın karar ve tebligat tarihi itibariyle İzmir F Tipi Cezaevinde başka suçtan tutuklu olarak bulunduğunun anlaşılması karşısında tebligatın geçersiz olduğu, sanık müdafiinin öğrenmekle 01.07.2009 günü yaptığı temyizin süresinde olduğu kabul edilerek yapılan incelemede gereği görüşüldü;
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasaların ilgili bütün hükümleri somut olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre kurulan hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 13.06.2012 gününde oybirliğiyle karar verildi.
