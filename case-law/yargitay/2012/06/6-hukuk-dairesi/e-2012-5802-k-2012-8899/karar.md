@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/5802 E. , 2012/8899 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı vasisi tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı, taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer Alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; ortaklığın giderilmesine karar verilen taşınmaz tapuda 242/485 payı davalı ... adına kayıtlı olup, temyiz aşamasında ibraz edilen Uşak 2. Sulh Hukuk Mahkemesi'nin 2011/1274 Esas, 2012/76 Karar sayılı, 01.02.2012 tarihli ilamına göre davalının kısıtlandığı ve vasi olarak ...'ın atandığı, kararın 16.03.2012 tarihinde kesinleştiği anlaşılmıştır. Yargılama sürecinde dava dilekçesi ve diğer tüm tebligatlar kısıtlıya tebliğ edilmiştir. Bu durumda taraf teşkilinin sağlandığından söz edilemez. Davalının vasisine yapılacak tebligatla taraf teşkilinin sağlanması ve daha sonradan işin esası hakkında bir karar verilmesi gerekirken, yazılı şekilde sonuca gidilmesi doğru olmadığından, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün 6100 Sayılı HMK.'ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nun 428. maddesi uyarınca BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.06.2012 tarihinde oybirliğiyle karar verildi.
