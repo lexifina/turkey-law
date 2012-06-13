@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21354 E. , 2012/6751 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 6. Sulh Ceza Mahkemesinden verilen 21.10.2009 gün ve 2008/242 Esas, 2009/939 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı ... Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Evi terk eden çocuğun kaçırılıp alıkonulması suçunda şikâyet hakkının mağdurenin velisine ait olduğu, mağdurenin babası olan müşteki ...'in de şikâyetçi olmasına karşın davaya katılmak istemediğini beyan etmesi karşısında; mağdure vekilinin katılan sıfatını kazanmaması sebebiyle hükmü temyiz etmeye ... bulunmadığından, temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 13.06.2012 tarihinde oybirliğiyle karar verildi.
