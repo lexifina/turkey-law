@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/4396 E. , 2012/4874 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme, tehdit
+HÜKÜM : 5237 sayılı TCK.nun 82/1-a, 29, 53 maddeleri uyarınca 24 yıl hapis, TCK.nun 106/2-a, 53 maddeleri gereğince 2 yıl hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık müdafiinin, süresinden sonra gerçekleşen duruşma talebinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2- Oluşa ve dosya kapsamına göre, maktul ile sanığın eşi ...'nın aynı işyerinde çalıştıkları sırada aralarındaki ilişkinin başladığı, sanık ...'ın, eşinin çalıştığı dönemde maktulün davranışlarından şüphelendiği, 2009 yılının Şubat ayında maktulü evinin etrafında eşinin yolunu gözetlerken gördüğü, işten ayrılan eşinin maktulün kendisini rahatsız ettiğini söylemesi üzerine maktulü öldürmeyi planladığı, sanığın, olay gecesi yanına ele geçmeyen bıçak ve tabancayı alarak tanık ...'ın evini de geçtikten sonra maktulün evinin yakınına giderek burada beklediği, bakkala gitmek üzere evinden çıkan maktule saldırarak bıçakla yaraladığı, olay yerinden kaçarak bıçak ve tabancayı yok ettiği, vücudunda on (lO) öldürücü olmak üzere yirmidokuz (29) adet kesici delici yara bulunan maktulün kot kesileriyle birlikte iç organ kesisinden gelişen iç ve dış kanama sonucu öldüğü olayda; tasarlamanın unsurları itibariyle gerçekleşmiş olduğuna ve haksız tahrikin bulunduğuna ilişkin mahkemenin uygulamasında bir isabetsizlik görülmediğinden, aksi düşünceyle bozma isteyen tebliğnamedeki görüş benimsenmemiştir.
+3- Toplanan deliller karar yerinde incelenip, sanık ...'ın, tasarlayarak öldürme, silahla tehdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tasarlayarak öldürme suçu yönünden tahrike ilişen cezayı azaltıcı sebebinin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, suçun niteliğine, tahrikin derecesine, takdiri indirim hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olunan hükümlerin kısmen tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), 12.06.2012 gününde oybirliği ile karar verildi.
