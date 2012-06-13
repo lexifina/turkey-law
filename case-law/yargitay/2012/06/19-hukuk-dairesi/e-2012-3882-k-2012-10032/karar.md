@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3882 E. , 2012/10032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muarazanın men'i davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili su aboneliğinin yapılmasını istemiş, taşınmazın müvekkili tarafından kiralandığını, su aboneliğinin yapılması için davalı idareye müracaat ettiklerini, ancak davalının taşanmazın maliki olan kişi hakkında kaçak su tutanağı düzenlendiğini, bu bedelin ödenmemesi nedeniyle abonelik işlemlerinin yapılamayacağını bildirdiğini ileri sürerek, su aboneliğinin yapılmaması suretiyle oluşturulan muarazanın men'ine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, su abonesi olmak için başvurulan yerde daha önceden kaçak su kullanılmasından dolayı kaçak su tutanağı düzenlendiğini, ... Tarifeler Yönetmeliği gereğince kaçak su kullanımından kaynaklanan borç ödenmeden davacının su aboneliğinin yapılmasının mümkün olmadığını bildirerek, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davacının taşınmazı 01.08.2008 başlangıç tarihli sözleşme ile kiraladığı su aboneliği için davalı idareye müracaat ettiği, davalı idarenin 15.04.2009 tarihli yazısı ile 21.07.2006 tarihinde dava dışı ... hakkında düzenlenen kaçak su tutanağından dolayı davacının talebini reddettiği, ancak bu tutanaktan dolayı davacının sorumlu tutulamayacağı, alacağın hakkında kaçak su tutanağı tutulan dava dışı ...'dan tahsilinin gerektiği gerekçesiyle davanın kabulüne, davacı ile davalı arasında abonelik sözleşmesinin düzenlenmesine, taraflar arasındaki muarazanın men'ine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.06.2012 gününde oybirliğiyle karar verildi.
