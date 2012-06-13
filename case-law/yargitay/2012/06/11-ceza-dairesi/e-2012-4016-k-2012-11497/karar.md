@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/4016 E. , 2012/11497 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında; 5237 sayılı TCK.nun 204/1-3, 43/1, 53. maddeleri gereğince sanığın 3 yıl 20 ay 7 gün hapis cezası ile cezalandırılmasına.
+Sanık ... hakkında; 5237 sayılı TCK.nun 204/1-3, 43/1, 53, 63. maddeleri gereğince sanığın 3 yıl 9 ay hapis cezası ile cezalandırılmasına.
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin tapuda satış işleminin yapıldığı 15.05.1998 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanıkların oluşa uygun ve sübut bulan 765 sayılı TCK.nun 342/2. (5237 sayılı TCK.nun 204/1-3) maddesi kapsamındaki "resmi belgede sahtecilik" suçuna ilişkin olarak suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 102/3, 104/2. maddelerinde gösterilen 15 yıl ve suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK.nun 66/1-d ve 67/4. maddelerinde belirtilen 22,5 yıllık olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleşmediği cihetle, tebliğnamede yazılı kamu davasının dava zamanaşımı nedeniyle düşürülmesi düşüncesine iştirak olunmamıştır,
+Bozma üzerine toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiye lehe Yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen kararda bir isabetsizlik görülmemiş olduğundan sanık ... ve müdafiinin yetersiz gerekçe ile teşdiden ceza verildiğine, sanık ... müdafiinin müvekkilinin suç işleme kastı bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.06.2012 gününde oybirliği ile karar verildi.
