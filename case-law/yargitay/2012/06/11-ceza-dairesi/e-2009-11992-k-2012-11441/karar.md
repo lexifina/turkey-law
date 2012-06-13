@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/11992 E. , 2012/11441 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59/2. maddeleri uyarınca 1 Yıl 8 Ay Hapis Cezası
+
+I-Sanık ... hakkında kurulan hükme yönelen temyiz itirazlarının incelenmesinde:
+Daha önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre,01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca mahkemece 765 sayılı TCK ile 5237 sayılı yasa hükümlerinin denetime olanak verecek şekilde olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenip sonucuna göre hüküm kurulmuş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suçun unsurlarının oluşmadığına, sübutun bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... müdafiinin temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin suçun unsurlarının oluşmadığına, sübutun bulunmadığına, lehe hükümlerin uygulanmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın adli sicil kaydında bulunan yağma suçundan verilen önceki mahkumiyet hükmünün infaz tarihi araştırılıp lehe hükümler içeren 3682 sayılı Adli Sicil Kanunu’nun 8.maddesindeki silinme koşulları araştırılıp, hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince, "hükmün açıklanmasının geri bırakılması'na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 13.06.2012 gününde oybirliğiyle karar verildi.
