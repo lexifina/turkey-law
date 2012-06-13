@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/6874 E. , 2012/10372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 08/11/2004 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 05/10/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun 10. maddesine 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı yasa ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı yasa ile değişik 35/2. maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Davalı ... adına çıkartılan gerekçeli karar ve temyiz dilekçesi tebliğinin bila tebliğ iade edilmesi neticesinde doğrudan Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmıştır. Yukarıda belirtilen düzenlemeler uyarınca davalının mernis adresi tespit edilerek gerekçeli karar ve temyiz dilekçesinin bu adrese usulünce tebliğ edilip temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesine 13/06/2012 gününde oybirliğiyle karar verildi.
