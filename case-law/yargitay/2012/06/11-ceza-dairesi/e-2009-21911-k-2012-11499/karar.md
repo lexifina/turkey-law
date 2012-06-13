@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21911 E. , 2012/11499 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıkların, 765 sayılı Yasanın 342/1, 80. maddelerine göre 2 yıl 4 ay hapis cezası ile cezalandırılmalarına
+
+Sanıkların suç tarihinde sahte olarak düzenledikleri vergi dairesi alındı makbuzlarıyla birlikte başvuru için gerekli diğer belgeleri Bayındırlık ve İskan Bakanlığına ibraz edip müteahhitlik karnesi verilmesi için komisyon kararı alınmasına neden olmaktan ibaret eylemlerinde, 5237 sayılı TCK'nun 43 ve 765 sayılı TCK'nun 80. maddesinde öngörülen zincirleme suçun koşullarının bulunduğu anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozma sonrası toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar müdafilerinin atılı suçun unsurlarının bulunmadığına, lehe hükümlerin uygulanmadığına ilişen ve yerinde görülmeyen yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.06.2012 gününde oybirliği ile karar verildi.
