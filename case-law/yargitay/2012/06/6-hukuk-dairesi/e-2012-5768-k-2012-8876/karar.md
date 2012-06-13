@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2012/5768 E. , 2012/8876 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, dört adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece, ortaklığın satış yoluyla giderilmesine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalının 128 ada 62 parsele yönelik temyiz itirazları yerinde değildir.
+2-Davalının 174 ada 1 ve 3 parsel ile 175 ada 1 parsele yönelik temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etme ve ona satış bedelinden pay vermek mümkün değildir.
+Olayımıza gelince;dava konusu 174 ada 1 ve 3 parsel ile 175 ada 1 parsel nolu taşınmazların tapu kaydının beyanlar hanesinde taşınmaz üzerinde bulunan 5 adet zeytin ağacının taşınmazda paydaş olmayan ...'e ait olduğu belirtilmesine rağmen mahkemece yukarıda belirtilen esaslar dikkate alınmadan tapuda paydaş olmayan muhdesat sahibi ...'e satış bedelinden pay verilmesi doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle davalının 128 ada 62 parsele yönelik temyiz itirazlarının reddi ile hükmün ONANMASINA, 2 nolu bentte yazılı nedenlerle davalının 174 ada 1 ve 3 parsel ile 175 ada 1 nolu parsele yönelik temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 13.06.2012 tarihinde oybirliğiyle karar verildi.
