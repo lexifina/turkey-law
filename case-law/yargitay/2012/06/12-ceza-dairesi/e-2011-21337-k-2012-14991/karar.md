@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/21337 E. , 2012/14991 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 51/1, 51/3. maddeleri gereğince mahkumiyet,
+
+Taksirle öldürme suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde İl Özel İdaresi tarafından ekip başı olarak görevlendirilen sanığın, idareye ait ... ve çalışanlarla birlikte Kayadibi köyüne geldiği, iş makinesi operatörünün görev nedeniyle başka bir yere gittiği sırada, belgesi ve görevi olmadığı halde dökülen asvaltı düzlemek için silindir ile ileri geri manevra yaptığı sırada, okuldan çıkan ve yol içinde yürüyen 2003 doğumlu ölene çarparak ölümüne neden olması şeklinde meydana gelen kaza nedeniyle, soruşturma aşamasında aldırılan 22.12.2009 tarihli üçlü bilirkişi raporunun oluşa ve dosya kapsamına uygun olup sanığın tali kusurlu olduğunun belirlendiği, mahkemece de sanığın sabit olan eylemi nedeniyle cezasının asgari hadden belirlendiği görülmekle tebliğnamedeki, kazanın oluşumuna göre, iş güvenliği uzmanlarından oluşturulacak bilirkişi heyetinden rapor aldırılıp olayda kusuru tespit edilecek sanık veya sanıklar belirlendikten sonra sanıkların hukuki durumunun tespit ve tayini gerektiği yönündeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanığın, kazanın oluşumunda kusurunun bulunmadığına, kazaya yaşı küçük olan ve kendisine gelecek zararı kestiremeden aniden yola çıkan ölenin neden olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 14.06.2012 tarihinde oybirliğiyle karar verildi.
