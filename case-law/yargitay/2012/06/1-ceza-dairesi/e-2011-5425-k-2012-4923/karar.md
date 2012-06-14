@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2011/5425 E. , 2012/4923 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme neden olma, hakaret,
+HÜKÜM : 1) Sanıklar ... ve ...'nın öldürme ve hakaret suçlarından beraatlerine,
+2) Sanık ... için; 5237 sayılı TCK.nun 86/1.maddesi yollaması ile 87/4. maddeleri gereğince 12 yıl hapis cezası. 5237 sayılı TCK.nun 125/1, 125/4. maddeleri gereğince 2 yıl 4 ay hapis cezası ilecezalandırılmasına,
+3) Sanık ... için; 5237 sayılı TCK.nun 86/1.maddesi yollaması ile 87/4, 62/2. maddeleri gereğince 6 yıl 8 ay hapis cezası ile cezalandırılmasına , hakaret suçundan beraatine,
+4) Sanık ... için; 5237 sayılı TCK.nun 86/1.maddesi yollaması ile 87/4,31/3, 62/2.maddeleri gereğince 4 yıl 5 ay 10 gün hapis cezası ile cezalandırılmasına; hakaret suçundan beraatine.
+
+TÜRK MİLLETİ ADINA
+1) Sanık ... hakkında hükmolunan ceza miktarına göre, sanık ...müdafiinin duruşmalı inceleme istemi ile duruşma istemeye yetkisi bulunmayan katılan ... vekilinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2) Sanıklar ... ve ... müdafiilerinin, sanıklar hakkında hakaret suçundan kurulan beraat kararlarına ilişkin gerekçeye yönelik olmayan temyizlerinde hukuki bir yararları bulunmadığından bu suçtan kurulan beraat kararlarının temyiz istemlerinin reddine karar verilmiştir.
+3) Toplanan deliller karar yerinde incelenip, sanık ...'in kasten yaralama sonucu ölüme neden olma ve hakaret, sanıklar ... ve ...'nin kasten yaralama sonucu ölüme neden olmak suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, sanıklar ... ve ... hakkında takdire ilişen cezayı azaltıcı sebebin niteliği, sanık ... hakkında ise takdire ilişen cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar ... ve ... hakkında hakaret, sanıklar ... ve ... hakkında ise kasten yaralama sonucu ölüme neden olma ve hakaret suçlarından elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiilerinin bir nedene dayanmayan, sanık ... müdafiinin sübuta, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye, katılan vekilinin sanıklar ... ve ...'ın suçlarının sübuta erdiğine, sanık ... hakkında tayin olunan cezanın yetersiz olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 14/06/2012 gününde oybirliği ile karar verildi.
