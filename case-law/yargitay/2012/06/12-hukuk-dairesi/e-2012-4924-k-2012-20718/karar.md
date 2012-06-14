@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/4924 E. , 2012/20718 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Büyükçekmece 1. İcra Hukuk Mahkemesi
+TARİHİ : 05/12/2011
+NUMARASI : 2011/279-2011/1352
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+7201 Sayılı Tebligat Kanunu’nun 11, Avukatlık Kanunu’nun 41 ve satış ilanının yapıldığı tarih itibari ile yürürlükte olan HUMK. nun 62 ile 68. maddeleri gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
+Borçlu vekili adına gönderilen satış ilanı tebligat parçasında tebliğ işleminin, 7201 Sayılı Kanunun 21.maddesine göre yapıldığı belirtilmiş ise de, Tebligat Tüzüğünün 28.maddesine uyulmadığı görülmüştür. Tüzüğün anılan maddesine göre, önce muhatabın adreste neden bulunmadığının komşu, kapıcı, yönetici, zabıta amir ve memurları vs. gibi kimselerden sorulması, beyanların tebliğ tutanağına yazılıp altının imzalatılması, imzadan çekinmeleri halinde bu durumun yazılı olarak belirlenip tevsik edilmesi ve daha sonra tebliğ evrakının zabıtaya veya muhtara bırakılması suretiyle tebliğ işleminin tamamlanması gerekir. (HGK.nun 20.12.1993 T. 1993/18-778 E, 1993/876 K. ve 25.01.2006 T. 2005/2- 772 E. 2006/17 K.sayılı kararları).
+Somut olayda, borçlunun vekili aracılığıyla Büyükçekmece 2. İcra Mahkemesi'nin 13.04.2011 tarih ve 2011/138 E.-2008/141 K. sayılı dosyası üzerinden kıymet takdirine itiraz ettiği ve bu kararın icra takip dosyası içinde mevcut olduğu tespit edilmiştir. Bu durumda borçlunun icra takip dosyasında vekil ile temsil edildiği anlaşılmış olmakla, satış ilanının da vekiline tebliği yukarıda açıklanan yasa hükümleri uyarınca zorunludur. Avukat M... P... S... adına çıkartılan tebligatın, muhatap adreste bulunmadığından şerhi verilerek, mahalle muhtarına teslim edilip 2 nolu formülün kapısına yapıştırıldığı ve komşusu U... D...'e haber verildiği, ancak beyan ve imza almadan veya imzadan çekinme durumunu belirlemeden ve muhtar imza ve mührü alınarak tebliğ işlemleri tamamlanmıştır. Bu haliyle yapılan satış ilanı tebliğ işlemi usulsüzdür.
+O halde, mahkemece şikayetin kabul edilerek ihalenin feshine karar verilmesi gerekirken tebligatın usulüne uygun olduğundan bahisle istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/06/2012 gününde oybirliğiyle karar verildi.
