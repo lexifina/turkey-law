@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5686 E. , 2012/6839 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanıklar ..., ..., ... ile ...'un yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... 1. Asliye Ceza Mahkemesinden verilen 09.09.2008 gün ve 2008/289 Esas, 2008/543 Karar sayılı hükümlerin Yargıtayca incelenmesi katılan vekili ve sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı ... Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, katılan vekili ve sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.06.2012 tarihinde oybirliğiyle karar verildi.
