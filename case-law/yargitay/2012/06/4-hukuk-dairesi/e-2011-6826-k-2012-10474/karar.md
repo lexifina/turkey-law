@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/6826 E. , 2012/10474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 12/06/2006 gününde verilen dilekçe ile trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/04/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir
+2-Davalının diğer temyiz itirazına gelince;
+Dava destekleri trafik kazasında ölen davacıların maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Davacıların destek zararı tespit edilirken; dava dışı sigorta şirketi tarafından yapılan ödemelerin usulünce güncellendikten sonra hesaplanan destek zararından mahsup edilmesi gerekir. Oysa hesap bilirkişisi, sigorta şirketinin 16.02.2007 tarihinde davacılara ödediği 9.282 TL'yi, ödeme tarihinden raporun düzenlendiği 10.11.2009 tarihine kadar geçen süre için yasal faiz üzerinden güncellenmeden, destek zararından mahsup etmiştir. Şu durumda yapılması gereken sigorta şirketi tarafından yapılan ödemenin, ödeme tarihinden hükme esas alınan rapor tarihine kadar güncellenmesi sonucu çıkan miktarın, destek zararından mahsup edilmesidir.
+Mahkemece eksik incelemeye dayalı bilirkişi raporuna istinaden karar verilmesi doğru bulunmamış ve kararın bu yönden davalı yararına bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenle reddine ve temyiz eden davalı ...'tan peşin alınan harcın istek halinde geri verilmesine 14/06/2012 gününde oybirliğiyle karar verildi.
