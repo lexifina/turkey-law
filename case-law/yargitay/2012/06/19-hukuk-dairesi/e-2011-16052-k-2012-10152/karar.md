@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2011/16052 E. , 2012/10152 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek.Av.... ile davalı vek.Av....'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle taraflar arasındaki akdi ilişkinin bilirkişi raporu ile belirlendiği şekilde 323.500 kg malın ayıplı olduğunun anlaşılmasına göre. davalı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacılar yararına takdir edilen 900 TL. duruşma vekalet ücretinin davalıdan alınarak davacılara ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.06.2012 gününde oybirliğiyle karar verildi.
