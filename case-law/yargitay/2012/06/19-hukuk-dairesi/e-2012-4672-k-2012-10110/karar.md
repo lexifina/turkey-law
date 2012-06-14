@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4672 E. , 2012/10110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, inşaat aboneliğinde kulanılan su sayacının davalı kurum elemanlarınca söküldüğü esnada düzenlenen tutanakla, devlet mühür telinin ve devlet mührünün sağlam olarak teslim edilmiş olduğunun belirtilmiş olmasına rağmen, sonradan yapılan ve yaptırılan incelemelerde kurşuna müdahale edildiğinin tespit edildiği iddiası ile düzenlenen cezalı su bedelinden borçlu olunmadığının tespiti ile ihtirazi kayıtla ödenen tutardan normal tüketim bedelinin düşümü ile kalan tutarın istirdatı istemine ilişkindir.
+Davalı vekili, sökülen sayacın devlet mührüne müdahale edildiğinin Sanayi Bakanlığı ... İl Müdürlüğü Ölçüler Ve Ayarlar Şube Müdürlüğü raporuyla belirlendiğini, tahakkukun yönetmeliğe uygun olduğunu bildirerek, davanın reddini istemiştir.
+Mahkemece, iddia savunma, sayaç söküm tutanağı bilirkişi raporu, toplanan delilere göre; tutanak kapsamından, inşaatın bitmesi sebebiyle sökülen sayacın sağlam teslim alındığı, sayaça müdahale edilmediği, davacının kaçak su kullandığının ispatlanamadığı, davacıdan 10.933,73 TL fazla tahsilat yapılmış olduğu gerekçesiyle davanın kabulüne, davacının kaçak su tutanağı nedeniyle tahakkuk ettirilen 10.933,73 TL'den borçlu olmadığından bu tutarın ödeme tarihi olan 29.01.2010 tarihinden işleyecek yasal faizi ile davalıdan alınıp, davacıya ödenmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 14.06.2012 gününde oybirliğiyle karar verildi.
