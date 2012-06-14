@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/16149 E. , 2012/10178 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı karar ittihazına yer olmadığına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin cari hesap alacağını tahsil için giriştiği icra takibine davalının haksız olarak itiraz ettiğini iddia ederek, itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmişitir.
+Davalı vekili cevabında, müvekkili şirketin davacıya borcu bulunmadığını savunarak, davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece, davacı tarafından itirazın iptali ve takibin devamına karar verilmesini talep edilmiş ise de, ... İcra Müdürlüğünün 2006/1935 Esas sayılı dosyasının dava tarihi 26.08.2009 tarihinden önce 25.09.2007 tarihinde İİK 78,106,110. maddeleri gereğince işlemden kaldırılmasına karar verildiğinden karar ittihazına yer olmadığına karar vermek gerektiği gerekçesiyle karar ittihazına yer olmadığına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı tarafından ... İcra Dairesinin 2006/4353 esas sayılı dosyasında takibe geçilmiş itiraz üzerine süresinde itirazın iptali davası açılmıştır. İcra takibine itirazın, alacaklıya tebliğinden itibaren 1 yıl içinde İİK'nun 67. maddesi uyarınca itirazın iptali davası açıldığına göre, icra dosyasının takipsiz bırakıldığı gerekçesiyle işlemden kaldırılması mümkün değildir. İtirazın iptali davasına bakan mahkemece bu husus re'sen gözetilir. Zira, itirazın iptali davası genel hükümlere göre görülen bir dava olup, icra dosyasının geçerliliğini koruyup, korumadığı dikkate alınarak itirazın iptali davası karara bağlanmaktadır. Mahkemece, bu yönler gözetilerek davacının, takip tarihi itibariyle alacaklı olup, olmadığı üzerinde durulup, toplanan tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken yazılı gerekçe ile karar ittihazına yer olmadığına şeklinde hüküm kurulması isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.06.2012 gününde oybirliğiyle karar verildi.
