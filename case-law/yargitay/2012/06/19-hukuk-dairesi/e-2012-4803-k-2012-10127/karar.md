@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4803 E. , 2012/10127 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ihtiyati haciz kararının kaldırılması talebinin incelenmesi sonunda kararda yazılı nedenlerden dolayı talebin reddine yönelik olarak verilen kararın süresi içinde ihtiyati hacize itiraz eden vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+İhtiyati haciz isteyen banka vekili, asıl borçlu ... ile imzalanan ve kullandırılan kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olan borçlu aleyhine ihtiyati haciz talebinde bulunulması üzerine mahkemece 09/01/2012 tarihinde ihtiyati haciz kararı verilmesiyle bu karara karşı borçlu ... vekili, alacağın ipotekle teminat altına alındığını, ayrıca ihtiyati haciz talebinde sözleşmenin tamamı ile ihtarname ve hesap özetinin ibraz edilmediğini belirterek ihtiyati haciz kararının kaldırılmasını talep ederek, itirazda bulunmuştur.
+Mahkemece, ihtiyati haciz kararına dayanak kredi sözleşmesinde borçlunun ... olduğu, ihtiyati hacze itiraz eden ...'nin müşterek borçlu ve müteselsil kefil olup, mevcut ipoteğin kefilin borcunu kapsamadığı, borcun muacceliyeti açısından ise hesabın kat edilerek ihtarın gönderildiğinin itiraz aşamasında sunulan belgelerden anlaşıldığı gerekçeleriyle ihtiyati haciz kararına itirazın reddine karar verilmiş, hüküm itiraz eden vekilince temyiz edilmiştir.
+Müteselsil kefil, ipotek vermiş ise ipoteğin kendi kefalet borcunu da teminat kapsamına alması halinde, müteselsil kefil aleyhine ihtiyati haciz istenemez. Somut olayda ... kendi kefaletinin ve asıl borçlunun asaleten ve kefaleten borçları için ipotek vermiş olup ipotek veren müteselsil kefil aleyhine ihtiyati haciz kararı verilmesi yerinde değildir. Mahkemece, bu yönler gözetilerek ihtiyati hacze itirazın kabulü gerekirken, yazılı gerekçe ile talebinin reddinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.06.2012 gününde oybirliğiyle karar verildi.
