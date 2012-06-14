@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9921 E. , 2012/11592 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1, 80, 59/2. maddeleri uyarınca kazanılmış hak gözetilerek 1 yıl 7 ay 10 gün hp, vekalet ücreti.
+
+Sanığın sahte çek keşide edip kullandığı iddia edilmiş ise de, kovuşturma aşamasında çeklerin sahte olmadığını, kendisinin keşide etmiş olabileceğini, zaman kazanmak için borca ve imzaya itiraz ettiğini savunması, sanığın bu savunmasının haklarında verilen beraat hükmü kesinleşen ... ve ... tarafından da doğrulanması, Grafoloji ve sahtecilik uzmanı bilirkişi raporunda, suça konu çeklerin ön yüzündeki imza ve yazılar ile sanığın imza ve yazıları arasında benzerlikler bulunduğunu belirtmesi, Bozova Noterliğince düzenlenen 22.12.1999 gün ve 2584 yevmiye numaralı vekaletnameyle ...'nin, 21.12.1999 tarih ve 2577 yevmiye numaralı vekaletnameyle ise ...'nin, çek keşide etmeye, çekleri imza ederek dilediği kadar miktar yazıp imza edip kendilerini borçlandırmaya yetkili olmak üzere sanık ...'yi vekil olarak atadıkları ve olay tarihi itibariyle de bu vekalet ilişkisinin devam ettiğinin anlaşılması karşısında; atılı suçun yasal unsurlarının ne şekilde oluştuğu karar yerinde açıklanıp tartışılmadan yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.06.2012 gününde oybirliğiyle karar verildi.
