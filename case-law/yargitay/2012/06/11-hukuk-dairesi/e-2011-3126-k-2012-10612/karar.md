@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/3126 E. , 2012/10612 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 15/12/2010 tarih ve 2010/123-2010/543 sayılı kararın Yargıtayca incelenmesi davalı TPE vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, “Red Bull Energy Drink+şekil” ve “Şekil” markalarının müvekkili şirket adına tescilli olduğunu, davalı şirketin “Piranha Energy Drink+şekil” ibaresinin 32. sınıfta tescili için TPE'ye başvurduğunu, müvekkilinin başvuruya yaptığı itirazın TPE-YİDK tarafından nihai olarak reddedildiğini, davalının ibaresinin tescilinin 556 sayılı KHK'nin 8/1-b maddesine aykırı bulunduğunu, davalı şirketin müvekkili şirketin markasının tanınmışlığından haksız yarar sağlayacağını ileri sürerek, TPE-YİDK'nun kararının iptaline, davalı markasının hükümsüzlüğünün tespiti ile markalar sicilinden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, davacı markaları ile davalı şirket markasının 556 sayılı KHK'nin 8/1-b maddesi anlamında benzer olmadığını savunarak davanın reddini istemiştir.
+Davalı şirket davaya cevap vermemiştir.
+Mahkemece, tüm dosya kapsamı, toplanan deliller ve alınan bilirkişi raporu doğrultusunda, iptali istenen YİDK kararının 556 sayılı KHK'nin 8/1-b ve 8/4 hükümleri karşısında doğru bulunmadığı gerekçesiyle davanın kabulü ile TPE-YİDK kararının iptaline ve davaya konu marka başvurusu hükümden düştüğünden hükümsüzlük istemli dava hakkında karar vermeye yer olmadığına karar verilmiştir.
+Kararı, davalı TPE vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı TPE vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPE vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz eden davalı TPE'den alınmasına, 14/06/2012 tarihinde oybirliğiyle karar verildi.
