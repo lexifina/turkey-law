@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1330 E. , 2012/6780 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Asliye Ceza Mahkemesinden verilen 06.05.2009 gün ve 2008/461 Esas, 2009/156 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı ... Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Onaylı nüfus kayıt örneğine göre 16 yaş içerisinde bulunduğu 11.02.2009 tarihli oturumda sanıktan şikâyetçi olmadığını ve kamu davasına katılmak istemediğini bildiren mağdureye, CMK.nın 234/2. maddesi uyarınca görevlendirilen vekilin temyize ... bulunmadığından, mağdure vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 14.06.2012 tarihinde oybirliğiyle karar verildi.
