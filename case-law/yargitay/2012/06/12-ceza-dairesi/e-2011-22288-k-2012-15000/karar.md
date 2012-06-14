@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2011/22288 E. , 2012/15000 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 98/1, 53/1, 63, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme ve yardım yükümlülüğünü yerine getirmeme suçlarından, sanık hakkında kurulan mahkumiyet hükmü sanık müdafii ve Üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Yardım yükümlülüğünü yerine getirmeme suçundan kurulan hükme yönelik temyiz incelemesinde;
+Her ne kadar, sanığın trafik kazası sonucu yaralanan kişinin bir an önce tedavi edilmesini sağlama konusunda yardım yükümlülüğü mevcut ise de, dosya kapsamına göre, sanığın ölene çarptıktan sonra olayın oluşu nedeniyle şoka girdiği bu nedenle bir süre yavaşlayıp durmayarak kaza yerini terk ettiği, bu sırada olay yerinden geçmekte olan tanık ...ve arkadaşlarının hemen ölenin yanına gelerek ambulans çağırıp öleni hastaneye gönderdikleri, buna rağmen ölümün vuku bulduğu, sanığın da aynı gün jandarma tarafından yakalandığı şeklinde gerçekleşen olayda, sanığın gerçekleşen eyleminin 2918 sayılı Karayolları Trafik Kanununun 82. maddesinde, “Trafik Kazalarında Yükümlülük” başlığı altında düzenlenen idari para cezasını gerektirir kabahat olarak kabulü gerekirken, 5237 sayılı TCK'nın 98. maddesinde tanımlanan ve unsurları itibariyle oluşmayan yardım veya bildirim yükümlülüğünün yerine getirilmemesi suçundan sanığın mahkumiyetine karar verilmesi,
+2- Taksirle öldürme suçundan kurulan hükme yönelik temyize gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura ve sair nedenlere ilişkin diğer temyiz itirazlarının reddine, ancak;
+a) Sanık hakkında, hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin değerlendirmenin, katılma ve tazminat talebinden vazgeçilmiş ve önceki hükmün kesinleşmemiş olması karşısında, duruşmalı ve yargılama sırasında yapılması gerekirken bu durumun gözardı edilerek, dosyadan el çekildiği ve hüküm temyiz edildiği halde, dosyanın temyiz incelemesine gönderilmeden önce resen ele alınarak ek karar ile CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+b) 5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı, sanık müdafinin ve Üst Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14.06.2012 tarihinde oybirliğiyle karar verildi.
