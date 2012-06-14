@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/1310 E. , 2012/4611 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi asli müdahil ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, muhtesat aidiyetinin tespiti istemine ilişkindir.
+1-Davacılar, babaları Mehmet Büyükleyla adına kayıtlı icra takibine konu ... Köyü 93 parsel sayılı taşınmaz üzerinde bulunan 4 katlı binanın iyi niyetle kendileri tarafından yapıldığını ileri sürerek binanın aidiyetinin tespitine karar verilmesini istemişler, mahkemece davanın kabulüne karar verilmiş; hüküm, asli müdahil ... tarafından temyiz edilmiştir.
+Hükmü temyiz eden alacaklı müdahil ... harcını yatırarak davalılar yanında asli müdahil olarak davaya katıldığı ve bu nedenle hukuki yararı bulunduğundan müdahilin temyiz isteminin reddine ilişkin karar doğru görülmemekle bu yöne ilişen temyiz itirazının kabulüyle mahkemenin 26.07.2011 günlü 2007/230-2009/191 E.K. sayılı ek kararının ortadan kaldırılmasına,
+2-Müdahil ...'nin esasa yönelik temyiz itirazlarının incelemesine gelince,tapuda kayıtlı ve taraflar arasında icra takibine konu olduğu belirlenen 93 parsel sayılı taşınmaz üzerinde bulunan ve bina niteliğindeki muhtesatın davacılar tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre asli müdahil ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 14.06.2012 gününde oybirliği ile karar verildi.
