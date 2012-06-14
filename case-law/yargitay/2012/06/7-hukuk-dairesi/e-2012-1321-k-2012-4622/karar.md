@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1321 E. , 2012/4622 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, muhdesat aidiyetinin tespiti istemine ilişkindir.
+Tapuda kayıtlı taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen dava ve temyize konu muhdesatın davacı tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı tarafın sair temyiz itirazları yerinde değildir. Ne varki, davaya konu muhdesatın kadastro tespitinden sonra meydana getirilmiş olması nedeniyle tapu kütüğünün beyanlar hanesinde gösterilmesine, bir başka deyişle şerh edilmesine yasal olanak yok isede bu yanılgı yargılamanın tekrarını gerektirmediğinden hüküm fıkrasının (1) numaralı bendindeki “...tespiti ile bu hususun tapuya şerh verilmesine” sözlerinin hüküm yerinden çıkarılmasına, yerine “...tespitine...” sözünün yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 14.06.2012 gününde oybirliği ile karar verildi.
