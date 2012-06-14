@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/7314 E. , 2012/11631 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin 31.12.2000 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I-Sanık ... hakkında mahkemenin daha önce 12.04.2007 gün ve 135/90 sayılı ilamı ile kurulan beraat hükmü Dairemizin 02.06.2008 gün ve 6686/5545 sayılı kararı ile onanarak kesinleştiği, temyiz talebine konu 31.10.2008 gün ve 318/334 sayılı kararda da adı geçen sanık bakımından yeni bir hüküm kurulmadığı anlaşılmakla; katılan vekilinin sanık ... yönünden konusu olmayan temyiz inceleme isteminin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK'nun 317. maddeleri uyarınca istem gibi REDDİNE,
+II-5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanıklar ..., ..., ... ve ...’ya yüklenen 2000 takvim yılında “sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 31.12.2000 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ve sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.06.2012 gününde oybirliğiyle karar verildi.
