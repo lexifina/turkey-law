@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6717 E. , 2012/4591 K.
+
+"İçtihat Metni"
+Davacı ... bayii Mehmet kızı Ummahan Yavuz adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanması, tespit edilen taşınmazlar varsa sözü edilen taşınmazların kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı belgelerin, davalı iseler dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.06.2012 gününde oybirliği ile karar verildi.
