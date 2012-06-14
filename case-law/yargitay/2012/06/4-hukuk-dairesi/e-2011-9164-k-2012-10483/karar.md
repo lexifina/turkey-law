@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/9164 E. , 2012/10483 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... Belediye Başkanlığı vd. aleyhine 28/05/2006 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 17/05/2011 günlü kararın Yargıtay’ca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, trafik kazası nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece davanın kabulüne karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
+Dosya kapsamından dava konusu olayla ilgili olarak davalılardan ... hakkında Trabzon Asliye Ceza Mahkemesi'nin 2006/218 Esas 2008/111 Karar sayılı dosyası ile kamu davası açıldığı ve yapılan yargılama sonucunda davalı sanığın kırmızı ışıkta geçtiği kabul edilerek bilinçli taksirle insan öldürmek suçundan cezalandırılmasına karar verildiği ancak kararın temyiz aşamasında olduğu, henüz kesinleşmediği anlaşılmaktadır. Her ne kadar Borçlar Kanunu'nun 53. maddesi gereğince ceza mahkemesince verilen beraat kararı hukuk hakimini bağlamamakta ise de, ceza mahkemesince belirlenecek olgular hukuk hakimini bağlayacağından ceza mahkemesi dosyasının kesinleşmesi beklenerek varılacak sonuca göre hüküm kurmak gerekir. Bu yön gözetilmeden eksik inceleme ile davanın kabulüne dair verilen karar doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 14/06/2012 gününde oybirliğiyle karar verildi.
