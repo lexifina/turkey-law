@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/8048 E. , 2012/10470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı T.C. Başbakanlık TOKİ Başkanlığı vekili Avukat ..... tarafından, davalı .... aleyhine 28/09/2010 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; esas hakkında hüküm kurulmasına yer olmadığına dair verilen 23/12/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, menfi tespit istemine ilişkindir. Yerel mahkemece esas hakkında hüküm verilmesine yer olmadığına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı, icra dosyası üzerinden gönderilen üçüncü haciz ihbarnamesinin usul ve yasaya aykırı olduğunu beyanla, borçlu bulunmadığının tespiti ile davalının %40 tazminatla sorumlu tutulmasına karar verilmesini talep etmiştir.
+Davalı, icra dosyasında yapılan işlemde herhangi bir kusuru olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, aynı taleple icra hakimliğine de başvurulduğu ve karar verildiği gerekçesiyle esas hakkında hüküm verilmesine yer olmadığına karar verilmiştir.
+Dosya kapsamından; davacı vekiline yapılan duruşma gün ve saatini bildirir davetiye tebliğinin hatalı olduğu anlaşılmaktadır. Şöyle ki; dava tensip zaptında duruşma günü 23.12.2010, saati 10.00 olarak belirlenmiş, dosyadaki tebligat parçasında da duruşma saati, 10.00 yazarken, davacı vekiline çıkartılan tebligata tensip zaptı sureti eklenmemiş ve tebligatın davacı vekilinde kalan parçasında duruşma günü aynı iken saati 12.00 olarak belirtilmiştir. Dosyada ilk celse davacı asıl ya da vekili katılmaksızın karar verilmiştir. Bu durum, davacı tarafın yargılamaya katılma ve temsil hakkını dolayısı ile iddia ve savunma hakkını kısıtlar mahiyette olduğundan usul ve yasaya aykırı kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 14/06/2012 gününde oybirliğiyle karar verildi.
