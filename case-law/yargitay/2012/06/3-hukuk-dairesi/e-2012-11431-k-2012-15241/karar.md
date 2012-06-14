@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/11431 E. , 2012/15241 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2.400,00 TL alacak için itirazın iptali inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın 1.500,00 TL için kısmen kabulü cihetine gidilmiş, hüküm davalı ve katılma yoluyla davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1- Davalı yönünden;5219 ve 5236 sayılı yasalar ile HUMK. nun 427.maddesinde öngörülen kesinlik sınırı 01.01.2011 tarihinden itibaren 1.540 TL. ye çıkarılmıştır.Hüküm, karar tarihi itibariyle kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kurulu uyarınca Yargıtay'ca da temyiz isteminin reddine karar verilebilir.Yukarıda açıklanan nedenlerle temyiz isteminin REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine,
+2- Katılma yoluyla temyiz eden davacı yönünden;Davacı vekili, hükmü tebliğden sonraki on gün içinde temyiz etmeyip, karşı tarafın temyiz dilekçesine verdiği cevapla birlikte (katılma yoluyla) temyiz etmiştir.Ancak; katılma yoluyla temyiz hakkı, asıl temyiz talebine sıkı sıkıya bağlı bir hak olup, diğer tarafın asıl temyiz dilekçesinin normal temyiz süresi içerisinde ve kendisi yönünden temyizi kabil bir karara karşı verilmiş olması koşulu ile sınırlandırılmıştır.Karşı tarafın temyiz itirazı yukarıda belirtildiği üzere reddedilmiştir. Bu nedenle davalı vekilinin katılma yoluyla temyiz isteminin de REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine,14/06/2012 tarihinde oybirliğiyle karar verildi.
