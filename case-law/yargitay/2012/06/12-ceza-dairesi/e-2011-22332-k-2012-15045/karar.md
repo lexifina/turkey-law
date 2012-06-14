@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/22332 E. , 2012/15045 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin cezanın ertelenmesi gerektiğine ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Sanığa neticeten verilen 150 gün karşılığı adli para cezasının miktar olarak paraya çevrilirken kanuni dayanağı olan 5237 sayılı TCK'nın 50/2. maddesinin gösterilmemesi,
+2- Sanığa yüklenen suçun taksirli suç olmasına karşın sanığa verilen cezanın miktarı belirlenirken suçun niteliğiyle uyuşmayacak şekilde sanığın kastının ağırlığı, amacı ve saikinden bahsedilmesi,
+3- 5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği gözetilmeden, mahkemece sanığın yargılama sürecindeki gözlenen davranışlarından dolayı cezasından 5237 sayılı TCK'nın 62. maddesi gereğince indirim yapıldığı halde; sanığın olumlu kişilik özelliklerine, yargılama sürecindeki davranışlarına, olayın oluş şekli ve sonuçlarına, dosya kapsamına uygun düşmeyen, “suçu işledikten sonra yargılama sürecindeki gözlemlenen tutum ve davranışları nedeniyle sanığın pişmanlık duyduğu ye tekrar suç işlemeyeceği konusunda mahkememizde kanaat oluşmadığından ” şeklindeki yetersiz ve çelişik gerekçe ile sanık hakkında 5271 sayılı CMK’nın 5728 sayılı Kanunun 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanmamasına karar verilmesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14.06.2012 tarihinde oybirliği ile karar verildi.
