@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/17582 E. , 2012/11713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : 5237 sayılı Yasanın 245/1, 43, 52. maddeleri gereğince 4 yıl 8 ay hapis ve 12000 YTL adli para cezası, güvenlik tedbiri
+
+İddianame içeriğine göre; sanık hakkında hırsızlık suçundan açılan kamu davası hakkında hüküm kurulması olanaklı görülmüştür.
+Yargıtay Ceza Genel Kurulunun 12.12.2006 gün ve 301/296 sayılı kararında da açıklandığı üzere; “belli hakları kullanmaktan yoksun bırakılma” başlığı altında yeni sistemde güvenlik tedbiri olarak düzenlenmiş bulunan ve hapis cezasına mahkûmiyetin yasal sonucu olan hak mahrumiyetleri kararda gösterilmemiş olsa bile kazanılmış hakka konu olamayacağından, 5237 sayılı TCK'nun 53. maddesinin infaz sırasında dikkate alınması mümkün görülmüştür.
+Sanığın katılanın oğlunun kullanımında olan ek kredi kartını ele geçirip şifresini öğrendikten sonra para çektiği iddia edilerek açılan kamu davasında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla, öncelikle kartın şifresini öğrenmek için banka görevlisiyle telefonda yapılan görüşmenin ses kayıtlarının getirtilerek sanığa ait olup olmadığının tespit edilmesi, temin edilemediği taktirde ses kaydını dinlediğini iddia eden katılandan sorulması yine sanığın bankayı aradığı telefon numarası ile kullandığı cep telefonu numaralarının araştırılarak suç tarihlerindeki baz istasyonu bilgilerinin ilgili kurumdan istenmesi ve alışveriş yapılan tarihlerde o şehirlerde bulunup bulunmadığının belirlenmesi toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken yazılı şekilde eksik inceleme ile mahkumiyet kararı verilmesi,
+Yasaya aykırı sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14.06.2012 gününde oybirliğiyle karar verildi.
