@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6345 E. , 2012/6777 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar Nedim Barık ve ...'in yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle Patnos Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Patnos Asliye Ceza Mahkemesinin 27/01/2012 gün ve 2012/67 E. 2012/33 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/06/2012 tarihinde oybirliğiyle karar verildi.
