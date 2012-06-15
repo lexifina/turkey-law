@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/4671 E. , 2012/10654 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 8. Asliye Ticaret Mahkemesi’nce verilen 08/12/2010 tarih ve 2009/124-2010/639 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillerinden ...'in oğlu, diğerlerinin kardeşi olan ...'in 10/01/2009 tarihinde yolcu olarak davalıya ait Adapazarı Ekspresi'ne binerken, trenin hiçbir uyarı vermeden ve kapılarını kapatmadan hareket etmesi neticesinde tren ile peron arasındaki boşluğa düşerek feci şekilde hayatını kaybettiğini, müvekkili ...'in kendisine bakan çocuğunu kaybettiği, diğer müvekkillerinin de kardeşlerini kaybettikleri için büyük acı yaşadıklarını ileri sürerek toplam 111.000 TL maddi ve manevi tazminatın tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin kusuru bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davacılardan ...'in oğlu, diğerlerinin kardeşi olan ...'in 10/01/2009 tarihinde yolcu olarak davalıya ait Adapazarı Ekspresi'ne binmek isterken tren ile peron arasındaki boşluğa düşerek hayatını kaybettiği, olayda davacılardan ...'in desteğini kaybettiği, davacıların oğlu ve kardeşlerini kaybetmeleri neticesinde duygusal anlamda acı duydukları, meydana gelen kazada davalının %20 oranında kusurlu bulunduğu ve bu oranda sorumlu bulunduğu gerekçesiyle 4.841,54 TL maddi tazminatın davalıdan alınarak davacı ...'e verilmesine ve davacı ... için 15.000 TL ile diğer davacılar için 5.000'er TL manevi tazminatın davalıdan alınarak davacıya verilmesine, miktarlara avans faizi uygulanmasına karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15/06/2012 tarihinde oybirliğiyle karar verildi.
