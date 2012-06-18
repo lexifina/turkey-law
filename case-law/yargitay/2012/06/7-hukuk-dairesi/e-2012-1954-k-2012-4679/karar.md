@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1954 E. , 2012/4679 K.
+
+"İçtihat Metni"
+1-Davalı ... mirasçılarına mahkeme hükmünün usulüne uygun tebliğ edilmediği anlaşılmaktadır. 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+2-Adına tescil kararı verilen davalı ... ile mirasçıları adlarına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu sicil Müdürlüğü ve Hukuk Yazı İşleri Müdürlüğünden ayrı ayrı sorulup saptanması, tespit edilen taşınmazlar varsa sözü edilen taşınmazların tespit tutanakları ve dayanak kayıtları, davalı iseler dava dosyalarının getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.06.2012 gününde oybirliği ile karar verildi.
