@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/12611 E. , 2012/15424 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalı ...Ş. aralarındaki itirazın iptali davasına dair ... 4. Ticaret Hukuk Mahkemesinden verilen 06/042011 günlü ve 2009/234 E.- 2011/150 K. sayılı hükmün Onanması hakkında dairece verilen 29/02/2012 günlü ve 2012/517 E.- 2012/5308 K. sayılı ilama karşı davalı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava edilip sonuca bağlanan uyuşmazlık konusu 8.872 TL den ibarettir.HUMK.nun 5219 ve 5236 sayılı kanunlarla değişen 440/III-1. maddesine göre 10.300 TL den az olan davalara ait hükümlerin onanması ya da bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltilmesi yoluna gidilemez.Yukarıda gösterilen nedenlerden dolayı düzeltme dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde düzeltme isteyene iadesine 18/06/2012 gününde oybirliğiyle karar verildi.
