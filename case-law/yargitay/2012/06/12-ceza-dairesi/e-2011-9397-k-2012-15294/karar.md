@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/9397 E. , 2012/15294 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62/1, 53, 58. maddeleri uyarınca mahkukiyet.
+
+2863 Sayılı Kanuna Aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... adına katılma talebinde bulunulduğu ve katılma kararı bu yöndeki dilekçeye istinaden verildiği halde, gerekçeli karar başlığında Kültür ve Turizm İl Müdürlüğü'nün katılan olarak gösterilmesi, yine davaya konu eserin, sanığın evinde 13/12/2007 tarihinde yapılan aramada ele geçirildiği gözetilmeksizin, gerekçeli karar başlığında suç tarihinin 14/12/2007 şeklinde gösterilmesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun yasal unsurlarının oluşmadığına, hakkında lehe kanun maddelerinin uygulanmadığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK' nın 53/3 maddesi uyarınca, aynı Kanunun 53/1-c maddesinde belirtilen kişisel hak yoksunluğunun, sadece kendi alt soyu üzerindeki yetkileri bakımından koşullu salıverilme tarihine kadar uygulanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının dördüncü paragrafında yer alan 5237 sayılı TCK'nın 53/1-c maddesine ilişkin bölümün hükümden çıkarılarak yerine “5237 sayılı TCK'nın 53/1-c maddesinde yer alan haklardan sadece kendi alt soyu üzerindeki yetkileri bakımından koşullu salıverilme tarihine kadar yoksun bırakılmasına” cümlesinin eklenmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18/06/2012 tarihinde oybirliğiyle karar verildi.
