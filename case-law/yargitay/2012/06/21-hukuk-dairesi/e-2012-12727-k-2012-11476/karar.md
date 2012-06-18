@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2012/12727 E. , 2012/11476 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin iş bölümü alanı, 9.2.2011 gün ve 6110 sayılı Yasa'nın 8.maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14.maddesi gereğince Yargıtay Büyük Genel Kurulu'nun 9.2.2012 gün ve 2012/1 sayılı kararı ile belirlenmiştir.
+Sulh Hukuk Mahkemesinden verilen inceleme konusu karar, istirdata ilişkin olup belirgin şekilde Dairemizin iş bölümü alanı dışında bulunmakta ve niteliği bakımından Yargıtay 3. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 3. Hukuk Dairesine GÖNDERİLMESİNE, 18.06.2012 gününde oybirliği ile karar verildi.
