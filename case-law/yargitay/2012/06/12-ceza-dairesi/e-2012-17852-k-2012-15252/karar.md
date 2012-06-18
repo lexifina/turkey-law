@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/17852 E. , 2012/15252 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1, 59/2, 40, 2918 sayılı Kanunun 118/5. maddeleri gereğince mahkumiyet,
+
+Taksirle öldürme suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılanlar vekili ve üst Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleme yapıldığına, sanık lehine hükümlerin uygulanmadığına, katılan vekilinin sanık hakkında takdiri indirim nedeninin uygulanmaması gerektiğine, Üst Cumhuriyet Savcısının ise teştiden ceza uygulanırken yeterli gerekçe gösterilmediğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hüküm kurulurken TCK’nın 455/1. maddesince temel adli para cezasının 5252 sayılı Kanunun 5. maddesi gereğince 450 TL'den fazla olamayacağının ve sanığın sürücü belgesinin 2918 sayılı Kanunun 118. maddesi gereğince 1 yıldan fazla geri alınamayacağı, aynı kanunun 119. maddesi eklenmesi suretiyle geri alınabileceğinin gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,sanığın TCK'nın 455/1. maddesi gereğince hapis cezasının yanında verilen 489 TL adli para cezası cümlesinden “489” ibaresinin çıkarılıp, 450 TL ibaresinin eklenmesine, sanık hakkında 59/2. maddesi gereğince 1/6 oranında indirim yapılarak 375 TL adli para cezası ile cezalandırılmasına, 2918 sayılı Kanunun 118. maddesinin yanına 119. maddesi ibaresi eklenmek suretiyle sürücü belgesinin 2 yıl süre ile geri alınmasına, hükümdeki sair hususların aynen bırakılarak hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 18.06.2012 tarihinde oybirliğiyle karar verildi.
