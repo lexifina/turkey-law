@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5927 E. , 2012/7391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili ile davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılar ..., ..., ..., ..., ..., ..., ..., ... ve ...'a gerekçeli kararın tebliğine dair tebligat parçasına dosyada rastlanmamıştır. Mahkeme kararının adı geçen davalılara tebliğine ilişkin tebliğ kağıdının dosyaya konulması ya da kayıtlara göre tebliğ günü saptanarak bildirilmesi, mahkeme kararı tebliğ edilmemiş ise tebliğ edilerek temyiz süresinin beklenmesinden,
+2-02.11.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 662 Sayılı Kanun Hükmünde Kararnamenin 58. maddesi ile “10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümüne "42) ..." sırası eklenmiştir” hükmü getirilmiştir. Yapılan bu düzenleme ile özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğünün, 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilerek ve HUMK'nun 2494 sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası hükmü uyarınca gerekli tebligat yapılarak, davacı taraftan alınması gereken temyiz harcının alınmasından,
+3-Davalı vekili mahkeme kararını davacı vekilinin temyiz dilekçesinin tebliği üzerine temyiz etmiş ise de, ödenmesi gereken harcın alındığına dair belge dosyasında bulunmamaktadır.
+Mahkeme kararını temyiz eden davalı vekilinden harç alınmışsa buna ait belgenin dosyasına konulması ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, temyiz harcı alınmamışsa HUMK.nun 2494 Sayılı Kanun ile değiştirilen 434. maddesinin üçüncü fıkrası uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanmasından,
+4-Davalı vekilinin temyiz dilekçesinin davacı vekiline tebliğ edilerek cevap süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.06.2012 gününde oybirliğiyle karar verildi.
