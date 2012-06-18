@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/6206 E. , 2012/20935 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 12. İcra Hukuk Mahkemesi
+TARİHİ : 26/01/2012
+NUMARASI : 2011/910-2012/78
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Kanun'un 9. maddesi ile değişik 7201 Sayılı Tebligat Kanunu'nun 35. maddesinde; "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır. Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır" düzenlemesi getirilmiştir.
+Somut olayda, borçlu aleyhinde 08.10.2010 tarihinde ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatıldığı, Vergi Dairesi Müdürlüğünce bildirilen adrese gönderilen kıymet takdir raporunun bila tebliğ iade edilmesi üzerine aynı adrese T.K'nun 35. maddesine (maddenin 11.01.2011'deki değişikliğinden önceki hükmüne) göre kıymet takdir raporunun 26.05.2011 tarihinde, satış ilanının ise 20.07.2011 tarihinde tebliğ edildiği görülmektedir.
+Bu durumda mahkemece, satış ilanının tebliğe çıkarıldığı tarihte yürürlükte bulunan 7201 Sayılı Tebligat Kanunu'nun 10., 21.ve 35.maddeleri hükümleri doğrultusunda borçlunun adrese dayalı kayıt sisteminde adresin mevcut olup olmadığı belirlendikten sonra tebliğ işleminin anılan madde hükümlerine ve dolayısıyla usulüne uygun olup olmadığı belirlendikten sonra oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.06.2012 gününde oybirliğiyle karar verildi.
