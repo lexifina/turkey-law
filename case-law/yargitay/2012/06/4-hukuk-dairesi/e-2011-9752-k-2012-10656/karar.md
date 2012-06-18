@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/9752 E. , 2012/10656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında vekalet ilişkisi bulunmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 13.Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 13. Hukuk Dairesi Başkanlığına gönderilmesine 18/06/2012 gününde oybirliğiyle karar verildi.
