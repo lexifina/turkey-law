@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/4059 E. , 2012/6879 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ..., ... ve ...'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ünye Ağır Ceza Mahkemesinden verilen 12.04.2007 gün ve 2005/103 Esas, 2007/101 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar Adem ve Muammer hakkında kurulan hükümlerin incelenmesinde;
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+Sanık ... hakkında kurulan hükmün incelenmesine gelince;
+Sanığın Ulusal Yargı Ağı Projesi (UYAP) – Merkezi Nüfus İdare Sistemi (MERNİS) üzerinden alınan nüfus kayıt örneğinden hükümden sonra 21.09.2009 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu;
+Bozmayı gerektirdiğinden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 18.06.2012 tarihinde oybirliğiyle karar verildi.
