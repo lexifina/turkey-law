@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7900 E. , 2012/9187 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+... köyü 103 ada 2 parsel sayılı 1103715,46 m² yüzölçümündeki taşınmaz, yörede 5304 sayılı Yasayla değişik 3402 sayılı Yasanın 4. maddesi gereğince yapılan orman sınırlandırılması sırasında orman vasfı ile Hazine adına tespit edilmiş ve tutanak 20.10.2005 – 21.11.2005 tarihleri arasında kısmi ilana çıkarılmış ve kesinleşmiştir. Davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazının orman sınırları içinde bırakıldığını, bu taşınmazının ormanla ilgisinin bulunmadığını, tapu kaydının iptali ile adına tescili talebi ile dava açmıştır. Mahkemece, davanın 3 aylık süre içerisinde yenilenmediğinden açılmamış sayılmasına karar verilmiş; hüküm Orman Yönetimi tarafından vekalet ücretine ilişkin temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptal ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4 maddesi gereğince yapılın ve 20.10.2005 – 21.11.2005 tarihleri arasında kısmi ilana çıkarılıp kesinleşen orman sınırlandırılması vardır.
+Mahkemece, davanın açılmamış sayılmasına karar verildiği halde H.Y.Y.nın 330 ve 331/3 maddeleri gereğince kendisini vekil ile temsil ettiren davalı ... Yönetimi lehine vekalet ücretine hükmedilmemesi yanlış ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasına yeni bir dördüncü bent eklenerek, "4-Davalı ... Yönetimi, kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 550.00.-TL vekalet ücretinin davacıdan alınarak davalı ... Yönetimine verilmesine,”cümlesinin yazılması suretiyle düzeltilmesine ve 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18.06.2012 günü oybirliği ile karar verildi.
