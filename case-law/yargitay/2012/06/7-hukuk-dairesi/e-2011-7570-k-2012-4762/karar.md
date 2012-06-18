@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7570 E. , 2012/4762 K.
+
+"İçtihat Metni"
+1-Dava konusu 147 ada 73 parsel sayılı taşınmaza komşu 72 ve 74 parsel sayılı taşınmazların davalı oldukları Kadastro Mahkemesinin 2009/156 Esas sayılı dava dosyasının ilgili mahkemesinden, kesinleşmiş ise Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması,
+2-Davacı ...'nın tutunduğu 28.06.1963 tarih ve 76 sayılı tapu kaydının başka taşınmazlara revizyon görüp görmediğinin, revizyon görmüş ise revizyon gördüğü taşınmazların tespit tutanaklarının onaylı örnekleri ile dava konusu taşınmazları bir arada gösterecek şekilde birleşik haritalarının Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.06.2012 gününde oybirliği ile karar verildi.
