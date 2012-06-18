@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/9755 E. , 2012/10657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı PTT Genel Müdürlüğü vekili Avukat .... tarafından, davalı ... aleyhine 01/09/2009 gününde verilen dilekçe ile maddi tazminat ve kurum zararı istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 05/05/2011 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı (hukuksal konudaki bilirkişi düşüncesi dışında kalan) kanıtlarla yasaya uygun gerektirici nedenlere, belirtilen kanıtların yerel mahkemece varılan sonucu doğrulamaya elverişli bulunmasına göre aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazları reddedilmelidir.
+2-HMK'nun 266/1. maddesi uyarınca “mahkeme, çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişi dinlenemez”.
+Somut olay, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenebilir niteliktedir. O nedenle, bilirkişi düşüncesine başvurulması HMK'nun 266/1. maddesine açık aykırılık oluşturur. Ne var ki, ilk bentteki nedenlerle sonuca ulaşılması olanaklı bulunduğundan, bu biçimdeki usul hatası sonucu etkiler düzeyde değildir. Bu bakımdan, düşülen yanılgı, HUMK'nun 428/son maddesi uyarınca bozma nedeni sayılmamıştır.
+SONUÇ: Temyiz olunan kararın, gösterilen nedenlerle ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacıya, 125,50 TL'sinin de temyiz eden davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 18/06/2012 gününde oybirliğiyle karar verildi.
