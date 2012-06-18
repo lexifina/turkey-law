@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2012/2629 E. , 2012/4956 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya Muhalefet
+HÜKÜM : 5237 sayılı TCK.nun 81/1, 62/1 maddeleri uyarınca 25 yıl hapis, 6136 sayılı Yasanın 13/1, TCK.nun 62/1 maddeleri gereğince 1 yıl 3 ay hapis ve 0,15 TL adli para cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/8, 59/1, 31, 33, 6136 sayılı Kanunun 13/1, 765 sayılı TCK.nun 59, 81/1 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca duruşma açılarak bozma üzerine yeniden kurulan hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, 6136 sayılı Kanuna Muhalefet suçunda hürriyeti bağlayıcı ceza yanında verilen temel adli para cezasının suç tarihi itibariyle 1 TL olduğu ve takdiri indirim sebebiyle yapılan uygulama sonucu 1 TL.nin altında kaldığından, 5335 sayılı Kanunun 22. Maddesiyle 5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanunun 2. Maddesine eklenen ve 01.05.2005 tarihinde yürürlüğe giren yasa uyarınca 1 TL.nin altında kalan tutarlar dikkate alınmayacağından adli para cezasına hükmedilemeyeceğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki ruhsatsız silah taşımak suçundan temel adli para cezası olarak belirlenen adli para cezasının "1 TL" olarak değiştirilmesine ve bu suçtan sonuç olarak tayin edilen "0,15 TL" adli para cezasının da hükümden çıkartılmasına karar verilmek suretiyle CMUK.nun 322 maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 18.06.2012 gününde oybirliği ile karar verildi.
