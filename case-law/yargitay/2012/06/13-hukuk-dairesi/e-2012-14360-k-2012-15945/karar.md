@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/14360 E. , 2012/15945 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+KARAR
+
+Aynı konuda daha önce Dairemizce de görevsizlik kararı verildiğinden görev uyuşmazlığının çözümlenmesi için dosyanın Yargıtay 1.Başkanlığına GÖNDERİLMESİNE, 18.6.2012 gününde oybirliğiyle karar verildi.
