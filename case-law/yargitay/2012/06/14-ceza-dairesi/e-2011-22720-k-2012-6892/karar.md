@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/22720 E. , 2012/6892 K.
+
+"İçtihat Metni"Sarkıntılık, konut dokunulmazlığını ihlal ve basit müessir fiil suçlarından sanık ...'in bozma üzerine yapılan yargılaması sonunda; kamu davasının ortadan kaldırılmasına dair Kadıköy 3. Asliye Ceza Mahkemesinden verilen 04.11.2009 gün ve 2009/1234 Esas, 2009/1119 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK.nın 223/8. maddesi uyarınca düşmesi yerine ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak hükümlerde yer alan “ORTADAN KALDIRILMASINA” ibaresinin çıkartılıp, yerine “DÜŞMESİNE” yazılmak suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 18.06.2012 tarihinde oybirliğiyle karar verildi.
