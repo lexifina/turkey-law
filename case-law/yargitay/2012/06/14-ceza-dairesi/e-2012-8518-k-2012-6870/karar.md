@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/8518 E. , 2012/6870 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ermenek Asliye Ceza Mahkemesinden verilen 20.01.2012 gün ve 2011/237 Esas, 2012/30 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığın duruşmalı inceleme talebinin, tayin olunan cezanın miktarı nazara alınarak 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Sanık hakkında hüküm kurulurken 5237 sayılı TCK.nın 109/3-a-e maddesi gereğince 1 kat arttırım yapıldığı halde, artırım oranının 1/2 olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık ve müdafiin temyiz itirazının reddiyle mahkûmiyet hükmünün ONANMASINA, 18.06.2012 tarihinde oybirliğiyle karar verildi.
