@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4452 E. , 2012/9097 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadstro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında ... köyü 101 ada 187 ve 198, 105 ada 1 ve 36 parsel sayılı 2447998,90 - 39101,34 - 14516,04 ve 9117,28 m2 yüzölçümündeki taşınmazlardan 187 parsel mera niteliği ile orman olarak, 101 ada 198 ve 105 ada 1 sayılı parseller ham toprak olarak, 105 ada 36 parsel tarla niteliği ile belgesizden Hazine adına tesbit edilmiştir. Davacılar, taşınmazların murisleri Mehrali Yılmaz'dan miras yoluyla kendilerine kaldığını iddia ederek, miras hisseleri oranında Mehrali Yılmaz mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 101 ada 198, 105 ada 1 ve 36 sayılı parsellerin davacılar adına tesciline, 101 ada 187 sayılı parselin tesbit gibi tesciline karar verilmiş, hüküm davacı ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına göre, dava konusu ... Köyü 101 ada 198, 105 ada 1 ve 36 sayılı parsellerde, davacılar yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davalı Hazinenin yerinde görülmeyen temyiz itirazlarının reddine, dava konusu 101 ada 187 sayılı parselin ise, halen mera vasfında olup, zilyetlikle kazanılabilecek yerlerden olmadığı anlaşılarak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacılardan ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile bu parseller hakkında usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2012 günü oybirliği ile karar verildi.
