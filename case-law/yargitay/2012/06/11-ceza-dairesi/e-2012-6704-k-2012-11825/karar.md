@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/6704 E. , 2012/11825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Yapılan uyarlama yargılaması sonucunda; 765 sayılı TCK.nun 342/1, 59. maddeleri gereğince sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebebin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre karar verilmiş 5728 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, hükümlünün beraatine veya hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine, müdafiinin 765 sayılı Yasanın hükümlü aleyhine olduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 18.06.2012 gününde oybirliğiyle karar verildi.
