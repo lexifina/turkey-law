@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2011/8105 E. , 2012/11560 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :13-366
+
+Dava, Kurum işleminin iptali istemine ilişkindir.
+
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Davanın yasal dayanağı olan 506 sayılı Kanunun 2’nci maddesinde genel bir tanım yapılarak, bir hizmet akdine (iş sözleşmesine) dayanarak bir veya birkaç işveren tarafından çalıştırılanların bu Kanuna göre “sigortalı” sayılacağı belirtildikten sonra, 3’üncü maddesinde bu Kanunun uygulanmasında sigortalı sayılmayacak kimseler ile bazı sigorta kollarının uygulanmayacağı kimseler açıklanmış, 4’üncü maddesinde, bu Kanunun uygulanmasında 2’nci maddede belirtilen sigortalıları çalıştıran gerçek veya tüzel kişiler “işveren” olarak tarif edilmiş, 6. maddede de, çalışanların işe alınmalarıyla kendiliğinden sigortalı olacakları hüküm altına alınmıştır. Anılan Kanun kapsamında sigortalı sayılmanın koşulları; iş sözleşmesine göre çalışma, sözleşmede öngörülen edimin (hizmetin) işverene ait işyerinde veya işyerinden sayılan yerlerde görülmesi, 3’üncü maddede belirtilen “sigortalı sayılmayan” kişilerden olunmamasıdır. Bununla birlikte iş sözleşmesi, pozitif hukukumuzda Borçlar Kanununun 313 – 354. maddelerinde düzenlenmiştir. Buna göre, sözleşme; işçinin belirli veya belirsiz bir zaman süresince hizmet görmeyi, iş sahibinin de kendisine ücret ödemeyi taahhüt ettiği bir akit olarak tanımlanmış, aksine hüküm bulunmadıkça, sözleşmenin özel şekle tabi olmadığı belirtilmiş, ücretin, zaman itibarıyla olmayıp yapılan işe göre verilmesi durumunda da işçinin belirli veya belirsiz bir zaman için alınmış veya çalışmış olduğu sürece akdin “parça üzerine hizmet” veya “götürü hizmet” adı altında varlığını koruduğu açıklanmıştır. Belirtilmelidir ki, “ücret” unsuruna her ne kadar tanımda ve iş sahibinin borçları belirtilirken yer verilmiş ise de, 506 sayılı Kanunun sistematiği ve diğer maddelerinin düzenleniş şekline göre, anılan unsurun sigortalı niteliğini kazanabilmek için zorunlu olmadığının kabulü gerekir. Baskın olan bilimsel ve yargısal görüşlere göre, iş sözleşmesinin ayırt edici ve belirleyici özelliği, “zaman” ile “bağımlılık” unsurlarıdır. Zaman unsuru, çalışanın iş gücünü belirli veya belirsiz bir süre içinde işveren veya vekilinin buyruğunda bulundurmasını kapsamaktadır ve anılan sürede buyruk ve denetim altında (bağımlılık) edim yerine getirilmektedir. Bağımlılık ise, her an ve durumda çalışanı denetleme veya buyruğuna göre edimini yaptırma olanağını işverene tanıyan, çalışanın edimi ile ilgili buyruklar dışında çalışma olanağı bulamayacağı nitelikte bir bağımlılıktır. İş sözleşmesinde çalışan, emeğini iş sahibinin emrine hazır bulundurmaktadır ve ücret, yapılan faaliyetin karşılığı olarak ödenmektedir.
+
+Bu yasal düzenlemeler çerçevesinde, olağan olarak sigortalılık niteliği, 506 sayılı Kanunun 2. maddesine göre hizmet akdinin kurulması ve 6. madde gereğince çalışmaya başlanması ile edinilir. Bu maddelerde açıkça belirtildiği üzere, sigortalılığın oluşumu yönünden çalışma olgusunun varlığı zorunludur. Fiili çalışma saptanmadıkça, sadece hizmet akdine dayanılması halinde sigortalılık söz konusu olamaz.
+
+Açıklanan yasal düzenlemeler çerçevesinde somut olayda; özellikle davacının eşinin kontrol memuruna verdiği beyan ve davacı tanığı Mehmet Akyol'un beyanına göre, davacının öğrenci olan çocuklarının sürekli serbest muhasebe ve mali müşavirlik bürosu olan işyerine gelip gittikleri gözetildiği ile hayatın olağan akışı, işyerinin kapsam ve kapasitesine göre, varolmayan zaman ve bağımlılık unsurları nedeniyle hizmet akdinin mevcut olmadığı ve böylece Kurum kontrol memurunun tutanağının aksinin ispatlanamadığı belirgin olduğundan davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 18.06.2012 gününde oybirliğiyle karar verildi.
