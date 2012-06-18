@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7285 E. , 2012/9178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ..., çekişmeli ... köyü, 103 ada 455 nolu 725,95 m2 yüzölçümlü taşınmazın, davalı ... adına narenciye bahçesi vasfıyla tapuda kayıtlı olduğunu, taşınmazın devletin hüküm ve tasarrufu altındaki taşlık, kayalık, makilik yerlerden olduğunu iddia ederek, tapusunun iptali ile Hazine adına tesciline karar verilmesini istemiştir. Mahkemece, çekişmeli 103 ada 455 nolu parselin, resmi belgelerde çalılık simgeli yeşile boyalı alanda kaldığı, eğiminin %12'den fazla olduğu, bu haliyle taşınmazın orman sayılan yerlerden olduğu gerekçesiyle davanın kabulüne ve 103 ada 455 nolu parselin davalı adına olan tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmiş, hüküm davacı ... tarafından taşınmazın niteliğine yönelik olarak, davalı ... tarafından esasa yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava; tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve yatırdığı peşin temyiz harcının istek halinde iadesine, Hazineden harç alınmasına yer olmadığına 18/06/2012 gününde oybirliği ile karar verildi.
