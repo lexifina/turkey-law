@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8266 E. , 2012/9192 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, ... köyünde 3402 sayılı Kanunun 5304 sayılı Yasa değişik 4. maddesi uyarınca yapılan orman kadastro çalışmaları sırasında orman sayılan yerlerden olduğu halde ekli krokide gösterilen taşınmazın orman parseli sınırı dışında bırakıldığını ileri sürerek orman niteliğinde Hazine adına tescili istemiyle ilan süresi içinde kadastro mahkemesinde dava açmıştır.
+Kadastro mahkemesince, orman parseli haricindeki taşınmazların kadastrosu yapılırken, davaya konu taşınmazın bir kısmı için kadastro tutanağı düzenlendiği, bir kısmının ise tespit dışı bırakıldığının anlaşıldığı, kadastro tutanağı düzenlenmeyen taşınmazlar hakkındaki davaya bakmak görevinin asliye hukuk mahkemesine ait olduğu nedeniyle, kadastro tutanağı düzenlen taşınmaz hakkındaki dava elde tutulup kadastro mahkemesinde yargılamasına devam olunmuş, tespit dışı kalan taşınmaz hakkındaki dava tefrik edildikten sonra, görevsizlik kararı verilmiş, süresi içinde başvurulduğundan dava dosyası asliye hukuk mahkemesine gönderilmiştir.
+Mahkemece, davanın KABULÜNE, ... köyü 101 ada 1 parsel sayılı taşınmazın kuzeyinde bulunan teknik bilirkişi İlyas Mkayacı'nın 06.06.2011 tarihli ifrazlı krokisinde (D) işaretli 16189,63 m² yüzölçümündeki taşınmazın orman niteliğinde Hazine adına tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından eski tarihli resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman bütünlüğünde ve orman sayılan yerlerden olduğu saptandığından mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmadığına göre, temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla 1086 sayılı H.Y.U.Y.nın 438. maddesi gereğince ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18/06/2012 günü oybirliği ile karar verildi.
