@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/8874 E. , 2012/15305 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 6998,40 TL'nin davalılara borçlu olmadığının tesbiti faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, davada davalılar ... ve ... tacir değildir. Mahkemece, yasal faize hükmolunması gerekirken ticari faize hükmolunması doğru değildir. BK.101/1 maddesine göre “muaccel bir borcun borçlusu ancak alacaklının ihtarıyla mütemerrid olur.” hükmü yer almaktadır. Somut olayda davadan önce davalı temerrüde düşürülmemiştir. Temerrüd, dava tarihi itibariyle oluşmuştur. Mahkemece, dava tarihinden itibaren faize hükmolunması gerekirken ödeme tarihinden itibaren faize hükmolunmuş olması da doğru görülmemiştir. Ancak, bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bu yönlere ilişkin temyiz itirazlarının kabulü ile hükmün 2.fıkrasındaki “…ödeme tarihinden itibaren işleyecek ticari faizi ile…” ifadelerinin çıkartılarak yerine “…dava tarihinden itibaren işleyecek yasal faizi ile…” ifadelerinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 18.06.2012 tarihinde oybirliği ile karar verildi.
