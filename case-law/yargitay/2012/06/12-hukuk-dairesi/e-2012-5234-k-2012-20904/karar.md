@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/5234 E. , 2012/20904 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 5. İcra Hukuk Mahkemesi
+TARİHİ : 28/12/2011
+NUMARASI : 2011/827-2011/1073
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2942 Sayılı Kamulaştırma Kanununa 5999 sayılı yasa ile eklenen geçici 6.maddenin son fıkrasında kamulaştırma ve kamulaştırmasız el atmadan kaynaklanan alacakların tahsilinde idarelerin mal, hak ve alacaklarının haczedilemeyeceği belirtilmiş, aynı maddenin 8.fıkrasının 2.cümlesinde bu madde hükümlerinin evvelce açılmış davalar hakkında uygulanmayacağı öngörülmüştür. 25.02.2011 günü yürürlüğe giren 6111 Sayılı Yasanın geçici 2.maddesinde geçici 6.maddenin yürürlük tarihi 04.11.1983 olarak belirtilmiş ise de, geçici 6.maddenin 8.fıkrasının 2. cümlesini yürürlükten kaldırmadığı gibi yasanın bu düzenlemesi kamulaştırmasız el koymaya yönelik olduğundan icra takip işlemlerine uygulanamayacaktır. Bu durumda haciz yasağının 5999 Sayılı Yasanın yürürlük tarihi olan 30.06.2010 gününden önce açılan davalar sonunda verilen kararların infazını kapsamadığının kabulü gerekir.
+Somut olayda, takip dayanağı Ümraniye 1. Asliye Hukuk Mahkemesinin 2011/36 esas 2011/569 sayılı kararı 27.10.2011 tarihli olduğundan 2942 Sayılı Kanuna eklenen geçici 6.madde uyarınca borçlu idarenin mal ve haklarının haczi mümkün değildir.Bu durumda, Mahkemece açıklanan bu gerekçeyle şikayetin kabulü yerine yazılı gerekçe ile kabulüne karar verilmesi isabetsiz ise de; sonuçta şikayet kabul edilerek haciz işleminin iptaline karar verildiğinden sonucu doğru mahkeme kararı onanmalıdır.
+SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 21,15 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2012 gününde oybirliğiyle karar verildi.
