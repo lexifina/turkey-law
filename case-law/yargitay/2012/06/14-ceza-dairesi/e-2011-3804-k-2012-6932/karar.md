@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/3804 E. , 2012/6932 K.
+
+"İçtihat Metni"Müstehcen CD satmak suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Malatya 2. Asliye Mahkemesinden verilen 27.03.2007 gün ve 2006/631 Esas, 2007/182 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.06.2012 tarihinde oybirliğiyle karar verildi.
