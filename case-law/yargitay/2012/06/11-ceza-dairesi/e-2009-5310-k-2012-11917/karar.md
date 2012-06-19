@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/5310 E. , 2012/11917 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK.nun 204/1, 53/1-2. maddeleri gereğince; 4 yıl hapis ve yasada sayılı haklardan yoksun bırakılmasına.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Resmi belgede sahtecilik suçunun yaptırımı 765 sayılı TCK'nun 342. maddesinin 1. fıkrasında 2 yıldan 8 yıla kadar ağır hapis olarak öngörülmüş iken 5237 sayılı TCK'nun 204. maddesinin 1. fıkrasında 2 yıldan 5 yıla kadar hapis cezası şeklinde lehe düzenleme yapıldığı, 765 sayılı TCK'nun 29. maddesinde yer alan ölçütlerin 5237 sayılı TCK'nun 61. maddesinde bu suçla ilgili olarak değişmediği, mahkemece karşılaştırma sırasında 765 sayılı Yasa uygulanırken 2 yıldan 8 yıla kadar olan ceza içinden 4 yılın tercih edildiği, 5237 sayılı Yasa ile üst sınırın aşağı çekilmesi nedeniyle yasa koyucunun lehe yaptığı düzenleme de nazara alınarak, temel cezanın tayinindeki ölçütlerin değişmemesi nedeniyle önceki cezadan daha az bir cezanın takdir ve tayin olunması gerektiği gözetilmeden, zamanaşımı yönünden 5237 sayılı TCK'nun sanık lehine olduğundan bahisle yazılı şekilde hüküm kurulması,
+2-Sanık hakkında hüküm kurulurken hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK’nun 53/3. maddesi uyarınca, aynı maddenin 1. fıkrasının (c) bendinde yer alan sanığın kendi alt soyu üzerindeki haklardan şartla tahliye tarihine kadar 1. fıkrada yazılı diğer haklardan ise hapis cezasının infazının tamamlanıncaya kadar yoksun bırakılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, 19.06.2012 gününde oybirliği ile karar verildi.
