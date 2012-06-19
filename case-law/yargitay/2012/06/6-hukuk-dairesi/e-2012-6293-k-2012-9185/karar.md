@@ -1,0 +1,15 @@
+6. Hukuk Dairesi 2012/6293 E. , 2012/9185 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, borçlu ortağın borcundan dolayı alacaklı tarafından İİK.'nun 121. maddesine göre alınan yetki belgesine dayanılarak dört adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçelere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalının 1370 ada10 ve 1218 ada 8 parsel sayılı taşınmazlara yönelik temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK.nun 27.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Borçlu ortağın alacaklısı tarafından açılan davada birden fazla taşınmaz dava konusu edilmiş ise icra takibine konu borç miktarına göre dava tarihi itibariyle taşınmazlardan borçlu ortağın payına düşecek değerin tespit edilerek borca yetecek miktarda taşınmazın ortaklığının giderilmesine karar verilmesi, fazlaya ilişkin istemin reddedilmesi gerekir.
+Olayımıza gelince; muris ..., dava konusu ... Mahallesi 1370 Ada 10 parsel sayılı taşınmazın 11/2400 payına ve 1218 Ada 8 parsel sayılı taşınmazın 1730/2400 payına sahip olup, taşınmazlarda başka paydaşların da bulunduğu, bu paydaşların davada taraf olarak yer almadıkları anlaşılmıştır. Bu durumda muris ... dışındaki tapu maliklerinin de davaya dâhil edilip taraf teşkili sağlandıktan sonra oluşacak duruma göre bir karar verilmesi gerekirken bu parseller yönünden taraf teşkili sağlanmadan karar verilmesi doğru görülmemiştir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 bolu bentte açıklanan nedenlerle davalının temyiz itirazlarının reddi ile 1369 ada 2 ve 607 ada 5 sayılı parsellere ilişkin hükmün ONANMASINA, 2 nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 1370 ada 10 ve 1218 ada 8 sayılı parsellere ilişkin hükmün BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 19.06.2012 tarihinde oybirliğiyle karar verildi.
