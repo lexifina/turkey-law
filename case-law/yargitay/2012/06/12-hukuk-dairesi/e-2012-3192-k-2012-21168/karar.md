@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/3192 E. , 2012/21168 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Çeşme İcra Hukuk Mahkemesi
+TARİHİ : 25/10/2011
+NUMARASI : 2011/71-2011/125
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 65. maddesinde; "Borçlu kusuru olmaksızın bir mani sebebiyle müddeti içinde itiraz edememiş ise, paraya çevirme muamelesi bitinceye kadar itiraz edebilir." hükmü yer almaktadır. Anılan hükmün uygulanabilmesi için borçluya tebligatın usulüne uygun olarak yapılmış olması, ancak muhatabın kendisinden kaynaklanmayan bir engel nedeniyle süresinde itiraz edememiş olması gerekir. Bir başka anlatımla gecikmiş itirazın ön koşulu usulüne uygun bir tebligatın varlığıdır. Usulüne uygun tebligat bulunmaması halinde HUMK'nun 76. maddesi gereği, hukuki tavsif hakime ait olacağından borçlunun dilekçesinde gecikmiş itiraz isteminde bulunması ile bağlı kalınmaksızın tebligatın usulsüzlüğü ve Tebligat Kanunu'nun 32. maddesi gereği, tebliğ tarihinin belirlenmesi yoluna gidilmelidir (HGK 5.6.1991 tarih ve 1991/12-258E.-1991/344 K.). Yapılan tebligatın usulüne uygun yapıldığının kabulü halinde ise, icra mahkemesi borçlunun bildirdiği mazeretin haklı olup olmadığını inceler. Mazereti kabul ederse icra takibi durdurulur. Artık alacaklı itirazın kaldırılması veya itirazın iptali yoluna gidebilir.
+Somut olayda, borçlunun, icra mahkemesine başvurusunda ödeme emri tebligatının usulsüzlüğü yönünde bir iddiasının bulunmayıp ödeme emri tebliğ tarihinde ülke dışında olduğundan bahisle tebligattan ancak yurda giriş tarihinden sonra haberdar olduğunu belirterek, İİK'nun 65. maddesine göre itirazının kabulünü talep ettiği görülmektedir.
+O halde mahkemece, borçlunun tebligatın usulsüzlüğüne yönelik şikayetinin bulunmadığı dikkate alınarak (ki mahkemece tebligatın usulüne uygun yapıldığı da tespit edilmekle) İİK'nun 65. maddesi koşullarında işin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/06/2012 gününde oybirliğiyle karar verildi.
