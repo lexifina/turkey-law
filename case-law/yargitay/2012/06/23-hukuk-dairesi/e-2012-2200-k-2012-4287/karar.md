@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/2200 E. , 2012/4287 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av.... gelmiş davacı tarafından gelen olmadığından onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin usulsüz ihtarlarla ortaklıktan ihraç edildiğini, ikinci ihtarın müvekkiline usulüne uygun şekilde tebliğ edilmediğini, müvekkilinin genel kurula yaptığı itirazın reddedildiğini ileri sürerek, ihraç kararına yaptığı itirazın reddine ilişkin 11.06.2006 tarihli genel kurulun 9. maddesinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının 1994 yılından bu yana kooperatife ödeme yapmadığını,daha önceki ihraç kararlarının tebligat usulsüzlükleri nedeniyle iptal edildiğini tebligatların usulüne uygun yapıldığını savunarak,davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacıya yapılan tebligatların usulüne uygun olduğu, ancak kooperatifçe gönderilen ihtarlardaki faiz borcunun doğru hesaplanmadığı, genel kurulda faiz oranın değiştirilmesine rağmen eski oranların uygulanması suretiyle 110.641,88 TL yerine 135.258,14 TL gecikme faizi talep edilmesi nedeniyle ihtarların geçersiz olduğu gerekçesiyle davanın kabulüne yönetim kurulunun 02.09.2005 tarih ve 60 sayılı kararı ile genel kurulun 11.06.2006 tarihli kararının davacının ihracına ilişkin bölümünün iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alımasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 19.06.2012 tarihinde oybirliğiyle karar verildi.
