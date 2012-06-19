@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/11797 E. , 2012/15617 K.
+
+"İçtihat Metni"Davacı ...'a vesayeten ... ile davalı ... aralarındaki ecrimisil davasına dair ... Asliye Hukuk Mahkemesinden verilen 29.06.2011 günlü ve 2009/77 E. - 2011/249 K.sayılı hükmün Bozulması hakkında dairece verilen 26.01.2012 günlü ve 2011/18493 E - 2012/1860 K. sayılı ilama karşı davacı vasisi vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin 26.01.2012 günlü ve 2011/18493 E - 2012/1860 K. sayılı bozma kararında ihtarname tarihi 26.9.2005 olması gerekirken maddi hata sonucu 26.9.2006 olarak yazıldığı anlaşılmakla, davacı vasisi vekilinin bu hatanın düzeltilmesine dair talebinin kabulüyle bozma kararının ikinci sayfası dördüncü paragrafta bulunan 26.9.2006 tarihi çıkarılarak yerine 26.9.2005 yazılmak suretiyle ilamdaki maddi hatanın düzeltilmesine, Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440.nci maddesindeki yazılı hallerden hiç birisine uymadığından sair düzeltme isteğinin REDDİNE ve 203.00-TL.para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 19.06.2012 gününde oybirliğiyle karar verildi.
