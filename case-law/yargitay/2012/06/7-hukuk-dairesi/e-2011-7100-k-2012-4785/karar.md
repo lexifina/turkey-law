@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7100 E. , 2012/4785 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi katılan davacı ... ve davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar tarihi itibari ile yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanunun 427. maddesi hükmüne göre temyiz yoluna başvurma süresi l5 gündür. Hükmü temyiz edenler katılan davacı ... vekiline ilamın tebliğ edildiği 07.09.2011 günü ile temyiz dilekçesinin mahkemeye verildiği 26.09.2011 günü arasında, aynı zamanda davalı ... vekiline ilamın tebliğ edildiği 08.08.2011 günü ile temyiz dilekçesinin mahkemeye verildiği 26.08.2011 günü arasında hükmü temyiz edenler katılan davacı ve davalı taraf için ayrı ayrı yasada öngörülen l5 günlük süre geçmiştir. Ayrıca 3402 Sayılı Kadastro Kanunun 29/son maddesine göre Kadastro Mahkemeleri adli tatile tabi değildir. Bu nedenle katılan davacı ... ve davalı ...'ın temyiz inceleme istemlerinin süre yönünden ayrı ayrı REDDİNE, peşin alınan harçların istek halinde ilgililerine ayrı ayrı iadesine, 19.06.2012 gününde oybirliği ile karar verildi.
