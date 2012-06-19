@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/8484 E. , 2012/10792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat..... tarafından, davalı ... aleyhine 05/03/2008 gününde verilen dilekçe ile muvazaalı işlemin iptalinin istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 01/02/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/06/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat .... ile karşı taraftan davalı vekili Avukat .....geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Uyuşmazlık ve temyiz muvazaa nedeniyle iptal ve olmadığı takdirde tenkis istemine ilişkin olup; dosyanın Yargıtay'a geliş tarihi itibariyle 16. Hukuk Dairesi görevlidir. Diğer yandan, dosyanın duruşmasının yapılmış olması, görevli daireye gönderilmesine engel bulunmadığından, temyiz incelemesi için görevli daireye gönderilmesi gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 16. Hukuk Dairesi Başkanlığına gönderilmesine 19/06/2012 gününde oybirliğiyle karar verildi.
