@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/6126 E. , 2012/9238 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... köyü 526 ada 10 parsel sayılı 1747,48 m² yüzölçümlü taşınmaz, belgesizden tarla niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tesbit edilmiştir. Hazine tarafından kadastro komisyonuna yapılan itiraz kabul edilerek, yapılan tespitin iptali ile Hazine adına tesbit edilerek askı ilanına çıkarılmıştır. Davacı gerçek kişi, kazandırıcı zamanaşımı zilyetliğinin yararına oluştuğu iddiasıyla komisyon tespitinin iptali ile adına tescili istemiyle dava açmıştır. Mahkemece, davanın KABULÜNE ve dava konusu taşınmazın davacı adına tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 6831 sayılı Yasaya göre 12.09.1985 tarihinde yapılıp 03.04.1986 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19/06/2012 gününde oybirliği ile karar verildi.
