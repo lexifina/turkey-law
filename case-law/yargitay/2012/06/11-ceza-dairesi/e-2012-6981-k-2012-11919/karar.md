@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6981 E. , 2012/11919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına, katılan olarak hazine yerine, "..." yazılması yazım hatası kabul edilmiş, sanık hakkında 30.03.2007 tarihli iddianame ile 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek suçlarından dava açıldığı ve mahkeme tarafından sadece 2003 takvim yılıyla ilgili hüküm kurulduğu anlaşıldığından, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek suçlarından açılmış kamu davasıyla ilgili mahkemesince her zaman hüküm kurulması mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen 2003 takvim yılında sahte fatura düzenlemek suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 31.12.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan hazine vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 19.06.2012 gününde oybirliğiyle karar verildi.
