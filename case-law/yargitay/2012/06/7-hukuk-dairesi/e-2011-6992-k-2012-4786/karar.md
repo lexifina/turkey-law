@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6992 E. , 2012/4786 K.
+
+"İçtihat Metni"
+Uzman bilirkişi tarafından maliksiz tapulardan ilk tesis kadastrosunda 88 ada 10 parsel sayılı taşınmazın 1.imar uygulamasında 2347 ada 6 parsel sayılı taşınmaz olduğunu, 2.uygulamada ise 2347 ada 36 parsel sayılı taşınmaz olduğunu belirttiği gözetilerek ilk tesis kadastrosunda 88 ada 10 parsel olarak tespit edilen taşınmaza ait kadastro tutanak aslı ile dayanağı belgelerin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.06.2012 gününde oybirliği ile karar verildi.
