@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/20123 E. , 2012/15354 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İnsan üzerinde deney
+Hüküm : Beraat
+
+İnsan üzerinde deney suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik kazası sonucu omurilik kırılması nedeni ile yaşamını tekerlekli sandalyede sürdürdüğü anlaşılan katılanın, kök hücre enjeksiyonu tedavisi yaptırmak üzere 09/04/2005 tarihinde nöroşirürji uzmanı doktor ...'nın muayenehanesine başvurması üzerine ... tarafından muayene edildiği, aynı gün katılanın rıza gösterdiğine dair kök hücre enjeksiyon kabul taahhütnamesi imzaladığı, yine 09/04/2005 tarihinde kemik iliği aspirasyon ek kök hücre ayrıştırma işlemi için katılan ve sanık ... imzalı laboratuvar istem formu düzenlenerek katılanın doktor ...'e gönderildiği; sanık doktor ...'ün insiyatifinde katılandan kemik iliği alındığı, katılanın babası tarafından 7250 Euro'nun sanık ...'ın hesabına yatırıldığı ve ambalajlanan kemik iliğinin sanıklar ... ve ...'ın Türkiye temsilcisi oldukları, yetişkin kemik iliğinde kök hücre ayrıştırması üzerinde çalışan bir firmanın İngiltere'deki şubesine gönderildiği olayda; yapılan yargılama sonucunda, sanıklara yüklenen fiilin suç tarihi itibariyle kanunda suç olarak tanımlanmamış olması nedeniyle, atılı suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik incelemeyle hüküm verildiğine ilişkin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 19.06.2012 tarihinde oybirliğiyle karar verildi.
