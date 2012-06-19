@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2011/8147 E. , 2012/11863 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+No :94-246
+
+Davacı, meslek hastalığı sonucu sürekli iş göremez durumuna giren sigortalıya yapılan yardımların davalıdan tahsiline karar verilmesini istemiştir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı işveren avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Meslek hastalığı, 506 sayılı Kanunun 11. maddesinde açıkça ifade edildiği gibi; işin niteliğine göre tekrarlanan sebepler veya işin yürütüm şartlarına göre ortaya çıkan hastalık, sakatlık veya ruhi arıza halleridir. Kusur incelemesi yapılırken, meslek hastalığının bu özelliği dikkate alınarak ve öteden beri uygulanan şekliyle 32 yıl formülü esas alınmak suretiyle belirleme yapılmalıdır. Hükme esas alınan rapor, 506 sayılı Yasanın 26. maddesine göre düzenlenmiş olup, Dairemizin ve Yargıtay'ın kabul ettiği, uygulamada 32 yıl formülü olarak adlandırılan esaslara aykırı düşmektedir. Sigortalının işyerlerinde 32 yıldan daha kısa bir süre çalışması halinde, kaçınılmaz maluliyet oranı; çalışılan yıl sayısı: 32, yıl ortalaması ile çarpılarak kaçınılmaz maluliyet oranı belirlenmelidir. Sigortalının 18 yaşından sonra çalışmaya başlaması halinde ise; her yıl için 32 yıldan 3 yıl indirilerek kaçınılmaz maluliyet belirlenmeli, artık yaşlar için orantılama yoluyla indirime gidilmelidir. Ayrıca, 506 sayılı Yasanın 18/2. maddesinde yer alan; “meslek hastalığı; sigortalı olarak çalıştığı ve böyle bir hastalığa sebep olacak işten veya işyerinden ayrıldıktan sonra meydana çıkmış ise sigortalının bu Kanunla sağlanan yardımlardan yararlanabilmesi için; eski işinden veya işyerinden fiilen ayrılması ile hastalığın meydana çıkması arasında bu hastalık için; yönetmelikte belirtilen süreden daha uzun bir zamanın geçmemiş olması gerekir.” hükmü değerlendirilmelidir.
+Kusur raporu bu hususları nazara almadığından yetersiz görülmüştür. Mahkemenin, ODTÜ'den 3 kişilik konunun uzmanı bilirkişilerden bu doğrultuda kusur raporu alarak hüküm vermesi gerekirken, yetersiz kusur raporuna dayanarak karar vermesi, usul ve yasaya aykırı olup, bozma nedenidir.
+2-Kabule göre de ,mahkemece yargılama gideri hesaplanırken 673.80TL 'ye hükmedilmesi gerekirken maddi hata sonucu 63,80TL olarak eksik gidere hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde; davalı işveren avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine 19.06.2012 gününde oy birliğiyle karar verildi.
