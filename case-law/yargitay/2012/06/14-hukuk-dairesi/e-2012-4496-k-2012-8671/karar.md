@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2012/4496 E. , 2012/8671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.12.2010 gününde verilen dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın husumet yönünden reddine dair verilen 06.12.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 19.06.2012 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklaması dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, ... 32. Noterliğinin 24.02.1997 tarihli ve 5892 yevmiye numaralı ve ... 23. Noterliğinin 06.06.1997 tarihli ve 37685 yevmiye numaralı taşınmaz satış vaadi sözleşmelerine dayalı olarak tapu iptali ve tescil isteminde bulunmuştur.
+Mahkemece, davanın pasif husumet yokluğu nedeniyle reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Davada dayanılan satış vaadi sözleşmeleri yasanın öngördüğü biçim koşuluna uyularak düzenlenmiştir. Burada belirtilmelidir ki, satış vaadi sözleşmesinin Borçlar Kanunu’nun 162. vd maddelerinden yararlanılarak alacağın temliki suretiyle satış vaadi alacaklısı tarafından üçüncü bir kişiye temliki olanaklıdır. Bu şekilde bir temlik varsa yeni satış vaadi alacaklısı, alacağı gerçek alacaklıdan temlik alan kişidir. Dolayısıyla, davacının satış vaadi sözleşmesine dayanarak istemde bulunması mümkündür.
+Somut olayda; ... 32. Noterliğinin 24.02.1997 tarihli 5892 yevmiye numaralı satış vaadi sözleşmesinde, ... satış vaadi borçlusu, diğer davalı ... ise satış vaadi alacaklısıdır. Davalı ... daha sonra, sözleşmeden doğan şahsi hakkını alacağın temliki hükümlerine göre, ... 23. Noterliğinin 06.06.1997 tarihli ve 37685 yevmiye numaralı satış vaadi sözleşmesi ile davacıya devretmiştir.
+Hal böyle olunca, tapu iptali ve tescil istemi yönünden, davalı ...’ın dosyada bulunan veraset ilamı uyarınca ...’ın mirasçısı olduğu anlaşıldığından, işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken davanın pasif husumet yönünden reddi doğru görülmediğinden, hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, sair hususların şimdilik incelenmesine yer olmadığına, 900,00 TL Yargıtay duruşma vekalet ücretinin davalı ...’dan alınarak davacıya verilmesine, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 19.06.2012 tarihinde oybirliğiyle karar verildi.
