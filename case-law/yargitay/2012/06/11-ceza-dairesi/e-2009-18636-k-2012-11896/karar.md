@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/18636 E. , 2012/11896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43/1, 62. maddeleri gereğince 2 yıl 1 ay hapis cezası ile cezalandırılması, 53/1. maddesinin uygulanması
+
+Sanık müdafiinin yasal koşulları oluşmayan duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine oybirliğiyle karar verilerek yapılan incelemede gereği görüşüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer bir çok kararında açıklandığı üzere, 5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın evinde yapılan aramada, suça konu sahte nüfus cüzdanı ve sürücü belgesinin aynı anda ele geçirildiği ve dosya kapsamına göre de bu belgelerin değişik zamanlarda düzenlendiğine dair kesin delil bulunmadığı anlaşılmakla, 5237 sayılı TCK'nun 43/1. maddesinin uygulanması koşulları bulunmadığından zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı ancak; birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini yasaya aykırı,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA, 19/06/2012 gününde oybirliğiyle karar verildi.
