@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/6361 E. , 2012/9175 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu aleyhine kira alacağının tahsili amacıyla ve tahliye istemli olarak başlatılan icra takibine, davalı borçlunun itirazının bulunmaması üzerine, davacı İcra Mahkemesi'nden tahliye isteminde bulunmuştur. Mahkemece, ödeme emri tebligatının davalıya usulüne uygun tebliğ edilmediğinden bahisle, istemin reddine karar verilmiş, karar davacı alacaklı vekili tarafından temyiz edilmiştir.
+Borçluya gönderilen ihtarlı ödeme emri, 1.11.2011 tarihinde adresin mernis adresi olduğu belirtilerek tebliğ edilmiştir. Dava dilekçesi ve duruşma gün ve saatini bildiren davetiye ise 11.1.2012 tarihinde davalıya mernis adresine tebliğ edilmiştir. Tebligat Kanunu'ndaki düzenleme gereği dava dilekçesinin tebliği usulüne uygundur. Bu nedenle davalı borçlunun ödeme emrinin tebliğindeki usulsüzlüğü bu tarihte öğrendiğinin kabulü gerekir. Ne var ki davalı borçlu bu tarih itibariyle, tebligatın usulsüzlüğünü İcra Mahkemesi'nde şikâyet yolu ile ileri sürüp, tebliğ tarihini düzelttirmediği gibi, süresinde de itirazda bulunmadığından 1.11.2011 tarihinde yapılan tebligat kesinleşmiştir. İcra Mahkemesi ödeme emrinin tebliğindeki usulsüzlüğü kendiliğinden nazara alamaz. Yargıtay HGK. 30.05.2005 gün ve 2005/6-190-220 ve 28.09.2005 tarih 2005/6-518-518 Sayılı kararları da bu doğrultudadır. Kesinleşen takip üzerine yasal sürede ödemede bulunulmadığından, davalı borçlunun temerrüdü gerçekleşmiştir. Mahkemece tahliyeye karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.06.2012 tarihinde oybirliğiyle karar verildi.
