@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/5473 E. , 2012/5759 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+KARAR
+
+İnceleme konusu karar haczedilmezlik şikayetine ilişkindir.
+Yargıtay Büyük Genel Kurulunun hukuk dairelerinin işbölümüne dair 09.02.2012 gün 2012/1 nolu Kararı gereğince 12. Hukuk Dairesinin görevine ilişkin 8. maddesi kapsamında kalmaktadır. Bu durumda hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (12.) Hukuk Dairesine ait olup, dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 19.06.2012 tarihinde oybirliğiyle karar verildi.
