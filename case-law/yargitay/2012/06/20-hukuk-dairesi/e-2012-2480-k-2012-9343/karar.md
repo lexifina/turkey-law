@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2480 E. , 2012/9343 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında ... beldesi, 118 ada 2 parsel sayılı, 11803,39 m2 yüzölçümlü taşınmaz, kesinleşen 2/B madde uygulaması nedeniyle tutanağın beyanlar hanesinde; Ali, Mehmet ve ...’in kullanımında olduğu şerhi de verilerek tarla niteliği ile Hazine adına tesbit edilmiştir. Davacılar, taşınmazın ortak murislerinden kaldığı iddiasıyla dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazın beyanlar hanesinin iptali ile “Taşınmazın Mehmet Tevfik Karatekin mirasçıları, ..., ..., ..., ..., ... ve ...’in kullanımındadır.” şeklinde düzeltilmesine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava, 2/B madde uygulaması nedeniyle Hazine adına tesbiti yapılan taşınmazın beyanlar hanesindeki zilyetlik şerhine yönelik olarak açılmış kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ne var ki, kadastro hakiminin sicil oluşturma görevi bulunmasına rağmen davalı taşınmaz için sicil oluşturacak şekilde hüküm kurulmaması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün (1a) bendinden sonra gelmek üzere; “ve taşınmazın tespit edilen niteliği ile Hazine adına tapuya tesciline” cümlesinin; yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın değişik 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19/06/2012 günü oybirliği ile karar verildi.
