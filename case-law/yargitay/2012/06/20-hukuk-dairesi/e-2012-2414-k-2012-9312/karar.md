@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2414 E. , 2012/9312 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı vekili, kadastro sırasında ... köyü 101 ada 1 parsel sınırında bulunan ve orman niteliğinde olan bir kısım taşınmazların 5304 sayılı Yasaya göre yapılan orman kadastrosu sırasında orman sınırı dışında bırakıldığını iddia ederek, sınırlamanın iptalini istemiştir. Mahkemece davanın kabulüne ve dava konusu 182 ada 1, 202 ada 1, 2, 3, 4, 5, 6 ve 7 sayılı parsellerin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... ve ... tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekimeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların 6831 sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmî Gazetede yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına ve 202 ada 1, 2 ve 3 sayılı parsellerin eski tarihli resmi belgelerde kısmen, 202 ada 4, 5, 6, 7 ve 182 ada 1 sayılı parsellerin tamamen orman sayılan yerlerden olduğuna göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalılardan onama harcı alınmasına yer olmadığına ve yatırdıkları peşin temyiz harcının istek halinde iadesine 19/06/2012 günü oybirliği ile karar verildi.
