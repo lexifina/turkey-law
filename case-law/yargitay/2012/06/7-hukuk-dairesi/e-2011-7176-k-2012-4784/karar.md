@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7176 E. , 2012/4784 K.
+
+"İçtihat Metni"
+1- Dava konusu taşınmazın bulunduğu bölgede yetkili idari merciler tarafından 4753 ve 5618 sayılı Yasalar uyarınca mera tahsisi yapılıp yapılmadığı, yapılmış ve bu yönetimsel işlemler kesinleşmiş ise mera tahsis haritası ve eki belgelerin İl Özel İdare Müdürlüğü ve İl Tarım Müdürlüğü'nden ayrı ayrı sorularak karşılık yazıların dosyaya konulması,
+2- Dava konusu taşınmazın bulunduğu bölgede 4342 sayılı Yasa uyarınca mera tahsisi yapılıp yapılmadığı, yapılmış ve bu yönetimsel işlem kesinleşmiş ise mera tahsis haritası ve eki belgelerin Mahalli Mülki Amirlik'ten sorularak karşılık yazıların dosyaya konulması,
+3- Davalı ...'ın verasete esas açık nüfus kayıtları Nüfus Müdürlüğü'nden getirtilerek mahkeme hükmü ile temyiz dilekçesi tebliğ edilmeyen mirasçısı var ise adlarına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmü ile temyiz dilekçesinin tebliği, temyiz süresinin beklenilmesi, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.06.2012 gününde oybirliği ile karar verildi.
