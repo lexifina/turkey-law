@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/674 E. , 2012/4794 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen 2. Asliye Hukuk Mahkemesinin 2006/291- 2007/161 Esas ve Karar sayılı dava sonucunda dava konusu 1126 parsel sayılı taşınmaz hakkında taraflar adına tesciline dair verilen hükmün tapuya işlenmediği, dosyaya gönderilen 13.12.2011 tarihli tapu kaydından taşınmazın halen davacının adına kayıtlı olduğu anlaşılmaktadır. O halde davacıya bu hususta muhtıra çıkartılarak yukarıda sözü edilen mahkeme hükmünün tapuya tescili sağlanması ile yeni oluşacak tapu kaydının bir örneğinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.06.2012 gününde oybirliği ile karar verildi.
