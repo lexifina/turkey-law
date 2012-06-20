@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9961 E. , 2012/6990 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Gölyaka Sulh Ceza Mahkemesinden verilen 16.03.2011 gün ve 2010/108 Esas, 2011/59 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki tavsif ve sevke, temyizin kapsamına, Yargıtay Kanunun 14. maddesi ve 18.02.2012 tarihli Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararına göre temyiz incelemesi yapma görevi Yargıtay Yüksek 4. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.06.2012 tarihinde oybirliğiyle karar verildi.
