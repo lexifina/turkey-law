@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/3259 E. , 2012/7036 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraetine dair Edirne 3. Asliye Ceza Mahkemesinden verilen 04.07.2006 gün ve 2005/1002 Esas, 2006/329 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 16 yaşındaki küçük mağdureyi rızasıyla kaçırıp ailesinin haberi olmadığı halde yanında tutma eyleminin 5237 sayılı TCK.nın 234/3. maddesinde düzenlenen suça uyduğu gözetilmeksizin eylemin mağdurenin rızası nedeniyle suç oluşturmadığı ve suç olarak düzenlenmediği düşüncesiyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.06.2012 tarihinde oybirliğiyle karar verildi.
