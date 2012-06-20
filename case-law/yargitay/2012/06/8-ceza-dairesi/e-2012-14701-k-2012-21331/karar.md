@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/14701 E. , 2012/21331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+İSTEM : Eşya müsaderesi
+HÜKÜM : Müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Suç konusu olmayıp, suçta kullanılmayan ve sahibi hakkında ceza davası açılmayıp bulundurulması, taşınması izne tabi bulunduğu için zoralımı gereken eşyaların, CMK.nun 259. maddesi uyarınca sulh ceza hakimi tarafından müsaderesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, mali sahibi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uya- rınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZUL- MASINA), 20.06.2012 gününde oybirliğiyle karar verildi.
