@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2011/7590 E. , 2012/10846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ..... tarafından, davalı ... ve diğeri aleyhine 07/06/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/02/2011 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vekili ile diğer davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı ...'nın temyiz itirazları reddedilmelidir.
+2-Davalı ...'in temyizine gelince:
+Dava, trafik kazası sonucu ölüm nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz edilmiştir.
+Davacılar, 09/09/2003 tarihinde meydana gelen trafik kazası neticesinde destekleri Harun Bektaş'ın vefat ettiğini belirterek maddi ve manevi tazminat istemişlerdir.
+Davalılar ise istemin reddi gerektiğini savunmuşlardır.
+Yerel mahkeme, 18/09/2008 ve 20/04/2010 tarihli kusur ve hesaba ilişkin bilirkişi raporlarını hükme esas alarak her iki davalı yönünden davanın kısmen kabulüne karar vermiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+SONUÇ: Davalı ...'nın temyiz itirazlarının yukarıda (1) nolu bentte açıklanan nedenle reddi ile hükmün buna ilişkin bölümünün ONANMASINA, temyiz olunan kararın (2) nolu bentte açıklanan nedenle davalı ... yararına BOZULMASINA 20/06/2012 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Anayasa’nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası’nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. İdare aleyhine böyle bir davanın açılabilmesi, hizmet kusurundan kaynaklanmış, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Kamu görevlisinin, özellikle haksız eylemlerde, Anayasa ve özel yasalardaki bu güvenceden yararlanma olanağı bulunmamaktadır.
+Dava dilekçesinde belirtilen maddi olgulardan davalının salt kişisel kusuruna dayanıldığının anlaşılması karşısında öncelikle bu iddia doğrultusunda delillerin toplanıp değerlendirilerek sonuca varılması gerekir. Dairemizin istikrar kazanmış uygulamaları ve Hukuk Genel Kurulu’nun 15/11/2000 gün ve E:2001/4-1650; 2000/1690, 26/09/2001 gün ve E.2001/4-595 K:2001/643, 29/03/2006 gün ve E.2006/4-86 K:2006/111; 17/10/2007 gün ve E:2007/4-640 K.2007/725; 31/10/2007 gün ve E:2007/4-800 K:2007/797; 20/02/2008 gün ve 2008/4-156 K:2008/140 sayılı ilamlarında aynı ilkenin benimsenmiş olmasına göre davanın husumet nedeniyle reddi gerektiği şeklinde çoğunluk görüşüne 2. bent yönünden katılmıyorum. 20/06/2012
