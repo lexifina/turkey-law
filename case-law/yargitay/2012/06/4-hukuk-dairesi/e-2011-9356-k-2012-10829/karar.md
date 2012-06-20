@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/9356 E. , 2012/10829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı PTT Genel Müdürlüğü vekili Avukat .... tarafından, davalı ... ve diğerleri aleyhine 19/01/2010 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 03/02/2011 günlü kararın Yargıtay’ca incelenmesi davalı ... ve ... vekilleri tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun 10. maddesine 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı yasa ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Davalı ... adına çıkarılan gerekçeli karar tebligat mazbatasında "mernis itibari ile 21. maddeye göre muhtara tebliğ edildi" şekilde kayıt bulunmakta ise de tebligat yapılan adresin mernis adresi olup olmadığı anlaşılamamaktadır. Davalı ...'nun mernis adresi tespit edilerek gerekçeli kararın bu adrese usulünce tebliğ edilip temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 20/06/2012 gününde oybirliğiyle karar verildi.
