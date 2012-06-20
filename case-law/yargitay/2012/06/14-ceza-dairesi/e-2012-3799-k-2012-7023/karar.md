@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3799 E. , 2012/7023 K.
+
+"İçtihat Metni"Hürriyeti tahdit ve 6136 sayılı Kanuna muhalefet suçlarından hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak, ... 2. Ağır Ceza Mahkemesinin 18.01.2010 gün ve 2009/329 Esas, 2010/6 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Esas dava dosyasındaki soruşturma ve kovuşturma safhasına ait esaslı beyan, duruşma tutanakları, ekspertiz raporu ve diğer belgelerin onaylı bir suretinin dosya içerisinde bulunmadığı anlaşılmakla, bunların dosyaya eklenmesinden sonra iade edilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 20.06.2012 tarihinde oybirliğiyle karar verildi.
