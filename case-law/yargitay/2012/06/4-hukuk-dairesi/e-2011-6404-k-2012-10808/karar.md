@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/6404 E. , 2012/10808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Aile Mah. Sıfatıyla)
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/07/2007 gününde verilen dilekçe ile yangın nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince;
+Dava, orman yangını nedeniyle uğranılan zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece, davacı idare tarafından henüz yapılmamış ağaçlandırma gideri için olay tarihinden itibaren faiz istenmesi yerinde görülmeyerek bu yöndeki istem reddedilmiştir.
+Dava konusu tazminat alacağı haksız eylemden kaynaklanmaktadır. Zararın tam anlamıyla karşılanması, zararın meydana geldiği günde karşılanmasına bağlı olduğundan haksız ve hukuka aykırı eylem sonucu ortaya çıkan zararların tümünün olay gününde karşılanması gerekir. Zararın olay gününde karşılanmaması zarar veren borçluyu borcunu ödeyemez (temerrüt) durumuna düşürdüğü gibi bazı ek yükümlülüklere katlanmak zorunda da bırakır. Bu ek yükümlülük, zararı tutar olarak tamamlayan faizdir. Faiz ise, olay gününden itibaren işlemeye başlar. Ayrıca bildirim veya uyarıya gerek bulunmamaktadır.
+Mahkemece açıklanan yönler gözetilerek, ağaçlandırma giderine ilişkin tazminatın da olay gününden itibaren yürütülecek faizi ile birlikte ödetilmesine karar verilmesi gerekirken, tazminat hukuku ilkelerine uymayan gerekçeyle ağaçlandırma giderine ilişkin faiz isteminin reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; davacının öteki temyiz itirazlarının ilk bentteki nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 20/06/2012 gününde oybirliğiyle karar verildi.
