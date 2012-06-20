@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2950 E. , 2012/4809 K.
+
+"İçtihat Metni"
+1-29 parsel sayılı taşınmazın tespitine esas alınan 13 Muharrem 1278 tarih Varak:94, Defter:1 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden, varsa tedavül kayıtlarındaki kişilere ait nüfus kayıtlarının Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması,
+2-Dava konusu taşınmaza komşu 30 ve 32 parsel sayılı taşınmazların onaylı tutanak örneklerinin varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.06.2012 gününde oybirliğiyle karar verildi.
