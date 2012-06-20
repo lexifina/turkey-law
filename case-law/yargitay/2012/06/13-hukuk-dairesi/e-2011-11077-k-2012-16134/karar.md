@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/11077 E. , 2012/16134 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat Gülçin Atiye Arısoy geldi, davacı adına gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 1989 yılında ...’dan zorunlu göç nedeniyle Türkiye’ye geldiğini, göçmenevleri konutları projesi kapsamında inşa edilen göçmen konutlarından bir daire satın aldığını, devletçe sağlanan kredinin ... Bankası aracılığı ile kullandırılıp, kredi borcunun tamamını ödediğini, taşınmazın tahsisinden önce avans olarak 12,80 TL ödeme yaptığını, ödemenin alınan krediden mahsup edilmediğini ileri sürerek, borçtan mahsup edilmeyen 12,80 TL’nin günümüz ekonomik şartlarına güncellenerek, fazla hakkı saklı kalmak üzere şimdilik 10.000 TL’nin faizi ile birlikte davalılardan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile talebini 21.758,88 TL’ye çıkartmıştır.
+Davalı, davanın reddini dilemişdir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Toplu Konut İdaresi Başkanlığının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2011/11077-2012/16134
+2-Başbakanlıkça ...’da yaptırılan göçmen konutlarından bir dairenin, davacının başvurusu üzerine kendisine tahsis edilip taahhütname alınarak, T.... Bankası ile davacı arasında kredi sözleşmesi düzenlenmiş, bilahare tapusu da devir edilmiştir. Davacı, dairenin kendisine tahsis edilmesinden ve kredi sözleşmesi imzalanmasından önce 1991-1992 yıllarında yaptığı 12,80 TL ödemenin, kredi borcundan mahsup edilmediği iddiası ile bu davayı açmıştır. Mahkemece, davacı tarafından yapılan ödemelerin dava tarihi itibariyle ulaştığı değerin bilirkişi raporu ile 19.452,87 TL olduğu belirlenerek bu bedele hükmedilmiştir. Ne var ki, davalılardan Toplu Konut İdaresi Başkanlığı, davacı tarafından yapılan ödemelerin taksit ödemeleri sırasında nazara alınarak taksitlerden mahsup yapıldığını savunmalarında bildirmiştir. Ödeme def’i davanın her aşamasında ileri sürülebileceğinden davacının taksit ödemelerinden mahsup işlemi yapılıp yapılmadığı hususu araştırılıp belgeleri getirtilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı Toplu Konut İdaresi Başkanlığının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,ikinci bentte açıklanan nedenlerle mahkeme kararının BOZULMASINA, 900,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan 1.155.50 TL. temyiz harcının istek halinde iadesine, 20.6.2012 gününde oybirliğiyle karar verildi.
