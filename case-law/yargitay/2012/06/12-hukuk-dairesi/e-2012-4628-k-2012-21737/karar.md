@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2012/4628 E. , 2012/21737 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Seyitgazi İcra Hukuk Mahkemesi
+TARİHİ : 07/12/2011
+NUMARASI : 2011/6-2011/20
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İ.İ.K.'nun 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. Mahkemece, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı, kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Mahkemece; icra müdürlüğünce yaptırılan kıymet takdiri esas alınarak, evin bedelinin içinde bulunulan zamanın koşulları dikkate alındığında, borç ödenince geriye kalan miktarla ev almanın zor olduğu gerekçesi ile haczedilmezlik şikayetinin kabulüne karar verilmiştir.
+Mahkemece mahallinde keşif yapılarak meskeniyet şikayetine konu taşınmazın keşif tarihi itibarıyla değeri ile borçlunun haline münasip ev alabileceği bedel tespit edildikten sonra bu miktar mahcuzun değerinden az ise mahcuzun satılarak, borçlunun haline münasip ev alması için gerekli bedelin kendisine, artanın alacaklıya ödenmesine, satışın borçlunun haline münasip ev alabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken, 03.06.2011 tarihinde icra müdürlüğünce aldırılan ve meskeniyet şikayetini karşılar nitelikte bulunmayan bilirkişi raporuna itibar edilerek yazılı gerekçeyle hüküm tesisi isabetsizdir.
+Öte yandan HMK’nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/06/2012 gününde oybirliğiyle karar verildi
