@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/5546 E. , 2012/21754 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 5. İcra Hukuk Mahkemesi
+TARİHİ : 28/11/2011
+NUMARASI : 2011/1039-2011/1127
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İcra kefaletinin şekli hakkında İİK' nun da özel bir hüküm bulunmadığından, BK. nun 483 ve takip eden maddeleri hükümleri gözetildiğinde, yazılı şekilde olması ve kefalet taahhüdünün altında kefilin imzasının bulunması yeterlidir. İİK'nun 38.maddesi gereğince icra dairesindeki, kefaletler ilamların icrası hakkındaki hükümlere tabidir. Üçüncü kişilerin icra dairesi önünde takip borçlusunun borcuna kısmen veya tamamen kefil olması, diğer bir ifade ile borçlunun borcun ödenmesini kısmen veya tamamen üstlenmesi halinde icra kefaleti doğar. Kefaletin geçerli olabilmesi için, kefilin beyanının icra tutanağına geçirilmesi ve tutanağın altının imzalanması gerekir (İİK.m.8). Ayrıca kefilin kefil olduğu miktarın belirli olması (borcun tamamı veya kefalet kısmi ise kısmen kefil olunan miktar) ve kefaletin herhangi bir koşula bağlı olmaması gerekir. Maddede de açıkça belirtildiği gibi buradaki kefalet müteselsil kefalettir. Ayrıca, ihtiyati haciz sırasında verilen icra kefaleti de geçerli olup, asıl borçlu hakkında takip iptal edilmediği sürece kefaletin geçerliliği devam eder. Ancak, usulüne uygun icra kefaleti olsa dahi, hakkında takip yapılan borçlu yönünden takip kesinleşmedikçe icra kefiline icra emri çıkarılamayacağı gibi, borç miktarının kesinleşmemesi halinde takibin devamı da mümkün değildir.
+Somut olayda asıl borçluya ödeme emri tebliğ edilip, takip kesinleştirilmeden icra kefiline icra emri gönderilmiştir. Mahkemece şikayetçiye gönderilen icra emrinin iptaline karar verilmesi gerekirken bu hususlarda olumlu olumsuz karar verilmemesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.06.2012 gününde oybirliğiyle karar verildi.
