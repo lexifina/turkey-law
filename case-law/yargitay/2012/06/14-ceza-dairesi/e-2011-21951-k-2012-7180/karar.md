@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21951 E. , 2012/7180 K.
+
+"İçtihat Metni"Cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın bozma üzerine yapılan yargılaması sonunda; açılan kamu davasının zamanaşımı nedeniyle düşürülmesine dair Muğla 2. Ağır Ceza Mahkemesinden verilen 11.11.2010 gün ve 2010/247 Esas, 2010/302 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen kamu davasının düşürülmesine dair hüküm usul ve kanuna uygun olduğundan, yerinde görülmeyen katılanlar vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.06.2012 tarihinde oybirliğiyle karar verildi.
