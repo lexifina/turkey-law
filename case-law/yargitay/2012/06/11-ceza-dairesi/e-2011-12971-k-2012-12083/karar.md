@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/12971 E. , 2012/12083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge ibraz etmemek
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK.nun 62, 51/1-3-6-7. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, hapis cezasının ertelenmesine, 1 yıl denetim süresi belirlenip, bu sürede yükümlülük belirlenmesine yer olmadığına ilişkin
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sabıkası bulunmayan, duruşmada gözlemlenen iyi hali nedeni ile hakkında takdiri indirim uygulanıp cezası ertelenen sanık hakkında, defter ve belgelerin incelemeye ibraz edilmemesinden dolayı harici bir araştırma ve tespite gerek duyulmaksızın indirimlerin reddi sonucu geçmiş dönemlere ilişkin katma değer vergisi beyanları yeniden hesaplanmak suretiyle belirlenen vergi ziyaı ve cezalarının eylemden doğan zarar niteliğinde bulunmadığı da gözetilerek 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+2-5237 sayılı TCK’nun 7/2. maddesi gözetilerek; 08.02.2008 tarihinde yürürlüğe giren ve karar tarihinde yürürlükte bulunan 5728 sayılı Yasanın 276. maddesiyle 213 sayılı Vergi Usul Kanununun 359/a-2. madde ve fıkrasında yapılan değişiklikler denetime olanak sağlayacak biçimde hükmün gerekçe bölümünde tartışılıp lehe hükmün belirlenmesi gerektiği gözetilmeden anılan yasa değişikliği yönünden bir değerlendirme yapılmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 21.06.2012 gününde oybirliği ile karar verildi.
