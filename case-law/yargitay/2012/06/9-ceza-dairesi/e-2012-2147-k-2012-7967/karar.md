@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2012/2147 E. , 2012/7967 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma
+Hüküm : 1- ... hakkında: 765 sayılı TCK’nın 125, 59, 31, 33, 40, CMK’nın 307/4. maddeleri uyarınca mahkumiyet
+2- ... hakkında: 765 sayılı TCK’nın 125, 55/3, 59, 33, 40, CMK’nın 307/4. maddeleri uyarınca mahkumiyet
+Temyiz edenler : Sanıklar müdafileri
+
+Usulüne uygun tebligata rağmen sanık ... müdafiinin duruşmaya gelmediği ve geçerli bir mazeret de bildirmediği anlaşıldığından, her iki sanık yönünden de duruşmasız olarak yapılan inceleme sonunda gereği düşünüldü:
+Sanıklara atılı tüm eylemler bakımından bir bütün olarak lehe olduğu kabul edilen 765 sayılı TCK ile uygulama yapıldığı halde, 5237 sayılı TCK’nın 52/4. maddesi tatbik edilerek adli para cezalarının ödenmesi için mehil verilmesinin yanı sıra taksitlendirilmeye de hükmedilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların üyesi bulunduğu silahlı terör örgütünün, Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanıkların sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre, amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümlerde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan; sanık ... müdafiinin yerinde görülmeyen bütün temyiz itirazları ile sanık ... müdafiinin diğer temyiz itirazlarının reddine, ancak;
+Sanık ... hakkında tek suçtan hüküm kurulmuş olması karşısında, tayin olunan adli para cezasının, CMUK’nın 326/son maddesi gereğince ilk hükümde tayin olunan adli para cezalarının toplamı yerine, her bir suçtan ayrı ayrı hükmolunan adli para cezalarına indirilmesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının sanık ... hakkındaki sonuç kısmının (b), (c) ve (d) bölümleri hükümden çıkartılarak yerine “sanık ...’ın 4.500 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun bulunan sanık ... hakkındaki hükmün DÜZELTİLEREK, sanık ... hakkındaki hükmün ise doğrudan ONANMASINA, 21.06.2012 tarihinde oybirliğiyle karar verildi.
