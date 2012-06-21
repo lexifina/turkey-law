@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3395 E. , 2012/4821 K.
+
+"İçtihat Metni"
+7.Hukuk Dairesinin 04.10.2011 tarih ve 2011/4303-2011/5705 E.K. sayılı ilamının, davacı ... ve paydaşları vekili Av....’a tebliğini içeren belge dosyada bulunmamaktadır. İlgiliye Yargıtay ilamı tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde Yargıtay İlamının adı geçen vekile 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.06.2012 tarihinde oybirliği ile karar verildi.
