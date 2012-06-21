@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7133 E. , 2012/7039 K.
+
+"İçtihat Metni"Konutta yağma, cebir ve tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 1. Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 1. Ağır Ceza Mahkemesinin 02/01/2012 gün ve 2011/514 E. 2012/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2012 tarihinde oybirliğiyle karar verildi.
