@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10403 E. , 2012/7068 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’ün yapılan yargılaması sonunda; şikâyetten vazgeçme nedeniyle davanın düşmesine dair Fethiye 2. Sulh Ceza Mahkemesinden verilen 14.09.2009 gün ve 2008/856 Esas, 2009/520 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 14.09.2009 tarihli hükmü, CMUK.nın 310/3. maddesinde öngörülen bir aylık yasal süreden sonra 19.10.2009 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 21.06.2012 tarihinde oybirliğiyle karar verildi.
