@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3726 E. , 2012/4818 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün davacı tarafın temyiz itirazlarının reddine ve BOZULMASINA ilişkin olarak daireden verilen 19.01.2012 gün ve 2011/4059-2012/186 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve paydaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Dairemizce verilen ilamda temyiz harcının sevhen yazıldığı anlaşıldığından, Yargıtay ilamının 1.bendinin sonunda yer alan "alınması gerekli 6.298,83 TL harçtan peşin ödenen 90,00 TL temyiz harcının mahsubu ile geriye kalan 6.208,83 TL harcın davacılardan tahsiline" sözlerinin hüküm yerinden çıkarılmasına, karar düzeltme nedeni olarak ileri sürülen sair yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, peşin alınan harcın istek halinde ilgililerine iadesine, 21.06.2012 gününde oybirliği ile karar verildi.
