@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7126 E. , 2012/7043 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurmak, kurulan örgüte üye olmak, örgüte bilerek, isteyerek yardım etme, örgüt faaliyeti çerçevesinde uyuşturucu ve uyarıcı madde ticareti yapma ve sağlama kullanmak amacıyla uyuşturucu madde bulundurmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 10. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesiyle Antalya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 04/10/2010 gün ve 2009/196 E. 2010/256 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2012 tarihinde oybirliğiyle karar verildi.
