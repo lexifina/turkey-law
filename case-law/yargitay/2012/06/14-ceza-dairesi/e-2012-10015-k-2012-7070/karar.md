@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10015 E. , 2012/7070 K.
+
+"İçtihat Metni"Sarkıntılık ve hakaret suçlarından sanık ...’ın yapılan yargılaması sonunda; atılı suçlardan beraatine dair Büyükçekmece 2. Sulh Ceza Mahkemesinden verilen 01.12.2009 gün ve 2007/413 Esas, 2009/935 Karar sayılı hükümlerin Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Üst Cumhuriyet Savcısının, 01.12.2009 günlü hükümleri, CMUK.nın 310/3. maddesinde öngörülen 1 aylık yasal süreden sonra 06.01.2010 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 21.06.2012 tarihinde oybirliğiyle karar verildi.
