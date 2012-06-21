@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9929 E. , 2012/7072 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 12.05.2011 gün ve 2011/66 Esas, 2011/180 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenilen suçun, 5560 sayılı Kanun ile değişik 5271 sayılı CMK.nın 253. maddesinin birinci fıkrasının (b) bendinin dördüncü alt bendi ve 254. maddelerine göre uzlaşma kapsamında kaldığı, uzlaşmanın da bir kovuşturma şartı olduğu gözetilerek öncelikle uzlaştırma işlemi yapılması, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 21.06.2012 tarihinde oybirliğiyle karar verildi.
