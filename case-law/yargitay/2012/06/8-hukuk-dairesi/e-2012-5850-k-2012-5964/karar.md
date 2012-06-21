@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2012/5850 E. , 2012/5964 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+Alacaklıların vekil vasıtasıyla, ilamda lehlerine hükmedilen vekalet ücretinin faiz ve icra vekalet ücretiyle birlikte tahsili amacıyla ilamlı takip başlattığı, borçlunun vekalet ücretinin tahsilinde icra vekalet ücreti talep edilemeyeceğinden bahisle şikayette bulunması üzerine, mahkemece vekalet ücretine, vekalet ücreti tahsil edilemeyeceği gerekçesiyle şikayetin kabulü ile icra emrinde bu kısmın iptaline karar verilmiştir.
+6100 sayılı HMK.nun 323/ğ maddesinde avukatlık ücreti, yargılama giderleri arasında sayılmıştır. Aynı yasanın 326. maddesi hükmünde de yargılama gideri olarak hükmolunan avukatlık ücretinin ancak yargılamanın tarafları arasında geçerli olacağı belirtilmiştir. Ayrıca, 1136 sayılı Avukatlık Yasasının 164/son maddesinde; (dava sonunda, kararla tarifeye dayanılarak karşı tarafa yüklenecek vekalet ücreti avukata aittir) hükmüne yer verilmiştir. Bu hüküm vekil ile müvekkil arasında çıkacak ve iç ilişkiden kaynaklanan uyuşmazlıkları düzenlemek amacıyla öngörülmüştür (HGK.07.04.2004 tarih ve 2004/12–213 Esas, 2004/215 Karar).
+Somut olayda ilamda hükmedilen ücreti vekaletin avukata ait olduğu tartışmasız ise de, yukarıda açıklanan gerekçelerle ödenmeyen avukatlık ücreti ancak asil adına takibe konularak tahsil edilebilir. İcra takibi de vekil vasıtasıyla yapıldığına göre alacaklı yararına İİK. nun 138. maddesi uyarınca avukatlık ücreti hesaplanacağından, takipte, icra vekalet ücreti istenmesinde yasaya aykırılık yoktur. Öte yandan, vekalet ücretinin tahsili için vekil vasıtasıyla yapılan icra takibinde icra vekalet ücreti verilmeyeceğine ilişkin yasal bir düzenleme de bulunmamaktadır.
+Yapılan bu açıklamalar ve yasal düzenlemeler ışığında mahkemece icra vekalet ücretine yönelik şikayetin reddi yerine, yazılı gerekçeyle kabulüne karar verilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366 ve HMK.nun 371.maddeleri uyarınca BOZULMASINA, taraflarca HUMK.nun 388/4. (HMK m.297/ç) ve İİK.nun 366/3.maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 21.06.2012 tarihinde oybirliğiyle karar verildi.
