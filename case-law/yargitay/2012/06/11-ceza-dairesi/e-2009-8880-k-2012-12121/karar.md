@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/8880 E. , 2012/12121 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Hükmolunan ceza miktarı itibari ile 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın, sanık müdafiinin ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın eyleminin, suç tarihinde yürürlükte bulunan 765 sayılı Yasanın 339/1 ve suç tarihinden sonra yürürlüğe giren 5237 sayılı Yasanın 204/2. maddelerinde öngörülen memurun resmi belgede sahtecilik suçunu oluşturacağı kabul olunarak lehe yasanın belirlenmesi sırasında yapılan uygulamalı karşılaştırmaya göre her iki yasa uyarınca temel cezanın alt sınırdan 3 yıl hapis cezası şeklinde tayin olunduğunun anlaşılması karşısında; 765 sayılı Kanunda yer almayıp, 5237 sayılı TCK' nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu uygulanan güvenlik tedbirlerinin bulunması nedeniyle 5237 sayılı Yasanın aleyhe olduğu gözetilmeden 5237 sayılı Yasadaki cezanın üst sınırı itibariyle lehe olduğundan bahisle yazılı şekilde 5237 sayılı Yasaya göre hüküm kurulması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “TCK.nun 204/2 ve TCK.nun 62/1” ibarelerinin çıkarılarak yerlerine sırasıyla “765 sayılı TCK'nun 339/1 ve 765 sayılı TCK'nun 59/2.” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.06.2012 gününde oybirliğiyle karar verildi.
