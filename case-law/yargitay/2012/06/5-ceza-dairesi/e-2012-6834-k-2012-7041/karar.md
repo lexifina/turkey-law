@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6834 E. , 2012/7041 K.
+
+"İçtihat Metni"Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satmak suçundan sanık ...'un yapılan yargılanması sırasında; Malazgirt Asliye Ceza Mahkemesiyle Patnos Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Patnos Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malazgirt Asliye Ceza Mahkemesinin 12/04/2011 gün ve 2011/38 E. 2011/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2012 tarihinde oybirliğiyle karar verildi.
