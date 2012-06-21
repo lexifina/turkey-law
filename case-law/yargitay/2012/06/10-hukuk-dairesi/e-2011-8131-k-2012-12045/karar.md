@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2011/8131 E. , 2012/12045 K.
+
+"İçtihat Metni"
+
+... (devredilen SSK) adına Av. ... ile ... aralarındaki dava hakkında İzmir 3. İş Mahkemesinden verilen 14.06.2010 günlü ve 439/395 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Tebligat Kanununun 21'inci maddesine göre, muhatap veya adına tebligatı kabule kanunen yetkili kimseler adreste yok ise tebliğ imkansızlığının söz konusu olduğu bu durumda tebliğ memuru Tebligat Tüzüğü 28. maddesine göre soruşturma işlemini yapmalıdır. Zira Tebligat Kanununun 21'inci maddesine göre kapıya yapıştırma tarihinin tebliğ tarihi kabul edilebilmesi için muhatap sadece tebligatın yapılacağı sırada adreste bulunmamalı ve fakat tevziat saatlerinden sonra o adrese geleceği belirli olmalıdır. (HGK. 13.10.1965 tarih ve 2/793-360; 16.09.1981 tarih ve 7/2371-604) Bu durumda davalı vasisine yapılan tebliğ işlemi “muhatabın tevziat saatinden sonra adrese dönüp dönmeyeceği” anlaşılamadığından usulsüz olup; gıyabi hükmün, anılan davalıya, Tebligat Kanununun 21'inci ve Tebligat Tüzüğünün 28'inci maddeleri gözetilerek, usulüne uygun şekilde tebliğ edilip, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde öngörülen prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.06.2012 gününde oybirliğiyle karar verildi.
