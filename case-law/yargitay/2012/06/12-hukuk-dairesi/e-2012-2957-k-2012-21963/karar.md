@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2012/2957 E. , 2012/21963 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gümüşhane İcra Hukuk Mahkemesi
+TARİHİ : 20/10/2011
+NUMARASI : 2011/33-2011/33
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 17/04/2008 tarih ve 5754 Sayılı Kanunun 52. maddesi ile değişik 88. maddesinin 16. fıkrası uyarınca, kurumun (Sosyal Güvenlik Kurumu Başkanlığı) süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde, 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanununun 51., 102. ve 106. maddeleri hariç, diğer maddeleri uygulanır. Kurum, 6183 Sayılı Kanunun uygulanmasında Maliye Bakanlığı ile diğer kamu kurum ve kuruluşları ve mercilere verilen yetkileri kullanır. Aynı maddenin 19. fıkrası uyarınca ise, kurumun pirim ve diğer alacaklarının tahsilinde, 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğacak uyuşmazlıkların çözümlenmesinde kurumun alacaklı biriminin bulunduğu yer iş mahkemesi yetkilidir. Bu durumda uyuşmazlığın çözümünde, alacaklı biriminin bulunduğu yer iş mahkemesi olan Gümüşhane İş Mahkemesi görevli ve yetkili olduğundan, mahkemece görevsizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir. Diğer taraftan, HMK'nun 297. maddesinin (1). fıkrasının (e) bendi gereğince hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/06/2012 gününde oybirliğiyle karar verildi.
