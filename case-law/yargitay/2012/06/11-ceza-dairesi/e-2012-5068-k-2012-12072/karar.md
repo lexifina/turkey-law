@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/5068 E. , 2012/12072 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Davaların zamanaşımı nedeniyle düşürülmesine
+
+I-5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...’a yüklenen "resmi belgede sahtecilik" suçunun yasada öngörülen cezasının üst sınırı itibariyle tabi olduğu karar tarihinde yürürlükte bulunan ve sanıklar lehine olan 5237 sayılı TCK.nun 66/1-e maddesinde öngörülen asli dava zamanaşımlarının, kesici son işlem tarihlerinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II-20.06.2012 günü UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanıklar ... ve ...’in hüküm tarihinden önce sırası ile 28.04.2009 ve 05.05.2004 tarihlerinde, sanık ...’nin ise hükümden sonra 18.06.2011 tarihinde vefat ettikleri anlaşıldığından 5237 sayılı TCK.nun 64/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar ..., ... ve ...’nin vefat etmesi nedeniyle haklarında açılan kamu davalarının 5237 sayılı TCK.nun 64/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 21.06.2012 gününde oybirliği ile karar verildi.
