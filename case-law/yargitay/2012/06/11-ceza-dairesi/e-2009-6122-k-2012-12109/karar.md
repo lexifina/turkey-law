@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/6122 E. , 2012/12109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgeyi yok etmek, görevi kötüye kullanmak, taşıt kanununa muhalefet etmek
+HÜKÜM : Sanıkların üzerlerine atılan suçları işlediklerine dair mahkumiyetlerine yeterli kesin ve inandırıcı delil elde edilemediğinden BERAATLERİNE,
+
+I- Sanıklar ... ve ...'ın "resmi belgeyi yok etmek" suçundan beraatlerine dair hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun olarak kabul ve takdir kılınmış olduğundan katılan vekilinin suçun sübut bulduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükümlerin istem gibi ONANMASINA,
+II- Tüm sanıkların "görevi kötüye kullanmak", sanık ...'ın "Taşıt Kanununa muhalefet etmek" suçlarından beraatlerine dair hükme yönelik katılan vekilinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; tüm sanıklara yüklenen "görevi kötüye kullanmak" suçu ile sanık ...'a yüklenen "Taşıt Kanununa muhalefet etmek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 05.03.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 21.06.2012 gününde oybirliğiyle karar verildi.
