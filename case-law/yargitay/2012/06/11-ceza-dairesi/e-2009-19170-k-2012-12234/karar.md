@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/19170 E. , 2012/12234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerini kullanmak
+HÜKÜM : 1)5237 sayılı TCK.nun 204/1, 62, 58/6. maddeleri gereğince 1 yıl 8 ay hapis cezası, cezanın mükerrirler özgü infaz rejimine göre infazı,
+2)5237 sayılı TCK.nun 268/1, 62, 58/6. maddeleri gereğince 10 ay hapis cezası, cezanın mükerrirler özgü infaz rejimine göre infazı
+
+1-Müdafiinin sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Suç tarihinden önce kasıtlı bir suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK’nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Müdafiinin sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Dosya içinde bulunan 26.08.2006 tarihli yakalama ve telefon ihbar tutanaklarına göre, sanığın...adına düzenlenmiş sahte sürücü belgesi ile içinde çeşitli iş yerlerinden çalınmış bilgisayar ve konfeksiyon malzemeleri bulunan ...plakalı araç ile seyir halinde olduğunun ihbar edilmesi üzerine takibe alındığı, uzun bir süre takip edilen aracın kaza yapması sonucu sanığın yaralı olarak yakalandığı ve aracın dışına savrulan cüzdanının içinde suça konu sahte sürücü belgesinin ele geçirildiği olayda; sanığın kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla gerçek kişi olduğu anlaşılan ...'in kimlik bilgilerini kullanmadığı ve herhangi bir suç isnadında bulunmadığı, emniyet güçlerinin sanığı yakaladıklarında sahte kimlik bulundurduğu ve gerçek kimliğini bildikleri, dolayısıyla yüklenen suçun yasal unsurları itibariyle oluşmadığı ve beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.06.2012 gününde oybirliğiyle karar verildi.
