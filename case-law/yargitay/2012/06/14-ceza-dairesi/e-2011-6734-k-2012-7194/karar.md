@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6734 E. , 2012/7194 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Denizli 2. Sulh Ceza Mahkemesinden verilen 18.03.2008 gün ve 2007/871 Esas, 2008/147 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22.06.2012 tarihinde oybirliğiyle karar verildi.
