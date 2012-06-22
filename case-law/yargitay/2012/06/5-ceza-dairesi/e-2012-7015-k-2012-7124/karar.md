@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7015 E. , 2012/7124 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Bursa 12. Asliye Ceza Mahkemesiyle Bursa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 12. Asliye Ceza Mahkemesinin 22/12/2011 gün ve 2010/31 E. 2010/864 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/06/2012 tarihinde oybirliğiyle karar verildi.
