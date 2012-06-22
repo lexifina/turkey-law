@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6905 E. , 2012/7127 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 22. Asliye Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 14/09/2011 gün ve 2010/171 E. 2011/396 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/06/2012 tarihinde oybirliğiyle karar verildi.
