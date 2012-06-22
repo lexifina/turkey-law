@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7054 E. , 2012/7134 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılanması sırasında; Kadıköy 2. Asliye Ceza Mahkemesiyle Kadıköy 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 2. Asliye Ceza Mahkemesinin 23/07/2010 gün ve 2008/684 E. 2010/748 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/06/2012 tarihinde oybirliğiyle karar verildi.
