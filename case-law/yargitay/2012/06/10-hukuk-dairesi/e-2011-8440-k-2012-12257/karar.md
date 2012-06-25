@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/8440 E. , 2012/12257 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile 1-... Madencilik Tur. San. ve Tic. Ltd. Şti. adıan Av. ... 2- ... Mirasçıları; a-... b-... c-... d-... adlarına Av.... aralarındaki dava hakkında Suluova Asliye Hukuk (İş) Mahkemesi'nden verilen 12.03.2010 günlü ve 73/73 sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalılardan ... mirasçıları vekiline tebliğ edilmiş ise de vekil tarafından, davalıların vekilliğinden çekildiğinin belirtilmiş olması karşısında gıyabi hükmün davalı asillere, vekillerinin çekilmeye ilişkin beyanını içeren dilekçesinin birer sureti de eklenerek, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 25.06.2012 gününde oybirliğiyle karar verildi.
