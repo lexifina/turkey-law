@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6953 E. , 2012/7178 K.
+
+"İçtihat Metni"6136 sayılı yasaya muhalefet, tehdit, silahla yaralama, iftira, kişiyi hürriyetinden yoksun kılma, korku, kaygı ve panik yaratacak şekilde ateş etmek suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ordu 3. Asliye Ceza Mahkemesiyle Ordu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ordu Ağır Ceza Mahkmesinin itiraz üzerine verdiği 02/04/2012 gün ve 2012/ 293 Değişik İş sayılı kararı zimnı görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 3. Asliye Ceza Mahkemesinin 27/01/2012 gün ve 2011/217 E. 2012/26 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
