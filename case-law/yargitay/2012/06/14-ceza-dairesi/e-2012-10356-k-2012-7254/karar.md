@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10356 E. , 2012/7254 K.
+
+"İçtihat Metni"Aralarında resmi bir evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Samsun 1. Sulh Ceza Mahkemesinden verilen 22.10.2009 gün ve 2008/1144 Esas, 2009/771 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün 21.07.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305. maddesi uyarınca verilen ceza miktarı itibarıyla kesin olup temyizi kâbil olmadığından, sanık müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 25.06.2012 tarihinde oybirliği ile karar verildi.
