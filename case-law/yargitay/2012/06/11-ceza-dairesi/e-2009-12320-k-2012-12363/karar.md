@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/12320 E. , 2012/12363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, hükmolunan ceza miktarı itibari ile sanık hakkında 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşılmış, incelenen dosya içeriğine göre katılan vekilinin ve sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, 765 sayılı TCK'nun 339/1, 59/2 ve 5237 sayılı TCK'nun 204/2, 62. maddeleri gereğince hükmolunan sonuç cezalar eşit ise de; 5237 sayılı TCK'nun uygulanması durumunda hapis cezasına mahkumiyetin doğal sonucu olarak 53. maddesindeki hak yoksunluğunun da uygulanması gerektiğinden 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “204/2 ve 62/1” ibarelerinin çıkartılarak, yerlerine “ 339/1 ve 59/2.” ibarelerinin yazılmak ve 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin hüküm fıkrasından tümden çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.06.2012 gününde oybirliğiyle karar verildi.
