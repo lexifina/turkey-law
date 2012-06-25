@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/2918 E. , 2012/4324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin davalı kooperatifin ortaklığından ihraç edildiğini, bu kararın genel kurulca alınması gerektiğini, esasen çıkarma gerekçesinin de yerinde olmadığını, ikametgahını baştan beri hiç değiştirmediğini, davalının çalışma alanında yer aldığını, halen kendisine ait veya kiraladığı arazilerde çeltik ekimi yaptığını ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının baştan bu yana müvekkilinin çalışma alanında ikamet etmediğini ve ortak olma koşullarını taşımadığını, ortak olmayanın zaten ihraç edilmeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, davalı kooperatifin anasözleşmenin orijinal metnini dosyaya sunmadığı, onaysız metinde ortaklıktan çıkarılma kararının genel kurulca verileceğinin düzenlendiği, yönetim kurulunun tek başına bu kararı veremeyeceği gerekçesiyle, davanın kabulüne dair verilen karar, Yargıtay 11. Hukuk Dairesi'nin 13.05.2010 tarih, 2010/5380 Esas, 2010/5362 Karar sayılı kararı ile davalı kooperatife ait anasözleşmesinin getirtilip, tüm dosya kapsamı birlikte değerlendirilerek davacının ihraç kararının yerinde olup olmadığının değerlendirilmesi ve sonucuna göre bir karar verilmesi gerektiği belirtilerek bozulmuş; mahkemece bozma ilamına uyularak ihraç kararının iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 25.06.2012 tarihinde oybirliğiyle karar verildi.
