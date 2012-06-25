@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7025 E. , 2012/7263 K.
+
+"İçtihat Metni"Cebir, tehdit ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılanması sırasında; Burhaniye Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 17/02/2012 gün ve 2012/65 E. 2012/78 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
