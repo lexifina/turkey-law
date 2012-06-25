@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2434 E. , 2012/4944 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 10.000 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... ... ile katılan ... ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, alınmayan 21,15 TL temyiz harcının davacı ... ...'dan, alınmayan 21,15 TL temyiz harcının katılan ... ... ve arkadaşlarından alınmasına, 25.06.2012 gününde oybirliği ile karar verildi.
