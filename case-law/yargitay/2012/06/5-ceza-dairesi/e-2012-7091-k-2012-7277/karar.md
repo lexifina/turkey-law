@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7091 E. , 2012/7277 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ... 'ın yapılan yargılanması sırasında; Bozyazı Asliye Ceza Mahkemesiyle Mersin 1. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 1. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bozyazı Asliye Ceza Mahkemesinin 14/09/2011 gün ve 2011/4 E. 2011/364 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
