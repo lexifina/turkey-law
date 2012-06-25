@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6066 E. , 2012/7184 K.
+
+"İçtihat Metni" Başkasına ait banka veya kredi kartının haksız olarak kullanılması suretiyle haksız yarar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 1. Asliye Ceza Mahkemesinin 16/12/2011 gün ve 2011/757 E. 2011/817 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
