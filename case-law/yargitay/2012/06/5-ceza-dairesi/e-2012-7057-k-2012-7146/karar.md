@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7057 E. , 2012/7146 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağını kullanmadan hamiline çek düzenlemek suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; İstanbul 6. Sulh Ceza Mahkemesiyle Adana 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 4. Sulh Ceza Mahkemesinin 30/05/2011 gün ve 2011/922 E. 2011/1270 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
