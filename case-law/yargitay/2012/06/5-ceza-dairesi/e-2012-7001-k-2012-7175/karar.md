@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7001 E. , 2012/7175 K.
+
+"İçtihat Metni"Mala zarar verme ve silahla yaralamaya teşebbüs suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Osmaniye 2. Ağır Ceza Mahkemesiyle Kadirli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli Asliye Ceza Mahkemesinin 20/12/2011 gün ve 2011/706 E. 2011/731 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
