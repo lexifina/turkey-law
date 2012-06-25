@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/5452 E. , 2012/12368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : TCK 342/1, 59/2. maddeleri gereğince; 1 yıl 8 ay hapis.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Suç tarihinde yürürlükte bulunan ve sanık lehine hükümler içerdiği kabul edilen 765 sayılı TCK'na göre uygulama yapıldığı halde, sanığın gözaltında ve tutuklulukta geçirdiği sürenin hükmolunan hapis cezasından mahsubuna ilişkin kısımda dayanak kanun maddesi olarak 765 sayılı TCK'nun 40. maddesi yerine, 5237 sayılı TCK'nun 63. maddesinin gösterilmesi yasaya aykırı,
+2-Sanığın adli sicil kaydında geçen 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetine ilişkin eyleminin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü, keza adli sicil kaydında yer alan 3167 sayılı Kanunun 13/1. maddesinde düzenlenen çek defterini geri vermeme fiillerinden mahkumiyetine ilişkin eylemlerinin ise 20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu ile suç olmaktan çıkarılmış olduğu cihetle, hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231 ve TCK’nun 7/2. maddeleri gereğince, sanık hakkında 'hükmün açıklanmasının geri bırakılması' kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.06.2012 gününde oybirliğiyle karar verildi.
