@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/12838 E. , 2012/12292 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :738-276
+
+Dava, iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan harcama ve ödemelerden ilk rücu davasından bakiye kusur farkından kaynaklanan kurum zararının 506 sayılı Kanununun 10 ve 26. maddesi uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ...tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, bozmaya uygun bulunmasına ve delillerin taktirinde bir isabetsizlik bulunmamasına göre davalıların tüm, davacı kurum vekilinin aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddi gerekir.
+
+2- Davalıların her ikisinin 506 sayılı Kanunun 26. maddesi uyarınca sigortalıya bağlanan gelir, yapılan harcama ve ödemelerden önceki rücu davasından kalan bakiye kusur farkından müteselsilen, ayrıca işveren ...’ın 10. madde uyarınca münferiden sorumlu olduğu gözetilmeksizin hükmüne uyulan Bozma ilamının hatalı değerlendirilmesi sonucu noksan rücu alacağına hükmolunması, ayrıca dava tarihi itibarıyla Anayasa Mahkemesi İptal Kararı öncesinde açılmış olup, iptal kararı sonucu oluşan hukuki durum nedeniyle davacı Kurumun davada haksız çıkan olarak nitelendirilip vekalet ücreti ile sorumlu tutulması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+
+SONUÇ: Hüküm fıkrasının “2.” numaralı bent içeriğinin tamamen silinerek, yerine, “2- Bakiye kusur farkı nedeniyle 6.788,46 TL gelirin 13.05.2004 onay tarihinden itibaren işleyecek yasal faizi ile, harcama ve ödemelerden oluşan 2.670,34 TL’nin sarf ve tediye tarihlerinden itibaren işleyecek yasal faizi ile 506 sayılı Kanununun 26. maddesi uyarınca davalılardan müşterek ve müteselsilen tahsili ile davacı Kuruma verilmesine,” cümlesinin yazılmasına, “3.” numaralı bent içeriğinin tamamen silinerek, yerine, “3- 506 sayılı Kanununun 10. maddesi uyarınca gelirler yönünden 1.357,69 TL’nin 13.05.2004 onay tarihinden, harcama ve ödemeler yönünden 534,07 TL’nin sarf ve tediye tarihlerinden itibaren işleyecek yasal faizi ile davalılardan işveren ...’dan tahsili ile davacı Kuruma verilmesine,” harca ilişkin “5.” paragraf içeriğinin tamamen silinerek, yerine, “Hüküm altına alınan miktar üzerinden hesaplanan 674,22 TL nisbi karar ve ilam harcının davalılardan müşterek ve müteselsilen tahsili ile hazineye irat kaydına,” cümlesinin yazılmasına, davacı yararına vekalet ücretine ilişkin “6.” paragrafta yer alan “1.000,00” rakamlarının silinerek, yerine, “1.362,21” rakamlarının yazılmasına, davalılar yararına vekalet ücretine ilişkin “7.” paragraf içeriğinin tamamen silinerek, hüküm fıkrasından çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 25.06.2012 tarihinde oybirliğiyle karar verildi.
