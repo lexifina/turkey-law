@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6284 E. , 2012/7155 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; İstanbul 49. Asliye Ceza Mahkemesiyle İstanbul 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 49. Asliye Ceza Mahkemesinin 22/03/2012 gün ve 2012/245 E. 2012/191 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
