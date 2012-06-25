@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6984 E. , 2012/7182 K.
+
+"İçtihat Metni"Kasten yaralama, 6136 sayılı kanuna muhalefet suçlarından sanık ...'ün yapılan yargılanması sırasında; Gebze Ağır Ceza Mahkemesiyle Gebze 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Asliye Ceza Mahkemesinin 17/11/2011 gün ve 2008/994 E. 2011/1412 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
