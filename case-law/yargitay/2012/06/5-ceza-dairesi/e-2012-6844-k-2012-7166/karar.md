@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6844 E. , 2012/7166 K.
+
+"İçtihat Metni" Hukuki ilişkiden doğan alacağını tahsil etmek amacıyla yağma, hakaret ve konut dokunulmazlığını ihlal suçlarından sanık ...'un yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 08/02/2012 gün ve 2012/48 E. 2012/122 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
