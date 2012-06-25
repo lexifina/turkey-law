@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/2758 E. , 2012/9495 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalı ...( Orman ve Su İşleri Bakanlığı) ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, ... köyü, 364 parsel sayılı taşınmazın davalı gerçek kişiler adına tapuda kayıtlı olduğunu, yörede ilk kez yapılan ve 11/06/2009 - 11/12/2009 tarihleri arasında ilân edilen orman kadastrosu sırasında, öncesi tamamen orman olan taşınmazın kadastro komisyonu tarafından orman sayılmayarak orman alanı dışında bırakıldığını iddia ederek, işlemin iptali ile taşınmazın tamamının orman alanı içine alınmasını istemiştir. Mahkemece davanın kısmen kabulüne, krokide (B) = 4960 m²'lik kısmın orman sınırları içine alınmasına, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı ... Yönetimi ve davalı ... ile ... (Orman ve Su İşleri Bakanlığı) tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (B) bölümünün orman sayılan, diğer bölümlerin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalı ...'dan onama harcı alınmasına yer olmadığına ve yatırdığı peşin temyiz harcının istek halinde iadesine, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine Hazineden harç alınmasına yer olmadığına 25/06/2012 gününde oybirliği ile karar verildi.
