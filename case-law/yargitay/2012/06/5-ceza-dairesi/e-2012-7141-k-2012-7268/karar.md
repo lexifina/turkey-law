@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7141 E. , 2012/7268 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Edremit 1. Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Burhaniye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 19/03/2012 gün ve 2012/559 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 19/03/2012 gün ve 2012/559 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
