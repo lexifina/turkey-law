@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2010/1620 E. , 2012/20412 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Diğer temyiz itirazları yerinde değil ise de,
+1-Suç tarihinde yürürlükte bulunan 5846 sayılı Yasa hükümleri ile 5728 sayılı Yasa ile değişik 5846 sayılı Yasa hükümleri birlikte ele alınıp, 5237 sayılı TCK'nun 7/2. maddesi uyarınca önceki ve sonraki yasaların bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle denetime olanak sağlayacak biçimde lehe olan hükmün belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2-Uygulanma koşulları oluştuğundan, sanığın sabıkasında kayıtlı Ankara Fikri ve Sınai Haklar Ceza Mahkemesi'nin 14.12.2005 tarih ve 2005/430 - 2005/596 E.K. sayılı ilamının tekerrüre esas alınması gerekirken hatalı değerlendirme sonucu suç tarihinden sonra verilen sanığın sabıkasında kayıtlı Ankara Fikri ve Sınai Haklar Ceza Mahkemesi'nin 06.12.2007 tarih ve 2007/405 -2005/510 E.K. sayılı ilamının tekerrüre esas alınması,
+3-5237 sayılı TCK'nın 58/7. Maddesinde, mahkumiyet kararında, sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtileceği öngörülmüştür.
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108.maddesinin (4), (5) ve (6) fıkralarında ise "Hâkim, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıvermeye ilişkin hükümler uygulanır. Hâkim, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir" denmiştir. Ancak, denetim süresini belirleme ve gerektiğinde uzatma görevi hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirirek koşullu salıverme ile ilgili kararı verecek olan mahkemeye aittir.
+Buna göre mahkûmiyet hükmünde, mükerrir olan sanık hakkında 5237 sayılı TCK'nun 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5275 sayılı Yasa'nın 108/2. maddesi uyarınca mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktar yönünden kazanılmış hak saklı kalmak üzere hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/06/2012 gününde oybirliğiyle karar verildi. .
