@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/6306 E. , 2012/9493 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava on adet taşınmaz ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazların satılarak ortaklığının giderilmesine karar verilmiş hüküm davalılar vekili tarafından temyiz edilmiştir.
+Asıl olan duruşma tutanağına yazılıp taraflara tefhim olunan karardır. Tefhim ile birlikte yargılamadan elini çekmiş olan hakim tefhim ettiği kararı taraflara tebliğ etmek durumundadır. Sonradan yazılan gerekçeli kararın kısa karara uygun olması zorunludur. 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar sayılı İçtihadı Birleştirme Kararında, tefhim edilen kısa kararla gerekçeli kararın uyum içinde olması gerektiği öngörülmüştür. İçtihadı Birleştirme Kararında; çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Olayımızda; Mahkemece verilen kısa kararda davaya konu ... Köyü 683, 689, 1161, 1163, 1513, 1805, 1813, 2344, 2345, 4308 parsel nolu taşınmazların ortaklığının açık arttırma suretiyle satılarak giderilmesine karar verildiği halde buna uygun yazılması gereken gerekçeli kararda davaya konu edilmeyen ... Köyü 234, 237, 238, 265, 369, 370, 380, 384, 395, 416, 419 parsel nolu taşınmazların ortaklığının açık arttırma suretiyle satılarak giderilmesine karar verilmek suretiyle kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Asıl olan kısa karar olup buna aykırı biçimde oluşturulan gerekçeli karar hukuki bir değer taşımamaktadır. Bu nedenle mahkemece önceki kararla bağlı olmaksızın çelişkiyi gidermek suretiyle yeni bir karar vermek gerekir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.06.2012 tarihinde oybirliğiyle karar verildi.
