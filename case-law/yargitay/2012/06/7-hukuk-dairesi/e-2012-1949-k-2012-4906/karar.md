@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/1949 E. , 2012/4906 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davaya konu 163 ada 18 parsel sayılı 18434,03 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Askı ilan süresinde davacı hazine vergi kayıtlarına dayanarak taşınmazın kanunları uyarınca devlete kalan taşınmazlardan olduğunu bu nedenle zilyetlikle edinme koşullarının oluşmadığını öne sürerek dava açmıştır. Mahkemece davacının davasının kabulüne, dava konusu taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Dava konusu taşınmazın sınırında bulunan ve mera olarak sınırlandırılan komşu taşınmaz arasında ayırıcı unsur olarak doğal ya da yapay bir sınır bulunmadığından davaya konu taşınmazın meraya elatılarak kazanıldığının kabulü gerekir.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından tarafların temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan harcın mahsubu ile geriye kalan 4,00 TL harcın hükmü temyiz eden ...'den alınmasına, 25.06.2012 gününde oybirliği ile karar verildi.
