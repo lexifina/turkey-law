@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7239 E. , 2012/7938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar dava dilekçesinde, kızları ...'ın 01.06.1996 olan doğum tarihinin 01.06.1993 olarak düzeltilmesine karar verilmesini istemiş, mahkemece ... ve ...'nın doğum tarihlerinin düzeltilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar dava dilekçesinde kızları ...'ın, davacı baba ... duruşmadaki beyanı ile de oğlu ...'nın doğum tarihlerinin düzeltilmesini istemiş, mahkemece ... ve ...'nın doğum tarihlerinin düzeltilmesine karar verilmiştir.
+Doğum tarihinin düzeltilmesine ilişkin davalar, diğer kayıt düzeltme davaları gibi kamu düzeni ile yakından ilgili bulunduğundan, hakim, taleple bağlı kalmayarak re'sen de yapacağı araştırma ile elde ettiği bulgulara göre ve öteki kayıtlarla çelişki meydana getirmeyecek şekilde usulüne uygun olarak açılmış bir dava sonunda kayıt düzeltimine karar verebilir.
+Dosyada bulunan ... Bölge Eğitim ve Araştırma Hastanesi'nin 01.12.2011 tarihli raporunda, doğum tarihinin düzeltilmesi istenilen ...'ın 21 yaş sonu ile uyumlu olduğu bildirildiğine göre ...'ın doğum tarihinin aynı anneden olan diğer kardeşleri ile çelişki yaratmayacak şekilde düzeltilmesine karar verilmesi gerekirken, taleple bağlı kalınarak raporla uyumlu olmayacak şekilde doğum tarihinin düzeltilmesine karar verilmesi doğru değildir.
+Bundan ayrı doğum tarihinin düzeltilmesine karar verilen ...'nın, yaşının düzeltilmesi istemiyle usulüne uygun açılmış bir dava bulunmadığı halde davacı ...'nin duruşmadaki istemi dikkate alınarak ...'nın da doğum tarihinin düzeltilmesine karar verilmesi doğru görülmemiştir.
+Kabule göre de; doğum tarihinin düzeltilmesine karar verilen Yakup ile aynı anneden doğduğu anlaşılan kardeşi 25.06.1995 doğumlu Tuğba arasında düzeltilen doğum tarihine göre 2 günlük bir zaman farkı bulunmaktadır. Bir kadının bu süre içerisinde iki kere doğum yapmasının tıbben mümkün olmadığı açık olup, hakim nüfus kayıtlarında düzeltme yaparken bu kayıtların diğerleri ile çelişik olmamasına özen göstermeli, böyle bir sonucu doğuracak karar vermemelidir. Mahkemece belirtilen hususlara dikkat edilmeden hüküm kurulması da yasaya aykırıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 25.06.2012 gününde oybirliğiyle karar verildi.
