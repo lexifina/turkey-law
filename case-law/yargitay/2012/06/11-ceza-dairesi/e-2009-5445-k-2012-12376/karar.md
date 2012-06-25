@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/5445 E. , 2012/12376 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı Kanunun 204/1. maddesi uyarınca 2 yıl hp.
+
+Suç tarihinden önce kasıtlı bir suçtan mahkumiyetine karar verilen sanık hakkında 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231. maddesinde düzenlenen ‘hükmün açıklanmasının geri bırakılması’ kararı verilemeyeceği kabul edilerek inceleme yapılmış, kasten işlenen bir suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanması gereken ve 5237 sayılı TCK'nun 53. maddesinde gösterilen hak yoksunluklarının infaz sırasında nazara alınması olanaklı görülmüştür.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı veya azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, elde edilen delillerin mahkumiyet hükmü kurulması için yeterli olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 25.06.2012 gününde oybirliği ile karar verildi.
