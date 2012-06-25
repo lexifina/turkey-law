@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/6801 E. , 2012/7905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, davacının 26.08.1976 olan doğum tarihinin 01.04.1977 olarak düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Geri çevirme kararı ile davacının doğum tutanağında belirtilen doğum raporunun ilgili nüfus idaresinden getirtilip, bu raporda geçen hastanenin zaman içerisinde adının değişmiş olabileceği de dikkate alınarak, doğumun gerçekleştiği hastaneden doğum belgelerinin getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak için dosya geri çevrilmiş ise de, nüfus müdürlüğünden gelen yanıtta doğum raporunun arşivlerinde bulunmadığı bildirilmiş, mahkemece bu yanıt ile yetinilerek dosya gönderilmiştir. Geri çevirme kararındaki doğumun gerçekleştiği hastaneden davacının doğumuna ilişkin belgelerin istendiği de dikkate alınarak, doğum tutanağında geçen ... Doğumevi Hastanesi Baştabipliği'nin 29.03.1977 tarih 8195 sayılı doğum raporuna ilişkin belgelerin, ... Doğumevi'nden (zaman içerisinde adının değişmiş olma olasılığı ilgili bakanlıktan tespit edilerek değişmiş ise hastaneden) davacının doğumuna ait belgelerin getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 25.06.2012 gününde oybirliğiyle karar verildi.
