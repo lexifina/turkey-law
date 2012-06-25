@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2012/12237 E. , 2012/12202 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :49-222
+
+Davacı, 01.08.2003-05.02.2004 tarihleri arasında davalı işveren yanında hizmet akti ile çalıştığının tespitini istemiştir.
+Mahkemece, ilâmında belirtildiği şekilde yetkisizlik kararı verilmiştir.
+Hükmün, davacı avukatı ile davalılardan ... Sig. A.Ş. avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, hizmet süresinin tespitini talep etmiş ise de, davalı Kurum vekili çalışmanın geçtiği iddia olunan yerin İstanbul sınırları içinde olması nedeniyle, yetkili mahkemenin İstanbul İş Mahkemesi olduğunu ileri sürmüş ve Mahkemece bu gerekçeyle yetkisizlik kararı verilmiştir.
+5510 sayılı Kanunun uygulanmasından doğan uyuşmazlıklarda anılan yasada hüküm bulunmaması nedeni ile yetkili mahkemenin Hukuk Usulü Muhakemeleri Kanununa ilişkin genel hükümlere göre belirlenmesi gerekir. Bu çevrede, davanın, kural olarak Hukuk Usulü Muhakemeleri Kanununun 9 ve 17. maddeleri gereğince davalı ... Sigortalar Kurumu Başkanlığının bulunduğu Ankara veya işlemlerin yapıldığı şubenin bulunduğu yerde açılması gerekir. 12.01.2011 kabul tarihli 6100 sayılı Hukuk Muhakemeleri Kanununun 5 ve devamı maddelerinde yetki konusunda benzer düzenlemeler getirilmiş olup, 14. maddesinin (1). paragrafında “bir şubenin işlemlerinden doğan davalarda, o şubenin bulunduğu yer mahkemesi de yetkilidir.” hükmü düzenlenmiştir.
+Diğer taraftan iş davalarının en kısa sürede sonuçlandırılması yasa hükmü gereği olup, konuya sosyal güvenlik açısından da bakıldığında yetkiye ilişkin genel usul kurallarının katı biçimde uygulanması, bu hukuk dalının amacı ile de bağdaştırılamaz. Kural olarak dar gelirli durumda bulunan sigortalının haklarını teslimde zorlaştırıcı değil, yasaların olanak verdiği ölçüde olabildiğince kolaylaştırıcı olunmalıdır.
+Uyuşmazlığa konu işlemlerin yürütüleceği SGK Başkanlığı'nın şubesinin bulunduğu yer mahkemesi veya sigortalının son çalıştığı yer mahkemesi olmak üzere, davacının bu mahkemelerden herhangi birinde dava açma imkanı bulunmakla ve davacının da seçimlik hakkını kullanarak SGK Başkanlığı'nın şubesinin bulunduğu yer mahkemesi olan ve davacının iddiasına göre hizmetin geçtiği yer olan İzmir İş Mahkemesinde davayı açtığı anlaşılmakla, mahkemece işin esasına girilerek sonucuna göre hüküm kurulması gerekirken, davalı işverenlerin ikametgahına göre davacının son çalıştığı yer mahkemesi olarak İstanbul İş Mahkemesinin yetkili olduğundan bahisle, dava ile ilgili olarak yetkisizlik kararı verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekili ile davalılardan ... Sig AŞ vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacı ve davalılardan ... Sigorta A.Ş.'ye iadesine, 25.06.2012 gününde oybirliği ile karar verildi.
