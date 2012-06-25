@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7119 E. , 2012/7144 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'un yapılan yargılanması sırasında; Dinar Asliye Ceza Mahkemesiyle Dinar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dinar Ağır Ceza Mahkemesinin itiraz üzerine verdiği 30/07/2010 gün ve 2010/329 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Dinar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dinar Asliye Ceza Mahkemesinin 08/06/2010 gün ve 2008/419 E. 2010/371 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
