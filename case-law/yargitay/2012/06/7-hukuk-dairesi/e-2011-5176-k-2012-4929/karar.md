@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5176 E. , 2012/4929 K.
+
+"İçtihat Metni"
+1-Dava konusu 101 ada 77 parsel sayılı taşınmaza komşu aynı ada 71, 73, 75 ve 76 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanakları tapu kayıtların Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının Mahkemesinden,
+2-Dava konusu taşınmazın bulunduğu kadastro çalışma alanı içerisinde davacıların babası ... mirasçıları adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.06.2012 gününde oybirliği ile karar verildi.
