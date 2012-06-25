@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7023 E. , 2012/7245 K.
+
+"İçtihat Metni"Başkalarına ait kimlik veya kimlik bilgilerini kullanma suçundan sanık ...'nin yapılan yargılanması sırasında; Tercan Asliye Ceza Mahkemesiyle Elazığ 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tercan Asliye Ceza Mahkemesinin 23/04/2011 gün ve 2011/55 E. 2011/54 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
