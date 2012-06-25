@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6998 E. , 2012/7271 K.
+
+"İçtihat Metni"Neticesi sebebiyle ağırlaşmış yaralama ve kişiyi hürriyetinden yoksun bırakma suçlarından sanıklar...., ... ve ...'nın yapılan yargılanmaları sırasında; Bursa 2. Asliye Ceza Mahkemesiyle Bursa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 1. Ağır Ceza Mahkemesinin 01/02/2011 gün ve 2012/26 E. 2012/10 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
