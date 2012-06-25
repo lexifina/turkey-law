@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6822 E. , 2012/12406 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1,59/2. maddelerinin uygulanarak sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına
+
+Sanığın, eniştesi ...'den aldığı boş çeki keşide edip yaptığı alış veriş nedeniyle ...'e vermesinden ibaret olayda, çekin sahibi ve sanığın akrabası olan ...'in 17.06.2009 günlü oturumda “sanık benim kayınçom olur, benim tüp bayiim vardı, sanık da bana yardım ediyordu, ben olmadığım zaman benim adıma çek kesmesi ve imzalaması için vekaletname vermiştim ve şifaen de yetki vermiştim” şeklindeki ifadesi ile dosyada fotokopisi bulunan Silivri 2.Noterliğince düzenlenmiş 02.12.1999 tarih, 15601 yevmiye sayılı vekaletnamede ...'in, sanık ...'a banka hesabından para çekmeye, çek tahsil etmeye, çek karnesi almaya, Milangaz LPG Dağıtım Tic. ve San. A.Ş adına çek keşide etmeye ve iş yeri ile ilgili bir çok işleri yapmaya yetki vermiş olması da gözetilerek, sanığın daha önce eniştesi ...'e ait şahsi çeklerini düzenleyip düzenlemediği, bu şekilde sanık tarafından düzenlenmiş çek ya da çeklerin ... tarafından ödenip ödenmediği hususlarının bankadan ve ...'den sorulup araştırılmasından ve yüklenen resmi belgede sahtecilik suçunun manevi unsuru itibariyle ne şekilde oluştuğu karar yerinde tartışılmasından sonra sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.06.2012 gününde oybirliğiyle karar verildi.
