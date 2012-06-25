@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/2715 E. , 2012/12344 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1-)18.06.2012 günü UYAP’tan alınan güncellenmiş nüfus kayıt örneğinden sanık ...'ın 25.02.2011 tarihinde hükümden sonra vefat ettiği anlaşıldığından, hakkındaki kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması,
+2-)5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanık ...'ye yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 26.07.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususlarda 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık ...'ın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK’nun 64 ve 5271 sayılı CMK.nun 223/8 maddeleri, diğer sanık ... hakkındaki kamu davasının ise gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25.06.2012 gününde oybirliğiyle karar verildi.
