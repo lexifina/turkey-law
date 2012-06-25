@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6842 E. , 2012/7180 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ün yapılan yargılanması sırasında; Isparta Ağır Ceza Mahkemesiyle Eğirdir Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eğirdir Sulh Ceza Mahkemesinin 07/03/2012 gün ve 2011/280 E. 2012/48 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2012 tarihinde oybirliğiyle karar verildi.
