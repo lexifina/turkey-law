@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15902 E. , 2012/7204 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak, Kütahya 1. Ağır Ceza Mahkemesinden bozma üzerine verilen 23.12.2010 gün ve 2010/189 Esas, 2010/334 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içereğine göre 5237 sayılı TCK.nın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan hükümlü müdafiin temyiz itirazlarının reddiyle kararın ONANMASINA, 25.06.2012 oybirliğiyle karar verildi.
