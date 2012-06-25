@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/12302 E. , 2012/7243 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma, silahla tehdit, mala zarar verme ve kasten yaralama suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan beraatine dair Muğla 2. Ağır Ceza Mahkemesinden verilen 16.06.2009 gün ve 2005/161 Esas, 2009/187 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan mağdure vekili ve katılan ... vekili ve katılan ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan mağdure vekili, katılan ... vekili ve katılan ...'nin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.06.2012 tarihinde oybirliğiyle karar verildi.
