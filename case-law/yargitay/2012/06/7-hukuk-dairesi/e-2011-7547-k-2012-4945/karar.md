@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/7547 E. , 2012/4945 K.
+
+"İçtihat Metni"
+1-Davacı ...'ın tutunduğu 13.09.1991 tarih ve 18 sayılı, 07.05.1991 tarih ve 9 sayılı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte dayanağı belgeler ve varsa haritaları ile kadastro tespiti sırasında her hangi bir taşınmaz veya taşınmazlara revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü taşınmazlara ilişkin kadastro tespit tutanaklarının onaylı örneklerinin Tapu Sicil Müdürlüğünden,
+2-1958 tarihli 51 nolu Toprak Tevzi Komisyonunun ... Köyüne ait 2 ada 156, 34, 180 ve 3 ada 118 parsel numaralı belirtmelik parsel sayılı taşınmazlara ilişkin belirtmelik tutanağı, dağıtım cetveli ve dağıtım haritasının Özel İdare Müdürlüğünden,
+3-Dava konusu 110 ada 44, 112 ada 3, 4 ve 61, 141 ada 5, 158 ada 8 ve 9 parsel sayılı taşınmazların tutanak asıllarının Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden,
+4-Kadastro Mahkemesinin 2006/457 E., 2006/469 E. sayılı dava dosyasının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.06.2012 gününde oybirliği ile karar verildi.
