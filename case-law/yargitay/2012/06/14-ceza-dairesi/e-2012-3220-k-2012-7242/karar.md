@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3220 E. , 2012/7242 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine dair Eskişehir 4. Asliye Ceza Mahkemesinden verilen 08.03.2011 gün ve 2010/416 Esas, 2011/217 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sarkıntılık suçundan verilen zamanaşımı nedeniyle düşme hükmü usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.06.2012 tarihinde oybirliğiyle karar verildi.
