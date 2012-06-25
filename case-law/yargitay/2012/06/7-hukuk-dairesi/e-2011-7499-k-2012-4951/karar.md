@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/7499 E. , 2012/4951 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 6, 8, 15, 22, 29, 33, 34, 40, 52, 60, 75, 78, 79, 80, 93, 100, 108, 115, 119, 121, 125, 133, 139, 150, 152, 158, 159, 169, 179, 206, 212, 214, 219, ve 230 parsel sayılı 51625 m², 145500 m², 110750, 14750 m², 128125 m², 115250 m², 151750 m², 223750 m², 25750 m², 33500 m², 11500 m², 9750 m², 53750 m², 46625 m², 42875 m², 10000 m², 11150 m², 17625 m², 31875 m², 138500 m², 34375 m², 4400 m², 11200 m², 28750 m², 34500 m², 34500 m², 5411 m², 13625 m², 6920 m², 2100 m², 2460 m², 4780 m² ve 7280 m² yüzölçümündeki taşınmazlar tutanaklarında belirtilen hukuksal nedenlere dayanılarak ölü olduğu belirtilmek suretiyle ... ile ... ve paydaşları adlarına tespit ve tescil edilmiştir. Davacı ..., ölü ... mirasçıları davalılar ... ve arkadaşları payına yönelik dava açmıştır.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... 'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.06.2012 gününde oybirliği ile karar verildi.
