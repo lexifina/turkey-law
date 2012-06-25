@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2012/3228 E. , 2012/8092 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, patlayıcı madde bulundurma ve nakletme, kasten öldürmeye teşebbüs, mala zarar verme
+Hüküm : 1- TCK'nın 302/1, 62/1, 53/1-3, 58/9, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet 2- TCK'nın 302/2. maddesi delaletiyle TCK'nın 82/1-a-c-g, 35/2, 62/1, 53/1-3, 58/9, 3713 sayılı Kanunun 5/1. (9 kez) maddeleri uyarınca mahkumiyet 3- TCK'nın 302/2. maddesi delaletiyle TCK'nın 174/1, 174/2, 3713 sayılı Kanunun 5/2, 62/1, 52/2-son, 53/1-3, 58/9 (2 kez) maddeleri uyarınca mahkumiyet 4- TCK'nın 302/2. maddesi delaletiyle TCK'nın 151/1, 152/2-a, 62/1, 53/1, 58/9, 3713 sayılı Kanunun 5/1. (4 kez) maddeleri uyarınca mahkumiyet
+5- TCK'nın 302/2. maddesi delaletiyle TCK'nın 152/1-a, 152/2-a, 62/1, 53/1, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükümlere esas alınan 23.06.2007 tarihli ihbar tutanağı, telefon görüşmelerine ilişkin tutanaklar, cep telefonu irtibatını gösterir
+şema, müştekiler ..., ..., ..., ..., ...'e ait kesin doktor raporları ve hazırlık beyanları, 06.04.2007 ve 15.06.2007 tarihli olay tutanakları, 03.07.2007 tarihli yakalama ve ev arama tutanakları, Diyarbakır 6. Ağır Ceza Mahkemesi'nin 23.06.2007 ve 04.07.2007 tarihli telefon dinleme kararları, 04.07.2007 tarihli teşhis tutanağı, tanık İdris Civelek'in hazırlık beyanı ve teşhis tutanağı, sanık hakkında düzenlenen 2007/871 Esas sayılı ve 27.08.2007 tarihli iddianamenin aslı ya da onaylı örneği, sanık hakkında tefrik kararı verilmeden önce düzenlenen 19.01.2010 ve 09.03.2010 tarihli duruşma tutanaklarının aslı ya da onaylı örneklerinin dosya içinde konulduktan sonra iade edilmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2012 tarihinde oybirliğiyle karar verildi.
