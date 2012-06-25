@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2012/6996 E. , 2012/8005 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısman kabul kısmen reddine dair verilen hükmün, süresi içinde davalı ... Sigorta vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkili ... Sigorta’ya Kasko poliçesi ile sigortalı aracın, davalı ...’in işleteni, davalı ...’in sürücüsü olduğu ve davalı ... Sigorta’ya ... poliçesi ile sigortalı aracın çarpması nedeniyle meydana gelen kaza sonucunda hasarlandığını belirterek 2.286,70 TL hasar bedelinin ödeme tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... Sigorta vekili, kazanın karayolunda değil, şantiyede meydana geldiğinden ... teminatı dışında olduğunu belirterek davanın reddini savunmuştur.
+Davalılar ... ve ... vekili, kazanın Van’da meydana geldiğinden Van mahkemelerinin yetkili olduğunu, kazanın karayolunda meydana geldiğinden sigortacının sorumlu olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece; toplanan delillere ve alınan bilirkişi raporuna göre, davanın kısmen kabulü ile 1.869,61 TL.nin davalılar ... ve ...’den 04.01.2009 ödeme tarihinden, davalı sigortacıdan dava tarihinden itibaren işleyecek yasal faiziyle ve poliçe limitiyle sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmiş, hüküm davalı ... Sigorta vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanununun 2.maddesinde "Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa; a) Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile, b) Erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, Bu Kanun hükümleri uygulanır." hükmü getirilmiştir. Kazalı araç sürücüleri tarafından tanzim edilen kaza tespit tutanağında kazanın kumocağında meydana geldiği belirtilmiştir. Mahkemece, kazaya karışan araç sürücülerinin de beyanı alınmak suretiyle olay yerinde keşif yaparak, kazanın meydana geldiği yerin KTK.nun 2. maddesinde belirtilen yerlerden olup olmadığının belirlenmesi gerekirken, eksik araştırma ve inceleme ile davalı sigortanın hükmedilen tazminattan sorumlu tutulması isabetli görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Sigorta vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 25.6.2012 gününde oybirliğiyle karar verildi.
