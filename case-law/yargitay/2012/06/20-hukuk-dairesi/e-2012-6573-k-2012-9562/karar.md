@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/6573 E. , 2012/9562 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, dava dilekçesi ile, ... köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, ... köyü sınırları içinde bulunan, dilekçeye ekli paftada 169 nolu işaretli alanın orman sayılan yerlerden olduğu halde, orman sınırları dışında bırakıldığını ileri sürerek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Çekişmeli taşınmaz, kadastro sırasında malik hanesi açık bırakılarak davalı şerhi ile mahkemeye gönderilmiştir. Daha sonra davacı ..., 706 ada 1 ve 2 nolu taşınmazların muris babası ...'a ait olduğunu, henüz mirasçılar arasında taksim edilmediğinden, taşınmazların muris ... adına tescili gerektiğini iddia ederek dava açmıştır. Mahkemece, davalar birleştirilerek yapılan yargılama sonunda; çekişmeli 706 ada 1 ve 2 nolu taşınmazların, orman içi açıklığı olduğundan orman sayılan yerlerden oldukları gerekçesiyle davanın kabulüne, birleşen davanın feragat nedeniyle redine ve 706 ada ada 1 ve 2 nolu taşınmazların orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından yargılama gideri ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava; orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli parsel orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 25/06/2012 gününde oybirliği ile karar verildi.
