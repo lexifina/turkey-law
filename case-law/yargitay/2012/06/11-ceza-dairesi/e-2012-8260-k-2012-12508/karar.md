@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8260 E. , 2012/12508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek,
+HÜKÜM : Mahkumiyet, CMK.nun 231. maddesinin uygulanmasına yer olmadığına
+
+Sanık hakkında 2003 takvim yılında sahte fatura düzenlemekten Konya Vergi Dairesi Başkanlığının 21.12.2008 tarihli mütalaası ve ekindeki 05.02.2008 tarihli ve VDENR-2008-1638/4 sayılı vergi suçu raporu üzerine dava açıldığı diğer mahkemelerdeki davalar farklı yıllara ilişkin olup mükerrer bulunmadığından tebliğnamedeki düşünceye iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2003 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 27.02.2003 'den temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 26.06.2012 gününde oybirliği ile karar verildi.
