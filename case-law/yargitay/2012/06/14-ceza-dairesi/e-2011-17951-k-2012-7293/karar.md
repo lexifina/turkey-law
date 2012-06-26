@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17951 E. , 2012/7293 K.
+
+"İçtihat Metni"İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ödemiş 1. Asliye Ceza Mahkemesinden verilen 05.04.2011 gün ve 2009/736 Esas, 2011/285 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26.06.2012 tarihinde oybirliğiyle karar verildi.
