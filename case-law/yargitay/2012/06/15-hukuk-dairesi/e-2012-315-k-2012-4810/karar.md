@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2012/315 E. , 2012/4810 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, ödenmeyen iş bedelinin tahsili istemiyle başlatılan ilâmsız icra takibine davalı borçlu tarafından yapılan itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir. Mahkemece takip talebindeki asıl alacak yönünden davanın kısmen kabulüne, icra inkar tazminatı ile fazla istemin reddine dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Harçlar Kanunu uyarınca değer esasına göre harç alınması gereken hallerde karar ve ilâm harcı, kabulüne karar verilen miktar üzerinden nisbi olarak alınır. Reddedilen miktar üzerinden ayrıca harç alınmaz. Mahkemece hem kabul edilen miktar üzerinden nisbi, hem de reddedilen miktar üzerinden maktu harç alınarak yasa ve tarife hükümleri ihlâl edilmiştir. Açıklanan nedenle kararın bozulması gerekirse de yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 Sayılı HMK'nın geçici 3. maddesinin yollamasıyla 1086 Sayılı HUMK'nın 438/VII. maddesi uyarınca kararın harç yönünden düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle yerel mahkeme kararının hüküm fıkrasının 8 no'lu bendinde yazılı “davanın kısmen reddi nedeniyle Harçlar Kanunu uyarınca alınması lazım gelen 18,40 TL harcın davacıdan tahsili ile hazineye gelir kaydına” sözlerinin karardan çıkartılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 132,75 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 26.06.2012 gününde oybirliğiyle karar verildi.
