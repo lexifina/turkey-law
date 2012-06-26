@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/5624 E. , 2012/19703 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında, her ne kadar 19/09/2000 tarihli bir adet gümrük giriş beyannamesi kapsamında, sahte belgeler ile gümrük idaresini yanıltmak maksadıyla teşekkül halinde kaçakçılık fiilinden dava açılmış ise de, sanıklar hakkında tanzim edilen ve suç duyurusuna konu Gümrük Müsteşarlığı soruşturma raporunun sonuç kısmında, sanıkların ... Gümrük Müdürlüğüne tescilli 06/06/2000 ile 29/09/2000 tarihleri arasını kapsayan birbirinden farklı tarihlerdeki 10 adet gümrük giriş beyannamesinin sahte belgeler ile gümrük idaresini yanıltmak maksadıyla aynı kapsamda düzenlendiğinin belirtildiği, yine sanıkların sahibi oldukları firmanın 1998 yılı içerisinde İngiltere, İtalya ve ABD'den gerçekleştirdikleri kömür ithalatına konu gümrük giriş beyannameleri ile ilgili olarak toplu kaçakçılık ve evrakta sahtecilik fiillerinden Ordu Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu belirtilmekle, iddianame bir beyanname hakkında ise de, sanıkların eylemlerinin birden fazla olduğu gözetilerek, eylemlerinin sabit olması halinde teşekkül halinde kaçakçılık fiili kapsamında değerlendirilmesi gerekeceği cihetle, yargılamaya devamla hüküm kurulması gerekirken, yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 26.06.2012 günü oybirliği ile karar verildi.
