@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/18750 E. , 2012/20673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+4630 sayılı yasanın 30.maddesiyle değişik 5846 sayılı yasanın 76.maddesinin 1.fıkrasının "Bu Kanunun düzenlendiği hukuki ilişkilerden doğan davalarda, dava konusunun miktarına ve Kanunda gösterilen cezanın derecesine bakılmaksızın, görevli mahkeme Adalet Bakanlığı tarafından kurulacak ihtisas mahkemeleridir. İhtisas mahkemeleri kurulup yargılama faaliyetlerine başlayıncaya kadar, asliye hukuk ve asliye ceza mahkemelerinden hangilerinin ihtisas mahkemesi olarak görevlendireceği ve bu mahkemelerin yargı çevreleri Adalet Bakanlığının teklifi üzerine Hâkimler ve Savcılar Yüksek Kurulunca belirlenir " hükmü gereğince anılan Hâkimler ve Savcılar Yüksek Kurulu'nun 24.03.2005 tarih ve 188 sayılı kararında;ihtisas mahkemesi kurulmayan yerlerde 5846 sayılı Fikir ve Sanat Eserleri Kanunundan kaynaklanan ceza davalarında görevli ve yetkili mahkeme olarak, bir asliye ceza mahkemesi olan yerlerde bu mahkemenin, iki asliye ceza mahkemesi varsa 1 nolu asliye ceza mahkemesinin, ikiden fazla asliye ceza mahkemesi varsa 3 nolu asliye ceza mahkemesinin yetkilendirilmesine, ilgili mahkemelerin yargı çevrelerinin ise adli yargı adalet komisyonlarının merkez ve mülhakatları olan ilçeleri kapsayacak şekilde belirlenmesine karar verilmiş bulunduğundan, görevsizlik kararı verilip dosyanın görevli mahkemeye gönderilmesi gerekirken, yargılamaya devam edilerek yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin BOZULMASINA, 26.06.2012 günü oybirliğiyle karar verildi.
