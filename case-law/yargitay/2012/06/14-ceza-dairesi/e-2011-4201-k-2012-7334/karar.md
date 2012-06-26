@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4201 E. , 2012/7334 K.
+
+"İçtihat Metni"Müstencenlik suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 25. Asliye Ceza Mahkemesinden verilen 24.01.2007 gün ve 2006/320 Esas, 2007/25 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın suç tarihi itibarıyla kasıtlı suçtan silinme şartları oluşmamış sabıkası bulunduğu ve bu sebeple CMK.nın 231/6-a maddesi uyarınca sanık hakkında hükmün açıklanmasının geri bırakılmasının uygulanamayacağı anlaşılmakla tebliğnamedeki bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.06.2012 tarihinde oybirliğiyle karar verildi.
