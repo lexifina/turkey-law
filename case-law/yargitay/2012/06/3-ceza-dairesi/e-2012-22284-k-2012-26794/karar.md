@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2012/22284 E. , 2012/26794 K.
+
+"İçtihat Metni"
+
+Basit yaralama suçundan sanık ...'ın,5237 sayılı Türk Ceza Kanunu'nun 86/2,62,52/2. maddeleri gereğince 2000 Türk Lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8/c bendi gereğince sanığın 25 fidan dikmesi hususunda yükümlülük belirlenmesine dair Acıpayam Sulh Ceza Mahkemesinin 11.11.2009 tarihli ve 2009/299 esas, 2009/310 sayılı kararına karşı, Adalet Bakanlığının 13.04.2012 tarih ve 2012/6218-22364 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 23.05.2012 tarih ve 2012/28792 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre,Yargıtay 4. Ceza Dairesinin 09/06/2009 tarihli ve 2009/5644 esas, 2009/13118 sayılı ilâmında da belirtildiği üzere,5271 sayılı Ceza Muhakemesi Kanununun 231/8. maddesinin alt bentlerinde mahkemenin belirleyeceği süreyle sanığın denetimli serbestlik tedbiri olarak sanıklara yüklenecek yükümlülükler,
+a) Bir meslek veya sanat sahibi olmaması halinde, meslek veya sanat sahibi olmasını sağlamak amacıyla bir eğitim programına devam etmesine,
+b) Bir meslek veya sanat sahibi olması halinde, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
+c) Belli yerlere gitmekten yasaklanmasına, belli yerlere devam etmek hususunda yükümlü kılınmasına ya da takdir edilecek başka yükümlülüğü yerine getirmesine,
+Şeklinde belirlenmiş olup, bunların dışında Cumhuriyet savcısının infaz yetkisini de kısıtlayacak ve sanığa mali külfet getirecek şekilde,25 adet fidan dikme hususunda yükümlülük belirlenmesinin mümkün bulunmadığı,sanık
+hakkında yükümlülük belirlenirken kanun koyucunun amacına uygun, akla ve mantığa muhalif olmayan tarafları tatmin edici, denetime elverişli bir yükümlülüğe hükmedilmesi gerektiği,işlenen suçla ilgisi olmayan hükümlünün ıslahı amacına hizmet etmeyen “fidan dikme”mükellefiyetine hükmedilemeyeceği gözetilmeden yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle 5271 sayılı CMK' nin 309. maddesi uyarınca anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü;
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ileri sürülen düşünceler yerinde görüldüğünden Acıpayam Sulh Ceza Mahkemesinin 29.01.2010 ... ve 2009/377-2010/45 sayılı kararının 5271 sayılı CMK' nun 309/4. maddesinin ( d ) bendi gereğince kanun yararına BOZULMASINA,hükmün 7.fıkrasının “...sanığın 3 ay 10 ... süreyle alkol tüketilen eğlence yerlerine gitmesinin yasaklanmasına,”şeklinde düzeltilip, hükmün diğer bölümlerinin aynen korunmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.06.2012 gününde oybirliğiyle karar verildi.
