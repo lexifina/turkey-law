@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7107 E. , 2012/7290 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ..., ... ve ...'nun yapılan yargılanmaları sırasında; Çorum 1. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 04/12/2009 gün ve 2009/1746 E. 2009/1177 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/06/2012 tarihinde oybirliğiyle karar verildi.
