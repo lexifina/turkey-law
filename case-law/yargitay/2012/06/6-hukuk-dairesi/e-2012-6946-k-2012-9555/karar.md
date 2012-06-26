@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/6946 E. , 2012/9555 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, feshi ihbar nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Borçlar Kanununa tabi süresiz sözleşmelerde feshi ihbar süresi bu kanunun 262.maddesi hükmüne göre belirlenir. Anılan madde hükmü gereğince süresiz sözleşmelerde 6 (altı) aylık dönem için 3 (üç) ay önceden kiracıya feshi ihbar tebliğ ettirilmesi ve o dönem sonunda tahliye davası açılması gerekir. Altı aylık dönemin birinde tebliğ ettirilen feshi ihbar ancak bu dönem sonunda dava açma hakkı verir. Bu feshi ihbar sonraki dönem için kullanılamaz. Borçlar Kanununun kapsamına giren yerlerin tahliyesi için feshi ihbar yeterli olup, başka bir sebep aramaya gerek yoktur.
+Olayımıza gelince; Taraflar arasında 1.8.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Kiralanan köy sınırları içerisinde olup, 6570 sayılı Kanun hükümlerine tabi değildir. Olayda Borçlar Kanunu'nun adi kiraya ilişkin hükümlerinin uygulanması gerekir. Taraflar arasındaki 1.8.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi Borçlar Kanunu' nun 263. Maddesi gereğince bir yılın sonunda 1.8.2010 tarihinde süresiz hale dönüşmüştür. Bu durumda altı aylık dönemlere nazaran üç ay öncesinden fesih ihbar yapılarak dönem sonunda dava açılabilir. Dava tarihi olan 6.2.2012 tarihi itibariyle 1.6.2011 keşide, 9.6.2011 tebliğ tarihli ihtarname süresinde değildir. Kiralayan sıfatı ile dava açmasında usulsüzlük bulunmayan davacının davasının bu nedenle reddine karar verilmesi gerekirken yazılı gerekçe ile tahliyeye karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.06.2012 tarihinde oybirliğiyle karar verildi.
