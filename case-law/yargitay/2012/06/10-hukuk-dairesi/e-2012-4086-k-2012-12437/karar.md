@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2012/4086 E. , 2012/12437 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :233-506
+
+Davacı Kurum vekili, iş kazası sonucu vefat eden sigortalının hak sahiplerine yapılan yardımlarda meydana gelen artışlar nedeniyle uğranılan Kurum zararının, 506 sayılı Yasanın 26. maddeleri gereğince tazminine karar verilmesini istemiştir.
+Mahkemece, istem aynen hüküm altına alınmıştır.
+Hükmün, davalılardan ... İnş. ve Tesisat A.Ş. vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26’ıncı maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (dış tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayımlanan 23.11.2006 gün ve 2003/10 Esas - 2006/106 Karar numaralı kararı ile 26’ncı maddedeki “sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere” ibarelerinin Anayasaya aykırılık nedeniyle iptaline karar verilmiştir.
+Anayasa’nın 153’üncü maddesine göre, Anayasa Mahkemesi’nin iptal kararlarının, Resmi Gazetede yayımlanarak yürürlüğe girmesi ve giderek elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu olması; iptal kararının Resmi Gazetede yayımlandığı 21.03.2007 gününden sonra Hukuk Usulü Muhakemeleri Kanunu’nun 76’ncı maddesi uyarınca yürürlükteki kanunları uygulamakla yükümlü bulunan mahkemelerin ve Yargıtay’ın yürürlükten kalkan bir yasa maddesine dayanarak inceleme yapma ve karar verme yetkilerinin bulunmadığının kabulünün doğal bulunması; 26’ncı maddedeki anılan ibarelerinin iptali ile Kurumun rücu hakkının, kanundan doğan, kendine özgü, sigortalı veya hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin; tazmin sorumlularının kusuruna karşılık gelen tutarıyla sınırlı şekilde hüküm kurulması gereklidir.
+
+Bu bağlamda hemen belirtmek gerekir ki; 506 sayılı Kanun uyarınca açılan rücuan tazminat davalarına ilişkin olarak süregelen uygulamada olduğu gibi, maddi zarar (dış tavan) hesabı yapılması gerekmediği gibi; tazmin sorumlusunun sigortalıya veya hak sahiplerine yapmış olduğu her türlü ödemenin Kurumun rücu alacağından düşülmesine imkan bulunmadığı da göz önünde tutulmalıdır. Zira bu tür rücu davaları Anayasa Mahkemesi’nin iptal kararından önce halefiyet esasına göre açılmakta iken, iptal kararından sonra kanundan doğan bağımsız rücu alacağına dönüşmüş olup, yasa maddesi bu haliyle yorumlandığında peşin sermaye değerli gelirlerde oluşan artışların istenilemeyeceği sonucuna ulaşılacağında kuşku ve duraksamaya yer yoktur.
+
+İnceleme konusu dava yönünden; Mahkemece, davacı Kurum tarafından açılan İstanbul 5. İş Mahkemesi'nin 1994/525 Esasa sayılı ilk rücuen tazminata ilişkin dosyasının getirtilerek, Anayasa Mahkemesinin iptal kararı ile ortaya çıkan bu maddi ve hukuki olgulara göre, iş kazası sonucu sigortalı hak sahiplerine bağlanan gelirlerin ilk peşin sermaye değerinin açıklanan ilkeler doğrultusunda tazminine olanak bulunan kısmı belirlenerek, bakiye Kurum alacağı olup olmadığı saptanmalı ve buna göre hüküm tesis edilmesi gerekirken , yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davalılardan ...bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, alınan temyiz harcının istek halinde davalılardan ... İnş. ve Tesisat A.Ş.'ye iadesine, 26.06.2012 gününde oybirliğiyle karar verildi.
