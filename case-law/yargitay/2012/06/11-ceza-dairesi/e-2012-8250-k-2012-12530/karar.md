@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/8250 E. , 2012/12530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak, defter ve belge ibraz etmemek
+HÜKÜM : 1- Sanık ...; Beraat
+2- Sanık ...; 213 sayılı VUK.nun 359/a-2, 5237 sayılı TCK.nun 62, 52. maddeleri gereğince erteli 5 ay hapis cezası
+
+1-Sanık ...'ın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen ...Otel Ekipmanları Dizayn Mimarlık İnş. Gıda Tek. San. Tic. Ltd. Şti. hakkında katılan vekilinin ibraz etmiş olduğu 31.08.2009 tarihli vergi tekniği raporuna göre 2004-2005 takvim yıllarında sahte fatura düzenlediği ve sanık hakkında düzenlenen vergi inceleme raporlarında Kavram Otel Şti. Hakkında 07.10.2004 tarihli raporların olduğu belirtilmekle; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından düzenlenen rapor ve ekleri dosyaya getirtilip, bu doğrultuda yeniden bilirkişi raporu alınması ile sahte fatura düzenlemek suçundan dava açılıp açılmadığı , açılmışsa akibeti araştırılıp bu dava ile birleştirilmemesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ile sonucuna göre sanığın hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden yargılamaya devam olunarak eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+2-Sanık ...'nın ilgili takvim yılına ait defter ve belgeleri yargılama aşamasında mahkemeye ibraz ettiği, adli emanete alındığı ve yapılan bilirkişi incelemesinde ibraz edilen defter ve belgelerin mükellefiyet beyanları ile örtüştüğü tespit edilmesi karşısında; sanığın suç kastı ile hareket etmediği anlaşıldığı halde beraati yerine yazılı şekilde mahkumiyetine karar verilmesi;
+Yasaya aykırı, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.06.2012 gününde oybirliği ile karar verildi.
