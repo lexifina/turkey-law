@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/7497 E. , 2012/12531 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+06.06.2002 tarihli iddianame ile sanığın "....,...plakalı araç için sahte ruhsat tanzim edip kullandığı" iddia olunarak Asliye Ceza Mahkemesine açılan kamu davasında, Silopi Asliye Ceza Mahkemesince 06.09.2002 tarih 2002/428 E. 2002/305 K. sayı ile " suça konu sahte ruhsat kullanılarak trafiğe kayıtlarının yapıldığı eylemin 765 sayılı TCK. nun 342. maddesindeki suçu oluşturacağı " gerekçesiyle görevsizlik kararı verilmiş ise de; hükmün konusu iddianamede gösterilen eylemden ibaret olup, iddianamede sahte ruhsatname düzenlemek fiilinden dolayı dava açıldığı, sahte ruhsatın kullanılarak içerik itibariyle sahte noter satış sözleşmesi düzenlenmesinden bahsedilmediği, sanık hakkında bu eylemi nedeniyle ek iddianame ile dava açılması sağlanıp, her iki davanın birleştirilmesinden sonra hukuki durumunun takdir ve tayini gerekirken, 5271 sayılı CMK.nun 225. maddesine (1412 sayılı CMUK.nun 150 ve 257.md.) aykırı olarak dava konusu yapılmayan resmi belgede sahtecilik suçundan verilen görevsizlik kararı esas alınarak yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, bozma nedenine göre sanığın başka suçtan tutuklu veya hükümlü değilse bu suçtan derhal TAHLİYESİ için Yargıtay Cumhuriyet Başsavcılığına müzekkere yazılmasına, 26.06.2012 gününde oybirliği ile karar verildi.
