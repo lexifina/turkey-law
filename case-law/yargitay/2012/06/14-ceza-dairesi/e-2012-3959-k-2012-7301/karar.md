@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3959 E. , 2012/7301 K.
+
+"İçtihat Metni"Sarkıntılık ve saldırgan sarhoşluk suçlarından sanık ...'in yapılan yargılaması sonunda; açılan kamu davalarının zamanaşımı nedeniyle düşmesine dair Kastamonu 1. Sulh Ceza Mahkemesinden verilen 05.10.2010 gün ve 2004/794 Esas, 2010/1030 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle zamanaşımı nedeniyle açılan kamu davalarının düşmesine dair hükümler usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26.06.2012 tarihinde oybirliğiyle karar verildi.
