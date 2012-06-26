@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/18273 E. , 2012/19650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+4926 sayılı yasanın 26/2.maddesi gereğince bu kanun kapsamına giren suçların yargılamasının yapılacağı yerdeki mahkemelerin birden çok dairelere ayrılmış olması halinde yargılama görevinin bir numaralı mahkemelere ait olduğu gözetilmeden ve 26/3 madde fıkrasındaki durum söz konusu ise nedenleri gösterilmeden, görev hususu nazara alınmaksızın yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin BOZULMASINA, 26.06.2012 günü oybirliğiyle karar verildi.
