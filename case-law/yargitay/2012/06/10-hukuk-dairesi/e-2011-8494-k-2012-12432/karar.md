@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/8494 E. , 2012/12432 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1-... Tekstil Yün Halı San. Ve Tic.Ltd Şti 2-... 3-H. ... 3-... 5-... 6-... Nakliyat Akaryakıt San ve Tic A.Ş 7-... arasındaki dava hakkında Gaziantep 1. İş Mahkemesinden verilen 18/03/2011 günlü ve 1453 /129 sayılı hükmün, davacı Kurum ve davalılar ...,... ve ... Tekstil Yün Halı San. ve Tic. Ltd. Şti. Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece, davalı ...'e gıyabi hükmün; 7201 sayılı Tebligat Kanununun, 6099 sayılı Kanunun 9. maddesi ile değişik (adres kayıt sisteminde yerleşim yeri adresinin bulunup bulunmadığı da araştırılmak suretiyle) 35. maddesine göre yeniden usulünce tebliği,ayrıca hükmün davalılardan ... adına tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE , 26.06.2012 gününde oybirliğiyle karar verildi.
