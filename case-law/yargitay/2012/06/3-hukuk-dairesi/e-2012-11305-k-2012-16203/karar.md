@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/11305 E. , 2012/16203 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 8.000,00 TL ecrimisilin işleyecek yasal faizi ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü. Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı tarafın sair temyiz itirazları yerinde değildir.Ancak, davada kendisini vekille temsil ettiren davacı yararına, Danıştay İdari Dava Daireleri Kurulu'nca Avukatlık Asgari Ücret Tarifesinin 12.maddesinin ''belirlenen bu ücret tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamaz.'' şeklindeki son cümlesinin yürütmesinin durdurulmasına karar verilmiş olmasına göre, kabul edilen kısım üzerinden nisbi vekâlet ücretine hükmolunması gerekirken maktu vekâlet ücretine hükmolunması doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden davalı tarafın bu yöne ilişkin temyiz itirazlarının kabulü ile hükmün 6. fıkrasından “1.200,00 TL” rakamının çıkartılarak yerine “960,00 TL” rakamının eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 356.40 TL bakiye temyiz harcının temyiz edene yükletilmesine, 27.06.2012 tarihinde oybirliği ile karar verildi.
