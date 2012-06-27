@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2012/8019 E. , 2012/22714 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İncirliova İcra Hukuk Mahkemesi
+TARİHİ : 25/11/2011
+NUMARASI : 2011/72-2011/107
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin İhalenin feshi istemiyle icra mahkemesine başvurduğu, mahkemece, gider avansının süresinde yatırılmadığı gerekçesi ile davanın reddine karar verildiği anlaşılmıştır.
+7201 Sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesinin 1.fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 Sayılı Yasanın 3.maddesi ile eklenen aynı yasanın aynı maddesinin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Yine 7201 Sayılı Tebligat Kanunu'nun tebliğ imkansızlığı ve tebellüğden imtina başlıklı 21. maddesine 6099 Sayılı Yasanın 5. maddesi ile eklenen 2. fıkrasında; "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbamamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmü yer almaktadır.
+Öte yandan 7201 Sayılı Tebligat Kanunu'nun 23/8.maddesi uyarınca, tebligatın adres kayıt sistemindeki adrese yapılması durumunda buna ilişkin kaydın tebligat evrakı üzerine yazılması zorunludur.
+Somut olayda, 6100 Sayılı HMK 120. maddesi uyarınca şikayetçi borçlu adına gider avansı yatırmasına ilişkin çıkarılan muhtıranın, icra dosyasında ödeme emri tebligatı yapılan "İstiklal Mah., İ.l .ad., N. İncirliova Aydın" adresine gönderilmeksizin doğrudan, 7201 Sayılı Tebligat Kanunu'nun 21/2.maddesi uyarınca adrese dayalı kayıt sistemindeki adresine tebliğ edildiği görülmüştür. Buna göre borçlunun bilinen en son adresi olan icra takip dosyasında kendisine ödeme emri tebliğ edilen adrese herhangi bir tebligat çıkarılmaksızın doğrudan adrese dayalı kayıt sistemindeki adresine yapılan tebliğ işlemi 7201 Sayılı Tebligat Kanunu'nun 10. maddesine aykırı olduğundan, usulsüzdür.
+Bu durumda mahkemece borçluya gider avansı yatırması için usulüne uygun tebligat yapılmaksızın yazılı şekilde sonuca gidilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.06.2012 gününde oybirliğiyle karar verildi.
