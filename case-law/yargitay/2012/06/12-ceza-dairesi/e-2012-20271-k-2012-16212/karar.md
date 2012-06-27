@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/20271 E. , 2012/16212 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : 765 sayılı TCK'nın 455/1, ek 1, ek 2, ek4, 19. maddeleri ile 2918 sayılı Kanunun 119/2. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan, hükümlü ... hakkında yapılan yargılama sonucu mahkumiyetine ilişkin hüküm, hükümlü tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca lehe yasanın belirlenmesi amacıyla, suçun unsurlarının tayini, takdir hakkının kullanılarak cezanın belirlenmesi, cezanın kişiselleştirilmesinin gerektirdiği durumlarda hükmün zat ve mahiyetini değiştiren veya değiştirme ihtimali bulunan kararların 5252 sayılı Kanunun 9/1. fıkrası uyarınca duruşma açılarak önceki hükmolunan ceza ile uygulanması gereken 5237 sayılı Kanun hükümleri olaya uygulanarak, ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe kanun belirlenerek,yine 08/02/2008 tarihli ve 26781 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5728 sayılı Temel Ceza Kanunlarına Uyum Amacıyla Çeşitli Kanunlarda ve Diğer Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 562. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi 1 ve 14. fıkraları uyarınca,değerlendirme yapılarak sonucuna göre hüküm kurulması gerektiği gözetilmeden dosya üzerinden karar verilmesi,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, 27.06.2012 tarihinde oybirliğiyle karar verildi.
