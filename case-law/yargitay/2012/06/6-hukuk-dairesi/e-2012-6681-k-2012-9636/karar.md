@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/6681 E. , 2012/9636 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iki haklı ihtar nedeniyle tahliye istemine ilişkindir. Mahkemece, iki haklı ihtar nedeniyle tahliye istemin kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+6570 Sayılı Yasanın 7/e maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının yerleşik içtihatlar uyarınca kira sözleşmesinin bitiminden itibaren bir ay içerisinde açılması zorunludur.
+İki haklı ihtar nedeniyle açılan davada tahliyeye karar verilebilmesi için kiracının bir kira yılı içerisinde iki haklı ihtara sebebiyet vermiş olması gerekir. İhtar tebliğinden sonra yapılan ödemeler iki haklı ihtarın oluşmasına engel teşkil etmez. Süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hallerde ve bir yıldan kısa süreli sözleşmelerde iki haklı ihtar oluşmaz.
+Kira sözleşmesinde muacceliyet koşulunun bulunması halinde muaccel (istenebilir) hale gelen kiranın tek ihtarla istenmesi gerektiğinden bu kira parasının bölünüp değişik ihtarlarla istenerek iki haklı ihtara konu yapılması mümkün değildir.
+Olayımıza gelince; davacı ile davalı arasında 01/10/2004 başlangıç tarihli ve 5 yıl süreli kira sözleşmesi hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinde kira paralarının her ayın 1-5 arası nakit ödeneceği düzenlenmiştir. Davacı 11/11/2011 tarihinde yaptığı icra takibi ile 2010 yılı Ekim ve Kasım ayı kira paralarını birlikte isteyebilecekken, aynı tarihli iki ayrı takip ile kira paralarını ayrı ayrı istemiştir. Davacı ilk ihtar (ilk takip talebi) ile 2010 yılı Ekim ayı ile birlikte ikinci takibe konu ettiği takip tarihi itibariyle muaccel olan 2010 yılı Kasım ayı kira paralarını da isteyebileceğinden iki haklı ihtar olgusunun gerçekleştiğinden söz edilemez. Bu durumda mahkemece iki haklı ihtar nedeniyle tahliye isteminin şartları gerçekleşmediğinden davanın reddine karar verilmesi gerekirken yazılı gerekçe ile istemin kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.06.2012 tarihinde oybirliğiyle karar verildi.
