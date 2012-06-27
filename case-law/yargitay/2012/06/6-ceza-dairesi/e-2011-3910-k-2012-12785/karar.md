@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2011/3910 E. , 2012/12785 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Gece vakti yağma, Suç işlemek amacıyla örgüt kurmak ve yönetmek, örgüte üye olma, 6136 sayılı yasaya muhalefet, iş ve çalışma hürriyetinin ihlali, tehdit, hürriyeti tahdit, sahtecilik
+HÜKÜM : Mahkumiyet, Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Mersin E tipi Kapalı Cezaevinden verdiği 12.04.2007 tarihli vekaletnameyle Av.... aracılığıyla kendisini temsil ettiren ve 02.11.2007 tarihli oturumda Av.... ile savunmasını yapacağını belirten sanık ...'in, yokluğunda verilen kararın vekaletnemeli savunmanına tebliğ edilmediği gibi anılan sanığa da tebliğ edildiğine ilişkin belgeye dosyada rastlanılmadığı; aynı dosyada sanık ...'in Mersin Cumhuriyet Başsavcılığınca hazırlık soruşturması sırasında kollukta 09.03.2007 tarihinde barodan müdafi olarak atanan Av. ... ile ifadesinin alınıp, Adana Özel Yetkili Cumhuriyet Başsavcılığına 16.07.2007 görevsizlik kararı ile gönderilen soruşturma evrakı ile ilgili olarak 27.08.2007 tarih, 2007/283-Esas -218-id.no ile CMK 250.madde ile yetkili Adana Cumhuriyet Başsavcılığınca kamu davası açılıp, sanık ...'in yokluğunda verilen kararın 21.05.2007 tarih ve 26528 sayılı CMK yönetmeliğinin 7.maddesine aykırı şekilde usulen kararı temyiz etmeye yetkili olmayıp, kararı temyiz etmeyen ve duruşmalara da çağrılmayan Mersin Barosuna kayıtlı Av....'a, 24.03.2010 tarihinde tebliğ edilip, 02.11.2007 tarihli oturumda müdafi istemeyip, savunmasını kendisinin yapacağını söyleyen sanık ...'ya anılan kararın tebliğ edilmediğinin anlaşılması karşısında; tebliğe ilişkin belgeler varsa eklenmesi yoksa, hükmü temyiz etme yetkileri olduğu, nereye, nasıl ve
+
+ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle, sanık ...'in vekaletnameli savunmanı Av. ...'ya; diğer sanık ...'in bizzat kendisine, gerekçeli kararın tebliğiyle buna ilişkin belgeler ve sunarsa temyiz dilekçeleri de eklendikten ve ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 27.06.2012 tarihinde oybirliğiyle karar verildi.
