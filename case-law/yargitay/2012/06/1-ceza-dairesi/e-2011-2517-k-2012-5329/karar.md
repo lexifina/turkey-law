@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2011/2517 E. , 2012/5329 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81/1,35/2,29,62,53 maddeleri uyarınca 6 yıl 8 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1.a-Sanık ...'in, mağduru bir tanesi sağ toraks ön duvarına 3 tanesi boyun ön yüz sol yanına nafiz olacak şekilde dört bıçak darbesiyle, sağ hemotoraksa, sol eksternal juguler ven ile anterior juguler vende kesiye ve yaşamsal tehlike geçirmesine neden olacak şekilde yaraladığı olayda; 9-15 yıl aralığında ceza öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen tehlike ve zararın ağırlığı dikkate alınarak sanığa üst sınıra yakın bir ceza yerine 12 yıl hapis cezası verilmesi,
+b-Oluşa, dosya içeriğine, diğer sanık ... ve mağdur ...'un beyanlarına göre, sanık ...'in mağdur ...'un kendisine diğer sanık ...'u kast edip, "sen bu kadını satıyor musun?" dediğine yönelik kendisinin cezadan kurtulmayı amaçlayan savunması dışında delil bulunmadığı anlaşılmakla; mağdurdan kaynaklanan ve sanığa yönelen haksız söz, hareket ve davranış bulunmadığı halde, sanık hakkında TCK.nun 29. Maddesi uyarınca haksız tahrik indirimi yapılmış olması,
+Aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3-Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+Sanık ... hakkında, kasten öldürmeye teşebbüs suçundan kurulan hükümde TCK.nun 58. maddesi uygulamasında tekerrüre esas alınan ilamın hüküm fıkrasında gösterilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak; kasten insan öldürmeye teşebbüs suçundan kurulan hükümde, TCK.nun 58. madde ile yapılan uygulamadan önce gelmek üzere "Sanığa Ünye Ağır Ceza Mahkemesinin 30/09/2005 gün ve 2005/200 Esas-2005/240 Ek-Karar sayılı ilamı ile 5237 sayılı TCK.nun 81,29/2 ve 62 maddeleri gereğince verilmiş olan 13 yıl 4 ay hapis cezası nedeniyle" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN sanık ... hakkında kasten insan öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık ... ve müdafiinin tahliye isteminin reddine, 27/06/2012 gününde oybirliği ile karar verildi.
