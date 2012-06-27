@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/10504 E. , 2012/16775 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile imzaladıkları protokol gereğince aralarında adi ortaklık kurduklarını, bu ortaklıkta kar ve zararın eşit paylaşılacağının kararlaştırıldığını, sözleşme uyarınca ortaklığın güzellik salonuna alınan epilasyon cihazı ile ilgili olduğunu, davalının ortaklığı konu edilen cihazdan elde edilen geliri tarafına ödemediği gibi ortaklık sözleşmesindeki edimleride yerine getirmediğini ileri sürerek adi ortaklık sözleşmesinin feshi ile cihaz için ödediği 10.601, 00 TL nin tahsiline ve elde edilen gelirden hissesine düşen gelirin tahsilene karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı ile davalı arasında adi ortaklık kurulduğu ve bunun tasfiye edilmediği tarafların kabulündedir.Davacının bu davadaki istek kalemleri nazara alındığında adi ortaklığın fesih ve tasfiye talebini de içerdiği kabul edilmelidir. Hal böyle olunca taraflar arasındaki adi ortaklık ilişkinin B.K nun 520 vd maddeleri gereğince tasfiyesini gerektirir. BK'nun 538. maddesinde belirtildiği gibi tasfiye, bütün hesapların görülüp ortaklığın aktif ve pasif bütun mal varlıgının belirlenip ortakların birbirleri ıle alacak verecek ve ortaklıktan dolayı olan ilişkilerinin kesilmesi yoluyla ortaklığın sona erdirilmesi malların paylaşılması ya da satış yoluyla elden çıkarılmasıdır. Ortaklık sözleşmesinde hüküm bulunduğu takdirde tasfiyenin bu sözleşmedeki hükümlere göre
+2012/10504-16775
+yapılması asıldır. Böyle bir hükmun bulunmaması halinde ise tasfiyenin bu defa BK'nun 539. maddesindeki sıra takip edilerek yapılması gerekir. Açıklanan bu hukuki olgular karşısında öncelikle ortaklığın sona erdiği tarih itibariyle aktif ve pasif mal varlığı belirlenmeli, ortaklığı yöneten ve idareci ortaktan ortaklık hesabını gosterir hesap istenilmeli, verilen hesapta uyuşmazlık çıktığı takdirde taraflardan delilleri sorularak toplanmalı, bu şekilde belirlenen mal varlığının ne şekilde tasfiye edilecegi taraflardan sorulmalı, tasfiyede anlaştıkları takdirde ona göre karar verilmelidir. Taraflar tasfiye konusunda anlaşamadıkları takdirde, mahkeme tayin edeceği tasfiye memuru marifetiyle tespit edilen ortaklık mallarının mevcut olanların satılmasına şayet bu mallar mevcut değilse değerleri bilirkişi marifetiyle belirlenip, elde edilen gelirden veya malların belirlenen değerlerinden öncelikle ortaklığın borçları ödendikten sonra kalan kısmın taraflar arasında paylaştırılmasına karar verilmelidir. Mahkemece adi ortaklığın tasfiyesinden sonra davalının davacıya borçlu olup olmadığının belirlenerek sonucuna uygun karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, hükmün bozulması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA, peşin alınan 172.50 TL. temyiz harcının istek halinde iadesine, 27.6.2012 gününde oybirliğiyle karar verildi.
