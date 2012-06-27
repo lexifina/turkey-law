@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/2099 E. , 2012/10617 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı konusuz kalan dava hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; toplam 75.000 TL tutarlı üç adet çekin hatır çeki olarak müvekkilince keşide edilerek davalılara teslim edildiğini, anılan çeklerden bir adedinin bankaya ibraz edilmek suretiyle davalılarca müvekkilinden tahsil edilmek istendiğini, oysa bu çekler nedeniyle müvekkilinin davalılara borcu olmadığını, tüm uyarılara rağmen çeklerin iade edilmediğini belirterek üç adet çekden dolayı müvekkilinin davalılara borçlu bulunmadığının tesbitine, çeklerin iptaline ve %40 oranında tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Yargılama sürerken bankaya ibraz edilen çekin davalı yanca müvekkili aleyhine takibe konu edilmiş ise de sonrasında takipden vazgeçildiğini ve bu çekle birlikde diğer iki çekin de müvekkiline iade edildiğini böylece davanın konusuz kaldığını bildirerek müvekkili yararına yargılama gideri ve vekalet ücretine karar verilmesini istemiştir.
+Davalılar vekili; takibe konu edilen çekin müvekkilince davacıya verilen borç para karşılığı alındığını, ödeme yapılması üzerine davacıya diğer iki adet hatır çekiyle birlikde iade edildiğini belirterek davanın reddini savunmuş ve %40 oranında tazminatın davacıdan tahsiline karar verilmesini istemiştir.
+Mahkemece; davaya konu edilen üç adet çekden iki adedinin hatır çeki olduğu davacı yanca kanıtlanmış ise de takibe konu yapılan çekin hatır çeki olduğunun ispatlanamadığı ve bu çeklerin yargılama sırasında davacıya iade edildiğinin saptandığından bahisle konusuz kalan dava hakkında karar verilmesine yer olmadığına hükmedilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 27.06.2012 gününde oybirliğiyle karar verildi.
