@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/11585 E. , 2012/12621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 43. maddeleri gereğince 2 yıl 6 ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine, uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın, kolluk görevlilerince yakalandığında üzerinde kendi fotoğrafı bulunan ... ile ... adlarına sahte olarak tanzim edilmiş nüfus cüzdanı ile sürücü belgelerinin yapılan üst aramasında bulunduğundan bahisle açılan kamu davasında; suça konu belgelerde isimleri geçen şahısların gerçek kişi olup olmadıkları araştırılarak, gerçekte var olan kişiler olması halinde eylemin adına sahte belge düzenlenen kişi sayısına göre 5237 sayılı Yasanın 204/1. maddesinde öngörülen iki ayrı bağımsız resmi belgede sahtecilik suçunu oluşturacağı bu kişilerin gerçekte var olmayan kişiler olmaları halinde 5237 sayılı TCK.nun 43. maddesinde “değişik zamanlarda” denilmesi karşısında aynı anda işlenen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından eylemin tek bir resmi belgede sahtecilik suçunu oluşturacağı ancak sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge sayısı dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayini gerektiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca isteme aykırı olarak BOZULMASINA, ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına 27.06.2012 gününde oybirliği ile karar verildi.
