@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/6528 E. , 2012/10591 K.
+
+"İçtihat Metni" İhtiyati haciz isteyen ... vek.Av.... ile Aleyhine ihtiyati haciz isteyen ... Grup ... Enerjisi Toptan Satış A.Ş. aralarındaki ihtiyati haciz davası hakkında ... Asliye Ticaret Mahkemesinden verilen 14.03.2012 gün ve 76-76-D.İş sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dosya gönderme formunda kararın 14.12.2012 tarihinde temyiz eden ... vekiline tebliğ edildiği yazılı ise de 14.12.2012 tarihinde kararı tebliğ alan ... Grup ... A.Ş. vekili Av. ... görünmektedir. Hükmü temyiz eden ... vekiline kararın tebliğ edildiğine ilişkin belgeye dosyada rastlanılamadığından, adı geçene yerel mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanması, bu belirlemeye göre temyizin süresinde olmadığı sonucuna varıldığı takdirde HUMK’un 432/4.maddesi uyarınca bir karar verilmesi, aksi halde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27.06.2012 gününde oybirliğiyle karar verildi.
