@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19311 E. , 2012/7386 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ... (... oğlu)'nin yapılan yargılamaları sonunda; açılan kamu davalarının zamanaşımı nedeniyle düşmesine dair Devrek Asliye Ceza Mahkemesinden verilen 09.06.2008 gün ve 2008/183 Esas, 2008/337 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle zamanaşımı nedeniyle açılan kamu davalarının düşmesine dair hükümler usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 27.06.2012 tarihinde oybirliğiyle karar verildi.
