@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/2392 E. , 2012/5305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 5237 sayılı TCK.nun 81, 35, 53 maddeleri uyarınca 13 yıl hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık müdafiinin yasal süresinden sonra olan duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, savunma hakkının kısıtlandığına, suçun sübutuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında 5237 sayılı TCK 53. maddesi uygulamasında, TCK 53/3 madde fıkrası uyarınca TCK 53/1-c madde fıkrası bendinde yer alan haklardan sadece kendi alt soyu üzerinde koşullu salıverme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken, tüm kişiler yönünden "TCK 53/1-c bendinde belirtilen hakları kullanmaktan koşullu salıverme süresine kadar yoksun bırakılmasına" karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanığın, "5237 sayılı TCK 53/1-c madde fıkrasında yer alan hakları kendi alt soyu üzerinde kullanmaktan aynı yasanın 53/3. madde fıkrası uyarınca koşullu salıverilme tarihine kadar diğer kişiler yönünden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına" şeklinde DÜZELTİLEN ve sair yönleri usul ve yasaya uygun olan, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine, 27.06.2012 gününde oybirliği ile karar verildi.
