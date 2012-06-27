@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2011/28098 E. , 2012/15257 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 9. İcra Hukuk Mahkemesi
+TARİHİ : 18/08/2011
+NUMARASI : 2011/499-2011/765
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcının mahsubuna bakiye 2,75 TL harcın temyiz edenden alınmasına, 04/05/2012 gününde oybirliğiyle karar verildi. Dairemizin 27.06.2012 tarih ve 2011/28098 Esas 2012/15257 sayılı ek kararı ile karar tarihi 16/09/2011, esas numarası 2011/716, karar numarası, 2011/833 davacısı Ö. İnşaat ve Taahhüt Ltd. Şti., davalısı Türkiye Vakıflar Bankası olarak düzeltilmiştir. E K K A R A R
+İzmir 9. İcra Hukuk Mahkemesi'nin 16.09.2011 tarih ve 2011/716 E. 2011/833 K. sayılı kararına karşı davacı tarafından temyiz isteminde bulunulması üzerine, Dairemizin 04.05.2012 karar tarihli anılan hükmün 2011/28098E. 2012/15257 K. sayılı ilamıyla onanmasına karar verildiği, incelemenin yukarıda dosya numarası yazılı dava ile ilgili kayıt ve belgeler esas alınarak yapıldığı, tetkik hakiminin raporu üzerinde yapılan inceleme sonucunda belirlenmiştir.
+Dairemizin onama ilamının başlık kısmında temyiz incelemesi yapılan kararın, karar tarihinin, esas ve karar numarasının ve tarafların ve sıfatlarının maddi hataya dayalı olarak yanlış yazıldığı anlaşılmakla, Dairemizin onama ilamının başlık bölümünde yer alan karar tarihinin 16.09.2011, esas numarasının 2011/716, karar numarasının 2011/833 davacı Ö. İnşaat ve Taahhüt Ltd. Şti., davalı Türkiye Vakıflar Bankası yazılmak suretiyle maddi hatanın düzeltilmesine, anılan hususun HUMK'nun 549. maddesi gereğince düzeltilen kararın alt bölümüne yazılmasına 27.06.2012 gününde karar verildi.
