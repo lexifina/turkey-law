@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/5336 E. , 2012/12748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 213 sayılı VUK'nun 359/b-1, TCK'nun 53/1-3. maddeleri uyarınca 18 Ay Hapis Cezası, CMK'nun 231. maddesinin uygulanmasına yer olmadığına
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın GAT Denizcilik Nakliyat Sanayi ve Ticaret Ltd. Şti'nde 1993-1997 yılları arasında çalıştığını, 1997 yılında sözleşmesini yenilemeyerek bu şirketten ayrılıp 2002-2006 yılları arasında Dilovası'nda faaliyet gösteren Kon-Nak isimli şirkette çalıştığını, sigorta pirimlerinin de Kon-Nak isimli şirket tarafından yatırıldığını, bu hususun SSK kurumundan araştırılabileceğini, sahte fatura düzenlemek suçunu işlemesinin mümkün olmadığını beyan etmesi ve bu savunmasının GAT Denizcilik Nakliyat Sanayi ve Ticaret Ltd. Şti'nin ortaklarından olan tanık ...'in yeminli beyanıyla da desteklenmesi karşısında gerçeğin kuşkuya yer bırakmayacak biçimde ortaya çıkarılması bakımından suç tarihlerinde sanığın Dilovası'nda faaliyet gösteren Kon-Nak isimli şirkette çalışıp çalışmadığının, sigorta pirimlerinin bu firma tarafından ödenip ödenmediğinin, mükellef şirket adına vergi dairesine verilen beyannamelerde sanığın imzasının bulunup bulunmadığının araştırılıp sonuçlarına göre sanığın hukuki durumunun takdir ve değerlendirilmesi gerekirken eksik soruşturmayla yazılı şekilde mahkumiyet hükmü tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.06.2012 gününde oybirliğiyle karar verildi.
