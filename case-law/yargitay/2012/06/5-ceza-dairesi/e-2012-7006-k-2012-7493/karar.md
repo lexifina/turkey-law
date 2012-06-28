@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7006 E. , 2012/7493 K.
+
+"İçtihat Metni"
+Nitelikli hırsızlık suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Düziçi Asliye Ceza Mahkemesiyle Şanlıurfa 3. Asliye Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Düziçi Asliye Ceza Mahkemesinin 2012/45 E. 2012/65 K. sayılı dava dosyası ile, Şanlıurfa 3. Asliye Ceza Mahkemesinin 2011/212 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Şanlıurfa 3. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
