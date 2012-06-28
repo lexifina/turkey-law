@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2012/8472 E. , 2012/14410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki yolsuz tescil sonucu tapu kaydı ... adına oluşan taşınmazın bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, yolsuz tescil sonucu tapu kaydı ... adına oluşan taşınmazın bedelinin tahsili istemine ilişkindir.
+Mahkemece, dava şartı yokluğu nedeniyle, davanın usulden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Her ne kadar karar tarihinde yürürlükte bulunan 6100 sayılı HMK.nun 120/2 maddesinde gider avansının yatırılması için mahkemenin davacıya iki haftalık kesin süre vermesi ve 115/2 maddesi uyarınca dava şartı olan gider avansının yatırılmaması halinde davanın, dava şartı yokluğu sebebiyle usuldan reddedileceği düzenlenmişse de; gerek gider avansının dava şartı sayılmasının, gerek kesin süre kuralının asıl amacının davanın gereksiz yere uzatılmasının önüne geçmek olduğu ve aynı amaçla düzenlenmiş HMK.nun 115/3 maddesinde yer alan "Dava şartı noksanlığı, mahkemece, davanın esasına girilmesinden önce fark edilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmişse, başlangıçtaki dava şartı noksanlığından ötürü, dava usulden reddedilmez." hükmü dikkate alındığında; dosyada gider avansının yatırılması için davacı vekiline iki haftalık kesin süre verildiği, gider avansının süre bittikten sonra fakat bir sonraki duruşma tarihinden önce yatırıldığı davacı vekilinin gider avansını kesin süreden sonra yatırmış olması sebebiyle davanın uzamasından veya uzatılmasından söz edilemeyeceğinden yargılamaya devam edilip esastan hüküm kurulması gerekirken yazılı şekilde davanın usulden reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28.06.2012 gününde oybirliğiyle karar verildi.
