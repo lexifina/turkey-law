@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7069 E. , 2012/7494 K.
+
+"İçtihat Metni"
+Kamu görevlisinin resmi belgede sahteciliği suçundan sanık ...'in yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 5. Ağır Ceza Mahkemesinin 2010/259 E. 2012/63 K. sayılı dava dosyası ile, ... 13. Ağır Ceza Mahkemesinin 2010/156 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
