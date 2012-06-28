@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7102 E. , 2012/7506 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle İstanbul 4. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul 5. Ağır Ceza Mahkemesine ve İstanbul 4. Ağır Ceza Mahkemesine açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde usul ekonomisi ve maddi hakikatin tespiti yönünde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İstanbul 5. Ağır Ceza Mahkemesinin 05/04/2012 gün 2011/285 E. 2012/95 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
