@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/2720 E. , 2012/12806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Suça konu sahte faturaların gelir vergisinde kullanılması nedeniyle suç tarihinin 16.03.2011 olduğunun belirlenmesi karşısında temyiz inceleme tarihi itibariyle zamanaşımı dolmadığından tebliğnamedeki düşünceye iştirak edilmemiştir.
+Suça konu sahte olduğu iddia olunan faturaları düzenleyen “...Harfiyat İnşaat Taşımacılık Turizm Gıda İthalat Maddeleri Sanayi ve Ticaret Limited Şirketi”, “...Elektrik İnşaat Malzemeleri Plastik Harfiyat ve Ticaret Sanayi Limited Şirketi” ve “... İnşaat Elektrik Tekstil Temizlik Maddeleri Sanayi Ticaret Limited Şirketi” hakkında tanzim olunan vergi tekniği raporlarının tamamının bir örneği dosyaya getirtilip, anılan firma yetkilileri hakkında dava açılmış olup olmadığı araştırılıp, açıldığının tespiti halinde, dava dosyaları getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyasına intikal ettirilmesi ve para akışını gösteren teslim ve tesellüm belgeleri, bedelinin fatura düzenleyenin hesabına girdiğine dair ticari teamüle uygun, kanıtlama yeteneği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler de dikkate alınarak yeniden ve karşılaştırmalı bilirkişi incelemesi yaptırılması, mümkün olması durumunda faturaları düzenlenen şirketin yetkililerinin de olayla ilgili bilgileri ayrıntılı olarak tespit edilip, toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ve yetersiz bilirkişi raporu ile yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.06.2012 gününde oybirliğiyle karar verildi.
