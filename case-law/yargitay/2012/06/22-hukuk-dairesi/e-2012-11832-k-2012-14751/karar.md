@@ -1,0 +1,13 @@
+(Kapatılan)22. Hukuk Dairesi 2012/11832 E. , 2012/14751 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+DAVA : Davacı, kıdem, ihbar tazminatı, işe başlatmama tazminatı, boşta geçen süre ücreti ve yıllık izin ücreti alacaklarının ödetilmesine, karşı davacı ise ihbar tazminatının tahsiline karar verilmesini istemiştir.
+Mahkeme, asıl davayı kısmen hüküm altına alıp, karşı davayı reddetmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, toplanan delillere, kararın dayandığı kanuni gerektirici sebeplere göre, davalının sair temyiz itirazlarının reddine,
+2-Kesinleşen işe iade kararının ardından, yasal süresi içinde işverene işe iadesi için başvuran işçinin davalı işverence işe başlatılmaması nedeniyle işçinin hak kazanmış olduğu işe başlatmama tazminatı alacağına tazminat niteliği gereği yasal faiz, dört aylık boşta geçen süre ücreti ve sosyal haklar alacağına ise ücret niteliğinde olduğundan en yüksek mevduat faizi yürütülmesi gerektiği halde, mahkemece yazılı şekilde hüküm kurulması ve ayrıca dava dilekçesinde faiz talep edilmemiş olduğunun dikkate alınmamış olması hatalıdır. Bu hususlar bozma nedeni ise de, yeniden yargılamayı gerektirmediğinden, hükmün aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasında yazılı olan "13.916,00 TL dört aylık tazminat alacağının 500,00 TL'sinin dava tarihi olan 25/08/2008 tarihinden itibaren ve geri kalan 13.416,00 TL'sinin ıslah tarihi olan 04/11/2009 tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte,
+9.892,73 TL boşta geçen süre ücret alacağının 500,00 TL'sine dava tarihi olan 25/08/2008 tarihinden itibaren ve geri kalan 9.392,73 TL'sinin ıslah tarihi olan 04/11/2009 tarihinden itibaren (en yüksek banka mevduat faizini geçmemek kaydıyla) işleyecek yasal faizi ile birlikte" ifadesi çıkarılarak, yerine "13.916.00 TL dört aylık tazminat alacağının 500,00 TL'sinin dava dilekçesinde talep edilmediği dikkate alınarak faiz yürütülmeksizin ve geri kalan 13.416,00 TL'sinin ıslah tarihi olan 04/11/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte,
+9.892,73 TL boşta geçen süre ücret alacağının 500,00 TL'sinin dava dilekçesinde talep edilmediği dikkate alınarak faiz yürütülmeksizin ve geri kalan 9.392,73 TL'sinin ıslah tarihi olan 04/11/2009 tarihinden itibaren en yüksek banka mevduat faizi ile birlikte" ifadesinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine 28.06.2012 gününde oybirliği ile karar verildi.
