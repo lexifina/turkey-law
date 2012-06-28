@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/5963 E. , 2012/40197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, Mala Zarar Verme, 6136 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Somut olayda; 21.11.2006 tarihinde saat 02.30 sıralarında Kars Emniyet Müdürlüğüne bağlı ekiplerin hapan mevkii civarında silah seslerinin geldiğinin anons edilmesi üzerine görevli ekiplerin olay yerine intikal ettiği, ... plaka sayılı Hundayi marka otonun hızla geldiğini görmeleri üzerine ikaz etmelerine rağmen, durmaması üzerine ekip otosunun aracın önüne geçerek durdurduğu, Kars Sulh Ceza Mahkemesinin 2006/319 müt sayılı arama kararına istinaden sanıklardan kimlik ve ehliyetleri sorulduğu, sanıkların aşırı alkollü olması nedeniyle müşteki polis memurlarına kimlik göstermeyeceklerini, üzerini aratmayacaklarını söyledikleri, daha sonra sanıkların müşteki polis memurlarına yönelik "ananızı avradınızı sinkaf ederiz, siz kimsiniz bizi arayacaksınız "diyerek bütün polis memurlarına görevlerinden dolayı alenen hakaret ettikleri, ayrıca sanıkların ekip otosunun sağ arka kapının ray bilyelerini kırarak kamu malına zarar verdikleri, sanıklardan ...'ın silahla ateş ettiği,görevli ekiplerce şahısların aracında yapılan aramada adli emanetin 2006/385 sırasında kayıtlı ...'e ait tabanca ve şarjörlerin bulunduğu olayda, sanıkların kamu görevlisine hakaret, kamu malına zarar verme ve sanık ...'in 6136 sayılı Kanuna muhalefet, suçlarından mahkumiyetlerine yönelik kararda bir isabetsizlik görülmememiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28.06.2012 gününde oybirliğiyle karar verildi.
