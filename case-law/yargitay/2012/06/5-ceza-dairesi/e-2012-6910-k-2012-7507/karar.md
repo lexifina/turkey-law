@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6910 E. , 2012/7507 K.
+
+"İçtihat Metni"
+Birden fazla kişi tarafından birlikte yağma suçundan sanıklar ..., ..., , ..., ..., ..., ...'ün yapılan yargılanmaları sırasında; Ünye Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ünye Ağır Ceza Mahkemesinin 2011/105 E. sayılı dava dosyası ile, ... 3. Ağır Ceza Mahkemesinin 2010/119 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
