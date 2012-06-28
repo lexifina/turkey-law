@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/6924 E. , 2012/7491 K.
+
+"İçtihat Metni"
+Sahtecilik ve dolandırıcılık suçlarından sanıklar ..., ... ve ....'un yapılan yargılanmaları sırasında; Adana 2. Ağır Ceza Mahkemesiyle Adana 1. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Adana 2. Ağır Ceza Mahkemesinin 2010/395 E. 2012/102 K. sayılı dava dosyası ile, Adana 1. Ağır Ceza Mahkemesi 2009/143 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Adana 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
