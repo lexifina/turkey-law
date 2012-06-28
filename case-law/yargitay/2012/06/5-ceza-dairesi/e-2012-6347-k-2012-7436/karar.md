@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6347 E. , 2012/7436 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kulanılması suretiyle dolandırıcılık suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 43. Asliye Ceza Mahkemesiyle İstanbul 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 43. Asliye Ceza Mahkemesinin 07/03/2012 gün ve 2012/197 E. 2012/153 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
