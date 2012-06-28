@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2012/5862 E. , 2012/22982 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 1. İcra Hukuk Mahkemesi
+TARİHİ : 13/12/2011
+NUMARASI : 2011/1006-2011/1131
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan takibe karşı borçlunun, Bursa İcra dairelerinin yetkili olduğundan bahisle Antalya İcra Dairelerinin yetkisine itiraz ederek icra mahkemesine başvurduğu, mahkemece, yetki itirazının kabulüne karar verildiği görülmektedir.
+Bonoya dayalı olarak, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HUMK’nun 9 ve HMK’nun 6. maddeleri), bonoda öngörülen ödeme yerinde ancak, TTK'nun 689/3. maddesine göre ödeme yeri gösterilmeyen bonoda, ödeme yerinin "keşide yeri" olduğunun kabulü gerekeceğinden, bononun tanzim yerinde icra takibi yapılabilir.
+İİK.nun 50. maddesinin göndermesiyle uygulanması gereken HUMK.nun 22. maddesi gereğince, kamu düzeni ile ilgili bulunmayan hallerde taraflar yetkili mahkemeyi (icra dairesini) sözleşme ile belirleyebilirler.
+Borçlular birden fazla ise, İİK'nun 50. maddesinin göndermesiyle uygulanması gereken HUMK'nun 9/2. maddesi uyarınca borçlulardan birinin ikametgahı icra dairesinde de takip yapılabilir.
+Somut olayda, takibe konu edilen bononun tanzim yeri Antalya olup, muteriz (avalist) borçlunun adresinin ise Kemer olarak yazıldığı, ödeme emrinin, aynı adres olan "Kemer" adresinde tebliğ edildiği görülmektedir. Takip dayanağı bonoda ihtilaf halinde Kemer Mahkemelerinin salahiyetli olduğu kararlaştırılmıştır. Bonoya dayanan takipler borçlunun ikametgahının bulunduğu yerdeki (genel yetkili) icra dairesinde , yapılabileceği gibi, ödeme yerinde yahut bonoda ödeme yeri gösterilmemiş ise bononun düzenlendiği yerde de yapılabilir. Yukarıda açıklanan yetkili yerlerden birini tercih etme hakkı alacaklıya ait olup, alacaklının bononun tanzim yeri olan Antalya İcra Müdürlüğünde icra takibini başlatmasında yasaya uymayan bir yön yoktur. O halde, mahkemece, borçlunun yetki itirazının reddi ile, diğer itiraz nedenleri incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/06/2012 gününde oybirliğiyle karar verildi.
