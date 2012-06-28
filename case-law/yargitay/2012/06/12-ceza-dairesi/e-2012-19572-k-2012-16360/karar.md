@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/19572 E. , 2012/16360 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, 765 sayılı TCK'nın 59/2, 40, 647 sayılı Kanunun 6. maddeleri uyarınca mahkumiyet, erteleme
+
+2863 Sayılı Kanuna Aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın üzerine atılı suçu işlediğine dair delil bulunmadığına, asgari hadden uzaklaşılma gerekçesinin gösterilmediğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında suç tarihinden sonra yürürlüğe giren ve lehe olduğu değerlendirilen 5728 sayılı Kanun ile değişik 2863 sayılı Kanunun 74/1. cümlesi ile suç tarihinde yürürlükte bulunan 765 sayılı TCK hükümlerinin birlikte uygulanması suretiyle karma uygulama yapılması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ikinci paragrafındaki kanun maddesinin 5237 sayılı TCK'nın 62/1 maddesi olarak, üçüncü fıkrasındaki kanun maddesinin 5237 sayılı TCK'nın 51/1 maddesi olarak düzeltilmesi, bu paragraftan sonra gelmek üzere hükme “5237 sayılı TCK'nın 51/3 maddesi uyarınca sanık hakkında 2 yıl 6 ay denetim süresi belirlenmesine” cümlesinin eklenmesi, dördüncü paragraftaki kanun maddesinin 5237 sayılı TCK'nın 63. maddesi olarak, beşinci paragraftaki kanun maddesinin de 5237 sayılı TCK'nın 54/1 maddesi olarak düzeltilmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28/06/2012 tarihinde oybirliğiyle karar verildi.
