@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7064 E. , 2012/7487 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...’nın yapılan yargılanması sırasında; Pasinler Asliye Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Pasinler Asliye Ceza Mahkemesinin 28/11/2011 gün 2011/25 E. 2011/255 K. sayılı görevsizlik kararının itirazen Erzurum 1. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Erzurum’da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
