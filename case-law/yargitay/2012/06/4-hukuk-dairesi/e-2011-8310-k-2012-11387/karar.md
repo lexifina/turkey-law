@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/8310 E. , 2012/11387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat .... tarafından, davalı-karşı davacı ... ve davalı ... aleyhine 02/11/2009 gününde verilen dilekçe ile haksız fiil nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; istemin kısmen kabulüne, kısmen reddine dair verilen 10/11/2010 günlü kararın Yargıtay’ca incelenmesi davacı-karşı davalı ile davalı-karşı davacı ... vekilleri ve davalı ... taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 66,15 TL'sinin davacı-karşı davalıya, 199,35 TL'sinin de davalı-karşı davacılara yükletilmesine ve peşin alınan harçların bundan mahsubuna 28/06/2012 gününde oybirliğiyle karar verildi.
