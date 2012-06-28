@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8298 E. , 2012/9715 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Yörede 1983-1984 yıllarında yapılan kadastro sırasında ... köyü, 2721 parsel sayılı 471,00 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı gerçek kişilerin miras bırakanı Ali Ayan adına tesbit edilmiş, Orman Yönetiminin itirazı üzerine tapulama komisyonunca yetkisizlik kararı ile tapulama mahkemesine aktarılan dosyada, Tapulama Mahkemesinin 22.06.1988 tarih ve 1986/12 – 1988/148 sayılı kararı ile 2721 parselin orman sayılan yer olmadığı gerekçesiyle 2721 parsel sayılı taşınmazın davalıların miras bırakanı Ali Ayan adına tesciline karar verilmiş ve verilen bu karar temyiz edilmeksizin kesinleşmiştir. Davacı ... Yönetimi, çekişmeli 2721 parsel sayılı taşınmazın yörede 2003 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığı iddiasıyla, davalıların miras bırakanı adına kayıtlı tapu kaydının iptali ile taşınmazın orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, çekişmeli taşınmazın orman kadastro sınırları içinde bırakılmadığı ve Tapulama Mahkemesinin 22.06.1988 tarih ve 1986/12 – 1988/148 sayılı kararının taraflar bakımından kesin hüküm niteliğinde olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 26/02/2003 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden Orman Yönetimine yükletilmesine 28/06/2012 gününde oybirliği ile karar verildi.
