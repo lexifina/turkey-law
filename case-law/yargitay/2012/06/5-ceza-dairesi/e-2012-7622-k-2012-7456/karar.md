@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/7622 E. , 2012/7456 K.
+
+"İçtihat Metni"Kasten yaralama, kasten yaralamaya azmettirme, kasten yaralama suçuna yardım etme, tehdit, hakaret, güveni kötüye kullanma ve hırsızlık suçlarından sanık .....ve suç ortaklarının yapılan yargılanmaları sırasında; Sivas 1. Asliye Ceza Mahkemesiyle Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 2. Ağır Ceza Mahkemesinin 07/02/2012 gün ve 2012/7 E. 2012/18 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
