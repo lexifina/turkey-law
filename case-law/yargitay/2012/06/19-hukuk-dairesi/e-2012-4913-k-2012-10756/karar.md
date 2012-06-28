@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4913 E. , 2012/10756 K.
+
+"İçtihat Metni"Davacı ... İnş.Tur.San.ve Tic.Ltd.Şti.vek.Av.... (Temlik Alanlar 1- ... Metal San.İnş.Taah.ve Tic.Ltd.Şti. 2- ... Hazır Beton San. Pzl. Tic. Ltd. Şti. vek. Av. ...) ile davalılar 1-... 2-... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 29.09.2011 gün ve 337-259 sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Mahkemece davanın kısmen kabulüne karar verilmiş olup, takip ve dava konusu alacağın 60.000 TL'lik kısmını temlik alan Seyhan ... Beton Sanayi Pazarlama Ticaret Ltd. Şirketi, yargılama sırasında kendisini Avukat ... ile temsil ettirdiği halde davacılar vekili olarak Avukat ...'e kararın teblig edildiği anlaşılmıştır. Bu nedenle hükmün temlik alan ... Hazır Beton Sanayi Pazarlama Ticaret Ltd. Şirketi vekiline tebliği ile temyiz süresi beklenerek dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.06.2012 gününde oybirliğiyle karar verildi.
