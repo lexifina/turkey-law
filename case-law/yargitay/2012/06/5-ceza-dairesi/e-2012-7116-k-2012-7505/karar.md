@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7116 E. , 2012/7505 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ..., ..., ..., ... ve ... 'in yapılan yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesiyle Bolu 2. Asliye Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 3. Asliye Ceza Mahkemesinin 30/03/2012 gün 2011/990 E. 2012/253 K. sayılı dava dosyası ile, Bolu 2. Asliye Ceza Mahkemesinin 2011/417 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bolu 2. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
