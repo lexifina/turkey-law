@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7106 E. , 2012/7504 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanıklar ..., ... ve ...'in yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 14. Ağır Ceza Mahkemesinin 17/11/2009 gün 2009/309 E. 2009/324 K. sayılı dava dosyası ile, ... 7. Ağır Ceza Mahkemesinin 2008/3 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 7. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
