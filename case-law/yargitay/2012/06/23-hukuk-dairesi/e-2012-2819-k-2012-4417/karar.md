@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/2819 E. , 2012/4417 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalı kooperatif ortaklığından ayrılan müvekkilinin ortaklık sırasında yatırdığı aidatların tahsili amacıyla 38.525,00 TL anapara ve 10.420,74 TL İşlemiş faiz olmak üzere toplam 48.945,74 TL üzerinden başlatılan icra takibine davalı tarafından haksız itiraz edildiğini ileri sürerek, itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, takip tarihi itibariyle davacının davalı kooperatiften 37.023,23 TL asıl ve 10.051,05 TL faiz olmak üzere toplam 47.074,28 TL çıkma payı alacağının bulunduğu gerekçesiyle bu miktarlar üzerinden davanın kısmen kabulü ile takibe vaki itirazın kısmen iptaline ve asıl alacak üzerinden icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, davacıdan alınması gereken harç peşin alındığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28.06.2012 tarihinde oybirliğiyle karar verildi.
