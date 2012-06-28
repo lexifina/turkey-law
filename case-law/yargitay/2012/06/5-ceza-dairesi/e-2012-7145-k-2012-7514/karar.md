@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/7145 E. , 2012/7514 K.
+
+"İçtihat Metni"
+Görevi yaptırmamak için direnme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 265/1-4, 62. maddeleri uyarınca 7 ay 15 gün hapis cezası ile cezalandırılmasına, cezasının aynı Kanunun 51. maddesi gereğince ertelenmesine dair Samsun 1. Asliye Ceza Mahkemesinin 30/05/2007 tarihli ve 2004/713 Esas, 2007/361 sayılı Kararının;
+Dosya kapsamına göre;
+Kayden 14/12/1987 doğumlu olup, suçun işlendiği 10/08/2004 tarihinde 18 yaşını ikmal etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanununun 31/3. maddesi gereğince indirim yapılmamış bulunulmasında,
+Suç tarihinden önce hapis cezasına mahküm edilmediği anlaşılan sanık hakkında tayin olunan kısa süreli hapis cezasının 5237 sayılı Kanunun 50/3. maddesi uyarınca aynı maddenin 1. fıkrasındaki tedbirlerden birine çevrilmesi gerektiği dikkate alınmadan yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi gereğince bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 16/05/2012 gün ve B.03.0.CİG.0.00.00.04-105-55-2979-2012/8535/ 28812 sayılı Kanun Yararına Bozmaya atfen C.Başsavcılığından tebliğname ile daireye ihbar ve dava evrakı ile birlikte tevdii kılınmakla gereği düşünüldü:
+Dosya içeriğine nazaran kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde olduğundan Samsun 1. Asliye Ceza Mahkemesince verilen 30/05/2007 gün ve 2004/713 Esas, 2007/361 sayılı Kararın CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına ve dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
