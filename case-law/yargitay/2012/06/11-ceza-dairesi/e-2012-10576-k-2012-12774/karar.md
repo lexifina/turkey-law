@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/10576 E. , 2012/12774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların mahkumiyetineSanık ...'in temyiz talebinin reddine dair ek karar
+
+Sanıklara yokluklarında verilen hükmün 7201 sayılı Tebligat Kanunun 35. maddesi uyarınca yapılan tebliğ işlemlerinin, tebligat yapılan adreslere daha önce adli mercilerce usulüne uygun bir tebligat yapılmamış olması ve bu adreslerin işlem tarihinde yürürlükte bulunan 7201 sayılı Tebligat Kanunu’nun 35/son maddesi kapsamında sayılan adreslerden bulunmaması nedeniyle geçersiz oldukları anlaşılmakla tebliğnamedeki red isteyen düşünceye iştirak olunmamıştır. Bu itibarla; sanık ...’in 11.01.2001 ve ...’in 18.01.2012 tarihli dilekçeleri ile vaki temyiz istemlerinin öğrenme üzerine süresinde oldukları kabul edilerek ve mahkemenin sanık ... ile ilgili temyiz isteminin reddine dair usul ve yasaya aykırı bulunan 23.01.2012 gün ve 151/494 sayılı ek kararı kaldırılarak yapılan inceleme sonucunda gereği görüşüldü:
+Toplanan deliller karar yerinde incelenip, sanıklara yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıkların savunma haklarının kısıtlandığına, suç kasıtlarının bulunmadığına, eksik soruşturma sonucu karar verildiğine, lehe hükümlerin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.06.2012 gününde oybirliğiyle karar verildi.
