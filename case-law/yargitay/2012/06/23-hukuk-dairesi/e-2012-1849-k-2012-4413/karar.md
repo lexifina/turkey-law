@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/1849 E. , 2012/4413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hüküm süresi içinde davalı vekilince duruşmalı olarak temyiz edilmiştir.
+Temyize konu karar mahiyeti gereği duruşmaya tâbi olmadığından duruşma isteminin reddiyle, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, sıra cetvelinde bedeli paylaştırılan taşınmazlar üzerinde Kuveyt Türk A.Ş lehine kurulu 04.01.2006 tarih 94 yevmiye numaralı 150.000,00 TL miktarındaki ipoteğin satış tarihinden önce bedeli ödenmekle sona erdiğini, bu nedenle davalıya yapılan temlikin muvazaaya dayalı bulunduğunu, ayrıca İİK'nun 138/ 2-3. maddesine göre vekalet ücretinin öncelikle ödenecek satış masraflarına dahil edilmemesinin yasaya aykırı olduğunu ileri sürerek, satış bedelinin kendilerine ödemesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin ipotek borçlusunun borçlarını bankaya ödediğini ve bu ödeme sonrası bankanın ipotek ile teminat altına alınmış alacağı temlik aldığını, davacı tarafın iddialarının soyut ve gerçeklerle ilgisi olmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, muvazaa iddiasına dayalı sıra cetveline itiraz davasında; ispat yükünün davalıda olduğu, davalı ipotek alacaklısı tarafından 11.03.2008 temlik tarihinden önce alacağının gerçek bir hukuki ilişkiye dayandığına ilişkin hiçbir delil ibraz edilmediği, 150.000,00 TL ödemenin davalı tarafından yapılmayıp, ... Dayanıklı Tüketim Malları San. ve Tic. A.Ş tarafından yapıldığı, borçlu-banka-temlik alacaklısı arasındaki işlemlerle, borçlunun kayıtlarda mevcut gösterilen ipotekle, hacizli alacaklıyı bertaraf etmeye dayanan temlikin borçlu ile temlik alacaklısı arasındaki muvazaanın ispatı olduğu gerekçesiyle davanın kabulüne, sıra cetvelinde ipotek alacaklısının çıkartılmasına, bakiye satış bedelinin sıra cetvelinin yapıldığı ... 1. İcra Müdürlüğü'nün 2007/2555 sayılı dosyasında 1. sırasında alacaklı davacı şirkete ödenmesine karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 28.06.2012 tarihinde oybirliğiyle karar verildi.
