@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/13078 E. , 2012/16265 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat istemi.
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacı vekilinin daha önce açmış olduğu ve Antalya 2. Ağır Ceza Mahkemesinde derdest bulunan tazminat davasına ilişkin olarak dosya numarası da belirtilerek Çorum Ağır Ceza Mahkemesi aracılığı ile göndermiş olduğu dilekçe ekinde sunulmuş geçerli bir vekaletname ve tazminat davasına esas teşkil edecek hukuken geçerli başkaca bir belge de bulunmadığı gözetilmeden, Antalya 3. Ağır Ceza mahkemesince söz konusu dilekçe yeni bir dava dilekçesi olarak kabul edilip esasa kaydedildikten sonra davacı vekiline dilekçesi açıklattırılmadan, yargılamaya geçilerek yargılama sırasında da dosya evrakından davacı yönünden tutuklamaya konu tazminat davasına esas teşkil eden ceza davasına ilişkin kesinleşmiş beraat kararı yönünden açılmış kabul edilen davanın mükerrer olduğundan bahisle reddine karar verilmesinde sonuç itibarıyla bir isabetsizlik bulunmamakla birlikte;
+Mahkemenin söz konusu dilekçeyi hatalı değerlendirmesinden kaynaklanan davanın açılmasına etkisi bulunmayan ve atfedilecek kusurundan bahsedilemeyecek davacı aleyhine ve davalı idare lehine vekalet ücreti ile birlikte yargılama giderine hükmedilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından davalı idare lehine hükmedilen vekalet ücretine ilişkin bölüm ile yargılama giderlerinin davacı üzerinde bırakılmasına ilişkin kısmın çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.06.2012 tarihinde oybirliğiyle karar verildi.
