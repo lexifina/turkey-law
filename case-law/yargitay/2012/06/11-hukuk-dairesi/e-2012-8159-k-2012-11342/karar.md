@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/8159 E. , 2012/11342 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 16/04/2010 gün ve 2009/37-2010/159 sayılı kararı onayan Daire’nin 01/03//2012 gün ve 2010/11693-2012/2944 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı gerçek kişinin “ETO” ibareli marka başvurusuna müvekkiline ait “ETİ” ibareli markalar gerekçe gösterilerek itiraz edildiğini, itirazın TPE Yeniden İnceleme ve Değerlendirme Kurulu tarafından reddedildiğini, oysa müvekkiline ait markanın tanınmış olduğunu ve davalının başvurusunu yaptığı markanın müvekkiline ait markalar ile iltibasa neden olacak şekilde benzer olduğunu ileri sürerek, TPE YİDK’nın 2008-M-5948 sayılı kararının iptalini talep ve dava etmiştir.
+Davalı vekilleri, ayrı ayrı davanın reddini istemiştir.
+Mahkemece, davacıya ait ETİ ibareli markalar ile davalının başvurusunu yaptığı “ETO” ibareli markaların 8/1-b anlamında benzer olmadığı, bu itibarla iltibas tehlikesinin bulunmadığı gerekçesiyle, davanın reddine dair verilen karar davacı vekili tarafından temyizi üzerine Dairemizin 01/03/2012 tarihli kararı ile onanmıştır.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 28/06/2012 tarihinde oybirliğiyle karar verildi.
