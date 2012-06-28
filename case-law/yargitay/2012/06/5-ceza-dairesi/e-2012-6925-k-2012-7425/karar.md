@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/6925 E. , 2012/7425 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden .... İnşaat Tic. Ltd. Şti.'nin itirazının incelenmesi sırasında; ... 3. Sulh Ceza Mahkemesiyle İstanbul 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve İstanbul 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Sulh Ceza Mahkemesinin 21/12/2011 gün ve 2011/1691 D.İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
