@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2010/14164 E. , 2012/12419 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçe çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine.
+2-Dava, davacının 18.03.1983-20.08.1990 ve 05.11.1984-08.05.1986 tarihleri arasında davalıya ait işyerinde geçen ve Kuruma bildirilmeyen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79. maddesi bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+
+Somut olayda, mahkemece dinlenen tanıklar davacının sürekli çalışmadığı yönünde beyanda bulunmuş iseler de, 01.08.1986 tarihli işe giriş bildirgesi ve 30.12.1986 tarihli sağlık belgesinde 1986/8-11.aylarda, 20.03.1987 tarihli sağlık belgesinde ise 1986/9-12.aylarda prim ödendiğinin yazılı olması ve bu belgelerde işveren kaşesinin bulunması karşısında, davacının 01.08.1986 tarihinden itibaren davalıya ait işyerinde fiili ve gerçek çalışması olup olmadığı yeterince araştırılmadan eksik inceleme ve araştırma sonucu istemin tümüyle reddine karar verilmesi isabetsiz olmuştur.
+Yapılacak iş; davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınarak, 01.08.1986 tarihli işe giriş bildirgesi ile 30.12.1986 ve 20.03.1987 tarihli sağlık belgeleri de gözetilerek, davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlarına geçmiş bordro tanıkları yada komşu işverenlerin bordrolarına resmi kayıtlarına geçmiş çalışanlarını yoksa işyeri sahiplerini tespit edip beyanlarına başvurmak, davacının davalıya ait işyerinde sürekli olmasa da çalıştığı süreyi kuşkuya yer vermeyecek şekilde tespit etmek ve tüm deliller birlikte değerlendirilerek sonucuna göre karar vermektir.
+Kabule göre de, AAÜT madde 3/2 uyarınca, müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur.Bu nedenle ret sebebi ortak olan davalılar yararına tek avukatlık ücretine hükmolunması gerekirken ayrı ayrı avukatlık ücretine hükmolunması da hatalı olmuştur.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine 28/06/2012 gününde oybirliğiyle karar verildi.
