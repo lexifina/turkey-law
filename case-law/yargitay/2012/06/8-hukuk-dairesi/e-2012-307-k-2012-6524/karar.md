@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2012/307 E. , 2012/6524 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ile Hazine ve Doğanköyü Tüzel Kişiliği aralarındaki tescil davasının kabulüne dair Çemişgezek Sulh Hukuk Mahkemesinden verilen 22.07.2011 gün ve 32/140 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesinde mevki ve sınırlarını bildirmiş olduğu, tespit harici bir parça taşınmaza 1980 yılından beri zilyet olduğunu açıklayarak tapuda adına tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi 28.05.2010 tarihli cevap dilekçesi ile taşınmazın Devletin hüküm ve tasarrufu altında olup zilyetlikle edinilmesi mümkün olmadığından, davalı ... temsilcisi Metin Karakuş ise 18.06.2010 tarihli yargılama oturumunda neden açıklamadan davanın reddine karar verilmesini savunmuşlardır.
+Mahkemece davanın kabulü ile 29.12.2010 tarihli teknik bilirkişi raporunda A harfi ile gösterilen 385,74 m2'lik yerin davacı adına tapuya kayıt ve tesciline karar verilmesi üzerine; hüküm, süresinde davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Toplanan deliller ve dosya kapsamına göre; dava konusu taşınmaz 22.09.1980 tarihinde kesinleşen kadastro çalışmalarında köy içinde yol ve köy meydanı olarak paftasında gösterilmek suretiyle tespit harici bırakılmıştır. 3402 sayılı Kadastro Kanununun 16. maddesi hükmüne göre yol, meydan ve köprü gibi orta malları haritasında gösterilmekle yetinilir. Bu nitelikteki taşınmazlar kural olarak zilyetlik yoluyla kazanılamazlar. Ancak terk edilen, kullanılmayan ve bu nedenle kamu malı niteliğini kaybeden yol ve meydanların koşullarının bulunması halinde 20 yıllık zilyetlik süresinin geçmesi ile edinilmesi mümkündür. Somut olayda taşınmazın bulunduğu yerde yapılan keşif sonunda, elde edilen yerel bilirkişi ve tanık beyanları ile uzman ziraatçı bilirkişi tarafından düzenlenen bilimsel verilere ve somut maddi bulgulara dayalı söz konusu rapora göre, dava konusu taşınmaz öncesinde davacının babası ve davacının babasının 1979 yılında ölümünden sonra davacı tarafından odun yığmak amacıyla kullanılan bir yerdir. Taşınmazın mülkiyetinin olağanüstü zamanaşımı yoluyla edinilmesi için diğer kazanma koşulları yanında ekonomik amacına uygun zilyetlik ve tasarrufun bulunması da gerekli olup taşınmazın yılın ancak belirli döneminde odun yığmak amacıyla kullanılması bu nitelikte bir tasarruf olarak kabul edilemeyeceğinden davanın reddi yerine yazılı şekilde hüküm kurulmuş olması doğru değildir.
+Yukarıda açıklanan nedenlerle davalı Hazine temsilcisinin temyiz itirazları yerinde görüldüğünden kabulüyle hükmün 6100 sayılı ...nun Geçici 3. maddesi yollaması ile halen yürürlükte bulunan 1086 sayılı HUMK.nun 428.maddesi uyarınca BOZULMASINA, HUMK.nun 440/III-2 bendi gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 28.06.2012 tarihinde oybirliğiyle karar verildi.
