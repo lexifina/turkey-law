@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/12650 E. , 2012/12834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Sanığın 2004 ve 2005 takvim yıllarında sahte faturalar kullanmak suretiyle "katma değer vergisi" ziyaına sebebiyet verdiğinin iddia olunması, yıllar itibariyle kullanılan son faturaların sırasıyla 31.12.2004 ve 27.06.2005 tarihli olmaları karşısında suç tarihlerinin 2004 takvim yılı için 21.01.2005, 2005 takvim yılı için 21.07.2005 olarak mahallinde düzeltilmesi mümkün görülmüş, bu takvim yıllarında farklı dönemlerde birden çok sahte fatura kullandığı anlaşılmakla; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere faturaların adet ve tutarları, zarar miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınarak her iki yıl için verilen temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi ve 2005 takvim yılına ilişkin eylem için suç tarihi itibariyle 5237 sayılı TCK'nun uygulanması gerektiği gözetilmeden 765 sayılı Yasayla uygulama yapmak suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunma inandırıcı gerekçelerle reddedilmiş, 5271 sayılı CMK’nun 231. maddesinin uygulanmama gerekçesi gösterilmiş, incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 28.06.2012 gününde oybirliği ile karar verildi.
