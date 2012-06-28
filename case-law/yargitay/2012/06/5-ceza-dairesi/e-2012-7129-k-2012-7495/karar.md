@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7129 E. , 2012/7495 K.
+
+"İçtihat Metni"
+Denetim görevini ihmal ederek zimmet veya irtikaba neden olmak suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Hatay 3. Asliye Ceza Mahkemesi ile Hatay 1. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Hatay 3. Asliye Ceza Mahkemesinin 01/03/2012 gün 2009/799 E. 2012/166 K. sayılı dava dosyası ile, Hatay 1. Ağır Ceza Mahkemesinin 2009/193 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Hatay 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2012 tarihinde oybirliğiyle karar verildi.
