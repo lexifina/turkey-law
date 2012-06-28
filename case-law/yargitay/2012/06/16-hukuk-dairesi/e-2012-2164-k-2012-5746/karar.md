@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2164 E. , 2012/5746 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Yukarı Aktepe Köyü 303 ada 1 parsel sayılı 5.406,46 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak 303 ada 1 sayılı parselin güneyinde yer alan ve dere yatağı olarak bırakılan bölümün adına tescili için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve fen bilirkişisi raporunda (C) harfi ile gösterilen dere olarak bırakılan bölümün davacı ... adına tesciline, Kadastro Müdürlüğü aleyhine açılan davanın reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Davacı, kendisine ait olan dava dışı 303 ada 1 sayılı parselin güneyindeki derenin adına tescili için dava açmış, mahkemece; davacı taraf yararına 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının oluştuğu kabul edilmek suretiyle hüküm kurulmuştur. Dava konusu taşınmaz paftasında dere olarak bırakılmış olup, hakkında tutanak düzenlenmediğine göre, bu tür davalara kadastro mahkemesince bakılamaz. Hakkında kadastro tespit tutanağı düzenlenmeyen taşınmazlarla ilgili davalara bakmak görevi genel mahkemelere aittir. Hukuk Muhakemeleri Kanununun 1. maddesi gereğince mahkemelerin görevi kamu düzenine ilişkin olup, bu hususun re'sen gözetilmesi gerekir. Mahkemenin görevsizliğine, karar verilmek gerekirken, yazılı şekilde hüküm kurulması isabetsiz olduğundan temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA, 28.06.2012 gününde oybirliği ile karar verildi.
