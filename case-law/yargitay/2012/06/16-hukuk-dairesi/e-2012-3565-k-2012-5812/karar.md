@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3565 E. , 2012/5812 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 312 ada 2 ve 3 parsel sayılı taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek yüzölçümleri ve malikhaneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında Hazine taşınmazların Hazine adına tescil istemi ile davaya katılmıştır. Kadastro Mahkemesinde çekişmeli parsellerin tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davacıların davasının reddine, Hazinenin davasının kabulüne ve çekişme konusu 312 ada 2 ve 3 sayılı bahçe niteliğindeki taşınmazların Hazine adına tesciline karar verilmiş; hüküm, davacılar ... ve ... ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.06.2012 gününde oybirliği ile karar verildi.
