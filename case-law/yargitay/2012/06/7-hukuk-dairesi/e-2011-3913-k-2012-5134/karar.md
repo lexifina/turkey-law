@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3913 E. , 2012/5134 K.
+
+"İçtihat Metni"
+Hükmü temyiz eden davacı Hazine'ye hükmün tebliğine dair tebliğ belgesi dosyada bulunmamaktadır. Aynu şekilde davalı ... ...(...) mirasçıları olan ..., ..., ... ve davalı ... ... mirasçıları olan ... eşi ... ile müşterek evlatları ... ve ...'a hüküm tebliğ edilmemiştir. Adı geçenlere mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması aksi halde adı geçenlere 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.06.2012 gününde oybirliği ile karar verildi.
