@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/4144 E. , 2012/11521 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 4. Sulh Hukuk Mahkemesi’nce bozmaya uyularak verilen 06/10/2010 tarih ve 2010/609-2010/1277 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankada bulunan hesabından internet şifresi girilerek 3.000 YTL’nın tanımadığı bir kişinin hesabına havale edildiğini, bu hesaptan da yine tanımadığı başka bir kişinin hesabına havale yapılmak suretiyle paranın çekildiğini, davalı Banka'nın gerekli güvenlik önlemlerini almaması nedeniyle oluşan zarardan sorumlu olduğunu ileri sürerek, 3.000 YTL’nın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının kişisel bilgilerini koruyamaması nedeniyle oluşan zarardan müvekkilinin sorumlu olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece davacının kişisel bilgilerini iyi koruyamaması nedeniyle oluşan zarardan %50, davalının ise sahteciliği engelleyici ek güvenlik önlemlerini sistemine dâhil etmemesi nedeniyle %50 kusurlu olduğu kabul edilerek, davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2008/9466 E, 2010/810 K sayılı ilamıyla bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kabulü ile 3.000 TL'nın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 81,00 TL temyiz ilam harcının temyiz edenden alınmasına, 29/06/2012 tarihinde oybirliğiyle karar verildi.
