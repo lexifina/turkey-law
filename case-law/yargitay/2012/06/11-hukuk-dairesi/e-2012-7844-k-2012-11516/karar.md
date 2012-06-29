@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/7844 E. , 2012/11516 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 06.10.2009 gün ve 2008/16-2009/199 sayılı kararı onayan Daire’nin 14.02.2012 gün ve 2010/2518-2012/1921 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin sağlık bakım ürünleri alanında 1880’li yıllardan beri faaliyette bulunduğunu, ‘Rembrandt’ ibareli markasıyla beyazlatıcı diş macunu ürettiğini, bu markasının bir çok ülkede tescilli olduğunu, 556 sayılı KHK'nin 7/1-i maddesi kapsamında tanınmış marka seviyesine ulaştığını, anılan markayı taşıyan ürünlerin Gilette firması tarafından Türkiye’de de satıldığını, davalının kötüniyetli olarak markayı kendi adına tescil ettirdiğini, herhangi bir mal veya hizmet üretmediğini, tescilin haksız olduğunu ileri sürerek, davalı adına tescili 2003/14858 numaralı ‘Rembrandt’ markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2010/2518 E, 2012/1921 K sayılı ilamıyla onanmıştır.
+Davalı vekili bu defa karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29.06.2012 tarihinde oybirliğiyle karar verildi.
