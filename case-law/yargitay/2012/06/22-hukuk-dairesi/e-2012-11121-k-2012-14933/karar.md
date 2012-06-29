@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2012/11121 E. , 2012/14933 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar HUMK.’un 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+Alacağın bir kısmının dava edilmiş olması halinde, kısaca kısmi davada kesinlik sınırı dava edilen miktara göre değil, alacağın tamamına göre belirlenir.
+Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen miktar karar tarihi itibari ile kesinlik sınırı kapsamında kaldığından davalının temyiz isteminin HUMK.’un 427. maddesi uyarınca REDDİNE, 29.06.2012 tarihinde oybirliği ile karar verilmiştir.
