@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3575 E. , 2012/5107 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+3402 sayılı Kadastro Kanununun 46/1.maddesi hükmünce koşullarının varlığı halinde bu nitelikteki taşınmazın zilyedi adına tespit ve tescil edileceği belirtilmiştir. Dava konusu 106 ada 10 ve 114 ada 6 parsel sayılı taşınmazların Hazine'ye ait 12.10.1963 tarih 111 ve 113 sayılı tapu kayıtlarının kapsamında kaldığı, ancak tapu kayıtlarını oluşturulduğu güne kadar zilyet davacı taraf yararına kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.06.2012 gününde oybirliği ile karar verildi.
