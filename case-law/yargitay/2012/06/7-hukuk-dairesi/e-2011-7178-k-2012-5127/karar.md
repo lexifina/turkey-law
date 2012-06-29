@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7178 E. , 2012/5127 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre HUMK.nun 3156 sayılı Kanunla değişik 432/1. maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Hükmü temyiz eden davacılar vekiline hükmün tebliğ edildiği 20.7.2011 günü ile temyiz dilekçesinin mahkemeye verildiği, 15.8.2011 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davacılar vekilinin HUMK.nun 432/4. bendine göre süre yönünden temyiz isteminin reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Öte yandan 3402 sayılı Kadastro Kanununun 29/son madde hükmüne göre Kadastro Mahkemeleri adli tatile tabi değildir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 214.05 TL harcın istek halinde hükmü temyiz eden davacılara iadesine, 28.06.2012 gününde oybirliği ile karar verildi.
