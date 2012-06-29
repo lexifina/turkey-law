@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/1405 E. , 2012/11565 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Dava, davalılar arasında akdedilen 15.09.2009 tarihli marka lisans sözleşmesinin hükümsüzlüğü istemine ilişkin olup Ankara 13. Asliye Ticaret Mahkemesi’nce yukarıda tarih ve numarası yazılı karar ile mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine dair verilen hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosya Dairemize gönderilmiş olup, bu aşamada davacı vekili Av. ...’nin 18.6.2012 tarihli dilekçesiyle, davalılar vekilinin ise 20.6.2012 tarihli dilekçeleri ile temyiz isteminden feragat ettiklerini bildirdikleri gözlenmiş olmakla dosya re’sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup taraf vekillerinin HMK’nun 74. maddesine uygun şekilde kanunyollarından feragate yetkili oldukları anlaşılmakla temyiz aşamasında sunulan feragat dilekçeleri HMK’nun 307 vd. maddeleri uyarınca sonuç doğurucu niteliktedir. Bu nedenle, taraf vekillerinin temyiz istemlerinin HUMK’nun 432/4. maddesi uyarınca ayrı ayrı reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin HUMK’nun 432/4. maddesi uyarınca REDDİNE, aşağıda yazılı bakiye 02,75'ar TL temyiz ilam harcının temyiz edenlerden ayrı ayrı alınmasına, 29.06.2012 tarihinde oybirliğiyle karar verildi.
