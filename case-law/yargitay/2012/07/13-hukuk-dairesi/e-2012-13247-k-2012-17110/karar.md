@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/13247 E. , 2012/17110 K.
+
+"İçtihat Metni"... ile ... vekili avukat ... aralarındaki dava hakkında Gölhisar Asliye Hukuk Mahkemesinden verilen 25.1.2011 tarih ve 189-9 sayılı hükmün Dairenin 27.2.2012 tarih ve 2011/19268-2012/14568 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+14/07/2004 günlü ve 5219 sayılı yasa ile HUMK'un 440/3-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000 TL'ye 5236 sayılı yasanın 19. maddesi uyarınca 01/01/2012 tarihinden itibaren 10.300,00 TL'ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulu'nun 23/02/2005 gün ve 2005/32 esas ve 2005/85 karar sayılı ilamı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 01/01/2012 tarihinden sonra verilen ve 10.300,00 TL'den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 27/02/2012 günlü kararına ilişkin olduğuna göre davalı tarafın 9.500,00 TL asıl alacağa yönelik karar düzeltme dilekçesinin reddine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme dilekçesinin reddine, 2.7.2012 gününde oybirliğiyle karar verildi.
