@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/7959 E. , 2012/9894 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazın taksiminin mümkün bulunmamasına ve taşınmazın satışının umum arasında açık arttırma usulüyle yapılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak 492 Sayılı Harçlar Yasasının mükerrer 138.maddesinin sonuna eklenen fıkra gereğince 31.12.2009 günlü Resmi gazetede yayımlanan Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesinin karar ve ilam harcı bölümünde belirtildiği şekilde taşınmazın satış bedeli üzerinden (binde 9.9) nisbi karar harcı alınması gerekeceği gözönünde tutulmaksızın (binde 9) harç alınması ve Harçlar Yasasının 13/j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değilse de bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden; hüküm fıkrasından harçla ilgili 3 nolu bendinin kaldırılarak yerine “satış bedeli üzerinden alınacak %09,9 oranındaki ilam harcının davalı Hazine hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payları oranında paydaşlardan alınmasına” ibaresi eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA 02.07.2012 tarihinde oybirliğiyle karar verildi.
