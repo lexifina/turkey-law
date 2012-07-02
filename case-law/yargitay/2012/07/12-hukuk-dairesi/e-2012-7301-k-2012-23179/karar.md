@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/7301 E. , 2012/23179 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ceyhan İcra Hukuk Mahkemesi
+TARİHİ : 24/10/2011
+NUMARASI : 2011/16-2011/117
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/3.maddesinde borçlunun imzaya itirazının kabul edilmesi halinde, itirazının kabulü ile takibin durdurulmasına karar verileceği düzenlemesine yer verilmiştir.
+İİK.nun 170/4.maddesinde de itirazın kabulüne karar verilmesi halinde senedi takibe koymada kötüniyetli veya ağır kusurlu bulunduğu takdirde alacaklı aleyhine senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve alacağın %10'u oranında para cezasına hükmedileceği hususu getirilmiştir.
+Mahkemece hükmedilen icra inkar tazminatının ve para cezasının takip konusu asıl alacak üzerinden verilmesi gerekirken, işlemiş faizin de dahil olduğu toplam alacak tutar üzerinden hesaplanması isabetsiz olduğu gibi imzaya itirazın kabulü halinde takibin durdurulması yerine iptaline karar verilerek yazılı şekilde hüküm tesisi de doğru değildir. Açıklanan nedenlerle kararın bozulması gerekir ise de bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Ceyhan İcra Mahkemesi'nin 24.10.2011 tarih ve 2011/16 Esas, 2011/117 Karar sayılı kararının hüküm fıkrasının (1) maddesinde yer alan (iptali) sözcüğünün çıkartılarak yerine (durdurulması) sözcüğünün yazılmasına, hüküm fıkrasının icra inkar tazminatı ile ilgili (2.) maddesinde yer alan "98.619,24 TL" ibaresinin çıkartılarak, asıl alacak miktarı olan "65.000 TL" ibaresinin yazılmasına, "19.723,85 TL" ibaresinin çıkartılarak, asıl alacağın %20'si olan "13.000 TL" ibaresinin yazılmasına, para cezası ile ilgili (3.) maddesinde yer alan "98.614,24 TL" ibaresinin çıkartılarak, asıl alacak miktarı olan "65.000 TL" ibaresinin yazılmasına, asıl alacağın %10'una tekabül eden "9.861,92 TL" ibaresinin çıkartılarak yerine "6.500 TL" ibaresinin yazılarak kararın düzeltilmiş bu şekliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.07.2012 gününde oybirliğiyle karar verildi.
