@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/7912 E. , 2012/7649 K.
+
+"İçtihat Metni"
+Özel belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle Mersin 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Farklı Ağır Ceza Mahkemeleri mülhakatında bulunan Mersin 11. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığını çözme görevinin Dairemize ait bulunduğu, bu itibarla Mersin 4. Ağır Ceza Mahkemesinin 12/04/2012 gün ve 2012/269 Değişik iş nolu kararının hukuken yok hükmünde olduğu anlaşılmakla buna göre yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 26/10/2011 gün ve 2011/449 E. 2011/419 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/07/2012 tarihinde oybirliğiyle karar verildi.
