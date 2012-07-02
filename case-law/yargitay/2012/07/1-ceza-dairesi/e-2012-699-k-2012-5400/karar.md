@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2012/699 E. , 2012/5400 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten öldürmeye teşebbüs, hakaret, kasten yaralama, 6136 sayılı yasaya muhalefet
+HÜKÜM : TCK.nun 81, 29, 62,53, maddeleri uyarınca 15 yıl hapis, TCK.nun 86/2, 86/3-e, 29, 62, 53 maddeleri: 11 ay 7 gün hapis ve güvenlik tedbiri.
+6136 SK.nun 13/1, TCK 62, 53/1-2 maddeleri: 10 ay hapis ve 500 TL adli para cezası.
+Hakaret suçundan sanık hakkında açılan kamu davası nedeniyle TCK.nun 129/3 ve CMK.nun 223/4-c maddesi uyarınca ceza verilmesine yer olmadığına dair.
+Sanığın, maktül ile mağdur ...'a hakaret suçundan açılan kamu davasından ve adam öldürmeye teşebbüs suçundan beraatine dair.
+
+TÜRK MİLLETİ ADINA
+1) Sanık ... hakkında mahkemesince 06.01.2010 tarih ve 2009/126- 2010/01 sayılı karar ile mağdurlar ... ve ... ile maktul ...'e yönelik hakaret suçlarından kurulan hükümlere yönelik temyiz istemi bulunmaması nedeniyle, Dairemizin 08.03.2011 tarih ve 5145/1342 sayılı ilamında söz konusu hükümlerin inceleme dışı bırakıldığı ve kesinleştiği gözetilmeden, aynı suçlar yönünden sanık hakkında 09.06.2011 tarihli karar ile yerinden kurulan hükümler hukuki değerden yoksun sayılmış ve inceleme dışı bırakılmıştır.
+2) Gerekçeli karar başlığında, maktulün çocukları ... ve ... hakkında katılma kararı verildiği halde katılan olarak gösterilmemeleri, ayrıca karar tarihi 09.06.2011 olduğu halde 06.01.2010 olarak gösterilmesi, mahallinde tamamlanması mümkün noksanlık olarak değerlendirilmiştir.
+3) Sanık ... hakkında maktul ...'i kasten öldürme, mağdur-katılan ...'ı kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarından kurulan mahkumiyet hükümleri ile mağdur- katılan ...'i kasten öldürmeye teşebbüs suçundan kurulan beraat hükmünün incelenmesinde;
+Toplanan deliller karar yerinde incelenip,sanık ...'ın ...'i kasten öldürme, mağdur- katılan ...'ı kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, sanık hakkında mağdur- katılan ...'i kasten öldürmeye teşebbüs suçundan elde edilen delillerin hükümlülüğe ... nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan, katılanlar vekilinin sanığın mağdur- katılan ...'e yönelik eylemi nedeniyle cezalandırılması gerektiğine, suçların vasfına, haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02/07/2012 gününde oybirliği ile karar verildi.
