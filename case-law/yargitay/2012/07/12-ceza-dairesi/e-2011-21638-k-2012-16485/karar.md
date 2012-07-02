@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/21638 E. , 2012/16485 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/1, 51/1-3. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; sanığın yönetimindeki otomobille ışık kontrollü dört yönlü kavşakta seyrine devam ettiği sırada, gidişine göre sol taraftan, kavşağa giriş yapan sürücü ... idaresindeki motosikletin sol yan tarafına aracının ön tampon kısmıyla çarpması sonucu mağdur ...'nun basit tıbbi müdahale ile giderilebilir ve motosiklette yolcu olarak bulunan mağdur ... ile mağdur ...'nun orta derecede kemik kırığı oluşacak şekilde yaralanmaları şeklinde gelişen olayda, gerek sanık gerek mağdurların kendi yönlerine yanan yeşil ışıkta hareketle kavşaktan geçiş yaptıklarını beyan etmeleri karşısında, mahallinde uzman bilirkişi marifetiyle keşif yapılıp olayın meydana geliş şekli kuşkuya yer bırakmayacak biçimde belirlendikten ve Adli Tıp Kurumu Trafik İhtisas Dairesinden ya da karayolları trafik fen heyeti veya üniversitelerin konu ile ilgili bölümlerinde uzman öğretim görevlilerinden oluşturulacak bilirkişi kurulu aracılığıyla inceleme yaptırılıp tarafların kusur durumu tereddütsüz şekilde saptandıktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik incelemeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 02.07.2012 tarihinde oybirliğiyle karar verildi.
