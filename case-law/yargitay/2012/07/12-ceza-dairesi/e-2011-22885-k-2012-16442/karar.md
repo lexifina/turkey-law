@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/22885 E. , 2012/16442 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Uygulama : TCK'nın 89/1,2-b, 62/1, 50/1-a. maddeleri gereğince mahkumiyet,
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mahkemenin, sanığın asli kusurlu olduğu belirtilen Çalışma ve Sosyal Güvenlik Bakanlığında iş güvenliği baş müfettişi olan bilirkişi tarafından hazırlanan 04.04.2008 tarihli bilirkişi raporunu hükme esas almasına rağmen dosya arasında bulunan C.Başsavcılığının dosyayı tevdi etmesi sonucu iş güvenliği emekli müfettişi ve öğretim üyesi üyesi olan bilirkişi tarafından düzenlenen 17.11.2006 tarihli raporda da, sanığın asli kusurlu olduğunun belirtilmiş olması ve bu kusur durumunun dosya münderacatına uygun olması nedenleri ile 1 nolu, aylık 4000 TL geliri olduğunu beyan eden sanık hakkındaki 4500 TL adli para cezasının infaz aşamasında taksitlendirilmesi mümkün olduğundan 2 nolu bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafinin, sanığın kusurunun bulunmadığına, eksik incelemeye ilişkin temyiz itirazları yerinde görülmemiştir ancak;
+Katılan lehine hükmedilen vekalet ücretinin sanıklardan ne şekilde tahsil edileceğinin gösterilmemesi ile yargılama giderlerinin sanıklardan “sebebiyet verdikleri miktar” yerine “kusurları oranında” tahsiline karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün fıkrasının vekalet ücretine ilişkin paragrafındaki “sanıklardan” kelimesinden sonra gelmek üzere “eşit” ibaresinin eklenmesine, yargılama giderlerine ilişkin paragraftaki “ kusurlarına göre sorumlu tutularak 254,41.YTL'nin sanık ...’den” ibaresinin çıkartılarak yerine “sebebiyet verdiği 254,41.YTL'nin sanık ...’den” ibaresinin eklenmesine, sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02/07/2012 tarihinde oybirliğiyle karar verildi.
