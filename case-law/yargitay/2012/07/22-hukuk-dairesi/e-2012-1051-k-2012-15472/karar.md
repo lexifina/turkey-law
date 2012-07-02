@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2012/1051 E. , 2012/15472 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Fesih tarihi itibariyle davalı işyerinde çalışan işçi sayısının SGK'dan sorulup alınacak cevabı yazının eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2012 gününde oybirliği ile karar verildi.
