@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/11677 E. , 2012/13070 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 257/1, 35/2, 43/1, 62, 53/1, 50/1-a, 52/4. maddeleri gereğince 5.600,00 YTL adli para cezası ve adli para cezasının aydan aya olmak üzere 12 eşit taksitle tahsili
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın, Sav kasabası Aşağı mahalle muhtarı olduğu halde aynı kasabanın yukarı mahallesinde ikamet eden Adem Uğur ile Hüseyin Uğur'a ilişkin "Yeşil Kart Yoklama Formlarını" onayladığından bahisle memurun resmi belgede sahteciliği suçundan açılan davada; sanığın, kişileri tanıdığını, işlerinin görülmesi için imzaladığına ilişkin ikrara dayalı savunması, belgelerin ibrazından önce bu hususu İl Sağlık Müdürlüğünün ilgili biriminde görevli olan Mehmet Ünsal'a sorduğu bu nedenle durumdan bilgisi olan anılan yetkilinin önüne evrak geldiğinde durumu farkedip amirlerine haber vermesi sonucu olay ortaya çıkmış ise de; aldatma yeteneği suça konu belgenin sahteliğinin ilk bakışta ve çok sayıda kişi tarafından fark edilip edilemeyeceği hususuna ilişkin olup, objektif olarak değerlendirilip kararın gerekçe bölümünde tartışıldıktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken bu husus gözetilmeden daha önceden durumu bilen memur tarafından farkedilmesi nedeniyle aldatma yeteneğinin olmadığına ilişen subjektif değerlendirme ve hatalı kabule dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısı ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.07.2012 gününde oybirliğiyle karar verildi.
