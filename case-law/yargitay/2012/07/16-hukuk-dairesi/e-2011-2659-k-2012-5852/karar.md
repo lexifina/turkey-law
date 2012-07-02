@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2659 E. , 2012/5852 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmazlardan ... ada ... ve 28 parsele komşu olan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ve 26; 108 ada 7 parsele komşu olan 3, 4, 6, 8; 110 ada 1 parsele komşu olan 110 ada 2, 116 ada 2, 3, 16; ve 102 ada 243 parsele komşu olan 45, 253 parsel sayılı taşınmazlar ile doğusundaki yoldan sonra komşu olan parsellerin kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onayı örneklerinin,
+2- Keşif sırasında uygulanan Haziran 325 tarih ve 1, 2, 3, 4 sıra numaralı, ... 288 tarih ve 43/23 sıra numaralı ve Temmuz 284 tarih ve 109 sıra numaralı tapu kayıtlarının kadastro çalışmaları sırasında hangi parsellere revizyon gördüğü Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden sorularak alınacak yazı cevabının ve varsa kayıtların revizyon gördüğü taşınmazların kadastro tespit tutanakları ile kadastroca oluşan tapu kayıtlarının,
+3- ... Köyü kadastro çalışma alanı içinde davacı-davalı ... ile lehine tescil kararı verilen ... adlarına belgesiz zilyetliğe dayalı olarak tespit edilen taşınmaz olup olmadığının araştırılması varsa, bu şekilde tespit edilen taşınmazların kadastro tutanaklarının onaylı örneklerinin, kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2012 gününde oybirliğiyle karar verildi.
