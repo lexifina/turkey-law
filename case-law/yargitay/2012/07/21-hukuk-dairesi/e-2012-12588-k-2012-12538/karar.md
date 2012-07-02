@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2012/12588 E. , 2012/12538 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, Tarım ... sigortalısı sayıldığı süreler için tahakkuk edecek prim borçlarının 6111 sayılı Yasa kapsamında yapılandırmaya ilişkin hükümlerinden yararlanması gerektiğinin tespiti ile Kurum tarafından yaratılan muarazanın giderilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, karar verilmesine yer olmadığına karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 02/07/2012gününde oybirliğiyle karar verildi.
