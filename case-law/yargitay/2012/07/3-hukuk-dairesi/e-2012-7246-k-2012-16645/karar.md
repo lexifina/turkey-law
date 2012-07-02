@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/7246 E. , 2012/16645 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Asıl dava dilekçesinde ... 6.Noterliğince düzenlenen müteveffa vasiyetçi ... 'ın 02.10.2001 tarihli, birleşen dava dilekçesinde aynı vasiyetnamenin ... 4.Noterliğinin 07.09.2004 tarihli 50640 yevmiyeli vasiyetnamenin iptali istenilmiştir. Mahkemece 2009/421 E.sayılı asıl ve 2006/506 E.sayılı 2001/ yılına ilişkin vasiyetname nedeniyle karar verilmesine yer olmadığına, birleştirilen 2006/297 E.sayılı dosyanın reddine dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması birleşen davanın davacısı ve davalısı ... tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı ... geldi. Aleyhine temyiz olunan davalı.vek.av. ... geldi. Gelen vekillerin ve davacının sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 02.07.2012 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Davaya konu olan ... 6.Noterliğinin 2 Ekim 2001 tarih ve 32465 yevmiye nolu, ... 4.Noterliğinin 07.09.2009 tarihli 50640 yevmiye nolu vasiyetnamelerin açılma dosyalarına rastlanılamamıştır. İlgili açılma dosyalarının asıllarıyla birlikte dosyaya konularak temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2012 gününde oybirliğiyle karar verildi.
