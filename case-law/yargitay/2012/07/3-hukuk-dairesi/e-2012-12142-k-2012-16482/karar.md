@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/12142 E. , 2012/16482 K.
+
+"İçtihat Metni"Davacı ...-... Amb. San. İç Ve Dış Tic. San. Ltd. Şti. Adına ... ile davalılar 1- ..., 2- ... Su Meşrubat Nakliyat San. Ve Tic. Aş. aralarındaki ecrimisil davasına dair ... 5.Asliye Ticaret Mahkemesinden verilen 16/12/2011 günlü ve 2011/456 E.- 2011/590 K. sayılı hükmün Onanması hakkında dairece verilen 06/03/2012 günlü ve 2012/1647 E.- 2012/5808 K. sayılı ilama karşı davalı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+HUMK.nun 440/III-3 md. gereğince görevsizlik, yetkisizlik, dava veya karşılık davanın açılmamış sayılmasına ve davaların birleştirilmesine ilişkin verilen Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme dilekçesinin reddine karar verilmelidir.Sonuç: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 02/07/2012 gününde oybirliğiyle karar verildi.
