@@ -1,0 +1,27 @@
+4. Hukuk Dairesi 2012/5238 E. , 2012/11464 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... Sağlık ve Güzellik Ürünleri Dağıtım Ltd. Şti. vekili Avukat ... tarafından, davalı ... aleyhine 17/11/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 20/10/2011 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve tebligat gideri verilmediğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre
+kararın, maddi ve manevi tazminata ilişkin bölümüne yönelik temyiz itirazları reddedilmeli ve hükmün bu bölümü onanmalıdır.
+2-Kararın, internet yoluyla yapılan yayının kaldırılması bölümüne ilişkin temyiz itirazlarına gelince:
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat ile yayının kaldırılması istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+23.05.2007 tarihinde yürürlüğe giren İnternet ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkındaki 5651 sayılı Kanunun 9. maddesinin 1,2,3 ve 4 nolu bentlerinde, yayın içeriği nedeniyle hakları ihlal edildiğini iddia eden kişi ya da kişilerin hangi usullerle ve hangi mercilere yayın durdurma talebinde bulunacakları aşamalarla belirlenmiş ve bu makam ve merciler arasında sadece yayına içerik sağlayıcısı ve yer sağlayıcısı ile sonraki aşamada Sulh Ceza Mahkemeleri görevli kılınmıştır.
+5651 sayılı Yasanın 9/1-2 maddesinde davaya konu eylemi de kapsayacak şekilde; içerik nedeniyle hakları ihlal edildiğini iddia eden kişinin, içerik sağayıcısına, buna ulaşamaması halinde yer sağlayıcısına başvurarak kendisine ilişkin içeriğin yayından çıkarılmasını ve yayındaki kapsamından fazla olmamak üzere hazırladığı cevabı bir hafta süreyle internet ortamında yayımlanmasını isteyebileceği, İçerik veya yer sağlayıcı kendisine ulaştığı tarihten itibaren iki gün içinde, talebi yerine getireceği, bu süre zarfında talep yerine getirilmediği takdirde reddedilmiş sayılacağı, talebin reddedilmiş sayılması halinde, kişinin onbeş gün içinde yerleşim yeri sulh ceza mahkemesine başvurarak, içeriğin yayından çıkarılmasına ve yayındaki kapsamından fazla olmamak üzere hazırladığı cevabın bir hafta süreyle internet ortamında yayımlanmasına karar verilmesini isteyebileceği, sulh ceza hâkimi
+bu talebi üç gün içinde duruşma yapmaksızın karara bağlayacağı, sulh ceza hâkiminin kararına karşı Ceza Muhakemesi Kanunu hükümlerine göre itiraz yoluna gidilebileceğinin belirtilmesi karşısında internet üzerinden yapılan yayınların durdurulmasına yönelik istemlere yönelik olarak açıkça sulh ceza mahkemeleri görevli kılınmıştır. Şu halde, yayının nihai olarak durdurulması istemi yönünden görevsizlik kararı verilmesi gerekirken kabulüne karar verilmesi nedeniyle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle internet yayınının kaldırılması istemine yönelik bölümünün BOZULMASINA; kararın maddi ve manevi tazminata ilişkin kısmına yönelik temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve hükmün bu bölümünün ONANMASINA 02/07/2012 gününde oyçokluğuyla karar verildi.
+(M)
+
+KARŞI OY YAZISI
+5651 sayılı yasanın çıkarılış amacı internet ortamında işlenen belirli suçlarla içerik, yer ve erişim sağlayıcıları üzerinden mücadeleye ilişkin esas ve usulleri düzenlemektir.
+5651 sayılı yasanın 8. maddesi internet ortamında yapılan ve içeriği suç oluşturan yayınlarla ilgili erişimin engellemesini düzenlemiş olup bu suçlar ise maddede tek tek sıralanmıştır.
+Aynı yasanın 9.maddesinde ise içerik nedeniyle hakları ihlal edilen kişilerin önce içerik sağlayıcısına , buna ulaşamaması halinde yer sağlayıcısına müracaat etmesi gerektiği, iki gün içerisinde talebi yerine getirilmez ise 15 gün içinde Sulh Ceza Mahkemesine başvurarak içeriğin yayından çıkarılmasını talep edebileceği düzenlenmiştir.
+Diğer yandan MK'nun 24. maddesine göre "hukuka aykırı olarak kişilik haklarına saldırılan kimse, hakimden, saldırıda bulunanlara karşı korunmasını isteyebilir."
+MK 25 "Davacı hakimden, saldırı tehlikesinin önlenmesini, sürmekte olan saldırıya son verilmesini, sona ermiş olsa bile etkileri devam eden saldırının hukuka aykırılığının tespitini isteyebilir" hükümleri getirmiştir.
+Öğretide belirli bir olayı düzenleyen iki ayrı kanun aynı zamanda yürürlükte olduğu durumlarda yasaların olayı düzenleyen hükümleri arasında bir çelişki yoksa sorun da yoktur.
+Davacı dilerse 5651 sayılı kanun gereğince Sulh Ceza Mahkemesine müracaat edebileceği gibi dilerse MK. hükümlerine göre Asliye Hukuk Mahkemesine başvurabilecektir.
+Kaldı ki 5651 sayılı yasada belirlenen 15 günlük hakdüşürücü süreyi kaçıran davacının her zaman genel hükümlere göre mahkemeye dava açması da mümkündür.
+Davacı açıkça dilekçesinde MK.'nun 24. ve 25. maddelerine dayanmıştır. Davacının hak arama özgürlüğünü engellercesine 5651 sayılı yasadan bahisle davanın reddi kararı yerinde değildir.
+Açıklanan nedenlerle dairemizin (2) nolu bentte gösterilen bozma gerekçesine katılamıyorum. 02/07/2012
