@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/3776 E. , 2012/13052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, yasal defter ve belgeleri gizlemek
+HÜKÜM : 2003 ve 2005 takvim yılları için beraat
+2004 yılında işlenen suç için mahkumiyet
+
+I-Sanık hakkında "2005 takvim yılında sahte fatura düzenlemek" suçundan kurulan beraat hükmüne yönelik katılan vekilinin ve 'yasal defter ve belgeleri gizlemek' suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde;
+2005 takvim yılında sahte fatura düzenlemek suçuna yönelik elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, yasal defter ve belgeleri gizlemek suçuna yönelik toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II-Sanık hakkında '2003 ve 2004 takvim yıllarında sahte fatura düzenlemek' suçlarından kurulan beraat ve mahkumiyet hükümlerine yönelik sanığın ve katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı
+Kanunun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.07.2012 gününde oybirliği ile karar verildi.
