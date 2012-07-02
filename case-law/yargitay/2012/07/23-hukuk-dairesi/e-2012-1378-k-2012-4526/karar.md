@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2012/1378 E. , 2012/4526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+1- Heyetçe incelenmesi gerekli görülen, ... İcra Müdürlüğü'nün 2005/607, 2005/885, 2005/865, 2005/860, 2005/602, 2005/608, 2005/831 sayılı takip dosyalarının eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir
+2-Temyiz dilekçesinin verilme usulü HUMK'nun 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.5.1985 gün ve 1984/5 esas, 1985/1 karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nun 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Dosya kapsamına göre, hükmü temyiz eden davacılar vekili tarafından verilen temyiz dilekçesi temyiz defterine kaydedilmiş ise de, davada 3 davacı ve birleşen dosyalarla birlikte toplam 7 dava dosyası vardır. Davacılar vekili sadece bir dosya için temyiz karar harcı yatırmış olup, diğer altı dosya için temyiz karar harcı yatırıldığına dair bilgi ve belge bulunmadığından davacılar arasında mecburi dava arkadaşlığı bulunmadığı ve her davanın konusu olan takiplerin ayrı oluşu da gözetilerek, birleşen her bir dosya için ayrı ayrı temyiz harcının yatırılması için HUMK`nun 434/3. maddesi uyarınca davacılar vekillerine ayrı ayrı muhtıra çıkarılması, harcı yatanlar yönünden dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ya da harcı yatırılmayanlar bakımından mahkemece HUMK’nun 432/4 maddesi uyarınca karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2012 tarihinde oybirliğiyle karar verildi.
