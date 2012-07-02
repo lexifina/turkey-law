@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/7038 E. , 2012/16644 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 992.000,00 TL asıl alacak ile 306.307 TL işlemiş faiz alacağının tahsili için yapılan ilamsız icra takibine ve itirazın iptali ile %40 icra inkar tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne ve kısmen reddine dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması taraf vekillerince istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vek.av. ... geldi. Aleyhine temyiz olunan davalı vek.av. ... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 02.07.2012 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen her iki taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 TL vekalet ücretinin her iki tarafa verilmesine, 02.07.2012 günü oybirliğiyle karar verildi.
