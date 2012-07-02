@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/12132 E. , 2012/16599 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 01/09/2011 gününden başlayarak aylık 500 TL olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü ile aylık kira parasının 340 TL olarak tesbiti cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacı vekili dilekçesinde; kira bedelinin 01/09/2011 tarihinden itibaren aylık 500 TL olarak tespitini talep etmiştir. Mahkemece davanın kısmen kabulüne; aylık kira bedelinin 340 TL olarak tespitine karar verilmiş, mahkeme kararı davacı vekili tarafından temyiz edilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, mahkemenin kuracağı hükmün açık, net, anlaşılır, infazda tereddüt yaratmayacak nitelikte olması gerekir. Bu nedenle hükmün ilk fıkrasında yer alan "400,00 TL" rakamının çıkarılarak yerine "340,00 TL" rakamının yazılması ve hükmün ikinci fıkrasında yeralan; "%15 hak ve nesafet indirimi uygulanarak aylık kiranın 01/09/2011 tarihi ilibariyle 340,00 TL olarak tespitine" ifadelerinin tamamen çıkarılarak hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 02/07/2012 tarihinde oybirliği ile karar verildi.
