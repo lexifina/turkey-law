@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5606 E. , 2012/8370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-... Belediye Başkanlığı'nın 10.06.2011 tarihli cevap yazısında; dava konusu taşınmazın imar planı içinde ve meskûn mahalde olduğu, belediye hizmetlerinden yararlandığı belirtilmiş olup bu durum taşınmazın vasfını açıklamaya yeterli değildir.
+Bu nedenle, dava konusu taşınmazın 17.05.2011 olan dava tarihinden önce imar planı içerisinde olup olmadığı, imar planı içinde ise bulunduğu imar planının tarihi, ölçeği, türü (nazım-uygulama), belediye ve diğer alt yapı hizmetlerinden (yol, su, ..., çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskân amacına yönelik yapılaşma olasılıkları, beldenin gelişme yönünde bulunup bulunmadığı hususlarının ... Belediye Başkanlığı'ndan,
+2-Dava konusu 314 ada 36 parsel sayılı taşınmazın 17.05.2011 olan dava, emsal alınarak incelenen 203 ada 6 parsel sayılı taşınmazın 02.12.1999 olan satış tarihleri itibariyle imar uygulaması sonucu oluşan imar parseli olup olmadıklarına ve imar uygulaması görmüşlerse düzenleme ortaklık payının düşülüp düşülmediğine ilişkin belgelerin belediye imar ve tapu müdürlüklerinden,
+3-Dava konusu (314 ada 36 parsel) ile somut emsal alınan (203 ada 6 parsel) taşınmazların bulundukları cadde, sokak itibariyle belediyece belirlenen 2011 yılındaki emlak vergisine esas asgari m² değerlerinin ... Belediye Başkanlığından,
+4-Dava konusu taşınmaza emsal alınarak incelenen 203 ada 6 parsel sayılı taşınmazın değerlendirmede esas alınan 02.12.1999 tarihli resmi satış akit tablosunun (alıcı, satıcı ve satış bedelini gösteren) tapu kaydı ile birlikte onaylı örneğinin ve bu taşınmazın son malikini gösterir tapu kaydının tapu müdürlüğünden,
+Getirtildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2012 gününde oybirliğiyle karar verildi.
