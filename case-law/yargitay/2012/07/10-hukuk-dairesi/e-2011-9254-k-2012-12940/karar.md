@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2011/9254 E. , 2012/12940 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :429-235
+
+Davacı, Kurumun, eksik işçilik nedeniyle prim tahakkuku işleminin iptaline karar verilmesini istemiştir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79. maddesinin 12 ve 13. fıkralarıdır. Anılan maddenin 13. fıkrasında “sigorta müfettişi tarafından, Kuruma bildirilmediği tespit edilen asgari işçilik tutarı üzerinden Kurumca re'sen tahakkuk ettirilen sigorta primleri bu Kanunun 80 inci maddesi de nazara alınarak işverene tebliğ olunur. İşveren, tebliğ edilen prim borcuna karşı tebliğ tarihinden itibaren bir ay içinde Kuruma itiraz edebilir. İtiraz takibi durdurur. Kurumca itirazın reddi halinde, işveren, kararın tebliğ tarihinden itibaren bir ay içinde yetkili iş mahkemesine başvurabilir.” hükmü mevcuttur.
+Eldeki dava dosyasına konu olayda, Mahkemece, Kurumca eksik işçilik tespiti nedeniyle hesaplanan prim borcu ve gecikme zammının ödenmesine yönelik bildirimin, davacıya 30.03.2010 tarihinde tebliğ edildiği, davacının, Kurumun itiraz komisyonuna bir aylık süre içerisinde itirazda bulunduğu, itirazın reddine dair komisyon kararının davacıya 16.04.2010 tarihinde tebliğ edildiği, ret kararına karşı idare mahkemesinde 14.07.2010 tarihinde dava açıldığı bu haliyle bir aylık hak düşürücü süre içinde dava açılmadığı gerekçesi ile karar verildiği anlaşılmaktadır.
+Davacı vekilinin Kurum komisyon kararının tebliğinden itibaren süresi içinde Kayseri 1. İdare mahkemesinin 2010/313 Esasına kaydedilen davayı açtığını, anılan davada verilen dilekçenin reddi kararından sonra süresinde 14.07.2010 tarihli iptal davasını açtığını ileri sürmesi karşısında, anılan dava dosyasının celp edilerek, yukarıda zikredilen bir aylık hak düşürücü süre içinde davanın açılıp açılmadığı irdelenerek, varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 02.07.2012 gününde oybirliğiyle karar verildi.
