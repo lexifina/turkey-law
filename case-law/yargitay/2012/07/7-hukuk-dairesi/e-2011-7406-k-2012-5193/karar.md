@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7406 E. , 2012/5193 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 26.06.2012 günü belirlenen saatte temyiz eden ... ve arkadaşları vekili Av.... ve aleyhine temyiz istenilen Hazine vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, kesinleşmiş kadastroya karşı tapu iptal, tescil ve tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın hükmü temyiz eden davacılardan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı Hazine yararına takdir ve tespit olunan 900 TL vekalet ücretinin davacılardan alınarak davalı tarafa verilmesine, 02.07.2012 gününde oybirliği ile karar verildi.
