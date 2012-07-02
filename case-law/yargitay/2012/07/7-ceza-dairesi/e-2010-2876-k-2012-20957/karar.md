@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/2876 E. , 2012/20957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, ertelemeye, 3 yıl denetim süresine tabi tutulmasına ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-5237 sayılı TCK'nun 61/8.maddesi uyarınca, adli para cezasına esas gün sayısı üzerinden artırma ve indirme hükümleri uygulanarak belirlenen sonuç gün ile bir gün karşılığı tayin olunan miktarın çarpılması suretiyle adli para cezasının bulunması gerektiği gözetilmeden, yazılı şekilde birim gün üzerinden bulunan para cezasından indirim yapılarak fazla ceza tayini,
+2-5271 sayılı CMK'nun 231/5.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, aynı maddenin 6.fıkrası gereğince “sanığın daha önce kasıtlı bir suçtan mahkûm olup olmadığı, kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda bir kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilip giderilmediği” hususlarını irdeleyen gerekçeye dayandırılması gerektiği cihetle, öncelikle CMK'nun 231/7. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olup olmadığının değerlendirilmesi, anılan hükmün uygulanmaması halinde ise TCK'nun 50 ve 51. maddelerinin tartışılması gerektiği halde “sanık hakkında verilen ceza ertelendiğinden” biçimindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Sanığın işyerindeki bilgisayardan sökülerek el konulan 2 adet Samsung marka hard disk ile 1 adet DVD writer'in suçta kullanıldığına veya suçun işlenmesine tahsis edildiğine dair delillerin nelerden ibaret olduğu karar yerinde gösterilmeden müsaderesine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 02.07.2012 gününde oybirliğiyle karar verildi.
