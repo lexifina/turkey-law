@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/5105 E. , 2012/12990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+I. Sanık müdafinin defter ve belgeleri ibraz etmeme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Vergi incelemesine esas olmak üzere istenilen 2004 takvim yılına ait belgelerin kaybolduğundan dolayı incelemeye ibraz edemediğini savunan sanığın işyerinde vergi incelemesi yapılması zorunluluğu bulunmadığı kaldı ki iş yerinin faaaliyette bulunmadığının tespit edildiği cihetle; 213 sayılı Vergi Usul Kanunu'nun 139/2. maddesindeki istisnai şartlar oluştuğundan tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA,
+II. Sanık müdafinin "2004 takvim yılında sahte fatura düzenlemek" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanunu' nun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanunu' nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ' 2004 takvim yılında sahte fatura düzenlemek ' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en aleyhe suç tarihi olan 10.12.2004 tarihinden itibaren temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.07.2012 gününde oybirliğiyle karar ver
