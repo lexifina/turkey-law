@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/7329 E. , 2012/9933 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili ve tahliye istemli yapılan takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece öncesinde, itirazın kaldırılmasına ve tahliyesine karar verilmiş, davalı borçlunun temyizi üzerine kararın alacağa ilişkin bölümünün bozulmasına karar verilmiş, yendiden yapılan yargılama üzerine, alacak yönünden davalı borçlunun 7.615,65 TL üzerinden itirazının kaldırılmasına ve takibin bu miktar üzerinden devamına karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Dosya kapsamına ve bozma kararı gereğince işlem yapılarak karar verilmiş bulunmasına göre, davalının temyiz itirazları yerinde değildir.
+Ancak; mahkemece verilen ilk kararın temyizi, davalı tarafından talep edildiğinden ve temyiz giderleri davalı tarafından karşılandığından, davalı tarafından yapılan temyiz giderlerinin, davalıdan alınarak davacıya verilmesi doğru değilse de, bu konuda yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasının yargılama giderlerine ilişkin bendindeki “91.05 TL temyiz başvuru harcı...20.00 TL temyiz posta gideri” ibarelerinin çıkartılarak, 382,95 TL olan toplam yargılama giderinin “271,90 TL” olarak değiştirilerek, düzeltilmesine, 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3/2.madde hükmü gözetilerek HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 02.07.2012 tarihinde oybirliğiyle karar verildi.
