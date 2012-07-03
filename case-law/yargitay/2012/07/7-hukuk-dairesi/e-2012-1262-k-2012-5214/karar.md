@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1262 E. , 2012/5214 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 26.06.2012 günü belirlenen saatte temyiz eden ... İplik Dok.San.Tic.A.Ş. ve ... vekili Av.... ... ile aleyhine temyiz istenilen ... ve ... Tekstil San. ve Tic.Ltd.Şti. vekili Av.... ... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacı tarafdan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davalı taraf yararına takdir ve tespit olunan 900,00 TL vekâlet ücretinin davacıdan alınarak davalı tarafa verilmesine, 03.07.2012 gününde oybirliği ile karar verildi.
