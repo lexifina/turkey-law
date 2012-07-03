@@ -1,0 +1,25 @@
+9. Hukuk Dairesi 2011/42285 E. , 2012/25875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA :Davacı, ihbar tazminatı, izin ücreti, fazla çalışma ücreti, hafta tatili ücreti ile bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir. Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatlarınca temyiz edilmiş, davalılardan ...İnş. Ltd. Şti. avukatınca duruşma talep edilmiş ise de; HUMK.nun 438.maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalıların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davacı işçi fazla çalışma, hafta tatili ile bayram ve genel tatil ücretlerini talep etmiş, davalı işveren sözü edilen isteklerle ilgili olarak ibranameye dayanmıştır.
+Mahkemece, ibranamenin kıdem tazminatı dışında kalan istekler yönünden miktar içermemesi sebebiyle geçersiz olduğu kabul edilerek sonuca gidilmiştir.
+Dosya içinde bulunan davacının imzasını taşıyan ibranamede kıdem tazminatı için miktar gösterilmiştir. Hafta tatili ile dini ve milli bayram tatili ücretlerinin ödendiği belirtilmiştir. Fazla çalışma ile ilgili olarak ibranamede açık bir ifade yer almamıştır. Genel anlamda ibra geçerli olmadığından dosya içinde yer alan ibranamenin fazla çalışma alacakları yönünden borcu sona erdiren bir etkisi bulunmamaktadır. Ancak hafta tatili ile dini ve milli bayram tatili ücretleri yönünden borcun ibraname sebebiyle sona erdiği kabul edilmelidir. Mahkemece sözü edilen isteklerin reddi yerine yazılı şekilde kabulüne karar verilmesi hatalıdır.
+3-Taraflar arasında imzalanan iş sözleşmesinin Çalışma Saatleri ve Düzenlenmesi başlıklı E -2. maddesinde, işçiye ödenecek ücretin, ulusal bayram ve genel tatiller ile kanuni sınırlar dahilinde yapılan fazla çalışmayı da kapsadığı belirtilmiştir.
+Bayram ve genel tatil ücretlerinin aylık sabit ücreti içinde ödendiğinin kabulü mümkün olmamakla birlikte, iş sözleşmelerinde fazla çalışma ücretinin aylık ücrete dahil olduğu yönünde kurallara sınırlı olarak değer verilmelidir.
+Dairemizce, yıllık ikiyüzyetmiş saatle sınırlı olarak söz konusu hükümlerin fazla çalışma açısından geçerli olduğu kabul edilmektedir. Böyle olunca yılda ikiyüzyetmiş saatle sınırlı fazla çalışmaların aylık ücretin içinde yer aldığı kabul edilmeli ve gerekirse bu yönden bilirkişiden ek hesap raporuna alınarak sonuca gidilmelidir.
+
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 03.07.2012 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Davacı işçi davalı ... ile diğer davalılar arasında asıl işveren alt işveren ilişkisi olduğundan söz ederek davaya konu işçilik alacaklarından birlikte sorumluluğa dair karar verilmesini talep etmiştir.
+Davalı ... husumet yönünden itirazda bulunmuş, mahkemece iddiaya değer verilerek birlikte sorumluluğa dair hüküm kurulmuştur.
+Davalılardan EÜAŞ ile diğer davalılar ortak girişim arasında, maden sahası üzerindeki üst örtü tabakasının kaldırılması (dekapaj) işi için sözleşme yapılmıştır. Yüklenicilerin işi, maden üst örtü tabakasının kazılması, yüklenmesi, taşınması, taşıma yollarının yapılması ve bakımı, projede belirtilen alanlara dökülmesi ve serilmesi şeklinde olup, süreklilik arz eden bir iş niteliğinde değildir. İşin tamamlanması ile sözleşme konusu faaliyet de sona erecektir. EÜAŞ elektrik üretim işi yapmakta olup, üstlenmiş olduğu mal ve hizmet üretimi açısından yüklenicilere verilen iş asıl iş veya yardımcı iş niteliğinde değildir.
+Bu nedenle davalılar arasındaki ilişki eser sözleşmesi niteliğinde olup, asıl işveren alt işveren ilişkisi olarak değerlendirilmesi mümkün değildir. Davalılardan EÜAŞ’nin asıl işveren olduğundan söz edilerek davaya konu işçilik alacaklarından diğer davalılarla birlikte sorumlu tutulması hatalıdır.
+Kararın bu nedenle de bozulması gerektiğini düşündüğümden yukarıdaki hususu bozma dışında bırakan sayın çoğunluk görüşüne katılamıyorum. 03.07.2012
