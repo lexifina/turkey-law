@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/6305 E. , 2012/13104 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Seçmen kütüğünü usulüne uygun olmayan şekilde düzenlemek
+HÜKÜM : Kamu davasının düşürülmesine dair
+
+Yargıtay Ceza Genel Kurulu’nun 29.5.1995 gün ve 153/175; 29.5.1995 gün ve 154/176; 05.02.2000 gün ve 13/21; 22.2.2000 gün ve 33/33 sayılı kararlarında da açıklandığı üzere; sanık ...'in Gökmeydanı beldesi belediye başkanı ve muhtarı, sanık ...'ın ise İnönü mahallesi muhtarı, diğer sanık ...'in ise Modernevler mahallesi muhtarı olduğu, temyiz talebinde bulunan şikayetçinin şikayetinde kimliğini dernekle ilgili bir iş için sanık ...'e verdiği, seçim döneminde seçmen kaydının bilgisi olmadan başka yere nakledildiğini öğrendiği, böylece sanıkların iştirak halinde şikayetçinin bilgisi olmadan gerçeğe uygun olmayan seçimle ilgili işlemlerde kullanılacak özel ikametgah ilmühaberi düzenleyerek ikamet etmediği yerdeki seçmen listesine kayıt yapmaktan ibaret eylemlerinde; 298 sayılı Kanunun 142/1. maddesinde düzenlenen suçu oluşturacağı cihetle; 17.08.2007 tarihli iddianamedeki tavsife, temyizin kapsamına, Yargıtay Kanunu’nun 14. maddesi ile Başkanlar Kurulu’nun 09.02.2012 gün ve 1 sayılı kararına ve tebliğname tarihine göre, temyiz inceleme görevi Yüksek 9. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.07.2012 gününde oybirliği ile karar verildi.
