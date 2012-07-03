@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/6512 E. , 2012/8415 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, 08.03.2008 günlü yönetim planının 2 (c) maddesinin iptali istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde; 08.04.2008 tarihinde tapuya tescil edilen yönetim planının 2 (c) maddesi ile “Anagayrimenkulün tüm daireleri konut (mesken) olarak bizzat oturmak veya kiraya vermek suretiyle kullanılacaktır. Kat malikleri, anagayrimenkulün tüm maliklerinin yazılı izni olmadıkça, daireleri konuttan başka amaçla kullanamayacakları gibi kiraya da veremezler” biçiminde bir düzenleme yapıldığını belirterek bu maddenin iptaline karar verilmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Dosyadaki bilgi ve belgelerin incelenmesinden; kat mülkiyeti kurulmuş olan anataşınmazın 16.05.1991 tarihli ilk yönetim planının 2. maddesi ile dairelerin sadece mesken olarak kullanılabileceğinin belirtildiği, 9 (c) maddesi ile de meskenlerde kat malikleri oybirliği ile kararlaştırmadıkça sinema, tiyatro, gibi eğlence yerleri ile fırın, pastahane gibi beslenme yerleri açılmasının yasaklandığı anlaşılmıştır. İptali istenen 2 (c) maddesi eski yönetim planının 2. maddesinin tekrarı niteliğinde olup yeni bir düzenleme niteliğinde değildir.
+634 sayılı Kat Mülkiyeti Yasasının 28. maddesine göre; yönetim planı yönetim tarzını, kullanma maksat ve şeklini, yönetime ait diğer hususları düzenler. Yönetim planını, bütün kat malikleriyle onların külli ve cüzi haleflerini ve bu arada davacı tarafı da bağlayan sözleşme hükmündedir.
+Mahkemece yukarıda sözü edilen yönetim planı hükmü dikkate alınarak, önceden var olan bir düzenlemenin tekrarı niteliğindeki değişikliğin iptalini isteyen davacının dava açmakta hukuki yararının bulunmadığı gerekçesiyle davanın reddine hükmedilmesi gerekirken yerinde olmayan gerekçelerle kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.07.2012 gününde oybirliğiyle karar verildi.
