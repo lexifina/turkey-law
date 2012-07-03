@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/9969 E. , 2012/13110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak, defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2004 takvim yılı içerisinde sahte fatura kullanma suçundan açılan kamu davası hakkında her zaman karar verilmesi mümkün görülmüştür.
+1-Sanığın, iş yerinde 26.02.2007 tarihinde çıkan yangın sırasında defter ve belgelerin yandığını savunması, dosyada savunmayı destekleyici nitelikte yangın raporu bulunması ve sanık müdafiinin temyiz dilekçesine eklediği belgelerden meydana gelen yangına ilişkin olarak Gaziantep Ticaret Mahkemesinin 2007/289 değişik iş sayılı dosyasında tespit yaptırılması ve sanığın 2007/87 sayılı dosya ile de zayi belgesi almak için dava açtığının anlaşılması karşısında; Gaziantep Ticaret Mahkemesinin 2007/289 değişik iş sayılı dava dosyasının getirtilerek incelenmesi ile dosyada bulunan belgelerin onaylı örneklerinin alınması ve aynı mahkemeye ait 2007/87 sayılı dava dosyasının sonucu beklenerek sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+2-Sanığın yetkilisi olduğu şirket tarafından kullanılan ve sahte olduğu kabul olunan faturaları düzenleyen şirketler hakkında düzenlendiği bildirilen vergi tekniği raporları nedeniyle adı geçen şirketlerin yetkilileri hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı araştırılıp, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek, bu davayı ilgilendiren ve kullanılan faturaların sahteliğini kanıtlayan delil ve belgelerin onaylı örneklerinin dosyaya eklenmesinden sonra tüm dosya kapsamı birlikte değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, 03.07.2012 gününde oybirliğiyle karar verildi.
