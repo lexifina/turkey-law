@@ -1,0 +1,19 @@
+9. Hukuk Dairesi 2010/5155 E. , 2012/25854 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem ve manevi tazminat alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 03.07.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat ... geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Kıdem tazminatı hesabında dikkate alınması gereken ücret noktasında taraflar arasında uyuşmazlık söz konusudur.
+Kıdem tazminatı hesabında esas alınacak ücret, işçinin son ücretidir. Başka bir anlatımla, iş sözleşmesinin feshedildiği anda geçerli olan ücrettir. İhbar öneli tanınmak suretiyle yapılan fesihte önelin bittiği tarihte fesih gerçekleştiğinden, önelin bittiği tarihteki ücret esas alınmalıdır. Bildirim öneli tanınmaksızın ve ihbar tazminatı da ödenmeden (tam olarak ödenmeden) işverence yapılan fesih durumunda ise, bildirim öneli sonuna kadar işyerinde uygulamaya konulan ücret artışından, iş sözleşmesi feshedilen işçinin de yararlanması ve tazminatının bu artan ücret esas alınarak hesaplanması gerekir.
+Kıdem tazminatı hesabında dikkate alınması gereken ücret, işçinin brüt ücretidir. O halde, kıdem tazminatı, işçinin fiilen eline geçen ücreti üzerinden değil, sigorta primi, vergi sendika aidatı gibi kesintiler yapılmaksızın belirlenen brüt ücret göz önünde tutularak hesaplanır.
+Son ücret kavramı, işçinin iş ilişkisi kapsamında iş gördüğü ve ücrete hak kazandığı en son ücreti ifade eder. İş ilişkisinin askıya alınması ve askı süresi içinde iş sözleşmesinin feshedilmesi durumunda kıdem tazminatı hesabında dikkate alınması gereken ücret, iş sözleşmesinin askıya alınmasından önce hak kazanılan son ücret olmalıdır.
+Kıdem tazminatına esas alınacak olan ücretin tespitinde 4857 sayılı İş Kanununun 32 nci maddesinde sözü edilen asıl ücrete ek olarak işçiye sağlanan para veya para ile ölçülebilen menfaatler göz önünde tutulur. Buna göre ikramiye, devamlılık arz eden prim, yakacak yardımı, giyecek yardımı, kira, aydınlatma, servis yardımı, yemek yardımı ve benzeri ödemeler kıdem tazminatı hesabında dikkate alınır. İşçiye sağlanan özel sağlık sigortası yardımı ya da hayat sigortası pirim ödemeleri de para ile ölçülebilen menfaatler
+
+kavramına dahil olup, tazminata esas ücrete eklenmelidir. Satış rakamları ya da başkaca verilere göre hesaplanan pirim değişkenlik gösterse de, kıdem tazminatı hesabında genişletilmiş ücret kavramı içinde değerlendirilmelidir.
+Hükme esas alınan bilirkişi raporunda, ikramiyenin aylık ücrete eklendiği yönünde işçinin onayının alınmadığı belirtilerek ikramiye ilave edilerek tazminata esas ücret belirlenmiştir. Davalı vekili rapora itirazında, ikramiyelerin aylık ücrete eklendiğini belirten davacı işçinin imzasını taşıyan 12.11.2008 tarihli belgeyi sunmuştur. Davalının sözü edilen itiraz dilekçesi son oturumda davacı vekiline verilmiş, davacı vekili itirazları kabul etmediklerini bildirmiştir. Mahkemece sözü edilen belgeye karşın davacının diyecekleri sorulmalı sonucuna göre karar verilmelidir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 03.07.2012 tarihinde oybirliğiyle karar verildi.
