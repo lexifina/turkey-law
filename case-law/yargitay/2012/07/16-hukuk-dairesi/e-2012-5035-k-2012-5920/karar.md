@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/5035 E. , 2012/5920 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı ... ile aleyhine temyiz istenilen davalı ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 22.05.2012 tarihli geri çevirme kararının gerekleri, çekişmeli 135 ada 3 parsel sayılı taşınmaza ait tutanak aslının getirtilerek dosya içine konulması gereği yönünden yerine getirilmemiştir. Mahkemece düzenlenen 18.06.2012 tarihli tutanak ile çekişmeli taşınmaza ait tutanak aslının Tapu Sicil Müdürlüğünün 08.02.2011 tarihli ve 148 sayılı yazısı ekinde dosyaya gönderilip dosya içinde bulunduğu bildirilmiş ise de; anılan yazı ekindeki işaretli belgenin tutanak aslı olmayıp, çekişmeli ... ada ... parsel sayılı taşınmaza ait tespit tutanağının fotokopisi olduğu anlaşılmaktadır. Hal böyle olunca; çekişmeli 135 ada 3 parsel sayılı taşınmaza ait tutanak aslının araştırılarak, bulunduğu yerden getirtilerek dosya içine konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.07.2012 gününde oybirliğiyle karar verildi.
