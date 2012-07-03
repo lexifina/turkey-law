@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/8682 E. , 2012/11565 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/01/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/04/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız şikayet nedeniyle kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın zamanaşımı nedeniyle reddine karar verilmiş;hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içerisinde bulunan bilgi ve belgelere göre; davalının 18.04.2003 tarihinde davacı hakkında intihal suçlamasıyla şikayette bulunduğu, davacı hakkında başlatılan soruşturma neticesinde Fikir ve Sanat Eserleri Kanunu'na muhalefet suçundan kamu davası açıldığı, asliye ceza mahkemesince yapılan yargılama sonunda verilen beraat kararının ceza davasında müdahil sıfatı bulunan davalı tarafından temyiz edilmesi nedeniyle kesinleşmediği, Yargıtay 7. Ceza Dairesi'nin 24.01.2011 tarihli kararıyla davanın temyiz aşamasında zamanaşımına uğradığından düşürülmesine karar verildiği anlaşılmaktadır.
+Davacı hakkındaki ceza davası Yargıtay 7. Ceza Dairesi'nin düşme kararıyla neticelenmiş olduğuna göre, 1 yıllık zamanaşımı süresi bu tarihten itibaren işlemeye başlar.Haksız fiil tarihi dikkate alındığında, eldeki davada Borçlar Kanunu 60/1 maddesinde öngörülen 10 yıllık zamanaşımı süresi de dolmamıştır. Şu halde, somut olayda zamanaşımı süresi dolmadığı anlaşılmakla mahkemece işin esası incelenip sonucuna göre bir karar verilmesi gerekirken, usul ve yasaya aykırı olarak davanın zamanaşımı nedeniyle reddedilmesi doğru olmamış, kararın bu sebeple bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/07/2012 gününde oybirliğiyle karar verildi.
