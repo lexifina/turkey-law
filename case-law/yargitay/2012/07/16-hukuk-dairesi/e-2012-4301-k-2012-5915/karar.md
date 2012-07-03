@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/4301 E. , 2012/5915 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün 11.10.2011 ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen davacı ... vekili Avukat... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Hisarönü Köyü 132 ada 9 parsel sayılı 17418,77 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle Mehmet Oğlu ... adına tespit edilmiştir. Davacılar ... ve müşterekleri vekili imar-ihya, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davacılar ... ve müşterekleri vekili ise davacılara ait bitişik taşınmazların bazı bölümlerinin çekişmeli taşınmaz içinde kaldığı iddiasına dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların reddine ve çekişmeli 132 ada 9 parsel sayılı taşınmazın tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı ... ve müşterekleri vekili ile davacılar ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 825.00 TL vekalet ücretinin temyiz eden davacılardan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, 03.07.2012 gününde oybirliği ile karar verildi.
