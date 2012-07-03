@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/11008 E. , 2012/16753 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin iptaline karar verilmesi masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacılar vekili dilekçesinde, dava konusu vasiyetnamenin şekil şartlarına aykırı olduğu gerekçesi ile vasiyetnamenin iptaline karar verilmesi talep ve dava edilmiştir.
+Mahkemece, davanın reddine ve her bir davacı aleyhine ayrı ayrı vekalet ücretine karar verilmiş , karar davacılar tarafından temyiz edilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, davada davacılar birden çok olup, davayı birlikte açmış olmakla birlikte, dava konusu uyuşmazlık tüm davacılar için ortak olup, her bir davacı için hukuki sebebin aynı olmasına; ayrıca farklı bir hukuki sebebe dayalı talep ve davanın olmamasına dayanılarak, davacılar aleyhine tek bir vekalet ücretine hükmedilmesi gerekirken, mahkemece her bir davacı aleyhine ayrı ayrı vekalet ücretine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 03.07.2012 tarihinde oybirliğiyle karar verildi.
