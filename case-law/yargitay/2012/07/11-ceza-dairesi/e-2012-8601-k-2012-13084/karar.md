@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8601 E. , 2012/13084 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+30.06.2004 tarihli iddianamede; sevk ve idaresindeki ... plakalı tanker ile Irak'tan doldurduğu fueloili başka bir araca ait kantar fişini kullanmak suretiyle beyanname düzenleterek yurda getirmek suretiyle atılı resmi belgede sahtecilik suçunu işlediği iddia olunan sanığın, suç tarihinde anılan tankerin şoförlüğünü yaptığını, Irak'tan yüklediği fueloil ile Habur Gümrüğüne giriş yaptığında çalıştığı şirketin gümrükteki işlemlerini yapan muamelecilerin kendisinden evrakları alarak gümrükteki gerekli işlemleri yaptıklarını, kendisinin herhangi bir evrak işiyle uğraşmadığını savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından sanığın çalıştığı şirketin gümrükteki işlemlerini yapan kişi ya da kişiler hakkında dava açılıp açılmadığı araştırılıp, açılmış ise dava dosyası ile sanık hakkında aynı eylem nedeniyle kaçakçılık suçundan açıldığı anlaşılan Silopi Asliye Ceza Mahkemesinin 2004/572 Esas sayılı dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına aktarılıp, toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.07.2012 gününde oybirliğiyle karar verildi.
