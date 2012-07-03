@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2012/7335 E. , 2012/8556 K.
+
+"İçtihat Metni"Davacı 3.kişiler .... İletişim ve Dan.A.Ş. Ve ... ile davalı (alacaklı) ... Faktoring Hiz. A.Ş. ve davalı (borçlu) ... İletişim ve Yay.Ltd.Şti. arasındaki dava hakkında ... 2.İcra Hukuk Mahkemesinden verilen 28.12.2010 gün ve 2009/896-2010/980 E/K. sayılı hüküm Dairemizin 04.10.2011 gün ve 2011/4048-8700 sayılı kararı ile onanmasına karar verilmişti. Bu defa, davalı alacaklı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Daire kararı 05.1.2012 tarihinde karar düzeltme isteyen davalı alacaklı vekiline tebliğ edildiği halde, yasal 10 günlük süre geçirildikten sonra, 17.1.2012 tarihinde karar düzeltme istenildiğinden, istemin İİK.nun 366/3.maddesi hükmü gereğince reddine karar verilmesi gerektiğinden, davalı alacaklı vekilinin karar düzeltme dilekçesinin süre yönünden REDDİNE, tashihi karar peşin harcın davalı alacaklıya geri verilmesine 3.7.2012 tarihinde oybirliğiyle karar verildi.
