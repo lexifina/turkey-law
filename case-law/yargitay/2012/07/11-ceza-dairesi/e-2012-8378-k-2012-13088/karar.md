@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/8378 E. , 2012/13088 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belgeleri ibraz etmemek
+HÜKÜM : 2001 takvim yılı için; zamanaşımı nedeniyle ortadan kaldırma
+2002, 2003, 2004 takvim yılları için ; mahkumiyet
+
+Sanığın temyiz dilekçesi içeriğinden 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçları ile defter ve belgeleri gizlemek suçundan mahkümiyetine dair hükümleri temyiz ettiği anlaşıldığından, anılan mahkümiyet hükümleriyle sınırlı olarak yapılan incelemede gereği görüşüldü:
+Gerekçeli karar başlığına, sahte fatura düzenlemek suçları yönünden 25.01.2003, 25.01.2004 ve 25.01.2005 olarak yanlış yazılan suç tarihlerinin, mahallinde 31.12.2002, 31.12.2003 ve 29.02.2004 olarak düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek, defter ve belgeleri gizlemek suçlarının tabi olduğu suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, sahte fatura düzenlemek suçlarının işlendikleri 31.12.2002, 31.12.2003 ve 29.02.2004 ile defter ve belgeleri gizlemek suçunun işlendiği 02.07.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçları ile defter ve belgeleri gizlemek suçundan açılmış olan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 03.07.2012 gününde oybirliğiyle karar verildi.
