@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2011/5370 E. , 2012/20913 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihleri itibarıyla temyiz inceleme gününde suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı tamamlanmış bulunduğundan hükümlerin 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanık hakkındaki kamu davalarının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, adli emanetin 2003/6742 ve 2003/6659 sırasında kayıtlı dava konusu bandrollü olan 19 kitabın sahibine iadesine, aynı emanetlerdeki diğer kitapların 5728 sayılı kanunun 138. maddesiyle değişik 71. maddesinin 1. fıkrasının 1.bendi hükmü karşısında miktar ve değer itibariyle kişisel kullanım amacı dışında kaldığından ve anılan hüküm uyarınca bulundurulması suç oluşturacağından söz konusu kitapların, 5237 sayılı TCK.nun 54/4. maddesi uyarınca müsaderesine, 11.10.2004 suç tarihli birleşen dosya kapsamında el konulan kitaplar yönünden ise adli emanetin 2004/8889 sırasında kayıtlı bandrolsüz 210 adet kitaptan ikinci el olmayanlar ve ikinci el olupta baskı tarihi 01.04.1999 sonrası olan kitapların yine 5237 sayılı TCK.nun 54/4. maddesi uyarınca müsaderesine, diğer kitapların sahibine iadesine 03/07/2012 günü oybirliğiyle karar verildi.
