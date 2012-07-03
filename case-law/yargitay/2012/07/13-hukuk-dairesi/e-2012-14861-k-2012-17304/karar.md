@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/14861 E. , 2012/17304 K.
+
+"İçtihat Metni"... ile ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 11.4.2012 gün ve 224-192 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, dava konusu telefonu davalıya 29/10/2010 tarihinde 500,00 TL'ye sattığını, ancak telefonun imeil numarasının kopyalanmış olması nedeni ile kapatıldığını, bunun üzerine davalının Tüketici Sorunları Hakem Heyetine başvurduğunu ve Hakem Heyetinin 09.05.2011 tarih ve 20 sayılı kararı ile telefonun hukuki durumunun ayıplı olduğu ve bedelinin iadesi kararı verildiğini ileri sürerek, Tüketici Sorunları Hakem Heyeti kararının iptaline karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince 2012 yılı için değeri 1.161,67 TL nin altında kalan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin verecekleri kararlar tarafları bağlar. Taraflar bu kararlara karşı 15 gün içinde Tüketici Mahkemesine itiraz edebilirler. Tüketici Sorunları Hakem Heyeti kararına karşı yapılan itiraz üzerine Tüketici Mahkemesinin vereceği karar kesindir. Değeri 2012 yılı için 1.161,67 TL ve üstündeki uyuşmazlıklarda Tüketici Sorunları Hakem Heyetlerinin verecekleri kararlar Tüketici Mahkemelerinde delil olarak ileri sürülebilir hükmünü getirmiştir.
+Somut uyuşmazlıkta davacı söz konusu davayı Tüketici Hakem Heyetinin Kararının iptali istemiyle açmıştır. Uyuşmazlık konusu telefonun değeri 500 TL olup yukarıda açıklanan parasal sınırın altında kaldığından 4822 sayılı Tüketicinin Korunması Hakkında Kanun'un 22/5. maddesi gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, 3.7.2012 gününde oybirliğiyle karar verildi.
