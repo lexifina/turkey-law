@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3077 E. , 2012/5203 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 26.06.2012 günü belirlenen saatte temyiz eden ... Ahşap San. Tic. Ltd. Şti. vekili Av.... ... ve ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhtesatın aidiyetinin değerinin ve taşınmazın arzına kattığı oransal değerin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın hukuki yarar yokluğundan reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı ... yararına takdir ve tespit olunan 900,00 TL avukatlık ücretinin davacıdan alınarak adı geçen davalıya verilmesine, 03.07.2012 gününde oybirliği ile karar verildi.
