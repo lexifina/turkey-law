@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/6405 E. , 2012/9973 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava konusu edilen 948 ada 17 parsel nolu sinema, tiyatro ve bunlara benzer eğlence yeri vasıflı taşınmaz üzerinde kat mülkiyeti kurulmuş, 700/5200 arsa paylı D/3 Bodrum'daki 1 nolu bağımsız bölümün temyizden sonra dosya içine getirtilen en son tapu kaydının incelenmesinde davacı ve davalının sahip oldukları paylarını üçüncü kişi konumunda bulunan ... Belediyesi'ne 10.02.2012 tarihinde sattıkları, bu suretle davacı ve davalının paydaşlık sıfatı ve dolayısıyla dava haklarının ortadan kalktığı görülmektedir. Dava hakkına ilişkin bu durum kamu düzenine ilişkin olup, davanın her aşamasında dikkate alınması gerekir. Bu durumda, mahkemece en son tapu kaydının denetlenmek suretiyle davacı ve davalının dava hakları üzerinde durularak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde dava konusu bağımsız bölümün üzerinde yer aldığı 948 ada 17 parsel nolu ana taşınmazın satışına karar verilmesi hatalı olduğundan hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 03.07.2012 tarihinde oybirliğiyle karar verildi.
