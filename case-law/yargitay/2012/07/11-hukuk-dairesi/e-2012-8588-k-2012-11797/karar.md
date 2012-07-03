@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/8588 E. , 2012/11797 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 30/03/2010 gün ve 2009/19-2010/70 sayılı kararı onayan Daire’nin 20.02.2012 gün ve 2010/10484 - 2012/2294 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin "AK-ASYA" ibaresinin marka olarak tescili için TPE'ye yaptığı başvuru ve YİDK'ya yaptığı itirazın 2002/09282, 2004/24469 ve 2005/18540 kod numaralı markalara benzer olduğu gerekçesiyle reddedildiği ileri sürerek, TPE YİDK'nın 2008-M-5636 sayılı kararının iptalini talep ve dava etmiştir.
+Davalı vekili, davannı reddini savunmuştur.
+Mahkemece, dosya kapsamına göre, başvurunun tescil edilmek istendiği 35. sınıfta yer alan hizmetlerin, redde dayanak 2002/9282 sayılı "akasya" ve 2004/24469 sayılı "Akasya+Şekil" ibareli markaların, 36. ve 37. sınıftaki hizmetlerin ise 2005/18540 sayılı "AKASYA+Şekil" ibareli marka kapsamındaki hizmetler ile birebir örtüştüğü, davacı markasındaki "AK" ve "ASYA" kelimeleri arasına getirilen (-) ilavesinin markaları aynı gibi algılanmaktan uzaklaştıramadığı, dolayısıyla davacıya ait başvurunun söz konusu markalar ile ayırtedilemeyecek kadar benzer olduğu gibi kapsamlarındaki hizmetlerinde de aynı veya aynı tür olduğu gerekçesiyle, davanın reddine dair tesis edilen karar, davacı vekilinin temyizi üzerine, Dairemizce onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 03.07.2012 tarihinde oybirliğiyle karar verildi.
