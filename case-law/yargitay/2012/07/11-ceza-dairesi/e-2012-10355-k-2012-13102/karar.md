@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/10355 E. , 2012/13102 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı VUK'nun 359/b-1, 765 sayılı TCK'nun 80, 59. maddeleri gereğince 17 ay 15 gün hapis cezası
+
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen Aknet Yayıncılık İnternet ve Halkla İlişkiler San. ve Tic. Ltd. Şti ile ilgili 2004 takvim yılına ilişkin karşıt inceleme yaptırılarak, düzenlenen rapor ve eklerin dosyaya getiritilip sahte fatura düzenlemek suçundan dava açıldığı takdirde akibeti araştırılıp bu dava ile birleştirilmemesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılması ile; sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden yargılamaya devam olunarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 03.07.2012 gününde oybirliği ile karar verildi.
