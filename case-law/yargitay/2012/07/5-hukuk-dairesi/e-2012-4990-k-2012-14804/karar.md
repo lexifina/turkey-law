@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/4990 E. , 2012/14804 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalılardan ... Genel Müdürlüğü vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Mahkemece bilirkişi incelemesi yaptırılmıştır. Alınan rapor yasa hükümlerine uygundur. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tesbiti ile davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde görülmediğinden hükmün açıklanan nedenle ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03.07.2012 gününde oybirliğiyle karar verildi.
