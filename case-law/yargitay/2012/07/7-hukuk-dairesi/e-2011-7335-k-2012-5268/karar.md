@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7335 E. , 2012/5268 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 50 parsel sayılı 229600 m2 yüzölçümündeki taşınmaz tapu ve vergi kaydına dayanılarak tespit edildikten sonra kesinleşen Kadastro Mahkemesi ilamı ile 3696/30240 payı ... adına tescil edilmiştir. Davacı ..., tapu kaydına dayanarak ... payının adına tescili istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazdaki ... payına ilişkin tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, davalılardan ... ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 50 parsel sayılı taşınmazdaki davalıların miras bırakanı ... payının 25.5.1993 tarih 5 sayılı tapu kaydı ile davalıya bağışlandığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalılardan ... ...'ın temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 24,00 TL harcın hükmü temyiz eden davalıdan alınmasına, 04.07.2012 gününde oybirliği ile karar verildi.
