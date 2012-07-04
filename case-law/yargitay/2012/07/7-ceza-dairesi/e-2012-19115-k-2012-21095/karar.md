@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/19115 E. , 2012/21095 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 1618 Sayılı kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suçtan doğrudan doğruya zarar görmeyen Kültür ve Turizm Bakanlığının müdahilliğine karar verilmesi temyize hak vermeyeceğinden vaki temyiz itirazlarının 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE, 04.07.2012 günü oybirliğiyle karar verildi.
