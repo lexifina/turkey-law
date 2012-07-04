@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2012/3512 E. , 2012/5487 K.
+
+"İçtihat Metni"TÜRK MİLLETİ ADINA
+
+Dairemizin 29.09.2011 gün ve 2011/6256-5590 sayılı ilamı ile 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz isteminin CMUK.nun 305 ve 317. maddeleri uyarınca reddine, öldürmeye teşebbüs suçundan kurulan hükmün bozulmasına dair verilen kararın, Yargıtay Cumhuriyet Başsavcılığınca temyiz isteminin reddi kararına itiraz edilmesi üzerine, Yargıtay Ceza Genel Kurulu'nun 20.03.2012 gün ve 2011/1-427, 2012/109 sayılı kararı ile 6136 sayılı Yasaya aykırılık suçuna yönelik temyiz isteminin reddi kararının kaldırılması nedeniyle temyiz incelemesi 6136 sayılı Yasaya aykırılık suçundan kurulan hükümle sınırlı olarak yapılmıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'in 6136 sayılı Yasaya aykırılık suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin lehe hükümlerin uygulanmadığına, sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/07/2012 gününde oybirliği ile karar verildi.
