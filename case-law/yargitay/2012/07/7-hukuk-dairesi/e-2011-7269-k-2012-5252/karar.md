@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7269 E. , 2012/5252 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 311 ada 6 parsel sayılı 6603.93 m2 yüzölçümündeki taşınmaz davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın kanunları uyarınca Hazine'ye kalan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 311 ada 6 parsel sayılı taşınmazın davalı tarafın tutunduğu aynı zamanda dava konusu taşınmazın kadastro tespitine esas alınan ve davacı Hazine'nin de taraf olduğu tescil ilamıyla oluşan 22.09.1971 tarih 1 sayılı tapu kaydı kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.07.2012 gününde oybirliği ile karar verildi.
