@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/6468 E. , 2012/23523 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gebze İcra Hukuk Mahkemesi
+TARİHİ : 19/12/2011
+NUMARASI : 2011/899-2011/1022
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında ilamların icrası yoluyla icra takibinde bulunulduğu borçlu vekilince İcra Mahkemesine başvurularak icra emrine dayanak ilam sureti eklenmediğinden bahisle icra emrinin iptalinin talep edildiği, ayrıca mükerrerlik ve ilama aykırılık şikayetlerinde bulunulduğu, mahkemece icra emri tebligatı içerisinde icra emri ve takip dayanağı belgenin bulunmadığı gerekçesi ile icra emrinin iptaline karar verildiği anlaşılmaktadır.
+İİK.nun 32.maddesi aynen; “para borcuna veya teminat verilmesine dair olan ilam icra dairesine verilince icra müdürü borçluya bir icra emri tebliğ eder. Bu emirde 24.maddede yazılanlardan başka hükmolunan şeyin cinsi ve miktarı gösterilir” hükmünü içermektedir. Anılan maddede icra emriyle birlikte dayanak ilamın borçluya gönderileceğine dair yasal bir düzenlemeye yer verilmemiştir. Mahkemece borçlunun bu konudaki şikayetinin reddi yerine genel haciz yoluyla yapılan takiplerde uygulanması gereken İİK.nun 58 ve 61.maddelerindeki prosüdürün gerekçe gösterilerek yazılı şekilde karar verilmesi İİK.nun 32. maddesine aykırıdır. Kaldı ki borçlunun taraflarına gönderilen icra emri tebligatı içerisinde icra emri bulunmadığı yönünde bir şikayeti olmadığı gibi şikayet dilekçesi ekinde sunulan tebligat parçasından da icra emrinin borçluya gönderildiği anlaşılmaktadır. O halde mahkemece, borçlunun dayanak ilam suretinin gönderilmediğine ilişkin şikayetinin reddi ile diğer istemleri hakkında inceleme yapılarak sonucuna göre bir karar verilmesi gerekirken yazılı gerekçe ile ödeme emrinin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.07.2012 gününde oybirliğiyle karar verildi.
