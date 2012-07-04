@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7105 E. , 2012/7844 K.
+
+"İçtihat Metni"
+Suç örgütü kurmak ve üye olmak, uyuşturucu-uyarıcı madde ticareti, kullanmak için uyuşturucu satın almak suçlarından 43 sanık hakkında yapılan yargılamaları sırasında; Bursa 4. Ağır Ceza Mahkemesiyle İstanbul 17. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 17. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesinin 08/05/2012 gün ve 2012/87 E. 2012/31 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/07/2012 tarihinde oybirliğiyle karar verildi.
