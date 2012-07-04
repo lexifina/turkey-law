@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2012/2796 E. , 2012/4586 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-KARAR-
+
+Dava, kooperatif üyeliğinin tespiti ve genel kurul kararlarının iptali istemine ilişkindir. Dosyada mevcut kooperatife ait vekaletnamenin verildiği 07.11.1996 tarihinde kooperatifi temsile yetkili kişilerin ... ... ve ....olduğu, bu şahısların Av....’a vekaletname verdikleri, adı geçen avukatın da Av. ...’e yetki belgesi verdiği, Av. ... tarafından mahkemeye ibraz edilen 01.12.2010 havale tarihli dilekçede davanın kabul edildiğinin yazılmış olduğu, 01.12.2010 tarihli duruşma zaptında adı geçen avukatın imzalı kabul beyanının alındığı anlaşılmıştır.
+Dairemizce dosya daha önceden dava tarihi itibariyle kooperatifin adı geçen avukatlara verdiği vekaletnamenin bulunup bulunmadığı hususunda geri çevrilmiş ise de kararın gerekleri tam olarak yerine getirilmeden dosya iade edilmiştir. Zira, mahkemece geri çevirme kararı sonrasında kooperatif adına başka avukatlara verilmiş 07.03.2012 tarihli vekaletname eklendikten sonra dosya tekrar gönderilmiştir. Adaletin bir an önce tecellisi ve dava dosyasının sürüncemede kalmaması için ve aksi halin sorumluluk doğuracağı hususu da bilinerek, bu kez 29.05.2009 olan dava tarihi ve 01.12.2010 olan davayı kabul beyan tarihi itibari ile davalı ...’nin temsilcilerinin kimler olduğunun bildirilmesi, imza sirkülerinin eklenmesi, yukarıda belirtilen tarihleri ihtiva eden zaman dilimi içerisinde, kooperatifi temsile yetkili olan kişilerin kooperatifle ilgili davalarda kooperatife vekaleten temsil edebilecek bir veya birkaç vekile vekaletname verip vermedikleri, vermişlerse vekaletnamelerin noterden tasdikli birer suretlerinin de dosyaya eklenmesi ve temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, 04.07.2012 tarihinde oybirliğiyle karar verildi.
