@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2011/12737 E. , 2012/15670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 sayılı CMK'nın 231/6 maddesinin a bendinde yazılı '' kasıtlı bir suçtan mahkum olmama '' koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenip, tebliğnamenin bozma isteyen düşüncesi benimsenmeyerek yapılan incelemede;
+Teşebbüs nedeniyle indirim yapılırken uygulama maddesinin TCK'nın 35 olarak gösterilmemesi, yerinde eklenebilir eksiklik olarak değerlendirilmiştir.
+Sanığın pazar yerinde bulunan müştekinin yeleğindeki cüzdanı özel beceriyle aldığı sırada müştekinin farketmesi üzerine takip ve kovalamaca sonucu yakalandığının anlaşılması karşısında, sanığın eyleminin TCK'nın 142/2-b maddesine uyduğu gözetilmeden, yerinde olmayan gerekçeyle basit hırsızlık kabulüyle yazılı şekilde hüküm kurulması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.Ancak,
+5237 sayılı TCK'nın 53/4. maddesine göre, kısa süreli hapis cezası ertelenmiş olan sanık hakkında aynı Yasanın 53/1. maddesindeki haklardan yoksun bırakılmasına karar verilemeyeceğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... Yıldız müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 53. maddenin uygulanmasına ilişkin bölüm çıkarılarak, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.07.2012 tarihindeoybirliğiyle karar verildi.
