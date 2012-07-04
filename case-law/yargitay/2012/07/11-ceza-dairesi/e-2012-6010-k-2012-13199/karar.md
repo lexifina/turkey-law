@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/6010 E. , 2012/13199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık, sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle düşme
+
+02.03.2007 tarihli iddianameye konu gümrük idaresinde bulunan kaçak eşyanın müsaderesi hakkında mahkemesince karar verilmesi mümkün görülmüştür.
+I- Sanık hakkında "kaçakçılık" suçundan kurulan hükme yönelen katılan vekilinin temyiz itirazlarının yapılan incelemesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “kaçakçılık ”suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürüldüğü gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanık hakkında "sahtecilik" suçlarından kurulan hükme yönelen katılan vekilinin temyiz itirazlarına gelince;
+Çorlu Cumhuriyet Başsavcılığı'nın 02.03.2007 gün, 2007/246 no.lu iddianamesiyle sanığın yetkilisi olduğu Özşeker İthalat İhracat Ltd. Şirketinin 26.12.2002 ve 13.10.2003 tarihli gümrük giriş beyannameleri kapsamında gerçekleştirdiği ithalat ile ilgili yapılan inceleme neticesinde, beyanname ekinde gümrük müdürlüğüne ibraz edilen faturalarda eşyaların gerçek değerinin üzerinde meblağ ve teslim şeklinin farklı belirtilmesi nedeniyle sahte olduğu iddiasıyla kamu davasının açıldığı, sanığın eyleminin sübutu halinde suç tarihinde yürürlükte olan 765 sayılı Kanun'un 342/1, 80. (5237 sayılı Kanun'un 204/1, 43/1.) maddeleri kapsamında "zincirleme olarak resmi belgede sahtecilik" suçu kapsamında kaldığı ve hüküm tarihi itibarıyla anılan suçla ilgili dava zamanaşımının gerçekleşmediği bu nedenle davaya devam edilerek sahtecilik suçu hakkında bir hüküm kurulması gerektiği gözetilmeden, eylemin "özel belgede sahtecilik" ve "yalan beyanda bulunmak" suçunu oluşturduğunun kabulü ile zamanaşımı nedeniyle kamu davasının düşürülmesine karar verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 04.07.2012 gününde oybirliğiyle karar verildi.
