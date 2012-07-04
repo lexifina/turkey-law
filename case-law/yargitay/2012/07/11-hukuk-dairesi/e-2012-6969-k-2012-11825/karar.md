@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/6969 E. , 2012/11825 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Hasımsız olarak görülen davada Antalya 3. Asliye Ticaret Mahkemesi’nce verilen 07.03.2012 tarih ve 2012/96-2012/122 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin hamili olduğu çekin kayıp olduğunu ileri sürerek çekin iptaline karar verilmesini istemiştir.
+Mahkemece, iddia ve dosya kapsamına göre, HMK'nun 382. maddesi uyarınca çek iptali davasında sulh hukuk mahkemelerinin görevli olduğu gerekçesiyle, mahkemenin görevsizliğine, talep ve kesinleşme halinde dosyanın Antalya Sulh Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+İstem, kambiyo senedinin zayii nedeniyle iptaline ilişkindir.
+Mahkemece, 01.10.2011 tarihinde yürürlüğe giren HMK'nun 383. maddesi uyarınca çek iptal davalarının sulh hukuk mahkemelerinin görevine girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+HMK'nun 383. maddesinde çekişmesiz yargı işleri ile ilgili olarak aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesinin görevli olacağı öngörülmüştür. Yürürlükte olan 6762 sayılı Türk Ticaret Kanunu'nun 4. maddesine göre Türk Ticaret Kanunu'nda düzenlenen hususlardan doğan hukuk davaları ticari dava sayılır. Yine aynı Yasa'nın 5/2. maddesi uyarınca bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve TTK'nun 4. maddesinde ticari sayılan davalara ticaret mahkemesinde bakılır. Bu nedenle TTK'nun 669 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda HMK'nun 383. maddesinde öngörülen aksine düzenleme bulunduğundan sulh hukuk mahkemeleri değil ticaret mahkemeleri görevlidir. Kaldı ki 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun 757/1. maddesinde de bu tür işlerde ticaret mahkemelerinin görevli olacağı öngörülmüştür. Bu da yasa koyucunun iradesinin bu tür işlerde ticaret mahkemelerinin görevli olması gerektiği yolunda olduğunu göstermektedir. Açıklanan bu nedenle istemle ilgili işe bakma görevi asliye ticaret mahkemelerine ait olmasına rağmen görevsizlik ve dosyanın görevli sulh hukuk mahkemesine gönderilmesine dair verilen mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 04.07.2012 tarihinde oybirliğiyle karar verildi.
