@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/6436 E. , 2012/23506 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, borçlunun banka hesabına para yatırıldığına dair üç adet banka dekontuna dayalı olarak genel haciz yoluyla ilamsız takip yapılmıştır.
+İİK.nun 68. maddesine göre, talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Somut olayda takip dayanağı belgeler İİK.nun 68. maddesinde sayılan belgelerden olmadığı gibi borçlu tarafça hukuki ilişki ve borç da kabul edilmediğinden alacağın varlığı tahsil edilip, edilemeyeceği yargılamayı gerektirir. Bu nedenle mahkemece, alacaklının itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı gerekçe ile itirazın kaldırılmasına dair hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.07.2012 gününde oybirliğiyle karar verildi.
