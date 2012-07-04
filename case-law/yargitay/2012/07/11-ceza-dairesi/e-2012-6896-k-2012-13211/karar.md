@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/6896 E. , 2012/13211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : 1- Zamanaşımı nedeniyle dolandırıcılık suçundan açılan kamu davasının ortadan kaldırılmasına,
+2- Resmi belgede sahtecilik suçundan beraate hükmedilmesine,
+
+Kamu davasına katılma hakkı bulunan şikayetçi vekilinin 14.05.2010 günlü celsede taleplerini tekrar ettiklerini belirtmesine rağmen mahkemece şikayetçi vekiline davaya katılma talebinin bulunup bulunmadığı sorulmadan dava sonuçlandırılmış ise de; 5271 sayılı CMK’nun kanun yollarına başvurma başlıklı 260/1. maddesindeki “hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli ve bu kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında; şikayetçinin kanun yollarına başvurma hakkının bulunduğu kabul edilerek yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının suç tarihinden iddianamenin düzenlendiği 28.07.2008 tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle ortadan kaldırıldığı; sahtecilik suçu yönünden ise elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan şikayetçi vekilinin yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 04.07.2012 gününde oybirliği ile karar verildi.
