@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2012/2699 E. , 2012/5496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : 1- Sanık ... hakkında öldürme suçundan CMK.nun 223/2-e maddesi uyarınca beraatine,
+2- Sanık ... hakkında 5237 sayılı TCK.nun 81, 29, 62, 53/1-2-3, 63, 58, 54 maddeleri gereğince 12 yıl 6 ay hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'nin öldürme suçundan hakkında elde edilen delillerin hükümlülüğe ... nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç niteliğine, TCK.nun 25 ve 27/2 maddelerinin uygulanması gerektiğine, tahrikin ağır olduğuna, sair nedenlere ilişen, katılan vekilinin sanık ... yönünden sübuta, sanık ... yönünden tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık ... hakkında öldürme suçundan kurulan hükümde TCK.nun 58 maddesinin uygulanması sırasında 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108/2 maddesi uyarınca, en ağır mahkumiyeti içeren İskenderun 5. Asliye Ceza Mahkemesinin 2007/369-419 sayılı kararı ile verilen 1 yıl 8 ay hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58. maddenin uygulandığı mahsus bölümlerin çıkartılmasına, yerine "hırsızlık suçundan İskenderun 5. Asliye Ceza Mahkemesinin 21.11.2007 gün ve 2007/369-419 sayılı kararı ile verilen, 28.11.2007 tarihinde kesinleşen 1 yıl 8 ay hapis cezası nedeniyle 5237 sayılı 58/1-7 maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibaresinin yazılmasına karar verilmek suretiyle DÜZELTİLEN hüküm ile sanık ... hakkında öldürme suçundan kurulan beraat hükmünün tebliğnamedeki düşünce gibi ONANMASINA, 04.07.2012 gününde oybirliği ile karar verildi.
