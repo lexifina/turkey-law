@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/6829 E. , 2012/10061 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elbirliği Mülkiyetinin Paylı Mülkiyete Dönüştürülmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yetki belgesi ile alacaklının açtığı elbirliği mülkiyetinin, paylı mülkiyete dönüştürülmesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar ... ve ... tarafından temyiz edilmiştir.
+TMK.nun 644.maddesi hükmü uyarınca bir mirasçı, terekeye dahil malların tamamı veya bir kısmı üzerinde elbirliği mülkiyetinin, paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde, Sulh Hakimi, diğer mirasçılara çağrıda bulunarak belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder. Elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya mirasçılardan, biri belirlenen süre içinde paylaşma davası açmadığı takdirde, istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verilir.
+Tapu ortaklarından ...'un ölü olduğu anlaşılmasına rağmen bu kişinin mirasçılarını gösterir veraset ilamının ibrazı sağlanarak taraf teşkilinin sağlanması ve ondan sonra işin esası hakkında bir karar verilmesi gerekirken, yazılı şekilde taraf teşkili sağlanmadan karar verilmesi doğru değildir.
+Öte yandan, TMK644 hükmünden açıkça anlaşıldığı üzere mahkemece bir süre belirlenerek, mirasçılara gönderilecek çağrıda "..belirlenen süre içinde elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya paylaşma davası açılmadığı takdirde istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verileceğinin.." bildirilmesi zorunludur. Mirasçılara çıkartılan davetiyelerde açıklanan hususlar bulunmamaktadır. Mahkemece yukarıda açıklanan hususları içeren davetiye ile mirasçılara çağrıda bulunmak ve sonucuna göre bir karar vermek gerekirken, bu yön gözetilmeden yazılı şekilde karar verilmesi de doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 04.07.2012 tarihinde oybirliğiyle karar verildi.
