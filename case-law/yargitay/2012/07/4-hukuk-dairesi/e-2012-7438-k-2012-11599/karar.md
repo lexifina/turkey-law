@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/7438 E. , 2012/11599 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki devletin hüküm ve tasarrufundaki taşınmazdan izinsiz malzeme alınması nedeniyle tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 06/03/2012 gün ve 2012/692-2012/3500 sayılı ilamıyla düzeltilerek onanmasına karar verilmiştir. Süresi içinde davacı ve davalı vekilleri taraflarından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında, özellikle 06/03/2012 tarih ve 2012/692 esas, 2012/3500 karar sayılı düzelterek onama ilamındaki "05/06/2005" tarihi, mahkeme kararında "05/06/1995" olduğu halde, maddi hata sonucu yanlış yazıldığı anlaşılmakta ise de; düzelterek onama ilamındaki faizin başlangıç tarihi 29/06/2004" olarak doğru yazıldığına göre; yapılan maddi hatanın sonuca etkili olmadığı anlaşılmış, tarafların Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442/3 ve 4421 sayılı Kanunun 2. ve 4/b-1 maddeleri gereğince takdine 203.00'er TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme isteyen davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 04/07/2012 gününde oybirliğiyle karar verildi.
