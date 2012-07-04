@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7961 E. , 2012/7806 K.
+
+"İçtihat Metni"
+Kasten öldürmeye teşebbüs suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Turhal Asliye Ceza Mahkemesiyle Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine Zile'de tek Ağır Ceza Mahkemesi bulunmakla Turhal Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Zile Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde bulunduğu ve Turhal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 03/05/2012 gün ve 2012/348 D.İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/07/2012 tarihinde oybirliğiyle karar verildi.
