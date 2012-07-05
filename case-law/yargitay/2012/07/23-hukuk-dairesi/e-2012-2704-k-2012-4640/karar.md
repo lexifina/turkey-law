@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2012/2704 E. , 2012/4640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacının açmış olduğu iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili müvekkili şirketin 1995 yılında kurulduğunu; elektrik bakım, onarım, montaj ve demontaj alanında faaliyet gösterdiğini, özel ve kamu ihaleleri kazanmak suretiyle iş yaptığını, bir kısım kamu sözleşmelerinin feshi nedeniyle mali darboğaza girdiğini; bekleyen hakediş alacaklarının bulunduğunu, şirkete ait araçların kiralanması suretiyle gelir elde edebileceklerini, taşeronluk anlaşması yaptıklarını ve ..., .... ve ... ile iş bağlantılarının bulunduğunu ileri sürerek iflasın ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporlarına ve tüm dosya kapsamına göre, davacı şirketin dava ve karar tarihleri itibariyle borca batık durumda olduğu, sunduğu iyileştirme projesi çerçevesinde ıslahının mümkün bulunmadığı, iyileştirme için düşünülen çarelerin gerçekçi olmadığı, alacaklıların haklarının korunması açısından yeterli bulunmadığı, geleceğe yönelik olumlu tahminleri gerçekleştirmeye yetecek kapsamda bulunmadığı, projede ödeme kaynakları ve borçların ödenmesi konusunda somut veri sunulmadığı, iyimser bir takım varsayımlara dayalı bulunduğu, davacı şirket alacaklılarının daha kötü bir duruma sürüklenmesine neden olacak nitelikte olduğu gerekçesiyle erteleme davasının reddine ve davacı şirketin iflasına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 05.07.2012 tarihinde oybirliğiyle karar verildi.
