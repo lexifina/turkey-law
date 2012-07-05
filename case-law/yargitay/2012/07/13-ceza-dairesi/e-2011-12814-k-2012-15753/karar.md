@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2011/12814 E. , 2012/15753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların gündüz vakti halk otobüsüne binerken kapı ağzında şikayetçiyi sıkıştırmak suretiyle pantolon cebinden parasını çalıp kaçmaları, akabinde aynı gün bir başka yerde minibüs içinde başka bir şikayetçiden aynı usülle para çalarken yakalanmaları üzerine üzerlerinden ele geçirilen paradan şikayetçinin parasının iade edilmesi şeklinde gerçekleşen olayda, sanıklar hakkında etkin pişmanlık koşullarının bulunmadığı gözetilmeden, 5237 sayılı TCK'nın 168. maddesi uyarınca cezadan indirim yapılarak eksik cezaya hükmolunması ve sanık ...'ın ... 1. Sulh Ceza Mahkemesi'nin 21.12.2004 kesinleşme tarihli 2004/1359-1527 sayılı Karar ile tekerrüre esas hırsızlık suçundan eski hükümlülüğü bulunduğu ve koşulları oluştuğu halde, hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 05.07.2012 tarihinde oy birliğiyle karar verildi.
