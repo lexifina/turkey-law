@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/8326 E. , 2012/13384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Kısa kararın bulunduğu 23.12.2010 tarihli son duruşma tutanağının hakim tarafından imzalanmayarak 5271 sayılı CMK'nun 219/1. maddesine aykırı davranılması,
+2-Suça konu sahte olduğu iddia olunan faturaları düzenleyen “Özeroğlu Nakliyat ve Tic. Ltd.”, “Tekçelik Demir Kömür Ltd.” ve “ ... Çelik Kömür Nakliyat Sanayi ve Tic. Ltd.” şirketleri ve “...” hakkında tanzim olunan vergi tekniği raporlarının tamamının bir örneği dosyaya getirtilip, anılan firma yetkilileri ile ... hakkında dava açılmış olup olmadığı araştırılarak, açıldığının tespiti halinde, dava dosyaları getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyasına intikal ettirilmesi ve dosyada mevcut bulunan dekontlar haricinde para akışını gösteren teslim ve tesellüm belgeleri, bedelinin fatura düzenleyenin hesabına girdiğine dair ticari teamüle uygun, kanıtlama yeteneği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler de dikkate alınarak yeniden ve karşılaştırmalı bilirkişi incelemesi yaptırılması, mümkün olması durumunda faturaları düzenlenen şirketin yetkililerinin de olayla ilgili bilgileri ayrıntılı olarak tespit edilip, toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yetersiz bilirkişi raporuna dayanılarak yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 05.07.2012 günü oybirliğiyle karar verildi.
