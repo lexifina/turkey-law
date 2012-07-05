@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/6716 E. , 2012/10105 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Kanunu'nun 17. ve Tebligat Tüzüğü'nün 23. maddesine göre belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur veya müstahdemlerden birine yapılır. Aynı kanunun 18. ve aynı tüzüğün 24. maddesinde ise tebliğ yapılacak şahıs otel hastane, tedavi veya istirahat evi, fabrika, mektep, talebe yurdu gibi içine serbestçe girilemeyen veya arananın kolayca bulunması mümkün olmayan bir yerde bulunuyorsa, tebliğin yapılmasını o yeri idare eden veya muhatabın bulunduğu kısmın amiri temin eder, bunlar tarafından muhatap derhal bulundurulamaz veya tebliğin temini mümkün olmazsa, tebliğ amire yapılır hükmü yer almaktadır.
+Hüküm davalı ...'e işyeri adresinde "... sekreteri ... imzasına" açıklaması ile tebliğ edilmiştir. Tebligatı alan ...'nın muhatabın amiri olup olmadığı belirtilmediği gibi muhatabın o sırada işyerinde bulunup bulunmadığı veya tebligatı alacak durumda olup olmadığı da belirtilmemiştir. Bu haliyle tebliğ işlemi usule uygun değildir. Bu nedenle adı geçen davalıya hükmün yöntemine uygun şekilde tebliğinin sağlanarak temyiz süresinin beklenilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.07.2012 tarihinde oybirliğiyle karar verildi.
