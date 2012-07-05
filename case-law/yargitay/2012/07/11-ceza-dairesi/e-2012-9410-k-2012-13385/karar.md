@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/9410 E. , 2012/13385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Fatih 5. Asliye C. M. )
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 213 sayılı Kanunun 359/b-1 ve 765 sayılı TCK'nun 80, 59. maddelerinin uygulanarak sanığın 17 ay 15 gün hapis cezası ile cezalandırılmasına
+
+Aynı takvim yılında farklı dönemlerde birden çok sahte faturanın kullanılması durumunda faturaların adet ve tutarları, zarar miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın “2004 takvim yılında sahte fatura kullanmak”suçunu işlediğinin iddia ve kabul olunması karşısında; faturaları düzenleyen ile sanığın ticari defter ve belgeleri üzerinde, bu faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin satıcıya ödendiği ve hesabına girdiğine dair ticari teamüle uygun, kanıtlama yeteneği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler ve faturayı düzenleyenin yeterli üretimi veya stoku olup olmadığı da dikkate alınarak karşılaştırmalı bilirkişi incelemesi yaptırılması, mümkün olması durumunda faturaları düzenleyen şirketin yetkililerinin de dinlenmesi ve toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, 05.07.2012 gününde oybirliğiyle karar verildi.
