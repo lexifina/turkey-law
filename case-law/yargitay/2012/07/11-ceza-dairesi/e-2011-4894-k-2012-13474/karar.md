@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/4894 E. , 2012/13474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanığın kullandığı ve alt ile üst nüshaları farklı olan faturaları düzenleyen Uysalsan Petrol Ürünleri ve Isı Cihazları San. ve Tic. Ltd. Şti. hakkında düzenlenen 01.05.2007 gün ve VDENR-2007-1552/26 sayılı, 07.05.2007 gün ve VDENR-2007-1552/33 ve VDENR-2007- 1552/40 sayılı vergi suçu raporlarının aslı veya onaylı örnekleri getirtilerek, anılan raporlarla ilgili olarak şirket yetkilileri hakkında dava açılmış olup olmadığının ilgili vergi dairelerinden araştırılması, açıldığının tespiti halinde dava dosyaları celp ile incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, sanığın defterlerine intikal ettirdiği miktar ve tutarda alışveriş olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedellerinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgelerin araştırılması ve toplanan deliller bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 05.07.2012 gününde oybirliği ile karar verildi.
