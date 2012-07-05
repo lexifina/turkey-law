@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/23268 E. , 2012/17102 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/3-b, 52/2, 52/4, 53/6. maddeleri gereğince mahkumiyet,
+
+Taksirle yaralama suçundan, sanık hakkında kurulan mahkumiyet hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanık hakkında adam öldürmeye tam teşebbüs suçundan görevsizlik kararı verilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 89/1. maddesine göre verilecek para cezasının miktarı 5560 sayılı Kanunun yürürlüğe girdiği 19.12.2006 tarihinden önce işlenen suçlarda 5 günden 730 güne kadar, bu tarihten sonra işlenen suçlarda ise 90 günden 365 güne kadar olduğu kabul edilmekle birlikte, dosya içeriğine göre; yönetimindeki kamyonetle seyir halindeyken, önünde aynı yöne seyreden aracı, geçiş kurallarına aykırı olarak, sağ tarafından geçmek için emniyet şeridine yönelerek, daha önceden yakıtı bittiği için emniyet şeridine çektiği aracının yanında bekleyen katılana çarparak katılanın hayati tehlike geçirecek ve her iki bacağının diz hizasından kesilecek şekilde yaralanmasına neden olan sanığın, kazanın oluşumunda asli ve tam kusurlu olduğu kabul edildiği halde, iki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu da nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, sanık hakkında asgari hadde çok yakın ceza tayini,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05.07.2012 tarihinde oybirliğiyle karar verildi.
