@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9883 E. , 2012/7693 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükûnunu bozma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Erciş Sulh Ceza Mahkemesinden verilen 02.03.2011 gün ve 2010/935 Esas, 2011/241 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararı ve 6110 sayılı Kanunun 8. maddesine göre temyiz incelemesi yapma görevi Yargıtay Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.07.2012 tarihinde oybirliğiyle karar verildi.
