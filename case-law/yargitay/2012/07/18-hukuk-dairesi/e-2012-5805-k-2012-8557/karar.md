@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/5805 E. , 2012/8557 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, toplam 2.600 TL aidat borcunun faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dava dilekçesinde, 20.03.2005, 08.05.2005 ve 22.01.2006 tarihlerinde yapılan kat malikleri kurulunda anataşınmazın bakım, onarım giderlerini karşılamak üzere belirlenen aidatları davalının ödemediğini bildirerek faizi ile birlikte 2.680 TL alacağın davalıdan tahsilini istemiş, mahkemece ortak gider borcunun dayanağı kararların mahkemece iptal edildiği gerekçesi ile davanın reddine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerin, özellikle bilirkişi raporlarının incelenmesinden kat malikleri kurulu kararları doğrultusunda anataşınmazın ortak yerlerinde onarım yapılması ve bunun için yapılacak harcamalar nedeni ile toplanacak aidatlar belirlenmiş ve bu doğrultuda da gerekli bakım ve onarımın gerçekleştirilmiş olduğu anlaşılmaktadır. Kat Mülkiyeti Yasasının 19. maddesi gereğince kat malikleri anagayrimenkulün bakımına ve mimari durumu ile güzelliğini ve sağlamlığını titizlikle korumaya mecbur olup aynı Yasanın 20. maddesi gereğince kat malikleri anataşınmazın onarım giderlerine aralarında başka türlü anlaşma olmadıkça arsa payı oranında katılmakla yükümlüdür. Buna göre anataşınmazın ortak yerlerinde yapılması zorunlu olup porjesine uygun olarak yapılmış olan onarım giderinden davalının yukarıda açıklanan yasa maddeleri gereğince sorumlu olacağı gözardı edilerek yerinde olmayan gerekçelerle davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 05.07.2012 gününde oybirliğiyle karar verildi.
