@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2012/7372 E. , 2012/40736 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+... hakkında Denizli 5. Asliye Ceza Mahkemesi tarafından verilen 9.4.2010 tarih ve 2009 /246 E. 2010/275 K. sayılı "mahkumiyet" hükmünün 7.5.2010 tarihli tebliğ belgesine dayanılarak temyiz edilmeksizin, 14.5.2010 tarihi itibariyle kesinleştirildiği; bu karara karşı ... müdafiinin 21.6.2010 havale tarihli dilekçesiyle "usulsuz tebliğ nedeniyle kesinleşmenin kaldırılması-temyiz" isteminde bulunduğu, mahkemece 23.06.2010 tarihli "ek karar" ile temyiz talebinin reddildiği, anılan ek kararın süresinde temyizi üzerine istemin, Yargıtay 11. Ceza Dairesince "... 7.5.2010 tarihinde yapılan tebliğin usulüne uygun olduğu dolayısıyla 21.6.2010 havale tarihli dilekçesiyle vaki temyizin yasal süresi içinde yapılmadığı..." gerekçesiyle 30.6.2011 tarihli kararla "red" edildiği; bilahare hükümlü tarafından mahkemeden istenen "adli para cezasının taksitlendirilmesine" ilişkin taleplerinin 3.10.2011 tarihli "ek kararla" reddedilmesi ve bu ek karara karşı "itiraz" yolunun da tüketilmesi karşısında; temyiz incelemesine konu olabilecek bir "temyiz davası" bulunmadığından incelenmeksizin mahalline iadesinin temini amacıyla dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 5.7.2012 gününde oybirliği ile karar verildi.
