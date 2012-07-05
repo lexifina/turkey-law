@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2012/8060 E. , 2012/9280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tapu iptal ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 16.03.2012 gün ve 2012/2850-3852 sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Davacı, davalıların murisi...un 11.01.1979 tarihli satış vaadi sözleşmesi ile 688 parsel sayılı taşınmazdan 400/1525 sehimini yani hissesine mahsuben 400 m2 yeri kendisine satmayı vaat ettiğini belirterek tapu iptali ve tescil talebinde bulunmuştur.
+Davalı ..., zamanaşımı nedeniyle davanın reddini istemiştir.
+Mahkemece, dava konusu taşınmazın imar uygulaması ile 208 ada 1, 2, 3 ve 4 sayılı parsellere dönüştüğü, satış vaadi sözleşmesine dayanılarak hak iddia edilen yerin 208 ada 3 numaralı imar parseli içerisinde kaldığı, bu parselin de dava tarihinden önce üçüncü şahsa satıldığı belirtilerek husumet yönünden davanın reddine karar verilmiştir.
+Davacı vekilinin temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili karar düzeltme talebinde bulunmuştur.
+Bilindiği üzere, Türk Medeni Kanununun 706 Borçlar Kanununun 213 ve 2644 sayılı Tapu Kanununun 26. maddeleri hilafına tapulu taşınmazların harici veya fiili taksimi ile paylarının mülkiyeti ana taşınmazdan ayrılamaz. Satış vaadi sözleşmesi ile ana taşınmazdan pay satın alan davacının imar nedeniyle
+ifrazen oluşan 208 ada 1, 2, 3 ve 4 sayılı parsellerde de mülkiyet hakkı söz konusudur. Mahkemece, resmi şekilde düzenlenen satış vaadi sözleşmesi gereğince bu parsellerden davacıya pay tesciline karar verilmesi gerekir. Ancak, bu parsellerden 208 ada 1, 2 ve 3 sayılı imar parselleri satış vaadi sözleşmesinin düzenlenmesinden sonra ve dava tarihinden önce üçüncü kişilere tapudan devredilmiş ise de 208 ada 4 sayılı imar parseli tapuda halen satış vaadinde bulunan ... mirasçılarından davalı ... adına kayıtlı bulunmaktadır. Bu durumda imar parsellerinden daha önce düzenleme ortaklık payı da düşüldüğünden davacının her bir parselde satın almış olduğu oranda pay sahibi olduğu gözetilerek halen tapuda mirasçılardan ... adına kayıtlı bulunan 208 ada 4 sayılı imar parselinden bu miktarda payın iptali ile davacı adına tesciline karar vermek gerekirken davanın yazılı şekilde husumet yönünden reddi doğru görülmemiştir.
+Dairemizin onama kararı yanılgıya dayalı olduğundan davacı vekilinin yerinde görülen karar düzeltme itirazlarının kabulü ile hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 16.03.2012 tarihli ve 2012/2850-3852 sayılı onama ilamının KALDIRILARAK, hükmün BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 05.07.2012 tarihinde oybirliğiyle karar verildi.
