@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/16068 E. , 2012/17464 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Tarım Akaryakıt İnş. Ve Nak. San. Ve Tic. Ltd. Şti vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi sıfatıyla) verilen 19.1.2011 gün ve 394-30 sayılı hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı vekili avukat ...'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen dava konusu müstahsil makbuzlarının aslı veya onaylı örneği ile bu müstahsil makbuzlarında sahtecilik yapıldığına ilişkin yürüyen hazırlık soruşturması dosyasının (dava açılmış ise dava dosyasının) celbedilerek dosyası ile birlikte gönderilmek üzere dosyanın MAHALLİNE İADESİNE, 5.7.2012 gününde oybirliğiyle karar verildi.
