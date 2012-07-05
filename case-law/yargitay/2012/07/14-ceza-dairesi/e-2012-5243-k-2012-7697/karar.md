@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5243 E. , 2012/7697 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Gercüş Asliye Ceza Mahkemesinden verilen 15.12.2010 gün ve 2009/85 Esas, 2010/43 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararı ve 6110 sayılı Kanunun 8. maddesi ile değişik Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yargıtay Yüksek 5. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.07.2012. tarihinde oybirliğiyle karar verildi.
