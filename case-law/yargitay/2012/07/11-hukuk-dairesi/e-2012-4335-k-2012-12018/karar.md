@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/4335 E. , 2012/12018 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy 4. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 16.03.2010 tarih ve 2010/6 - 2010/206 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 03.07.2012 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı vekili Av. .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi .... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin konutlarının yapım işini dava dışı Altunbaşlar İnşaat A.Ş.'ne verdiğini ve bu şekilde müvekkilinin inşaatlarının davalı ... şirketine 1995 yılından itibaren İnşaat All Risk sigortası ile sigortalandığını, poliçenin 2002 yılına kadar geçerliliğini koruduğunu, daha sonra yapılan zeyilname ile yeni klozların belirlendiğini, 2001 yılındaki ağır kış nedeniyle binaların cephelerinde hasarlar oluştuğunu, davalıya rizikonun ihbar edilmesine rağmen sigorta bedelinin ödenmediğini ileri sürerek, fazlaya ait haklar saklı kalmak kaydıyla şimdilik 1.500.000.000 TL'nın hasar tarihinden itibaren faizi ile davalıdan tahsiline karar verilmesini talep etmiş, 22.11.2004 tarihli ıslah dilekçesi ile toplam 250.334.000.000 TL'nın faizi ile tahsilini talep etmiştir.
+Davalı vekili, talep edilen hasarların bir kısmının dava tarihi itibariyle zamanaşımına uğradığını, meydana gelen hasarların Genel Şartlar 3. maddesi uyarınca teminat dışı olduğunu savunarak,davanın reddini istemiştir.
+Mahkemece bozma ilamına uyulması sonucu asıl davanın kabulü ile 1.500,00 TL tazminatın 10.06.2006 tarihinden itibaren avans faiz oranları uygulanmak suretiyle hesaplanacak faiziyle birlikte davalıdan tahsiline, ıslah talebiyle açılan davanın ise zamanaşımı nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir edilen 900,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 05.07.2012 tarihinde oybirliğiyle karar verildi.
