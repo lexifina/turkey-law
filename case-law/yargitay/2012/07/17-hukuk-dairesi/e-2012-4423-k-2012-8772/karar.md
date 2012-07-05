@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2012/4423 E. , 2012/8772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... Ereğlisi Sulh Hukuk ve Marmara ... Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava konusu ...adlı sitenin birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel yada parsellerde kat mülkiyeti veya, kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66. Ve 67. Maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tüm maliklerini de gösterir şekilde tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin tapu müdürlüğünden istenilerek dosya içerisine konulmasından ve bu hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra merci tayini incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 05.07.2012 tarihinde oybirliğiyle karar verildi.
