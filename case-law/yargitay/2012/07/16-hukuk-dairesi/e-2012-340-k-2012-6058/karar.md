@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2012/340 E. , 2012/6058 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Çekişmeli ... ada 1 ve ... ada 8 parsel sayılı taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespite dayanak yapılan belgelerinin (tüm tesis ve tedavülleri ile birlikte) ve haritalarının,
+2- Çekişmeli 346 ada 1 parsel sayılı taşınmaza komşu 346 ada 2 ve 3 parsel sayılı taşınmazlar ile aynı adada yer alan ancak dosyadaki krokilerden parsel numarası anlaşılamayan çekişmeli taşınmazın doğu sınırındaki taşınmazın kesinleşme durumunu gösterir şekilde kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte),
+3- Çekişmeli ... ada 8 parsel sayılı taşınmaza komşu ... ada 2, 7, 13 ve 14 parsel sayılı taşınmazlar ile 367 ada 1, 2 ve 3 parsel sayılı taşınmazların kesinleşme durumunu gösterir şekilde kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte),
+4- Çekişmeli 389 ada 45 parsel sayılı taşınmaza komşu 389 ada 38, 39, 40, 41, 46 ve 47 parsel sayılı taşınmazların kesinleşme durumunu gösterir şekilde kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte),
+5- Davacı tarafın dayanağı olan K.Evvel 322 tarih 14, K.Evvel 322 tarih 15, T.Sani 953 tarih 16/12, T.Sani 953 tarih 16/10, numaralı tapu kayıtlarının ilk tesislerinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı (daktilo ya da bilgisayar kullanılması suretiyle çıkartılarak) kayıtlar ile kroki ve haritalarının Tapu Arşiv Daire Başkanlığı ve Mahalli Tapu Müdürlüğünden sorulup getirtilerek dosyasına konulması,
+6- Davacı tarafın dayanağı olan Kangal Asliye Hukuk Mahkemesi'nin 08.10.1953 tarih 1952/191 Esas, 1953/277 Karar sayılı dosyasının,
+7- Çekişmeli ... ada 45 parsel sayılı taşınmazın dayanağı olan 27.12.1967 tarih 397 numaralı tapu kaydının ilk tesisinden itibaren tüm tedavüllerini gösterir şekilde (ayrıntılı daktilo ya da bilgisayar kullanılması suretiyle çıkartılarak) kayıtlar ile kroki ve haritalarının Tapu Arşiv Daire Başkanlığı ve Mahalli Tapu Müdürlüğünden ayrı ayrı sorularak getirtilip dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.07.2012 gününde oybirliğiyle karar verildi.
