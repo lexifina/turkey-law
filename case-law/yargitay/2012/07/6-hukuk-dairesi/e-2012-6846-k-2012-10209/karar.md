@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/6846 E. , 2012/10209 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye-Alacak
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira parasının tahsiline yönelik yapılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
+1- Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre temyiz eden davalının alacağa yönelik temyiz itirazları yerinde değildir.
+2- Davalı vekilinin tahliyeye yönelik temyiz itirazlarına gelince,
+Davacı vekili, davalının 1.12.2006 başlangıç tarihli sözleşme gereğince kiracı olduğunu, kira borcunu ödememesi nedeniyle, davalı hakkında tahliye istemli icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiği gibi yasal sürede borcunu da ödemediğini belirterek, itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesini istemiştir. Davalı, takibe konu kira borcu alacaklı veya vekilinin hesabına ödediğini, icra takibinde hangi ayların kirasının istenildiğinin belirtilmediğini, davanın reddine karar verilmesini savunmuştur.
+Takipte dayanılan ve karara esas alınan 1.12.2006 başlangıç tarihli, beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı vekili, davalı hakkında kira bedelinin tahsili için tahliye istemli icra takibi yapmış, borçluya ör:13 ödeme emri 12.12.2011 tarihinde tebliğ edilmiştir. İhtarlı ödeme emrinde otuz günlük yasal ödeme süresi verilmiştir. İ.İ.K. 269/1 maddesinin göndermesi ile uygulanması gereken B.K.’nun 260. maddesindeki otuz günlük süre beklenilmeden 9.1.2012 tarihinde icra mahkemesinde açılan dava ile tahliye isteminde bulunulmuştur. Bu durumda mahkemece, tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliye yönünden de davanın kabulüne karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Yukarıda (1) No’lu bentte yazılı nedenlerle kararın alacağa ilişkin kısmının ONANMASINA, yukarıda (2) No’lu bentte yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 05.07.2012 tarihinde oybirliğiyle karar verildi.
