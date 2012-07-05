@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/22 E. , 2012/13394 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıcılık suçu nedeniyle:
+Suç tarihi olan 22/07/1999 tarihinden hüküm tarihine kadar 7 yıl 6 aylık olağanüstü zamanaşımı süresi geçtiğinden 765 sayılı TCK.nun 102/4, 104/2 maddeleri gereğince zamanaşımı nedeniyle sanık hakkındaki kamu davasının ortadan kaldırılmasına.
+Resmi belgede sahtecilik suçu nedeniyle: Sanığa isnad olunan eylem 5237 sayılı Yasanın 204/1. maddesi kapsamında kaldığından ve suç tarihi olan 22/07/1999 tarihinden iddianamenin düzenlendiği 08/09/2008 tarihine kadar 5237 sayılı TCK.nun 66/1-e maddesinde düzenlenen 8 yıllık asli zamanaşımı süresi geçtiğinden 5237 sayılı TCK.nun 66/1-e maddesi ve CMK.nun 223/8. maddesi gereğince sanık hakkındaki kamu davasının düşmesine Sanığın UYAP kanalıyla Mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 09.02.2011 tarihinde öldüğü anlaşıldığından, hükmün bu sebeple 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının 5237 sayılı TCK.nun 64/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 05.07.2012 gününde oybirliğiyle karar verildi.
