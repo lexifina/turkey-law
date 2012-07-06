@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/5120 E. , 2012/5333 K.
+
+"İçtihat Metni"
+1-Davalı tarafın dayandığı İslahiye Gezici Görevli Hakimliği'ne ait 1951/187-1952/16 E.K. sayılı tescil ilamı ve tescil haritasının onaylı örneklerinin Tapu Sicil Müdürlüğünden,
+2-Dava konusu 795 parsel sayılı taşınmaza komşu 138 ve 140 parsel sayılı taşınmazlara uygulanan 1937 tarih ve 164 ve 171 tahrir nolu vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Toprak tevzi çalışmaları sırasında davacı ... mirasçılarının tutunduğu 13.07.1951 tarih ve 151 sayılı tapu kaydının dayanağı Toprak Tevzi Komisyonunca düzenlenen belirtmelik tutanağı, haritası, toprak dağıtım cetveli ile tüm eklerinin onaylı örneklerinin İl Özel İdare Müdürlüğünden,
+4-Davalı tarafın dayandığı 02.12.1957 tarih 2 sayılı tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediğinin ve haritası olup olmadığının Tapu Sicil ve Kadastro Müdürlüklerinden sorulup saptanması, varsa haritasının ve revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örnekleri Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.07.2012 gününde oybirliği ile karar verildi.
