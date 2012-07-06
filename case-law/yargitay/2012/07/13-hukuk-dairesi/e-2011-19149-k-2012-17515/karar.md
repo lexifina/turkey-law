@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/19149 E. , 2012/17515 K.
+
+"İçtihat Metni"1-..., 2-..., 3-... vekili avukat ... ile 1-..., 2-... vekili avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 24.5.2011 gün ve 152-215 sayılı hükmün davalı ... avukatınca duruşmalı, davacılar avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılar vekili avukat ... ile davacılar vekili avukat ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz incelemesi yapılabilmesi için gerekli olan ... 2. Asliye Hukuk Mahkemesinin 2011/99 esas nolu dosyası ile davalıların temyiz dilekçesinde ... 7. Ticaret Mahkemesi'nde açıldığı bildirilen senetlerin iptaline ilişkin dava dosyasının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 6.7.2012 gününde oybirliğiyle karar verildi.
