@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/10378 E. , 2012/7781 K.
+
+"İçtihat Metni"
+
+Kötü muamele suçundan sanık ...'in yapılan yargılaması sonunda; denetimli serbestlik tedbirine uymaması nedeni ile mahkûmiyetine ilişkin Tonya Sulh Ceza Mahkemesinden verilen 23.06.2011 gün ve 2010/7 Esas, 2010/93 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kötü muamele suçundan mahkemece 16.12.2010 tarihinde verilen hapis cezasının TCK.nın 50/1-f maddesi uyarınca denetimli serbestlik tedbirine çevrilmesine ilişkin hükmün temyiz edilmeksizin kesinleştiği ardından infaz aşamasında sanığın denetimli serbestlik tedbirine uymaması nedeni ile sanığın hapis cezası ile cezalandırılmasına ilişkin 23.06.2011 tarihli Ek Kararın, 5275 sayılı Kanunun 98 ile 101 ve 101/3. maddeleri uyarınca itirazı mümkün olduğundan O Yer Cumhuriyet Savcısının ile sanığın temyiz istemlerinin itiraz mahiyetinde olduğu kabul edilerek itiraz merciince bir karar verilmesi gerekli olduğundan incelenmeyen dosyanın merciince bir karar verilmesi için mahalline İADESİNE 06.07.2012 tarihinde oybirliğiyle karar verildi.
