@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/9247 E. , 2012/12102 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi’nce verilen 09/05/2012 tarih ve 2012/927 D.İş-2012/935 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen (alacaklı) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen vekili, borçlularca keşide edilen 04/05/2012 vade tarihli bononun vadesi geldiği halde borcun ödenmediğini ileri sürerek ihtiyati haciz kararı verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, Çağlayan Kimya ve İnş. Tic. A.Ş. aleyhine iflasın ertelenmesi davası açıldığı, tedbir kararı uyarınca takip yapılamayacağı gerekçesiyle Çağlayan Kimya ve İnş. Tic. A.Ş. hakkındaki ihtiyati haciz talebinin reddine, diğer borçlular yönünden ihtiyati haciz talebinin kabulüne karar verilmiştir.
+Kararı ihtiyati haciz isteyen vekili temyiz etmiştir.
+Mahkemece, yukarda yazılı gerekçe ile borçlu Çağlayan Kimya ve İnş. Tic. A.Ş. hakkındaki ihtiyati haciz isteminin reddine karar verilmiştir. Oysa, istemin reddine mesnet tedbir kararının mahiyet ve sınırları denetime elverişli biçimde dosyadan anlaşılmadığı gibi mahkeme kararında da, varlığı belirtilen tedbir kararın ihtiyati haciz isteminde bulunmak ve bu konuda karar verilmesi konularında ne gibi bir engel teşkil ettiği açıklanmamıştır. Bu durumda, taraflarca ileri sürülmeyen, dosya içeriği belgelerden de anlaşılamayan bir hususun re'sen nazara alınıp üstelik yeterince gerekçelendirilmeksizin anılan borçlu şirket hakkındaki ihtiyati haciz isteminin reddine karar verilmesi doğru olmamış, ihtiyati haciz isteyen alacaklı vekilinin temyiz itirazının kabulüyle yerel mahkeme kararının alacaklı lehine bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen alacaklı vekilinin temyiz itirazlarının kabulüyle, yerel mahkeme kararının alacaklı lehine BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 06/07/2012 tarihinde oybirliğiyle karar verildi.
