@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15562 E. , 2012/13584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan, dolandırıcılık suçuna teşebbüs
+HÜKÜM : Sanığa atılı suçlardan mahkumiyet
+
+Sanığın, suç üstü yakalandığı olayda ... ismine düzenlenmiş sürücü belgesi ibraz ederek kendisini bu şahıs olarak tanıttığı, emniyetçe işlem yapıldığı sırada gerçek kimliğini beyan ettiği, UYAP sorgulamasından ...'ın gerçek bir şahıs olduğu anlaşıldığından, eylemin 5237 sayılı Türk Ceza Kanunu’nun 268/1. maddesi yollaması ile aynı Yasanın 267. maddesi kapsamında düzenlenen suçu oluşturduğu ve sanığın bu kişi hakkında kovuşturma başlamadan önce polise gerçek kimliğini söylediğinden, aynı Yasanın 269/2. maddesindeki etkin pişmanlık hükümlerinin de uygulanması gerektiği gözetilmeden yazılı şekilde hüküm kurulması ceza miktarı itibariyle sonuca etkili görülmediğinden bozma nedeni yapılmamış ve adli emanetin 2012/23 sırasında kayıtlı suça konu belgeler hakkında mahallinde karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip yüklenen suçların sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebebin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın erteleme hükmünün uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09.07.2012 gününde oybirliği ile karar verildi.
