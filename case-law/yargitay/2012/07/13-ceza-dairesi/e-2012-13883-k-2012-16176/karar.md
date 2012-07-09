@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/13883 E. , 2012/16176 K.
+
+"İçtihat Metni"
+
+Hırsızlık ve konut dokunulmazlığının ihlali suçlarından sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 142/1-b, 116/1. maddeleri uyarınca 1 yıl hapis, 6 ay hapis cezaları ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair, ... 1. Asliye Ceza Mahkemesinin 31/10/2008 tarihli ve 2008/235-1084 sayılı kararına karşı, Adalet Bakanlığı'nın 09.05.2012 gün ve 2012/8132/27479 sayılı Kanun Yararına Bozma isteminde bulunulduğundan bu işe ait dava dosyasıın Yargıtay Cumhuriyet Başsavcılığı'nın 22.05.2012 tarih ve 2012/132579 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Sanığın ... 1. Asliye Ceza Mahkemesinin 1999/172 esas, 2011/243 sayılı kararı nedeniyle sanığın sabıkalı olduğunun anlaşılması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi 6. fıkrasının alt bentlerinde sayılan hallerin birlikte bulunması halinde hükmün açıklanmasının geri bırakılmasına karar verilebileceği, anılan fıkranın (a) bendinde yer alan “Sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması” şartının somut olayda gerçekleşmediği gözetilmeden yazılı şekilde hüküm kurulmasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun Yararına Bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile ... 1. Asliye Ceza Mahkemesinin 31.10.2008 tarihli ve 2008/235-1084 sayılı kararın 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı Yasanın 309/4-a madde ve fıkrası uyarınca sonraki işlemlerin yerinde yapılmasına 09.07.2012 tarihinde karar verildi.
