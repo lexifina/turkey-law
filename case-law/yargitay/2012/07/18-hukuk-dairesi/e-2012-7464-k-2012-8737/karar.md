@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7464 E. , 2012/8737 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kısıtlı ...'ya ait taşınmaz hisselerinin satışına izin verilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Davacı vasi, kısıtlı oğlu ...'ya ait taşınmazdaki payının satışına izin verilmesini istemiş, mahkemece davanın kabulüne karar verilmiş, hüküm ilgili ... vekili tarafından temyiz edilmiştir.
+Türk Medeni Kanunu'nun 396. maddesine göre vesayet organları, vesayet daireleri ile vasi ve kayyımlardır. Aynı yasanın 397. maddesi uyarınca kamu vesayeti, vesayet makamı ve denetim makamından oluşan vesayet daireleri tarafından yürütülür. Vesayet makamı sulh mahkemesi, denetim makamı asliye mahkemesidir. Türk Medeni Kanunu'nun 461. maddesi; vesayet organı olan vasinin eylem ve işlemlerine karşı vesayet makamına, vesayet makamının vesayetin yönetimi ile ilgili olarak aldığı kararlara karşı, tebliğ gününden başlayarak on gün içinde denetim makamına itiraz edilebileceğini, 488. maddesi de denetim makamınca itirazın gerektiğinde duruşma yapılarak karara bağlanacağı hükme bağlanmıştır. Somut olayda kısıtlıya ait taşınmaz hissesinin satışına izin verilmesi vesayetin yürütülmesiyle ilgili olup vesayet makamının bu nitelikteki kararlarına karşı temyiz yoluna başvurulamaz. Şu halde, vesayet makamının, vesayetin yürütülmesiyle ilgili almış olduğu kararlar, itirazı kabil kararlardan olup, itirazı inceleme görevi denetim makamına ait olmakla, denetim makamınca gereği yapılmak üzere dosyanın mahalline İADESİNE, 09.07.2012 gününde oybirliğiyle karar verildi. 09.07.2012 gününde oybirliğiyle karar verildi.
