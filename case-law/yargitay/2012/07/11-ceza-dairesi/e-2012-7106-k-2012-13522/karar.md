@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/7106 E. , 2012/13522 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1.Sanıklar ... ve ...'ın üzerlerine atılı nitelikli dolandırıcılık suçlarından beraat kararı
+2.Sanık ... hakkında resmi belgede sahtecilik suçundan beraat kararı
+
+Sanıklar ... ve ... hakkında “nitelikli dolandırıcılık” suçundan, sanık ... hakkında ise “resmi belgede sahtecilik” suçlarından beraatlerine ilişkin karara yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Sahteliği iddia olunan suça konu yeşil kartı düzenleme ve kullanmanın suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355 ve 356. maddesinde tanımlanan suça uyduğu cihetle; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Kanunun 9. maddeleri hükmü karşısında; sanıklar ... ve ...'a yüklenen "nitelikli dolandırıcılık" ve değişen suç vasfına göre sanık ...'e yüklenen “şehadetnamede sahtecilik” suçlarının kanunda gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, sanıkların sorgularının yapıldığı 09.07.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 09.07.2012 gününde oybirliğiyle karar verildi.
