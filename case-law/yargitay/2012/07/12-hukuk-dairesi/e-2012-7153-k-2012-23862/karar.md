@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/7153 E. , 2012/23862 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Üsküdar 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/01/2012
+NUMARASI : 2011/787-2012/8
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonolara dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlu B.. G..'e örnek 10 numaralı ödeme emrinin tebliği üzerine adı geçen vekilinin yasal sürede icra mahkemesine yaptığı başvuruda, bonoların anaokulu ve çocuk kulübü olarak faaliyet gösteren okulun devri nedeniyle verildiğini, sözleşmeye istinaden verilen bonoların kayıtsız şartsız borç ikrarını içermediğini ileri sürerek takibin iptalini talep ettiği görülmektedir.
+Taraflar arasında düzenlenen 26.02.2011 tarihli "devir sözleşmesi"ne göre anaokulunun 01.03.2011 tarihinde devredildiği, toplam 30.000,00 TL ödeme planına göre ödeneceği, senetlerden herhangi biri vade tarihinden itibaren 1 hafta içerisinde ödenmezse, B. G..'e icra takibi başlatılabileceğinin kararlaştırıldığı görülmektedir. Alacaklı ve borçlunun beyanları ve anılan sözleşmenin içeriği dikkate alındığında takip dayanağı bonoların teminat olarak değil, satış bedelinin ödenmesi amacıyla, ödeme aracı olarak verildiğinin kabulü gerekir. Bu durum karşısında takip dayanağı bonoların kayıtsız ve şartsız muayyen bir borç ikrarını içerdiği, tahsilinin herhangi bir koşula bağlanmadığı, teminat niteliğinin bulunmadığı, dolayısıyla TTK.nun 688. maddesine uygun şekilde düzenlendiği anlaşıldığından alacaklının kambiyo senetlerine mahsus yolla takip yapmasında bir usulsüzlük bulunmamaktadır.
+Öte yandan İİK.nun 170/a-son maddesinde; "her ne suretle olursa olsun, ... borç kısmen veya tamamen kabul edilmiş ise takip dayanağı belgenin kambiyo senedi vasfını taşımadığı nedeni ile takibin iptal edilemeyeceği" hükmüne yer verilmiştir. Somut olayda borçlu, icra mahkemesine başvurusunun (1) nolu bendinde borcu kısmen kabul ederek senetlere karşılık 8.000,00 TL ödendiğini de ileri sürmüş bulunduğundan İİK'nun 170/a maddesinin olayda uygulanması mümkün değildir.
+O halde mahkemece, şikayetin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/07/2012 gününde oybirliğiyle karar verildi.
