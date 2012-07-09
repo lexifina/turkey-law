@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2011/18361 E. , 2012/14011 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 7/2 ve 5252 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Yasanın 9/3. maddeleriyle Yargıtay İçtihadı Birleştirme Kurulu'nun 23.02.1938 günlü 1937/23-1938/9 sayılı, Yargıtay Ceza Genel Kurulu'nun 25.05.1999 günlü 133/142 sayılı kararları ışığında, somut olayla ilgili sanığın eylemine uyan 765 sayılı TCK.nun 493/1,102/3 ve 104/2. maddeleriyle 5237 sayılı TCY'nın 142/1-b, 66/1-e, 66/2, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucunda; zamanaşımı hükümleri yönünden 5237 sayılı Yasa hükümlerinin sanık yararına bulunduğunun anlaşılmasıyla yapılan incelemede;
+
+Suç tarihi itibariyle 12-15 yaş grubunda bulunan sanığın eylemine uyan 5237 sayılı TCK.nun 142/1-b maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 66/1-e, 67/4, 66/2. maddelerinde belirtilen 6 yıllık kesintili dava zamanaşımının suç tarihi olan 24.11.2003 günü ile inceleme tarihi arasında geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanık ... savunmanının ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 09/07/2012 tarihinde oybirliğiyle karar verildi.
