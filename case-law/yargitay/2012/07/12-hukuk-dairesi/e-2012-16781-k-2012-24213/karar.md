@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2012/16781 E. , 2012/24213 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 1. İcra Hukuk Mahkemesi
+TARİHİ : 31/10/2011
+NUMARASI : 2011/1294-2011/1564
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu M.. G,, aleyhinde kambiyo senetlerine mahsus haciz yoluyla icra takibi yapıldığı 24.07.2003 tarihinde adına kayıtlı taşınmazın tapu kaydına icrai haciz konulduğu, şikayetçinin ise 08.08.2011 tarihinde yapılan ihalenin feshi istemiyle icra mahkemesine başvurduğu anlaşılmıştır.
+İİK. nun 106 ve 110. maddeleri uyarınca haczedilen taşınmazın iki yıl içinde satışının istenmemesi halinde haciz düşer.
+Somut olayda, taşınmazın tapu kaydı üzerine 24.07.2003 tarihinde icrai haciz konulduğu, alacaklı vekilinin 18.07.2005 tarihinde iki yıllık yasal süre dolmadan satış istediği, bu talebin icra müdürlüğünce kıymet taktiri yapılmadığı nedeniyle reddedildiği, alacaklı vekilinin 03.01.2008 tarihinde yeniden satış istediği, icra müdürlüğünce aynı gün satışa karar verildiği, icra mahkemesince satışın durdurulmasına karar verilmesi üzerine, alacaklı vekilinin 16.07.2008 tarihli satış talebinin yeniden kıymet taktiri yapılması gerektiği gerekçesiyle icra müdürlüğünce reddedildiği, 18.08.2009 tarihli satış talebinin de aynı gerekçelerle reddedildiği, 12.07.2010 tarihinde satış istendiği ve en son 08.06.2011 tarihli satış talebi doğrultusunda ihalenin yapıldığı görülmektedir.
+İİK.nun 106.maddesinde sürenin duracağı durumlar tahdidi olarak sayılmıştır. Sürenin durması durumunda, satış talebinin reddi ya da ihalenin alıcı çıkmaması nedeniyle düşmesi ya da feshedilmesi halinde düşme veya fesih kararının kesinleştiği tarihten sonra kalan süre kaldığı yerden işlemeye devam eder. Zamanaşımının kesilmesinde olduğu gibi yeni bir süre işlemeye başlamaz. Taşınmaz kıymet takdirine dair istem ve muameleler satıştan önceki satışa hazırlık mahiyetinde birer muamele olup açıkça satış talebi olmadıkça İİK. nun 106.maddesindeki süreyi durdurmaz(HGK. nun 17.5.1989 tarih 1989/12-266 E-1989/368 K sayıl kararı).
+Buna göre alacaklı tarafından icra müdürünün satış taleplerini reddine dair kararları da icra mahkemesine şikayet yoluyla iptal ettirilmediğine göre haciz tarihinden sonra İİK.nun 106.maddesinde öngörülen iki yıllık süre geçmiş olduğunda, satış tarihinden önce gayrimenkul üzerindeki haciz, İİK. nun 110.maddesi uyarınca kalkmıştır.
+O halde mahkemece açıklanan nedenle ihalenin feshine karar verilmesi yerine yazılı gerekçeyle istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.07.2012 gününde oybirliğiyle karar verildi.
