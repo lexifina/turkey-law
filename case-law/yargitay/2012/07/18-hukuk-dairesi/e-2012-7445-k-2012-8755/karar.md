@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7445 E. , 2012/8755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ile taşınmaz malın ve üzerinde kurulacak irtifakın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'ye mahkeme kararı ve temyiz dilekçesi tebliği Tebligat Yasası'nın 35. maddesine göre tebliğ edilmiş ise de, bu maddeye göre tebligat yapılabilmesi için evrakın teslim edildiği muhtarın isim ve imzasının tebligat evrakına yazılması koşuluna bağlıdır. Adı geçen davalıya yapılan tebligat evrakında, evrakın teslim edildiği muhtarın isim ve imzası bulunmadığından bu koşul gerçekleşmemiş olup, mahkeme kararının ve temyiz dilekçesinin tebliğ işlemi geçerli değildir. Bu nedenle adı geçen davalının tebligata yarar açık adresi ilgili kurumlardan ve zabıta vasıtasıyla sıkı bir şekilde araştırılıp 7201 sayılı Tebligat Yasası ile bu Yasa'nın 6099 sayılı Yasa ile değişik hükümleri ve ilgili Tüzük hükümlerine uygun bir şekilde mahkeme kararının tebliği sağlanıp temyiz süresinin beklenmesinden ve belirtilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden,
+2-Bilirkişi kurulunca değerlendirmeye esas alınan kapama zeytinin 2009 ve 2010 yılları itibarıyla kuru ve sulu şartlarda dekar başına ortalama verimi, kilogram başına ortalama toptan satış fiyatı ve dekar başına üretim giderine (kalem kalem gösterir şekilde) ilişkin veri listesinin gıda, tarım ve hayvancılık il müdürlüğünden getirtilip dosya içerisine konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.07.2012 gününde oybirliğiyle karar verildi.
