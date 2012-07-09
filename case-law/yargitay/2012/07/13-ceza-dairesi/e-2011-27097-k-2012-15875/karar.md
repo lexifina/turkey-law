@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2011/27097 E. , 2012/15875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasa Mahkemesi’nin 07.10.2009 günlü RG’ de yayınlanan, 2006/65 esas ve 2009/114 karar sayılı, 1412 sayılı CMUK’nun 305. maddesinin 2. fıkrasının 1. bendine ilişkin iptal kararının 07.10.2010 tarihinde yürürlüğe girdiği, bu itibarla anılan tarihe kadar 5237 sayılı TCK’nın 50 ve 52. maddeleriyle, 1412 sayılı CMUK’nun 305. maddesinin 2. fıkrasının 1. bendi uyarınca; Doğrudan verilen 2.000 (dahil) TL’ye kadar adli para cezaları ile 5237 sayılı TCK’nın 50. maddesi uyarınca hapisten çevrilen 2.000 (dahil) TL’ye kadar adli para cezalarının kesin olduğu da gözetildiğinde;
+... 1. Asliye Ceza Mahkemesi'nin 31.03.2008 tarih 2007/411 esas ve 2008/231 karar sayılı kararı ile hükmolunan cezanın miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesiyle değişik 1412 sayılı CMUK’nun 305/1. maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından, sanıklar ... ve ... müdafiinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE, ... 1. Asliye Ceza Mahkemesi'nin 03.04.2008 tarih 2007/411 esas ve 2008/231 karar sayılı ek kararı ile sanıklar ... ve ... müdafiinin temyiz isteminin sonuç ceza kesinlik sınırını aşmadığından reddine dair kararının tebliğnameye aykırı olarak ONANMASINA, 09.07.2012 gününde oybirliğiyle karar verildi.
