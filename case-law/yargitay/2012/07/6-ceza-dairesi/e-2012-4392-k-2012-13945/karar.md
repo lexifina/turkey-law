@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2012/4392 E. , 2012/13945 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanığın adli sicil kaydındaki yağma suçundan verilen cezanın infaz edilip edilmediği; yerine getirilmiş ise, infaz tarihi araştırılıp,denetime olanak sağlaması bakımından bu ilamın onaylı örneği dosyaya getirilerek sonucuna göre 5237 sayılı Yasanın 58/6-7. maddesinin değerlendirilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre sanık ... ve savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 09.07.2012 tarihinde oy birliğiyle karar verildi.
