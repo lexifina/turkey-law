@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/3078 E. , 2012/7946 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti suçundan sanıklar ..., ..., ... ... ve ... ...'ın yapılan yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle Adana 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Adana 1. Ağır Ceza Mahkemesi'nin 2011/370 Esas sayılı dava dosyası ile Adana 2. Ağır Ceza Mahkemesi'nin 2011/154 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, iddianame tarihlerine göre davanın Adana 2. Ağır Ceza Mahkemesi'nin 2011/154 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09/07/2012 tarihinde oybirliğiyle karar verildi.
