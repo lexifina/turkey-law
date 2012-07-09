@@ -1,0 +1,4 @@
+1. Ceza Dairesi 2012/3746 E. , 2012/5642 K.
+
+"İçtihat Metni"TÜRK MİLLETİ ADINA
+"Kasten Öldürme ve Kasten Öldürmeye Yardım " suçlarından sanıklar ..., ..., ... ve ... ... 'ın hükümlülüğüne ilişkin ... 6. Ağır Ceza Mahkemesinin 10.2.2011 tarih, 2010/426 Esas,2011/26 Karar sayılı hükmünün sanıklar müdafiileri, katılanlar vekili ve C.Savcısınca temyiz edilmesi üzerine Dairemizce yapılan inceleme sonunda 16.5.2012 gün ve 2011/6183 E.20 12/4003 K. sayı ile Sanıklar , ... ve ... hakkında kasten öldürme suçu yönünden verilen kararın B bendinin son kısmında "BOZULMASINA" yerine sehven " ONANMASINA" ibaresinin yazılmış olduğunun anlaşılması nedeniyle, ilamın ilgili bölümündeki "ONANMASINA" ibaresi çıkartılarak yerine "BOZULMASINA" ibaresi eklenmek suretiyle yazıma ilişkin maddi hatanın DÜZELTİLMESİNE, ilamdaki sair yönlerin aynen korunmasına, 09/07/2012 tarihinde oybirliği ile karar verildi.
