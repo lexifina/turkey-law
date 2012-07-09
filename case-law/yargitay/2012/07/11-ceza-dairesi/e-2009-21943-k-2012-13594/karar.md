@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/21943 E. , 2012/13594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1- ... hakkındaki davanın 5237 sayılı Kanunun 64/1. maddesi uyarınca düşürülmesi 2- ... ve ... için; Mahkumiyet 3- ... ve ... için; Mahkumiyet
+
+I- Katılan vekilinin sanık ... hakkındaki karara yönelik temyiz itirazlarının incelenmesinde;
+Katılan vekili, temyiz dilekçesinde sanık olarak ... ismini de belirtmiş ise de, mahkemenin bozmadan önceki 20.09.2007 tarih ve 2005/261 E. 2007/519 K. sayılı ilamı ile vefat eden sanık ... hakkındaki kamu davasının 5237 sayılı TCK’nun 64/1. maddesi uyarınca düşürülmesine karar verildiği ve bu kararında temyiz edilmeksizin kesinleştiği anlaşılmakla; sanık ... hakkında yeniden verilen karar hukuken geçersiz olduğundan katılan vekilinin vaki temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Sanıklar ..., ..., ..., ... haklarındaki karara yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; bozma üzerine yapılan yargılamada sanıklara yüklenen “vergi usul kanununa muhalefet” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği iddia olunan tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.07.2012 gününde oybirliği ile karar verildi.
