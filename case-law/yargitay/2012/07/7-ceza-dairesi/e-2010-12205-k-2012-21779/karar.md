@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/12205 E. , 2012/21779 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5846 sayılı yasanın 75/son maddesindeki özel tekerrür kuralının, hükümden önce 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 23.01.2008 gün ve 5728 sayılı yasanın 140.maddesi ile değişik 5846 sayılı yasının 75.maddesindeki yeni düzenlemede yer almadığından, mükerrirlere özgü infaz rejiminin uygulanıp uygulanamayacağı hususunda mahkemesince yeniden bir değerlendirilme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 09.07.2012 gününde oybirliğiyle karar verildi.
