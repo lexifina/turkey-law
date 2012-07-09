@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2012/16820 E. , 2012/23886 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 1. İcra Hukuk Mahkemesi
+TARİHİ : 01/07/2011
+NUMARASI : 2011/679-2011/710
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun’un 48. maddesinde açıklandığı gibi, icra takibinde bulunan yabancı gerçek ve tüzel kişiler, yargılama ve takip giderleri ile karşı tarafın zarar ve ziyanını karşılamak üzere mahkemenin belirleyeceği teminatı göstermek zorundadır. Hukuk Usulü Muhakemeleri Kanununun 97.maddesi uyarınca ise; “Türkiye'de Kanunu Medeni mucibince ikametgahı olmıyan müddei veya davaya müdahale eden kimse diğer tarafın muhtemel zarar ve ziyaniyle masarifi muhakemesine mukabil 96 ncı madde mucibince teminat göstermeğe mecburdur.” düzenlemesi yer almaktadır. Anılan maddelerde öngörülen teminat hususu takip yapmanın ön koşulu olup, mahkemece re’sen gözetilmelidir.
+Mahkeme dava veya takibin niteliğine ve duruma göre davacıyı, davaya katılanı veya takip isteğinde bulunanı karşılıklılık esasına göre teminat göstermekten muaf tutabilir. Yasada öngörülen (mahkeme) teriminin icra takipleri için (icra dairesi olarak) anlaşılması gereklidir. HUMK.’nun 97 ve MÖHUK.’nun 48. madde hükümleri gereğince icra takibi yapan yabancı kişilerin yargılama ve takip giderleriyle karşı tarafın zarar ve ziyanını karşılamak üzere bir teminat göstermek zorunda olduğu ve bu hususun takip yapmanın ön koşulu olup, Mahkemece re’sen gözetilmesi zorunludur.
+Yabancı alacaklının Türkiye’de icra takibi yapabilmesi için teminat gösterme yükümlülüğünün istisnası MÖHUK. nun 48/2. maddesinde belirtildiği üzere alacaklının tabiiyetinde bulunduğu ülke ile Türkiye arasında karşılıklılık esasına göre çok taraflı veya ikili anlaşmalarla yahut fiili mütekabiliyet esasına göre bir muafiyet bulunmasıdır.
+İcra takibini yapan alacaklı, Birleşik Arap Emirlikleri uyrukludur. Bu nedenle, mahkemece alacaklının tabiiyetinde bulunduğu Birleşik Arap Emirlikleri ile Türkiye arasında karşılıklılık esasına göre çok taraflı veya ikili anlaşmalarla yahut fiili mütekabiliyet esasına göre bir muafiyet olup olmadığı araştırıldıktan sonra yok ise alacaklının teminat yatırması gerektiğine karar verilmesi gerekirken, anılan hususun göz ardı edilerek eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366 ve HUMK.nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.07.2012 gününde oybirliğiyle karar verildi.
