@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/6100 E. , 2012/8978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, haksız temlikin iptali istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalının ... Spor Kulübü Derneğinin eski yönetim kurulu başkanı olduğunu, davalının davacı kulüpten alacağını tahsil etmek amacıyla kulüp yönetim kurulunun 13.04.2009 tarihli 52,53,54 sayılı kararları ile kulübün Türkiye Futbol Federasyonu nezdindeki alacaklarının nakline karar verildiğini, davalının Türkiye Futbol Federasyonundan temlikten fazla miktarda alacak tahsil ettiğini bu nedenle davacı dernek yönetim kurulunun alacağın temlikine ilişkin 13.04.2009 tarihli 52, 53, 54 sayılı kararların iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Türk Medeni Kanununun 73. maddesinde, derneğin nihai kararlarının en yetkili organ olan genel kurul tarafından verileceği, 83. maddesinin 2. fıkrasında ise derneğin diğer organ kararlarına karşı dernek içi denetim yolları tüketilmedikçe iptal davası açılamayacağı hükme bağlanmış olup, genel kurulun onayı olmayan yönetim veya disiplin kurulu kararlarının derneğin denetim yolları tüketilmiş kararları olarak kabul edilemez.
+Somut olaya gelince; davacı dernek, kendi yönetim kurulunun 13.04.2009 tarihli 52,53,54 sayılı kararlarının iptalini istemiş ise de, kendi kararlarının değiştirilmesi yönünde yönetim kurulunda her zaman yeni bir karar alabileceği gibi, bu konunun dernek genel kurulunda görüşülmesini sağlayabileceğinden, davacı derneğin genel kurulunda da bu konuda alınmış bir karar bulunmadığından ve davacının dava açmakta hukuki yararı da olmadığı anlaşıldığından, davanın reddine karar verilmesi gerekirken kabulü doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 10.07.2012 gününde oybirliğiyle karar verildi.
