@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2012/2970 E. , 2012/8603 K.
+
+"İçtihat Metni"
+MAHKEMESİ : FETHİYE 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 30/03/2011
+NUMARASI : 2003/845-2011/548
+
+Yanlar arasında görülen tapu iptali, tescil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekilince yasal süre içerisinde temyiz edilmiş olmakla, duruşma günü olarak saptanan 10.07.2012 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat geldi, davetiye tebliğine rağmen temyiz edilenler vekili Avukat gelmedi, yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkin olup, Mahkemece, miras bırakanın, çekişme konusu taşınmazları satış göstermek suretiyle davalıya yaptığı temlikin 1.4.1974 tarih 1/2 sayılı İçtihadı Birleştirme Kararı uyarınca mirasçılardan mal kaçırmak amaçlı ve muvazaalı olduğu belirlenerek, davanın kabulüne karar verilmiş olmasında bir isabetsizlik yoktur. Davalının, bu yöne ilişkin temyiz itirazları yerinde değildir. Reddiyle aleyhindeki hükmün bu yönden ONANMASINA,
+Ancak, mahkemece çekişme konusu araç devrine ilişkin işlemin iptali isteği yönünden davanın reddine karar verildiğine göre, reddedilen araç bedeli üzerinden davalı yararına nispi vekalet ücreti tayini ile tarafların kazandıkları ve kaybettikleri oran dahilinde yargılama giderlerinden sorumlu tutulmalarına karar verilmesi gerekirken, bu husus gözetilmeksizin yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Davalının bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan nedene hasren (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 21.12.2011 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden vekili için 900.00.-TL. duruşma avukatlık parasının temyiz edilenlerden alınmasına, 10.07.2012 tarihinde oybirliğiyle karar verildi.
