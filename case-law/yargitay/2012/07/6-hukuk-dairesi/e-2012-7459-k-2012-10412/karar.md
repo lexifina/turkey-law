@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/7459 E. , 2012/10412 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Önceki geri çevirme kararımız uyarınca davalılar “..., ... ve ...'ın” nüfus kayıtlarının olmadığı bildirilmiş ise de,geri çevirme kararının gerekleri bu kez titizlikle yerine getirilerek adı geçen davalıların tapu kaydındaki ya da mirasçılık belgelerindeki kimlik bilgileri ile öncelikle nüfus müdürlüğünden nüfus kayıtları, TC. kimlik numaraları ve adres kayıt sistemindeki adresleri titizlikle belirlenmelidir.
+11.01.2011 tarihinde kabul edilen 6099 sayılı Kanun ile adres kayıt sistemi esas alınarak 7201 sayılı Tebligat Kanununda bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9.maddesi ile değiştirilen 7201 sayılı Tebligat Kanununun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." Bu düzenleme uyarınca davalılar ..., ... ve ...'ın adres kayıt sistemindeki adresi araştırılmalı, tespit edildiği takdirde hükmün öncelikle bu adreste tebliği, tespit edilemediği takdirde ise Yasa maddesinde belirtildiği şekilde işlem yapıldıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10.07.2012 gününde oybirliğiyle karar verildi.
