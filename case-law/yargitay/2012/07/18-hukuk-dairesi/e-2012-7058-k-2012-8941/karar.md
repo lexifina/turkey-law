@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7058 E. , 2012/8941 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava ve birleşen dava dilekçesinde, 16.05.2009 günlü kat malikleri kurulu kararlarının ve yönetici seçiminin iptali ile yönetici atanması istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde ve birleşen davada, 16.05.2009 tarihli kat malikleri kurulu toplantısının ve bu toplantıda alınan kararların iptali istenilmiş, mahkemece davanın kısmen kabulü ile yönetici seçimine dair olan kararın iptaline, diğer kararların iptaline yer olmadığına, kat maliklerinin daha sonra yapılan toplantılarda yönetici seçimi konusunda anlaşamadıkları ve yönetici seçemedikleri gerekçesiyle apartmana yönetici atanmasına karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dosyada bulunan anataşınmazın yönetim planının 21. maddesine göre kat malikleri kurulunun her yıl Ocak ayının içinde veya en geç Şubat ayının onuncu gününde toplanacağı belirtilmiştir. Buna göre iptali istenen 16.05.2009 günlü toplantının olağanüstü toplantı niteliğinde olduğunda kuşku bulunmamaktadır. 634 Sayılı Kat Mülkiyeti Yasası'nın 29. maddesinin ikinci fıkrasına göre önemli bir sebebin çıkması halinde yöneticinin veya denetçinin veya kat maliklerinden üçte birinin istemi üzerine ve toplantı için istenilen tarihten en az 15 gün önce bütün kat maliklerine imzalattırılacak bir çağrı veya taahhütlü mektupla, toplantı sebebi de bildirilmek şartıyla kat malikleri kurulu her zaman toplanabilir. İptali istenen kat malikleri kurulu toplantısı için davacılara yapılan çağrıya ilişkin belgenin sunulamadığı, bu nedenle çağrının yapılmamış olduğunun kabulünün gerektiği, 15 gün önceden bildirim şartına uyulmadığı böylelikle yasanın öngördüğü koşulların yerine getirilmediği anlaşıldığından mahkemece istem gibi sözü edilen toplantının ve alınan tüm kararların iptaline karar verilmesi gerekirken, yerinde görülmeyen gerekçe ile davanın kısmen reddi yolunda hüküm kurulmuş olması,
+2-İptali istenen ve kısmen iptaline karar verilen toplantı 16.05.2009 tarihli kat malikleri kurulu toplantısı olduğu halde hükümde maddi hata sonucu bu tarihin 16.05.2011 olarak yazılması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 10.07.2012 gününde oybirliğiyle karar verildi.
