@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Genel Kurulu",
+  "chamber_as_listed": "Ceza Genel Kurulu",
+  "esas_no": "2012/574",
+  "karar_no": "2012/1182",
+  "decision_date": "2012-07-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=469374200",
+  "source_id": "469374200",
+  "source_sha256": "3011f0fdc8706bd392a92a94c8d6d9255ab89f393654b657b609f059f710f2b3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:469374200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
