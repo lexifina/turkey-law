@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/12341 E. , 2012/15993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulu'nun dairemizce de benimsenen 12.03.1990 gün ve 1990/8-3-70, 09.10.2007 gün ve 2007/11-44-200 sayılı kararlarında vurgulandığı gibi, bir olayın açıklanması sırasında başka bir hadiseden söz edilmesi o hadise hakkında da dava açıldığını göstermeyeceği ve dava konusu yapılan eylemin açıklıkla ve bağımsız olarak gösterilmesi gerektiği, buna karşılık sanık hakkında düzenlenen 08.05.2006 tarihli iddianamede suçun “hırsızlık” olarak gösterildiği, “geceleyin işyeri dokunulmazlığını ihlal” suçundan açılmış bir davanın bulunmadığı ve bu hususta iddianame ile dava açtırılmaksızın yargılamaya devamla yazılı şekilde hüküm tesis edilmesi suretiyle 5271 sayılı CMK'nın 225. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle kısmen isteme uygun kısmen de isteme aykırı olarak BOZULMASINA,
+B- Hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Olay tarihinde güneşin saat 16.13'te batıp 06.57’de doğduğu ve müştekinin işyerini saat 20.00 sıralarında kapatıp sabah saat 07.00’de işyerini açmaya geldiğini söylemesi karşısında; işyerinden hırsızlığın gece vakti gerçekleştirildiğinin belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereğince hırsızlık eyleminin gündüzün işlendiğinin kabulü gerekirken, 5237 sayılı TCK'nın 143. maddesi gereğince artırım yapılarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık hakkında “5237 sayılı TCK'nın 143. maddesinin uygulanmasına” ilişkin bölümün çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.07.2012 tarihinde oybirliğiyle karar verildi.
