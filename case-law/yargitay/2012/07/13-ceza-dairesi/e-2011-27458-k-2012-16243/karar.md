@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/27458 E. , 2012/16243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+04/02/2009 tarihli kararla işten el çekildikten sonra karar bozulmadan yeniden esasa ilişkin karar veremeyeceğinden 09/12/2009 tarihli karar yok hükmünde sayılarak, 04/02/2009 tarihli kararda yasa yoluna başvuru konusunda, T.C. Anayasası’nın 40/2, 5271 sayılı CMK’nın 34/2 ve 232/6. maddelerinde öngörülen yöntemlere uygun olarak gerekli açıklama ve uyarıların bulunmadığı ve bu nedenle hükümlü ...'ın 04/01/2010 tarihli temyiz isteminin isteminin süresinde olduğu ve 04/02/2009 tarihli karara yönelik olduğu kabul edilerek 04/02/2009 tarihli hükme yönelik yapılan incelemede;
+04/02/2009 tarihli hüküm duruşmasının yapıldığı duruşma tutanağının ilk sayfasında katip imzasının bulunmaması mahallinde giderilebilir eksiklik olarak kabul edilmiş,
+5252 sayılı Yasanın 9/3. maddesindeki 'lehe olan yasa önceki ve sonraki kanunların ilgili bütün hükümleri olaya ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması ile belirlenir' hükmü karşısında lehe olan 765 sayılı TCK ve 647 sayılı Yasanın ilgili bütün hükümlerinin uygulanması yerine 5237 sayılı yasanın 53. maddesinin de uygulanarak yazılı şekilde karma uygulama yapılması,
+Bozmayı gerektirmiş, hükümlü ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘TCK’nun 53/1. maddesinin uygulanmasına’’ ilişkin bölüm çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/07/2012 tarihinde oybirliğiyle karar verildi.
