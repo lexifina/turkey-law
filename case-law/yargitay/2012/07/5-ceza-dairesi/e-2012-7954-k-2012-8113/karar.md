@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7954 E. , 2012/8113 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 3. Ağır Ceza Mahkemesinin 2012/165 Esas sayılı dava dosyası ile, ... 2. Ağır Ceza Mahkemesinin 2012/134 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/07/2012 tarihinde oybirliğiyle karar verildi.
