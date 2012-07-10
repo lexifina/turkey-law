@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/5120 E. , 2012/13645 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıkların, resmi belgede sahtecilik suçu yönünden, beraat,
+Dolandırıcılık suçu yönünden 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca davaların düşürülmesi
+
+1-Katılan vekilinin, sanıklar hakkında "dolandırıcılık" suçundan kurulan zamanaşımı nedeniyle düşme hükmüne yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "dolandırıcılık" suçunun yasadaki cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/3 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanıklar ..., ... ve ... müdafilerinin “resmi belgede sahtecilik” suçundan kurulan beraat hükmü nedeniyle vekâlet ücretiyle sınırlı olarak temyiz isteminde bulundukları anlaşılmakla, sanıklar müdafileri ve katılan vekilinin beraat hükmüne yönelen temyiz itirazlarının incelenmesinde,
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun olarak gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1136 sayılı Kanun’un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekili ile sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan hüküm fıkrasına; “sanıklar ..., ... ve ...'ın kendilerini vekil ile temsil ettirdikleri anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre 2.000 TL vekalet ücretinin hazineden alınarak adı geçen sanıklara verilmesine” fıkrasının eklenmesi suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 10/07/2012 gününde oybirliğiyle karar verildi.
