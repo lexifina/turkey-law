@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/8452 E. , 2012/10404 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, tahliye konusuz kaldığından karar verilmesine yer olmadığına, itirazın 2.916,67.-TL üzerinden kaldırılmasına karar verilmesi üzerine karar davalı tarafından alacağa yönelik olarak temyiz edilmiştir.
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle 4.420.-TL’yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 10.07.2012 tarihinde oybirliğiyle karar verildi.
