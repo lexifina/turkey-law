@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/207 E. , 2012/7953 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; söz atma suçundan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 25.02.2011 tarih ve 2009/183 Esas, 2011/27 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan oluşa ve kabule uygun söz atma suçuna ilişkin 765 sayılı TCK.nın 421/1. madde ve cümlesinde öngörülen cezanın üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilaveli zamanaşımı süresine tâbi olduğu, suç tarihi olan 01.12.2003 tarihiyle inceleme tarihi arasında bu sürelerin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. Maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 10.07.2012 tarihinde oybirliğiyle karar verildi.
