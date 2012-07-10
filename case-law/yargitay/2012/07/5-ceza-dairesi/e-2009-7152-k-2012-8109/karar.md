@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2009/7152 E. , 2012/8109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet vermeye teşebbüs, trafik güvenliğini tehlikeye sokma, mala zarar verme, görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi:
+Anayasa Mahkemesinin, 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı, iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 3842 ve 5219 sayılı Yasalar ile değişik (1) numaralı bendinin Anayasaya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulu'nun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince cezanın miktarına göre kesin olan trafik güvenliğini tehlikeye sokma suçundan kurulan hükmün temyizi kabil olmadığından sanık müdafiin bu hükme yönelik temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİYLE, sanık hakkında diğer suçlardan kurulan hükümlerle sınırlı olarak ve hükümden sonra yürürlüğe giren 6352 sayılı Yasa hükümleri de gözetilerek inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Görevi yaptırmamak için direnme suçu birden fazla kamu görevlisine karşı gerçekleştirildiği halde koşulları bulunmasına karşın, TCK’nın 43/1. maddesi uyarınca cezada artırım yapılmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin itirazlarının reddiyle hükümlerin ONANMASINA, 10/07/2012 tarihinde oybirliğiyle karar verildi.
