@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8428 E. , 2012/8033 K.
+
+"İçtihat Metni"
+Resmi beglede sahtecilik ve görevi kötüye kullanmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanul 18. Ağır Ceza Mahkemesiyle İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden İstanbul 18. Ağır Ceza Mahkemesinin 2009/229 E. sayılı dava dosyası ile İstanbul 3. Ağır Ceza Mahkemesinin 2011/425 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İstanbul 3. Ağır Ceza Mahkemesinin 07/03/2012 gün ve 2011/425 E. 2012/65 K. sayılı birleştirme kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/07/2012 tarihinde oybirliğiyle karar verildi.
