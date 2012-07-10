@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/10886 E. , 2012/7975 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ... 'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ilgın Asliye Ceza Mahkemesinden verilen 06.10.2010 gün ve 2007/178 Esas, 2010/341 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı olaya ilişkin olarak sanığın mağdurlar ..., ..., ve ...’a yönelik eylemleri sebebiyle Hüyük Asliye Ceza Mahkemesinin 2007/17 Esas sayılı dosyası üzerinden yargılama yapıldığı anlaşılmakla, delillerin bir bütün olarak değerlendirilmesi gerektiğinden temyiz aşamasında olduğu belirtilen Hüyük Asliye Ceza Mahkemesinin 2007/17 Esas sayılı dosyasının akıbeti araştırılarak, henüz kesinleşmemiş ise dosyaların birleştirilmesi, kesinleşmiş ise dosyanın getirtilerek onaylı bir örneğinin dosya içerisine alınmasından sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeyle yazılı şekilde mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 10.07.2012 tarihinde oybirliğiyle karar verildi.
