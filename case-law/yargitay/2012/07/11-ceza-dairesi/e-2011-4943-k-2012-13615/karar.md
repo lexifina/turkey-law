@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/4943 E. , 2012/13615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa aykırılık
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 13.03.2012 gün ve 386/99 sayılı kararında açıklandığı üzere; her ne kadar kararda başvurulacak yasa yollarına ilişkin bildirimde, sürenin başlangıcının “tefhim ve tebliğ” şeklinde gösterilmesi nedeniyle bildirimin eksik ve yanıltıcı olduğu, bu durumun eski hale getirme nedeni olarak kabulü ile temyiz başvurusunun süresinde yapıldığı ileri sürülebilirse de, yoklukta verilen hükme ilişkin olarak temyiz süresinin, sanığın bu hükmü usulüne uygun olarak öğrenmesi yani tebliğle işlemeye başlayacağı açık olduğundan, bildirimde ayrıca “tefhim” kelimesine de yer verilmesinin sanık açısından yasa yolu süresinin tebliğ ile işlemeye başlayacağı gerçeğini değiştirmeyeceği, kaldı ki sanık süresinden sonra verdiği temyiz dilekçesinde, bu ifadenin kendisini temyiz süresinin başlangıcı konusunda yanılgıya düşürdüğüne ilişkin bir iddiada da bulunmadığı cihetle, sanığın yokluğunda verilen ve 08.01.2010 tarihinde usulüne uygun olarak tebliğ olunan hükmü yasal süresi geçtikten sonra 29.07.2010 tarihinde temyiz ettiği anlaşılmakla, mahkemece temyiz isteminin süre yönünden reddi gerektiği dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan 11.08.2010 günlü temyiz isteminin reddi kararının ONANMASINA, 10.07.2012 gününde oybirliği ile karar verildi.
