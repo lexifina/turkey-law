@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7851 E. , 2012/8173 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesi (CMK. 250. md. ile görevli), Erzurum 4. Ağır Ceza Mahkemesi (CMK. 250. md. ile görevli) ile Diyarbakır 7. Ağır Ceza Mahkemesi (CMK. 250. md. ile görevli) arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi (CMK. 250. md. ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 4. Ağır Ceza Mahkemesinin (CMK. 250. md. ile görevli) 14/02/2012 gün ve 2012/79 Esas, 2012/22 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/07/2012 tarihinde oybirliğiyle karar verildi.
