@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7557 E. , 2012/8175 K.
+
+"İçtihat Metni"
+Zincirleme basit zimmet suçundan sanıklar ..., ..., ... ve ...’ın yargılanmaları sırasında; ... 5. Ağır Ceza Mahkemesiyle, ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında bir kısım sanıklar, mağdurlar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 5. Ağır Ceza Mahkemesinin 2010/211 Esas sayılı dava dosyası ile, ... 13. Ağır Ceza Mahkemesinin 2010/81 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/07/2012 tarihinde oybirliğiyle karar verildi.
