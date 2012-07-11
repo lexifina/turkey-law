@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8372 E. , 2012/8166 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'in yapılan yargılanması sırasında; ... 5. Sulh Ceza Mahkemesiyle Beyoğlu 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 6. Sulh Ceza Mahkemesinin 26/05/2011 gün ve 2011/844 E. 2011/885 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla Beyoğlu ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın Beyoğlu 6. Sulh Ceza Mahkemesi yerine kurulan İstanbul 13. Sulh Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/07/2012 tarihinde oybirliğiyle karar verildi.
