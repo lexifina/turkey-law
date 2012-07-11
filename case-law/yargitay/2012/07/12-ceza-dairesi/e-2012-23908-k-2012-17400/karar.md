@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/23908 E. , 2012/17400 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanunu göre tazminat
+Hüküm : Davanın kısmen kabulü ile 510,18 TL maddi, 1.000 TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine .
+
+Davacının tazminat talebinin kısmen kabul, kısmen reddine ilişkin hüküm davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu tatili, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere; haksız yakalama ve tutuklamaya ilişkin tazminat davalarında ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceği, davanın kısmen kabulü halinde davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış mahkemece yargılama giderlerinin davalı hazine üzerinde bırakılmış olmasında bir isabetsizlik bulunmadığından tebliğnamedeki nolu bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde faizin başlangıç tarihinin belirtilmemesi halinde dava tarihinden itibaren yasal faize hükmedilebileceği gözetilmeden, hükmolunan maddi ve manevi tazminat için tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında hükmolunan maddi ve manevi tazminata ilişkin bölüme '' tutuklama tarihi'' ibaresi yerine ''dava tarihinden işleyecek yasal faizi ile'' ibaresi yazılmak suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11.07.2012 gününde oybirliğiyle karar verildi.
