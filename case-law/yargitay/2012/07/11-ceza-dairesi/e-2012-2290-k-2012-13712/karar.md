@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/2290 E. , 2012/13712 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Zamanaşımı nedeniyle davanın ortadan kaldırılması (2001 yılı için)
+213 sayılı Yasanın 359/b-1, TCK'nun 59. maddeleri gereği 15 ay hapis (2002 yılı için)
+
+Gerekçeli karar başlığında yanlış yazılı karar tarihinin "09.10.2009" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I- Sanık hakkında "2001 takvim yılında sahte fatura düzenlemek" suçundan kurulan hükme yönelen katılan vekilinin temyiz itirazlarının yapılan incelemesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2001 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık hakkında "2002 takvim yılında sahte fatura düzenlemek" suçundan kurulan hükme yönelen müdafinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 11.07.2012 gününde oybirliğiyle karar verildi.
