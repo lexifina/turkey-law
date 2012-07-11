@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/12335 E. , 2012/22195 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüklerine, müsadereye ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında kurulan 28/04/2004 tarih ve 2004/19-54 sayılı mahkumiyet hükmüne yönelik sanık ... tarafından yapılan temyiz isteminin süresinden sonra yapılması nedeniyle Mahkemenin 18/01/2006 tarih ve 2004/19-54 sayılı ek karar ile reddedildiği, bu red kararının tebliği üzerine sanık tarafından temyiz edilmemesi nedeniyle mahkemenin 28/04/2004 tarih ve 2004/19-54 sayılı kararının sanık ... hakkında kesinleştiği halde yeniden hüküm kurulması hukuken geçersiz ve yok hükmünde olduğundan bu sanık yönüyle temyiz incelemesi yapılacak karar bulunmadığı kabul edilerek sanık ...'ın temyizine göre yapılan incelemede;
+Sanık ... hakkında kurulan 28/04/2004 tarihli mahkumiyet hükmünden itibaren hüküm tarihine kadar zamanaşımını kesen veya durduran sebeplerin olmaması karşısında 765 sayılı TCK.nun 102/4 maddesinde öngörülen zamanaşımı süresinin hükümden önce gerçekleştiği gözetilmeden, davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi yerine yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, ancak suç tarihi itibariyle temyiz inceleme tarihinde, sanık lehine hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde düzenlenen zamanaşımı gerçekleşmiş bulunduğundan ve bu husus yeniden yargılamayı gerektirmediğinden, anılan kanun maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu kaçak akaryakıtın 5015 sayılı Petrol Piyasası Kanununun Ek 5.maddesi gereğince müsaderesine, nakil aracının ve bu araç için yatırılan teminatın hak sahibine iadesine, aracın trafik kaydına konulan tedbirin kaldırılmasına, 11.07.2012 günü oybirliğiyle karar verildi.
