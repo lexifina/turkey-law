@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/12967 E. , 2012/16075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'ye yüklenen suç eşyasını kabul etmek suçunun gerektirdiği cezanın, türü ve süresine göre 765 sayılı TCK’nın 102/4. maddesinde öngörülen 5 yıllık asli zamanaşımının karar tarihi olan 20.07.2006 gününden inceleme tarihine kadar geçmiş bulunması,
+Sanık ...'un eylemine uyan 765 sayılı TCK'nın 493/1, 55/3. maddesinde belirtilen hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4, 104/2. maddeleri ile 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 31/3, 66/1-e, 66/2, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanık yararına olması ve aynı Yasanın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 5 yıl 4 aylık asli dava zamanaşımının, sanığın hükümlülüğüne karar verildiği 20.07.2006 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ile ... müdafiilerinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11.07.2012 tarihinde oybirliğiyle karar verildi.
