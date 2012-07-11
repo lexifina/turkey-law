@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/9117 E. , 2012/10559 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve satışın umuma açık arttırma ile yapılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak kendisini vekille temsil ettiren davalı ... lehine Avukatlık Asgari Ücret Tarifesine göre vekalet ücreti takdir edilmesi gerekirken bu konuda hüküm kurulmamış olması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasının 3. bendine son cümle olarak '' davalı ... kendisini vekil ile temsil ettirdiğinden, 825 TL maktu vekalet ücretinin taraflardan payları oranında alınarak davalı ...'e verilmesine'' cümlesi eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek hükmün HUMK.nın 428.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 11.07.2012 tarihinde oybirliğiyle karar verildi.
