@@ -1,0 +1,16 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4584 E. , 2012/11525 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, kambiyo vasfını yitiren çek nedeniyle TTK’nın 644. maddesi uyarınca sebepsiz zenginleşme hükümleri kapsamında davalının takibe yaptığı haksız itirazın iptali ile takibin devamına %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı cevap dilekçesi sunmamış, 28.06.2011 tarihli duruşmadaki beyanında; çeklerde tahrifat olduğu için mahkemece karar verildiğini, herhangi bir borcunun olmadığını, çekin bedelini ...’e kayınbiraderinin ödediğini, çeki de kayınbiraderine hatır çeki olarak verdiğini beyan etmiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere göre; davalının beyanında çekteki keşideci imzasının kendisine ait olduğunu kabul ettiği, çekin davalı-keşideci tarafından imzalanarak kayınbiraderi ...’a verildiği, Mustafa'dan da ciro yoluyla davacıya geçtiği, davalının çeki hatır çeki olarak verdiği iddiasının iyi niyetli hamil konumundaki davacıya karşı ileri sürülemeyeceği, davacının çeki ödediğini ya da ödemekten kurtulduğunu da ispatlayamadığı, davalının ibraz ettiği ödeme emri fotokopisi başka bir senede ilişkin olup, banka dekontundaki ödeme de kendisine ait olmadığından, çeki ödemekten kurtulduğunu, yani sebepsiz zenginleşmediğini ispat edemediği gerekçesiyle davanın kısmen kabulüyle, itirazın kısmen iptaline, takibin çek tutarı olan 13.500,00 TL üzerinden devamına, takip sebepsiz zenginleşmeye dayalı olup, davalı borçlu takipten önce temerrüde düşürülmediğinden fazlaya ilişkin faiz talebinin de reddine karar verilmiş, hüküm davalı tarafça temyiz edilmiştir.
+Dava, keşidecisi-davalı tarafından hamiline olarak keşide edilen lehtar-cirantası ..., ara ciranta ..., ondan da hamil-davacıya geçen çek nedeniyle TTK'nın 644. maddesine dayanılarak yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
+
+Davacı ... ... 5.İcra Müdürlüğü'nün 2009/6170 esas sayılı takip dosyasıyla davalı ve diğer cirantalar hakkında kambiyo senetlerine özgü yolla icra takibi yapmış, ... 2. İcra Hukuk Mahkemesi'nde açmış olduğu icra takibine itiraz davasında anılan mahkemece 14.09.2009 tarihli ve 2009/418 E.-2009/989 K. sayılı kararla çekte tahrifat olduğu saptanarak takibin iptaline karar verilmiş, bunun üzerine davacı-hamil iş bu dava konusu olan ilamsız icra takibini yapmıştır.
+Yukarıda açıklanan ve kesinleşen İcra Hukuk Mahkemesinin kararına göre takip konusu belge kambiyo senedi niteliğinde değildir. Hal böyle olunca davacının ancak kendisinden önce gelen ciranta ...'a temel ilişkiye dayalı olarak müracaat edebileceği, keşideci-davalıya TTK'nın 644. maddesine dayanılarak takip yapamayacağı ve itiraz üzerine de itirazın iptali davası açamayacağı düşünülmeden yazılı gerekçelerle davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 11.07.2012 gününde oybirliğiyle karar verildi.
