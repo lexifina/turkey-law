@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8566 E. , 2012/13747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 213 sayılı VUK'nun 359/b-1, 765 sayılı TCK'nun 59. maddeleri uyarınca 15 ay hapis cezası.
+
+Gerçek bir ticari faaliyeti de bulunan sanığın suça konu faturaları mal ve hizmet karşılığı aldığını, faturaların sahte olduğunu bilmediğini ve karşılıklarının bir kısmının çekle ödendiğini beyan etmesi karşısında; sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen ... hakkında, açılan dava dosyası celp ile incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedellerinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler ve faturaları düzenleyene yeterli mal girişi ve üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen ile sanığın ticari defter ve belgeleri üzerinde karşılaştırmalı bilirkişi incelemesi yaptırıldıktan sonra toplanan deliller bütün halinde değerlendirilerek sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 11.07.2012 gününde oybirliğiyle karar verildi.
