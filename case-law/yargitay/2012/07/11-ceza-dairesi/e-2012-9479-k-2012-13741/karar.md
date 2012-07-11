@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/9479 E. , 2012/13741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 213 sayılı VUK'nun 359/b-1, 43 ve 53/1. maddeleri uyarınca 18 ay 22 gün hapis cezası.( 4 kez )
+
+1-Sanık müdafiinin “2004 takvim yılında sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle 31/12/2004 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2- Sanık müdafiinin “2005, 2006 ve 2007 takvim yıllarında sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Sanığın sorgusunda suça konu şirketinin kuruluş aşamasında, kendisinin şirket yetkilisi olarak işe alınacağı vaadiyle yanıltılıp sonrada şirketin kurulmadığını söyleyip kandırıldığını, şirketle bir ilgisinin olmadığını iddia etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; 09.12.2004 ve 22.02.2006 tarihli yoklama fişlerinde sanık adına atfen atılan imzaların sanığa ait olup olmadığına ilişkin bilirkişi incelemesi yaptırılıp vergi denetmeni tarafından ifadelerine başvurulan muhasebeciler..., şirket ortağı görünen ....ile adına sahte fatura düzenlendiği iddia olunan şahıs ve şirket yetkilileri de dinlenerek toplanan deliller bütün halinde değerlendirilip sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.07.2012 gününde oybirliğiyle karar verildi.
+
+####
