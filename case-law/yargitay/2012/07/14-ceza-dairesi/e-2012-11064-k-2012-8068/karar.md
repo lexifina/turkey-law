@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/11064 E. , 2012/8068 K.
+
+"İçtihat Metni"
+
+Aile hukukundan doğan yükümlülüğün ihlali suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan beraatine dair Sandıklı Sulh Ceza Mahkemesinden verilen 24.11.2009 gün ve 2008/197 Esas, 2009/433 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekilleri tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla Merkezi Nüfus İdare Sistemi (MERNİS) üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 09.07.2011 tarihinde öldüğünün anlaşılmış olması karşısında, 5237 sayılı TCK.nın 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması bozmayı gerektirdiğinden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 12.07.2012 tarihinde oybirliğiyle karar verildi.
