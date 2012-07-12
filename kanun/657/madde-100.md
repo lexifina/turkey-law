@@ -1,0 +1,4 @@
+Günlük çalışma saatlerinin tesbiti:
+Madde 100 – Günlük çalışmanın başlama ve bitme saatleri ile öğle dinlenme süresi, bölgelerin ve hizmetin özelliklerine göre merkezde Başbakanlık Devlet Personel Başkanlığının teklifi üzerine Bakanlar Kurulunca, illerde valiler tarafından tesbit olunur.
+(Ek fıkra: 13/2/2011-6111/104 md.) Ancak özürlüler için; özür durumu, hizmet gerekleri, iklim ve ulaşım şartları göz önünde bulundurulmak suretiyle günlük çalışmanın başlama ve bitiş saatleri ile öğle dinlenme süreleri merkezde üst yönetici, taşrada mülki amirlerce farklı belirlenebilir.
+(Ek fıkra: 13/2/2011-6111/104 md.) Memurların yürüttükleri hizmetin özelliklerine göre, bu madde uyarınca tespit edilen çalışma saat ve süreleri ile görev yerlerine bağlı olmaksızın çalışabilmeleri mümkündür. Bu hususa ilişkin usûl ve esaslar, Devlet Personel Başkanlığının teklifi üzerine Bakanlar Kurulunca belirlenir.

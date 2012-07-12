@@ -1,0 +1,3 @@
+Ek Madde 40-(Ek: 3/6/2011-KHK-643/9 md.)
+Mesleğe özel yarışma sınavına tabi tutulmak suretiyle alınan ve bu Kanunun 36 nci maddesinin Ortak Hükümler Bölümünün (A) fıkrasının (11) numaralı bendinde sayılan kadrolara atanmak amacıyla kurumlarca yapılacak olan özel yarışma sınavlarına başvurularda üst yaş sınırı; özel mevzuatında yer alan yaş şartına ilişkin hükümlere bağlı kalınmaksızın sınavın yapıldığı tarihte otuzbeş yaşını doldurmamış olmak şeklinde uygulanır.
+Özel kanunla kurulmuş diğer kamu kurum, kurul, üst kurul ve kuruluşları tarafından mesleğe özel yarışma sınavına tabi tutulmak suretiyle yapılacak alımlarda da birinci fıkra hükmü uygulanır.

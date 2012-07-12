@@ -1,0 +1,16 @@
+Ek Madde 33 – (Ek: 23/2/1995 - KHK - 547/10 md.; Değişik: 21/1/2010-5947/10 md.)
+Yataklı tedavi kurumları, seyyar hastaneler, ağız ve diş sağlığı merkezleri ve 112 acil sağlık hizmetlerinde haftalık çalışma süresi dışında normal, acil veya branş nöbeti tutarak, bu nöbet karşılığında kurumunca izin kullanmasına müsaade edilmeyen memurlar ile sözleşmeli personele, izin suretiyle karşılanamayan her bir nöbet saati için (nöbet süresi kesintisiz 6 saatten az olmamak üzere), aşağıda gösterilen gösterge rakamlarının aylık katsayısı ile çarpılması sonucu hesaplanacak tutarda nöbet ücreti ödenir. Ancak ayda 130 saatten fazlası için ödeme yapılmaz. Bu ücret damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.
+———————————
+(1) Ek 31 inci madde numarası, 18/5/1994 tarih ve 527 sayılı KHK'nin 11 inci maddesi ile Ek Madde 32 olarak düzeltilmiştir.
+(2) 4/6/2010 tarihli ve 5984 sayılı Kanunun 4 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “İlköğretim Müfettişleri hariç” ibaresi madde metninden çıkarılmıştır.
+4249
+ | Gösterge
+a) Eğitim görevlisi(1), başasistan, uzman tabip | 100
+b) Tabip, tıpta uzmanlık mevzuatında belirtilen dallarda, bu mevzuat hükümlerine göre uzmanlık belgesi alan tabip dışı personel, aynı dallarda doktora belgesi alanlar | 90
+c) Diş tabibi ve eczacılar | 80
+ç) Mesleki yüksek öğrenim görmüş sağlık personeli | 60
+d) Lise dengi mesleki öğrenim görmüş sağlık personeli | 50
+e) Diğer personel | 35
+Bu madde hükmü, üniversitelerin yataklı tedavi kurumlarında çalışan ve 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 50 nci maddesinin (e) bendi kapsamında bulunanlar hakkında da uygulanır.
+İcap nöbeti tutan ve bu nöbet karşılığında kurumunca izin kullanmasına müsaade edilmeyen memurlar ile sözleşmeli personele, izin suretiyle karşılanamayan her bir icap nöbeti saati için, icap nöbeti süresi kesintisiz 12 saatten az olmamak üzere, yukarıda nöbet ücreti için belirlenen ücretin yüzde 40'ı tutarında icap nöbet ücreti ödenir. Bu şekilde ücretlendirilebilecek toplam icap nöbeti süresi aylık 120 saati geçemez.
+Bu madde uyarınca yapılacak ödemeler, döner sermayesi bulunan kurumlarda döner sermaye bütçesinden karşılanır.
