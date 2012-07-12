@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8347 E. , 2012/8255 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Muratlı Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 2. Ağır Ceza Mahkemesinin 12/08/2011 gün ve 2011/1237 Değişik İş sayılı kararı ile uyuşmazlığın kesin olarak çözülmüş bu itibarla, bundar sonra yapılan işlemlerin hukuki değerden yoksun ve yok hükmüde olmasına ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muratlı Asliye Ceza Mahkemesinin 05/04/2011 gün ve 2010/74 E. 2011/142 K. ve 24/04/2012 gün ve 2011/59 E. 2012/82 K. sayılı GÖREVSİZLİK kararlarının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/07/2012 tarihinde oybirliğiyle karar verildi.
