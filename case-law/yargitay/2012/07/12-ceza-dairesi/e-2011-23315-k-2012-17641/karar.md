@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/23315 E. , 2012/17641 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 53/1, 2, 3, 53/6, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura, delillerin değerlendirilmesinde hataya düşüldüğüne, tecil ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin, katılan vekilinin, sanığın asli kusurlu olduğuna, eksik inceleme yapıldığına, bilirkişi raporlarının hatalı olduğuna ilişkin sair temyiz itirazlarının reddine; ancak,
+1- 5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ile suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; sanığın kazanın oluşumunda tali kusurlu olduğu, sanığın sabıkasının bulunmadığı, mahkemece sanığın dosyaya yansıyan iyi halinden dolayı cezasında 5237 sayılı TCK'nın 62. maddesi gereğince indirim yapıldığı halde; sanığın olumlu kişilik özelliklerine, yargılama sürecindeki davranışlarına, olayın oluş şekli ve sonuçlarına, dosya kapsamına uygun düşmeyen yetersiz gerekçe ile sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmemesine karar verilmesi,
+2- 5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12.07.2012 tarihinde oybirliğiyle karar verildi.
