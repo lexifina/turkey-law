@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/15149 E. , 2012/17502 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında sanık ...'ın adının yazılmaması mahallinde tamamlanması mümkün yazım eksikliği olarak olarak görülmüştür.
+Sanıklar müdafinin müvekkili olan her üç sanığın da kusurunun olmadığı yönünde savunma yapması, sanıkların da savunmalarında birbirlerini suçlayıcı beyanda bulunmamaları nedenleri ile sanıklar arasında menfaat çatışmasının bulunmadığı anlaşıldığından, tebliğnamede bu yöndeki bozma öneren düşünceye iştirak edilmemiş, sanık hakkında tayin edilen 1 yıl 9 ay 20 gün hapis cezasının adli para cezasına çevrilmesi sırasında bir yılın 360 gün kabulü ile 16.375 TL yerine 16.250 TL olarak eksik para cezası tayini ve sanığın adli sicil kaydında bulunan, İscehisar Asliye Ceza Mahkemesi'nin 11/11/2004 tarih, 2000/69 Esas, 2002/40 Karar sayılı ilamın tekerrüre esas olduğunun ve hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6 maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin maktülün asli kusurlu olduğuna, hükmün açıklanmasının geri bırakılması kararı verilmemesine, paraya çevirirken alt sınırdan uzaklaşılmasına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükmolunan adli para cezasının bir gün karşılığı belirlenirken uygulanan kanun maddesinin gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün (4). fıkrasına “bir günü” ibaresinden önce “5237 sayılı TCK'nın 52/2 maddesi gereğince” ibarelerinin eklenerek hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.07.2012 tarihinde oybirliğiyle karar verildi.
