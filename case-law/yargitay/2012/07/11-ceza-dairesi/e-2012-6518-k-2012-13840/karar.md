@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6518 E. , 2012/13840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Sanık ...; Beraat
+Sanık ...; Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 05.03.2002 gün ve 28/179 sayılı kararında da açıklandığı üzere, 25.11.2005 tarihli iddianamedeki anlatıma ve dayanağı olan 09.06.2005 gün ve 2005/1035/23 sayılı vergi suçu raporu ile ekleri içeriğine göre sanıklar hakkında 2000, 2001 ve 2002 takvim yıllarında “sahte fatura düzenlemek” suçlarından kamu davası açıldığı ve her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden, yazılı şekilde hangi takvim yılıyla ilgili olduğu da belirtilmeksizin tüm eylemler için tek hüküm kurulması ve sanıklara yüklenen suçların cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanıkların lehine olan 765 sayılı TCK’nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde uygulama yapılması yasaya aykırı ve sanık ... ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 12.07.2012 gününde oybirliğiyle karar verildi.
