@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/7373 E. , 2012/10627 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, ödenmeyen kira parası nedeniyle başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 1.1.2009 başlangıç tarihli ve 1 yıl üç ay süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kiraya verenler olarak ... ve ... olmak üzere iki kişinin ismi ve imzası bulunmaktadır. Davaya dayanak icra takibi ise kiralayanlardan sadece ... tarafından başlatılmış, dava da yine aynı kişi tarafından açılmıştır. Kiralayanların birden fazla olması durumunda aralarında zorunlu dava arkadaşlığı bulunduğundan tüm kiralayanların birlikte takip yapmaları ve birlikte dava açmaları gerekir. Bu husus kamu düzenine ilişkin olup mahkemece kendiliğinden göz önünde bulundurulmalıdır. Kiralayanlardan birinin yokluğu ile yapılan icra takibi geçersiz olup temerrüde esas tutulamaz. Davanın açılmasındaki noksanlığın sonradan giderilmesi mümkün ise de temerrüde esas takip ve ödeme emrindeki noksanlığın sonradan giderilmesi mümkün değildir. Bu durumda mahkemece, tahliye isteminin reddine karar verilmesi gerekirken tahliyeye karar verilmesi doğru olmadığı gibi, alacak yönünden de, davacı ...’in sözleşmedeki kiralayan iki kişiden birisi olması nedeniyle alacağın tamamını istemesinin de mümkün olmadığı gözetilmeksizin alacağın tamamı üzerinden itirazın kaldırılmasına karar verilmiş olması da doğru değildir.
+Karar bu nedenlerle bozulmalıdır.
+SONUÇ : Yukarda açıklanan nedenlerle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12/07/2012 tarihinde oybirliğiyle karar verildi.
