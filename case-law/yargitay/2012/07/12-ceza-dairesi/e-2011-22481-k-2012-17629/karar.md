@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/22481 E. , 2012/17629 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62, 50/1-a, 50/4, 52/2, 52/4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın olay tarihinde, aynı otelde birlikte çalıştıkları arkadaşları ile birlikte, ölenlerin ricası üzerine bir cenazeye katılmak için Adana ili Seyhan ilçesinden Bolu Mengen'e doğru seyahat ettikleri sırada, olay yerine geldiğinde, aracının direksiyon hakimiyetini kaybederek neden olduğu kazada, araçta yolcu olarak bulunan üç kişinin öldüğü, bir kişinin de yaralandığı, kazanın oluşumunda sanığın tam kusurlu olduğu sabit ise de, kazada, sanığın kendisinin de yaralandığı, arkadaşlarının ricası ile hep birlikte yola çıktıkları, mahkemece cezanın asgari hadden uzaklaşılarak tayin edildiği, belirlenen temel cezanın oluşa ve dosya kapsamına uygun olduğu anlaşılmakla tebliğnamedeki, sanığa daha fazla ceza verilmesi gerektiği nedeniyle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafiinin, eksik inceleme yapıldığına, sanığın kusurunun olmadığına, bilirkişi raporunun hüküm kurmaya elverişli olmadığına, alt sınırdan ayrılınmaması gerektiğine; katılanlar vekilinin, temel cezanın daha fazla verilmesi, cezadan indirim yapılmaması ve paraya çevirme hükümlerinin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 12.07.2012 tarihinde oybirliğiyle karar verildi.
