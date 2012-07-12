@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4885 E. , 2012/11703 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ayıplı malın değiştirilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı, 26.08.2008 tarihinde davalı şirketten 2009 model araç satın aldığını, araçta ilk günden itibaren arızalar baş gösterdiğini, arızalara yenilerinin eklendiğini, yapılan başvuru üzerine Tüketici sorunları Hakem Heyeti’nin şikayetin kabulü ile tüketicinin isteği doğrultusunda aracın teslim alınarak yenisi ile değiştirilmesine karar verildiğini iddia ederek aracın yenisiyle değiştirilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, yetkili servis olan davacının, dava konusu aracı ticari işlerinde kullandığını, bu nedenle 4077 sayılı yasa hükümlerinin olayda uygulanmayacağını, davanın zamanaşımına uğradığını, arızaların üretim hatasından değil, kullanım hatasından kaynaklandığını, davacının süresinde ayıp ihbarında bulunmadığını, davacının onarım yönünde seçimlik hakkını kullanmış olup, aracın değiştirilmesini talep ettiği halde aracı kullanmaya devam ettiğini savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre 26.08.2008 tarihinde satın alınan aracın 31.07.2008 tarihinde davacıya teslim edildiği, davanın zaman aşımı süresi içinde açıldığı, davacının ayıp ihbarını TTK’nun 25/3 maddesi gereğince süresinde ihbar etmediğinden satılanı bu şekliyle kabul etmiş sayılacağı, yani davacının satılan şeyi yenisiyle değiştirme hakkını kaybettiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+HUMK’nun 275. maddesine göre, çözümü özel veya teknik bir bilgiyi gerektiren hallerde hakim bilirkişiden görüş almalıdır.
+Somut olayda, dava konusu araçta ilk günden itibaren arızalar söz konusu olduğu, bu nedenle garanti süresi içerisinde birçok kez servise başvurulduğu ileri sürülmüş ve servis kayıtları dosyaya sunulmuştur. Araç ile ilgili servis kayıtları, garanti belgesi vs. evrak incelemesi ile araçtaki arızanın belirlenmesi özel ve teknik bir bilgiyi gerektirdiği kabul edilmelidir. Bu durumda mahkemece, konusunda uzman bir bilirkişiden iddia ve savunma çerçevesinde ayrıntılı ve Yargıtay denetimine elverişli rapor alınıp, tüm deliller hep birlikte değerlendirilerek uygun sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 12.07.2012 gününde oybirliğiyle karar verildi.
