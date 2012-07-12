@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/7258 E. , 2012/13859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sahte fatura kullanmak suçundan cezalandırılması istemi ile hakkında kamu davası açılan sanığın yetkilisi olduğu şirket adına, sahte fatura düzenlediği 12.12.2006 gün ve VDENR-2006-1513/322 sayılı Vergi Tekniği Raporu ile tespit edilen ..... Otomotiv) tarafından düzenlenen 16974 seri numaralı faturalar ile 16.12.2007 gün ve VDENR-2007-1273/5 sayılı Vergi Tekniği Raporuyla sahte fatura ticareti yaptığı belirlenen Ru-Se Metal Elek. İnş. San. Tic. Ltd. Şirketi tarafından 224615, 224616, 224617 ve 224618 seri numaralı faturaların farklı tarihlerde ve farklı emtia cinslerini içerecek şekilde düzenlendiği, keza diğer vergi tekniği ve basit raporlarla sahte fatura düzenledikleri tespit edilen mükelleflerden alınan faturaların da sahte oldukları konusunda kuşku bulunmadığı, sanığın bu faturaları düzenleyen kişi ve kurumları tanımadığını beyan etmesine karşın, ödemelerinin gerçek olduğuna ilişkin geçerli bir belge sunamadığı dikkate alınarak, suçun tüm unsurları itibariyle oluştuğu ve mahkumiyetine karar verilmesi gerektiği gözetilmeden, sanığın suça konu faturaların sahte olduğunu bilerek kullandığına dair delil elde edilemediği yönündeki isabetsiz gerekçelerle beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.07.2012 gününde oybirliğiyle karar verildi.
