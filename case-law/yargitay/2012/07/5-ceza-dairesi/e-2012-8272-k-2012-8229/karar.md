@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8272 E. , 2012/8229 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu ve uyarıcı madde satın almak veya bulundurmak suçundan sanık ...'nin yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 08/06/2010 gün ve 2008/311 E, 2010/994 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, HSYK'nın 12/07/2011 gün ve 233 sayılı kararıyla ... ilçesi Adli teşkilatı kapatılarak İstanbul Adliyesi ile birleştirilmesine karar verildiğinden dosyanın ... 2. Sulh Ceza Mahkemesi yerine kurulan İstanbul 21. Sulh Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/07/2012 tarihinde oybirliğiyle karar verildi.
