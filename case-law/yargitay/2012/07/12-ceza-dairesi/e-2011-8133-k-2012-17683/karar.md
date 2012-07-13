@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/8133 E. , 2012/17683 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına yer olmadığı
+
+2863 Sayılı Kanuna Aykırılık suçundan hükümlüler hakkında Cumhuriyet Savcılığı'nın talebi üzerine yapılan uyarlama değerlendirmesi sonucu 5728 sayılı Kanun ile değişik 5271 sayılı CMK'nın 231/5 maddesinin uygulanmasına yer olmadığına ilişkin karar hükümlüler müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 17/05/2011 gün ve 3-66/96 sayılı kararında belirtildiği üzere, 1 Haziran 2005 tarihinden sonra gerçekleştirilen kanun değişikliklerine dayalı uyarlama yargılaması 5275 sayılı Kanunun 98 ila 101. maddeleri ve 5728 sayılı Kanunun geçici 1. madde hükümleri uyarınca itiraz kanun yoluna tabi olup, hükümlülerin 2863 sayılı Kanuna aykırılık suçundan aynı Kanunun 74/1-2. cümle, 5237 sayılı TCK'nın 62/1, 50/1-a, 52/1-2 maddeleri uyarınca 6.000'er TL ve 375'er TL adli para cezası ile cezalandırılmalarına ilişkin Mustafakemalpaşa Asliye Ceza Mahkemesinin 26/09/2006 gün ve 2006/231 Esas, 2006/612 Karar sayılı hükmünün 5728 sayılı Kanunla değişik 5271 sayılı CMK’nın 231. maddesinin uygulanması istemiyle yapılan yargılaması sonucunda, anılan hükmün hükümlüler lehine uygulanmasına yer olmadığına ilişkin Mustafakemalpaşa Asliye Ceza Mahkemesince verilen 12/03/2008 tarihli ek karar itiraz kanun yoluna tabi bulunduğundan 5271 sayılı CMK’nın 264. maddesi hükmü nazara alınarak hükümlüler müdafinin itiraz istemi konusunda itiraz merciince karar verilmek üzere dosyanın İNCELENMEKSİZİN MAHALLİNE İADESİNE, 13/07/2012 tarihinde oybirliğiyle karar verildi.
