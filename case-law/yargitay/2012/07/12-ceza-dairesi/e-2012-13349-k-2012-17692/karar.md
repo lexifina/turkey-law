@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/13349 E. , 2012/17692 K.
+
+"İçtihat Metni"
+Sayı : KYB-2011-375336
+
+Mahkemesi :Asliye Ceza Mahkemesi
+Esas-Karar No : 1998/38-2001/40
+
+2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na aykırılık suçundan, sanık ... ve diğerleri hakkında yapılan yargılama sonunda, kamu davasının 4616 sayılı Kanun gereğince kesin hükme bağlanmasının ertelenmesine dair Kula Asliye Ceza Mahkemesi'nin 20/02/2001 tarihli ve 1998/38 Esas, 2001/40 Karar sayılı kararını müteakip, dava zamanaşımı süresinin dolmuş olması sebebiyle, 765 sayılı Türk Ceza Kanunu'nun 102/4, 104/2 maddeleri gereğince kamu davasının ortadan kaldırılmasına, sanıklarda ele geçirilen, iddianamede 1, 2, 3, 4 ve 5 no'lu bentler halinde vasıf ve özellikleri belirtilmiş, tescil ve tasnife tabi korunması gerekli taşınır kültür varlıklarının devlet malı olmaları sebebiyle Manisa Müze Müdürlüğü'ne tevdiine ilişkin aynı mahkemenin 27/03/2007 tarihli ve 1998/38 Esas, 2001/40 Karar sayılı ek kararı ile ilgili olarak;
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 257. maddesinde yer alan “(1) 256 ncı maddeye göre verilmesi gereken kararlar, duruşmalı olarak verilir. (2) Müsadere veya iade olunacak eşya veya diğer malvarlığı değerleri üzerinde hakkı olan kimseler de duruşmaya çağrılır. Bu kişiler, sanığın sahip olduğu hakları kullanabilirler. (3) Çağrıya uymamaları, işlemin ertelenmesine neden olmaz ve hükmün verilmesini engellemez” hükmü karşısında, suça konu eşyalarla ilgili olarak duruşma açılması suretiyle dosyadaki bilirkişi raporuna göre tarihi eser niteliği taşımayıp, taklit olanların sahibine iadesine karar verilmesi yerine dosya üzerinde inceleme yapılarak yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 26/10/2011 gün ve 2011/13567/55423 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 19/01/2012 gün ve 2011/375336 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kula Asliye Ceza Mahkemesi'nin 27/03/2007 tarihli ve 1998/38 Esas, 2001/40 Karar sayılı ek kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/07/2012 tarihinde oybirliğiyle karar verildi.
