@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8223 E. , 2012/8311 K.
+
+"İçtihat Metni"
+Adli görevi kötüye kullanma, tefecilik, 6136 sayılı kanuna muhalefet, nitelikli yağma, adam öldürmeye teşebbüs, nitelikli tehdit, nitelikli konut dokunulmazlığını ihlal, resmi belgede sahtecilik suçlarından sanıklar ... suç ortaklarının yapılan yargılanmaları sırasında; Muğla 2. Ağır Ceza Mahkemesiyle İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 23/02//2012 gün ve 2012/54 E. 2012/47 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/07/2012 tarihinde oybirliğiyle karar verildi.
