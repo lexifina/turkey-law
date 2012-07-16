@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/14794 E. , 2012/17321 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalılar ... vs. aralarındaki ecrimisil davasına dair ... 2.Aliye Hukuk Mahkemesinden verilen 13.05.2010 günlü ve 2007/147 E.-2010/220 K.sayılı hükmün onanması hakkında dairece verilen 20.03.2012 günlü ve 2012/3005 E.-2012/7272 K.sayılı ilama karşı davalılar vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava edilip sonuca bağlanan uyuşmazlık konusu 7000 TL den ibarettir.HUMK.nun 5219 ve 5236 sayılı kanunlarla değişen 440/III-1. maddesine göre 10.300 TL den az olan davalara ait hükümlerin onanması ya da bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltilmesi yoluna gidilemez. Yukarıda gösterilen nedenlerden dolayı düzeltme dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde düzeltme isteyene iadesine 16.07.2012 gününde oybirliğiyle karar verildi.
