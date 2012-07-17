@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/19079 E. , 2012/13919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (İstanbul 48. ASCM)
+SUÇ : Sahte plaka kullanmak, hırsızlık, hırsızlık malı satın almak
+HÜKÜM : Mahkumiyet
+
+Sahte plaka kullanmak, ruhsatnamede sahtecilik ve hırsızlık malı satın almak suçlarından sanık ...'nın yapılan yargılaması sonunda, 765 sayılı TCK'nun 350/1-3, 333, 512/1, 522, 59/2, 72, 647/4-5. maddeleri gereğince mahkumiyetine dair İstanbul 48. Asliye Ceza Mahkemesinden verilen 22.05.2007 gün ve 2005/151 Esas, 2007/560 Karar sayılı hükmün sanık müdafii tarafından temyiz edilmesi üzerine dava evrakı Yargıtay Cumhuriyet Başsavcılığının bozma isteyen 14.12.2009 tarihli tebliğnamesi ile dairemize gönderildiği, dairemizin 28.12.2009 tarih ve 2009/22694-17019 sayılı kararıyla inceleme görevinin Yüksek 4. Ceza Dairesine ait olduğundan görevsizlik kararıyla dosyanın Yargıtay 4. Ceza Dairesine, Yargıtay 4. Ceza Dairesinin 11.11.2011 gün ve 2011/20796 sayılı görevsizlik kararıyla da dosyanın tekrar dairemize gönderildiği, yapılan inceleme neticesinde 28.02.2012 tarih ve 2011/13137 – 2012/2414 sayılı kararla mahkeme hükmünün bozulmasına karar verildiği ve UYAP sisteminde kayıtlı olup fiziki olarak gönderilmeyen bu kararın farkedilmediği dolayısıyla yeniden inceleme yapılmasını gerektirir bir durumun bulunmadığı anlaşıldığından, dosyanın inceleme yapılmaksızın mahal mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.07.2012 gününde oybirliğiyle karar verildi.
