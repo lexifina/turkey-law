@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8332 E. , 2012/8351 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan sanık ... ve diğer sanıkların yargılanmaları sırasında; Samsun 2. Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Samsun 1. Ağır Ceza Mahkemesinin 2011/307 Esas sayılı dava dosyası ile, Samsun 2. Ağır Ceza Mahkemesinin 2011/20 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Samsun 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/07/2012 tarihinde oybirliğiyle karar verildi.
