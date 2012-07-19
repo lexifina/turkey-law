@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/12400 E. , 2012/17752 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Küçükçekmece 3. Asliye Ceza Mahkemesi'nin 31/07/2006 gün ve 1996/1796 E. 1998/1266 K. sayılı ek kararının iptali ile, hükümlü hakkındaki kesinleşmiş 2 Yıl Hapis ve 420.000TL. Ağır Para Cezasının aynen çektirilmesine,
+
+Hükümlü ... hakkında taksirle öldürme suçundan verilen 29.09.1998 tarih 1996/1795 E, 1998/1266 K. Sayılı hükmün sanık tarafından temyizi üzerine Yargıtay 2. Ceza Dairesince yapılan inceleme sonunda onanması sonrasında ilamat savcılığınca 09.06.2006 günlü yazı ile 4616 sayılı Kanunun ¼ maddesi gereğince cezanın 5 yıl süreyle ertelenmesine ilişkin kararın Yargıtay 9. Ceza Dairesince kanun yararına bozulmasından sonra mahkemece 31.07.2006 tarih ve 1996/1796 E, 1998/1266 Karar sayılı ek kararın iptalı ile kesinleşmiş 2 yıl Hapis ve 420.000 TL ağır para cezasının aynen çektirilmesine ilişkin 18.12.2009 tarihli hüküm, hükümlü müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+4616 sayılı Kanun gereğince verilen 31.07.2006 günlü erteleme kararının Yargıtay 9. Ceza Dairesince bozulup ve müteakip işlemlerin mahkemesince yapılmasına karar verilmiş ise de; müteakip işlemlerin infaza ilişkin olup hükümlü hakkında daha önce sartla tahliye kararı verilmiş olması karşısında dosyada yapılacak başkaca işlem bulunmadığından mahkemece verilen 18.12.2009 gün ve 2009/678 E, 1064 K sayılı Kararı hukuki değerden yoksun olup aynen infazı gereken ceza bulunmadığından hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321 maddesi gereğince BOZULMASINA, 19.07.2012 tarihinde oybirliğiyle karar verildi.
