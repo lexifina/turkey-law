@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8316 E. , 2012/8426 K.
+
+"İçtihat Metni"
+Yalan beyan ve nitelikli dolandırıcılık suçlarından sanık ... ... ve suç ortaklarının yapılan yargılanmaları sırasında; Hatay 2. Ağır Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, sanıkların farklı olmasına göre her iki mahkemenin dava dosyaları arasında sanıklar yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla birlikte davaların birlikte yürütülmesinde yarar görülmediğinden Hatay 2. Ağır Ceza Mahkemesinin 09/05/2012 günlü 2012/2 E. 2012/111 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
