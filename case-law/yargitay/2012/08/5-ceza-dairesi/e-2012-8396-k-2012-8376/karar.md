@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8396 E. , 2012/8376 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kadıköy 2. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 1. Ağır Ceza Mahkemesinin yetkili olduğundan bahisle dava dosyasını gönderdiği Kadıköy 2. Ağır Ceza Mahkemesinin 06/04/2012 gün 2012/127 E. 2012/93 K. sayılı yetkisizlik kararıyla Kocaeli Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği, ancak Kocaeli Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararının bulunmadığı, bu itibarla ortada çözümü gereken bir yetki ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
