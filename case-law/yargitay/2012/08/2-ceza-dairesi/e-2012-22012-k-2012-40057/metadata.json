@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "2. Ceza Dairesi",
+  "chamber_as_listed": "2. Ceza Dairesi",
+  "esas_no": "2012/22012",
+  "karar_no": "2012/40057",
+  "decision_date": "2012-08-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=988765100",
+  "source_id": "988765100",
+  "source_sha256": "cd17a9d1b9b4c773fef5dda66206eb49da82e13b82efd05f4ff0ad7c464c7b9c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:988765100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
