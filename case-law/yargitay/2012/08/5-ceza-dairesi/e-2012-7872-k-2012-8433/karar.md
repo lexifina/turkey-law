@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/7872 E. , 2012/8433 K.
+
+"İçtihat Metni"
+Banka veya kredi kartlarının kötüye kullanılması suretiyle yarar sağlama ve sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; Adana 6. Ağır Ceza Mahkemesiyle ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç tarihlerinin farklı olmasına göre her iki mahkemenin dava dosyaları arasında sanık yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte davaların birlikte yürütülmesinde yarar görülmediğinden ... 31. Asliye Ceza Mahkemesi 03/04/2012 günlü 2012/98 E. 2012/463 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemeninkendi dosya üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
