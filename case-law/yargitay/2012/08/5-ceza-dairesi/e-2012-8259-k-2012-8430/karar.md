@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8259 E. , 2012/8430 K.
+
+"İçtihat Metni"
+Muhafaza görevini kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Sulh Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine; her iki mahkemenin dava dosyaları arasında, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 4. Sulh Ceza Mahkemesinin 2007/740 Esas sayılı dava dosyası ile ... 4. Ağır Ceza Mahkemesinin 2010/3 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
