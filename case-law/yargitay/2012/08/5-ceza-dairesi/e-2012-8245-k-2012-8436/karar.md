@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8245 E. , 2012/8436 K.
+
+"İçtihat Metni"
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanıklar ... ve ... ...'ın yapılan yargılanmaları sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle Ankara 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev/yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ankara 23. Asliye Ceza Mahkemesinin yetkili ve görevli olduğundan bahisle dava dosyasını gönderdiği Elazığ 1. Ağır Ceza Mahkemesinin 09/03/2012 gün ve 2012/94 E. 2012/66 K. sayılı görevsizlik kararı ile Elazığ nöbetçi Asliye Ceza Mahkemesinin görevli olduğunun belirtildiği, ancak Elazığ 1. Asliye Ceza Mahkemesi tarafından verilmiş bir karşı YETKİSİZLİK/GÖREVSİZLİK kararının bulunmadığı, bu itibarla ortada çözüm gereken bir ihtilaf doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
