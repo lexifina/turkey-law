@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/8394 E. , 2012/8425 K.
+
+"İçtihat Metni"
+Rüşvet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kadıköy 2. Ağır Ceza Mahkemesiyle Kadıköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, sanıkların, olayların ve suç tarihlerinin farklı olmasına göre her iki mahkemenin dava dosyaları arasında sanıklar yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla birlikte davaların birlikte yürütülmesinde yarar görülmediğinden Kadıköy 2. Ağır Ceza Mahkemesinin 12/04/2012 günlü 2012/135 E. 2012/105 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/08/2012 tarihinde oybirliğiyle karar verildi.
