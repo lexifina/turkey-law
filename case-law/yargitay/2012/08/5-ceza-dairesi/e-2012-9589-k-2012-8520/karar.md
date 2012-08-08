@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9589 E. , 2012/8520 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti yapmak, suç işlemek amacıyla örgüt kurma ve üye olma suçlarından sanık ... ... ve suç ortaklarının yargılanmaları sırasında; İstanbul 17. Ağır Ceza Mahkemesiyle İstanbul 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında şahsi, fiili ve hukuki irtibat bulunmadığı anlaşılmakla İstanbul 17. Ağır Ceza Mahkemesinin 30/05/2012 günlü 2012/107 E. 2012/43 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her iki mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/08/2012 tarihinde oybirliğiyle karar verildi.
