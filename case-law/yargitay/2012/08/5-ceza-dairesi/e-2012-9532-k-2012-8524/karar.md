@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9532 E. , 2012/8524 K.
+
+"İçtihat Metni"
+Uyuşturucu madde nakil ve ticareti, örgüt, nitelikli dolandırıcılık ve nitelikli yağma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 8. Ağır Ceza Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında ... yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla beraber davaların birlikte yürütülmesinde yarar görülmediğinden İzmir 8. Ağır Ceza Mahkemesinin 19/04/2012 gün 2012/86 E. 2012/60 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/08/2012 tarihinde oybirliğiyle karar verildi.
