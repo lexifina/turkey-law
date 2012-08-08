@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9537 E. , 2012/8530 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yargılanmaları sırasında; Ankara 6. Asliye Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 03/04/2012 gün ve 2012/127 E. 2012/115 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, sanık ... müdafiin ve sanıklar Adnan ve Ümit'in tahliye istemlerinin görevli mahkemece değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/08/2012 tarihinde oybirliğiyle karar verildi.
