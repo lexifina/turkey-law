@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2012/10914 E. , 2012/40872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığın yokluğunda verilen kararın sanığın sorgusu sırasında beyan ettiği adrese T.K.nun 35.maddesine göre tebliğe çıkartılıp kesinleştirildiği, bu adrese daha önce yapılmış bir tebligat bulunmadığı gibi tebligata verilen şerhten sanığın adreste bulunmadığı ve yeni adresinin bilinmediğinden bahisle iade edildiği Tebligat Tüzüğü’nün 28.maddesi uyarınca, adres araştırması yapılmadan anılan yasanın 35.maddesi uyarınca yapılan tebligat usulüne uygun olmadığından Mahkemenin 04.04.2012 günlü temyiz talebinin reddine dair ek kararı ve sonraki işlemler yok hükmünde olup sanığın asıl hükme yönelik temyiz isteminin öğrenmekle süresinde yapıldığı kabul edilerek başvurunun nitelik, ceza türü, süresi ve suç tarihine göre adli ara vermede CMK'nun 331.maddesi gereğince acele ve tutuklu işlere bakmakla görevli Nöbetçi Kurulca dosya görüşüldü:
+Tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK.nın 58. maddesinin uygulanması gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08.08.2012 tarihinde oybirliğiyle karar verildi
