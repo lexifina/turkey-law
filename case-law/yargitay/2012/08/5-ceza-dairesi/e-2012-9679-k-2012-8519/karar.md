@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9679 E. , 2012/8519 K.
+
+"İçtihat Metni"
+Sanık ... hakkında nitelikli kasten öldürme suçundan Balıkesir 1. Ağır Ceza Mahkemesinde görülmekte olan 2012/157 Esas sayılı kamu davasının CMK'nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 03.08.2012 günlü ve B.03.0.CİG.0.00.00.07-104-0738-2012/2184/ 40899 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 07/08/2012 günlü ve ND/2012-211035 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK’nın 19/2. maddesi uyarınca Balıkesir 1. Ağır Ceza Mahkemesinin 2012/157 Esasında kayıtlı kamu davasının Trabzon Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 08/08/2012 tarihinde oybirliğiyle karar verildi.
