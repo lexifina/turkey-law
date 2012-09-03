@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9890 E. , 2012/8539 K.
+
+"İçtihat Metni"
+Sanıklar ... ..., ... ... haklarında kasten öldürme, kasten öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet, hakaret, tehdit, kasten yaralama suçlarından ... Ağır Ceza Mahkemesinde görülmekte olan 2012/96 Esas sayılı kamu davasının CMK.nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 23.08.2012 günlü ve B.03.0.CİG.0.00.00.07-104-0786-2012/2436/47969 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 27.08.2012 günlü ve ND/2012-226417 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK.nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2012/96 Esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03.09.2012 tarihinde oybirliğiyle karar verildi.
