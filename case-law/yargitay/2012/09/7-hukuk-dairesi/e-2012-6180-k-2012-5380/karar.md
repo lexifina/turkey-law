@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/6180 E. , 2012/5380 K.
+
+"İçtihat Metni"
+1-Dava konusu taşınmaza komşu 130 ada 1 parsel sayılı taşınmaza ait kadastro tutanak örneği ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğü'nden, vergi kayıtlarının ise İlçe Özel İdare Müdürlüğü'nden getirtilerek dosyaya konulması,
+2-Dava konusu taşınmazın bir bölümünü kapsadığı uzman fen bilirkişi tarafından belirtilen Toprak Tevzi Komisyonunun 27 nolu parselinin dayanağını oluşturan tapu kayıtlarının tarih ve numarası yazılarak ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+3-Dava konusu taşınmazın bulunduğu bölgede yetkili idari merciler tarafından 4753-5618 sayılı Yasalar uyarınca mera tahsisi yapılıp yapılmadığının İl Özel İdare Müdürlüğü'nden, yine 4342 sayılı Yasa uyarınca taşınmazın bulunduğu bölgede mera tahsisi yapılıp yapılmadığının mahalli Mülki Amirlikten sorularak alınacak cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.09.2012 gününde oybirliği ile karar verildi.
