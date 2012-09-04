@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/9234 E. , 2012/10986 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış kararı verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davalılar vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2- Davalılar vekilinin vekalet ücretine ilişkin temyizine gelince;
+Paydaşlığın giderilmesi davaları iki taraflı dava olup, kazanan ve kaybeden yoktur. Bu nedenle kendisini vekil ile temsil ettiren taraf yararına vekalet ücreti takdiri gerekir. Davada davalılar vekili kendisini vekil ile temsil ettirdiğinden davalılar yararına da karar tarihindeki AAÜT.'e göre vekalet ücreti takdiri gerekirken, bundan zuhul olunması doğru değilse de hükmün bozularak yargılama yapılmasında yarar bulunmadığından hükmün 7. maddesinde bulunan "davacı kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT uyarınca takdir edilen 900.-TL vekalet ücretinin davacının payına isabet eden kısmı düşüldükten sonra kalanın tapu kaydındaki payları oranında davalılardan tahsili ile davacıya verilmesine" ibaresinin çıkarılarak yerine "davacı ve davalılar kendisini vekil ile temsil ettirdiğinden yürürlükteki AAÜT'e göre davacı ve davalı yararına takdir edilen 900.-TL vekalet ücretinin tarafların payları oranında tahsil edilerek davacı ve davalıya verilmesine" ibaresinin eklenmek suretiyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 04.09.2012 tarihinde oybirliğiyle karar verildi.
