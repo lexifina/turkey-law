@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/4888 E. , 2012/5416 K.
+
+"İçtihat Metni"
+1-Dava konusu taşınmazların bir bölümünü kapsadığı belirtilen 656 ve 659 nolu Toprak Tevzi Komisyon parsellerinin dayanağını oluşturan tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+2- Dava konusu 102 ada 106 parsel sayılı taşınmaza komşu olan 102 ada 217 parsel sayılı taşınmaza ait kadastro tutanak örneği ile varsa dayanak kayıtlarının Tapu Sicil Müdürlüğü’nden getirtilerek dosyaya konulması,
+3-Davacı Hazine'nin tutunduğu Aralık 1962 tarih 223 sayılı tapu kaydının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+4-Dava konusu taşınmazlara uyduğu belirtilen toprak tevzi parsellerinin komşuları olan 242, 501 ve 657 nolu Toprak Tevzi Komisyon parsellerinin dayanağını oluşturan tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+5-Dava konusu 102 ada 106 parsel sayılı taşınmazın kadastro tespit tutanağı üzerinde 2008/522 ve 204 Esas sayılı dosyalarda davalı olduğu kalemle işaret edilmekle, dava konusu bu taşınmaza yönelik elde ki dava haricinde başkaca bir davanın olup olmadığının Mahkemeler Yazı İşleri Müdürlüğü, Kadastro Müdürlüğü ve Tapu Müdürlüğü'nden araştırılarak var ise dava dosya aslının incelenmek üzere bu dosya arasına konulmasına, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.09.2012 gününde oybirliği ile karar verildi.
