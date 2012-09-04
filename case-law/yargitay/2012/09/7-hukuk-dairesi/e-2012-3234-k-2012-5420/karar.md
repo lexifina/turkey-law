@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3234 E. , 2012/5420 K.
+
+"İçtihat Metni"
+1- Dava konusu taşınmazların bir bölümünü kapsadığı belirtilen 285, 288 ve 294 nolu Toprak Tevzi Komisyon parsellerinin dayanağını oluşturan Tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+2- Dava konusu taşınmazlara uyduğu belirtilen toprak tevzi parsellerinin komşuları olan 293, 295 ve 289 nolu Toprak Tevzi Komisyon parsellerinin dayanağını oluşturan Tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+3- Davalı yargılama sırasında vekil atamış olup buna dair vekaletname harçlandırılarak dosyaya sunulmuştur. Hal böyle iken mahkeme hükmü davalı asile tebliğ edilmiş, davalı vekili Av.... adına tebliğ edilmemiştir. Buna göre davalı vekili Av.... adına mahkeme hükmü ile temyiz dilekçesinin 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.09.2012 gününde oybirliği ile karar verildi.
