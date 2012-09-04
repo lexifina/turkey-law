@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/7239 E. , 2012/25208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Suç tarihinde yürürlükte bulunan 5728 Sayılı Yasa ile 6136 sayılı Yasada yapılan değişiklik gözetilerek temel ceza belirlenirken adli para cezasının 30 tam günden az olamayacağı gözetilmeden 450 YTL olarak belirlenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün (ONANMASINA), 04.09.2012 gününde oybirliğiyle karar verildi.
