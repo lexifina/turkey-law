@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/8113 E. , 2012/7250 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın önlenmesi
+
+KARAR
+
+Davacı tarafından davalı aleyhine açılan elatmanın önlenmesi davasında, Asliye Hukuk Mahkemesinin görevsizlik kararı taraflarca temyiz edilmeden kesinleşmiş, görevsizlik kararı üzerine Sulh Hukuk Mahkemesi tarafından işin esası ile ilgili hüküm kurularak davanın reddine karar verilmiş ise de davacı vekilinin temyizi sonunda hüküm Yüksek Yargıtay 8.Hukuk Dairesinin 27.10.2011 tarih 2011/848-5509 Esas ve Karar sayılı ilamı ile davanın TMK.nun 683. maddesine göre açılmış ayni hakka dayalı elatmanın önlenmesi niteliğinde olduğu ve bu nitelendirme çerçevesinde çözüme kavuşturulması gerektiği gerekçesi ile bozma sevk edilmiştir. Mahkemece bozma ilamına uyulmuş, dava dilekçesindeki değer gözetilerek Asliye Hukuk Mahkemesinin görevli olduğu açıklanarak mahkemenin görevsizliğine, Asliye Hukuk Mahkemesi tarafından da görevsizlik kararı verilmesi sebebiyle görev uyuşmazlığının giderilmesi için dosyanın Yüksek Yargıtay 17. Hukuk Dairesine gönderilmesine karar verilmiştir.
+Bu görevsizlik kararı taraflara tebliğ edilmiş olup, hüküm taraflarca temyiz edilmediğine ve mahkeme tarafından görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi için Yargıtay'a gönderildiğine göre, Yargıtay Başkanlar kurulunun 26.01.2012 tarih ve 1 sayılı Kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih 1 sayılı Kararı ile aynen kabul edilen ve 18.02.2012 tarih 28208 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren hukuk dairelerine ilşkin iş bölümü uyarınca hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (17.) Hukuk Dairesine ait olmakla gereği için dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 05.09.2012 tarihinde oybirliğiyle karar verildi.
