@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4554 E. , 2012/5454 K.
+
+"İçtihat Metni"
+Adına tescil hükmü kurulan davacı ...(T.C.Kimlik No: ...) ile davacının miras bırakanı ... ölmüş ise varsa dava dışı mirasçılarının onaylı nüfus kayıt örnekleri ilgili Nüfus Müdürlüğünden getirtilerek kimlikleri bu yolla sağlıklı biçimde belirlenip ilgililer adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle başkaca taşınmaz mal tespit ya da tescil edilip edilmediğinin Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup alınacak cevabi yazıların dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.09.2012 gününde oybirliği ile karar verildi.
