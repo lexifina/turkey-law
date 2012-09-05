@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6071 E. , 2012/5470 K.
+
+"İçtihat Metni"
+Mahkemece hakkında hüküm kurulan 113 ada 11 ve 29 parsel sayılı taşınmazlara ait kadastro tutanak asılları dosyada bulunmamaktadır. Bu hale göre dava konusu 113 ada 11 ve 29 parsel sayılı taşınmazlara ait kadastro tutanak asıllarının Tapu Sicil Müdürlüğü’nden getirtilmesi, belirtilen taşınmazlar başkaca dosyalarda davalı ve tutanak asılları da bu dosyalar içinde ise iş bu kez mahkeme dosyalarının bu dosya arasına konularak temyiz incelemesi için gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.09.2012 gününde oybirliği ile karar verildi.
