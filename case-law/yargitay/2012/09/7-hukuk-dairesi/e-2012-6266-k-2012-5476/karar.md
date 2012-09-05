@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/6266 E. , 2012/5476 K.
+
+"İçtihat Metni"
+Dava kadastro tespitine itiraz davasıdır. Dava konusu edilen 187 ada 6 parsel sayılı taşınmazın sınırında eylemli olarak orman niteliğinde taşınmaz bulunmaktadır. Hükmü temyiz eden davalı Hazine temsilcisi temyizinde taşınmaz üzerinde davacının kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarını ispat edemediğini öne sürmüş olup bu hususlar birlikte değerlendirildiğinde davada orman araştırmasının yapılması gereklidir.
+Davanın açıklanan bu nitelendirmesine göre verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (20). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 05.09.2012 gününde oybirliği ile karar verildi.
