@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/4780 E. , 2012/5499 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 104 ada 146 parsel sayılı 7290,71 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ... ve ... adına paylı olarak tespit edilmiştir. Davacı Hazine taşınmazın kamu malı niteliğinde mera olduğunu öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın mera niteliği ile sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 104 ada 146 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Bu nedenler ve karada gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 05.09.2012 gününde oybirliği ile karar verildi.
