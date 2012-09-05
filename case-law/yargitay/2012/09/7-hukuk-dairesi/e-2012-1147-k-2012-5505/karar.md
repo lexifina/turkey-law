@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1147 E. , 2012/5505 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 4 parsel sayılı 2789,47 m² yüzölçümündeki taşınmaz kadastro komisyonunca kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... davalı yararına edinme koşullarının gerçekleşmediğini öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın mera niteliği ile sınırlandırılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 103 ada 4 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen deliller ile belirlenmiştir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davalı ...'dan alınmasına, 05.09.2012 gününde oybirliği ile karar verildi.
