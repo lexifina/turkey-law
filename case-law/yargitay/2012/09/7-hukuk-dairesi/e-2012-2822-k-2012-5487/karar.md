@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2822 E. , 2012/5487 K.
+
+"İçtihat Metni"
+1- Dava konusu taşınmaza komşu 181 ada 95, 99, 105, 104, 101, 92, 96 ve 94 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğü'nden, vergi kayıtlarının ise İlçe Özel İdare Müdürlüğü'nden getirtilerek dosyaya konulması,
+2- Yararına tescil kararı verilen davacı ...'in açık kimlik bilgileri de eklenmek suretiyle adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle başkaca taşınmaz mal tespit ya da tescil edilip edilmediğinin Kadastro Müdürlüğü ve Tapu Sicil Müdürlüğü'nden sorularak alınacak cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.09.2012 gününde oybirliği ile karar verildi.
