@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8959 E. , 2012/14130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nın 66/1-e, CMK'nun 223/8 maddelerince zamanaşımı nedeniyle düşme
+
+Sanıklar hakkında "resmi belgede sahtecilik" suçundan açılan kamu davasında mahkemece yapılan yargılama sonucunda, sanıklar ..., ... ve ...'un 21.10.2002, sanık ...'ün 26.05.2003 tarihlerinde yapılan sorgularının dava zamanaşımını kesen sebepler olduğu gözetilmeksizin iddianamenin düzenlendiği tarihten hüküm tarihine kadar zamanaşımı süresinin gerçekleştiğinden bahisle düşme kararı verilmesi yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "resmi belgede sahtecilik" suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanıkların lehine olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarı itibariyle tabi olduğu aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03.11.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 06.09.2012 gününde oybirliğiyle karar verildi.
