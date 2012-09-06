@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2012/11983 E. , 2012/13849 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Taraflar arasındaki maddi tazminat istemine dair karar, davalı vekilince süresinde temyiz edilmiş olup bilahare vekaletnamesindeki yetkisine dayanarak temyiz talebinden feragat etmiş bulunduğundan davalı vekilinin vaki temyiz talebinin feragat nedeniyle REDDİNE, temyiz harcının istek halinde ilgiliye iadesine, 06/09/2012 gününde oybirliğiyle karar verildi.
