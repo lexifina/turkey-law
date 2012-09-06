@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1618 E. , 2012/5563 K.
+
+"İçtihat Metni"
+Davacının tutunduğu 05.03.1991 tarih 1 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleri ile birlikte kadastro tespitleri sırasında revizyon görüp görmediğinin Tapu Sicil Müdürlüğü'nden sorulması, istenilen hususların açıkça bildirilmesi ve denetime açık olacak şekilde okunaklı ve gerektiğinde bilgisayar çıktısına dökülerek gönderilmesi gerektiği yazılacak yazıya derç edilerek, alınacak cevabi yazının dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.09.2012 gününde oybirliğiyle karar verildi.
