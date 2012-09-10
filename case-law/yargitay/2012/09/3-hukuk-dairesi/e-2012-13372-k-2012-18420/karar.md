@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/13372 E. , 2012/18420 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 15 Ekim 2011 gününden başlayarak aylık 3.800,00 TL olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyize konu hüküm Sulh Hukuk Mahkemesince verilmiştir. 6217 Sayılı Kanunla 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3. maddede Bölge Adliye Mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2.nci maddesi uyarınca Resmi Gazetede ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunacağı hükme bağlanmıştır.
+Buna göre; Bölge Adliye Mahkemeleri göreve başlamadığı sürece 1 Ekim 2011 tarihinden sonra açılan davalarda da 1086 sayılı HUMK’daki kanun yoluna ilişkin hükümler uygulanacaktır.
+HUMK'na göre Sulh Hukuk Mahkemesi kararlarına karşı temyiz süresi 8 gün olup, bu süre, ilamın usulen taraflardan her birine tebliği ile işlemeye başlar. Kanunun tespit ettiği bu süre kesin olduğundan, hâkim bu süreyi eksiltip artıramaz.Somut olayda; Mahkeme hükmü davalı vekiline, 30.04.2012 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK’ nun 437.maddesinde öngörülen sekiz günlük yasal süre geçirildikten sonra 11.05.2012 tarihinde verilmiştir. Davalı vekili temyiz istemini süresinde yapmamıştır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebilir. Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin süre yönünden REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 10.09.2012 tarihinde oybirliğiyle karar verildi.
