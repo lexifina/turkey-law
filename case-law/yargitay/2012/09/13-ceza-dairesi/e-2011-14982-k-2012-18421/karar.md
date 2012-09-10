@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/14982 E. , 2012/18421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, sahte plaka tanzimi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+Adli sicil kaydına göre kasıtlı suçtan hükümlülüğü bulunan sanık hakkında, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK’nın 231/5-14. maddesinin uygulama olanağı bulunmadığı ve uygulama yapılmayan 5237 sayılı TCK’nın 53. maddesinin, mahkumiyetin doğal sonucu olarak infaz aşamasında gözetilmesi olanaklı kabul edilmiş, sanığın park halindeki kilitli otomobili çaldığının anlaşılması karşısında, eyleminin 5237 sayılı TCK'nın 142/1. maddesinin (b) bendine uyduğu gözetilmeyerek, aynı maddenin (e) bendi ile hüküm kurulması sonuca etkili görülmediğinden bozma nedeni yapılmamış, 5237 sayılı TCK’nın 7/2 ve 5252 sayılı Kanunun 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilmeden yazılı şekilde karar verildiği anlaşılmış ise de, sanığın eyleminin 765 sayılı TCK’nın 493/1, 522(pek fahiş). maddesinde yer alan suça uyduğu ve 5237 sayılı TCK’nın açıkça sanık lehine sonuç doğurduğu kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ... ve müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II- Sanık hakkında sahte otomobil plakası düzenlemek suçundan kurulan hükmün temyiz incelemesine gelince:
+Sanık ...'nin eylemine uyan 765 sayılı TCK’nın 333/1. maddesind tanımlanan sahte otomobil plakası düzenlemek suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Kanunun 102/4. maddesinde öngörülen 5 yıllık asli zamanaşımının, sanık hakkında hükümlülük kararının verildiği 26.12.2006 tarihinden inceleme gününe kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle, 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 10.09.2012 tarihinde oybirliğiyle karar verildi.
