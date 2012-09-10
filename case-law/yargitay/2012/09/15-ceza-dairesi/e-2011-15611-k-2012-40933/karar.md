@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/15611 E. , 2012/40933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; Müşteki şirkete ait 24.900 kg kurşunsuz benzin yükünün Irak’a götürmek üzere Dörtyol delta dolum tesislerinden sanığın sevk ve idaresindeki ... plakalı araca yüklemesinin yapıldığı, ... Gümrük Müdürlüğünde yapılan tartım ve x-ray taraması sonucu araçta 6.980 kg yükün eksik olduğunun anlaşılması şeklindeki olayda, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığa kasten işlemiş olduğu suçtan dolayı verilen hapis cezasının kanuni sonucu olarak 5237 Sayılı Yasanın 53. maddesi 1.fıkrasının c bendinde yer alan hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm kurulması bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümde 5237 Sayılı Yasanın 53.maddesinin uygulamasıyla ilgili paragrafa 5237 Sayılı Yasanın 53.maddesi 1.fıkrasının a.b.d.e bendinde yer alan haklardan hapis cezasının infazı tamamlanıncaya kadar, 5237 Sayılı Yasanın 53.maddesi 1.fıkrasının c bendinde yer alan haklardan koşullu salıvermeye kadar yoksun bırakılmasına cümlesi eklenmek suretiyle diğer yönleri usül ve yasaya uygun hükümlerin DÜZELTİLEREK ONANMASINA, 10.09.2012 tarihinde oybirliğiyle karar verildi.
