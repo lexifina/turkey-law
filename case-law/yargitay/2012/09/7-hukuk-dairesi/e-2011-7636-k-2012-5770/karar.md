@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/7636 E. , 2012/5770 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 46 parsel sayılı 17759,04 m2 yüzölçümündeki taşınmaz Kadastro Komisyonunca 3402 sayılı Kadastro Kanununun 16/B maddesi hükmü uyarınca mera niteliği ile sınırlandırılmak suretiyle tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu 103 ada 46 parsel sayılı taşınmazın tespit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacı tarafın bir kayıt ve belgeye dayanmadığı, dava konusu 103 ada 46 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacı ...'dan alınmasına, 10.09.2012 gününde oybirliği ile karar verildi.
