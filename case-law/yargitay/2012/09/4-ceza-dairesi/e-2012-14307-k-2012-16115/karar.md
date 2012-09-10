@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2012/14307 E. , 2012/16115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, görevliye hakaret
+HÜKÜM : Hükümlülük
+
+5320 sayılı CYY. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+Yargıtay Cumhuriyet Başsavcılığının 15.05.2012 tarih ve 166537 sayılı yazısında, sanık ...'ın 04.08.2008 tarihinde ölümü nedeniyle sanık hakkında açılan kamu davasının doğrudan düşürülmesinden önce bozma kararı verilmesi gerektiği ileri sürülerek söz konusu maddi hatanın düzeltilmesi talep edilmiştir.
+Yapılan incelemede, Dairemizin 09.04.2012 tarih ve 2010/15072-2012/8162 sayılı ilamında yazım yanılgısı olarak nitelenebilecek herhangi bir maddi hatanın bulunmadığı görülmüştür. Talep yazısında belirtildiği gibi kamu davalarının düşürülmesine karar verilmesinden önce yerel mahkemenin kararının bozulmasına hükmedilebilmesi için halen yürürlükte bulunan 1412 sayılı CYY'nın 321.ve 322.maddelerinde de öngörüldüğü üzere yerel mahkemece verilen tarih itibariyle bir hukuka aykırılık halinin varlığının saptanması gerekmektedir. Somut olayda ise, Yerel Mahkeme hükmünün bozulmasını gerektiren herhangi bir hukuka aykırılık nedeni tespit edilememiştir. Temyiz aşamasında sanık ...'ın öldüğünün dosyada mevcut kayıtlardan anlaşılmasına göre kurulduğu tarih itibariyle hükümde bu yönden bir kanuna aykırılık bulunmamaktadır. O halde, Yargıtay'ın inceleme yaptığı tarihte gerekleşen ölüm nedeniyle sanık hakkındaki kamu davasının doğrudan düşürülmesine karar verilmesine kanuni bir engel yoktur.
+Açıklanan nedenlerle istem yazısındaki düşünce yerinde görülmediğinden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Yargıtay Cumhuriyet Başsavcılığının Dairemizin 09.04.2012 tarih ve 2010/15072-2012/8162 sayılı kararıyla ilgili maddi hata düzeltme isteğinin REDDİNE, 10.09.2012 tarihinde oybirliğiyle karar verildi.
