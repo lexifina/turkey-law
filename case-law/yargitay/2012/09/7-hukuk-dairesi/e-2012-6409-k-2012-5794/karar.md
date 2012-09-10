@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/6409 E. , 2012/5794 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 143 ada 4 ve 7 parsel sayılı sırasıyla 1293,08 m² ve 744,77 m² yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde davalı olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından ... ... aleyhine açılan elatmanın önlenmesi davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davanın reddine, dava konusu taşınmazların davalı ... ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 143 ada 4 ve 7 parsel sayılı taşınmazlar üzerinde aktarılan dava tarihine kadar zilyet davalı ... ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.09.2012 gününde oybirliği ile karar verildi.
