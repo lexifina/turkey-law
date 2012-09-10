@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9686 E. , 2012/8706 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 03/10/2006 gün ve 2006/188 Esas, 2006/271 Karar sayılı hükmün O Yer C.Savcısı ve sanık müdafiin temyizi üzerine, Dairemizin 26/03/2012 gün ve 2008/4243 Esas, 2012/2596 Karar sayılı ilamı ile bozma yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 12/06/2012 tarih ve KD-2006/303817 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Ceza Genel Kurulunun 10/07/2012 günlü gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+İddia, savunma, deliller, itirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay C.Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden 6352 sayılı Kanunun 99. maddesi ile değişik CMK’nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
