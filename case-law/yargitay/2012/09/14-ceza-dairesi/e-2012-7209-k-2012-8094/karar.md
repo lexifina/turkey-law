@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/7209 E. , 2012/8094 K.
+
+"İçtihat Metni"
+Eziyet ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Diyarbakır 2. Çocuk Mahkemesinden verilen 15.02.2011 gün ve 2010/475 Esas, 2011/91 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki tavsif ve sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve 18.02.2012 tarihli Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararına göre temyiz incelemesi yapma görevi Yargıtay Yüksek 8. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.09.2012 tarihinde oybirliğiyle karar verildi.
