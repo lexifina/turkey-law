@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/7668 E. , 2012/5784 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 304 ada 77 parsel sayılı 452,21 m² yüzölçümündeki taşınmaz Sulh Hukuk Mahkemesinde davalı olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar ... ve ... aleyhine açılan elatmanın önlenmesi davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tarafların ortak miras bırakanı Hatice Semerci mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 304 ada 77 parsel sayılı taşınmaz üzerinde aktarılan dava tarihine kadar adlarına tescile karar verilen davacı ve davalı taraf yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.09.2012 gününde oybirliği ile karar verildi.
