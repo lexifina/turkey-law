@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9530 E. , 2012/8584 K.
+
+"İçtihat Metni"
+Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik, kamu görevlisinin suçu bildirmemesi, kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık suçlarından sanıklar ..., ..., ... ve ...'un yapılan yargılanmaları sırasında; İstanbul 5. Ağır Ceza Mahkemesi ile İstanbul 53. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul'da birden fazla Ağır Ceza Mahkemesi bulunmakla; İstanbul 53. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran İstanbul 5. Ağır Ceza Mahkemesinin kararının kanun yararına bozma yoluyla usulen kaldırılmadığı müddetçe bağlayıcı ve kesin olduğu bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
