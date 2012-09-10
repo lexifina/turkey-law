@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/19017 E. , 2012/14527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyanda bulunmak
+HÜKÜM : TCK.nun 204/1, 62. maddeleri uyarınca 1 yıl 8 ay hapis, TCK.nun 206, 62, 53. maddeleri uyarınca 2 ay 15 gün hapis, hak yoksunluğu
+
+Tekerrüre esas sabıkası olan sanık hakkında TCK.nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suç tarihinden önce kasıtlı başka suçtan mahkumiyeti bulunması nedeniyle hakkında 5728 sayılı yasa ile değişik CMK'nun 231. maddesinin uygulama koşulları bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanığın suç tarihinde, Yanık Cami Mahallesi muhtarı olan ...'e mahalleye yeni taşındığını, ikametgah kaydını yaptırmak istediğini ancak nüfus cüzdanının kayıp olduğunu, yeni bir cüzdan çıkartmak istediğini söyleyerek kendisine nüfus cüzdanı talep formu düzenlemesini sağladığı, sahte belge ile Karatay Nüfus Müdürlüğüne müracaat ettiği ve görevli memurlar tarafından ibraz edilen belgeden şüphelenilmesi üzerine nüfus cüzdanı düzenlenmeden sanığın yakalandığının anlaşılmasına göre sanığın eyleminin kül halinde 5490 sayılı Yasanın 67/1 maddesinde düzenlenen suçu oluşturacağı gözetilmeden, sanığın TCK'nun 204/1. maddesi uyarınca “resmi belgede sahtecilik” ve TCK'nun 206/1. maddesi gereğince “ resmi belgenin düzenlenmesinde yalan beyanda bulunmak” suçlarından ayrı ayrı mahkumiyetine karar verilmesi,
+2- Kabule göre; “resmi belgede sahtecilik” suçundan kurulan hükümde uygulama maddesi olarak TCK'nun 204/1 yerine 201/1. maddesi gösterilmek suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, 10.09.2012 gününde oybirliğiyle karar verildi.
