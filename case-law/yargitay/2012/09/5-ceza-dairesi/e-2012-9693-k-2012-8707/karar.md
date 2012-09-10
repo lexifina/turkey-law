@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9693 E. , 2012/8707 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair Kadıköy 3. Asliye Ceza Mahkemesinden verilen 28/12/2007 gün ve 2007/708 Esas, 2007/645 Karar sayılı hükmün sanık müdafiin temyizi üzerine, Dairemizin 05/03/2012 gün ve 2011/8798 Esas, 2012/1486 Karar sayılı ilamı ile bozma yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 22/05/2012 tarih ve KD-2008/73867 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Ceza Genel Kurulunun 10/07/2012 günlü gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+İddia, savunma, deliller, itirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay C.Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden 6352 sayılı Kanunun 99. maddesi ile değişik CMK’nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
