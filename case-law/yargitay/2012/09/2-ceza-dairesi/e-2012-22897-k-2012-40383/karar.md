@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2012/22897 E. , 2012/40383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik enerjisi hırsızlığı
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında elektrik enerjisi hırsızlığı suçundan kurulan beraat hükmünün şikayetçi vekili tarafından temyizi üzerine, “ 04/02/2008 havale tarihli katılma dilekçesi hakkında olumlu veya olumsuz bir karar verilmemesi suretiyle 5271 Sayılı CMK. nın 238/3. maddesine aykırı davranılması” gerekçesi ile bozulmasına dair Dairemizin 21/05/2012 tarihli ilamına Yargıtay Cumhuriyet Başsavcılığının yaptığı 09/07/2012 tarihli itiraz ve ekindeki dosyanın incelenmesi sonucu; şikayetçi vekilinin katılma istemini içeren 04/02/2008 havale tarihli dilekçesi hakkında olumlu veya olumsuz bir karar verilmediği, ancak, temyiz aşamasında Yargıtay tarafından 5271 sayılı CMK'nun 237. maddesinin 2. fıkrası uyarınca katılma isteminin kabulüne karar verilmesinin mümkün olduğu anlaşılmakla; Yargıtay Cumhuriyet Başsavcılığının itirazının bu nedenle kabulüne, Dairemizin 21/05/2012 tarih ve 2010/33728 esas 2012/14520 karar sayılı ilamın kaldırılmasına, katılma istemini hakkında mahkemece olumlu ya da olumsuz bir karar verilmeyen ve suçtan zarar gördüğü açıkça anlaşılan şikayetçi kurumun katılma isteminin 5271 sayılı CMK'nun 237. maddesinin 2. fıkrası uyarınca kabulüne karar verilerek yapılan incelemede;
+02/07/2012 tarihinde kabul edilerek, 29344 sayılı Resmi Gazetede yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrasına göre işlem yapılması için dosyanın mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE 10/09/2012 tarihinde oybirliğiyle karar verildi.
