@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/9384 E. , 2012/14576 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜMLÜ : Atlan SELÇUK
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak daha önce uygulanan hüküm ile sonradan yürürlüğe giren 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbirleriyle karşılaştırılması suretiyle lehe yasa belirlenip, CMK.nun 231. maddesinin uygulanmama nedenleri gösterilerek hüküm kurulduğundan hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Uyarlama yargılaması için yapılan yargılama giderlerinin hükümlüye yüklenemeyeceği ve kesinleşen kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği cihetle; önceki kesinleşen hükümdeki yargılama gideri ve vekalet ücretinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından yargılama giderlerine ilişkin bölüm çıkartılıp, kesinleşen 16.09.2003 tarihli kararda yer alan “19.000.000. TL (19 TL) yargılama giderinin hükümlüden tahsili ile hazineye gelir kaydına” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.09.2012 gününde oybirliği ile karar verildi.
