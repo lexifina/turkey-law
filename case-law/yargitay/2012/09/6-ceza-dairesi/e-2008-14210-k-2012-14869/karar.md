@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2008/14210 E. , 2012/14869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ... Barutcu’nun gerekçeli karar başlığındaki soy isminin ‘Barutçu’ olarak yanlış yazılması ve sanık ...’ın nüfusa kayıtlı olduğu köy adının nüfus kaydına uygun olarak yerinde düzeltilmesi olanaklı yazım hatası kabul edilmiş, sanıklar hakkında 5237 sayılı TCK.nun 53. maddesi uygulanmamış ise de, mahkumiyetin sonucu olarak infaz aşamasında gözetilmesi olanaklı görülmüş, 5237 sayılı TCY’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanıkların her iki yakanına karşı eylemlerinin, 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı Yasanın 116/2-4, 119/1-c maddelerinde düzenlenen işyeri dokunulmazlığını bozma suçunu oluşturduğunun gözetilmemesi; 5237 sayılı TCK.nun 145. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği de gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüde düşük miktarlar esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye sevk amacının dışında yorumlar getirilerek cezadan indirim yapılması, kanuna aykırı ise de, 765 ve 5237 sayılı Yasaların ayrı ayrı uygulandığında hükmolunan sonuç cezaların açıkça sanıklar yararına olması ve karşı temyiz bulunmaması nedeniyle anılan hususlar bu nedenle bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; sanıklar ..., ... , ... ve ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışındaki usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 10.09.2012 tarihinde oybirliğiyle karar verildi.
