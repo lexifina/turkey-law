@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2012/12690 E. , 2012/14831 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ... hakkında yapılan duruşma sonunda; mahkumiyetlerine ilişkin BAKIRKÖY 6.Ağır Ceza Mahkemesinden verilen 02/10/2006 gün ve 2002/309 esas, 2006/378 karar sayılı hükmün sanıklar savunmanlarının temyizi üzerine Dairemizin 11/07/2011 gün ve 2007/15078 esas, 2011/20502 karar sayılı ilamı ile bozma yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 26/08/2011 gün ve 2007/120558 sayılı itiraz yazısı (karar düzeltme) isteminde bulunulması ve Yargıtay Ceza Genel Kurulunun 14/02/2012 gün 2011/6-254 esas, 2012/32 sayılı kararı ile 15/05/2012 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Yargıtay Ceza Genel Kurulu'nun 14.02.2012 tarih ve 2011/6-254 Esas, 2012/32 Karar sayılı kararında belirtildiği üzere; savunmanlarının temyiz dilekçelerinin sanıklar ... ve ...’ya tebliğ edilmesi; tebligat belgelerine “Savunmanlarının temyizlerine onay verip vermedikleri, onay verdikleri takdirde temyiz incelemesinin yapılacağı, onay vermedikleri takdirde ise temyiz incelemesinin yapılmadan dosyanın mahalline iade edileceği” hususuna ilişkin ihtaratın yazılması; temyize onay vermeleri durumunda bu kez gerekçeli kararın sanık ... savunmanına tebliğinin sağlanması ve sonucuna göre dosyanın incelenmek için gönderilmesi için yerine tevdi edilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 10.09.2012 tarihinde oybirliğiyle karar verildi.
