@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/4054 E. , 2012/6369 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında 262 ada 13 parsel sayılı 268.24 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve iş bu taşınmaz ve üzerindeki 3 katlı kargir binanın 10 yıldan beri ... evladı ...'ın fiili kullanımda" olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmaz üzerinde bulunan binadaki 2 numaralı daire ve 1 numaralı dükkan ile birlikte taşınmazın 125 metrekare arsa hissesini 16.5.2008 tarihinde satın aldığını ileri sürerek dava açmıştır. Mahkemece yargılama sonunda davanın kabulüne ve çekişmeli 262 ada 13 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesine şerh edilen "işbu taşınmaz ve üzerindeki 3 katlı kargir bina 10 yıldan beri ... evladı ...'ın fiili kullanımındadır" ibaresinin iptali ile yerine "işbu taşınmaz ve üzerindeki 3 katlı kargir bina 2008 yılından beri binadaki 2 numaralı daire ve 1 numaralı dükkan... evladı ... ile binadaki 1 numaralı daire ve 2 numaralı dükkan ... evladı ...'ın arsası ile birlikte 1/2'şer oranında fiili kullanımındadır" şeklinde belirtilerek beyanlar hanesine şerhine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.09.2012 gününde oybirliği ile karar verildi.
