@@ -1,0 +1,21 @@
+(Kapatılan)22. Hukuk Dairesi 2012/4792 E. , 2012/17631 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi iş sözleşmesinin işverence sendikal sebeple feshedildiğini ... sürerek feshin geçersizliğine karar verilmesi, buna bağlı tazminat ile boşta geçen süre ücretinin belirlenmesi isteğinde bulunmuştur.
+Davalı, işyerinin Türkiye'de meydana gelen global ekonomik krizden etkilendiğini ve bunun sonucu olarak talep ve siparişlerdeki azalma, üretimin düşmesine sebep olduğunu bununla birlikte işgücü fazlalığı meydana geldiğini bu sebeple ekonomik sebeplerle işçi azaltılmasının kaçınılmaz olduğunu ve davacının iş sözleşmesinin de bu sebepten dolayı her türlü işçilik alacakları ödenmek suretiyle geçerli sebeple feshedildiğini savunmuştur.
+Mahkemece, tanıklarca işyerinde fason iş yaptırıldığı, yeni işçi alımları olduğu ve son dönemde fasona verilen işlerin arttığının beyan edilmesi karşısında işyerinde fason işin artması davalı tarafın sipariş azalması yönündeki iddiasını doğrulamamakta olup davacı tanıklarının beyanlarına göre de davacının sendikal faaliyeti dolayısı ile işten çıkartıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Hüküm davalı vekili tarafından temyiz edilmiştir.
+4857 sayılı İş Kanunu’nun 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+2821 sayılı Sendikalar Kanunu’nun “Sendikaya üye olup olmama hürriyetinin teminatı” başlıklı 31. maddesinin üçüncü fıkrasına göre; "İşveren, bir sendikaya üye olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında işin sevk ve dağıtımında, işçinin mesleki ilerlemesinde, işçinin ücret, ikramiye ve primlerinde, sosyal yardım ve disiplin hükümlerinde ve diğer hususlara ilişkin hükümlerin uygulanması veya çalıştırmaya son verilmesi bakımından herhangi bir ayırım yapamaz;" beşinci fıkrasına göre; "İşçiler, sendikaya üye olmaları veya olmamaları, iş saatleri dışında veya işverenin
+rızası ile iş saatleri içinde, işçi sendika veya konfederasyonlarının faaliyetlerine katılmalarından dolayı işten çıkarılamaz." Aynı maddenin altıncı fıkrasına göre ise; "Sendika üyeliği veya sendikal faaliyetlerden dolayı iş sözleşmesinin feshi halinde ise, İş Kanununun 18, 19, 20 ve 21 inci madde hükümleri uygulanır. Ancak, İş Kanunu'nun 21 inci maddesinin birinci fıkrası uyarınca ödenecek tazminat işçinin bir yıllık ücret tutarından az olamaz." denilmektedir.
+Dosya içeriğine göre fesih için geçerli bir sebebin varlığı davalı işverence kanıtlanmadığından mahkemece feshin geçersizliğine karar verilmiş olması isabetlidir.
+Ancak; feshin sendikal sebebe dayanıp dayanmadığı hususunda yapılan araştırma ve inceleme yetersizdir. Dosya içeriğine göre sendikanın yetki tespiti başvurusunda bulunup bulunmadığı ve yetki alıp almadığı ile işyerinde fesih tarihi itibari ile çalışan, sendikaya üye olan, üyelikten çekilen, üyelikten çekilenlerden çalıştırılan, iş sözleşmesi feshedilen, işten çıkarılanlardan sendikalı olan ve sendikalı olup da işyerinde çalışması devam eden işçiler olup olmadığı dosya içeriğinden anlaşılamamaktadır. Feshin sendikal sebebe dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli, emsal dava dosyaları getirtilmeli ve toplanacak deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan sebeple BOZULMASINA, peşin alınan temyiz harcının istek olması halinde ilgiliye iadesine, 10.09.2012 tarihinde oybirliği ile karar verildi.
