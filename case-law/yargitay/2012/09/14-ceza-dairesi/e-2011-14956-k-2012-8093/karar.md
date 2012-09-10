@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14956 E. , 2012/8093 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Salihli 2. Asliye Ceza Mahkemesinden verilen 27.12.2007 gün ve 2007/171 Esas, 2007/457 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ...'ya, 5271 sayılı CMK.nın 242/1 ve 260/2. maddeleri gereğince kanun yoluna başvurma hakkının bulunduğu nazara alınarak, yokluğunda verilen hükmün tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair belgenin bulunmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığının giderilmesi, verildiği takdirde temyiz dilekçesinin eklenmesinden ve bu temyizle ilgili ek tebliğname düzenlenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.09.2012 tarihinde oybirliğiyle karar verildi.
