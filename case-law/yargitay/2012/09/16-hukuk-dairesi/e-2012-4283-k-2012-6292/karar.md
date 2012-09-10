@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4283 E. , 2012/6292 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Köyü ... ada 2 parsel sayılı 493.92 metrekare yüzölçümündeki taşınmaz taşınmaz 6831 sayılı Yasa'nın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılmak suretiyle tespit edilmiş, iş bu taşınmazın 16 yıldan beri ...’ın kullanımında olup 2 katlı binanın kendisine ait olduğu beyanlar hanesinde gösterilmiştir. Davacı ... İdaresi muhdesatın bir bölümünün orman sınırları içinde kaldığını belirterek bu durumun beyanlar hanesinde gösterilmesi talebiyle Hazine ve ... hakkında dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, ... Köyü ... ada 2 parsel sayılı taşınmazın tespitinin iptaline, taşınmazın ağaçlık niteliği ile Hazine adına tesciline, beyanlar hanesine “6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe ve üzerinde bulunan 2 katlı bina ...’a ait olup 16 yıldan beri bu kişinin fiili kullanımındadır.Bahçe içerisinde bulunan 2 katlı binanın 13.4 metrekare yüzölçümündeki bölümü orman sınırları içinde kalmaktadır.” şerhinin yazılmasına karar verilmiş; hüküm, davacı ile davalılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.09.2012 gününde oybirliği ile karar verildi.
