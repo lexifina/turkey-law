@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9204 E. , 2012/8595 K.
+
+"İçtihat Metni"
+Hizmet nedeniyle güveni kötüye kullanma, resmi belgede sahtecilik, özel belgede sahtecilik, özel belgeyi bozma, yok etme veya gizleme suçlarından sanık ... hakkında yapılan yargılama sırasında; Erdemli 1. Asliye Ceza Mahkemesiyle Mersin 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin'de birden fazla Ağır Ceza Mahkemesi bulunmakla; Erdemli 1. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Mersin 2. Ağır Ceza Mahkemesinin kararının kanun yararına bozma yoluyla usulen kaldırılmadığı müddetçe bağlayıcı ve kesin olduğu bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
