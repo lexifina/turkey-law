@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2011/5240 E. , 2012/8541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, görevi kötüye kullanmak, 1163 sayılı Yasaya muhalefet, Türk Ticaret Kanununa muhalefet
+HÜKÜM : Mahkümiyet, zamanaşımı nedeniyle düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+17/02/2003 tarihli dilekçeyle S.S. ... Yapı Kooperatifi, 03/03/2003 havale tarihli dilekçelerle .... , ... , 03/04/2003 tarihli dilekçeyle ... ..., 07/04/2003 tarihli dilekçelerle ... , ..., ..., ..., ... , ..., ... , ... , ... , ..., ...'ın davaya katılma isteminde bulundukları ve bu hususta olumlu veya olumsuz karar verilmediği gözetilip yokluklarında verilen hükümlerin kendilerine tebliğinin zorunlu olmasına karşılık, hükmün belirtilen kişilere tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı,
+Suçtan zarar görüp sanıklardan şikayetçi olan müştekiler ... , ..., ..., ... , ..., ... , ..., ..., ..., ..., ... , ..., ..., ... ... 'ın temyiz hakkını kullanabilmeleri için yokluklarında verilen hükümlerin kendilerine tebliğinin zorunlu olmasına karşılık, hükmün belirtilen kişilere tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, hükmün, yukarıda gösterilen kişilere tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde anılan tebligat noksanlıklarının giderilerek alınacak tebligat parçaları ile bunlar tarafından hükümlerin temyiz edilmesi durumunda dilekçelerinin ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin kendilerine tebliği ile bunlara dair belgelerin eklenmesinden ve "temyiz vaki olursa bu hususta ek tebliğname düzenlendikten sonra" iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
