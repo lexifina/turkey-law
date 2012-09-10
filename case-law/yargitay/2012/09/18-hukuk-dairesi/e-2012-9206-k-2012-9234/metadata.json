@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2012/9206",
+  "karar_no": "2012/9234",
+  "decision_date": "2012-09-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=797384200",
+  "source_id": "797384200",
+  "source_sha256": "97dd44a0ed41b6ec5eabdcd160a554639cab94405a9c1486dd7dd812500ecb17",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:797384200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
