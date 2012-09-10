@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14510 E. , 2012/8086 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ereğli (Konya) Ağır Ceza Mahkemesinden verilen 06.06.2006 gün ve 2005/288 Esas, 2006/112 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili ve sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Katılanın temyiz aşamasında 02.12.2009 günlü dilekçeyle şikâyetinden vazgeçmesi nedeniyle vekilinin de kararı temyiz etme ... bulunmadığından vâki temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin sanıklar müdafilerinin temyizleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübûtu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.09.2012 tarihinde oybirliğiyle karar verildi.
