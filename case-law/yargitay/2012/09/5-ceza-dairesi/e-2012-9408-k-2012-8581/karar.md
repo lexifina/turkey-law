@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9408 E. , 2012/8581 K.
+
+"İçtihat Metni"
+Kanuna aykırı toplantı ve gösteri yürüyüşleri düzenleme yönetme bunların hareketlerine katılma suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Diyarbakır 6. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza (CMK'nın 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye ve CMK'nın 225. maddesinin içeriğine göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 07/06/2011 gün ve 2011/971 E. 2011/509 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2012 tarihinde oybirliğiyle karar verildi.
