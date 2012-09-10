@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/8233 E. , 2012/14552 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 339/1, 59/2. maddelerine göre 2 yıl 6 ay hapis cezası
+
+İstanbul Perakendeci Bakkallar ve Benzerleri ve Müstahdemleri Esnafı Odası başkanı olan sanık hakkında, 27.02.2002 tarihinde yapılacak olan genel kurulda oy kullanmalarını sağlamak amacıyla, karar defterinden, 15.01.2002 tarih ve 1/1 sayılı şeker zammına ilişkin kararı çıkararak, oda üyesi olmayan kişilerin isimlerinin bulunduğu haricen hazırlanmış belgeyi yönetim kurulu üyelerinin imzalarının üst kısmına yapıştırmak suretiyle sahte resmi belge tanzim ettiğinin iddia olunduğu, Fatih 1. Asliye Ceza Mahkemesinin 2003/55 esas sayılı dosyasında ise sanığın da aralarında bulunduğu 12 şahıs hakkında, aynı tarihte sahte üye kaydı yapıldığı iddiası ile ilgili olarak 'özel belgede sahtecilik' suçundan açılan ayrı bir davanın derdest olduğunun belirlendiği anlaşılmakla, Fatih 1. Asliye Ceza Mahkemesinin 2003/55 esas sayılı dava dosyası ile bu davanın olanaklı ise birleştirilmesi, anılan dosyanın sonuçlanmış olması durumunda ise bu dosya içerisine konularak delillerin birlikte değerlendirilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 10.09.2012 gününde oybirliğiyle karar verildi.
