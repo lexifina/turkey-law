@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/8376 E. , 2012/8170 K.
+
+"İçtihat Metni"
+Hayasızca harekette bulunma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Orhaneli Sulh Ceza Mahkemesinden verilen 14.10.2008 gün ve 2008/55 Esas, 2008/126 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delilere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazının reddine,
+Ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken 5237 sayılı TCK.nın 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimle serbestlik tedbirinin uygulanmasına" karar verilmesiyle yetinilmesi gerekirken hükümde 5275 sayılı Kanunun 108/1-c ve 108/4. maddelerinin uygulanmasına karar verilmesi bozmayı gerektirdiğinden, hükmün CMUK.nın 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapmaksızın CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 7/a ve b maddelerinin çıkarılıp yerine mükerrir sanık hakkında 5237 sayılı TCK.nın 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresi eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.09.2012 tarihinde oybirliğiyle karar verildi.
