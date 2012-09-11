@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/19962 E. , 2012/22769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında zamanaşımını kesen en son işlem olan mahkumiyet hükmünün verildiği 23.06.2005 tarihinden sonra 5 yıl içinde zamanaşımını kesen veya durduran sebepler olmaması karşısında 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen zamanaşımı süresinin hükümden önce gerçekleştiği gözetilmeden, yazılı şekilde sanık hakkında mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, ancak; suç tarihi itibariyle inceleme tarihinde, sanık lehine hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde düzenlenen zamanaşımı gerçekleşmiş bulunduğundan ve bu husus yeniden yargılamayı gerektirmediğinden, anılan kanun maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu kaçak akaryakıtın 5015sayılı Petrol Piyasası Kanununun Ek 5.maddesi gereğince müsaderesine, 11.09.2012 günü oybirliğiyle karar verildi.
