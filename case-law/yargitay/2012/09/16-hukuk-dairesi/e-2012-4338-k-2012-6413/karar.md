@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4338 E. , 2012/6413 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... ada ... parsel sayılı 1743,54 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın tarla olarak 20 yıldan beri ... Şeyyaz'ın kullanımında olduğu şerhi verilerek davalı Hazine adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde yanlışlıkla “...” olarak yazılan soyadının “...” olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davacı ...'nın kullanımında olduğunun tespitine, davacının tutanağa ... olarak yazılan soy isminin ... olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ne var ki; kadastro hakimi sicil oluşturmakla yükümlü olduğu halde taşınmaz hakkında tescil hükmü kurulmamış olması isabetsiz olup, bozma nedeni ise de, bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden, hüküm fıkrasının 1. bendinin 3. satırında yer alan "nolu" sözcüğünden sonra gelmek üzere "taşınmazın tespit gibi Hazine adına tapuya tesciline" sözlerinin yazılmasına ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 11.09.2012 gününde oybirliği ile karar verildi.
