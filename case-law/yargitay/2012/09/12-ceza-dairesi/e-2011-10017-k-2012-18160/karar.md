@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/10017 E. , 2012/18160 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : Beraat
+
+2863 Sayılı Kanuna Aykırılık suçundan sanıkların beraatlerine ilişkin hüküm mahalli Cumhuriyet Savcısı ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+...'nin suçtan doğrudan doğruya zarar gördüğü kabul edildiğinden katılan sıfatı ile hükmü temyiz etmesi mümkün görülmekle, tebliğnamedeki red görüşüne iştirak edilmemiştir.
+2863 sayılı Kanunun 4.maddesinde “haber verme zorunluluğu” başlığı altında taşınır ve taşınmaz kültür ve tabiat varlıklarını bulanların, malik oldukları veya kullandıkları arazinin içinde kültür ve tabiat varlığı bulunduğunu bilenlerin veya yeni haberdar olan malik ve zilyetlerin, bunu en geç üç gün içinde, en yakın müze müdürlüğüne veya köyde muhtara veya diğer yerlerde mülki idare amirlerine bildirmeye mecbur oldukları belirtilmiş, buna aykırı hareket edenlerin cezası aynı Kanunun 67/1 ve 5728 sayılı Kanunun 410. maddesi ile yapılan değişiklik öncesi 67. maddesinde düzenlenmiş olup, sanıkların temel kazma çalışmaları sırasında dava konusu yerde buldukları ve 06.12.2007 tarihli bilirkişi heyeti raporu ile Roma dönemine ait olup 2863 sayılı Kanun kapsamında taşınır kültür varlığı olduğu tespit edilen eserleri, üç günlük bildirim süresi dolmadan 06/08/2007 tarihinde yakalandıkları, bu itibarla sanıkların üzerilerine atılı suçun kanuni unsurlarının oluşmadığı anlaşılmakla;
+Yapılan yargılama sonunda sanıkların bildirim yükümlülüğüne bilerek aykırı hareket ettiklerine dair kesin ve inandırıcı kanıt elde edilemediği, sanıkların suç kastı ile hareket etmedikleri gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, bir nedene dayanmayan, mahalli Cumhuriyet Savcısının sanıkların mahkumiyetine karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 11/09/2012 tarihinde oybirliğiyle karar verildi.
