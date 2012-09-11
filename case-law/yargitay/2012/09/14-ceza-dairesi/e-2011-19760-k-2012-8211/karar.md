@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/19760 E. , 2012/8211 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoyma suçundan sanık ...'nun bozma üzerine yapılan yargılaması sonunda; mahkûmiyetine dair Ödemiş Ağır Ceza Mahkemesinden verilen 13.10.2009 gün ve 2009/192 Esas, 2009/191 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında, mağdurenin zararının giderilmediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmişse de; yargılama sürecinde tekrar suç işlemeyeceği yönünde kanaat edinilemediği gerekçesiyle hapis cezasının ertelenmediğinden söz edilmesi karşısında, CMK.nın 231/6-b maddesindeki öngörülen diğer hükmün açıklanmasının geri bırakılmaması şartının olayda gerçekleştiği anlaşılmakla bu husus bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.09.2012 tarihinde oybirliğiyle karar verildi.
