@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/3318 E. , 2012/4994 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün onanmasına ilişkin olarak Dairemizin, 21.03.2012 gün ve 2011/3456 Esas 2012/ 2172 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+
+- KARAR -
+
+Davacı, davalı kooperatifin 28.06.2009 tarihinde yapılan Genel Kurulu'nda yönetim kurulu üyeliğine seçildiğini, bu tarihten sonra yönetim kurulu üyeliğine seçilen üyelerin toplantıya çağrılmadığını ve seçim kararının 11.12.2009 tarihinde tescil edildiğini, bu süre içerisinde toplanıp görev dağılımı yapmayan kooperatif yönetim kurulu üyelerinin, kendisini yönetim kurulu üyeliğinden ihraç etmesinin kanuna ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, yönetim kurulu üyeliğinden çıkarılmasına ilişkin kararın iptalini talep ve dava etmiştir.
+Davalı kooperatif vekili, yönetim kurulu toplantılarının kooperatif merkezinde ve mutad zamanlarda yapıldığını, eski yönetim kurulu başkanı olan davacı tarafından bu durumun bilindiğini ve toplantıların sekreter aracılığıyla kendisine bildirildiğini, ayrıca 26.06.2010 tarihinde yapılan genel kurulda yeni yönetim kurulu üyelerinin seçildiğini ve davanın konusuz kaldığını savunarak, davanın reddini istemiştir.
+Mahkemece, 28.06.2009 tarihli Genel Kurul'da seçilen yönetim kurulu üyelerinden davacı ... ile dava dışı...'nun, 14.07.2009, 07.08.2009 ve 08.09.2009 tarihinde yapılan yönetim kurulu toplantılarına katılmadıkları, toplantıya katılmayan üyelere yönetim kurulu toplantısının yapılacağı yer ve tarihin taahhütlü mektupla ya da noter vasıtasıyla ihtarname gönderilerek çağrıda bulunulması gerektiği halde, davacıya bu yönde bir çağrı yapılmadan anasözleşmenin 45. maddesinin uygulanması suretiyle yönetim kurulu üyeliğinin düşürülmesine karar verildiği, 28.06.2009 tarihli Genel Kurul'da alınan kararların tescil ve ilanlarının 11.12.2009 tarihinde yapıldığı, çıkarma işleminin ise 16.12.2009 tarihinde noter vasıtasıyla bildirildiği, yapılan işlemlerin iyiniyet içermediği gerekçesiyle davacının üyeliğinin düşürülmesine ilişkin yönetim kurulu kararının iptaline dair verilen karar davalı vekilinin temyiz istemi üzerine Dairemizin 21.03.2012 tarih 2011/3456 Esas 2012/2172 Karar sayılı ilamıyla onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 11.09.2012 tarihinde oybirliğiyle karar verildi.
