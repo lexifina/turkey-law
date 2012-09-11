@@ -1,0 +1,19 @@
+(Kapatılan)15. Ceza Dairesi 2011/15528 E. , 2012/41045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat kararının temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK un 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; Sanığın Elbistan ilçesinde,merkezi Kahramanmaraş ilinde bulunan Akpolat Özel Güvenlik Şirketi adına kursiyer kaydı yaptığı,bu konuda şirketle aralarında sözleşme bulunduğu,katılanın sanığa,güvenlikçi sertifikası alması işlemi karşılığında 550 TL ödemeyi merkeze iletmek üzere yaptığı,sanığın 100 TL'yi merkeze teslim ettiği,450 TL'yi ise merkeze göndermediği,katılanın sınav sonucunda başarılı olup belgeyi almak istediğinde durumun ortaya çıktığı olayda hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın adli sicil kaydına göre tekerrüre esas olabilecek ilam bulunması karşısında ilamın kesinleşme ve infaz tarihlerini içerir şekilde onaylı suretinin dosya arasına getirtilip incelenerek tekerrüre esas olup olmadığının tartışılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sair temyiz itirazları yerinde görülmemiştir.
+Ancak,
+1-Yargıtay Ceza Genel Kurulunun 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde mahkemece hapis cezası alt sınırdan tayin edilmesine rağmen, adli para
+cezasının gerekçe gösterilmeksizin alt sınırın çok üzerinde 150 gün olarak tayin edilmesi suretiyle 5237 sayılı TCK.nun 61. maddesine aykırı davranılması,
+Bozmayı gerektirmiş,katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan,hüküm fıkrasından sırasıyla “120 gün" “100 gün” ve “2000 TL” terimlerinin çıkarılarak yerine sırasıyla “5 gün” “4 gün” ve “80 TL“ terimleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.09.2012 tarihinde oybirliğiyle karar verildi.
