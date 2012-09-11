@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4416 E. , 2012/6437 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... ada 4 parsel sayılı 5587,11 metrekare yüzölçümündeki taşınmaz, "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı" ve "parsel üzerindeki fındık ağaçlarının ... kızı ...'in kullanımında olup halen kendisine ait" olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ... taşınmazın beyanlar hanesinde yanlışlıkla “...” olarak yazılan isminin “...” olarak düzeltilmesi istemi ile Hazine ve Tapu Sicil Müdürlüğünü hasım göstermek suretiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davalı ... hakkındaki davanın husumet nedeniyle reddine, davalı ... hakkındaki davanın kabulüne, çekişmeli ... ada 4 parsel sayılı taşınmazın beyanlar hanesinde yer alan şerhin "... kızı ...'in kullanımında olup halen kendisine aittir" şeklinde düzeltilmesine karar verilmiş; hüküm, davalı ... ve Karasu Tapu Sicil Müdürlüğünü temsilen Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.09.2012 gününde oybirliği ile karar verildi.
