@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2012/6257 E. , 2012/41058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kasten Yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında mala zarar verme suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanık ...’in müşteki ...'den alacağını istemesi üzerine müşteki ...'in sanık ...'e ana avrat sinkaflı hakaretlerde bulunduğu, taraflar arasında tartışma başladığı, tartışma sırasında ...'in ...'e kasa fırlattığı ...'in kendisine fırlatılan kasayı alarak ...'in ... yerine attığı ve vitrin camlarının kırıldığı, müşteki ...'in bu esnada sanık ...'e de sinkaflı hakaretlerde bulunduğu, tarafların polis karakoluna götürüldüğü, polis karakolundaki işleri tamamlandıktan sonra ayrıldıkları, ... yerine gittiklerinde yeniden karşılaşan tarafların tartışmaya başladıkları, karşılıklı olarak birbirlerini yaralamaları şeklinde gerçekleşen kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanıklar ... ve ... hakkında basit yaralama suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Yapılan yargılamaya, toplanan delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine göre, sair temyiz itirazları yerinde görülmemiştir. Ancak;
+5271 sayılı CMK'nun 231/6-c fıkrasında belirtilen zarar kavramının, Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 11-250/13 sayılı kararında da kabul edildiği gibi belirlenebilir, ölçülebilir, somut maddi zarar olup manevi nitelikteki zararı kapsamadığı,
+Sanıkların sabıkasız olduğunun anlaşılması, yaralama suçunda dosyaya yansıyan, müşteki tarafından ileri sürülmüş ve belgelendirilmiş giderilmesi gereken ölçülebilir, belirlenebilir (somut) maddi bir zarar bulunup bulunmadığının müşteki ve sanıklardan sorulup bir saptama yapılmadan ve manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel teşkil etmeyeceği gözetilmeden, yasal ve yeterli gerekçe gösterilmeden CMK.nın 231.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 11.09.2012 gününde oybirliğiyle karar verildi.
