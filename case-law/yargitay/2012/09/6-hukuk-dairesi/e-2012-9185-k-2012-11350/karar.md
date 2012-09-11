@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/9185 E. , 2012/11350 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 14.12.2011 tarihli geri çevirme kararında; hükmün davalı ...,...ve...'a tebliğine ilişkin tebligat parçasında, "daimi yardımcısı Ayşe Karapeçen'e tebliğ edildi" açıklamasının yazılmış olduğu, muhatabın işyerinde bulunup bulunmadığı veya tebligatı alacak durumda olup olmadığının tebliğ evrakına açıkca ve ayrıca yazılmadığı, bu haliyle işlemin Tebligat Kanunu'nun 17. ve Tebligat Tüzüğü'nün 23. maddesinde belirtilen usule uymadığı belirtilerek hükmün adı geçen davalılara yöntemine uygun şekilde tebliğ edilmesi gerektiği belirtilmiştir. Ancak, mahkemece geri çevirme doğrultusunda çıkarılan tebligatın yine aynı şekilde muhatapların işlerinde olup olmadığı veya tebligatı alacak durumda olup olmadıkları belirtilmeksizin daimi yardımcıya tebliğ edildiği bu şekilde geri çevirme gereğine uyulmadığı görülmüştür. Bu kez gerekli özen gösterilerek adı geçen davalılara hükmün yöntemine uygun şekilde tebliğinin sağlanarak temyiz süresinin beklenilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.09.2012 tarihinde oybirliğiyle karar verildi.
