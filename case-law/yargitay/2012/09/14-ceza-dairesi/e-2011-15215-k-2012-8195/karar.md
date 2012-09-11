@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15215 E. , 2012/8195 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma (2 kez) suçlarından sanık ...'ün yapılan yargılaması sonunda; atılı suçlardan beraatine dair Cide Asliye Ceza Mahkemesinden verilen 16.09.2008 gün ve 2007/16 Esas, 2008/216 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınıp dosyaya eklenen nüfus kaydına göre sanığın hükümden sonra 18.09.2010 tarihinde öldüğü anlaşıldığından, sanık hakkındaki kamu davalarının 5237 sayılı TCK.nın 64. maddesi uyarınca düşmesine karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davalarının aynı Kanunun 322/1, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 11.09.2012 tarihinde oybirliğiyle karar verildi.
