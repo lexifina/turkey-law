@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/10078 E. , 2012/18171 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 51/1-3, 53/1. maddeleri uyarınca mahkumiyet, hapis cezasının ertelenmesi,
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan doğrudan doğruya zarar gören Didim Mal Müdürlüğünün davaya katılmasına karar verildiği halde, gerekçeli karar başlığında ...'nın da katılan olarak gösterilmesi, mahallinde düzeltilebilir maddi hata olarak değerlendirilmiş olup;
+Sanığın, Didim ilçesi, Dilek yarımadası, Büyük Menderes Deltası Milli Parkı, Balat Köyü, Kurtgediği köyünde bulunan ve tapuda Maliye Hazinesi adına kayıtlı olan, İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 14/12/1994 tarih ve 4448 sayılı kararı ile “1. derece doğal sit alanı” olarak tescil edilen, 1014 parsel sayılı taşınmaz üzerindeki doğal örtüyü kaldırıp zeytin ağacı dikmek suretiyle bu alana fiziki müdahalede bulunmaktan ibaret eylemi nedeniyle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, dava konusu yerin sit alanı olduğunu bilmediğine, suç kastının bulunmadığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın 5237 sayılı TCK' nın 53/1 maddesinde belirtilen haklardan yoksun bırakılmasına karar verildiği halde, bu hükmün ne şekilde uygulanacağının kararda açıkça gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının sekizinci paragrafının ilk cümlesi olan “Sanığın ertelenen hapis cezası nedeniyle 5237 sayılı TCK.nun 53/1. maddesi gereğince” ibaresi hükümden çıkarılarak yerine “ Sanığın kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak hapis cezasının infazı tamamlanıncaya kadar” cümlesinin eklenmesi suretiyle hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11/09/2012 tarihinde oy birliği ile karar verildi.
