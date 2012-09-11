@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/7250 E. , 2012/14591 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80, 59/2 ve 647 sayılı Yasanın 6. maddesi gereğince Erteli 1 yıl 11 ay 10 gün hapis cezası
+
+Daha önce kasıtlı suçtan mahkûmiyeti sebebiyle CMK'nun 231. maddesinin uygulanma imkânı bulunmayan sanık hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 43. maddesinde, 765 sayılı TCK'nun 80. maddesinden farklı olarak 'değişik zamanlarda' denilmesi nedeniyle aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, farklı keşide tarihli iki adet suça konu çekin alınan mal karşılığı olarak aynı anda katılana verilmek suretiyle kullanıldığının ve değişik zamanlarda kullanıldığına dair bir beyanın bulunmadığının anlaşılması karşısında; 5237 sayılı TCK'nun 43. maddesi kapsamında zincirleme suç koşullarının oluşmadığı, mahkemenin takdiri uygulaması da nazara alındığında alt sınırdan ceza tayini halinde 5237 sayılı Yasa hükümlerinin sanık lehine hükümler içerdiği gözetilmeden, anılan Yasa’nın 43. maddesindeki artırım oranının fazla olduğundan bahisle 765 sayılı TCK hükümleri uyarınca ceza tayin olunması suretiyle lehe yasanın hatalı belirlenip fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 11.09.2012 gününde oybirliği ile karar verildi.
