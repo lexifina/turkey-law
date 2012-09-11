@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/6186 E. , 2012/41047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, işyeri dokunulmazlığının ihlali, ... ve çalışma hürriyetinin ihlali
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur.Yıkma,yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır.Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılanın kiraladığı suça konu ... yerinin maliki olduğunu beyan eden ... ile sanık arasında mülkiyet konusunda hukuki ihtilaf olduğu mahkemece kabul edilmiş ise de; dosya içerisindeki belgelerden ... ve vekilinin suça konu yerin kendilerine ait olduğu ,tapularının olduğu ve hukuki bir ihtilaf olmadığını beyan ettikleri anlaşılmakla,gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; Üsküdar 4.Asliye Hukuk Mahkemesinin 2007/8 Esas ve 2008/124 Karar sayılı dosyasında sanığın mülkiyet iddiası ile ilgili kesinleşmiş ve sanığa tebliğ edilmiş bir karar olup olmadığı,tapu kayıtları ve varsa diğer belgelerin asıl veya onaylı suretleri getirtilip ... yeri hakkında hukuki ihtilafın suç tarihinde devam edip etmediği belirlenmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş,katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 11.09.2012 tarihinde oybirliğiyle karar verildi.
