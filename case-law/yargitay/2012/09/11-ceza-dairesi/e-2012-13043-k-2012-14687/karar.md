@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2012/13043 E. , 2012/14687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Dolandırıcılık
+HÜKÜM :1-Sahtecilik suçundan; 765 sayılı TCK.nun 342/1 ve 59/2. maddelerince 1 yıl 8 ay hapis cezasının 647 sayılı Yasanın 6. mad.ce ertelenmesine
+2-Dolandırıcılık suçundan;5237 sayılı TCK.nun 157/1, 62/1 ve 52/2. mad.ce 6.000 YTL ve 2.000 YTL a.p.c.
+
+Sanık müdafiinin duruşmalı inceleme isteminin hükmolunan cezasının türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildi:
+I-Sanık hakkında 'dolandırıcılık' suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin ve katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+II-Sanık hakkında 'resmi belgede sahtecilik' suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin ve katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Daha önce kasıtlı suçtan mahkumiyeti bulunmayan sanık hakkında verilen hapis cezasının ertelenmiş olması karşısında erteleme gerekçeleri de gözetilerek suçtan kaynaklanan zararın giderilip giderilmediği araştırılmadan ve herhangi bir gerekçe gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.09.2012 gününde oybirliğiyle karar verildi.
