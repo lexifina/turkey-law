@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/19647 E. , 2012/18179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 765 S TCK'nın 102/4 ve 104/2 maddeleri uyarınca zamanaşımı
+nedeniyle düşme
+2863 Sayılı Kanuna Aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığı adına katılma talebinde bulunulduğu ve katılma kararı bu yöndeki dilekçeye istinaden verildiği halde, gerekçeli karar başlığında Adana Deftardarlığının katılan olarak gösterilmesi,yine gerekçeli karar başlığında suç tarihinin kabul doğrultusunda “1994 yılı ve öncesi” yerine “08/04/2006” şeklinde gösterilmesi, mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Sanığın dava konusu yerin babası tarafından yaklaşık 11 yıl önce satın alındığını ve bu tarihte taşınmaz üzerinde ev ve ahırın mevcut bulunduğunu, kendisi ve babası tarafından dava konusu yere yeni bir ev ve ahır yapılmadığını savunması, bilirkişi raporu ile Adana Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 14/10/1993 tarih ve 1550 sayılı kararı ile “1. Derece Arkeolojik sit” alanı olarak tescil edilen Misis Antik kenti içerisinde yer alan suça konu yerde bulunan ev ve ahırın 15-20 yıllık olduğunu, yeni bir inşai çalışmanın mevcut olmadığının tespit edilmesi, bu itibarla asli dava zamanaşımı süresinin suç tarihi ile iddianamenin düzenlenme tarihleri arasında dolması karşısında, tebliğnamede zamanaşımı nedeniyle düşme kararı verilemeyeceğinden bahisle bozma öneren görüşe iştirak edilmemiş olup;
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, zamanaşımı süresinin dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin sanık hakkında eksik inceleme sonucu düşme kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme aykırı olarak ONANMASINA, 11/09/2012 tarihinde oybirliğiyle karar verildi.
