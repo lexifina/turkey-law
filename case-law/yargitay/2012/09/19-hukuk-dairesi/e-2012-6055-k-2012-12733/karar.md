@@ -1,0 +1,20 @@
+(Kapatılan)19. Hukuk Dairesi 2012/6055 E. , 2012/12733 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili şirketin dahilde işleme izin belgesi kapsamında davalı TMO’ dan 426,499-kg buğday almaya hak kazandığını, davalıya müracaat etmesine rağmen, kurban bayramı tatili ve arefe yoğunluğu gerekçe gösterilerek işlem yapılmadığını, müvekkiline 18.12.2009 tarihine kadar sözleşme yapabileceğini bildirir yazı gönderildiğini, ancak daha sonra müvekkilinin mal bedelini bankaya yatırıp buğdayın teslimini istemesine rağmen, davalı tarafın davacının izin belgesinin süresinin bayram tatili içerisinde dolduğunu belirterek yatırdığı bedeli iade ettiğini, davalının unsurları tamamlanan sözleşmeden haksız olarak dönmüş olduğunu ve müvekkilinin 120.307,74-TL zararının doğduğunu beyan ederek sözkonusu zararın ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı şirketin dâhilde işleme izin belgesinin geçerlilik süresinin 28.11.2009 tarihinde dolduğunu, müvekkili kurumun davacının iddia ettiği gibi 18.12.2009 tarihine kadar satış yapabileceğini ortaya koyan bir bağlanma iradesinin bulunmadığını, sözkonusu yazının tüm şube ve firmalara gönderilen ve fiyat değişimlerini bildirme amaçlı mutad bir yazı olduğunu, malın bedelinin davacıya iade edildiğini, davacı şirketin basiretli iş adamı gibi davranma yükümlülüğüne uymadığını, talebinin ve stok teyitlerinin aynı gün alınmasına karşın mal bedelinin yatırılmaması nedeniyle süresi içinde sözleşme yapılamadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonucunda, tacir olan davalının dahili işleme izin belgesinin süre bitim tarihinin tatil gününe geldiğini basiretli davranmak suretiyle önceden bilmesi gerektiği, bu belgenin süresinin son gününün tatile gelmesi halinde bir sonraki çalışma gününe uzadığına dair yasal bir düzenlemenin bulunmadığı, davalı kurumun 18.12.2009 tarihine kadar sözleşme yapılabileceğine dair yazısında izin belgesi süresini bilmediği davacıya geçerli izin belgesi bulunması halinde sözleşme yapabileceği son tarihi bildirmiş olduğu, belgesinin süresi sona eren davacı ile davalının sözleşme yapma zorunluluğunun bulunmadığı, bu nedenle davacı şirketin davalı tarafından zarara uğratıldığı iddiasının sübut bulmadığı belirtilerek, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisinde bulunan davalının 25.11.2009 gün ve 3293 sayılı faksında aynen;
+"Orta Anadolu İhracatçı Birlikleri Genel Sekreterliği' nden alınan 19.11.2009 tarih, 17007 sayılı yazıya istinaden, Murat Un Sanayi A.Ş. Firması ile Gümrük Beyannamesi(GB) kapsamında gerçekleştirmiş olduğu ihracatı karşılığında, Şube Müdürlüğünüzce 462,499 kg. ihracat sonrası peşin hububat satış sözleşmesi yapılabilecektir.
+
+Bu amaçla Orta Anadolu İhracatçı Birlikleri Genel Sekreterliği' nden alınan yazı ve eki listenin birer fotokopisi yazımız ekinde gönderilmektedir. Söz konusu hak ediş kapsamında firma tarafından 18 Aralık 2009(dahil) tarihine kadar sözleşme imzalanabilecek, bu tarihten sonra imzalanacak sözleşmeler için ise (18 Aralık 2009' dan sonra belirlenecek) yeni satış fiyatları geçerli olacaktır."
+denilmiştir.
+Somut olayda davacı, davalının Polatlı Şubesi' ne bu yazıda bildirilen tarihten önce 01.12.2009 tarihinde müracaat etmiştir.
+Hal böyle olunca mahkemece yukarıda açıklanan yazı üzerinde yeterince durulup karar yerinde tartışılarak varılacak uygun sonuca göre karar verilmesi gerekirken, eksik incelemeyle yazılı gerekçelerle davanın reddine karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, davacı vekilinin diğer temyiz nedenlerinin şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 11.09.2012 gününde oybirliğiyle karar verildi.
