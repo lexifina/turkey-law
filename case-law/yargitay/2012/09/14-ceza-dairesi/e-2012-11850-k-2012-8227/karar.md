@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/11850 E. , 2012/8227 K.
+
+"İçtihat Metni"
+Dairemizin 16.02.2012 gün ve 2011/21350 Esas, 2012/1757 sayılı Kararına, Yargıtay Cumhuriyet Başsavcılığının 29.05.2012 gün ve 2011/272947 sayılı itiraznamesi ile itiraz etmesi üzerine, dosyanın gönderildiği Yargıtay Ceza Genel Kurulunca 10.07.2012 gün ve 2012/1043 Esas, 2012/1607 sayılı gönderme kararı ile 05.07.2012 gün ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkralar ve aynı Kanunun 101. maddesi ile 5320 Kanuna eklenen geçici 5. madde gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 16.02.2012 gün ve 2011/21350-2012/1757 sayılı Kararı usul ve kanuna uygun bulunduğundan itiraz yerinde görülmemiş olup, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.09.2012 tarihinde oybirliğiyle karar verildi.
