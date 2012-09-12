@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2010/27565 E. , 2012/40666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, su hırsızlığı
+HÜKÜM : Mahkumiyet,beraat
+
+Dosya incelenerek gereği düşünüldü;
+1-Kasten yaralama suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK.nun 305/1.maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmadığından sanık ve katılanın temyiz istemlerinin aynı kanunun 317.maddesi gereğince REDDİNE,
+2-Sanık hakkında su hırsızlığı suçundan kurulan hükme ilişkin temyiz itirazlarına gelince,
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 12/09/2012 tarihinde oybirliğiyle karar verildi.
