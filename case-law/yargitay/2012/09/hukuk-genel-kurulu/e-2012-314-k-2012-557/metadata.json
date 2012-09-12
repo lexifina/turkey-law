@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Genel Kurulu",
+  "chamber_as_listed": "Hukuk Genel Kurulu",
+  "esas_no": "2012/314",
+  "karar_no": "2012/557",
+  "decision_date": "2012-09-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=77287700",
+  "source_id": "77287700",
+  "source_sha256": "3be5f2e263ae8fdabfc6f92569d02936b7ad8e0fb2d8ebc749e0cc307da5da0f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:77287700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
