@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/10052 E. , 2012/11399 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, borçlu ortağın alacaklısı tarafından icra mahkemesinden alınan yetkiye dayalı olarak açılan bir adet taşınmazın ortaklığının giderilmesine ilişkindir. Mahkemece taşınmazların ortaklığının satılarak giderilmesine, karar verilmiş hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalının sair temyiz itirazları yerinde değildir.
+Ancak; Mahkemece, dava konusu edilen taşınmazların satışına karar verildikten sonra satış bedelinin taraflara tapu kayıtları ve mirasçılık belgesindeki payları oranında paylaştırılmasına karar vermekle yetinilmesi gerekirken,borçlu paydaşın payına düşen miktarın...İcra Müdürlüğünün 2009/3300 esas sayılı dosyasına yatırılmasına karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasının 2. bendinde yazılı olan " , mirasçılardan ... hissesine isabet edecek bedelin öncelikle...2. İcra Müdürlüğünün 2009/3300 Esas sayılı dosyasına yatırılmasına '' ibaresi çıkarılarak hükmün düzeltilmiş bu şekli ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK 438.maddesi uyarınca DÜZELTİLEREK ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 12/09/2012 tarihinde oybirliğiyle karar verildi.
