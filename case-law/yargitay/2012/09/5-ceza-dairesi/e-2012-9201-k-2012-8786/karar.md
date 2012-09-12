@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9201 E. , 2012/8786 K.
+
+"İçtihat Metni"
+Tehdit ve yaralama suçlarından sanık ...'ın yapılan yargılaması sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Mersin 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Mersin 11. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Mersin 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Mersin ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, Mersin 2. Ağır Ceza Mahkemesinin kararının kanun yararına bozma yasa yolu sonucunda kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2012 tarihinde oybirliğiyle karar verildi.
