@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/7359 E. , 2012/5867 K.
+
+"İçtihat Metni"
+1-Dava konusu taşınmazın kadastro tutanağında askı ilan tarihleri yazılı bulunmadığından Gemerek İlçesi ... Köyü kadastro çalışma alanı ile ilgili askı ilan tarihlerinin Kadastro Müdürlüğünden,
+2-Dava ve temyize konu 211 ada 1 parsel sayılı taşınmaza komşu aynı ada 2 ve 3 parsel sayılı taşınmazlar hakkındaki Gemerek Kadastro Mahkemesinin 2007/84 E. sayılı dava dosyasının mahkemesinden, kesinleşmiş ise Tapu Sicil Müdürlüğünden,
+2-Dava ve temyize konu 211 ada 1 parsel sayılı taşınmazın çevresinde bulunan aynı ada 4 ve 5 parsel sayılı taşınmazların tespitlerinin kesinleşip kesinleşmediğinin belirlenmesi, kesinleşmişse kadastroca oluşan tapu kayıtlarının, varsa dayanağı mahkeme ilamı ve Yargıtay ilamlarının, kesinleşmemiş ise dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.09.2012 gününde oybirliği ile karar verildi.
