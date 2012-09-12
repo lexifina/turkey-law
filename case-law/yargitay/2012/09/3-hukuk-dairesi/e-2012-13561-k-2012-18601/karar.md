@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2012/13561 E. , 2012/18601 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 8.000,00 TL ecrimisil alacağının yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacı vekili dava dilekçesinde; taraflar arasında paylı mülkiyete tabi taşınmazların davalı tarafından kullanılması nedeniyle ecrimisil bedeli olarak 5.000 TL ile 3.000 TL işlemiş faiz olmak üzere toplam 8.000 TL'nin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Mahkemece; dava konusu taşınmazların davalı tarafından kullanıldığıdan bahisle, davanın kabulü ile, 5.000 TL ecrimisil ve 3.000 TL işlemiş faiz alacağının toplamı 8.000 TL'nin davalıdan tahsiline, bu miktarın asıl alacak miktarı olan 5.000 TL'sine dava tarihinden itibaren yasal faiz uygulanmasına karar verilmiş, hüküm davalı vekili tarafından süresinde temyiz edilmiştir.
+Kısa kararda, 3.000 TL'lik işlemiş faize ilişkin hüküm bulunmadığı halde, gerekçeli kararda; 3.000 TL işlemiş faiz alacağının da davalıdan tahsiline karar verilmiştir.Kısa karar ile gerekçeli kararın hüküm fıkraları arasında çelişki bulunmaktadır.10.4.1992 gün ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca kısa karar ile gerekçeli kararın çelişik bulunması hali bozma nedeni oluşturmaktadır.Anılan İçtihat gereğince, kısa kararla bağlı olmaksızın ve dosya münderecatına göre mahkemece bu hususlar gözönünde tutularak vicdani kanaate göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 12.09.2012 tarihinde oybirliğiyle karar verildi.
