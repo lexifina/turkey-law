@@ -1,0 +1,21 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/17221 E. , 2012/19744 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, ... Mahallesinde bulunan konutunun su aboneliğinin tesisi için davalıya müracaatta bulunduğunu, davalının abonelik için toplam 3759,68 TL kanal katılım payı ve şebeke hissesinin ödenmesini istediğini beyan ederek, bu bedelden borçlu olmadığının tespitini istedi.
+Davalı, davacıya ait meskenin olduğu yere kanalizasyon hizmeti getirdiğini, Belediye Gelirleri Kanunu 87 ve 88.maddeleri ve ASKİ Tarifeler Yönetmeliğinin 39.maddesi gereğince davacının kanal katılım payı ve şebeke hissesi ödemesi gerektiğini savunarak davanın reddini dilemiştir.
+Mahkemece, bilirkişi raporu doğrultusunda davanın kısmen kabulüne, davacı tarafın kanal katılım ve şebeke bedeli olarak 804,58 -TL 'den borçlu olduğunun tespitine, davalı tarafça talep edilen fazla tutardan borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Uyuşmazlık, davacının satın aldığı konuta su abonesi olmak için kanal katılım payı ve şebeke hissesi ödemekle yükümlü olup olmadığı konusundadır.
+2464 Sayılı Belediye Gelirleri Kanununun Kanalizasyon Harcamalarına Katılma Payı başlığı altında 87.maddesi "Belediyelerce ve belediyelere bağlı müesseselerce, aşağıdaki şekilde kanalizasyon tesisi yapılması halinde, bunlardan faydalanan gayrimenkullerin sahiplerinden, kanalizasyon harcamalarına katılma payı alınır:
+a)Kanalizasyon tesisi yapılması,
+b)Mevcut tesislerin sıhhi ve fenni şartlara göre ıslah edilmesi iki ve daha fazla yol kenarında bulunan gayrimenkuller hangi yoldaki kanalizasyona bağlanmış ise,
+payın hesabında yola ait kanalizasyon giderleri nazara alınır. " düzenlemesi getirmiştir.
+Aynı yasanın 88.maddesi su tesisleri için 87.maddeye paralel bir düzenleme öngörmüştür.
+ASKİ Tarifeler Yönetmeliğinin 39.maddesi "2464 Sayılı Belediye Gelirleri Kanunun 87. Ve 88.maddeleri gereği bir programa göre yapılacak yani; içme, kullanma, endüstri suyu ve kanalizasyon yatırımları ile mevcutların genişletilmesi (tevzi), iyileştirilmesi (ıslahı) amacıyla yapılan harcamalar ve istek üzerine ASKİ Genel Müdürlüğünce yapılacak işlerin toplam yatırım giderleri tesislerin hizmet edeceği saha dahilindeki gayrimenkullerin sahiplerinden su ve kanalizasyon tesisleri harcamalarına katılma payı alınır.
+Su ve Kanalizasyon şebekelerine katılma paylarının binasız arsanın vergi değeri payına isabet eden kısmı, inşaat ruhsatının alınması aşamasında avans olarak tahsil edilir.
+Bina tamamlandıktan sonra bağımsız bölümlere veya binanın tamamına tahsis aboneliği verilmesi sırasında arsa değeri üzerinden alınan avans düşülerek, yapı değerinin ... vergi beyanı üzerinden ayrıca %2 oranından fazla olmamak üzere katılım payı tahsil edilir" düzenlemesini getirmiştir.
+Yukarıda belirtilen yasa ve tarifeler yönetmeliği hükümleri birlikte değerlendirildiğinde davalı tarafça yeni kanalizasyon ve içme suyu tesisleri yapılmış veya mevcutların iyileştirilmesi yapıldığı taktirde, tesislerin hizmet edeceği saha dahilindeki gayrimenkul sahiplerinden yönetmelikte belirlenen ilkelere göre su ve kanalizasyon tesisleri katılım payı ve şebeke hissesini talebe hakkı vardır. Ancak bu katılım payı ve şebeke hissesi davalı tarafça hizmet götürülmesi koşuluna bağlı olarak alınır. Bu durumda hizmet götürüldüğünün davalı tarafça kanıtlanması halinde davacı katılım payının ve şebeke hissesinin yüklenici veya kendisi tarafından ödendiğini kanıtlamakla yükümlüdür. Somut olayda davalıca yeni hizmet götürüldüğü dosya kapsamından anlaşılmaktadır. Hal böyle olunca bu konuda davacının delilleri toplanıp yeniden bilirkişi incelemesi yapılarak, taraf ve yargı denetimine elverişli bilirkişi raporu alınıp, sonuca uygun bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı lehine BOZULMASINA, peşin alınan 193.95 TL. temyiz harcının istek halinde iadesine, 12.9.2012 gününde oybirliğiyle karar verildi.
