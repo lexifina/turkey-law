@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4410 E. , 2012/6516 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ.
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeniyle ... Köyü çalışma alanında bulunan 116 ada 19 parsel sayılı 1236,29 metrekare yüzölçümündeki taşınmmaz davalı ..., ... ada 62,70 parsel sayılı 1550,06 ve 1402,90 metrekare yüzölçümündeki taşınmazlar dava dışı..., ... ada ... ve 189 ada 7 parsel sayılı 2034,72, 3583,30 metrekare yüzölçümündeki taşınmmazlar dava dışı ... ; kazandırıcı zamanaşımı ve hibe nedeniyle 184 ada 7 parsel sayılı 5406,68 metrekare yüzölçümündeki taşınmaz dava dışı ... , ... (... kızı), ...; 184 ada 49 parsel sayılı 4432,19 metrekare yüzölçümündeki taşınmaz dava dışı ...; 184 ada 61 ve 185 ada 4 parsel sayılı 2737,58 ve 4089,95 metrekare yüzölçümündeki taşınmazlar dava dışı ... , .... ve ... adına tespit edilmiştir. Davacı ..., irsen intikale dayanarak ...'i davalı göstermek suretiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın pasif husumet yokluğundan reddine, dava konusu taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.09.2012 gününde oybirliği ile karar verildi.
