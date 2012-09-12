@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2011/4811 E. , 2012/5660 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı vekili avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan alacak ile ilgili yapılan icra takibine itirazın iptali talebine ilişkin olup mahkemece davanın kısmen kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı davasında davalıdan olan alacak bakiyesi ile ilgili icra takibine geçtiğini ancak davalının takibe itiraz ettiğini belirterek itirazın iptaline karar verilmesini talep etmiştir. Mahkemece sözleşme ve bilirkişi raporu da dikkate alınarak davanın kısmen kabulüne karar verilmiş olup bu haliyle alacağın varlığı ve miktarı yargılama yapılarak belirlendiğinden likid olduğunun kabulü mümkün değildir. Mahkemece buna rağmen alacak üzerinden davacı lehine icra-inkar tazminatına hükmedilmesi doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HMK'nın geçici 3. maddesi yollaması ile HUMK'nın 438/VII. maddesi gereği düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bent uyarınca mahkeme kararının 1 nolu hüküm fıkrasında üçüncü satırında bulunan “asıl alacağın %40'ı oranında icra-inkar taminatının davalıdan alınarak davacıya verilmesine” cümlesinin karardan çıkarılmasına, yerine “davacının koşulları oluşmayan icra-inkar tazminatı talebinin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, 900,00 TL duruşma vekalet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 12.09.2012 gününde oybirliğiyle karar verildi.
