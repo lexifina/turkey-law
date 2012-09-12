@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1640 E. , 2012/5874 K.
+
+"İçtihat Metni"
+Dairemizin 28.04.2011 tarih 2010/3465-2011/2906 E.K. sayılı iade kararı yerine getirilmiş ancak; bu kez de temyiz incelemesi için gönderilen dosyanın tek klasörden oluştuğu, dosya içeriğinden ise eklerinin bulunduğu belirlenmiştir. Mahkemece gerekli araştırma yapılarak anılan dosyanın bütün ekleri ile birlikte gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.09.2012 gününde oybirliği ile karar verildi.
