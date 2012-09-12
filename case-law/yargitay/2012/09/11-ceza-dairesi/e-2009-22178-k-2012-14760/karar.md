@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/22178 E. , 2012/14760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK'nun 204/1, 43/1, 62, 53. maddelerince 2 yıl 1 ay hapis cezası ve güvenlik tedbiri uygulaması
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre; sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer birçok kararında açıklandığı üzere, 5237 sayılı TCK’nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın gerçek kimliğini bilmeleri nedeniyle ibraz ettiği sahte nüfus cüzdanına itibar etmeyen emniyet güçlerince hemen olay anında yapılan üst aramasında suça konu sahte sürücü belgesinin de aynı anda ele geçirildiği gibi dosya kapsamına göre de bu belgelerin farklı zamanlarda düzenlendiğine dair kesin delil bulunmadığı anlaşıldığından zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı ancak, birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK’nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi gereğince istem gibi BOZULMASINA, 12.09.2012 gününde oybirliğiyle karar verildi.
