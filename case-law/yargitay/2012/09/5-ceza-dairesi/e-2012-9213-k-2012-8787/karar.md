@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9213 E. , 2012/8787 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'in yapılan yargılaması sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Antalya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, eylemin internet üzerinden verilen öğretmenden satılık ilanı ile gerçekleştirilmesi nedeniyle basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle işlenip işlenmediğinin tartışılmasının üst dereceli Ağır Ceza Mahkemesinin görevi olduğu anlaşılmakla yerinde görülmeyen Antalya 2. Ağır Ceza Mahkemesinin 22/05/2012 gün ve 2012/112 E. 2012/123 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2012 tarihinde oybirliğiyle karar verildi.
