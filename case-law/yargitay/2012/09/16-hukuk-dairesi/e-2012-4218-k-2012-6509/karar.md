@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/4218 E. , 2012/6509 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Yavuz Selim Mahallesi mevkiinde bulunan 211 ada 5 parsel sayılı 91,93 ve aynı ada 8 parsel sayılı 112,52 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve kulanıcısının tespit edilemediği şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., kendi adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile her iki çekişmeli taşınmazın tapu kaydının beyanlar hanesine taşınmazların 05.03.1989 tarihinden beri davacının fiili kullanımında olduğu şerhinin yazılmasına karar verilmiş, hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmadığına ve dava 3402 sayılı Yasa'nın 12/3. fıkrasında düzenlenen 10 yıllık hak düşürücü süre içinde açıldığına göre sair temyiz itirazları yerinde değildir. Ancak tapu sicilinde mevcut bulunan ve çekişmeli taşınmazın kullanıcısının tespit edilemediğine ilişkin şerhin iptaline karar verilmeden yazılı şekilde hüküm kurulması isabetsiz ise de bu yanlışlığın düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 1. bendinin sonuna “çekişmeli taşınmazların beyanlar hanesinde yazılı bulunan kullanım şerhinin iptaline” sözcüklerinin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 12.09.2012 gününde oybirliğiyle karar verildi.
