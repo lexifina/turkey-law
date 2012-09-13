@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2012/18192 E. , 2012/18936 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; hırsızlık suçundan TCK'nın 142/1-b maddesinden mahkumiyetine ilişkin Silifke 1. Asliye Mahkemesince verilen 30.04.2008 tarih 2007/287 ve 2008/159 sayılı hükmün sanığın temyizi üzerine Dairemizin 13.03.2012 tarih ve 2011/8077-2012/5740 sayılı ilamı ile sanığın eyleminin TCK'nın 142/1-e maddesine uyduğu halde aynı Yasanın 142/1-b maddesi ile uygulama yapılması sonuç ceza aynı olduğundan ve suçun gece işlenmesi nedeniyle de TCK'nın 143. maddesiyle artırım yapılmaması ise aleyhe temyiz olmadığından Eleştirerek Onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 03.05.2012 tarih ve 2008/255370 sayılı yazısı ile sanığın eyleminin TCK'nın 141. maddesine uyması dolayısıyla verilen kararın Bozulması yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih 2012/840-1429 sayılı kararı ile 6352 sayılı Yasanın 99 ve 101. maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü.
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 03.05.2012 tarih ve 2008/255370 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK'nın 308/2. fıkrası uyarınca Dairemizin 13.03.2012 tarih ve 2011/8077-2012/5740 sayılı Onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 13.09.2012 tarihinde oybirliğiyle karar verildi.
