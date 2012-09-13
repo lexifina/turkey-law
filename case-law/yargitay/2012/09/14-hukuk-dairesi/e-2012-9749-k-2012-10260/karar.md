@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2012/9749 E. , 2012/10260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydında kimlik bilgilerinin düzeltilmesi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 30.04.2012 gün ve 2012/4962-6018 sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Davacılar, murislerine ait 2994 ada 25 parsel sayılı taşınmazın tapu kaydında “... oğlu ... ...” şeklindeki kimlik bilgilerinin “... oğlu ... ... ...” olarak düzeltilmesini istemişlerdir.
+Mahkemece, davanın kabulüne karar verilmiş, davalı vekilinin temyizi üzerine Dairemizin 30.04.2012 günlü 2012/4962 Esas, 2012/6018 Karar sayılı ilamı ile hükmün onanmasına karar verilmiştir.
+Davalı vekili karar düzeltme talebinde bulunmuştur.
+1-Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriğine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacılar, 2994 ada 25 parsel sayılı taşınmazın tapu kaydında murislerinin hatalı yazılan kimlik bilgilerinin düzeltilmesini istemiştir. Mahkemece toplanan delillere göre davanın kabulüne karar verilmiştir.Her ne kadar karar Dairemizce onanmış ise de dosya içinde bulunan tapu kayıtları incelendiğinde dava konusu 2994 ada 25 parsel sayılı taşınmazın imar uygulaması sonucu 28955 ada 2 parsel numarasını aldığı anlaşılmaktadır. Hükmün infazı sırasında tereddüt yaşanmaması için düzeltme işleminin son kayıt üzerinden yapılması gerekir iken kapalı kayıt üzerinden düzeltme kararı verilmesi doğru görülmemiş ancak bu yanlışlığın giderilmesi kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nun 438/VII. maddesi uyarınca hükmün aşağıdaki şekilde düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalı vekilinin karar düzeltme itirazlarının reddine; (2). bentte açıklanan nedenlerle davalı vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 30.04.2012 tarihli 2012/4962-6018 esas ve karar sayılı onama ilamının kaldırılarak , hüküm fıkrasının 2 numaralı bendinin 1. satırında yer alan “2994 ada 25” rakamının hüküm fıkrasından çıkartılmasına, yerine “28955 ada 2” rakamlarının yazılmasına hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 13.09.2012 tarihinde oybirliği ile karar verildi.
