@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/18260 E. , 2012/14693 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :101-225
+
+İnceleme konusu karar, ödenmeyen aylık ücretler için ücret garanti fonundan yararlandırılması gerektiğinin tespiti isteğine ilişkin olup, Yargıtay 22. Hukuk Dairesinin bozma kararı bulunmaktadır.
+Belirtilen nedenle dosyanın Yargıtay 22.Hukuk Dairesine GÖNDERİLMESİNE, 13.09.2012 gününde oybirliğiyle karar verildi.
