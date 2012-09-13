@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/23431 E. , 2012/14861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 43, 62/1, 53/1-2. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına, kısıtlama uygulanmasına,
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+I-5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın, suça konu sürücü belgesi ile nüfus cüzdanını kullanmak şeklinde gerçekleşen eylemi nedeniyle, belgelerin farklı tarihlerde düzenlendiğine dair kesin delil bulunmayıp, TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı cihetle, sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayini gerektiği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+II- Suça konu sürücü belgesi ile nüfus cüzdanının dosyada delil olarak saklanmasına karar verilmesi ile yetinilmesi yerine, infazda tereddüt oluşturacak şekilde "karar kesinleştiğinde iptallerine ve dosyada delil olarak saklanmalarına" şeklinde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13.09.2012 gününde oybirliğiyle karar verildi.
