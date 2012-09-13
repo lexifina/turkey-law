@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/265 E. , 2012/18506 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temyiz aşamasında temin edilen bilirkişi listesinden, 14.02.2007 tarihli bilirkişi raporunu tanzim eden bilirkişi Haydar Kökten'in Ankara İl Adli Yargı İlk Derece Mahkemesi Adalet Komisyonu yeminli bilirkişi listesinde yer aldığı ve 12.02.2007 tarihli bilirkişi görevlendirme tutanağının Cumhuriyet Savcısı ile zabıt katibi tarafından imzalandığı ve kimse tarafından sahteliğinin iddia edilmediği anlaşıldığından, tebliğnamede bozma öneren (1), sanığın nüfus kayıt örneği Uyap ortamından alınarak dosyaya eklendiğinden tebliğnamede (2), dosya kapsamı nazara alındığında, sanığın katılanların zararını gidermediği anlaşılmakla, yetersiz gerekçe ile CMK'nın 231/5 maddesinin uygulanmadığı yönündeki (3) nolu görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın kusuru olmadığına, hız ile kaza arsında illiyet bağı olmadığına, katılanlar vekillerinin, sanığın asli kusurlu olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından, 1 yıl 8 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca en az ceza süresi kadar bir denetim süresi belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; yeniden yargılama gerektirmeyen bu hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükme 5. pragraftan sonra gelmek üzere "sanığın 5237 sayılı TCK'nın 51/3. maddesi gereğince 1 yıl 8 ay süre ile denetim altında bulundurulmasına" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.09.2012 tarihinde oybirliğiyle karar verildi.
