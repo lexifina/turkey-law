@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4766 E. , 2012/6586 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... İlçesi ... Mahallesi ... ada ... parsel sayılı 804,72 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve bahçe ile üzerindeki binanın 2002 yılından beri ... çocukları ..., ... ve ...'nın müştereken kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... ve arkadaşları, beyanlar hanesindeki zilyetlik şerhinde geçen ... adının yanlış yazıldığını, bu ismin gerçekte ... olduğunu belirterek gerekli düzeltmenin yapılması istemi ile dava açmışlardır. Yargılama sırasında davalı Hazine davaya dahil edilmiştir. Mahkemece yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesindeki zilyetlik şerhindeki "... ..." ibaresinin iptali ile yerine "..." isminin yazılması suretiyle düzeltilmesine ve taşınmazın mülkiyetinin tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.09.2012 gününde oybirliği ile karar verildi.
