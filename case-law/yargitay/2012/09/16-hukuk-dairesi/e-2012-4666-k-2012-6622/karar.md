@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4666 E. , 2012/6622 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... ada ... ve ... parsel sayılı 432.94 ve 401.55 metrekare yüzölçümündeki taşınmazlar beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 4 sayılı parselin ..., 5 sayılı parselin ... kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ... 5 sayılı parsel üzerinde bulunan evinin muhdesat olarak gösterilmediği ve taşınmazın eksik ölçüldüğü iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu 1348 ada 4 sayılı parselin 24.01.2011 tarihli teknik bilirkişi raporunda (A) harfi ile gösterilen bölümünün 1348 ada 5 sayılı parsele ilave edilmesine, 5 sayılı parselin beyanlar hanesindeki zilyetlik şerhinin "iş bu taşınmaz bahçe ve üzerindeki 18,08 metrekare taban alanlı 1 katlı binanın 10 yıldan beri ... oğlu ...'ın fiili kullanımındadır" şeklinde düzeltilmesine, çekişmeli taşınmazların tespit gibi Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.09.2012 gününde oybirliği ile karar verildi.
