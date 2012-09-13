@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2012/9498 E. , 2012/9327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, müvekkillerinin murisi...'e, davalıların maliki, sürücüsü ve trafik sigortacısı olduğu aracın çarpması sonucu vefat ettiğini bildirerek davacı anne ... için 10.000 TL maddi, 10.000 TL manevi, davacı baba ... için 10.000 TL maddi, 10.000 TL manevi, davacı kardeş ... için 5.000 TL maddi, 5.000 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile davacı ... için 6.709,27 TL maddi, 3.000 TL manevi tazminatın, davacı ... için 10.782,54 maddi, 3.000 TL manevi tazminatın, davacı ... için 2.000 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte (davalı ... şirketinin poliçe limitiyle sınırlı ve maddi tazminatlardan sorumlu olmak üzere) davalılardan müştereken ve müteselsilen tahsiline, davacı ...'in maddi tazminat talebinin reddine, davalı ... şirketine yönelik manevi tazminat taleplerinin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 348,05 TL fazla alınan onama harcının temyiz eden davacılara geri verilmesine 13.9.2012 gününde oybirliğiyle karar verildi.
