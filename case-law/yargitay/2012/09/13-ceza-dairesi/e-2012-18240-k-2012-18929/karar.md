@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2012/18240 E. , 2012/18929 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Adana 6. Asliye Ceza Mahkemesince verilen 05.06.2007 tarih ve 834-409 sayılı hükmün sanığın temyizi üzerine Dairemizin 29.11.2011 tarih ve 22183-6699 sayılı ile düzeltilerek onanması yolundaki kararına karşı, Yagıtay Cumhuriyet Başsavcığılı'nın 11.01.2012 tarih ve 2008/44631 sayılı yazısı ile verilen kararın düşmesi yönünde Yargıtay Birinci Başkanığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih ve 2012/89-765 sayılı kararı ile 6352 sayılı Yasanın 99 ve 101. maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya 04.09.2012 gününde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığının 11.01.2012 tarih ve 2008/44631 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 29.11.2011 tarih ve 22183-6699 sayılı kararları kaldırılarak yeniden yapılan incelemede;
+Dosyada mevcut 05.09.2012 tarihli nüfus kayıt örneğine göre sanığın hükümden sonra 28.06.2009 tarihinde öldüğünün anlaşılması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle itiraz gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 64/1. maddesi gereği sanık hakkındaki kamu davasının DÜŞMESİNE, 13.09.2012 tarihinde oybirliğiyle karar verildi.
