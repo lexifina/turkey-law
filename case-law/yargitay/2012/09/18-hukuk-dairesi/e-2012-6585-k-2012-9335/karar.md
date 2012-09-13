@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/6585 E. , 2012/9335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, vakfın tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Davacı vekili dava dilekçesinde; Denizli İli İlmi ve Dini Araştırmalar Vakfı senedinin tescilini istemiş, mahkemece davanın kabulüne karar verilmiştir. 4721 sayılı Türk Medeni Kanunu'nun 101. maddesine göre vakıf, gerçek veya tüzel kişilerin yeterli mal ve hakları belirli ve sürekli bir amaca özgülemeleriyle oluşan tüzel kişiliğe sahip mal topluluğudur. Bu hükümden de anlaşılacağı üzere, vakfedilen malın amacın gerçekleştirilmesine en azından başlangıcı itibarıyla yeterli olması gerekir. Tesciline karar verilen vakfa 5.000 TL nakit ve bundan ayrı bir taşınmazın 1/5 hissesi özgülenmiştir. Dosyanın incelenmesinden; vakfa özgülenen nakit para ve ne miktarda gelir getirdiği denetlenemeyen taşınmaz hissesinin vakıf senedinin 3.maddesindeki vakfın amaç ve faaliyetlerini gerçekleştirecek miktarda olmadığı görülmektedir. Bu nedenle; mahkemece, tescili istenilen vakfa yukarıda belirtildiği şekilde en azından başlangıç için yeterli olabilecek para ve malın miktarı belirlenip, bunun da vakfa özgülenmesi yönünden davacı tarafa süre verilip hasıl olacak sonuca göre karar verilmesi gerekirken, bu husus dikkate alınmadan tescile karar verilmesi,
+2-Dava konusu vakfın tesciline karar verilen 10212 ve 13941 yevmiye nolu noter senetlerinin 6. maddesinde, 361 parsel nolu taşınmazın vakfa malvarlığı olarak özgülenmiş olduğunun bildirilmesine rağmen infazda ve uygulamada çelişki oluşturacak şekilde mahkeme kararında bu parselin sadece vakfın kurucularından ...’a ait 1/5 hissesinin tesciline hükmedilmiş bulunması,
+Doğru görülmemiştir
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 13.09.2012 gününde oybirliğiyle karar verildi.
