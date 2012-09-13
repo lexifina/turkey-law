@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2012/12174 E. , 2012/41341 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 157/1, 62, 52/2-4, 58/6-7, 53/1 maddeleri gereğince 4 yıl 2 ay hapis ve 16.660 Türk lirası adli para cezası ile cezalandırılmasına dair Adana 7. Asliye Ceza Mahkemesinin 12.06.2008 gün ve 2008/296 esas, 2008/542 sayılı kararı aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02.12.2008 gün ve 2008/228992 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 19/03/2012 gün ve 2011/11701 Esas, 2012/32166 sayılı kararıyla hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK.nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 19.03.2012 gün ve 2011/11701 Esas, 2012/32166 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 13.09.2012 tarihinde oybirliğiyle karar verildi.
