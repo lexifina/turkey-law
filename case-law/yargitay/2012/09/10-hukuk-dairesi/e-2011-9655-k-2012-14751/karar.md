@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2011/9655 E. , 2012/14751 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :381-652
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Davanın yasal dayanaklarından olan 6183 sayılı Kanunun “Ödeme emri” başlıklı 55’inci maddesinin ilk fıkrasında; kamu alacağını vadesinde ödemeyenlere, yedi gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı; “Ödeme emrine itiraz” başlığını taşıyan 58’inci maddesinin birinci fıkrasında; kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren yedi gün içinde itirazda bulunabileceği belirtilmiştir. Görüldüğü gibi; “menfi tespit” niteliğindeki ödeme emrine itiraz/ödeme emrinin iptali davasının yedi günlük hak düşürücü süre içerisinde açılması zorunlu olduğu gibi, kendisine ödeme emri gönderilen borçlunun itirazları da üç nedenle sınırlandırılmıştır. Kanun koyucu tarafından, tahsil edilmesi istenen alacak, kamusal nitelikte imtiyazlı olduğundan sürüncemede kalması önlenerek, hızla tahsilinin sağlanması istenmiş, bu nedenle kamu alacağına ilişkin takip kesinleştikten sonra yeni ve ayrı bir menfi tespit davası açılması yönünde herhangi bir hüküm öngörülmemiştir. Başka bir anlatımla; 6183 sayılı Kanunda, 2004 sayılı İcra ve İflas Kanunu'nun 72’nci maddesine koşut bir düzenleme bulunmadığı gibi, 6183 sayılı Kanunda menfi tespit davasına, “Üçüncü şahıslardaki menkul malların, alacak ve hakların haczi” başlıklı, 08.04.2006 günü yürürlüğe giren 5479 sayılı Kanunun 5’inci maddesi ile değiştirilen 79’uncu maddesinde “Herhangi bir nedenle itiraz süresinin geçirilmesi halinde üçüncü şahıs, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibarıyla amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır. ….” düzenlemesi ile yalnız üçüncü kişiler yönünden yer verilmiş, bu hak ve olanak, kamu alacağı borçluları için tanınmamıştır. Buna göre; takibin itiraz edilmeksizin/dava açılmaksızın kesinleşmesi veya itirazın/davanın, hak düşürücü sürenin geçirilmesi nedeniyle reddine karar verilmesi durumunda kamu alacağı borçlusunun, aynı konuda menfi tespit veya geri alım (istirdat) davası açabilmesi olanaksız olup, ancak, koşulları gerçekleştiği ve kanıtlandığı takdirde 506 sayılı Kanunun 84’üncü maddesine dayalı olarak açılacak dava ile primler Kurumdan geri istenebilecektir. Nitekim Yargıtay Hukuk Genel Kurulu’nun 26.04.2006 gün ve 2006/21-198 Esas, 2006/249 Karar; 03.10.2007 gün ve 2007/21-623 Esas, 2007/717 Karar; 27.02.2008 gün ve 2008/21-139 Esas, 2008/204; 27.02.2008 gün ve 2008/21-140 Esas, 2008/205 Karar numaralı ilâmlarında da aynı görüş ve yaklaşım benimsenmiştir.
+
+Bu yasal düzenleme ve açıklamalar ışığı altında dava değerlendirildiğinde; 2005/1764-1765-1766 ve 1767 takip nolu ödeme emirlerinin davacı Kooperatifin başkanı ... tebliğ edildiği 15.06.2005 tarihi ile eldeki davanın açıldığı 02.03.2011 tarihi itibariyle 7 günlük hak düşürücü sürenin geçtiği belirgin olduğundan, davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 13.09.2011 gününde oybirliğiyle karar verildi.
