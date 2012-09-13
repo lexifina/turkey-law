@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4803 E. , 2012/6588 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Mahallesi ... ada ... parsel sayılı 373,70 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ...'in kullanımında olduğu şerhi verilerek arsa niteliği ile Hazine adına tespit edilmiştir. Davacı Hazine vekili, beyanlar hanesindeki zilyetlik şerhinin iptali istemi ile dava açmıştır. Mahkemece yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesindeki davalı ... adına oluşturulan zilyetlik şerhinin iptaline, beyanlar hanesinin düzeltilmiş bu hali ile taşınmazın Hazine adına tespit gibi tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın davalının kullanımında olmadığı kabul edilmek sureti ile davanın kabulüne karar verilmiştir. Ne var ki, hüküm tarihi olan 27.12.2011 tarihinden sonra 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi, "Hazine tarafından kişiler aleyhine açılan davalar ile ilgili davaların durdurulacağı" hükmünü içermektedir. Hal böyle olunca anılan yasa maddesi uyarınca işlem yapılması zorunlu olduğundan hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine yer olmadığına, 13.09.2012 gününde oybirliğiyle karar verildi.
