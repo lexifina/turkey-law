@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9695 E. , 2012/8818 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair Sincan 1. Asliye Ceza Mahkemesinden verilen 06/03/2008 gün ve 2007/200 Esas, 2008/221 Karar sayılı hükmün sanığın temyizi üzerine, Dairemizin 28/11/2011 gün ve 2011/9174 Esas, 2011/24531 Karar sayılı ilamı ile bozma yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 27/01/2012 tarih ve KD-2008/183778 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Ceza Genel Kurulunun 10/07/2012 günlü gönderme kararı ile Daireye verilmekle incelenerek gereği düşünüldü:
+İddia, savunma, deliller, itirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay C.Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden 6352 sayılı Kanunun 99. maddesi ile değişik CMK’nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/09/2012 tarihinde oybirliğiyle karar verildi.
