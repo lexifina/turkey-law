@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7177 E. , 2012/5928 K.
+
+"İçtihat Metni"
+1-Davacı ...'nın yargılama sırasında öldüğü, aleyhine verilen hükmün mirasçılarına tebliğ edildiği, ancak kararın ... vekili olan Av.... tarafından temyiz edildiği, ... mirasçıları olan eşi ..., evlatları ..., ..., ..., ..., ... ve ... ile ...'e ait vekaletnamelerin dosyada bulunmadığı anlaşılmakla adı geçen vekilin bu kişilere ait vekaletnamelerinin varsa temin edilerek dosyaya konulması,
+2-Davalı Tahirin Köyü Tüzel Kişiliği aleyhindeki hükmün tebliğine dair tebliğ belgesi dosyada bulunmamaktadır. Adı geçene mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde adı geçene 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.09.2012 tarihinde oybirliğiyle karar verildi.
