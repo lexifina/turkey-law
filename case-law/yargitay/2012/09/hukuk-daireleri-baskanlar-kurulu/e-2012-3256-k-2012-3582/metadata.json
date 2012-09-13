@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Hukuk Daireleri Başkanlar Kurulu",
+  "esas_no": "2012/3256",
+  "karar_no": "2012/3582",
+  "decision_date": "2012-09-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=556710800",
+  "source_id": "556710800",
+  "source_sha256": "6bf8cd8420c73a7057d1e78264458e68a8b854f7c87d88578636d712ae0ab93d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:556710800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
