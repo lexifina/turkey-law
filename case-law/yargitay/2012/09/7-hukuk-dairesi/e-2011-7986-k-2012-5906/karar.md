@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7986 E. , 2012/5906 K.
+
+"İçtihat Metni"
+Davacı tarafın tutunduğu 10.2.1987 tarih ve 15 sayılı tapu kaydının geldisi olan 2.4.1955 tarih ve 288 sayılı tapu kaydının 4753 ve 5618 sayılı Kanun gereği oluştuğu belirlendiğine göre (1955 ve 60 nolu toprak tevzi komisyonunda 14 ada 2 parsel olarak tespit edilen) tapu kaydının dayanağı olan toprak tevzi komisyonu tarafından düzenlenen onaylı belirtmelik tutanak örneği ve haritasının İl Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.09.2012 gününde oybirliği ile karar verildi.
