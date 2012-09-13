@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/136 E. , 2012/18631 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1-2 b, 62, 52, 52/4. maddeleri uyarınca; mahkûmiyet,
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan ve yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafi ve vekile, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında katılan vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle katılan yararına avukatlık ücretine hükmedilemeyeceği, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılama gerektirmeyen bu hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından vekalet ücreti tayinine ilişkin kısmın çıkartılması, yargılama giderinin düzenlendiği 11. paragrafın 2. satırına "210 TL zorunlu müdafii ücreti” ibaresi eklenerek yargılama giderinin 331 TL olarak belirlenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 13.09.2012 tarihinde oybirliğiyle karar verildi.
