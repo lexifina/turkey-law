@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2012/4937 E. , 2012/5839 K.
+
+"İçtihat Metni"Davacı ... Sosyal End. Hiz. Tem. Mal. Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 26.03.2009 gün ve 2007/458-2009/137 sayılı hükmü onayan Dairemizin 04.04.2012 gün ve 2012/37-2012/2216 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 5.500,00 TL ile ıslahla birlikte 15.993,00 TL'nin tahsili talep edilmiş, ıslah talebi reddedilmiş, 5.500,00 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2012 tarihinden itibaren miktar ve değeri 10.300,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 14.09.2012 gününde oybirliğiyle karar verildi.
