@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/3364 E. , 2012/5137 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, borçluya ait geminin satışından sonra düzenlenen sıra cetvelinde, kurum alacaklarının 5 yıllık tahsil zamanaşımına uğradığı ve geçerli haciz kalmadığı gerekçesiyle müvekkiline pay ayrılmadığını, oysa SSK’nun 80. maddesine göre zamanaşımının 10 yıl olduğunu, aksi düşünülse dahi taksitlendirme ve ödeme ile zamanaşımının kesildiğini, ayrıca 2004/11246 sayılı dosyadan konulan haczin de dikkate alınmadığını ileri sürerek, sıra cetveli kararının kaldırılmasına ve satış bedelinden SGK Başkanlığına ödeme yapılmasına karar verilmesini talep etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+İcra Mahkemesi'nce, şikayetçi kurum alacaklarının AATUHK’nun 102. maddesi uyarınca 5 yıllık tahsil zamanaşımına tabi olduğu ve İİK’nun 106. ve 110. maddeleri kapsamında haczinin düştüğü gerekçesiyle şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz istemi üzerine, Dairemizin 13.10.2011 tarih, 2011/420 E. 1025 K. sayılı ilamıyla, “davacı kurum kayıtları üzerinde, alacağın zamanaşımına uğrayıp uğramadığı, zamanaşımını kesen bir sebebin bulunup bulunmadığı hususlarında bilirkişi incelemesi yaptırılıp, varılacak uygun sonuca göre bir karar verilmesi” gerektiği gerekçesiyle bozulmuş, mahalli mahkemece bozma kararına uyularak yapılan yargılama sırasında düzenlenen bilirkişi raporu benimsenerek şikayetin kabulüne karar verilmiştir.
+Kararı, şikayet olunan ... vekili temyiz etmiştir.
+Dosyadaki yazılara, İcra Mahkemesince uyulan bozma ilamı doğrultusunda inceleme yapılıp karar verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayet olunan ... vekilinin temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yerolmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 14.09.2012 tarihinde oybirliğiyle karar verildi.
