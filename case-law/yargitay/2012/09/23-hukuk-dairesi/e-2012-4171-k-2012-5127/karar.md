@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2012/4171 E. , 2012/5127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+2797 Sayılı Yasa'nın 14.maddesini değiştiren 6110 Sayılı Yasa'nın 8. Maddesinde ve Yargıtay Büyük Genel Kurulu'nun 09.02.2012 tarih ve 2012/1 sayılı Kararı'nda daireler arası iş bölümünün belirlemesinde mahkeme kararındaki nitelendirmenin esas alınacağı öngörülmüştür. Mahkemenin nitelendirilmesine göre, uyuşmazlık, kira alacağından kaynaklanan itirazın iptali istemine ilişkin olup, kararın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 6. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 14.09.2012 tarihinde oybirliğiyle karar verildi.
