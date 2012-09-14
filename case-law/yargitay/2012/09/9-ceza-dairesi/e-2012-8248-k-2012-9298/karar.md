@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2012/8248 E. , 2012/9298 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Esas-Karar No : 2008/192 - 2009/1530
+
+Muhafaza görevini kötüye kullanmak suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanununun 289/1, 62 ve 50/1-a maddeleri uyarınca 1500,00 ve 80.00 Türk Lirası adli para cezalaları ile cezalandırılmasına dair Kayseri 2. Sulh Ceza Mahkemesinin 08.12.2009 tarihli ve 2008/192 esas, 2009/1530 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre; Sanığın haczedilen ve kendisine yediemin olarak teslim edilen malların maliki olması sebebiyle 5237 sayılı Kanunun 289/1-ikinci cümlesine göre cezasından yarı oranında indirim yapılması gerektiğinin dikkate alınmamasında isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 05.07.2012 tarih ve 2012/11630/40687 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 20.07.2012 tarih ve 2012/189513 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Kayseri 2. Sulh Ceza Mahkemesinin 08.12.2009 tarih ve 2008/192 esas, 2009/1530 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak;
+Sanığa muhafaza görevini kötüye kullanma suçundan verilen temel ceza, sanığın bu malın sahibi olması nedeniyle TCK’nın 289/1-2. cümlesi uyarınca yarı oranında indirilerek 1 ay 15 gün hapis ve 2 gün adli para cezası, TCK’nın 62/1. maddesinin uygulanması ile 1/6 oranında indirilerek 1 ay 7 gün hapis ve 1 gün adli para cezası, kısa süreli hapis cezası TCK’nın 50/1-a ve 52/2. maddeleri uyarınca günlüğü takdiren 20 TL'den adli para cezasına çevrilmesi ile sonuç olarak 740 TL adli para cezası, 1 gün adli para cezası ise TCK'nın 52/2. maddesine göre günlüğü takdiren 20 TL'den hesaplanmak suretiyle sonuç olarak 20 TL adli para cezası ile cezalandırılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.09.2012 tarihinde oybirliğiyle karar verildi.
