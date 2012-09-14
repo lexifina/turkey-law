@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/7427 E. , 2012/14944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak, yasal defter ve belgeleri gizlemek
+HÜKÜM : a)Sahte fatura kullanmak suçundan zamanaşımı nedeni ile ortadan kaldırılmasına dair
+b)Defter ve belgelerini teslim etmemek suçundan beraatine dair
+
+I-5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2000 takvim yılında sahte fatura kullanmak" suçunun cezasının türü ve üst sınırı itibariyle tabi olduğu ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin zamanaşımının gerçekleşmediğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Katılan vekilinin "yasal defter ve belgeleri gizlemek" suçundan kurulan hükme yönelik temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa isnat olunan “yasal defter ve belgeleri gizlemek” suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 14.09.2012 gününde oybirliğiyle karar verildi.
