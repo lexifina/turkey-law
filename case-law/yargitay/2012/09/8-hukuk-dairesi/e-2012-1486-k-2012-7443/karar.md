@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2012/1486 E. , 2012/7443 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ile Hazine ve Aşıklar Köyü Tüzel Kişiliği aralarındaki tescil davasının kabulüne dair Ilgaz Sulh Hukuk Mahkemesinden verilen 23.11.2011 gün ve 179/402 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı, kazanmayı sağlayan zilyetlik nedeniyle kadastro çalışmaları sırasında paftasında yol olarak gösterilen ve dava dilekçesinde mevkii ve sınırları belirtilen taşınmazın adına tapuya tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi davanın reddine karar verilmesini savunmuştur.
+Davalı Köy Tüzel Kişiliği temsilcisi, davacının yerinden yol geçtiğini ve yol geçerken taşınmazın bir kısmının eksik yazıldığını, açılan davayı kabul ettiğini bildirmiştir.
+Mahkemece, davanın kabulüne teknik bilirkişinin 20/09/2010 hakim havale tarihli raporunda kırmızı ile boyayıp A harfiyle gösterdikleri 47,90 m2 yüzölçümlü yol olarak gözüken kısmın tapusunun iptali ile bu alanının davacı adına tapuya kayıt ve tesciline karar verilmesi üzerine, hüküm; davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava, kadastro çalışmaları sırasında paftasında yol olarak gösterilen taşınmazın TMK.nun 713/1. maddesi uyarınca tescili isteğine ilişkindir. Mahkemece koşulları oluştuğu gerekçesiyle davanın kabulüne karar verilmiş ise de ulaşılan sonuca katılmak mümkün bulunmamaktadır. Dosyadaki bilgilere göre, tescil konusu taşınmaz, 25/09/2007 tarihinde yapılan kadastro çalışmaları sırasında paftasında yol olarak gösterilen bir yerdir. Böyle bir yerin kazanılabilmesi için kamunun yararlanmasına terk ve tahsis edilen yerlerden bulunmaması ve paftasında gösterildiği tarihten itibaren 20 yıldan fazla süre ile koşullarına uygun olarak tasarruf edilmiş olması gerekir. Somut olayda; çekişme konusu yer, 25/09/2007 tarihinde paftasında yol olarak gösterilmiş eldeki dava ise 07/07/2011 tarihinde açılmıştır. Dairemizin yerleşmiş uygulamalarına göre, paftasında gösterildiği tarihten itibaren makul sayılabilen (2 yıl) süre içerisinde açılmış bulunan davalara bakılması ve paftasında gösterildiği tarihten geriye doğru kazanmayı sağlayan sürenin nazara alınması gerekmektedir. Tescil konusu yerin tespit dışı bırakıldığı tarihten dava tarihine kadar 3 yıl 9 ay 12 gün geçmiş bulunduğuna göre bu sürenin Dairece benimsenen makul süre olarak kabul edilmesine olanak bulunmamaktadır. Mahkemece kazanma süresi ve koşullarının davacı yararına gerçekleşmediği ve tespitten itibaren dava tarihine kadar 20 yıllık zilyetlik süresinin dolmadığı gerekçesiyle davanın reddine karar verilmesi gerekirken hatalı değerlendirme sonunda yazılı şekilde karar verilmesi doğru görülmemiştir.
+Davalı Hazine temsilcisinin temyiz itirazlarının kabulü ile hükmün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla HUMK.nun 428. maddesi uyarınca BOZULMASINA ve HUMK.nun 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna 14.09.2012 tarihinde oybirliğiyle karar verildi.
