@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14491 E. , 2012/8470 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak bozma üzerine yapılan yargılama sonunda; 5237 sayılı Kanun lehe kabul edilerek kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Bursa 3. Ağır Ceza Mahkemesinden verilen 25.02.2009 gün ve 2008/399 Esas, 2009/37 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, 5237 sayılı TCK.nın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan, hükümlü müdafiin temyiz itirazlarının reddiyle kararın ONANMASINA, 17.09.2012 tarihinde oybirliğiyle karar verildi.
