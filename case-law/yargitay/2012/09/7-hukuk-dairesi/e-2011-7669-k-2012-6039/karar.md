@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7669 E. , 2012/6039 K.
+
+"İçtihat Metni"
+Dava konusu 140 ada 35 parsele komşu aynı ada 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60 ve 61, parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanakları ve kadastro sonrası oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının Mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.09.2012 gününde oybirliği ile karar verildi.
