@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9881 E. , 2012/8884 K.
+
+"İçtihat Metni"
+Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, suç işlemek amacıyla kurulan örgüte üye olma, infaz kurumuna veya tutukevine yasak eşya sokma, uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 2. Ağır Ceza Mahkemesiyle İstanbul 16. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 14/05/2012 gün ve 2012/203 E. 2012/164 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/09/2012 tarihinde oybirliğiyle karar verildi.
