@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/12412 E. , 2012/20057 K.
+
+"İçtihat Metni"... ile ...... vekili Avukat ... arasındaki alacak davası hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 08.03.2012 gün ve 2011/570-2012/108 sayılı hükmün taraflar avukatınca tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, davalıdan satın aldığı dairenin geç teslim edilmesinden dolayı 1.500,00 TL alacağın tahsilini istemiş, mahkemece 08.03.2012 tarihinde davanın kabulüne karar verilmiş; hüküm, davalı ve davacı avukatınca temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2012 tarihinden itibaren 1.690,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı ve davalı tarafından temyiz edilen alacak hükmü karar tarihi itibariyle 1.690,00 YTL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince tarafların temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin her iki tarafın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacı ve davalı avukatının temyiz dilekçesinin REDDİNE, 21,15 TL peşin alınan harcın davalıya iadesine, 17.9.2012 gününde oybirliğiyle karar verildi.
