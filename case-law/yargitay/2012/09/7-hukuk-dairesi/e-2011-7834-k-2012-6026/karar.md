@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7834 E. , 2012/6026 K.
+
+"İçtihat Metni"
+1-Dava konusu 205 ada 6 parsel sayılı taşınmazla ilgili kadastro çalışma alanında 4753 ve 4342 Sayılı Yasalar uyarınca mera tahsisi yapılıp yapılmadığı sorulup saptanarak yapılmış ise tahsis kararı, haritası ve eki belgelerin İl Özel İdare Müdürlüğü ve İl Gıda Tarım ve Hayvancılık Müdürlüğünden;
+2-Dava konusu 205 ada 6 ve 7 parsellere komşu aynı ada 1 ve 4 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının Mahkemesinden, getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.09.2012 gününde oybirliği ile karar verildi.
