@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7993 E. , 2012/9455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+...
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 sayılı Yasanın 4650 sayılı Yasa ile değişik 11. maddesinin birinci fıkrasının (f) bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmaz malın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak düzenleyeceği raporda bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak taşınmaz malın değerini tespit etmelidir. Yargıtay'ın yerleşmiş uygulamalarında ise özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için aynı Yasanın 4650 sayılı Yasa ile değişik 15. maddesinin son fıkrası hükmü uyarınca, kamulaştırma belgelerinin mahkemeye verildiği gün itibarıyla dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Bu itibarla;
+1-Dava konusu taşınmazın kuru tarım arazisi olduğu belirlendiğine göre; münavebeye alınan buğday ürünü için kuru tarlada 2011 yılı için dekar başına verim ve üretim gideri ile kg başına toptan satış fiyatının (Aliağa Gıda, Tarım ve Hayvancılık İlçe Müdürlüğünde bu verilerin mevcut olmadığı bildirildiğinden) gerekirse İzmir Gıda, Tarım ve Hayvancılık İl Müdürlüğünden getirtilerek bilirkişi kurulu raporundaki verilerin cetvele uygunluğunun denetlenmemiş olması,
+2-Dosyaya getirtilen Aliağa Gıda, Tarım ve Hayvancılık İlçe Müdürlüğünün veri cetvelinde arpa ürünü için fiyatı 0,60 TL/kg, saman fiyatı 0,35 TL ve dekara üretim gideri 190,75 TL olduğu halde bilirkişi raporunda bu verilere aykırı olarak arpanın fiyatının 0,55 TL/kg, samanın fiyatının 0,30 TL/kg, dekara üretim giderinin ise 144,71 TL alınmış olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 17.09.2012 gününde oybirliğiyle karar verildi.
