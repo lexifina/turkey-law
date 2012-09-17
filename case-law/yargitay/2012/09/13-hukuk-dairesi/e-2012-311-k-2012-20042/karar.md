@@ -1,0 +1,20 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/311 E. , 2012/20042 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, ... İlçesi ... konutları 29086 ada 1 parsel 50 no.lu bağımsız bölümde kayıtlı meskenine su aboneliği için müracaat ettiğini, 5.640,80 TL kanal katılım ve şebeke bedeli istendiğini,bu bedeli ödeyerek abone olduğunu belirterek, ödediği 5.683,32 TL.nin davalıdan tahsiline karar verilmesin istemiştir.
+Davalı,davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, kanal katılım ve şebeke bedeli olarak ödenen 5591,14 TL.nin davalıdan tahsiline karar verilmiş,hüküm davalı tarafça temyiz edilmiştir.
+Uyuşmazlık, davacının satın aldığı konuta su abonesi olmak için kanal katılım payı ödemekle yükümlü olup olmadığı konusundadır.
+2464 Sayılı Belediye Gelirleri Kanununun Kanalizasyon Harcamalarına Katılma Payı başlığı altında 87.maddesi "Belediyelerce ve belediyelere bağlı müesseselerce, aşağıdaki şekilde kanalizasyon tesisi yapılması halinde, bunlardan faydalanan gayrimenkullerin sahiplerinden, kanalizasyon harcamalarına katılma payı alınır:
+a)Kanalizasyon tesisi yapılması,
+b)Mevcut tesislerin sıhhi ve fenni şartlara göre ıslah edilmesi iki ve daha fazla yol kenarında bulunan gayrimenkuller hangi yoldaki kanalizasyona bağlanmış ise, payın hesabında yola ait kanalizasyon giderleri nazara alınır." düzenlemesi getirmiştir. Aynı yasanın 88.maddesi su Tesisleri için 87.maddeye paralel bir düzenleme öngörmüştür.
+Bu yasa maddesine dayalı olarak çıkarılan ... Tarifeler Yönetmeliğinin 39.maddesinde de gerek yeni bir kanalizasyon tesisi yapılması ve gerekse mevcut tesisin ıslahı durumunda taşınmaz 2012/311-20042
+sahiplerinden katılma payı alınacağı öngörülmüş; bunun belli bir oranının inşaat ruhsatı alınma aşamasında avans olarak tahsil edileceği, bakiyesinin de su aboneliği aşamasında bina değeri esas alınmak ve %2 oranını geçememek üzere tahsil edileceği belirlenmiştir.
+Yukarıda belirtilen yasa ve tarifeler yönetmeliği hükümleri birlikte değerlendirildiğinde davalı tarafça yeni kanalizasyon ve içme suyu tesisleri yapılmış veya mevcutların iyileştirilmesi yapıldığı taktirde, tesislerin hizmet edeceği saha dahilindeki gayrimenkul sahiplerinden yönetmelikte belirlenen ilkelere göre su ve kanalizasyon tesisleri katılım payı talebe hakkı vardır. Ancak bu katılım payı davalı tarafça hizmet götürülmesi koşuluna bağlı olarak alınır. Bu durumda hizmet götürüldüğünün davalı tarafça kanıtlanması halinde davacı katılım payının yüklenici veya kendisi tarafından ödendiğini kanıtlamakla yükümlüdür.
+Davacı su abonesi olabilmek için 5.640 TL kanal katılım ve şebeke bedeli ödediğini,bu bedelin haksız olduğunu belirterek ödediği bedelin iadesi istemiyle eldeki davayı açmıştır. ... ... tarafından düzenlenen bilirkişi raporuna göre, yeni kanalizasyon veya mevcutların ıslahı çalışması yapılmadığı gerekçesiyle davacının kanal katlım ve şebeke bedeli olarak ödediği 5.591,64 iadesi gerektiği belirlenmiş, mahkemece bu rapor esas alınarak davacının, davalı kuruma ödediği 5.591,64 TL.nin davalıdan alınarak davacıya verilmesine karar verilmiştir.Oysa aynı yerle ilgili olarak Dairemizin 2012/ 12663 esas sayılı dosyasında hesap uzmanı bilirkişi ... ... tarafından davacının2.179,10 TL ödemesi gerektiği belirlenmiştir.O halde mahkemece bilirkişi raporları arasındaki farklılığın neden kaynaklandığı,davacının ödemesi gereken miktarın tespiti hususunda yeni bir bilirkişi incelemesi yapılarak, sonucuna uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle, temyiz edilen kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 17.9.2012 gününde oybirliğiyle karar verildi.
