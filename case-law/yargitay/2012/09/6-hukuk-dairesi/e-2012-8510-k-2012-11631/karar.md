@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/8510 E. , 2012/11631 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibinde düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, icra inkar tazminatı ve tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılması ve tahliye istemlerinin kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, tarafların iddia ve savunmalarına, sunulan belgelere göre davalı vekilinin alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalı vekilinin tahliyeye yönelik temyiz itirazlarına gelince; Alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 12.10.2011 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K.269. maddesi göndermesi ile BK’nun 260.maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı icra mahkemesinden tahliye isteminde bulunamaz. Alacaklı vekili tarafından 30 günlük ödeme süresi dolmadan 03.11.2011 tarihinde icra mahkemesinden tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi doğru olmadığından kararın tahliye yönünden bozulması gerekmiştir.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle kararın alacağa yönelik kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle davalı vekilinin tahliyeye ilişkin temyiz itirazlarının kabulü ile kararın tahliyeye yönelik olarak BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 17.09.2012 tarihinde oybirliğiyle karar verildi.
