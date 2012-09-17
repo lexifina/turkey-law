@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2012/4071 E. , 2012/9480 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, yağmaya teşebbüs
+Hüküm : 1- TCK'nın 314/3, 220/6. maddeleri delaletiyle TCK'nın 314/2, 62/1, 53/1, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- TCK'nın 37. ve 220/4. maddeleri delaletiyle 149/1-c-d-f-g, 35, 62/1, 53/1, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanıklar müdafilerinin duruşmalı inceleme isteminin CMUK’nın 318. maddesi uyarınca REDDİNE,
+Silahlı terör örgütünden yurt dışında aldıkları görev kapsamında, örgütçe hazırlanıp mühürlenen 300.000 $ bedelli makbuz ve içeriğini bildikleri örgütsel amaçlı mektupla Türkiye'ye gelen sanıkların, mağdura ait otele bu senedi tahsil amacıyla gittikleri, mağduru bulamamaları üzerine makbuz ile mektubu otel müdürüne bıraktıkları, sonrasında iki kez bizzat gitmek iki kez de sanık ...'ın telefon etmesi suretiyle, mektubun mağdura iletilmesi amacıyla otel müdürünü zorladıkları, sanık ...'ın zarfın mağdura iletilmemesi halinde "mağdur ve kendileri için iyi olmayacağını" söyleyerek eylemin örgütsel boyutunu da öne çıkararak tehditte bulunduğu, 14.05.2009 tarihinde sanık ...'ın otel içinde ve sanık ...'un da otel önünde makbuzun tahsili amacıyla gittikleri sırada ayrı ayrı yakalandıkları anlaşılmakla; fiil üzerinde eş zamanlı olarak hakimiyet kurup birlikte gerçekleştiren sanıkların, silahlı terör örgütü adına doğrudan ...'ye ve dolaylı olarak da mağdurlar ... ile ...'a yönelttikleri cebir ve tehdit ile örgütün belirlediği bedeli tahsil etmeye kalkışmaları biçimindeki, örgütün amaçladığı suçun işlenmesine elverişli, vehamet arz eden yağmaya teşebebbüs eyleminin 5237 sayılı TCK’nın 302/1, 149/1-c-d-f-g, 35/2, 37/1. maddelerinde düzenlenen suçları oluşturacağı, sanıkların hukuki durumlarının buna göre takdir ve tayini gerekirken suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, sonuç ceza yönünden kazanılmış haklarının saklı tutulmasına, 17.09.2012 tarihinde oybirliğiyle karar verildi.
