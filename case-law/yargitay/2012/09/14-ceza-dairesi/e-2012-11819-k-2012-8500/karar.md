@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2012/11819 E. , 2012/8500 K.
+
+"İçtihat Metni"
+
+Dairemizin 12.07.2012 gün ve 2012/10411 Esas, 2012/8073 Karar sayılı kararına, Yargıtay Cumhuriyet Başsavcılığının 16.08.2012 gün ve 2009/74907 sayılı itiraznamesi ile sanık ... ile ilgili olarak itiraz etmesi üzerine, 05.07.2012 gün ve 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkralar ve aynı Kanunun 101. maddesi ile 5320 sayılı Kanuna eklenen geçici 5. madde gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelendi;
+Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görüldüğünden itirazın kabulü ile, Dairemizin 12.07.2012 gün ve 2012/10411 Esas, 2012/8073 sayılı Kararının 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkralar uyarınca sanık ...'ya ilişkin bölümünün KALDIRILMASINA, karar verildikten sonra gereği düşünüldü:
+Sanığın Ulusal Yargı Ağı Bilişim Sistemi (UYAP) – Merkezi Nüfus İdare Sistemi (MERNİS) üzerinden alınan nüfus kayıt örneğinden 13.07.2008 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca mahkemesince bir karar verilmesi lüzumu;
+Bozmayı gerektirdiğinden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık ... hakkındaki kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 17.09.2012 tarihinde oybirliğiyle karar verildi.
