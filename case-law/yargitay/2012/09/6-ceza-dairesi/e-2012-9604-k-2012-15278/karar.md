@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2012/9604 E. , 2012/15278 K.
+
+"İçtihat Metni" Hırsızlık suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanunu'nun 141/1-b, 143. maddeleri gereğince 2 yıl 6 ay hapis cezası İle cezalandırılmasına, cezasının aynı Kanun'un 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre infazına ve cezasının infazından sonra denetimli serbestlik tedbirine tâbi tutulmasına dair, KARAMÜRSEL Asliye Ceza Mahkemesinin 14/07/2005 tarihli ve 2003/285 esas, 2005/337 sayılı kararına karşı Adalet Bakanlığının 16/02/2012 gün ve 2011/2569/9902 sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 12/03/2012 gün ve KYB/2012/59502 sayılı ihbar yazısı ile infaz dosyası 22/03/2012 tarihinde Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+(Yargıtay 10. Ceza Dairesinin 28/12/2005 tarihli ve 2005/11724-19669 sayılı ilâmında da belirtildiği üzere, 01/06/2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun 7. maddesinin 2. fıkrasında "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur." 3. fıkrasında "Hapis cezasının ertelenmesi, koşullu salıverilme ve tekerrürle ilgili olanlar hariç; infaz rejimine ilişkin hükümler, derhal uygulanır." şeklinde infaz rejimi ile ilgili düzenlemelere yer verilmesi karşısında, suç tarihinde yürürlükte olmayan, infaz rejimi ile ilgili bulunan ve sanık aleyhine hüküm doğuracak surette, hakkında hükmedilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesinde isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nun 309. maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiş ise de;
+
+TÜ R K M İ L L E T İ A D I N A
+
+09.02.2011 tarih ve 6110 sayılı Kanun'un 8. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Başkanlar Kurulu tarafından hazırlanıp Yargıtay Büyük Genel Kurulu'nun onayından geçen ve 09.02.2012 tarihli Resmi Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren işbölümü kararına göre işin incelenmesi Yüksek 2.Ceza Dairesi'ne ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 17.09.2012 tarihinde oybirliği ile karar verildi.
