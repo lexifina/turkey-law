@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21334 E. , 2012/8499 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanık ...’un bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Alaşehir Ağır Ceza Mahkemesinden verilen 25.04.2006 gün ve 2005/159 Esas, 2006/97 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle, hükmün ONANMASINA, 17.09.2012 tarihinde oybirliğiyle karar verildi.
