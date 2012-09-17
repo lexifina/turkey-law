@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/9575 E. , 2012/26494 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. İcra Hukuk Mahkemesi
+TARİHİ : 01/12/2011
+NUMARASI : 2010/607-2011/1343
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/3. maddesine göre icra mahkemesi aynı Kanun'un 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü ile birlikte takibin durdurulmasına ve aynı maddenin 5. fıkrası uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve alacağın %10'u oranında para cezasına karar verir.
+Somut olayda, imza itirazında bulunan borçlu A.S.'in takip dayanağı çekin 1. cirantası olduğu, takip dayanağı çekin yetkili hamili ve takip alacaklısı olan ....... San.Tic.A.Ş'nin ise dayanak çeki, 2. ciranta olan ........... San. Tic. Ltd. Şti'den ciro yoluyla teslim aldığı anlaşılmıştır. Bu durumda yetkili hamil olan alacaklının arada başka ciro bulunması nedeniyle, 1. ciranta olan borçlu ile doğrudan ilişki, içinde bulunmadığının kabulü zorunlu olup, itiraza konu olan imzanın borçluya ait olup olmadığını bilecek konumda olmadığının kabulü gerekir. Alacaklının çeki takibe koymada kötü niyetli veya ağır kusurlu olduğu da kanıtlanmadığından alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 9. İcra Hukuk Mahkemesi'nin 01.12.2011 tarih ve 2010/607 E.-2011/1343 K. sayılı kararının hüküm bölümünün 2. bendinde yazılı "İtiraza uğrayan asıl alacağın %20'si oranındaki tazminatın davalıdan alınarak davacıya verilmesine..." sözcüklerinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/09/2012 gününde oybirliğiyle karar verildi.
