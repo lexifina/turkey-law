@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/10817 E. , 2012/11662 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne, paydaşlığın satılarak giderilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak 492 Sayılı Harçlar Yasasının mükerrer 138.maddesinin sonuna eklenen fıkra gereğince 31.12.2009 günlü Resmi gazetede yayımlanan Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesi gereğince taşınmazların satış bedeli üzerinden (binde 9,9) nisbi karar harcı harcı alınması gerekeceği gözönünde tutulmaksızın taşınmazların satışından (binde 9) harç alınması doğru değilse de bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hükmün 4.fıkrasındaki “Satış bedeli üzerinden binde 9 oranında harcın payları oranında paydaşlardan tahsili ile hazineye gelir kaydına” ibaresinin çıkartılarak yerine “Taşınmazların satış bedeli üzerinden % 09,9 harcın payları oranında paydaşlardan tahsili ile hazineye gelir kaydına” ibaresinin yazılması suretiyle hükmün düzeltilmesine 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438. maddesi gereğince hükmün düzeltilmiş bu şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 17.09.2012 tarihinde oybirliğiyle karar verildi.
