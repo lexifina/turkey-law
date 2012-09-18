@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1006 E. , 2012/6118 K.
+
+"İçtihat Metni"
+Her ne kadar mahkeme kararının Tebligat Kanununun 35.maddesine göre davalıya tebliğ edilmiş olduğu anlaşılmış ise de; anılan madde gereğince aynı adrese daha önceden usulüne uygun yapılmış bir tebligatın bulunması gerekmektedir. Dosya içeriğine göre davalıya usulüne uygun olarak tebligatın yapıldığı adresin ... Caddesi 8. Sokak no:28/2 olduğu halde, karar tebliğinin aynı sokağın 18/2 numaralı adresine çıkarılmış ve bu adresten bila tebliğ üzerine Tebligat Kanununun 35.maddesine göre bu adrese tebligat yapılmış olup alınan tebligat işlemi usulüne uygun değildir.
+Mahkeme kararının davalının bilinen tebligata elverişli son adresine Tebligat Yasası ve Tüzüğü'ne uygun şekilde tebliğ edildilip yasal temyiz süresinin beklenildikten sonra dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.09.2012 tarihinde oybirliğiyle karar verildi.
