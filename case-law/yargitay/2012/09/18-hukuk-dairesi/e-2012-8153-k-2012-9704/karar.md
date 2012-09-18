@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/8153 E. , 2012/9704 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, olağanüstü kongre için üye görevlendirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalı Demokrat Partisinin İstanbul İl Teşkilatının genel merkez tarafından görevden alındığını, yerine atanan yeni yönetimin Siyasi Partiler Kanunu'nun 20/9 fıkrası uyarınca 45 gün içinde yeni genel kurul toplantısını yapmadığını belirterek Demokrat Parti İl Başkanlığının olağanüstü genel kurul toplantısı için 4721 sayılı Türk Medeni Kanununun 75/2 fıkrası uyarınca üç üyenin görevlendirilmesini talep etmiştir. Mahkemece yasal şartları oluşan talebin kabulüne karar verilmiştir.
+2820 sayılı Siyasi Partiler Kanununun 121. maddesinde; "Türk Kanunu Medenisi ve dernekler hakkında uygulanan diğer kanunların bu kanuna aykırı olmayan hükümleri, siyasi partiler hakkında da uygulanır." denilmektedir.
+Türk Medeni Kanununun 75/2 madde ve fıkrasında ise "yönetim kurulu toplantıya çağırmazsa; üyelerden birinin başvurusu üzerine, sulh hakimi, üç üyeyi genel kurulu toplantıya çağırmakla görevlendireceği" öngörülmüştür.
+2820 sayılı Siyasi Partiler Kanununun 6. maddesinde; her Türk vatandaşının, kanunda ve parti tüzüğünde gösterilen şartlara ve usullere göre siyasi partilere üye olma ve dilediği anda üyelikten çekilme hakkına sahip olduğunu, aynı zamanda birden fazla siyasi partinin üyesi olamayacağını, aksi halde üyelik sıfatının bu siyasi partilerin hepsinden birden sona ermiş olacağını, aynı Yasanın 11. maddesinde ise onsekiz yaşını dolduran, medeni ve siyasi haklarını kullanma hakkına sahip olan her Türk vatandaşının bir siyasi partiye üye olabileceğini, 42. maddesinde ise siyasi partilerin ilçe teşkilatının, kendi çevrelerindeki üyelerini muntazaman kayıt ve sıra numarası ve partiye giriş çıkış tarihleri ve üye hakkında diğer bilgileri ihtiva eden bir üye kayıt defterine kaydedileceğini ve üye kayıt defterlerinin ilçe seçim kurulu başkanının denetimi altında olduğu belirtilmiştir.
+Somut olaya gelince, dosyada bulunan bilgi ve belgelerin incelenmesinde mahkemece davacı ...'ın üye sıfatı bulunup bulunmadığı konusunda bir araştırma yapılmadığı gibi, Şişli 1. İlçe Seçim Kurulu Başkanlığının 24.04.2012 tarih 2012/0236 sayılı kararıyla davacı ... dahil 174 kişinin Demokrat Parti delege listesinden kesin olarak çıkartıldığı anlaşılmaktadır. Hal böyle olunca davacının aktif dava açma ehliyeti bulunup bulunmadığına ilişkin yeterince araştırma yapılmadan eksik inceleme ile davanın kabulüne karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.09.2012 gününde oybirliğiyle karar verildi.
