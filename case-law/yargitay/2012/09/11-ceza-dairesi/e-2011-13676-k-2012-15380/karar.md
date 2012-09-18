@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/13676 E. , 2012/15380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 1- Sahtecilik suçu nedeniyle; 765 sayılı Yasanın TCK.nun 342/1. maddesi gereğince 2 yıl hapis cezası, 2- Dolandırıcılık suçu nedeniyle; TCK.nun 158/1-f, 35/2, 52. maddesi gereğince 6 ay hapis cezas, 300 tl apc
+
+1-)Sanık müdafiinin, “resmi belgede sahtecilik” suçundan kurulan hükme yönelik temyizi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “resmi belgede sahtecilik” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezalarını artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmediğinden, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA,
+2-)Sanık müdafiinin, “dolandırıcılık” suçundan kurulan hükme yönelik temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 06.01.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 18.09.2012 gününde oybirliğiyle karar verildi.
