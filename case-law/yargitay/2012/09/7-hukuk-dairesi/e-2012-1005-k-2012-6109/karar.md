@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1005 E. , 2012/6109 K.
+
+"İçtihat Metni"
+Davalı İSKİ Genel Müdürlüğü vekili olarak hükmü temyiz eden Av. ...'nın vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa baro pulu yapıştırılmış aslının ya da harçlandırılmış onaylı örneğinin getirtilerek dosyaya konulması, aksi takdirde aleyhindeki mahkeme hükmünün davalı İSKİ Genel Müdürlüğü'ne 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.09.2012 gününde oybirliği ile karar verildi.
