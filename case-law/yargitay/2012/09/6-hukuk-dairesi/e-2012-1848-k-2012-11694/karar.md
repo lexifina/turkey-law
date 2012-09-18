@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/1848 E. , 2012/11694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVA TÜRÜ : İtirazın İptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde duruşmalı olarak temyiz edilmiş ise de, miktar itibariyle duruşmaya tabi olmadığından duruşma isteminin reddine, incelemenin evrak üzerinden yapılmasına karar verilmiş olup, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hüküm katılma yolu ile davacı vekili tarafından temyiz edilmiş ise de, temyiz dilekçesinin davacı vekiline ne zaman tebliğ edildiğine, davacıdan temyiz harcı alınıp alınmadığına ve temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belge ve kayda dosya içinde rastlanamamıştır. Temyiz dilekçesi davacı vekiline tebliğ edilmiş ise, hangi tarihte tebliğ edildiğine ilişkin tebliğ mazbatasının, temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise, kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davacıya muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.09.2012 tarihinde oybirliğiyle karar verildi.
