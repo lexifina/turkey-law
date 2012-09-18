@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/13724 E. , 2012/19148 K.
+
+"İçtihat Metni"Davacılar ... ve ark. ile davalılar ... ve ark. aralarındaki Kat Malikleri Kurulu Kararının iptali davasına dair ...2.Sulh Hukuk Mahkemesinden verilen 06.10.2011 günlü ve 2008/892 E.-2011/1558 K.sayılı hükmün Bozulması hakkında dairece verilen 19.03.2012 günlü ve 2012/3365 E.-2012/7106 K.sayılı ilama karşı davalılar vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, Kat Malikleri Kurulu Kararının iptali istemine ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir. HUMK’ nun 440/III-2.maddesi uyarınca; Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8. maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 18.09.2012 gününde oybirliğiyle karar verildi.
