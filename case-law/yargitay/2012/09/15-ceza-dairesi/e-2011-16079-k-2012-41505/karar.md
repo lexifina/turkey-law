@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2011/16079 E. , 2012/41505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği,fiille olan ilişkisi,mağdurun durumu,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda;sanığın mağdurun işyerine giderek elindeki 50.00 TL'yi mağdura gösterdiği ve 100 kontör almak istediğini söylediği, kontör fiyatının 12.50 TL olduğunu öğrenince cebinden 2,50 TL bozuk para çıkarıp mağdura verdiği, mağdurun kontörü ve paranın üzeri olan 40.00 TL'yi sanığa vermesinden sonra, sanığın 50.00 TL'yi cebine koyarak mağdura vermeden işyerinden ayrıldığı, sanığın parayı vermeden ayrıldığını sonradan farkeden mağdurun sanığı aramaya başladığı ve sanığı başka bir işyerinde yine kontör alırken gördüğü, sanığın mağdurun parasını kamu davası açılmadan önce iade ettiği, sanığın bu şekilde mağdur aleyhine haksız menfaat temin ettiği olayda mahkemenin suçun işlendiğine dair kabulünde bir isabetsizlik bulunmamıştır.
+Dosya içerisindeki adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK' nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi hususu aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK’nın 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+1-Sanığın kamu davası açılmadan önce mağdurun parasının tamamını iade edip zararını karşılamış olması karşısında, sanık hakkında 5237 sayılı TCK'nın 168/1 maddesi uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+2-5237 sayılı Yasanın 53. maddesinin 1. fıkrasının c bendinde yer alan haklardan aynı maddenin 3. fıkrasına göre koşullu salıverilmeye kadar 53. madde 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş,sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,18/09/2012 gününde oybirliğiyle karar verildi.
