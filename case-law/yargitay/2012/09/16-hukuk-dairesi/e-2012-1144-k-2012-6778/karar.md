@@ -1,0 +1,15 @@
+16. Hukuk Dairesi 2012/1144 E. , 2012/6778 K.
+KADASTRO TESPITINDEN DOĞAN DAVALAR
+FERAGAT-TAKIPTEN VAZGEÇMEK
+
+KADASTRO KANUNU (3402) Madde 30
+
+HUKUK USULÜ MUHAKEMELERİ KANUNU(MÜLGA) (1086) Madde 91
+
+"İçtihat Metni"ÖZET: MAHKEMECE, FERAGAT NEDENİYLE DAVANIN REDDİNE KA­RAR VERİLMİŞ İSE DE, DAVACIYA DİLEKÇESİ AÇIKLATTIRILMAMIŞ, FERAGAT İRADESİ BULUNUP BULUNMADIĞI BELİRLENMEMİŞTİR. DİLEKÇESİNİN VAZ­GEÇME NİTELİĞİNDE OLDUĞU FERAGATE İLİŞKİN OLMADIĞI SONUCUNA VARILIRSA KADASTRO MAHKEMESİNDE DAVAYI TAKİP ZORUNLULUĞU BU­LUNMAYIP, KADASTRO HAKİMİ SİCİL OLUŞTURMAK ZORUNDA OLDUĞUN­DAN, DAVAYI TAKİPTEN VAZGEÇMENİN HUKUKİ SONUÇ DOĞURMAYACAĞI GÖZÖNÜNDE BULUNDURULMALI, TAŞINMAZIN MALİKİ OLAN HAZİNE, DA­VAYA DAHİL ETTİRİLEREK TARAF KOŞULU SAĞLANMAK SURETİYLE TARAFLARIN İDDİA VE SAVUNMALARI BELİRLENMELİDİR.
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, gereği görüşüldü:
+
+Kullanım kadastrosu sırasında 115 ada 8 ve 9 parsel sayılı 88,49 ve162,08 metrekareyüzölçümündeki taşınmazlar, 6831 sayılı Yasa’nın 2/B mad­desi uyarınca Hazine adına orman sınırları dışına çıkarıldıkları ve 8 sayılı par­selin İsa oğlu Remzi’nin, 9 sayılı parselin ise İsa oğlu Mehmet’in kullanımında olduğu şerhi davalı Hazine adına tespit edilmiştir. Davacı Sevil taşınmazları 1986 yılından beri kullandığı iddiası ile taşınmazların beyanlar hanesine adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda feragat nedeni ile davanın reddine karar verilmiş; hüküm, davacı Sevil vekili tarafından temyiz edilmiştir.
+
+Mahkemece davacının davadan feragat ettiği gerekçesi ile davanın reddine karar verilmiş ise de; varılan sonuç dosya kapsamına uygun bulun­mamaktadır. Davacı 16.07.2010 havale tarihli dilekçesi ile davadan vazgeç­tiğini belirtmiştir. Mahkemece davacıya dilekçesi açıklattırılarak amacının davayı takipten vazgeçmek mi yoksa dava ettiği hakkın özünden vazgeçmek mi olduğu, kısacası feragat iradesi bulunup bulunmadığı belirlenmemiştir. Hal böyle olunca doğru sonuca varılabilmesi için, davacıya gerçek iradesi sorulup açıklattırılmalı, dilekçesinin vazgeçme niteliğinde olduğu feragate ilişkin ol­madığı sonucuna varıldığı takdirde kadastro mahkemesinde davayı takip zo­runluluğu bulunmayıp, kadastro hakimi sicil oluşturmak zorunda olduğuna göre davayı takipten vazgeçmenin hukuki sonuç doğurmayacağı gözönünde bulundurulmalı, taşınmazın maliki olan Hazine davaya dahil ettirilerek taraf koşulu sağlanmak suretiyle tarafların iddia ve savunmaları belirlenmeli, da­valılardan Mehmet’in 24.09.2010 tarihli celsedeki kabul beyanı da değer­lendirilerek sonucuna göre bir karar verilmelidir. Mahkemece bu yönler göz­ardı edilerek yazılı şekilde hüküm kurulması isabetsiz olduğu gibi kabule göre de kadastro hakimi sicil oluşturmak zorunda olduğu halde davanın reddine karar verilmesi ile yetinilerek tescile ilişkin hüküm kurulmaması da isabetsiz olup, davacı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün (BOZULMASINA), 18.09.2012 gününde oybirliğiyle karar verildi.
