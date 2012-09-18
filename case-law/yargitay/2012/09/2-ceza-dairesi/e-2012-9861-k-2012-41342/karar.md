@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2012/9861 E. , 2012/41342 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2009/34877
+MAHKEMESİ : Karşıyaka 1. Asliye Ceza Mahkemesi
+TARİHİ : 11/08/2005
+NUMARASI : 2003/493 (E) ve 2003/449 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulunun 27.12.2005 tarih, 2005/3-162-173 ve 11.07.2006 tarih, 2006/5-182/182 sayılı kararlarında belirtildiği gibi; sonraki yasa ile suçun unsurlarının veya özel hallerinin değiştirilmesi, cezanın tayin ve takdiri ile artırım ve indirim oranlarının belirlenmesi, seçimlik cezalardan birinin tercihi ve seçenek yaptırımların ya da cezanın kişiselleştirilmesini gerektiren hallerde duruşma açılarak karar verilmesi gerekir.
+İnceleme konusu karara gelince;
+1- 5237 sayılı TCY.nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 492. maddesinde tanımlanan suçun öğelerinin farklı olduğu, olay günü yakınanın konutuna gece vakti muhkem olmayan balkon panjuruna zarar vermek suretiyle konuta girerek hırsızlık yapan hükümlünün eylemlerinin, 5237 sayılı TCK'nın 142/1-b maddesine uyan hırsızlık suçunun yanı sıra aynı Yasanın 116/1, 119/1-c ve 151/1.maddelerine uyan konut dokunulmazlığını bozmak ve mala zarar verme suçlarını da oluşturduğu gözetilmeden, bu konuda değerlendirme yapılmaması,
+2- Hükümlünün eylemine uyan 765 sayılı TCK'nın 492/1, 62. maddeleriyle, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 35/2, 116/1, 119/1-c ve 151/1,53. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, lehe yasanın uygulama sırasında belirlenmesinde zorunluluk bulunması,
+3- 5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün, önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilerek, 5237 sayılı Yasaya göre hırsızlık ve konut dokunulmazlığını bozma ve mala zarar verme suçlarını oluşturan eylemleri nedeniyle 5237 sayılı Yasanın 61. maddesi uyarınca, temel cezanın ne şekilde saptanacağının belirlenmesi, konut dokunulmazlığını bozma ve mala zarar verme suçu bakımından 5237 sayılı CMK’nın 253. ve 254. maddeleri uyarınca “uzlaşma” hükümlerinin uygulanması ile bireyselleştirmenin yapılması için duruşma açılmasının zorunlu olduğunun gözetilmemesi,
+4- 5237 sayılı TCK.nun 145. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği de gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüde düşük miktarlar esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden verilen cezadan indirim yapılması,
+Bozmayı gerektirmiş hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 18.09.2012 tarihinde oybirliğiyle karar verildi.
