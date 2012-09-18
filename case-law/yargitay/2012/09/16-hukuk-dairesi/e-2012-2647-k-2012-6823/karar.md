@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2647 E. , 2012/6823 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; çekişmeli taşınmazın kök muris...’dan geldiği ve terekesinin taksim edilmediği kanıtlandığına göre, ispat külfetinin davalı tarafta olduğu açıklanarak; davalı tarafa trampa iddiasını kanıtlamak için olanak tanınması ve bundan sonra toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Yargılama sırasında ... ve ..., miras yolu ile gelen hakka dayanarak çekişmeli taşınmazın kök muris... adına tescili istemiyle davaya katılmışlardır. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacının davasının reddine, müdahil davacıların davalarının kabulüne ve çekişmeli taşınmazın... mirasçıları adına tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın taraflarının murisi ...'den intikal ettiği, terekesinin taksim edilmediği ve davacı tarafın taşınmaz üzerinde zilyetliğinin bulunmadığı anlaşıldığına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 18.09.2012 gününde oybirliği ile karar verildi.
