@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/7945 E. , 2012/6558 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık.
+HÜKÜM : Öldürmeye teşebbüs suçundan açılan kamu davasından TCK.nun 25/1 ve CMK.nun 223/4-b maddesi gereğince ceza verilmesine yer olmadığına; 6136 sayılı Kanunun 13/1.maddesi uyarınca 1 yıl hapis ve 450.YTL adli para cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın 6136 sayılı Yasaya aykırılık suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanığın mağdur ...'e karşı eylemin yasal savunma sınırları içinde işlediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin lehe hükümlerin uygulanması gerektiğine vesaireye, katılan vekili ve yerel Cumhuriyet Savcısının sanığın cezalandırılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, CMUK.nun 322. maddesindeki yetkiye dayanılarak; sanık hakkında mağdura yönelik eylemi nedeni ile kurulan hükümde yer alan "ceza verilmesine yer olmadığına" ibaresinden sonra gelmek üzere "CMK.nun 223/2-d maddesi uyarınca beraatine" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18/09/2012 gününde oybirliği ile karar verildi.
