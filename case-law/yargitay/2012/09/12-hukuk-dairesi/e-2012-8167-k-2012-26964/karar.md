@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/8167 E. , 2012/26964 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 2. İcra Hukuk Mahkemesi
+TARİHİ : 18/11/2011
+NUMARASI : 2011/814-2011/1077
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı O.D.Ö. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 48.maddesinde açıklandığı gibi, icra takibinde bulunan yabancı gerçek ve tüzel kişiler, yargılama ve takip giderleri ile karşı tarafın zarar ve ziyanını karşılamak üzere mahkemenin belirleyeceği teminatı göstermek zorundadır. Şikayet tarihi itibari ile uygulanması gereken Hukuk Usulü Muhakemeleri Kanunu'nun 97.maddesi uyarınca ise "Türkiye'de Kanun'u Medeni mucibince ikametgahı olmayan müddei veya davaya müdahale eden kimse diğer tarafın muhtemel zarar ve ziyanı ile masarifi muhakemesine mukabil 96.madde mucibince teminat göstermeye mecburdur" düzenlemesi yer almaktadır.
+Mahkeme dava veya takibin niteliğine ve duruma göre davacıyı, davaya katılanı veya takip isteğinde bulunanı karşılıklılık esasına göre teminat göstermekten muaf tutabilir. Yasada öngörülen (mahkeme) teriminin icra takipleri için (icra dairesi olarak) anlaşılması gereklidir. HUMK. nun 97. ve MÖHUK. nun 48.madde hükümleri gereğince icra mahkemesine şikayet yolu ile başvuran yabancı kişilerin yargılama ve takip giderleriyle karşı tarafın zarar ve ziyanını karşılamak üzere bir teminat göstermesi zorunlu olduğundan, bu husus şikayetin ön koşulu olup, mahkemece re'sen gözetilmelidir.
+Somut olayda ise icra takibini başlatan ..... Lımıted şirketi yabancı uyruklu olup, teminat gösterme yükümlülüğünü yerine getirmemiş ise de; yargılama sırasında 04.11.2011 tarihinde alacağını Türk vatandaşı O. D. Ö.’na temlik etmiş olmakla yabancılılık unsuru ortadan kalkmıştır. Artık alacaklı Türk vatandaşı olmakla takibin devamı için alacaklıdan teminat yatırma şartı aranmaz. Mahkemece şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı O. D.Ö.'nun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/09/2012 gününde oybirliğiyle karar verildi.
