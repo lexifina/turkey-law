@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/8202 E. , 2012/15428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel sağlık kuruluşunda çalışan doktor tarafından gerçeğe aykırı rapor düzenlenmesi ve kullanılması
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “özel sağlık kuruluşunda çalışan doktor tarafından gerçeğe aykırı rapor düzenlenmesi ve kullanılması” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, sanık ...’ın sorgusunun yapıldığı 08.02.2006 ve sanık ...’nun sorgusunun yapıldığı 28.02.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 18/09/2012 günü oybirliğiyle karar verildi.
