@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/19595 E. , 2012/15403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 4926 sayılı Yasanın 12. maddeleri gereğince 4 yıl hapis cezası,
+
+1.Sanığın İlçe Emniyet Müdürlüğü Bölge Trafik Denetleme İstasyon Amirliğine Irak Ülkesine giriş yapmak için sıra fişi almak amacıyla sahte beyanname ibraz ettirmek suretiyle resmi belgede sahtecilik suçunu işlediğinden bahisle cezalandırılması talebiyle açılan kamu davasında; 29.11.2006 tarihli Cizre İlçe Emniyet Müdürlüğü görevlilerince tutulan tutanakta gümrük beyannamesinin üzerinde bulunan plakalarla oynama olduğu, kağıdın fotokopi olduğunun tespit edildiği, temyiz incelemesi sırasında dosya arasında bulunan suça konu belge ve orjinal belge üzerinde yapılan incelemede de; “suça konu belgenin orjinal belge kağıdına göre farklı bir kağıt olduğu, 'çıkıştaki taşıt aracının kimliği ve kayıtlı olduğu ülke' bölümündeki bilgilerin orjinal belgede bilgisayar ortamında, sahte belgede el ile yazılmış olduğu, sahte belgenin 'hareket gümrük idaresi kontrolü' kısmındaki ... ... yazıların aynı bölümdeki diğer yazılarla açıkça farklılık taşıdığı, belgenin görünümü itibariyle de renkli fotokopi veya bilgisayar ortamında üretilmiş izlenimi verdiği” mevcut haliyle başkalarını aldatacak mahiyette bulunmayıp sahteliğin ilk bakışta anlaşılabilecek nitelikte olduğu cihetle, sahtecilik suçlarında aldatma yeteneğinin suçun unsuru olduğu hususu da dikkate alındığında sanığın beraati yerine yazılı şekilde karar verilmesi, yasaya aykırı,
+2.Kabule göre ise;
+Hükümden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Yasanın 25. maddesi uyarınca 4926 sayılı Yasanın yürürlükten kaldırılmış olması nedeniyle sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 18.09.2012 gününde oybirliği ile karar verildi.
