@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/9828 E. , 2012/18932 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna muhalefet
+Hüküm : 2863 S.K.'nın 65/b, TCK'nın 62/1, 51/2, 51/3-8, 53. maddeleri uyarınca mahkumiyet,
+
+2863 sayılı Kanuna muhalefet suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin sübuta ve delil durumuna ilişkin tüm, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında hükmolunan adli para cezasının TCK'nın 51.maddesine aykırı olarak ertelenmesine karar verilmesi,
+2- Kendini vekille temsil ettiren katılan yararına karar tarihinde yürüklükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının erteleme konulu 4 nolu bendindeki “sanığa verilen hapis ve adli para cezasının 5237 sayılı Kanunun 51/2 maddesi gereğince sanığın sit alanında yaptığı ve 01.08.2007 tarihli bilirkişi Yavuz Dörterlerin raporunda nitelikleri belirtilen ve sit alanına müdahale oluşturduğu anlaşılan yapıların yıkılarak taşınmazın eski haline getirilmesi koşulu ile ertelenmesine” bölümündeki “ ve adli para cezasının” ibaresinin karardan çıkartılarak ertelenmesine ibaresinden sonra gelmek üzere “adli para cezasının infazına” yazılmak ve hükmün sonuna “ Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 500 Tl vekalet ücretinin sanıktan alınarak katılan idareye verilmesine” yazılmak, suretiyle hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 18.09.2012 tarihinde oybirliği ile karar verildi.
