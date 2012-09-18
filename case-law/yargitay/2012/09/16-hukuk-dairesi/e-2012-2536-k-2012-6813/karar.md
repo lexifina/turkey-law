@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2012/2536 E. , 2012/6813 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeni ile Saçıkara Köyü çalışma alanında bulunan 116 ada 48 parsel sayılı 20.704,57 metrekare yüzölçümündeki taşınmaz davalı ..., 116 ada 49 parsel sayılı 18.864,02 metrekare yüzölçümündeki taşınmaz davalı ... oğlu ..., 116 ada 50 parsel sayılı 17.676,04 metrekare yüzölçümündeki taşınmaz davalılar ..., ..., ... ve ... oğlu ..., 116 ada 51 parsel sayılı 19.243,27 metrekare yüzölçümündeki taşınmaz Kerim oğlu ..., 116 ada 52 parsel sayılı 52.487,17 metrekare yüzölçümündeki taşınmaz ..., ..., ..., ..., ..., ..., ... oğlu ... ve ... oğlu ..., 116 ada 54 parsel sayılı 15.352,49 metrekare yüzölçümündeki taşınmaz ..., ... oğlu ..., ... ..., ..., ... ve ... oğlu ..., 116 ada 55 parsel sayılı 15.352,14 metrekare yüzölçümündeki taşınmaz ise davacı ... adlarına tespit edilmiştir. Davacı ..., tapu kaydına dayanarak öncesi bir bütün olan çekişmeli taşınmazların sekiz eşit parçada davalılar ile adına tescili gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,
+18.09.2012 gününde oybirliği ile karar verildi.
