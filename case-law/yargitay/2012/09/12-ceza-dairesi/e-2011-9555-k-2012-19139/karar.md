@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/9555 E. , 2012/19139 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1; 5237 sayılı TCK'nın 62, 51/1,53/1, 54. maddeleri gereğince mahkumiyet, erteleme.
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İhbar üzerine suç tarihinde jandarmanın sanığın ikametine gittiği, evin kazı yapılması yasak olan höyüğün üzerine kurulmuş vaziyette olduğunu ve arka cephesinde eve yaklaşık 1 metre uzaklıkta bulunan höyüğün toprak kısmından 10 ar metre ara ile kazılmış iki tane tünel bulunduğu, tünellerin yaklaşık 9’ar ve 10’ar metre uzunluğunda olup, bu tünellerin giriş kısmında 3 metre çapında 2 metre derinliğinde çukurlar oluğu, tünellerden birinin içinde 19,5 metre aydınlatma kablosu ve tüneli kazmaya yarayan bir adet demir kazma toprak taşımaya yarayan kova bulunduğu, evin bahçesinde de yeni kazıldığı nemli olması ve renginden anlaşılan toprak yığını olduğu, höyükte sanığın evinin 2 metre yakınından başlayan tünellerle kazı yapıldığı, kazı yerinin sanığa çok yakın olması ve tünel aydınlatmada kullanılan elektrik kablosunun sanığın evinden çekilmiş olduğu tespit edildiği, emanetteki 19,5 metre uzunluğunda beyaz kablo, ucunda bir adet ampul ile sap kısmı 64 cm. olan demir kazma ile 15.5 metre halat sanığın evinde bulunduğu bu suretle sanığın üzerine atılı suçu işlediği anlaşılmakla,
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçu işlemediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 19.09.2012 tarihinde oybirliğiyle karar verildi.
