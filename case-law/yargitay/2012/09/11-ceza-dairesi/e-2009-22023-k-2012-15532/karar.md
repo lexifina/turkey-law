@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2009/22023 E. , 2012/15532 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : 1-765 sayılı TCY'nın 342/1, 59. maddeleri uyarınca 1 yıl 8 ay hapis cezası
+2-5237 sayılı TCY'nın 157, 52. maddeleri uyarınca 10 ay hapis ve 3.300 YTL adli para cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 5271 sayılı CMK'nın 225. (1412 sayılı CMUK'nın 257 ve 150.) maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, iddianamede sanığın, “22.08.2004 tanzim tarihli Silifke İcra Müdürlüğünün 2004/1041 esas sayılı dosyasında takibe konulan 4.500 TL. bedelli bonoyu müştekiyi borçlu gibi göstererek ve yerine imza atarak daha sonra ciro ederek müşteki aleyhine takibe konulmasına neden olacak şekilde sahte olarak düzenlediği belirtilerek "resmi belgede sahtecilik" suçundan cezalandırılması talep edildiği, iddianamedeki sevk ve tavsife göre “dolandırıcılık” suçundan açılmış bir dava bulunmadığı, dolandırıcılık ve sahtecilik suçlarının birbirinden ayrı ve bağımsız suçlar olup birinin diğerine dönüşmeyeceği gözetilmeden, dava konusu olmayan dolandırıcılık suçundan da mahkûmiyetine hükmolunması,
+Yasaya aykırı,
+2- Sanığın sabıkasına esas teşkil eden 3167 sayılı Yasanın 16/1. maddesi uyarınca mahkûmiyetine ilişkin kararların hükümden sonra 20.12.2009 tarih ve 27438 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun”un yürürlükten kaldırılmış olduğu, yine 03.02.2012 tarihinde Resmi Gazete yayınlanıp aynı tarihte yürürlüğe giren 6273 sayılı Çek Kanunu’nda Değişiklik Yapılmasına Dair Kanun ve değişiklik hükümleri de gözetilerek infaz ve silinme koşullarının oluşup oluşmadığı araştırılmak suretiyle sonucuna göre, 5237 sayılı TCK'nın 7/2. maddesi gözetilerek;
+08.02.2008 tarihinde yürürlüğe giren 5728 sayılı yasanın 562. maddesi ile değişik CMK'nun 231. maddesi uyarınca sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılmasının takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 19.09.2012 gününde oybirliğiyle karar verildi.
