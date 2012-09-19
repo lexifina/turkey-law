@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/9198 E. , 2012/41610 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 155/1. 62/1 maddeleri uyarınca 5 ay hapis ve 100,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Afyonkarahisar 2. Sulh Ceza Mahkemesinin 13/02/2012 tarihli ve 2011/660 esas, 2012/352 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 17/05/2012 gün ve 2012/8564/28948 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 01/06/2012 gün ve 2012/141407 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre,
+1-5271 sayılı Ceza Muhakemesi Kanunu'nun 150/2. maddesinde yer alan "Müdafii bulunmayan şüpheli veya sanık; çocuk, kendisini savunamayacak derecede malul veya sağır ve dilsiz ise, istemi aranmaksızın bir müdafii görevlendirilir." şeklindeki düzenleme karşısında, savunmasının alındığı ve hükmün verildiği oturumda 18 yaşını ikmâl etmediği anlaşılan sanığa müdafii tayin edilmeksizin, savunma hakkı kısıtlanmak suretiyle karar verilmesinde,
+2-Kayden 02/09/1995 doğumlu olup, suçun işlendiği 12/04/2011 tarihinde 18 yaşını ikmâl etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanunu'nun 31/3. maddesi gereğince indirim yapılmamış bulunulmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki (1) numaralı düşünce incelenen dosya kapsamına nazaran yerinde görüldüğünden, Afyonkarahisar 2. Sulh Ceza Mahkemesinin 13.02.2012 gün ve 2011/660 esas, 2012/352 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, (2) numaralı istemin bozma nedenine göre bu aşamada incelenmesine yer olmadığına, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 19.09.2012 gününde oybirliğiyle karar verildi.
