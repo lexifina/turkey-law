@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/3154 E. , 2012/5244 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, müvekkilinin, dava dışı borçlunun ... Şeker Fabrikası'ndan olan alacağına şikayet olunandan önce haciz müzekkeresi gönderdiğini, bu sebeple alacaklarının birinci sırada yer alması gerektiğini ayrıca şikayet olunanın gerçekte alacağının bulunmadığını, alacağın muvazaalı olduğunu ileri sürerek, sıra cetvelinin düzeltilerek, alacaklarının birinci sırada sıra cetveline dahil edilmesini talep ve şikayet etmiştir.
+Şikayet olunan, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, muvazaa iddiasına dayalı sıra cetveline itiraz davalarında ispat yükünün şikayet olunan alacaklı üzerinde olduğu, şikayet olunanın alacağı varlığını ve miktarını usulüne uygun delillerle kanıtlaması gerektiği, her zaman düzenlenmesi mümkün olan bononun alacağın varlığını ispatlamaya yeterli olmadığı, şikayet olunanın yapmış olduğu icra takibinde sadece dava dışı borçlunun ... Gıda San.Tic. A.Ş de bulunan alacağına haciz işlemi başlattığı ve icra dosyasında başkaca bir işlem yapmadığı, buna göre alacağın muvaazalı olduğu gerekçesiyle şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
+Kararı, şikayet olunan temyiz etmiştir.
+1- İcra ve İflâs Kanunu'nun 142 nci maddesine göre sıra cetveline itiraz davaları kural olarak genel mahkemelerde görülür. İtiraz yalnız sıraya ilişkin ise, görev İcra Mahkemesi'nindir. (İİK.m.142/son) Somut olayda, şikayetçi, kendi sırasına itirazı yanında ayrıca şikayet olunanın alacağının muvazaalı olduğunu ileri sürerek, alacağın esasına da itiraz ettiğine göre, davanın genel mahkemede görülmesi gerekir. İcra Mahkememesi'nce görevsizlik kararı verilmesi gerekirken, esasa girilerek yazılı şekilde hüküm oluşturulması bozmayı gerektirmiştir.
+2-Bozma nedenine göre şikayet olunanın diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunanın temyiz itirazlarının kabulü ile hükmün, şikayet olunan yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 19.09.2012 tarihinde oybirliğiyle karar verildi.
