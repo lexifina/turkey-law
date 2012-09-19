@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/9504 E. , 2012/19148 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Muhalefet
+Hüküm : 2863 sayılı Kanunun 70 maddesi gereğince mahkumiyet
+
+2863 Sayılı Kanuna Aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Alınan ihbar üzerine, Kula Sulh Ceza Mahkemesi'nin 03.08.2007 gün, 2007/253 değişik iş nolu arama kararı ile suç tarihinde sanığa ait evde yapılan aramada, bir adet mermer erkek başı eseri bulunduğu, dosya içerisinde mevcut bilirkişi raporuna göre, yüksekliği 30 cm olan sakallı ve saçlı bir erkeği tasvir eden baş mermerin Roma dönemine ait 2863 sayılı Kanun'un 23/a maddesi kapsamında tescil ve tasnife tabi, devlet müzelerinde korunması gerekli kültür varlığı olduğunun bildirildiği, sanığın bu eseri satın aldığına, tarihi eser olmadığına ilişkin savunması karşısında eyleminin, 5728 sayılı kanunla değişik 2863 sayılı kanunun 70. maddesine temas eden suçu oluşturduğu anlaşılmıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, bir sebebe dayanmayan sair temyiz itirazlarının reddine, ancak;
+Hüküm tarihinde yürürlükte olan 5728 sayılı Kanun ile 2863 sayılı Kanunda getirilen değişiklik ile para cezası bakımından gün para cezası öngörüldüğü, bu cezada belirtilen miktarın daha lehe olduğu anlaşılmakla, suç tarihine göre lehe kanun değerlendirilmesi yapılmaksızın hüküm tesisi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ilk paragrafındaki temel adli para cezası miktarının “5 tam gün” olarak değiştirilmesi, ile “bir gün karşılığı 20 TL olmak üzere belirlenen adli para cezası miktarının 100 TL” olarak düzeltilmesi, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.06.2012 tarihinde oybirliğiyle karar verildi.
