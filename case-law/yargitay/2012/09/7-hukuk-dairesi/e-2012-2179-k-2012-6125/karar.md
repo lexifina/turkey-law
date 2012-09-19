@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/2179 E. , 2012/6125 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davanın taşınmaz üzerinde bulunan muhdesatın davacı tarafından meydana getirildiğinin tespiti istemiyle açıldığı, taraflar arasında görülmekte olan ortaklığın giderilmesi davası olmadığına göre dava şartı olan hukuki yararın bulunmadığının kabulü gerekir.
+Öte yandan davanın açıldığı tarihte yürürlükte olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunun 185/2. madddesi uyarınca davacının dava sebebini ancak usulüne göre yapılmış ıslah ya da davalının açık muvafakati ile değiştirebileceği kuşkusuzdur.
+Somut olayda davacı talebini Kadastro Kanununun 19. maddesinde düzenlenen muhdesatın tapunun beyanlar hanesinde gösterilmesi yönünde değiştirmiş ise de, bu hususta usulüne uygun bir ıslahın bulunmadığı gibi davalının da açık kabulünün olmadığı, hal böyle olunca davanın dava dilekçesindeki istemine göre sonuçlandırılması gerektiği anlaşıldığına göre mahkemece bu gerekçelerle davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 19.09.2012 gününde oybirliği ile karar verildi.
