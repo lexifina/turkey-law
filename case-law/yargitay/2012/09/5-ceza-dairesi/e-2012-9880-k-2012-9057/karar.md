@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9880 E. , 2012/9057 K.
+
+"İçtihat Metni"
+Sahtecilik ve dolandırıcılık suçlarından sanık ... ...'ın yapılan yargılanması sırasında; Sivas 1. Ağır Ceza Mahkemesiyle Adana 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönüden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Sivas 1. Ağır Ceza Mahkemesinin 2011/88 Esas sayılı dava dosyası ile Adana 6. Ağır Ceza Mahkemesinin 2009/190 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Adana 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2012 tarihinde oybirliğiyle karar verildi.
