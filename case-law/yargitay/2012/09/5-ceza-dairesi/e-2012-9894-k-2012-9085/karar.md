@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2012/9894 E. , 2012/9085 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonunda, atılı suçtan mahkümiyetine dair Boğazlıyan Asliye Ceza Mahkemesinden verilen 13/03/2009 gün, 2009/77 Esas, 2009/109 Karar sayılı hükmü sanığın temyizi üzerine, Dairemizin 23/05/2012 gün ve 2011/10490 Esas, 2012/5691 Karar sayılı ilamı ile bozma yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 29/08/2012 gün ve 4-2009/113764 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Daireye verilmekle incelendi;
+UYAP'tan alınan nüfus kayıt örneğine göre sanığın 09/03/2010 tarihinde öldüğü anlaşıldığından Yargıtay C.Başsavcılığının itirazı yerinde görülmekle İTİRAZIN KABULÜNE, Dairemizin 23/05/2012 gün ve 2011/10490 Esas, 2012/5691 Karar sayılı bozma kararının KALDIRILMASINA karar verildikten sonra gereği düşünüldü:
+Sanık ...'ın hükümden sonra 09/03/2010 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz tarihi itibariyle itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322, 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca açılan kamu davasının sanığın ölümü sebebiyle DÜŞÜRÜLMESİNE, 19/09/2012 tarihinde oybirliğiyle karar verildi
