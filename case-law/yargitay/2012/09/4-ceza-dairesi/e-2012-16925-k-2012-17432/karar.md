@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2012/16925 E. , 2012/17432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit, hakaret
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi. Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanıkların hakaret suçlarında; 5271 sayılı CYY.nın 5560 sayılı Yasa ile değişik 231/5 .maddesi uyarınca, mahkemece hükmolunan ceza ,bir yıl veya daha az süreli hapis veya adli para cezasına ilişkin ise, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; sanığın, daha önce kasıtlı bir suçtan mahkumiyetinin bulunmaması, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi ve nihayet sanığın kabulü gerekmektedir. Maddenin 6/c fıkrasında belirtilen zarar kavramı ise, Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 11-250/13 sayılı kararında da kabul edildiği gibi belirlenebilir, ölçülebilir, somut maddi zarar olup manevi nitelikteki zararı kapsamamaktadır.
+İncelenen dosyada, sanıklara yükletilen hakaret suçunun mağdurlarının, ne şekilde maddi nitelikte bir zararının olduğu açıklanarak sanığın hukuksal durumunun, belirtilen yasal ölçütlere göre değerlendirilmesi yerine "suçun işlenmesiyle meydana gelen zararın giderilmemiş olması" şeklindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Sanıkların tehdit eylemlerinde; 08.02.2008 tarihinde yürürlüğe giren ve TCY.nın 7/2 madde ve fıkrası uyarınca sanık yararına olan 5728 sayılı Yasanın 562.maddesinin 1.fıkrası ile CYY.nm 231/5 madde ve fıkrasında öngörülen, hükmolunan cezanın geri bırakılması sınırının iki yıla çıkarılması ve anılan yasanın 2.fıkrası ile de CYY.nın 231/14 maddesindeki soruşturulması ve kovuşturulmasının şikayete bağlı suç olması koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılması zorunluluğu,
+
+3-Anayasanın 141/3, 5271sayılı CYY.nın 34/1,230/1 1412 sayılı CYY.nın 308/7.maddeleri uyarınca mahkeme kararlarının, sanıkları, mağdurları, Cumhuriyet Savcısını ve de herkesi inandıracak ve Yargıtay denetimine olanak verecek biçimde olması Yargıtay’ın gerekçelerde tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların iddia, savunma ve varsa tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, belirsiz, kapalı ve duraksamalı söylemlerden kaçınılması, suçun yasal öğeleri ve kabul edilen olayların gösterilmesi gerekirken, bu ilkelere uyulmadan sanık ...'un yetersiz gerekçeyle hükümlülüğüne karar verilmesi,
+4- Kabule göre,
+a-Sanık ... ...'ın diğer sanığın hakaret ve tehditleri nedeniyle atılı suçu işlediğini savunması karşısında haksız kışkırtma hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+b- Sanıklara alt sınırdan ceza verilmesine karşın denetim süresinin üst sınırdan belirlenmesi suretiyle çelişkiye yol açılması,
+Yasaya aykırı ve katılan sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA yargılamanın bozma öncesi aşamadn başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19.09.2012 tarihinde oybirliğiyle karar verildi.
