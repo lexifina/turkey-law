@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/7078 E. , 2012/41712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, 6136 Sayılı Yasaya Muhalefet
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın suç tarihinde kullanmakta olduğu aracıyla Borçka İlçe merkezi Cumhuriyet meydanında bulunan Adalet ve Kalkınma Partisi İlçe Bürosunun önüne geldiği, araçtan inerek belinden çıkardığı ruhsatsız tabanca ile parti binasını hedef alıp birkaç el ateş ettiği, sanığın böylelikle Siyasi Parti binasına zarar verdiği ve ruhsatsız silah taşıdığı anlaşıldığından mahkemece mala zarar verme ve ruhsatsız silah taşımak suçlarının oluştuğu yönündeki kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen temyiz itirazlarının reddine ancak;
+31.01.2012 tarihli 6273 sayılı Yasayla değişik Çek Kanunu da dikkate alınıp, sanığın adli sicil kaydındaki mahkumiyetlerine ilişkin karar örnekleri getirtilip incelenerek, silinme koşullarının oluşup oluşmadığı değerlendirilip, silinme koşullarının oluştuğunun anlaşılması halinde sonucuna göre;hükümden önce 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562.maddesiyle değişik CMK.nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 19.09.2012 tarihinde oybirliğiyle karar verildi.
