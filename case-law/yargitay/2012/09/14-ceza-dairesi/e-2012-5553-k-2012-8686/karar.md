@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5553 E. , 2012/8686 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Salihli 1. Sulh Ceza Mahkemesinden verilen 09.07.2008 gün ve 2008/14 Esas, 2008/630 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Görevli polis memurlarının kamyonun içinde sanıkları bulduklarında sanık ...'ın üzerinde iç çamaşırı ile bulunduğu halde diğer sanık ...'ın giyinik şekilde kamyonun yatak kısmında görüldüğü, sanıkların aleni olarak cinsel ilişkiye girdiklerine dair kesin ve inandırıcı herhangi bir kanıtın bulunmaması karşısında, sanıkların beraatine karar verilmesi gerekirken yazılı şekilde mahkûmiyetlerine hükmedilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.09.2012 tarihinde oybirliğiyle karar verildi.
