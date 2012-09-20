@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/8879 E. , 2012/9727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, hatalı nüfus kaydının iptali istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dilekçesinde ve mahkemedeki beyanlarında, davalı ... ve dahili davalı ... ...'ın kardeş olduklarını, ...'ın nüfusa kayıtlı olup diğer dahili davalı ... ile evli olduğunu, dahili davalı ... ...'ın ise nüfusa kayıtlı olmayıp ablasının kaydını kullanarak kendisi ile evlendiğini ileri sürerek hatalı kaydın iptalini istemiş; mahkemece yapılan yargılama sonucunda davanın kabul edilerek . ...'ın T.C.vatandaşlık numarasının iptaline, kendisine yeni bir vatandaşlık numarası verilmesine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerden; Erzurum İli ... İlçesi ... Köyü Cilt No:55 Hane No:14'de nüfusa kayıtlı 01.01.1949 doğumlu 19.04.1962 tescil tarihli ... T.C. numaralı ...'in 01.04.1966 tarihinde ... ile evlendiği ve Erzurum İli ... İlçesi ... Mahallesi Cilt No:208 Hane No:6'ya naklettiği, nüfusa kayıtlı olmayan ancak kardeşi ...'in nüfusunu kullanıp kendisine doğum ve tescil tarihleri ile T.C. vatandaşlık numaraları aynı olan yeni bir nüfus kaydı çıkartan aynı isimli ...'in ise davacı ... ile 13.05.1992 tarihinde evlenerek Erzurum İli ... İlçesi ... Köyü Cilt No:55 Hane No:1'e nakledildiği böylece adları, doğum tarihleri, tescil tarihleri ve T.C. vatandaşlık numaraları aynı biri nüfusa kayıtlı diğeri kayıtlı olmayan ... adlı kişilerin aynı nüfus kaydını kullanarak iki ayrı kişi ile evlendikleri anlaşıldığından; mahkemece sadece talep gibi davacı ile evli olan nüfusda kaydı olmayan . ...'ın davacı hanesinde bulunan nüfus kaydının iptaline karar verilmesi ile yetinilmesi gerekirken nüfusta kaydı bulunmayan . ...'ın yeniden nüfus kütüğüne tescili ile evlenme kayıtlarının düzenlenmesi ve kendisine yeni bir T.C. vatandaşlık numarası verilmesinin nüfus idaresine ait idari bir görev olduğu düşünülmeden iptal edilen Sosin ...'a yeni bir T.C. vatandaşlık numarası verilmesine de karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 20.09.2012 gününde oybirliğiyle karar verildi.
