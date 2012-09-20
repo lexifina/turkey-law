@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/9934 E. , 2012/15631 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın, borcuna karşılık ...’a verdiği 15.10.2003 tarihli çekin bankaya ibrazında sahte olduğunun tespit edildiğinin iddia olunması, sanığın savunmasında suça konu çekin, kendisinin çalıştırdığı Eren Diz Rent A Car firmasından kiralanan otoların karşılığı verilmiş müşteri çeklerinden biri olduğunu, bunun gibi bir çok çekin kendisinden gelip geçtiğini, Dekorama İç Mimarlık ve İnş. şirketinin iş yaptığı firmalardan biri olduğunu, bu firma ile Rent A Car firması arasında yazılı sözleşmelerinin mevcut olduğunu, çekin bu şekilde kendisine geldiğini, geldiği gibi de sonraki ciranta .....'a ciro ettiğini, düzenleyenin kendisi olmadığını, keşideci görünen ..... isimli şahsı tanımadığını, adresini ve kimliğini araştırıp mahkemeye bildireceğini beyan etmesi karşısında; maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti açısından sanığın savunmasını doğrular nitelikteki belgelerin temin edilmesi çekin ticari teammüller doğrultusunda sanığın eline geçip geçmediği hususların tespit edilmesi mümkün olması halinde Dekorama İç Mimarlık ve İnş.şirketinin yetkili Ya da yetkililerinin duruşmaya celbi ile tanık olarak dinlenilmesinden sonra toplanan deliller birlikte değerlendirilerek sonucuna göre hukuki durumunun tayin ve takdiri yerine eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 20/09/2012 gününde oybirliğiyle karar verildi.
