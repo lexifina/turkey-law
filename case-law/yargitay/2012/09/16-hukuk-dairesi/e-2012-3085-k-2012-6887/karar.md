@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/3085 E. , 2012/6887 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ.
+Kadastro sırasında 124 ada 4 parsel sayılı 481,67; 127 ada 6 parsel sayılı 118,55; 127 ada 7 parsel sayılı 109,69; 143 ada 22 parsel sayılı 6424,21; 168 ada 3 parsel sayılı 2069,69; 203 ada 22 parsel sayılı 477,20; 203 ada 23 parsel sayılı 364,86; 203 ada 24 parsel sayılı 386,96; 203 ada 25 parsel sayılı 1542,80; 205 ada 23 parsel sayılı 206,23; 205 ada 24 parsel sayılı 0836,53; 214 ada 23 parsel sayılı 794,16; 214 ada 24 parsel sayılı 869,98 ve 214 ada 25 parsel sayılı 2411,12 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ölü ... ..., ölü ..., ölü ..., ölü ... ..., ölü ... ve ... ile ... adlarına tesbit edilmiştir. Davacı ..., ölü babası ... ... ve ölü dedesi ... adlarına tespit edilen taşınmazların zaman, emek tasarrufu ile bürokrasi ve işlem kolaylığı için adına ve müşterekleri adına tescili talebiyle kadastro müdürlüğünü taraf göstererek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın husumet nedeniyle reddine ve çekişmeli parsel tutanaklarının geri çevrilmesine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.09.2012 gününde oybirliği ile karar verildi.
