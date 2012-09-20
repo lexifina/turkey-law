@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4568 E. , 2012/6202 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 10.10.2011 gün ve 2011/3775-2012/5880 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Davacı Hatice mirasçıları ... oğlu ... ve ... oğlu ... 24.2.2010 tarihli dilekçe ile dava konusu 102 ada 12 parsel sayılı taşınmazdaki paylarının davacı ... adına yazılmasına muvafakat ettiklerini bildirdiklerinden bu hususun yargılama aşamasında mahkemece nazara alınması gerekir. Karar düzeltme nedeni olarak ileri sürülen diğer yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, peşin alınan 43,90 TL ret harcının istek halinde karar düzeltme talebinde bulunan davacı tarafa iadesine, 20.9.2012 gününde oybirliği ile karar verildi.
