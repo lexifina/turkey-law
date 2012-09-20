@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/4820 E. , 2012/6200 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 1717 parsel sayılı 3260 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğundan sözedilerek cebel tarla niteliğiyle davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... tapu kaydına, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında davalı Hazine de ayrı tapu kaydına dayanmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava niteliği ve içeriği itibariyle 3402 sayılı Kadastro Kanununun 12.maddesi hükmüne dayalı kesinleşen kadastroya karşı açılan dava niteliğindedir
+Dava ve temyize konu 1717 parsel sayılı taşınmazın davacı ...’ın tutunduğu Temmuz 1288 tarih ve 33 sayılı tapu kaydı kapsamında kalmadığı, dava konusu taşınmazın davalı Hazine'nin yargılama sırasında tutunduğu 17 Mayıs 1340 tarih ve 7 sayılı tapu kaydı ve haritası kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Öte yandan Hazine adına tapuda kayıtlı taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 17,91 TL harcın davacı ...’dan alınmasına, 20.9.2012 gününde oybirliği ile karar verildi.
