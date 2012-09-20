@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/8018 E. , 2012/6199 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 110 ada 2 parsel sayılı 50149.38 m2 yüzölçümündeki taşınmaz kadim kullanıma dayanılarak mera niteliği ile sınırlandırılmak suretiyle tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi mera olarak sınırlandırılmasına, özel siciline tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Öte yandan dava konusu taşınmazın sınırlarını oluşturan, mera niteliği ile tespit edilen dava ve temyize konu olmayan 110 ada 22 ve 24 parsel sayılı taşınmaz bölümleri arasında ayırıcı unsur olarak doğal ya da yapay bir sınır yeri bulunmamaktadır. Hal böyle olunca çekişmeli taşınmazın sınırını oluşturan dava ve temyize konu olmayan 110 ada 22 ve 24 parsel sayılı meralara el atılarak kazanıldığının kabulü gerekir.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, 20.09..2012 gününde oybirliği ile karar verildi.
