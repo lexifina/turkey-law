@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2011/8078 E. , 2012/6195 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 183 ada 3 parsel sayılı 666.68 m2 yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde davalı olduğundan sözedilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ...'ın tespitten önce Hazine ve ... Köyü Tüzel Kişiliği aleyhine genel mahkemede açtığı tescil davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Mahkemece yapılan araştırma,inceleme ve uygulama hüküm vermeye yeterli değildir.
+Kural olarak öğretide ve uygulamada kararlılık kazanan görüşlere göre davada taraf koşulunun oluşturulmamış olması başlı başına bozma nedenidir. Aktarılan dava kapsamında olduğu belirlenen 183 ada 3 parsel sayılı taşınmazın tespit tutanağında malik olarak ismi geçen ... oğlu ... ... ile ...'nun kardeşleri ..., ... ve ... ...'lara dava dilekçesi tebliğ edilmediği gibi varsa delilleri de sorulup toplanmamış, taraf koşulu gerçekleştirilmeden hüküm verilmiştir. Taraf koşulu gerçekleştirmeden hüküm verilemez.
+O halde mahkemece öncelikle adı geçen kişilere duruşma gününü bildirir davetiye tebliğ edilmeli, bu şekilde taraf koşulu gerçekleştirildikten sonra davanın esasına girilmeli, taraflardan varsa delilleri de sorulup saptanmalı, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmelidir.
+Mahkemece taraf koşulu sağlanmadan yazılı şekilde hüküm kurulması isabetsiz, davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 20.09.2012 gününde oybirliği ile karar verildi.
