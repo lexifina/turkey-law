@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2011/9707 E. , 2012/13218 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ...tarafından, davalı ... aleyhine 12/04/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/03/2011 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalı vekili, duruşmasız olarak incelenmesi de davacı vekili taraflarından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, kişilik haklarına haksız saldırı nedeni ile uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davacı ve davalı tarafından temyiz olunmuştur.
+Davacı, davalının internet ortamında yaptığı yayın nedeni ile kişilik haklarının saldırıya uğradığını iddia ederek uğradığı manevi zararın ödetilmesini istemiştir. Davalı, dava konusu edilen haberin gerçek ve güncel olup yayınlanmasında kamu yararı bulunduğu gerekçesi ile istemin reddi gerektiğini savunmuştur.
+Yerel mahkemece, davalının davacıya yönelik eyleminden dolayı basın yoluyla sövme suçundan mahkum olup hükmün açıklanmasının geri bırakılmasına karar verildiği, davalının, ....Mahkemesi Hakimi olan davacının baktığı bir dosya hakkında yaptığı haberde “…dosya içinde isteme konu gazete olmadan karar verdiği, sonradan gazetenin bulunarak dosyaya konulduğu ve karara dayanak sağlandığı…” yönündeki iddiasının davacının kişilik haklarına saldırı niteliğinde olduğu benimsenerek istemin bir bölümünün ödetilmesine karar verilmiştir.
+Borçlar Yasası'nın 47. maddesi gereğince yargıcın, özel durumları göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Takdir edilecek bu tutar, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir işlevi (fonksiyonu) olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek tutar, var olan durumda elde edilmek istenilen doyum (tatmin) duygusunun etkisine ulaşmak için gerekli
+...
+
+olan kadar olmalıdır. 22/06/1966 gün ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel durum ve koşullar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden yargıç, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde nesnel (objektif) ölçülere göre uygun (isabetli) bir biçimde göstermelidir.
+Somut olaya gelince; dava konusu haberin yayınlandığı tarih, tarafların ekonomik ve sosyal durumları ile yukarıda anılan ilkeler gözetildiğinde davacı yararına takdir edilen manevi tazminat tutarı fazladır. Daha alt düzeyde manevi tazminat takdir edilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle davalı yararına BOZULMASINA, davacının tüm, davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve temyiz eden davalıldan peşin alınan harcın istek halinde geri verilmesine 20/09/2012 gününde oybirliğiyle karar verildi.
