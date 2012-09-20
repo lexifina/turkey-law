@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2012/10132 E. , 2012/13879 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Zonguldak 1. Asliye Hukuk Mahkemesi’nce verilen 28/05/2010 gün ve 2009/658-2010/191 sayılı kararı onayan Daire’nin 16/04/2012 gün ve 2010/15498-2012/6098 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 01.01.2012 tarihinden sonra karar düzeltme sınırı 10.300 TL’na yükseltilmiştir. 16.04.2012 tarihinde temyiz incelemesi yapılan davada davacı, 4.400 TL anaparanın 15.07.1999 tarihinden itibaren işleyecek % 95 ve her dört aylık vade sonunda işleyen faizinin anaparaya ilavesi ile yeni oluşacak anapara üzerinden % 95 faizi ile davalıdan tahsiline karar verilmesini talep etmiştir. Mahkemece davanın kabulü ile 5.793,33 TL’nın vade bitim tarihi olan 13.11.1999 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, davacının munzam zarar ve manevi tazminat isteminin saklı tutulmasına dair verilen karar taraf vekillerinin temyizi üzerine onanmıştır. Karar düzeltme istemine konu miktar 5.793.33 TL olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, 20/09/2012 tarihinde oybirliğiyle karar verildi.
