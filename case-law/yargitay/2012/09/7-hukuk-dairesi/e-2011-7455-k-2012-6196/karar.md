@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/7455 E. , 2012/6196 K.
+
+"İçtihat Metni"
+Davacı tarafın talebinin 1953 yılında yapılan tapulama çalışmaları sonucu oluşan 1231 sayılı mera parseli ve kadastro harici bırakılan yere ilişkin olduğu davacının tutunduğu tapu kaydının ise tespitten sonra yapılan 4753 sayılı Yasa sonucu oluşan 3.12.1954 tarih 162 sayılı kayıt olduğu, bu şekilde davacının kadastro tespitinden sonraki bir nedene dayandığı, dosya içeriğindeki bilgi ve belgelerden, Aksaray 2.Asliye Hukuk Mahkemesinin 1991/679-1992/699 E.K, Aksaray 3.Asliye Hukuk Mahkemesinin 2002/670-2003/370 E.K sayılı ilamlarından anlaşılmaktadır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyize konu hükmün kapsam ve gerekçesi dikkate alındığında 2797 sayılı Yargıtay Kanunu’nun 14. maddesi ve Başkanlar Kurulu kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (1).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla, temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK BAŞKANLAR KURULU’NA SUNULMASINA, 20.9.2012 gününde oybirliği ile karar verildi.
