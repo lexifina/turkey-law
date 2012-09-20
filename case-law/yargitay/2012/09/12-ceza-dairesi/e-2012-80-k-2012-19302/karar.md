@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/80 E. , 2012/19302 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 2b-e, 62/1, 52/2-4, 53/6. maddeleri gereğince; mahkûmiyet,
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarını reddine, ancak;
+5237 sayılı TCK'nın 89/2. maddesinde öngörülen nitelikli hallerin birleşmesi durumunda bu hususun temel ceza tayin edilirken dikkate alınarak, asgari hadden ayrılmayı gerektirebilecek hallerden olduğu, aynı fıkrada yer alan her nitelikli hal için ayrı ayrı arttırım yapılamayacağı gözetilmeden, sanığın cezasında TCK'nın 89. maddesinin 2. fıkrasının b ve e. bentleri uyarınca iki kez artırım uygulanması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince istem gibi BOZULMASINA, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafındaki “yaralanmanın” kelimesinden sonra gelmek üzere “mağdurun hayati tehlike geçirmesine ve” ibaresinin eklenmesi ile 2. satırda yer alan “5237 Sayılı TCK'nun 89/2-b maddesi” sözcüklerinin “5237 sayılı TCK'nın 89/2b-e maddesi” biçiminde düzeltilmesine, 4. paragrafın hükümden çıkarılmasına, 5. paragrafta yer alan “400 gün” ibaresinin “300 gün” ve 6. parafraftaki “8.000 YTL” sözcüklerinin “6.000 TL” şeklinde değiştirilmesine, hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.09.2012 tarihinde oybirliğiyle karar verildi.
