@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/10859 E. , 2012/8740 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan beraatine dair Şaphane Asliye Ceza Mahkemesinden verilen 06.05.2009 gün ve 2008/23 Esas, 2009/9 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili ile O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğnameyle Daireye gönderilmekle incelendi;
+Yargılama sırasında, sanıktan şikâyetçi olmayıp katılma talebinde bulunmayan mağdure vekilinin, CMK.nın 237 ve devamı maddeleri uyarınca yasal olanak bulunmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. ve 1412 sayılı CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin O Yer Cumhuriyet Savcısının temyizi ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan, O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.09.2012 tarihinde oybirliğiyle karar verildi.
