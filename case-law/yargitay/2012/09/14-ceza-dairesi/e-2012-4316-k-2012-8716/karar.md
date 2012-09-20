@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/4316 E. , 2012/8716 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; kaçırma suçundan mahkûmiyetine dair ... 2. Ağır Ceza Mahkemesinden verilen 22.02.2011 gün ve 2010/123 Esas, 2011/56 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olup dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 20.09.2012 tarihinde oybirliğiyle karar verildi.
