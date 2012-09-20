@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/12195 E. , 2012/41753 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ... ve ...'in, 5237 sayılı TCK'nın 157/1, 50, 53.maddeleri gereğince 2 yıl hapis ve 1.200 TL adli para cezasıyla cezalandırılmasına dair Pendik 1.Asliye Ceza Mahkemesi'nin 04/04/2011 gün ve 2010/623 E; 2011/262 K.sayılı hükümleri aleyhine vaki temyiz istemleri üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 09/01/2012 gün ve 15/2011-267916 sayılı tebliğnamesiyle Dairemize gönderilmiş, Dairemizin 05/04/2012 gün ve 2012/917 E; 2012/34004 sayılı kararıyla hükümlerin bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 05/04/2012 gün ve 2012/917 E, 34004 K sayılı kararının sanıklar ... ve ... yönünden KALDIRILMASINA,
+Hükme esas alınan, iddianamenin okunduğu ve sanıkların sorgularının yapıldığı 25/06/2010 tarihli duruşma tutanağının zabıt katibesi tarafından imzalanmadığı tespit edildiğinden; sözkonusu imza eksikliğinin mahallinde ikmali ile incelenmek üzere Dairemize iadesinin temini amacıyla mahkemesine iletilmek üzere dosyanın Yagıtay C.Başsavcılığına GÖNDERİLMESİNE, 20/09/2012 gününde oybirliğiyle karar verildi.
