@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9116 E. , 2012/15671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayanın resmi belgede sahteciliği
+HÜKÜM : Sanığın resmi belgede sahtecilik suçundan 765 sayılı TCK'nun 342/1, 59/2. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılması.
+
+Sanık hakkında düzenlenen iddianamede, sanık ...'un aralarındaki hukuki ilişki nedeniyle keşide edip, müştekiye verdiği muhatabı İş Bankası Çukurpazar/İstanbul şube müdürlüğü olan 25.12.2000 keşide tarihli 2.100.000.000 TL bedelli çekin süresi içinde yetkili hamil müşteki tarafından muhatap bankanın Gönen şube müdürlüğüne ibrazında karşılıksız çıktığı, bu durumun çekin arkasına şerh verildiğinden bahisle, sanığın 3167 sayılı Yasanın 16/1. maddesi uyarınca karşılıksız çek keşide etmek suçunu işlediğinin iddia edildiği; iddianame tarihinde yürürlükte bulunan CMUK.nun 150 ve 257. maddeleri uyarınca “hükmün konusunun iddianamede gösterilen fiilden ibaret olması” nedeniyle karşılıksız çek keşide etmek suçundan dava açıldığı, karşılıksız çek keşide etmek ve sahtecilik suçlarının birbirinden ayrı ve bağımsız suçlar olup birinin diğerine dönüşmeyeceği gözetilmeden, asliye ceza mahkemesince karşılıksız çek keşide etmek suçundan açılan davanın resmi belgede sahtecilik suçunu oluşturacağından bahisle verilen isabetsiz görevsizlik kararı esas alınarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 20.09.2012 gününde oybirliğiyle karar verildi.
