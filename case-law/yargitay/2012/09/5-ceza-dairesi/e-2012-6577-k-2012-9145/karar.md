@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/6577 E. , 2012/9145 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, denetim görevini ihmal ederek zimmete sebep olmak
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ... ve ...’ın üzerine atılı denetim görevini ihmal ederek zimmete sebep olmak suçunun kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK'nın 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımı sürelerine tabi olduğu, 04/03/2005 tarihine kadar olan işlemler müfettiş tarafından incelendiğinden, son suç tarihi olarak kabul edilen 04/03/2005 ile inceleme günü arasında bu sürelerin gerçekleştiği anlaşıldığından, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE,
+Sanık ... hakkında zimmet suçundan kurulan mahkümiyet hükmüne yönelik temyiz itirazlarına gelince;
+TCK’nın 212. maddesindeki “sahte resmi veya özel belgenin bir başka suçun işlenmesi sırasında kullanılması halinde, hem sahtecilik hem de ilgili suçtan dolayı ayrı ayrı cezaya hükmolunur” biçimindeki düzenleme nedeniyle, sanığın zimmeti sağlamak ve açığa çıkmasını engellemek için sahte belge düzenleme eyleminde sahtecilik suçunun unsurlarının bulunup bulunmadığının karar yerinde tartışılması ve sahteciliğin varlığının kabulü halinde bu suçtan da mahkümiyet hükmü kurulması gerektiğinin düşünülmemesi ve TCK'nın 53/1-a maddesindeki yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı maddenin 5. fıkrasının uygulanmaması karşı temyiz olmadığından, sanık hakkında 5237 sayılı Yasanın 53/1-2-3 maddelerinin uygulanmaması ise hükmolunan hapis cezasının yasal sonucu olarak infaz aşamasında gözetilebileceğinden ve kazanılmış hak oluşturmayacağından bozma sebebi yapılmamıştır.
+Delilerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/09/2012 tarihinde oybirliğiyle karar verildi.
