@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "14. Daire",
+  "esas_no": "2011/12668",
+  "karar_no": "2012/5977",
+  "decision_date": "2012-09-21",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=45409100",
+  "source_id": "45409100",
+  "source_sha256": "324b1b47ac543361a8166851f99e692680ba10fe43da2b212f835a27ec98bf60",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:45409100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
