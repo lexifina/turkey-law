@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2012/10118 E. , 2012/9792 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Vesayet hukukuna ilişkin olarak açılan davada ... 21. Sulh Hukuk Mahkemesi ile ... Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya incelendiğinde halen ... Cezaevinde hükümlü ... hakkında ilk vesayet davasının 07.08.2008 tarihinde Ünye Sulh Hukuk Mahkemesi'nde açıldığı, mahkemece hükümlünün doğum yeri mahkemesi ... Sulh Hukuk Mahkemesi'ne yetkisizlik kararı verildiği, ... Sulh Hukuk Mahkemesi'nde 19.03.2010 tarihinde ihbar üzerine vesayet davası açıldığı, mahkemece; mernis adres kaydı olmayan hükümlünün 25 sene kadar önce nüfusa kayıtlı olduğu muhiti terk ettiğinin tespiti üzerine, ceza mahkemesi karar başlığında yer alan iş adresine istinaden ... Sulh Hukuk Mahkemesi'ne yetkisizlik kararı verildiği, dava ... Sulh Hukuk Mahkemesi'nde görülmekte iken cezaevinin ihbarı üzerine ... Sulh Hukuk Mahkemesinde 27.12.2010 tarihinde yeniden vesayet davası açıldı ise de bu davanın ... Sulh Hukuk Mahkemesi'nde görülmekte olan dava ile birleştirildiği, ceza mahkemesi karar başlığında gösterilen yerin hükümlünün ikamet adresi olmadığını tespit eden ... (...) 21. Sulh Hukuk Mahkemesi'nce nüfusa kayıtlı olduğu yer mahkemesi ... Sulh Hukuk Mahkemesi'ne karşı yetkisizlik kararı verildiği anlaşılmıştır.
+Şu halde tüm araştırmalara rağmen cezaevine girmeden önceki son adresi tespit edilemeyen hükümlü hakkında açılan işbu vasi tayni davasına bakmaya, doğum yeri mahkemesi olan Ünye (...) Sulh Hukuk Mahkemesi, yetkilidir.
+SONUÇ: Yukarıda açıklanan nedenlerle Ünye ... Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 21.9.2012 gününde oybirliğiyle karar verildi.
