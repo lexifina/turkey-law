@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/761 E. , 2012/7808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+1-Davalı vekili, yerel mahkeme hükmünü temyiz etmiş ise de; temyiz başvuru ve karar harçlarının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle hükmü temyiz eden davalı vekili temyiz başvuru ve karar harçlarını yatırmış ise, buna ait tahsilat,saymanlık ya da para makbuzunun bulunarak dosya arasına konulması; hiç yatırılmamış ise, HMK.nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK.nun m.434/3.fıkrası) maddesi gereğince temyiz başvuru ve karar harçlarını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz başvuru ve karar harçlarını tamamlamadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme kararının kapsamının gözönünde bulundurulması,
+2-Davacı vekiline, davalı vekilinin temyiz dilekçesinin tebliğ edildiğine dair tebligat parçası dosya arasında bulunmamaktadır. Bu nedenle davacı vekiline, davalı vekilinin temyiz dilekçesinin tebliğ edilip edilmediğinin araştırılması, tebliğ edilmiş ise, tebligat parçalarının dosya içerisine konulması; tebliğ edilmemiş ise, 7201 sayılı Tebligat Kanunu hükümlerine göre tebliğ edilerek temyize cevap sürelerinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemesine GÖNDERİLMESİNE, 21.09.2012 tarihinde oybirliği ile karar verildi.
