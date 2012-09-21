@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2012/5789 E. , 2012/6912 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 476 ada 13,14 parsel sayılı 547,59 – 2797,31 metrekare yüzölçümündeki taşınmazlar hiç kimsenin zilyetliğinde olmadığından Hazine adına tespit edilmiştir. Davacı ..., 476 ada 14 parsel sayılı taşınmazın irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle adına tescil edilmesi istemiyle dava açmıştır. Aynı gerekçelerle ... aynı ada 13 parsel sayılı taşınmazın adına tescil edilmesi istemiyle dava açmıştır. Mahkemece iki dava birleştirilerek yapılan yargılama sonunda ...'nin davasının reddine, ...'nin davasının kabulüne, 476 ada 14 parselin davacı ... adına tesciline, 476 ada 13 parsel sayılı taşınmazın tespit gibi tesciline, karar verilmiş; hüküm Hazine tarafından temyiz edilmiştir.
+1- 476 ada 14 parsel sayılı taşınmaz yönünden; Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,
+2- Davalı Hazine'nin 476 ada 13 parsel sayılı taşınmaza yönelik temyiz itirazı vekalet ücretine yöneliktir. Hazine yargılama sırasında kendisini vekille temsil ettirdiğine göre 3402 sayılı Yasanın 31. maddesi uyarınca Hazine lehine vekalet ücreti takdiri gerekirken bu hususta olumlu ya da olumsuz herhangi bir hüküm kurulmaması isabetsiz olup, davalı Hazine vekilinin temyiz itirazları bu nedenle yerinde bulunduğundan kabulü ile hükmün vekalet ücreti yönünden BOZULMASINA, 21.09.2012 gününde oybirliğiyle karar veridi.
