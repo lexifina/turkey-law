@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9660 E. , 2012/8790 K.
+
+"İçtihat Metni"Alenen hayasızca bulunma suçundan sanıklar ... ve ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetlerine dair Bursa 4. Sulh Ceza Mahkemesinden verilen 15.10.2008 gün ve 2007/1372 Esas, 2008/927 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 21.09.2012 tarihinde oybirliğiyle karar verildi.
