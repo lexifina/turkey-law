@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/6725 E. , 2012/6318 K.
+
+"İçtihat Metni"
+1-Dava konusu 164 ve 186 parsel sayılı taşınmazların tutanak aslı ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+2-Dava konusu taşınmazların bulunduğu kadastro çalışma alanı içerisinde davacı-davalı ... ve mirasçılar adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorularak tespiti, varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.09.2012 gününde oybirliği ile karar verildi.
