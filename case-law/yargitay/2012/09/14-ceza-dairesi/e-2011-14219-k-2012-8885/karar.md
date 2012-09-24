@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14219 E. , 2012/8885 K.
+
+"İçtihat Metni"Sarkıntılık suçlarından sanık ...'nin bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Çorum 3. Asliye Ceza Mahkemesinden verilen 24.11.2009 gün ve 2009/124 Esas, 2009/706 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyulup gereği yerine getirilmek suretiyle delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
