@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/7458 E. , 2012/8891 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sakarya 3. Asliye Ceza Mahkemesinden verilen 13.05.2008 gün ve 2008/16 Esas, 2008/330 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müşteki ile tanıklar ...un aşamalardaki tutarlı anlatımlarına göre sanığın eylemini gerçekleştirirken bıçak kullandığı anlaşıldığı halde, sanığın zorla ve silahla kişiyi hürriyetinden yoksun kılma suçundan TCK.nın 109/2-3-a maddeleri uyarınca cezalandırılması gerekirken yerinde olmayan gerekçeyle TCK.nın 109/1. maddesinden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
