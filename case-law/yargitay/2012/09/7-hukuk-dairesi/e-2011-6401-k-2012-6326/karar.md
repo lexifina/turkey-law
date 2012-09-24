@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6401 E. , 2012/6326 K.
+
+"İçtihat Metni"
+Dava konusu 1198 ada 1 parsel sayılı taşınmazın tutanak aslı ile dava konusu 408 ada 3 parsel sayılı taşınmaza komşu aynı ada 2 parsel sayılı taşınmazın tutanağının onaylı örneği ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.09.2012 gününde oybirliği ile karar verildi.
