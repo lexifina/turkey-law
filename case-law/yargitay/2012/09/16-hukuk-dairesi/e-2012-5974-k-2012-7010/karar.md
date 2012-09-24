@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/5974 E. , 2012/7010 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Değirmendere köyü kadastro çalışma alanında bulunan ve temyiz incelemesine konu 101 ada 48 parsel sayılı 6.423,75 metrekare yüzölçümündeki taşınmaz ..., 101 ada 49 parsel sayılı 8.195,57 metrekare yüzölçümündeki taşınmaz ... ve 101 ada 88 parsel sayılı 6.085,39 metrekare yüzölçümündeki taşınmaz ... adına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Hazine, çekişme konusu taşınmazların meraya sınır olduğu ve zilyetlikle kazanılamayacağı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parsellerin tahsisli veya kadim mera niteliğinde bulunmadığı mahallinde yapılan keşif, uygulama, uzman bilirkişinin açıklamalı ve ayrıntılı raporu, komşu köylerden seçilen tarafsız yerel bilirkişi ve tanık anlatımları ile saptandığına, 3402 sayılı Kadastro Kanunu'nun 14.maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.09.2012 gününde oybirliği ile karar verildi.
