@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/254 E. , 2012/6304 K.
+
+"İçtihat Metni"
+1-Dosya kapsamına göre 133 ada 14 parsel sayılı taşınmazın davalı olduğu Kadastro Mahkemesinin 2010/103 Esas sayılı dava dosyası ile içerisindeki Asliye Hukuk Mahkemesi'nin 2004/161 Esas sayılı dosyanın getirtilerek dosyaya konulması,
+2-Davacının tutunduğu 23 Nisan 1894 tarih 175, 186, 177, 178, 176, 180, 183, 179, 182 ve 184 sayılı tapu kaydında malik olarak gözüken ... oğlu ...'in ölüm tarihini gösterir nüfus kayıt örneğinin Nüfus Müdürlüğü'nden, kayıt malikinin ölüm tarihi veya kim olduğunun Nüfus Müdürlüğü'nden belirlenememesi halinde kolluk aracılığı ile taşınmazın bulunduğu mahalde araştırma yaptırılarak karşılık cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılması üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.09.2012 gününde oybirliği ile karar verildi.
