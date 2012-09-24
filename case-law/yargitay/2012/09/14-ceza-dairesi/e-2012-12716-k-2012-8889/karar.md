@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12716 E. , 2012/8889 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair Kuşadası 2. Sulh Ceza Mahkemesinden verilen 12.05.2010 gün ve 2009/698 Esas, 2010/226 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, hükmü CMUK.nın 310. maddesine göre yasal bir aylık süreden sonra 15.06.2010 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 24.09.2012 tarihinde oybirliğiyle karar verildi.
