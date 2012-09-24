@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/12167 E. , 2012/41894 K.
+
+"İçtihat Metni"
+Karşılıksız Çek Keşide Etmek suçundan sanık ...'ın 3167 Sayılı Kanunun 16/1. maddesi gereğince 8 090 YTL.adli para cezası ve bir yıl çek hesabı açmaktan yasaklanması ile cezalandırılmasına dair Rize 1.Asliye Ceza Mahkemesi'nin 05.12.2007 tarihli ve 2006/790-482 esas-karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17.03.2010 gün ve 2008-131577 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 23.11.2011 gün ve 2011/13617-10685 Esas-Karar sayılı kararıyla hükmün Düzeltilerek Onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 23.11.2011 gün ve 2011/13617-10685 sayılı kararının KALDIRILMASINA,
+31.01.2012 tarih ve 28193 (mükerrer) sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanunun 6.maddesinde düzenlenen 3.maddesinin 7.fıkrası a ve b bentleri gereğince ; bu kanuna göre işlem yapılmak üzere dava dosyasının hükmü veren Mahkemeye GÖNDERİLMESİ İÇİN Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 24/09/2012 gününde oybirliğiyle karar verildi.
