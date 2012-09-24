@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/10334 E. , 2012/41883 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'in Türk Ceza Kanunu'nun 155/1, 62. maddeleri gereğince 5 ay hapis ve 100.00 TL.adli para cezası ile cezalandırılmasına dair Afyonkarahisar Sulh Ceza Mahkemesi'nin 22.01.2009 tarihli ve 2007/1161 esas, 2009/44 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04.05.2009 gün ve 2009-99109 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 24/05/2012 gün ve 2011/13322 Esas 2012/37823 sayılı kararıyla hükmün Düzeltilerek Onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Güveni Kötüye Kullanma suçuna ilişkin Dairemizin 24/05/2012 gün ve 2011/13322 esas 2012/37823 sayılı kararının KALDIRILMASINA,
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulunun12.06.2012 gün ve 2011/15-440 E; 2012/229 K sayılı kararında da belirtildiği gibi, sanığın, kullanıp kısa sürede iade edilmek üzere, şikayetçi tarafından zilyedliği devredilmeksizin verilen cep telefonunuvermeyip olay yerinden uzaklaşmaktan ibaret eyleminin “hırsızlık” suçunu oluşturduğu gözetilmeden güveni kötüye kullanmak” suçundan hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi uyarınca ceza miktarı açısından kazanılmış hakkın gözetilmesine 24/09/2012 gününde oybirliğiyle karar verildi.
