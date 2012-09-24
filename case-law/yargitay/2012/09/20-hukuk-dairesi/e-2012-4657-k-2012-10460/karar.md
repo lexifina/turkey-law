@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4657 E. , 2012/10460 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+2008 yılında yapılan kadastro sırasında ... köyü, 183 ada 2 sayılı 5793,42 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile Bekir Karadağ adına tespit edilmiştir. ...'ın itirazı üzerine kadastro komisyonunca; 183 ada 2 sayılı taşınmazın ...'a ait iken çocuklarına verildiği, çocukları arasında yapılan paylaşım sonucu taşınmazın 6 parçaya ayrıldığı, 906,58 m² yüzölçümlü bölümünün ...'a kaldığından söz edilerek 183 ada 2 sayılı taşınmazın 906,58 m² yüzölçümlü kesiminin ifraz edilerek 183 ada 18 parsel numarası ve tarla niteliğiyle davalı ... adına tespitine karar verilmiştir.
+Davacı Hazine, 183 ada 18 sayılı taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın reddine ve dava konusu 183 ada 18 parsel sayılı taşınmazın komisyon kararında olduğu gibi davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava; kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 21.05.1993 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye uzman bilirkişi raporuna, kesinleşen orman tahdit haritası, eski tarihli memleket haritası ve hava fotoğraflarına dayalı olarak yapılan uygulama ve araştırma sonucu çekişmeli taşınmazın orman sayılmayan yerlerden olduğu, adına tescil kararı verilen davalı gerçek kişi yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu anlaşıldığına göre, yazılı şekilde kurulan hükümde isabetsizlik bulunmamaktadır. Ancak, 3402 sayılı Kadastro Yasasının 31/3. maddesi gereğince davalı yararına yüksek vekalet ücreti takdir edilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükmün 5 rakamlı bendinde yer alan 1.100.-TL çıkarılarak bunun yerine "200.-TL" yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle HYUY’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24/09/2012 günü oybirliği ile karar verildi.
