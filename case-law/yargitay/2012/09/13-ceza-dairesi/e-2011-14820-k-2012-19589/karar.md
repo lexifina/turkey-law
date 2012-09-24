@@ -1,0 +1,17 @@
+(Kapatılan)13. Ceza Dairesi 2011/14820 E. , 2012/19589 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, hırsızlığa teşebbüs
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+I-Sanık ... hakkında müşteki ...’a yönelik hırsızlık suçu ile müşteki Remzi Korkmaz’a yönelik hırsızlığa teşebbüs suçlarından; sanık ... hakkında ise müşteki Nasip Taşkın’a yönelik hırsızlık suçundan kurulan hükümlerin temyiz incelemesinde;
+Adli sicil kaydına göre kasıtlı suçtan hükümlülüğü bulunan sanık ... hakkında, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231/5-14. maddesinin uygulama olanağı bulunmadığı kabul edilmiş, sanıkların suç tarihinde gece vakti müşteki...’ın park halindeki kamyonunun yakıt deposunun kilitli kapağını kırarak mazot çaldıkları ve yine müşteki ...ın da park halindeki kamyonunun yakıt deposunun kilitli kapağını açmaya çalışarak mazot çalmaya teşebbüs ettiklerinin anlaşılması karşısında; eylemlerinin 5237 sayılı TCK'nın 142/1. maddesinin (b) bendine uyduğu gözetilmeyerek aynı maddenin (e) bendi ile hüküm kurulması sonuca etkili görülmediğinden; sanık ... hakkında tekerrüre esas eski hükümlülüğü bulunduğu ve koşulları oluştuğu halde, 5237 sayılı TCK’nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamış, sanıklar hakkında müşteki ...'a yönelik eylemlerine uyan 5237 sayılı TCK'nın 151/1. maddesi gereğince mala zarar verme suçundan zamanaşımı içerisinde işlem yapılması olanaklı kabul edilmiştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanıklar ... ve ... ile müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II- Sanık ... hakkında müşteki ...a yönelik hırsızlığa teşebbüs suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıktarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1- Sanık ...’nun, arkadaşı ... ile birlikte suç tarihinde gece vakti müşteki ...ın park halindeki kamyonunun yakıt deposunun kilitli kapağını açmaya çalışarak mazot çalmaya teşebbüs ettiklerinin anlaşılması karşısında; eyleminin 5237 sayılı TCK'nın 142/1. maddesinin (b) bendine uyduğu gözetilmeyerek, aynı maddenin (e) bendi ile hüküm kurulması,
+2-Suç tarihinde sabıkasız olan sanık hakkında, üzerine atılı suçun niteliği, cezanın türü ve süresine göre; hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesi uyarınca ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de gözetilerek, hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
