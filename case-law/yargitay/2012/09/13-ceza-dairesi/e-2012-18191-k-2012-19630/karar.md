@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/18191 E. , 2012/19630 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Gölhisar Asliye Mahkemesince verilen 20.02.2008 tarih 2007/96 esas ve 2008/13 karar sayılı hükümlerin sanık tarafından temyizi üzerine Dairemizin 02.04.2012 tarih ve 2011/5622 esas, 2012/7529 karar sayılı ilamı ile verilen hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin onanması, konut dokunulmazlığının ihlali suçundan verilen hükmün bozulması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 14.05.2012 tarih ve 6-2008/122293 Temyiz sayılı yazısı ile verilen kararın kaldırılarak kamu davasının düşürülmesine karar verilmesi yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih 2012/945-1512 sayılı kararı ile 6352 sayılı Yasanın 99 ve 101. maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığının 14.05.2012 tarih ve 6-2008/122293 Temyiz sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 02.04.2012 tarih ve 2011/5622 esas, 2012/7529 karar sayılı kararı kaldırılarak yeniden yapılan incelemede;
+Dosyada mevcut 05.05.2012 tarihli nüfus kayıt örneğine göre sanığın hükümden sonra 11.12.2010 tarihinde öldüğünün anlaşılması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle itiraz gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 64/1. maddesi gereği sanık hakkındaki kamu davasının DÜŞMESİNE, 24.09.2012 tarihinde oybirliğiyle karar verildi.
