@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12568 E. , 2012/8872 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Nevşehir 1. Asliye Ceza Mahkemesinden verilen 05.10.2010 gün ve 2009/152 Esas, 2010/387 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dava açılan belge olan iddianamede, kişiyi hürriyetinden yoksun kılma eyleminin hiçbir şekilde tarif edilmediği, CMK.nın 225. maddesine aykırı olarak, iddianme düzenlenmesi de sağlanılmadan iddianameye konu edilmeyen eylem ile ilgili verilen görevsizlik kararına dayanılarak yargılama yapılıp hüküm kurulması,
+Yine Mahkemece dosyanın Nevşehir Sulh Ceza Mahkemesinin 23.01.2009 gün ve 2009/152 Esas, 2010/387 Karar sayılı görevsizlik kararıyla gelmesine karşın sanıkların savunmaları alınırken görevsizlik kararı okunmadan bu suçtan savunmalarının alınmamış olması,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
