@@ -1,0 +1,5 @@
+(Kapatılan)15. Ceza Dairesi 2012/12211 E. , 2012/41944 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ... hakkında yapılan yargılama sonunda Bolu 2. Asliye Ceza Mahkemesinin 2010/82 esas, 2010/514 sayılı kararı ile gelen dosya Dairemizin 02/05/2012 gün ve 2012/4705 Esas, 2012/36092 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2012/148737 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 02/05/2012 gün ve 2012/4705 esas, 2012/36092 karar sayılı ilamının karar başlığında Mahkeme ismi sehven "ORDU 2.Asliye Ceza Mahkemesi" olarak yazılmak suretiyle maddi hata yapıldığı anlaşılmakla, 5560 Sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın karar başlığında mahkeme isminin "BOLU 2.Asliye Ceza Mahkemesi" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2012 tarihinde oybirliğiyle karar verildi.
