@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9505 E. , 2012/9221 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sincan 3. Asliye Ceza Mahkemesiyle Sincan 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Sincan 3. Asliye Ceza Mahkemesinin 26/04/2012 gün ve 2012/356 E. 2012/360 K. sayılı GÖREVSİZLİK kararına karşı sanık ... müdafii tarafından yapılan itiraz ile ilgili olarak CMK'nın 5/2 ve 268/3-c maddelerine göre itiraz merciince itirazın usulünce incelenip bir karar verilerek görevsizlik kararının kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, incelenmeyen dosyanın gereği için mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2012 tarihinde oybirliğiyle karar verildi.
