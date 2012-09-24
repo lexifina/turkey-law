@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/12169 E. , 2012/41942 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'ın Türk Ceza Kanunu'nun 155/1, 31/3, 62/1 ve 50/1-d maddeleri gereğince hapis cezası süresi kadar 3 ay 10 gün süre ile Elazığ ilinde yapılan ve yapılacak olan fuar ve şenliklere gitmesinin yasaklanmasına ve 40 YTL adli para cezası ile cezalandırılmasına dair Elazığ Çocuk Mahkemesi'nin 01.04.2008 tarihli ve 2008/93-252 esas-karar sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22.08.2008 gün ve 2008-153951 sayılı tebliğnamesiyle dairemize gönderilmiş,Dairemizin 19.12.2011 gün ve 2011/10963-19310 sayılı kararıyla hükmün Bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 19.12.2011 gün ve 2011/10963-19310 Esas-Karar sayılı kararının KALDIRILMASINA,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
