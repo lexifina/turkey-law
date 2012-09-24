@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/5635 E. , 2012/8803 K.
+
+"İçtihat Metni"Kişiyi Hürriyetinden Yoksun Kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kahramanmaraş 1. Asliye Ceza Mahkemesinden verilen 16.10.2008 gün ve 2007/945 Esas, 2008/787 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın baldızı olan mağdureye "anneme gidelim çocuğu annem görsün daha sonra çocuğu siz alırsınız” deyip hileli yollarla alıkoymuş olması karşısında, TCK.nın 109/2. maddesinin uygulanmaması karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi
