@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3478 E. , 2012/8844 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ...'ın yapılan yargılaması sonunda; ceza verilmesine yer olmadığına dair Akyazı Asliye Ceza Mahkemesinden verilen 21.12.2009 gün ve 2008/337 Esas, 2009/423 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının yüzüne karşı verilen 21.12.2009 tarihli hükmü, CMUK.nın 310/1 maddesinde belirtilen kanuni 1 haftalık süreden sonra 30.12.2009 tarihinde temyiz ettiği anlaşıldığından, süresinde yapılmayan temyiz itirazlarının 5320 sayılı Kanunun 8/1. maddesi ve CMUK.nın 317. maddesi uyarınca REDDİNE, 24.09.2012 tarihinde oybirliğiyle karar verildi.
