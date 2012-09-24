@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/10332 E. , 2012/9991 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece bozma ilamına uyularak inceleme ve işlem yapılmış ise de bozma gerekleri tam olarak yerine getirilmemiştir.
+Şöyle ki;
+1-Bozma öncesi hükme esas alınan bilirkişi raporunda buğdayın verimi 250 kg, samanının 230 kg, arpanın verimi 270 kg, samanının 230 kg olarak alındığı ve bozma ilamında bunlara dokunulmadığı halde, bozma sonrası alınan ek raporda buğdayın verimi 320 kg, samanının 300 kg, arpanın verimi 340 kg, samanının 320 kg olarak alınmak suretiyle bozma kapsamı dışına çıkıldığı ve usuli kazanılmış hak ilkesi de gözardı edilerek davacı aleyhine karar verilmesi,
+2-2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasa ile değişik 8.maddesinde idarelerin bu kanuna göre tapuda kayıtlı olan taşınmaz mallar hakkında yapacağı kamulaştırmalarda satın alma usulünü öncelikle uygulamaları esastır. Uzlaşma aşamasında taşınmazın mal sahibi tarafından ferağının verilmesine kadar geçecek süre içerisinde idarenin, bedelle ilgili olarak malike yapacağı tekliflerin miktarının hukuki hiç bir değeri ve önemi yoktur. Somut olayda her ne kadar davacı idare davalı mal sahibine kamulaştırma bedeli olarak 23.250 TL teklif etmiş ise de davalı bu bedeli kabul etmemiş ve taşınmazın ferağını vermemiştir. Bundan sonra davacı kurum aynı yasanın 10.maddesine göre kamulaştırma bedelinin tespiti ve taşınmazın adına tescili için mahkemeye başvurmuştur. Davacı ile davalının yargılamanın ilk oturumunda da uzlaşamadıkları anlaşıldığına göre mahkemece yapılacak iş, 10.madde uyarınca bedeli tespit ettirmek ve bu madde uyarınca işlemleri tamamlayıp bu bedele hükmedip taşınmazın idare adına tesciline karar vermek olmalıdır. Mahkemece yasanın bu buyurucu hükmüne uyulmayarak davacı idare tarafından kıymet takdir komisyonunca 23.250 TL belirlendiği ve belirlenen bu bedelin altında kamulaştırma bedeli tespit edilemeyeceği belirtilerek 23.250 TL ye hükmedilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 24.09.2012 gününde oybirliğiyle karar verildi.
