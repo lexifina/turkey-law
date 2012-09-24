@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/6720 E. , 2012/6317 K.
+
+"İçtihat Metni"
+Davacı Hazine'nin tutunduğu 7.5.1942 tarih 18 ve 19 sayılı tapu kayıtları ile dava konusu 589 parsele komşu 588 parsele kadastro sırasında revizyon gören Kasım 1946 tarih 1 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte varsa haritaları ile birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden, ayrıca başka taşınmazlara revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.09.2012 gününde oybirliği ile karar verildi.
