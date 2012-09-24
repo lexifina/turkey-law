@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/10155 E. , 2012/9978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Gerekçeli karar dahili davalılardan ...'a Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de, komşuya haber verilmediğinden ve imzası alınmadığından, yapılan işlem Tebligat Yasası'nın 21. ve Tüzüğün 28.maddelerine uygun değildir. Adı geçen dahili davalıya 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli karar tebliğ edilerek temyiz süresinin beklenmesinden,
+2-Dahili davalılardan ...'a temyiz dilekçesinin tebliğ edildiğine dair belgeye dosya içinde rastlanmamıştır. Adı geçen dahili davalıya temyiz dilekçesi tebliğ edilmişse belgesinin dosya içine alınması tebliğ edilmemişse temyiz dilekçesi tebliğ edilerek cevap süresinin beklenmesinden,
+3-Temyiz dilekçesi davalılardan ...'e Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de, komşuya haber verilmediğinden ve imzası alınmadığından, yapılan işlem Tebligat Yasası'nın 21. ve Tüzüğün 28.maddelerine uygun değildir. Adı geçen dahili davalıya 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek temyiz dilekçesi tebliğ edilerek cevap süresinin beklenmesinden,
+4-Temyiz dilekçesi dahili davalılardan ...'a Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de tebligat şerhinin okunmadığı görüldüğünden, adı geçen dahili davalıya 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek temyiz dilekçesi tebliğ edilerek cevap süresinin beklenmesinden,
+5-Temyiz dilekçesi dahili davalılardan ... ve ...'a aynı adreste oturan kardeşi ... imzasına tebliğ edilmiş ise de adı geçen dahili davalıların adresleri farklı olduğundan tebligat yapılan ...'in her iki adrestede oturması hayatın olağan akışına uygun bulunmadığından tebligatların gerçekçi olmadığı izlenimi uyanmaktadır. Bu nedenle adı geçen dahili davalılara 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak temyiz dilekçesi tebliğ edilerek cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.09.2012 gününde oybirliğiyle karar verildi.
