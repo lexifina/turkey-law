@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/12159 E. , 2012/41884 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'ün 765 sayılı Türk Ceza Kanunu'nun 508/1. maddesi gereğince 6 ay hapis ve 440 YTL adli para cezası ile cezalandırılmasına dair Kayseri 3.Asliye Ceza Mahkemesi'nin 06.03.2007 tarihli ve 2004/1146 Esas-2007/399 Karar sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 15.09.2009 gün ve 2007-178327 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 28.12.2011 gün ve 2011/14904 Esas, 2012/1310 Karar sayılı kararıyla hükmün Onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 28.12.2011 gün ve 2011/14904 Esas, 2012/1310 Karar sayılı kararının KALDIRILMASINA,
+Suç tarihi olan 27.05.2004'den inceleme tarihine kadar 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün BOZULMASINA; 5320 sayılı Kanun’un 8/1 ve 1412 sayılı CMUK’nın 322. maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 24.09.2012 tarihinde oybirliğiyle karar verildi.
