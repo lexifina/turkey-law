@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4777 E. , 2012/8894 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Cumayeri Asliye Ceza Mahkemesinden verilen 27.06.2007 gün ve 2007/61 Esas, 2007/109 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+TCK.nın 35. maddesinin, aynı Kanunun 109/5. maddesinden sonra uygulanması gerekirken TCK.nın 61/5. maddesine aykırı şekilde, 109/2. maddeden hemen sonra uygulanıp sonraki uygulamaların da bunun üzerinden yapılması konusundaki yanlışlık sonuç cezayı değiştirmeyip sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.09.2012 tarihinde oybirliğiyle karar verildi.
