@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/255 E. , 2012/6313 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 114 ada 43 parsel sayılı 781,04 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak arsa niteliğiyle davalı ... Tüzel Kişiliği adına tespit edilmiştir. Davacı ... satın almaya ve miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu 114 ada 43 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 114 ada 43 parsel sayılı taşınmaz üzerinde davacı ...'in zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, 24.09.2012 tarihinde oybirliği ile karar verildi.
