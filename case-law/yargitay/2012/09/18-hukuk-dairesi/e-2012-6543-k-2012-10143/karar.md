@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/6543 E. , 2012/10143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Ceyhan Cumhuriyet Başsavcılığı'nın 2008/4 nolu davanamesiyle, davalılardan ...'ün anne ve babasının gerçeğine uygun olarak değiştirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Ceyhan Cumhuriyet Başsavcılığının 06.06.2008 gün ve 2008/4 numaralı davanamesinde, nüfusda ... ve ... çocukları olarak kayıtlı bulunan davalılardan ...’ün bu kaydının iptali ile gerçek anne ve babası olduğu iddia edilen ... ve ... çocukları olarak nüfusa tescili istenilmiş, mahkemece yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+5490 sayılı Nüfus Hizmetleri Kanununun 36.maddesinin 1/a bendine göre, nüfus kayıtlarına ilişkin düzeltme davaları düzeltmeyi isteyen şahıslar ile ilgili resmi dairenin göstereceği lüzum üzerine Cumhuriyet Savcıları tarafından yerleşim yerindeki görevli asliye hukuk mahkemesinde açılır. Bu hükümden de anlaşılacağı gibi, nüfus kayıtlarına ilişkin düzeltme davasının Cumhuriyet Savcısı tarafından açılabilmesi için kanunda öngörülen koşulların bulunması gerekir. Somut olayda, ilgili resmi dairenin gösterdiği bir lüzum bulunmadığı gibi dava bir kısım feri müdahillerin vekilliğini yapan Avukat ...’ın Ceyhan Cumhuriyet Başsavcılığına verdiği bir dilekçe üzerine davaname düzenlenerek açılmıştır. Böyle bir davayı açma hak ve yetkisi doğrudan doğruya yanlış yazılım nedeni ile hukukları etkilenecek olanlara aittir. Bu kişiler kanunda gösterilen yükümlülüklerini yerine getirerek davalarını her zaman açabilirler. Cumhuriyet Savcılarının dava açma yetkileri kanunla düzenlenmiş olup kendilerine kanunla verilmemiş bir yetkiyi kullanarak böyle bir dava açmaları usul ve yasaya uygun bulunmamaktadır. Mahkemece, açıklanan hususlar göz önünde bulundurularak yasal dayanağı bulunmayan davanın reddi yerine kabulü ile nüfus kaydının düzeltilmesine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 25.09.2012 gününde oybirliğiyle karar verildi.
