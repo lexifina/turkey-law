@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/19365 E. , 2012/15934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 213 sayılı VUK'nun 359/b-1, 765 sayılı TCK'nun 80, 59/2, 647 sayılı Yasanın 6. maddeleri gereğince 17 ay 15 gün hapis cezası, erteleme
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin, sahteliği iddia olunan faturaların Kurumlar Vergisinde kullanılması nedeniyle 16.04.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+2004 takvim yılında sahte fatura kullanmak suçundan cezalandırılması talebiyle açılan davada sanığın alınan beyanında üzerine atılı suçu kabul etmeyip adı geçen şirketle gerçekten ticari ilişkide bulunduğunu belirtmesi, karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla 10.12.2009 tarihli vergi inceleme raporuna göre suça konu faturaları düzenlediği belirtilen Uzay Sistem Prefabrike Çelik Kons. San. ve Tic. Ltd. Şti. hakkındaki tüm vergi raporlarının getirtilmesi, yetkilileri hakkında dava açılıp açılmadığının saptanması, varsa dava dosyalarının celp edilip incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, ayrıntılı özetlerinin tutanağa geçirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren ticari teamüle uygun kanıtlama yeteneğini haiz geçerli belgeler bulunup bulunmadığının araştırılması ve toplanan deliller bütün halinde değerlendirildikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.09.2012 gününde oybirliği ile karar verildi.
