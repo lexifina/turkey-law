@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11515 E. , 2012/8913 K.
+
+"İçtihat Metni"Görevi ihmal suçundan sanık ...’nın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çanakkale Ağır Ceza Mahkemesinden verilen 28.06.2011 gün ve 2011/199 Esas, 2011/284 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya ve hükmün içeriğine, temyizin kapsamına, Resmî Gazete'de yayımlanarak yürürlüğe giren, Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
