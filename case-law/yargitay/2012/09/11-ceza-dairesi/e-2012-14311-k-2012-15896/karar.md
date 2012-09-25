@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/14311 E. , 2012/15896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+01.01.1999 tarihinde yürürlüğe giren 4369 sayılı Yasadan sonra sahte fatura kullanmak suçunun oluşabilmesi için vergi ziyaının mevcudiyetinin aranmadığı, suçun oluşmasından sonra 22.11.2008 tarih ve 27062 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren “5811 sayılı Bazı Varlıkların Milli Ekonomiye Kazandırılması Hakkında Kanun”dan faydalanarak bildirim/beyanda bulunup, bu beyana göre tahakkuk ettirilen vergilerin ödenmesinin ceza davalarını etkilemeyeceği cihetle, suça konu faturaları düzenleyen Uzal Demir Kömür Nakliyat Sanayi ve Ticaret Limited Şirketi hakkında yapılan inceleme sonunda düzenlenen ve bir örneği dosyada bulunan 05.05.2009 gün ve VDENR-2009-1941/27 sayılı Vergi Tekniği Raporuna göre, gerçek bir ticari faaliyeti bulunmadığı tespit ve iddia olunan şirket yetkilileri hakkında dava açılıp açılmadığı araştırılıp, açıldığının anlaşılması halinde dosyasının getirtilerek incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra sanığın hukuki durumunun takdir ve tayini yerine, bilirkişi kurulunun yetersiz raporu esas alınarak, eksik soruşturmayla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 25.09.2012 gününde oybirliğiyle karar verildi.
