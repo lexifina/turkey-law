@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/12704 E. , 2012/10583 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü ... mevkii 209 ada 13 parsel sayılı 6626,10 m2 yüzölçümündeki taşınmaz, tarla niteliğiyle, atalarından intikalen paylı olarak zilyetliklerinde bulunduğundan söz edilip, paylı olarak ..., ..., ..., ... ve ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu, zilyetlikle edinilemeyeceği, tesbitin iptali ve Hazine adına tapuya tescili iddiasıyla dava açmıştır. Mahkemece Hazinenin davasının REDDİNE ,çekişmeli parselin tesbit gibi davalılar adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1966 yılında yapılıp 11.10.1968 tarihinde ilân edilen ve 11.01.1969 tarihinde kesinleşen orman tahditi, 1981 yılında yapılıp 13.05.1982 tarihinde ilân edilerek itirazsız yerlerde 13.05.1983, itirazlı yerlerde ise 30.07.1982 tarihinde ilân edilip, 30.07.1983 tarihinde kesinleşmiş, sınırlandırması yapılan ormanların aplikasyonu, orman kadastrosu ve 6831 sayılı Yasanın, 1744 sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında 3302 sayılı Yasa hükümlerine göre yapılan aplikasyon ve 6831 sayılı Yasanın 2/B madde uygulaması mevcuttur.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli parsellerin bulunduğu köyde seri bazda yapılan orman kadastrosunda, dava konusu yerlerin niteliğinin araştırılmadığı, resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucu verilen bilirkişi raporlarıyla çekişmeli parselin orman sınırları dışında bırakıldığı, öncesi ve eylemli durumu itibariyle üzerinde zeytin ağaçları da bulunan tarım alanı olduğu, davalılar yararına zilyetlikle taşınmaz edinme koşullarının oluştuğu belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25/09/2012 günü oybirliği ile karar verildi.
