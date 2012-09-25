@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/4072 E. , 2012/8926 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Yenice (Çanakkale) Asliye Ceza Mahkemesinden verilen 22.11.2006 gün ve 2006/83 Esas, 2006/196 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık müdafii Avukat..., 22.12.2006 tarihli temyiz dilekçesinde hükmü veren hakim hakkında suç isnadında da bulunmuş olduğundan, bu dilekçeden çıkartılacak onaylı örneğin Hakimler ve Savcılar Yüksek Kuruluna iletilmek üzere Adalet Bakanlığına gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına yazı yazılmasına karar verildikten sonra gereği düşünüldü:
+Hükmün esasını oluşturan kısa kararın yer aldığı 22.11.2006 tarihli duruşma tutanağının her iki sayfasının hakim tarafından imzasız bırakılması suretiyle CMK.nın 219. maddesine aykırılık yapılması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 25.09.2012 tarihinde oybirliği ile karar verildi.
