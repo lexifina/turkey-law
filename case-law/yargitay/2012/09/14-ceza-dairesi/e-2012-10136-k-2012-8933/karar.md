@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/10136 E. , 2012/8933 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Akyazı Asliye Ceza Mahkemesinden verilen 14.02.2011 gün ve 2010/178 Esas, 2011/112 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın temyiz dilekçesi içeriğine göre yalnızca şantaj suçundan kurulan mahkûmiyet hükmünü temyiz ettiği gözetilerek yapılan incelemede;
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren 09.02.2012 gün ve 2012/1. sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
