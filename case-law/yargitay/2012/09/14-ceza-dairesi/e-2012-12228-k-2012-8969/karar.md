@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12228 E. , 2012/8969 K.
+
+"İçtihat Metni"6136 sayılı Kanuna muhalefet suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Küçükçekmece 1. Asliye Ceza Mahkemesinden verilen 12.04.2011 gün ve 2009/2511 Esas, 2011/581 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
