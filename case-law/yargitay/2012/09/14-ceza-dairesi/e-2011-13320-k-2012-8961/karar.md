@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13320 E. , 2012/8961 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmadan evlenmenin dini merasimini yaptırma suçundan sanık ...'nin bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Tunceli Ağır Ceza Mahkemesinden verilen 09.12.2009 gün ve 2009/74 Esas, 2009/104 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.09.2012 tarihinde oybirliğiyle karar verildi.
