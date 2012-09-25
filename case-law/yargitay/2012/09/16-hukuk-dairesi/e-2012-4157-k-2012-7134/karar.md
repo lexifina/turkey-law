@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4157 E. , 2012/7134 K.
+
+"İçtihat Metni"MAHKEMESİ : KADIKÖY 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ın İİK'nun 331 ve TCK'nun 50/1-a ve 52/2. maddeleri gereğince 3.600,00 ve 400,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayet dilekçesinde sanıklara isnat edilen suçlar hakkında eylem ayrımı yapılmaksızın suçu birlikte işledikleri iddiası ile şikayette bulunulması ve şikayetçi vekilinin 13.10.2009 tarihli celsede sanıklardan ... hakkındaki şikayetinden vazgeçtiğine dair beyanı ve vekilin vekaletname içeriğine göre vazgeçme yetkisinin de bulunduğu dikkate alınarak bu vazgeçmenin 5237 sayılı TCK'nun 73/5. maddesi uyarınca, suçu iştirak halinde işledikleri iddia olunan diğer sanık ...'ı da kapsayacağı ve "şikayetten vazgeçme nedeniyle İİK'nun 354/1. maddesi gereğince davanın düşürülmesine" karar verilmesi gerekirken, yazılı şekilde sanığın cezalandırılmasına karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 25.09.2012 gününde oybirliğiyle karar verildi.
