@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11943 E. , 2012/8916 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, silahla tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Kastamonu 2. Asliye Ceza Mahkemesinden verilen 01.06.2011 gün ve 2011/69 Esas, 2011/147 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ... ve ... hakkında kurulan hükümleri katılan vekili de 07.06.2011 günlü dilekçe ile temyiz ettiği halde, tebliğnamede bu temyiz hakkında bir görüş bildirilmediği anlaşıldığından, bu noksanlığın ek tebliğname düzenlenerek tamamlanmasından sonra Dairemize iade edilmek üzere incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
