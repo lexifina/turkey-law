@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15451 E. , 2012/8942 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'in bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bursa 1. Ağır Ceza Mahkemesinden verilen 17.12.2009 gün ve 2009/22 Esas, 2009/386 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ..., ..., ..., ..., ... ve ... müdafileri ile sanıklar ..., ... ve ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hürriyeti tahdit suçundan mahkûmiyetine karar verilen sanık ... 18.02.2010 havale tarihli dilekçesi ile hükmü temyiz ettiği halde, tebliğnamede bu temyiz istemi hakkında görüş bildirilmediği anlaşıldığından, bu hususta ek tebliğname düzenlenmek üzere incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
