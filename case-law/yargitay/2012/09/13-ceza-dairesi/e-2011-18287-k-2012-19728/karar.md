@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2011/18287 E. , 2012/19728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Eski hükmün aynen infazı
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 27.12.2005 tarih, 2005/3-162-173 ve 11.07.2006 tarih, 2006/5-182/182 sayılı kararlarında; sonraki yasa ile suçun unsurlarının veya özel hallerinin değiştirilmesi, cezanın tayin ve takdiri ile artırım ve indirim oranlarının belirlenmesi, seçimlik cezalardan birinin tercihi ve seçenek yaptırımların ya da cezanın kişiselleştirilmesini gerektiren hallerde lehe Yasanın belirlenmesi amacıyla verilen uyarlama kararlarının duruşma açılarak verilmesi gerekirken yazılı şekilde dosya üzerinde karar verilmesi,
+Bozmayı gerektirmiş, yerel Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 25.09.2012 tarihinde oybirliğiyle karar verildi.
