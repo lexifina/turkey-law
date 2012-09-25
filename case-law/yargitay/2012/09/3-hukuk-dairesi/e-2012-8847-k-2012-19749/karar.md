@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/8847 E. , 2012/19749 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde fazlaya ilişkin hak saklı tutularak 7600 TL maddi, 10.000 TL manevi tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir Islah dilekçesi ile müddeabih artırılmıştır. Mahkemece davanın kısmen kabulüne dair verilen hüküm taraflarca temyiz edilmiştir. Hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılar ve vekilince istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde Davalılar vek.Av. ... geldi. Davacı vek.Av. ... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14:00'e bırakılması uygun görüldüğünden, belli gün ve saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen taraflar için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900'er TL vekalet ücretinin yek diğerinden alınıp yek diğerine verilmesine,641.15 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 25.09.2012 günü oybirliğiyle karar verildi.
