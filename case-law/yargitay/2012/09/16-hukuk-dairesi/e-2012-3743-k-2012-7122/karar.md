@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/3743 E. , 2012/7122 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA 1. İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememeleri suçundan sanık ...'in İİK'nun 345/a maddesi gereğince bir ay on gün hapis cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık müdafii tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ
+Sanığa isnat edilen sermaye şirketinin iflasını istememek suçunun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK'nun 179. ve TTK'nun 324. maddelerinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre iflasının istenmesi şartlarının bulunup bulunmadığı saptanmalıdır. Mahkemece borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları getirtilip, birlikte bilirkişi incelemesine tabi tutulduktan sonra sonucuna göre hukuki durumunun takdir edilmesi gerekirken, sadece 2007 yılı kurumlar vergisi bilançosuna göre düzenlenen yetersiz bilirkişi raporlarına göre yazılı şekilde sanığın cezalandırılmasına karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 25.09.2012 gününde oybirliğiyle karar verildi.
