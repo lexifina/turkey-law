@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2011/17516 E. , 2012/19768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Taklit anahtarla kilit açmak suretiyle hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.04.2008 gün ve 2008/1-157 Esas, 2008/74 Karar sayılı ilamında da açıklandığı üzere; tekerrür uygulamasına esas alınacak hükümlülüklerin 01.06.2005 tarihinden önce olması halinde; 5237 sayılı TCK’nın lehe kabulü ile yapılan uygulamalarda aynı yasanın 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağı, müştekinin evinden gündüzün hırsızlık eyleminin gerçekleştiği, müştekinin şikayetçi olmadığı ve gündüzün konut dokunulmazlığını bozma suçunun suç tarih itibari ile takibinin şikayete tabi olması nedeniyle; 5237 sayılı TCK’nın 116/1. maddelsinin sanık hakkında uygulanamayacağı dikkate alınarak; 5252 sayılı Yasanın 9/3 maddesi uyarınca, sanık yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenip uygulama yapılması gerekirken, yazılı şekilde eksik ve denetime olanak vermeyecek biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 25.09.2012 tarihinde oybirliğiyle karar verildi.
