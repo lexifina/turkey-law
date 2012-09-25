@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/18925 E. , 2012/15959 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sisteminin kullanılması suretiyle haksız yarar sağlamak
+HÜKÜM : Mahkumiyet
+
+I-)Sanığın, yokluğunda verilen ve usulüne uygun olarak 14.07.2009 tarihinde tebliğ edilen hükmü, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen süreden sonra 22.07.2009 tarihinde temyiz ettiği anlaşılmakla vaki temyiz isteminin aynı yasanın 317. maddesi uyarınca istem gibi REDDİNE,
+II-)Katılan vekilinin temyizine gelince;
+Katılanın banka hesabına internet şifresi kırılarak girilip, sanığın hesaplarına para havale edilmesi ve sanık tarafından hesaplarına gelen bu paraların çekilmesinden ibaret eylemin, suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK.nun 142/2-e maddesindeki “bilişim sisteminin kullanılması suretiyle hırsızlık” suçunu oluşturacağı da gözetilerek, kararın gerekçe bölümünde 5252 sayılı Yasanın 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri ayrı ayrı uygulanıp, cezaların kişiselleştirilmesinden sonra elde edilen sonuçların denetime imkan verecek şekilde karşılaştırılmasından sonra lehe yasanın tespiti gerektiği gözetilmemiş ise de; sanığın eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 525/b-2 maddesindeki suçu oluşturduğu ve bu suçun cezasının, 5237 sayılı TCK.nun 142/2-e maddesindeki cezaya göre açıkça sanık lehine olduğu anlaşılmakla bozma sebebi sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “bilişim sisteminin kullanılması suretiyle haksız yarar sağlamak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 25.09.2012 gününde oybirliğiyle karar verildi.
