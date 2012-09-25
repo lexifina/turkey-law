@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/20380 E. , 2012/15963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasa tespit edilmemiş ise de; dosyada mevcut adli sicil kaydına göre, Konya 2. Ağır Ceza Mahkemesi’nin kararı ile 13.09.2001 tarihinde kesinleşmiş ve 22.01.2003 tarihinde infaz edilmiş tekerrüre esas sabıkası olduğu anlaşılan sanık hakkında, 5237 sayılı Yasada tekerrürün infaz kurumu olarak kabul edilmesi ve tekerrür nedeniyle artırım öngörülmemesi nedeniyle lehe olup anılan yasadan hüküm kurulması sonucu itibariyle doğru olduğundan ve suça konu sahte faturaların farklı kişi ve kurumlar adına değişik zamanlarda düzenlenmiş olması nedeniyle TCK'nun 43. maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre verilen hükümde eleştirilen hususlar dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 25.09.2012 gününde oybirliği ile karar verildi.
