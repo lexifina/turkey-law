@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5315 E. , 2012/8909 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoymaya suçundan sanıklar ..., ..., ..., ..., ... ve ...’nın yapılan yargılamaları sonunda; sanık ...’in beraatine, sanıklar .....hakkında açılan kamu davalarının TCK.nın 434/4. maddesi uyarınca düşürülmesine dair Adana 4. Ağır Ceza Mahkemesinden verilen 13.11.2007 gün ve 2004/74 Esas, 2007/303 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek verilen beraat ve düşme hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.09.2012 tarihinde oybirliği ile karar verildi.
