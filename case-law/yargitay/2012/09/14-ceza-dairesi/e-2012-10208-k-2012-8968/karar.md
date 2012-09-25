@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10208 E. , 2012/8968 K.
+
+"İçtihat Metni"Kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ... ... ve ...'ın yargılamaları sonunda; kasten yaralama suçundan hüküm kurulmasına yer olmadığına, kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Diyadin Asliye Ceza Mahkemesinden verilen 08.12.2010 ... ve 2006/72 Esas, 2010/159 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 08.12.2010 tarihinde verilen hükmü, 1412 sayılı CMUK.nın 310. maddesinde öngörülen bir haftalık kanuni süreden sonra 30.12.2010 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 25.09.2012 tarihinde oybirliğiyle karar verildi.
