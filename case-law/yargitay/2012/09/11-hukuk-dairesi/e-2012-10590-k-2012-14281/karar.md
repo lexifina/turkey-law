@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/10590 E. , 2012/14281 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Tüketici Mahkemesi’nce verilen 16/04/2012 tarih ve 2012/441-2012/217 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının işsizlik halinde kredi kartı borcunu ödemede sıkıntıya düşmemek için davalı sigorta şirketine kredi kartı ödeme güvencesi sigortası yaptırdığını, 16/12/2011 tarihinde işten çıkarıldığını, 09/01/2012 tarihinde kredi kartına ilişkin borçlarının sigorta kapsamında ödenmesi için davalı sigorta şirketine başvurduğunu, davalı sigorta şirketinin 27/11/2011 ve 05/12/2011 tarihinde yapılmış toplam 8.122,00 TL'nı ödemediğini belirterek, 8.122,00 TL'nın sigorta şirketine ihbarının yapıldığı tarihten sonraki 8 işgününün bittiği tarihten itibaren işleyecek avans faizi ile birlikte talep ve dava etmiştir.
+Mahkemece, iddia ve dosya kapsamına göre, taraflar arasındaki ihtilaf kredi kartı ödeme güvencesi sigortasına ilişkin olup davalının sigorta şirketi olduğu, sigorta sözleşmesi ilişkisi Türk Ticaret Kanunu'nun Beşinci Kitabını oluşturan 1263 ve devamı maddelerinde düzenlendiği, bu sözleşmeden kaynaklanan uyuşmazlıkların mutlak ticari davalardan olduğu, aynı yasanın 4/1-1 ve 5. madesi uyarınca mutlak ticari dava niteliği taşıyan sigorta uyuşmazlığına bakmakla Ticaret Mahmemesinin görevli kılındığı belirtilerek tensiben görevsizlik kararı verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınmadığı anlaşılan 103,50 TL temyiz başvuru harcı ile 21,15 TL temyiz ilam harcının davacıdan alınmasına, 25/09/2012 tarihinde oybirliğiyle karar verildi.
