@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11487 E. , 2012/9064 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenin yapma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Yığılca Asliye Ceza Mahkemesinden verilen 10.04.2009 gün ve 2008/117 Esas, 2009/45 Karar sayılı hükme ilişkin temyiz isteminin kesin hüküm olması sebebiyle reddine dair 17.06.2009 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen kamu davasının temyiz isteminin reddine dair karar, usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle kararın ONANMASINA, 26.09.2012 tarihinde oybirliğiyle karar verildi.
