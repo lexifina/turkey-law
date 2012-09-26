@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9498 E. , 2012/9425 K.
+
+"İçtihat Metni"
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kocaeli 1. Sulh Ceza Mahkemesiyle Sakarya 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, dosyanın Kocaeli 1. Sulh Ceza Mahkemesince yetkisizlik kararıyla Sakarya 1. Sulh Ceza Mahkemesine gönderildiği, Sakarya 1. Sulh Ceza Mahkemesince de İstanbul Sulh Ceza Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verildiği, dosyanın bu haliyle dairemize gönderildiği İstanbul Sulh Ceza Mahkemesince verilmiş bir yetkisizlik kararının bulunmadığı, bu nedenle henüz ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/09/2012 tarihinde oybirliğiyle karar verildi.
