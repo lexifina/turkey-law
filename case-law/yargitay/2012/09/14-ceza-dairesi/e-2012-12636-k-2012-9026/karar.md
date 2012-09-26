@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12636 E. , 2012/9026 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Alanya Sulh Ceza Mahkemesinden verilen 12.10.2010 gün ve 2009/1183 Esas, 2010/1003 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki tavsife sevke ve temyizin kapsamına göre, Yargıtay Kanunun 14. maddesi ile 18.02.2012 tarihli Resmî Gazete'de yayınlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı kararı uyarınca temyiz incelemesi yapma görevi Yargıtay 3. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.09.2012 tarihinde oybirliğiyle karar verildi.
