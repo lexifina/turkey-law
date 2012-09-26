@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2012/15208 E. , 2012/42072 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2012/34932
+MAHKEMESİ : Kayseri 3. Asliye Ceza Mahkemesi
+TARİHİ : 22/12/1993
+NUMARASI : 1993/648 (E) ve 1993/844 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+5252 Sayılı Yasanın 9/1.maddesine göre, 01.06.2005 tarihinden önce kesinleşmiş hükümlerle ilgili olarak Türk Ceza Yasasının lehe olan hükümlerinin derhal uygulanabileceği hallerde, duruşma yapılmaksızın da karar verilebilir. Aynı Yasanın 9/3. maddesine göre de, lehe olan hüküm önceki ve sonraki yasaların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.
+Bu düzenlemelerden ve Yargıtay Ceza Genel Kurulunun 27.12.2005 gün ve 2005/3-162-173 sayılı kararından anlaşılacağı üzere, kesin yargı haline gelmiş bir hükümde değişiklik yargılaması yapılması, önceki hükümde sabit kabul edilen olaya her iki yasanın tüm hükümleri birbirine karıştırılmaksızın uygulanmak suretiyle ayrı ayrı sonuçlar belirlenmesini ve bunların karşılaştırılmasını gerektirir. Sonraki yasa suçun unsurlarını veya özel hallerini değiştiriyorsa veya cezanın teşdiden tayini nedeni sayılacak olguların tartışılması, alt ve üst sınırlar arasında bir oran belirlenmesi ya da artırım veya indirim nedenlerinin değerlendirilmesi gerekiyorsa, cezanın paraya veya tedbire çevrilmesi ya da ertelenmesi hususunda mahkemece takdir hakkının kullanılması ve böylece bireyselleştirme yapılması zorunlu ise, duruşma açılmak suretiyle tüm bunların neden ve gerekçeleri de gösterilerek hüküm kurulması gerekir.
+Açıklanan nedenlerle, mahkemece duruşma açılarak; 5237 sayılı TCY.nın 142/1-b.maddesinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1.maddesinde yer alan suçun öğelerinin farklı olması nedeniyle kesinleşen hükümde, sanığın katılana ait konutun eklentisi niteliğindeki ahıra geceleyin girmek suretiyle işlediği hırsızlık eyleminde şikayetin de mevcut olması karşısında; 5237 sayılı TCY.nın 142/1-b maddesine uyan hırsızlık suçunun yanı sıra, aynı Yasanın 151/1, 116/4, 119/1-c.maddelerine uyan mala zarar verme ve konut dokunulmazlığını bozma suçlarının da oluştuğu ve bu suçlar yönünden 5271 sayılı CYY.nın 253 ve 254. maddelerinde öngörülen uzlaşma hükümlerinin uygulanma olanağı değerlendirilip sonucuna göre lehe Yasanın belirlenmesi gerekirken, evrak üzerinde yapılan inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri icelenmeyen hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 26/09/2012 tarihinde oybirliğiyle karar verildi.
