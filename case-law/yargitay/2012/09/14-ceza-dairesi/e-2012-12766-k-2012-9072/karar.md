@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12766 E. , 2012/9072 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkân temini suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kahramanmaraş 3. Sulh Ceza Mahkemesinden verilen 14.09.2010 gün ve 2010/671 Esas, 2010/794 Karar sayılı hükme ilişkin temyiz isteminin kesin hüküm olması sebebiyle reddine dair 24.09.2010 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle temyizin reddi kararının ONANMASINA, 26.09.2012 tarihinde oybirliğiyle karar verildi.
