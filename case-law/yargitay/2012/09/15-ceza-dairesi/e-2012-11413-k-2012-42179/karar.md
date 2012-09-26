@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2012/11413 E. , 2012/42179 K.
+
+"İçtihat Metni"
+Dosya incelenerek gereği düşünüldü;
+Resmi Belgede Sahtecilik, mala zarar verme suçundan sanıklar ... ve ... haklarında yapılan yargılama sonunda Bursa 3.Ağır Ceza Mahkemesinin 2006/39 Esas, 2006/222 sayılı kararı ile gelen dosya Dairemizin 11/04/2012 gün ve 2011/12075 Esas, 2012/34489 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2012/164235 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 11/04/2012 gün ve 2011/12075 esas, 2012/34489 karar sayılı ilamının 2.maddesinde suç isminin "dolandırıcılık" olarak yazılmakla maddi hata yapıldığı anlaşılmakla, 5560 Sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın 2.maddesininin "Sanık ... hakkında dolandırıcılık suçundan tesis edilen mahkumiyet hükmüne yönelik olarak sanık müdafiinin temyiz itirazlarının incelenmesinde" ibaresinin " Sanık ... hakkında resmi belgede sahtecilik suçundan tesis edilen mahkumiyet hükmüne yönelik olarak sanık müdafiinin temyiz itirazlarının incelenmesinde" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 26/09/2012 tarihinde oybirliğiyle karar verildi.
