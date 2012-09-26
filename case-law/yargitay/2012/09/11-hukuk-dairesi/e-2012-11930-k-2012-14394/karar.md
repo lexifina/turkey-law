@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2012/11930 E. , 2012/14394 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13/07/2012 tarih ve 2012/79-2012/79 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalıların müvekkilinin tescilli tasarımlarını ayırt edilmeyecek kadar benzerlerini taklit etmek suretiyle, müvekkilinin tescilli tasarımdan kaynaklanan haklarına tecavüz edildiğini ve davalıların bu eyleminin haksız rekabet teşkil ettiğini ileri sürerek tescili tasarıma tecavüz ve haksız rekabetin tespitine, sonuçlarının ortadan kaldırılmasını ve müvekkili tasarımlarının takliti olduğunun iddia ettiği, cam işlemelere ve bu işlemelerin yer aldığı her türlü tanıtım ve reklam materyallerine el konulmasına dair ihtiyati tedbir kararı verimesini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece, davacı vekilinin ihtiyati tedbir talebinin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Davacı, davalının eylemlerinin tasarım hakkına tecavüz ettiği ve haksız rekabet oluşturduğu iddiasıyla açılan davada ihtiyati tedbir kararı talep etmiş olup, Mahkemece bu talep duruşmalı olarak incelenmiş ve kısa kararla reddedilmiş ancak ayrı bir gerekçeli karar yazılmamıştır.
+HMK’nun 391/3 maddesi uyarınca ihtiyati tedbir talebinin reddi halinde kanun yoluna başvurma olanağı getirilmiştir. Ancak temyiz edilen bir kararın Yargıtay tarafından temyiz incelemesinin yapılabilmesi için öncelikle kararın taraflara usulüne uygun olarak tebliğ edilmesi ve süresi içerisinde temyiz edilmiş olması gerekmektedir. Bundan başka, ihtiyati tedbir kararının HMK’nun 391/2 maddesi uyarınca gerekçeli karar şeklinde yazılması
+gerekmekte olup, esasen Yargıtay denetiminin de gerekçeli karar üzerinden yapılması mümkündür. 1982 Anayasası’nın 141. maddesine göre, tüm mahkeme kararlarının gerekçeli olması gerekmektedir. Temyiz edilen kısa karar, bu hususları kapsamadığından, temyiz denetimi mümkün değildir. Bu durumda, mahkemece, ihtiyati tedbir talebinin reddine dair karar verilmesi üzerine, HMK.'nun 391/2 maddesine uygun olarak, gerekçeli karar yazılmamış olduğundan kararın bozulması gerekmiştir.
+2- Bozma neden ve şekline göre, davacı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davacı-karşı davalı'ya iadesine, 26.09.2012 tarihinde oybirliğiyle karar verildi.
