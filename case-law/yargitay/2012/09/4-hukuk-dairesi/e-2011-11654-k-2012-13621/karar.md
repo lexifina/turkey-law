@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/11654 E. , 2012/13621 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/04/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/06/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Davacı tarafca belgelenen tedavi giderleri dışındaki maddi tazminat talepleri atiye terkedilmiş ve bu durum davalı tarafça da kabul edilmiştir. Mahkemece, atiye terkedilen maddi tazminat talepleri ile ilgili karar verilmesine yer olmadığına hükmedilmiş; karar, davalı tarafından temyiz edilmiştir.
+Şu durumda, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi uyarınca, davalı yararına maktu avukatlık ücretine hükmedilmesi gerekirken; mahkemece, davacı yararına vekalet ücretine hükmedilmemesi doğru görülmemiştir. Ancak, yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümüne 4. paragraf olarak; "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi uyarınca 1.100,00 TL. vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin eklenmesine ve kararın düzeltilmiş bu biçiminin ONANMASINA; davalının diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 26/09/2012 gününde oybirliğiyle karar verildi.
