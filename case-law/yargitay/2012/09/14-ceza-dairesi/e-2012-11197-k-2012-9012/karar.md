@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11197 E. , 2012/9012 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kulu Sulh Ceza Mahkemesinden verilen 16.12.2011 gün ve 2010/36 Esas, 2011/395 Karar sayılı hüküm ve 04.04.2012 gün ve aynı sayılı temyiz isteminin temyiz harcının yatırılmaması nedeniyle reddine dair Ek Kararın Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 26.09.2012 tarihinde oybirliğiyle karar verildi.
