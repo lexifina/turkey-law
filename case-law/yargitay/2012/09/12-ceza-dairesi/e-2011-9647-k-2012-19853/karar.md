@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/9647 E. , 2012/19853 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62, 50/1-a, 52/2-4, 63, 54. maddeleri gereğince mahkumiyet
+
+2863 Sayılı Kanuna Aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Darende Sulh Ceza Mahkemesi’nin 29.07.2007 tarih, 2007/98 değişik iş sayılı kararı ile 46 EK 291 plakalı, Kartal marka araçta yapılan aramada emniyetin 29.07.2006 tarihli olay yeri tespit tutanağına göre, aracın ön torpido gözünde, poşet içerisinde sarılı, 10 adet sikke ve üzerinde kırmızı taş bulunan bir adet yüzüğün ele geçirildiği, dosya içerisinde mevcut bilirkişi raporuna göre, bu eserlerin tescil ve tasnifi gerekli müzelik malzeme vasfını taşıdığı ve 2863 sayılı Kültür ve Tabiat Varlığını Koruma Kanunu kapsamında kaldığını bildirdiği, sanığın bu eserleri bulduğuna ilişkin aksi ispatlanamayan savunması karşısında eyleminin lehe olan 5728 sayılı yasa ile değişik 2863 sayılı Kanun'un 67/1 maddesine temas eden suçu oluşturduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir sebebe dayanmayan sair temyiz itirazlarının reddine, ancak;
+2863 sayılı Kanun'un 23. maddesi kapsamında müzelik değer taşıyan, tasnif ve tescile tabi taşınır kültür varlıklarının Müze Müdürlüğü'ne teslimine karar verilmesi ile yetinilmesi gerektiği gözetilmeksizin, ayrıca 5237 sayılı TCK'nın 54. maddesi uyarınca müsaderesine de karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3-b bendinde yer alan “5237 sayılı TCK'nın 54. maddesi gereğince MÜSADERESİ ile” ibaresinin çıkarılması ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26.09.2012 tarihinde oybirliğiyle karar verildi.
