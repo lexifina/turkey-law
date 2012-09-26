@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5234 E. , 2012/8994 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Niğde Ağır Ceza Mahkemesinden verilen 23.05.2008 gün ve 2008/86 Esas, 2008/128 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyulmak suretiyle delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.09.2012 tarihinde oybirliğiyle karar verildi.
