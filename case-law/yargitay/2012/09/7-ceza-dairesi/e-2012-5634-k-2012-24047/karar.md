@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/5634 E. , 2012/24047 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 1163 sayılı kanuna muhalefet
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1163 sayılı yasanın 45. maddesinde "Genel kurul olağan ve gerektiğinde olağanüstü olarak toplanır. Olağan toplantının her hesap devresi sonundan itibaren 6 ay içinde ve en az yılda bir defa yapılması zorunludur. Genel kurul, anasözleşmede gösterilen şekil ve surette toplantıya çağrılır. Toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır. Genel kurul toplantı tarihi, yeri ve gündemi toplantıdan en az 15 gün önce ilgili bakanlığa ve mülki idare amirliğine yazılı olarak bildirilir." Hükmünün bulunduğu, aynı yasanın ek 2/2. maddesinde ise Genel kurulu olağan toplantıya çağırmayan yönetim kurulu üyelerinin cezalandırılacağının düzenlendiği ve 1163 sayılı Yasanın 81. maddesine göre 3 yıl üst üste genel kurulun toplanmaması nedeniyle kooperatifin dağılmış sayılacağı tarihe kadar genel kurulun toplantıya çağrılmasının gerektiği cihetle, 2008, 2009 ve 2010 tarihinde genel kurullar toplantılarının yapılmaması suç oluşturmamakta ise de, 2004 yılı olağan genel kurul toplantısında yönetim kuruluna seçilen sanıkların 2005, 2006 ve 2007 yıllarına ait genel kurulu toplantıya çağırmamaları nedeniyle atılı suçun oluştuğu gözetilmeden yazılı gerekçelerle beraatlerine karar verilmesi,
+Yasaya aykırı olup, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte, bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 26.09.2012 günü oybirliğiyle karar verildi.
