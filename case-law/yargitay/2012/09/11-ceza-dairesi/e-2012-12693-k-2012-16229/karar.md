@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/12693 E. , 2012/16229 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanık ...; Sanığın 07/06/2008 tarihinde ölmesi nedeniyle kamu davasının TCK'nun 64/1 maddesi uyarınca düşürülmesi,
+
+Katılan vekilinin temyizinin sanıklar ... ve ... hakkında kurulan beraat hükümlerine münhasır olduğu kabul edilerek yapılan incelemede:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; suç vasfındaki değişiklik nedeniyle sanıkların eylemine uyan “özel belgede sahtecilik ve dolandırıcılık' suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son işlemler olan sanık ...'un sorgusunun yapıldığı 13/07/2005, sanık ...'un sorgusunun yapıldığı 11.05.2006 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle mülga 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 27.09.2012 gününde oybirliğiyle karar verildi.
