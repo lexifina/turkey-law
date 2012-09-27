@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14507 E. , 2012/9100 K.
+
+"İçtihat Metni"Adam kaldırmak suçundan sanıklar ..., ... ve ...n yapılan yargılamaları sonunda; eylemlerin hürriyeti tahdit suçunu oluşturduğunun kabulü ile mahkûmiyetlerine dair Çanakkale Ağır Ceza Mahkemesinden verilen 30.05.2006 gün ve 2004/352 Esas, 2006/306 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki anlatıma ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.09.2012 tarihinde oybirliğiyle karar verildi.
