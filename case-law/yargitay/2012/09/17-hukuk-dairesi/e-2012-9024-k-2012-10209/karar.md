@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2012/9024 E. , 2012/10209 K.
+
+"İçtihat Metni" Davacı ... ile davalı ..., Güven Sigorta A.Ş, ... arasındaki dava hakkında Manavgat 2 Asliye Hukuk Mahkemesi’nden verilen 14.11.2006 gün ve 2000/155, 2006/532 sayılı hükmü Dairemizin 25.10.2011 gün ve 2010/8249- 2011/9783 sayılı kararı ile Onanmasına karar verilmiştir. Süresi içerisinde davalı ... vekili ve davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü.
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00'şer TL para cezasının davacı ve davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna, aşağıda dökümü yazılı 5,70 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 27.9.2012 tarihinde oybirliğiyle karar verildi.
