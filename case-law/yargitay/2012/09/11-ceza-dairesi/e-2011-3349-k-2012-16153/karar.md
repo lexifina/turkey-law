@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/3349 E. , 2012/16153 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi ihmal, şahadetnamede sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle davanın düşürülmesine
+
+Suç tarihinde kadastrosu bulunmayan Yaylımlı Köyünde DGD ödemesinden faydalanmak üzere başvuran çiftçilerin fiilen tarımsal faaliyette bulundukları tarım arazilerinin yerinde tespit edilmesi için oluşturulan komisyonda yer alan sanıklar ..., ..., ..., ..., ... ve ...'in düzenledikleri tespit tutanaklarının suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 355. maddesinde özel olarak yaptırıma bağlanan “şahadetname” niteliğindeki belgelerden olduğu gözetilmeden suç vasfının tayininde yanılgıya düşülerek sanıkların eylemlerinin “görevi ihmal” kapsamında kaldığı gerekçesiyle yazılı şekilde karar verilmesi yasaya aykırı ise de:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklar ..., .... ve ...'a yüklenen “şahadetnamede sahtecilik” suçu ile, sanıklar ..., ... ve ...'ya yüklenen "görevi ihmal" suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4. maddelerinde öngörülen asli dava zamanaşımının kesici son işlem olan sanıkların sorgularının yapıldığı tarihten hüküm tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru bulunan hükümlerin istem gibi ONANMASINA, 27.09.2012 tarihinde oybirliği ile karar verildi.
