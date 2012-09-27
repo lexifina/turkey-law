@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2012/12161 E. , 2012/42317 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 157/1 ,168, ,52/2-4,58/6-7,53/1 maddeleri gereğince 2 yıl 8 ay hapis ve 800 Türk lirası adli para cezası ile cezalandırılmasına dair Sincan 2. Asliye Ceza Mahkemesinin 05.07.2007 gün ve 2007/233 esas 2007/370 sayılı kararı aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27.04.2009 gün ve 2007/260026 sayılı tebliğnamesiyle dairemize gönderilmiş,Dairemizin 07/05/2012 gün ve 2011/13103 Esas 2012/36435 sayılı kararıyla hükmün bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 07.05.2012 gün ve 2011/13103 Esas 2012/36435 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 27.09.2012 tarihinde oybirliğiyle karar verildi.
