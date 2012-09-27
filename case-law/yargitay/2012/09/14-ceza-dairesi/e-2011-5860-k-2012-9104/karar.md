@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/5860 E. , 2012/9104 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kütahya 2. Asliye Ceza Mahkemesinden verilen 07.03.2008 gün ve 2007/716 Esas, 2008/96 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kişiyi hürriyetinden yoksun kılma eylemini cebirle gerçekleştiren sanık hakkında temel cezanın doğrudan TCK.nın 109/2. maddesi ile belirlenmesi yerine aynı maddenin 1. fıkrası ile uygulamaya başlanılması devamında 109/2. madde ile yeniden ceza tayin edilmiş olması karşısında sonuç cezaya etkisi olmayan bu yanlışlık bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 27.09.2012 tarihinde oybirliğiyle karar verildi
