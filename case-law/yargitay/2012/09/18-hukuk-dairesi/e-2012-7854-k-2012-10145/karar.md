@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7854 E. , 2012/10145 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+Dava dilekçesinde, anayapının çatısı üzerine kurulan baz istasyonunun kaldırılarak ortak yere müdahalenin önlenmesi ve çatının eski hale getirilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde, müvekkillerinin de bağımsız bölüm maliki olduğu anataşınmazın çatısına VODAFONE A.Ş. tarafından baz istasyonu kurulduğunu, kendilerinin baz istasyonunun kurulmasına onaylarının bulunmadığını ileri sürerek kurulan tesisin kaldırılmasını istemiş, mahkemece talebin reddine karar verilmiştir.
+634 Sayılı Kat Mülkiyeti Yasasının 4.maddesine göre anataşınmaza ait ana duvarlar, avlular, çatılar, bacalar, genel dam terasları her halde ortak yerlerden olup, nitelikleri itibariyle mimari projesinde yer almadığı sürece kat maliki/malikleri tarafından işgal edilip kendi ihtiyaçları için kullanılamaz. Aynı Yasanın 5711 sayılı Yasa ile değişik 19. maddesinin ikinci fıkrasına göre ise kat maliklerinden biri, bütün kat maliklerinin beşte dördünün yazılı rızası olmadıkça anataşınmazın ortak yerlerinde onarım, tesis ve değişiklik yaptıramaz. Yine Yasanın 45. maddesinde ise anayapının dış duvarlarının çatı veya damının kiralanması gibi önemli yönetim işleri ancak bütün kat maliklerinin oybirliği ile verecekleri karar üzerine yapılabilir.
+Dosya içindeki bilgi ve belgelerin incelenmesinden, anayapının çatısının davalı şirkete kiralanması için tüm kat maliklerince oybirliği ile alınmış bir karar bulunmamaktadır. Mahkemece bu husus değerlendirilerek davanın kabulüne karar verilmesi gerekirken, yerinde bulunmayan gerekçe ile reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 27.09.2012 gününde oybirliğiyle karar verildi.
