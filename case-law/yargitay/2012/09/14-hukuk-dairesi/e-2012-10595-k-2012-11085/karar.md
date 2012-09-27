@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2012/10595 E. , 2012/11085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ecrimisil ve eski hale getirme tazminatı davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 07.05.2012 gün ve 2012/5670-6426 sayılı ilamı ile temyiz istemi süreden ret kararı verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, elatmanın önlenmesi, ecrimisil, eski hale getirme ve tazminat istemine ilişkin olup, mahkemece eski hale getirme ve tazminat isteminin reddine, elatmanın önlenmesi ve ecrimisil isteminin kabulüne karar verilmiş, hükmü davacı temyiz etmiş, davacının temyiz isteminin süresinde olmaması nedeniyle Dairemizin 07.05.2012 tarihli, 2012/5670 - 6426 Esas ve Karar sayılı ilamı ile reddedilmiştir. Dairemizin kararında bir isabetsizlik yoksa da kararımızda asliye hukuk mahkemesi kararına karşı temyiz süresi 15 gün olduğu halde, 8 gün olarak yazıldığı, bunun maddi hatadan kaynaklandığı anlaşılmış olmasına göre, HUMK'nun 440. maddesindeki nedenlerden hiçbirisine uymayan davacının karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle, HUMK’nun 440. maddesinde öngörülen hususlardan hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı yasanın 442/son ve 4421 sayılı Kanunun 2 ve 4/b-1 maddeleri delaletiyle takdiren, 203,00 TL para cezasının düzeltme isteyenden tahsiline, ret harcı peşin alındığından yeniden alınmasına yer olmadığına, 27.09.2012 tarihinde oybirliği ile karar verildi.
