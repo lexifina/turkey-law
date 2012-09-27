@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/21223 E. , 2012/16228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihlerinin, 2004 yılında kullanılan son faturanın 29.12.2004, 2005 yılında kullanılan son faturanın ise 29.01.2005 tarihli olup, bu faturaların KDV indiriminde kullanılmış olmaları nedeniyle, suçun verginin tarh dönemi olan ertesi ayın 21. günü işlendiği ve 2004 takvim yılı bakımından suç tarihinin 21.01.2005, 2005 takvim yılı bakımından ise 21.02.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 ve 2005 takvim yıllarında sahte fatura kullanmak'' suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK 'nun 102/4, 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının, suçların işlendiği 21.01.2005 ve 21.02.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK 'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 27/09/2012 gününde oybirliğiyle karar verildi.
