@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/20926 E. , 2012/16217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında suça konu sahte nüfus cüzdanı nedeniyle "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında suça konu sahte plakalar, trafik tescil belgeleri ve trafik sigorta poliçesi nedeniyle "resmi belgede sahtecilik suçundan" kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine ancak:
+5237 sayılı TCK.nun 43. maddesinde, "değişik zamanlarda" denilmesi karşısında; aynı anda gerçekleşen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, aynı araca ilişkin olup aynı zamanda araç içinde ele geçirilen sahte trafik tescil belgeleri, araç plakaları ile trafik sigorta poliçesinin kullanması fiilinin sanığın savunmasının aksine, farklı zamanda düzenlendiklerine ilişkin bir delil bulunmadığı cihetle, bir bütün olarak tek bir resmi belgede sahtecilik suçunu oluşturduğu ve 5237 sayılı Yasanın zincirleme suç hükmünün uygulanma olanağının bulunmadığı gözetilmeden TCK.nun 43. maddesi ile cezasından artırım yapılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, 3 numaralı hüküm fıkrasından 5237 sayılı TCK.nun 43. maddesinin uygulanmasına ilişkin kısmın çıkartılarak 62. maddenin uygulanması sonucunda belirlenen sonuç hapis cezasının 1 yıl 8 aya indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.09.2012 gününde oybirliğiyle karar verildi.
