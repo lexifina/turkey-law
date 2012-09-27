@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/8593 E. , 2012/10163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Davalılardan ...'ya dava dilekçesinin tebliği için çıkartılan tebligat ölü olduğundan bahisle iade edilmiş, gerekçeli karar ise Tebligat Yasası'nın 35. maddesi uyarınca tebliğ edilmiş olup, ölü kişiye bu şekilde yapılan tebliğ geçerli değildir. Bu nedenle adı geçen davalının ölü olup olmadığı nüfus müdürlüğünden araştırılıp ölü olduğunun anlaşılması durumunda mirasçılık belgesinin ilgilisinden temini ile mahkeme kararının mirasçılarına, aksi halde kendisine yöntemince tebliğ edilerek temyiz süresinin beklenmesinden,
+2-Dahili davalılardan ...'a tebligat mazbatasının üzerine mernis adresi olduğu da yazılarak tebliğe çıkarılan gerekçeli karar Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21.maddesi gereğince tebliğ edilmiş ise de; tebligat yapılan adresin adı geçen davalının adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus Müdürlüğünden adı geçen davalının adresi sorulup belgesinin dosya içerisine konulması, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı bir adres ise o adrese gerekçeli kararın tebliğe çıkarılıp tebliğinin sağlanması veya davalının nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurum ve zabıtadan araştırılarak gerekçeli kararın yöntemince tebliği sağlanıp temyiz süresinin beklenmesinden,
+3-Davalılardan ... ve ...'ye gerekçeli karar Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de komşu imzası alınmadığından yapılan tebliğ Tebligat Yasası'nın 21.maddesi ve Tüzüğün 28.maddesi hükümlerine uygun değildir. Adı geçen davalılara 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli kararın tebliği sağlanıp temyiz süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.09.2012 gününde oybirliğiyle karar verildi.
