@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2012/11462 E. , 2012/13749 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd. aleyhine 26/10/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/12/2011 günlü kararın Yargıtay’ca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddolunmalıdır.
+2- Davalıların diğer temyiz itirazlarına gelince;
+Dava, trafik kazasında yaralanma nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar davalılar tarafından temyiz olunmuştur.
+Yaralanma nedeniyle davalılara ait aracın sigorta şirketi tarafından davacıya 18/03/2008 tarihinde 33.461,00 TL daimi işgöremezlik (maluliyet) tazminatı ödenmiştir. Ne var ki bu ödeme, 11/03/2011 günü düzenlenen tazminatın hesaplanmasına ilişkin raporda henüz dosya kapsamına yansımadığından mahsup edilmemiştir. Yargılama sırasında ancak bilirkişi raporu alındıktan sonra sigorta ödemesine ilişkin belge dosyaya gelmiş ve mahkemece belirlenen tazminattan sigorta ödemesi güncelleştirilmeden aynen indirilmiş ve artan bölümden davalıların sorumluluğuna karar verilmiştir.
+Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı günden önce alan davacı, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacağından zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi tarafından yapılan ödemenin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin yasal faizinin hesaplanması suretiyle güncelleme yapılarak hesaplanan tazminattan indirilmesi gerekir.
+Yerel mahkemece, olay nedeniyle sigorta şirketi tarafından davacıya maluliyet için yapılan 33.461,00 TL'nin yukarıda belirtilen şekilde güncellenerek hesaplanan işgörememezlik tazminatından indirilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; davalıların öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/09/2012 gününde oybirliğiyle karar verildi.
