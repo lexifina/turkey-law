@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/19576 E. , 2012/16191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Sanıklar hakkında düzenlenen fatura sayısı ve miktarına göre temel cezanın alt sınırdan uzaklaşılarak belirlenmesi ve zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, gerekçeli karar başlığında 2005 biçiminde eksik gösterilen suç tarihinin düzenlenen son fatura tarihi itibariyle 31.05.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiinin eksik soruşturma ve inceleme sonucu karar verildiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+213 sayılı Vergi Usul Yasasının 359/b-1 maddesi uyarınca tayin olunan temel hürriyeti bağlayıcı cezadan 765 sayılı TCK.nun 59/2 ve 5237 sayılı TCK.nun 62. maddeleri uyarınca yapılan indirimler üzerine hükmolunan sonuç cezalar eşit ise de; hapis cezasına mahkumiyetin kanunu sonucu olan 5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının 765 sayılı TCK.da bulunmadığı nazara alındığında 5237 sayılı TCK.nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak düzeltilmesi mümkün olduğundan, 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölüm ve “TCK.nun 62.” ve “ TCK.nun 51” ibareleri hükümden çıkartılarak anılan ibareler yerine sırası ile “765 sayılı TCK.nun 59/2” ve “647 sayılı Yasanın 6.” ibareleri yazılmak suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.09.2012 gününde oybirliği ile karar verildi.
