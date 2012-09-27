@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2012/12071 E. , 2012/17688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması sonucu değer biçilmesinde ve geri dönüşüm yapılmak suretiyle davacı adına oluşturulan taşınmaza, davalı ... Büyükşehir Belediye Başkanlığınca el atılarak yol haline dönüştürülmesi nedeniyle adı geçen davalıdan bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak,
+1-Geri dönüşüm işlemleri sonucu dava konusu parsel ... ada 11 parsel numarası alıp tapuya tescil olduğundan, bu parselin yol olarak terkinine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+2-İmar uygulaması iptal edilen parsel üzerine şerh konulmaması gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın hüküm fıkrasının 1 nolu bendeki (9387/11) rakamlarının çıkartılmasına, yerine (... ada 11 nolu) kelimeleri ve rakamlarının yazılmasına,
+b-Hüküm fıkrasının 1 nolu bendinin üçüncü paragrafının çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 27.09.2012 gününde oybirliğiyle karar verildi.
