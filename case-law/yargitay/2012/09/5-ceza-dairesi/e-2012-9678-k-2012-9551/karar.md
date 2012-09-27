@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9678 E. , 2012/9551 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonunda, atılı suçtan mahkümiyetine dair, Yunak Asliye Ceza Mahkemesinden verilen 26/11/2009 gün, 2009/74 Esas, 2009/244 Karar sayılı hükmün sanığın temyizi üzerine, Dairemizin 17/05/2012 gün ve 2012/232 Esas, 2012/5465 Karar sayılı ilamı ile bozma yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 01/08/2012 gün ve 2010/117650 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Daireye verilmekle incelendi;
+İddia, savunma, deliller, itirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay C.Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden 6352 sayılı Kanunun 99. maddesi ile değişik CMK’nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2012 tarihinde oybirliğiyle karar verildi.
