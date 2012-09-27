@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/12973 E. , 2012/20145 K.
+
+"İçtihat Metni"Davacı ... ile davalı... Öğretmen ve Rehabilitasyon Müdürlüğü aralarındaki alacak davasına dair ... 4.Sulh Hukuk Mahkemesinden verilen 28/10/2010 günlü ve 2009/909 E.- 2010/1810 sayılı hükmün Onanması hakkında dairece verilen 27/03/2012 günlü ve 2012/4296 E.- 2012/8102 sayılı ilama karşı davalı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, eğitim gideri alacağına ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir.HUMK’ nun 440/III-2.maddesi uyarınca; Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8. maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine 20/09/2012 gününde oybirliğiyle karar verildi.
