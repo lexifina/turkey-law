@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/17029 E. , 2012/20112 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3. maddeleri gereğince mahkumiyet,
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hüküm, sanık ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... müdafii ile sanık ...'ün yerinde görülmeyen diğer itirazlarının reddine, ancak;
+1-Katılanlar ... ve ...'ın sanık ... hakkındaki davaya katıldıkları sanıklar ... ve ... hakkında açılan davaya katılmadıkları gibi 5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafi ve vekile, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında katılan vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle katılanlar yararına avukatlık ücretine hükmedilemeyeceği, bu miktarın sanıklardan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+2-Yargılama giderinin eşit yerine müştereken ve müteselsilen tahsiline karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan hüküm fıkrasından vekalet ücreti tayinine ilişkin kısmın çıkartılması, yargılama giderinin düzenlendiği 8. bende "254 TL" eklenerek yargılama giderinin 3167.4 TL olarak belirlenmek ve aynı bendin sonuna “sanıklardan eşit olarak alınmasına” ibaresinin eklenmek suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27/09/2012 tarihinde oybirliğiyle karar verildi.
