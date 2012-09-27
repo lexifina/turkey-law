@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/14537 E. , 2012/20059 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde ... 1.İcra Müdürlüğü'nün 2006/8412 E. sayılı dosyasına davalının itirazının iptali ile %40 icra inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü - kısmen reddi cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, davada alacağın varlığı ve miktarı, yapılan yargılama ve hükme esas alınan bilirkişi raporu ile belirlenmiş olup; davacının, icra inkar tazminatı talebinin reddi gerekir. Mahkemece, bu husus gözetilmeden, alacağın likit olduğundan bahisle, davalının asıl alacağın %40'ı oranında icra inkar tazminatına mahkum edilmesi doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, bu yöne ilişen temyiz itirazlarının kabulü ile hükmün üçüncü paragrafındaki "Asıl alacak olan 1.210,00 TL'nin %40'ı oranında inkar tazminatının da davalıdan tahsiline" sözlerinin çıkartılarak yerine, "dava yargılamayı gerektirdiğinden icra inkar tazminatı talebinin reddine" sözlerinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 161.75 TL bakiye temyiz harcının temyiz edene yükletilmesine, 27.09.2012 tarihinde oybirliği ile karar verildi.
