@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/4343 E. , 2012/7325 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 122 ada 126 parsel sayılı 9997,00 metrekare yüzölçümündeki taşınmaz, maliki bilinemediğinden davalı Hazine adına tesbit edilmiştir. Davacılar ... ve müşterekleri, kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin uzman bilirkişi raporunda (B), (C), (D), (E), (F) ve (G) harfleri ile gösterilen 8855,26 m2 lik kısmının davacılar adına miras payları oranında aynı ada son parsel numarası verilmek suretiyle, (A) harfi ile gösterilen 1141,74 m2'lik kısmının tespit gibi aynı ada aynı parsel numarası ile davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Çekişmeli parselin temyize konu bölümlerinin tarım arazisi olduğu, taşınmaz bölümleri üzerindeki zilyetliğin tespit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 28.09.2012 gününde oybirliği ile karar verildi.
