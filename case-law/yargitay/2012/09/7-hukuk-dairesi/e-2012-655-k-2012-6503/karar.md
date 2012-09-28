@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/655 E. , 2012/6503 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 139 ada 144 parsel sayılı 6327,83 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve müşterekleri adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; karar, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 139 ada 144 parsel sayılı taşınmaz üzerinde tespit gününde davacı yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, davacının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, 28.09.2012 gününde oybirliği ile karar verildi.
