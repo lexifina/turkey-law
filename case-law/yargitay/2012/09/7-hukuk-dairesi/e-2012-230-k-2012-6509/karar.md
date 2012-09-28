@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/230 E. , 2012/6509 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 189 ada 91 parsel sayılı 1111,05 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayalı olarak davalı ... ... adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında tespit malikinin ölümü üzerine mirasçıları davaya dahil edilmiştir. Mahkemece davanın reddine, taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 189 ada 91 parsel sayılı taşınmaz üzerinde tespit gününde davacı yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen ekonomik amaca uygun kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75 TL harcın davacıdan alınmasına, 28.09.2012 gününde oybirliği ile karar verildi.
