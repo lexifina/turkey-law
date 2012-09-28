@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5692 E. , 2012/9179 K.
+
+"İçtihat Metni"İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ulubey (Ordu) Asliye Ceza Mahkemesinden verilen 22.04.2010 gün ve 2009/3 Esas, 2010/41 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Üst Cumhuriyet Savcısının, 22.04.2010 günlü hükümleri, 1 aylık yasal süreden sonra 11.06.2010 kayıt tarihli dilekçeyle temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.09.2012 tarihinde oybirliğiyle karar verildi.
