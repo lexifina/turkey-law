@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9834 E. , 2012/9576 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 8. Ağır Ceza Mahkemesiyle ... 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 12/04/2012 gün ve 2012/144 E. 2012/123 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2012 tarihinde oybirliğiyle karar verildi.
