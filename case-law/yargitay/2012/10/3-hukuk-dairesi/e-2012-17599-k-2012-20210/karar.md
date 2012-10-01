@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/17599 E. , 2012/20210 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde fazlaya dair haklar saklı tutularak 6.000,00 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü ve kısmen reddi cihetine gidilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının tüm davacının sair temyiz itirazları yerinde değildir.Ancak, davalı lehine davacı ...’ın açtığı dava sonucunda açılan davanın açılmamış sayılması nedeniyle hükmedilen vekalet ücretinin Danıştay İdari Dava Daireler Kurulunun 2011/321 sayı ve 30.06.2011 tarihli kararı uyarınca nisbi olarak belirlenmesi gerekirken maktu olarak belirlenmesi doğru değil ise de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bu yöne ilişkin temyiz itirazlarının kabulü ile hükmün 7. fıkrasındaki vekalet ücretine ilişkin "1200,00 TL" rakamının hüküm fıkrasından çıkartılarak yerine "720,00 TL" yazılmak suretiyle hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 91.30.TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 01.10.2012 tarihinde oybirliği ile karar verildi.
