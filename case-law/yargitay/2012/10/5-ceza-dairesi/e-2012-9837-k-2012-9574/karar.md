@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9837 E. , 2012/9574 K.
+
+"İçtihat Metni"
+Hırsızlık, mühürde sahtecilik ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, iki mahkeme arasında aynı olayla ilgili olarak oluşan birleştirme/yetki uyuşmazlığının daha önce Dairemizin 04/10/2011 tarih ve 2011/5753 E. 2011/21508 K. Sayılı ilamıyla çözülerek ... 4. Asliye Ceza Mahkemesinin yetkisizlik kararının kaldırılmasına karar verilmiş olmasına ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 29/12/2011 gün ve 2011/363 E. 2011/839 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2012 tarihinde oybirliğiyle karar verildi.
