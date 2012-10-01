@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/7762 E. , 2012/6573 K.
+
+"İçtihat Metni" Dava konusu 148 ada 8, 150 ada 3 ve 152 ada 3 parsel sayılı taşınmazların tutanak asılları ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğü'nden, vergi kayıtlarının ilgli merciinden ya da Devlet Arşivleri Genel Müdürlüğü'nden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.10.2012 gününde oybirliği ile karar verildi.
