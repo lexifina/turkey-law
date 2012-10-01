@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2012/9023 E. , 2012/42472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, Tehdit, Kamu Malına Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Hakaret suçundan kurulan hükme yönelik yapılan temyiz incelenmesinde:
+5271 Sayılı CMK'un 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasını geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12.maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 Sayılı CMK'un 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE,
+2- Tehdit ve kamu malına zarar verme suçlarından kurulan hükümlere yönelik temyiz incelemesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen diğer temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 01.10.2012 tarihinde oybirliğiyle karar verildi.
