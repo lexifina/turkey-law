@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4724 E. , 2012/10901 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dilekçesinde ... köyü, ... mevkiinde yer alan hudutlarını belirttiği taşınmazın 30 yıldan beri malik sıfatıyla fasılasız ve nizasız zilyedi olduğunu belirterek taşınmazın adına tesciline karar verilmesini istemiştir. Mahkemece davanın kabulüne, fen bilirkişi raporunda (A) ile işaretli 263.78 m2 yüzölçümündeki taşınmazın davacı adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmekle, Yargıtay 20. Hukuk Dairesinin 21/12/2009 tarih ve 2009/16949 - 19161 sayılı kararıyla bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; "Çekişmeli taşınmazın bulunduğu ... köyünde genel arazi kadastrosunun 1963 yılında yapıldığı, komşu ... köyünde ise 1996 yılında yapıldığı, buna ilişkin pafta ve belgelerin getirtilerek taşınmazın gerçek konumunun saptanması, neden (TH) tesbit harici bırakıldığının araştırılması, taşınmazın tahditten önceki konumunun belirlenmesi bakımından yöreye ait en eski tarihli hava fotoğrafı ve memleket haritası getirtilerek, taşınmazın bu haritalardaki konumu uzman orman bilirkişi aracılığı ile yöntemince saptanması, taşınmaz bu araştırmada orman sayılmayan yerlerden olduğu anlaşıldığında ise, 3402 sayılı Yasanın 14. maddesine göre zilyetlik koşullarının davacı yararına oluşup oluşmadığının araştırılması, bundan sonra oluşacak sonuç çerçevesinde bir karar verilmesi"gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu ... Köyünde bulunan fen bilirkişi krokisinde (A) harfi ile gösterilen 263.78 m² taşınmazın baraj suları altında kaldığı gerekçesiyle davacı ...'e ait olduğunun tesbitine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava; tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 10/03/1999 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır. Genel arazi kadastrosu ise 766 sayılı Yasaya göre 1962 - 1963 yıllarında yapılmış, sonuçları ilân edilerek kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 01/10/2012 gününde oy birliği ile karar verildi.
