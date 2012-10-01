@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2012/15010 E. , 2012/20235 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 3837,40 TL borçlu olmadığının tespiti ile istirdatı istenilmiştir. Mahkemece davanın kısmen kabulü ile kısmen reddi cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, ...nolu abone sözleşmesi ile mesken abonesi bulunduğu kaçak elektrik kullanmadığı ileri sürülerek 3837,40 TL borçlu olmadığının tespiti istenilmiştir.
+Davalı davanın reddini savunmuş, mahkemece, davanın kısmen kabulü ve kısmen reddine karar verilmiş, hüküm, süresinde davalı vekili tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir.
+Bir hukuki işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı ile davalı arasında mesken abone sözleşmesi bulunmaktadır.4077 sayılı Kanunun 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağı öngörülmüştür.Mahkemelerin görevinin kamu düzenine ilişkin olması nedeniyle yargılamanın her aşamasında re’sen dikkate alınması gerekir. Bu nedenle Tüketici Mahkemesinin görevli olduğu gözetilmeden anılan kanun hükmüne aykırı şekilde genel mahkeme tarafından hüküm verilmesi usul ve yasaya aykırıdır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 01/10/2012 günü oybirliğiyle karar verildi.
