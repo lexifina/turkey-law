@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2012/11549 E. , 2012/42397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanmak
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Somut olayda; nakliyatçılık yapan sanığın, katılan şirkete ait 17.350 kg benzini yurtdışı etmek üzere ...'dan yükleyerek ... gümrük kapısına geldiği sırada numune alınarak yapılan tahlil ve alınan bilirkişi raporunda, yükün bir kısmının sarf edilerek, yerine yükteki benzine ağır bir madde karıştırılması nedeniyle evsafının bozuk olduğunun ve ayrıca araçta herhangi bir sızıntının olmadığının tespit edilmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, sanığın yükleme yaptığı Gür-Sa Petrol Şirketi'nden başka hangi araçlara yükleme yapıldığı tespit edilerek, bu araçların ... Gümrük kapısından çıkış yapıp yapmadıkları araştırılarak ... Gümrük kapısında numuneleri alınan numunelerin sonuçları da soruşturulup araçların tümünde numune bozukluğu olup olmadığı sorularak, olması halinde standartlara aykırılığı yüklenen firmanın tankındaki olumsuzluktan kaynaklanacağı da değerlendirilerek araştırma sonuçlarına göre sanığın hukuki durumunun belirlenmesi gerekirken eksik incelemeyle yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 01/10/2012 tarihinde oybirliğiyle karar verildi.
