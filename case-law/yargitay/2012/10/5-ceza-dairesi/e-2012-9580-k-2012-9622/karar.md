@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/9580 E. , 2012/9622 K.
+
+"İçtihat Metni"Silahla kasten yaralama suçundan sanıklar ..., ..., ... ve ...'nun yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/06/2012 gün ve 2012/203 Değişik ... sayılı kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 06/06/2012 gün ve 2012/203 Değişik ... sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2012 tarihinde oybirliğiyle karar verildi.
