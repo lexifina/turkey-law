@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/2622 E. , 2012/7401 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : YENİLEME KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+2859 sayılı Yasa uyarınca yapılan yenileme kadastrosu sırasında davacıya ait eski 1683 parsel sayılı 24750 metrekare yüzölçümündeki taşınmaz 209 ada 418 parsel olarak ve 17085.40 metrekare yüzölçümü ile, davalı ...'ye ait eski 1699 parsel sayılı 6900 metrekare yüzölçümlü taşınmaz 209 ada 419 parsel olarak ve 4142.32 metrekare yüzölçümü ile, eski 1779 parsel sayılı 13800 metrekare yüzölçümlü taşınmaz 209 ada 420 parsel olarak ve 12764.08 metrekare yüzölçümü ile, eski 1677 parsel sayılı 9250 metrekare yüzölçümlü taşınmaz 209 ada 415 parsel olarak ve 11679.17 metrekare yüzölçümü ile, davalılara ait eski 1780 parsel sayılı 12900 metrekare yüzölçümlü taşınmaz 209 ada 430 parsel olarak ve 11271.08 metrekare yüzölçümü ile tespit ve tescil edilmiştir. Davacı ... ...'yi hasım göstermek suretiyle taşınmazının yüzölçümünün eksik tespit edildiği iddiası ve eksikliğin tamamlanması istemi ile dava açmıştır. Yargılama aşamasında 209 ada 430 parsel sayılı taşınmaz maliki ... ile eski 1676 parsel sayılı taşınmaz malikleri ...ve ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların yenileme tespiti gibi tescillerine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.10.2012 gününde oybirliği ile karar verildi.
