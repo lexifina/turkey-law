@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9808 E. , 2012/9581 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 16. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 23/11/2011 gün ve 2011/51 E. 2011/418 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2012 tarihinde oybirliğiyle karar verildi.
