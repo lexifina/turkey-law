@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/11414 E. , 2012/13941 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... aleyhine 21/10/2004 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/04/2011 günlü kararın Yargıtay’ca incelenmesi davacılar vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları ile reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince:
+Dava, trafik kazasından kaynaklanan ölüm nedeniyle manevi tazminatın ödetilmesi istemine ilişkindir. Mahkemece dava kısmen kabul edilmiş; karar, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup, kısmen kabul edilmiş ve taraflar yararına davanın kabul ve reddedilen miktarlarına göre maktu ve nispi vekalet ücretlerine hükmolunmuştur. Yürürlükteki Avukatlık Asgari Ücret Tarifesi'nin 10/2. maddesi gereğince manevi tazminat davalarında davanın kısmen reddi durumunda, karşı taraf (davalı) yararına hükmolunacak miktar nispi olarak belirlenmek gerekirse de, bu miktar davacı taraf lehine belirlenen ücreti geçemez. Yerel mahkemece bu yön gözetilmeden davalı taraf yararına, davacı taraf yararına hükmolunandan daha fazla vekalet ücretine hükmolunması doğru değilse de bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle hüküm fıkrasının 4. bendinde yer alan "2.160,00 TL" sözcüğünün çıkartılarak yerine "1.100,00 TL" sözcüğünün eklenmesine; davacıların diğer temyiz itirazlarının yukarıda (1) nolu bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu haliyle ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 01/10/2012 gününde oybirliğiyle karar verildi.
