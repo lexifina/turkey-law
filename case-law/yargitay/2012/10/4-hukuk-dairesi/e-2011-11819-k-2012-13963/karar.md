@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/11819 E. , 2012/13963 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd. aleyhine 31/05/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/04/2011 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-)Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-) Davacının diğer temyiz itirazlarına gelince:
+Dava, yaralamalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece dava dilekçesi ile istenen miktarın kabulüne, ıslah ile istenen miktarın zamanaşımı sebebiyle reddine karar verilmiştir
+Davacı, dava dilekçesinde fazlaya ilişkin haklarını saklı tutarak maddi tazminat istemiştir. Yargılama sırasında alınan bilirkişi raporunda zararın, istemden daha fazla olduğunun belirlenmesi üzerine;davacı 11/10/2010 günlü ıslah dilekçesi ile, dava dilekçesindeki talep sonucunu arttırmıştır. Davacının ıslah dilekçesinde ileri sürdüğü istem, yeni bir dava niteliğinde olmayıp;dava dilekçesindeki istek sonucunun arttırılması biçimindedir. Bu nedenle sadece dava dilekçesine karşı ileri sürülebilecek olan zamanaşımı def'i, ıslaha karşı ileri sürülemez. 6100 sayılı HMK'nın 177/1. maddesine göre ıslah tahkikatın sona ermesine kadar yapılabilir. Islah bir dava olmayıp, yapılan usul işlemlerinin düzeltilmesidir. Açıklanan nedenlerle; ıslah ile arttırılan bölümün zamanaşımı nedeniyle reddedilmiş olması usul ve yasaya aykırı olup kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davacı yararına BOZULMASINA, davalıların tüm, davacının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddine ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 01/10/2012 gününde oybirliğiyle karar verildi.
