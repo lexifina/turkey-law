@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/10907 E. , 2012/9309 K.
+
+"İçtihat Metni"
+Alenen hayâsızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Eskişehir 2. Sulh Ceza Mahkemesinden verilen 10.11.2010 gün ve 2010/668 Esas, 2010/1293 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın hükümden sonra 10.03.2011 tarihinde öldüğünün Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınan nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 322. maddesinin verdiği yetkiye istinaden 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının DÜŞMESİNE, 02.10.2012 tarihinde oybirliğiyle karar verildi.
