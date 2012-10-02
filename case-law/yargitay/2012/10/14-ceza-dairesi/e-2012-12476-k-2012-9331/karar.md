@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12476 E. , 2012/9331 K.
+
+"İçtihat Metni"
+Ankara 1. Ağır Ceza Mahkemesinin 25.06.2012 gün ve 2005/250 sayılı Dairemizin 14.02.2012 gün ve 2011/1548 Esas, 2012/1560 Karar sayılı kararına ilişkin olarak Dairemize hitaben düzenlenen yazısı üzerine Yargıtay Cumhuriyet Başsavcılığının 18.07.2012 tarihli ve KD-2012/184318 sayılı yazısı ile yerel mahkemesinden bahsedilerek kararın infazında oluşan tereddüdün giderilmesinin talep edildiği belirtilip ekinde dosya gönderilmekle gereği düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının yazısı, 5320 sayılı Kanunun 8/1. maddesine uygun bir maddi hata düzeltilmesi isteği niteliğinde olmadığı gibi yerel mahkemenin yazısında belirtilen husus maddi hata düzeltilmesine ilişkin bir konu olamayacağı cihetle bu aşamada Dairemizce yapılacak bir işlem bulunmadığından, CMK.nın 308. maddesine göre itiraz kanun yoluna başvurulup vurulmayacağı hususunun takdir ve ifası için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.10.2012 tarihinde oybirliğiyle karar verildi.
