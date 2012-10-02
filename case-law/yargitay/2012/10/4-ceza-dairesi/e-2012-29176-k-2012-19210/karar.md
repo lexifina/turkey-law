@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2012/29176 E. , 2012/19210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tefecilik, yasak silah taşıma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1 -Sanığın, ...'a 2003 yılında faiz karşılığı ödünç para vermesi eyleminin oluştuğu tarihe göre temyiz süreci içinde sanık yararına olan 765 sayılı TCK' nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının gerçekleştiği anlaşıldığından, sanık ... müdafıinin temyiz nedenleri bu sebeple yerinde bulunmakla 5271 sayılı CMK'nın 223. maddesi uyarınca tebliğnameye aykırı olarak KAMU DAVASININ DÜŞMESİNE,
+2-Sanığın, ...'na 2005 Ağustos ve 2006 Eylül ayında faiz karşılığı ödünç para vermesi eyleminden dolayı, tefecilik suçundan kurulan hüküm ile yasak silah taşıma suçundan kurulan hükme yönelik temyiz istemine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a-Sanık hakkında, ... ile ilgili tefecilik suçundan kurulan hükme yönelik olarak; Anayasanın 141, 5271 sayılı CMK'nın 34, 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve Yargıtay denetimine olanak verecek biçimde olması ve Yargıtay'ın gerekçelerle tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması ve mahkemece ulaşılan vicdanı kanı sonucunda kabul edilen bu eylemlerin hukuki nitelendirilmesinin yapılması gerekirken; gerekçeli kararda iddiaya, Cumhuriyet Savcısının esasa ilişkin görüşüne, sanığın savunmasına, hükme esas alınan veya reddedilen kanıtlara yer verilmeyerek Yargıtay denetimini imkansız kılacak şekilde hükmün gerekçesiz bırakılması,
+b-Sanık hakkında ruhsatsız tabanca bulundurma suçundan kurulan hükümde ise, hükümden sonra 08.02.2008 tarihinde yürürlüğe giren ve TCK'nın 7/2. madde ve fıkrası uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile CMK'nın 231/5 madde ve fıkrasında öngörülen, hükmolunan cezanın geri bırakılması sınırının iki yıla çıkarılması ve söz konusu 562. maddesinin 2. fıkrası ile de CMK'nın 231/14 madde ve fıkrasındaki, suçun soruşturulması ve kovuşturulmasının şikayete bağlı olması koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafıinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN tefecilik suçu yönünden başkaca yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02.10.2012 tarihinde oybirliğiyle karar verildi.
