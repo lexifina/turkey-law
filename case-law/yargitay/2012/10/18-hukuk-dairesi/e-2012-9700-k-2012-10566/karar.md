@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/9700 E. , 2012/10566 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, üyelik kaydının silinmesi ve borçlu olunmadığının tespiti istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; müvekkilinin 31.12.1995 tarihinde ticareti terk ettiğini ancak davalı Bornova Oto Tamirciler ve Sanayi Odası Başkanlığının üyesi olarak sicil kaydının bulunduğunu, davalı tarafından üye aidat alacağına ilişkin yazı gönderildiğini, 5362 sayılı Kanun uyarınca re'sen üye kaydının silinmesi gerektiği halde bu işlemin yapılmadığını ileri sürerek, davalı odadan üyelik kaydının silinmesini ve üye aidat borcunun bulunmadığının tespitini istemiştir. Mahkemece, davacının 500,35 TL asıl alacak 780,10TL gecikme zammı borcu olmadığının tespitine, bu miktarlar üzerinden davanın kabulüne, fazla isteğin reddine karar verilmiştir.
+Davanın açıldığı tarihte yürürlükte bulunan 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 8.maddesinde, sulh hukuk mahkemesinin görevli olduğu dava ve işler sayılmış, bunlar arasında oda üyeliğinin silinmesine ilişkin davaya yer verilmemiştir. Sulh hukuk mahkemesi ancak kanunların kendisine verdiği dava ve işlere bakabilir. Bunun dışındaki davalara ise genel görevli asliye hukuk mahkemesinde bakılır. Görev, kamu düzenine ilişkin olduğundan yargılamanın her aşamasında re'sen dikkate alınır. Bu nedenle mahkemece, dava dilekçesinin görevsizlik nedeniyle reddine karar verilmesi gerekirken, işin esası hakkında karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 02.10.2012 gününde oybirliğiyle karar verildi.
