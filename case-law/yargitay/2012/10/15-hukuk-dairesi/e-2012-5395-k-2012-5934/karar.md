@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2012/5395 E. , 2012/5934 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Ş. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 17.05.2012 gün ve 2012/14-2012/150 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Uyuşmazlık araç tamirine ilişkindir. Yargıtay Büyük Genel Kurulu'nun 09.02.2012 gün ve 2012/1 sayılı kararı uyarınca temyiz incelemesinin 3. Hukuk Dairesi'nce yapılmasına karar verildiğinden dosyanın Yargıtay Yüksek 3. Hukuk Dairesi'ne gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 3.Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 02.10.2012 gününde oybirliğiyle karar verildi.
