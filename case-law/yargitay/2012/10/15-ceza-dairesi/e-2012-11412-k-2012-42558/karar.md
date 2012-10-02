@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/11412 E. , 2012/42558 K.
+
+"İçtihat Metni"
+
+Bedelsiz senedi tahsile koyma suçundan sanık ...’nın,765 sayılı Türk Ceza Kanunu'nun 509/1, 522 maddeleri gereğince 4 ay hapis ve 72 Türk lirası adli para cezası ile cezalandırılmasına dair Afyon 4.Asliye Ceza Mahkemesi'nin 10/03/2011 tarihli ve 2010/259 esas, 2011/102 sayılı karar aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/02/2012 gün ve 2011/218221 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 18/04/2012 gün ve 2012/3739 Esas 2012/35064 sayılı kararıyla hükmün Düzeltilerek onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 18/04/2012 gün ve 2012/3739 Esas 2012/35064 sayılı kararının KALDIRILMASINA,
+02.12.2002 olan suç tarihinden temyiz inceleme gününe kadar 765 sayılı TCK’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı dolduğu anlaşıldığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’un 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 02.10.2012 gününde oybirliğiyle karar verildi.
