@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/7069 E. , 2012/14068 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd. aleyhine 06/11/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 26/12/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 02/10/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz olunmuştur.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Somut olayda; Devlet Hastanesi'nde uzman hekim olan ve kamu görevlisi sıfatını taşıyan davalı ...'nın, görevini yerine getirmediği ileri sürülerek tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalı ...'ya husumet yöneltilemez. Bu davalı yönünden husumet yokluğu nedeniyle davanın reddi yerine, işin esasının çözümlenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve temyiz eden davalı ... yararına takdir olunan 900.00 TL duruşma avukatlık ücretinin davacıya yükletilmesine peşin alınan harcın istek halinde geri verilmesine 02/10/2012 gününde oybirliğiyle karar verildi.
+
+.
