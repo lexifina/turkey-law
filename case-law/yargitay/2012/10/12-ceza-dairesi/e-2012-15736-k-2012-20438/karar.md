@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/15736 E. , 2012/20438 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5327 sayılı TCK'nın 62, 51, 52/2, 53. maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya kapsamında bulunan arkeolog ve inşaat bilirkişisi raporları ile Adana Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 09/09/1994 tarih ve 1897 sayılı kararı ile belirlenen “1. Derece Doğal Sit” alanı içerisinde bulunan suça konu yerde aynı Kurul'un 25/01/2007 tarih ve 2338 sayılı kararına aykırı olarak gerçekleştirilen uygulamaların keşif tarihi itibariyle takriben 2-3 yıl kadar önce yapıldığı belirtilmekle, suç tarihi olarak 2005 yılı esas alınmak suretiyle yapılan incelemede;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 65/b maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2. maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 2005 yılından itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 02/10/2012 tarihinde oybirliğiyle karar verildi.
