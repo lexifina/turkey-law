@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/15671 E. , 2012/21846 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının tarlasını 5 yıllığına kiraladığını, ancak sözleşmenin süresinin bitimine 3 yıl kala davalının tarlayı 3. bir kişiye sattığını ve kendisinin de tarlayı tahliye etmek zorunda kaldığını, bu nedenle oluşan 8.000 TL kazanç kaybının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 977,50 TL alacağın dava tarihinden itibaren değişen oranlarda yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine fazlaya ilişkin talebin reddine karar verilmiş, verilen karar davacı tarafından temyiz edilmiştir.
+1-HUMK.nun 381 maddesi gereğince mahkeme, hazır olan tarafların iddia ve savunmalarını dinledikten sonra yargılamanın sona erdiğini bildirerek kararını tefhim eder. Kararın tefhimi en az, aynı yasanın 388. maddesinde belirtilen hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. HUMK.nun 388/son maddesi gereğince de istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Yine aynı kanunun 389 maddesinde de hüküm kısmında iki tarafa yükletilen hak ve borçların tereddüde yer vermeyecek şekilde belirtilmesi zorunluluğu tekrarlanmıştır. Aynı maddenin son fıkrası gereğince de zorunlu nedenlerle yalnız hüküm
+sonucunun tefhim edildiği hallerde, gerekçeli kararın sonradan belli bir süre içinde yazılması mümkündür. Bu gibi hallerde de HUMK.nun 388. maddesine uygun olarak tarafların hak ve yükümlülüklerini açıkça gösteren kısa karar ile daha sonra yazılan gerekçeli kararın birbirine uygun olması zorunludur. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Öte yandan kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile HUMK.nun yukarda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir.
+Temyize konu davada, kısa kararda,dava kısmen kabul edildiği halde kısmen kabul edilen miktar belirtilmeden karar verilmiş olması, az yukarda açıklanan kısa kararla gerekçeli kararın birbirine uygun olması gerektiğine ilişkin ilke ve yasa hükümlerine aykırı olup, kararın bozulmasını gerektirir. Mahkemece 10.4.1992 tarih ve 1991/7 Esas 1992/4 sayılı İçtihatı Birleştirme Kararında da benimsendiği gibi kısa karar ile bağlı kalınmadan, ancak kısa karar ile gerekçeli karar arasındaki çelişki giderilecek şekilde yeniden bir karar verilmesi için hükmün bozulması gerekmiştir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 2.bent gereğince davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 105.50 TL. temyiz harcının istek halinde iadesine, 2.10.2012 gününde oybirliğiyle karar verildi.
