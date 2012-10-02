@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20679 E. , 2012/20457 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 825,42 TL maddi ve 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1 Haziran 2005 tarihinde yürürlüğe giren 5320 sayılı CMK’nun Yürürlük ve Uygulama Şekli Hakkındaki Yasa’nın, 18. maddesi ile 07.05.1964 gün ve 466 sayılı Yasa Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkındaki Yasa yürürlükten kaldırılmış ve 5271 sayılı CMK.nun Yedinci Bölümünde, Koruma Tedbirleri Nedeniyle Tazminat ana başlığı altında, 141 ilâ 144. maddelerinde, tazminat isteme koşulları ve sonuçları yeniden kapsamlı bir şekilde düzenlenmiş ise de, 5320 sayılı Yasanın 6. maddesindeki Ceza Muhakemesi Kanununun 141 ilâ 144. madde hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağı bu tarihten önceki işlemler hakkında ise, 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanmasına devam olunacağının belirtilmiş olması, davacının tazminat talebinin 466 sayılı Kanuna göre yapılması, bu kanuna göre dosya üzerinden inceleme yapılabileceğinin belirlenmesi ve bu suretle Cumhuriyet savcısının yazılı görüşü alındığından ayrıca karara görüldü işlemi de yapıldığının anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davacı vekili ve davalı vekilinin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 02.10.2012 gününde oy birliğiyle karar verildi.
