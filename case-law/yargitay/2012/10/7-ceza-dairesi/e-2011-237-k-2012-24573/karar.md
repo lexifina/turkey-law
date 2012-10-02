@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/237 E. , 2012/24573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gerek iddianamede bahsedilen İğdır C. Başsavcılığının 2003/1841 hazırlık, 2003/80 yetkisizlik karar sayılı dosyası ile benzer dosyalarda bulunan Iğdır Cumhuriyet Başsavcılığının 21.02.2003 gün ve 2002/1802 hazırlık, 2003/41 yetkisizlik karar sayılı yetkisizlik kararında, Iğdır'da bulunan ve sanıklara ait şirkete fatura düzenleyen firmaların da içinde bulunduğu şirketlerin, gerçekte Türkiye'nin diğer bölgelerinden yurda sokulan kaçak akaryakıtın smır ticareti kapsamında Nahcıvan'dan İğdır'a getirilen akaryakıtmış gibi gösterilerek yasal statü kazandırılması amacıyla sahte fatura, irsaliye ve TSE uygunluk belgeleri düzenledikleri, bu şirketlerin bir kısmının Iğdır Valiliğince verilen mazot alım satım belgesinin bulunmadığı, suç yerinin motorinin satıldığı veya tüketildiği yer olması, ayrıca sahte olarak düzenlenen fatura ve evrakın kullanılmasında da suçun bu belgelerin kullanılmasıyla tamamlanacağı gerekçesiyle anılan şirketlerin Türkiye'nin 80 İlinde bulunan şirket ve kişilere düzenledikleri belge ve akaryakıt kaçakçılığı yönünden 80 İl Cumhuriyet Başsavcılığına yetkisizlik kararları verildiği belirtilmektedir.
+Buna göre sanıklara ait şirkete akaryakıt satış faturası ve irsaliyesi düzenleyen firmaların yetkilileri hakkında açılan dava veya davaların araştırılıp gerekirse birleştirilmeleri, suçun sübutu halinde teşekkül halinde kaçakçılık suçunun oluşup oluşmayacağı da düşünülerek sonucuna göre sanıkların hukuki durumunun, değerlendirilmesi gerekirken, eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 02.10.2012 günü oybirliğiyle karar verildi.
