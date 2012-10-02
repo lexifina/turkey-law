@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2012/281 E. , 2012/9683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın ... Karacahmet Köyü'nde zirai sulamada kullandığı elektriğin 09/11/2007 tarihinde kesilerek elektrik sayacının pano kapağından mühürlendiği, 07/06/2008 tarihinde yapılan kontrolde sanığın mührü bozarak elektrik kullanımına devam ettiğinin tespit edildiği, sanığın mührü bozduğu ikrarında bulunduğu ilgili tutanaklar, sanık savunması ve tüm dosya kapsamından anlaşılmakla yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere ve mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 203. maddesinde mühür bozma eylemi için hapis cezası ile adli para cezası seçenek yaptırım olarak öngörüldüğü halde, adli sicil kaydı bulunmayan sanık hakkında neden hapis cezasının tercih edildiğinin denetime olanak verecek bir şekilde gerekçeleri gösterilmek suretiyle açıklanmaması,
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği ve işleniş biçimine ve doğurduğu sonuçlara göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun topluma karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği somut bir zarardan söz edilemeyeceğinden ve erteleme kurumuna nazaran sanığın daha lehine sonuç doğurması nedeniyle hükmün açıklanmasının geri bırakılması kurumunun erteleme kurumundan önce değerlendirilmesi gerektiği gözetilmeden, yasal koşulları, suçun özelliği de değerlendirilerek irdelenmeden, sanığın sabıkası ve duruşma tutanaklarına yansımış olumsuzluğu bulunmadığı halde sanığın borcunu ödemediğinden bahisle yasal olmayan ve yetersiz gerekçeyle anılan maddenin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş bulunduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02/10/2012 tarihinde oybirliğiyle karar verildi.
