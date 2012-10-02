@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2012/16933 E. , 2012/20415 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Beraat
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Değişik zamanlarda farklı yayın organlarında magazin içerikli haberleri yapılmış olan ses sanatçısı katılanın, kendisi gibi ses sanatçısı olan biriyle, bir yurt dışı turnesinde bulundukları sırada, hava alanında, ... içerisinde ve otel odasında, kamera ile kaydedilen görüntülerinden oluşturulan ve evinin kilitli olmayan çekmecesinde sakladığı CD'nin, bir dönem arkadaşlık ilişkisi yaşadığı sanık tarafından gizlice ele geçirilerek, kopyası alınıp, çoğaltıldıktan sonra, Uçankuş Medya Yayıncılık Hizmetleri adlı şirkete verildiği ve özel hayatına ilişkin söz konusu görüntülerin tamamının, 14.05.2007 tarihinde ulusal yayın yapan bir televizyon kanalında, “Pazar Keyfi” adlı programda, rızası olmaksızın yayınlandığı iddiasına konu olayda, yapılan yargılama sonucunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sübuta, delil takdirinde hataya düşüldüğüne ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 223/9 maddesi de nazara alınarak, hükmün isteme uygun olarak ONANMASINA, 02.10.2012 tarihinde oybirliğiyle karar verildi.
