@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12281 E. , 2012/9314 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve kurulan hükmün açıklanmasının geri bırakılmasına dair Isparta 1. Asliye Ceza Mahkemesinden verilen 10.02.2011 gün 2010/578 Esas, 2011/58 Karar sayılı hükme sanık tarafından yapılan itiraz üzerine, Isparta Ağır Ceza Mahkemesinden verilen 22.02.2011 gün ve 2011/309 Değişik iş nolu itirazın reddine dair kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında CMK.nın 231/5. maddesine göre verilen hükmün açıklanmasının geri bırakılmasına dair karara vaki itiraz üzerine merciince itirazın reddine ilişkin olarak verilen kararın, kesin olup temyiz yeteneği bulunmaması nedeniyle, sanığın temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 02.10.2012 tarihinde oybirliğiyle karar verildi.
