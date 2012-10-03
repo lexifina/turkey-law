@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2012/28793 E. , 2012/32862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Dairemizin 27.06.2012 tarih 2010/8914 Esas, 2012/27319 Karar Sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 29.08.2012 tarih 4 - 2008/169132 sayılı itiraznamesi ile “sanığa duruşmada sabıka kaydı okunduğu ve sanık tarafından kabul edildiğinden TCK'nin 58. maddesinin uygulanabilmesi için ek savunma hakkı tanınmasına gerek bulunmadığı belirtilmek suretiyle, Dairemizce sanık hakkındaki tehdit suçundan verilen bozma ilamının kaldırılması ve düzeltilerek onama kararının verilmesi talebiyle Yüksek Yargıtay Ceza Genel Kuruluna dosyanın gönderilmesinden sonra 05.07.2012 tarih ve 6352 sayılı Yasanın 99. maddesiyle ile 5271 sayılı CMK'nin 308. maddesine eklenen 2 ve 3. bentler ile aynı yasanın geçici 5. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli hakkındaki Kanuna eklenen geçici 5. madde hükmü uyarınca Yüksek Yargıtay Ceza Genel kurulunca henüz karara bağlanmayan dosyanın itirazen incelenmek üzere Dairemize gönderilmesi üzerine yapılan incelemede;
+Gereği görüşülüp düşünüldü:
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması ilam ve itirazın kapsamıyla uyumlu olmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 29.08.2012 tarih 4 - 2008/169132 sayılı itiraz istemi bu hususta yerinde görülmemiş olduğundan itirazın reddi ile 5271 sayılı CMK’nin 308/2. fıkrası uyarınca Dairemizin 27.06.2012 tarih 2010/8914 Esas, 2012/27319 Karar Sayılı bozma kararı ile ilgili itirazın incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 03/10/2012 gününde oybirliğiyle karar verildi.
