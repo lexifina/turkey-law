@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9746 E. , 2012/9746 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak suçundan sanık Diyaeddin Tan'ın yapılan yargılanması sırasında; ... 5. Çocuk Mahkemesiyle ... 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre dosya gönderme formu içeriğindeki dosya ile ekli dosyanın farklı olduğu, dairemize gönderilen dosya ile ilgili olarak Yargıtay Cumhuriyet Başsavcılığının tebliğname içeriğinin dosya içeriği ile uyumlu olmadığı anlaşılmakla; gereği için incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
