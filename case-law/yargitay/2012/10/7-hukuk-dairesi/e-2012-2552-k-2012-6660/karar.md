@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2552 E. , 2012/6660 K.
+
+"İçtihat Metni" 1-Akhisar Sulh Hukuk Mahkemesinin 2009/1736 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının ilgili mahkemeden getirtilerek dosya içerisine konulması,
+2-Dava konusu muhdesatın üzerinde bulunduğu 28 ada 161 parsel sayılı taşınmazın maliklerinden ... ile ...'nün verasete esas teşkil edecek şekilde aile nüfus kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilmesi ya da adı geçenlere ait mirasçılık belgesinin taraflardan temini ile evraka eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.10.2012 gününde oybirliği ile karar verildi.
