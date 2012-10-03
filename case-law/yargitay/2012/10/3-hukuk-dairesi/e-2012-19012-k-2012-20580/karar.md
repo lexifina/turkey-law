@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/19012 E. , 2012/20580 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kira parasının tespiti davasına dair ...2.Sulh Hukuk Mahkemesinden verilen 13/12/2011 günlü ve 2010/812 E.- 2011/1516 K. sayılı hükmün Onanması hakkında dairece verilen 29/05/2012 günlü ve 2012/7274 E.- 2012/13641 K. sayılı ilama karşı davacı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, kira parasının tespiti istemine ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir.HUMK’ nun 440/III-2.maddesi uyarınca; Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8. maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine 03/10/2012 gününde oybirliğiyle karar verildi.
