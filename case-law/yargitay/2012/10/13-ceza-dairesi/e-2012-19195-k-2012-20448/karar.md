@@ -1,0 +1,5 @@
+(Kapatılan)13. Ceza Dairesi 2012/19195 E. , 2012/20448 K.
+
+"İçtihat Metni"Yargıtay C.Başsavcılığının 11.09.2012 gün ve 2012/219269 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 18.01.2012 tarih ve 2011/16783-2012/913 karar sayılı onama kararı kaldırılarak yeniden yapılan incelemede;
+Suç tarihi itibariyle 15-18 yaş grubunda bulunan sanıklar hakkında hükmedilen para cezalarının ödenmemesi halinde, hapse çevrilmeyeceği gözetilmeyerek 5275 sayılı Yasanın 106/4. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “ödenmeyen adli para cezasının hapse çevrilmesine” ilişkin bölüm çıkarılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.10.2012 tarihinde oy birliğiyle karar verildi.
