@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/12492 E. , 2012/42612 K.
+
+"İçtihat Metni"
+
+Mala zarar verme suçundan sanık ... (Kara)'nın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62/1 ve 52/2. maddeleri gereğince 2.000 Türk lirası adlî para cezası ile cezalandırılmasına dair Sincan 1. Asliye Ceza Mahkemesinin 03/05/2012 tarihli ve 2011/759 esas, 2012/377 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 27.07.2012 gün ve 2012/12481/44667 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 16.08.2012 gün ve 2012/211016 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanık ... (...) ile müşteki ...'nın suç tarihi olan 13/06/2011 tarihinde resmen evli oldukları, 5237 sayılı Türk Ceza Kanunu'nun 167/1-a.maddesi uyarınca mala zarar verme suçunun esler zararına olarak islenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmayacağının belirtilmesi karşısında sanık hakkında ceza verilmesine yer olmadığına dair karar verilmesi gerekirken, yazılı şekilde mahkûmiyet kararı verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden Sincan 1. Asliye Ceza Mahkemesinin 03.05.2012 tarih ve 2011/759 esas -2012/377 sayılı kararının CMK.nun 309.maddesi uyarınca BOZULMASINA, 5237 sayılı TCK.nun 167/1-a maddesi ve 5271 sayılı CMKnın 223/4-b maddeleri gereğince hükümlü hakkında cezaya hükmolunmamasına bu nedenle verilen cezanın KALDIRILMASINA, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03.10.2012 gününde oybirliğiyle karar verildi.
