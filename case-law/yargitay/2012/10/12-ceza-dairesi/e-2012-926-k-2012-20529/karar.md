@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/926 E. , 2012/20529 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1 ve 53/6. maddeleri uyarınca mahkumiyet.
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen delillere, gerekçeye, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve taktirine, incelenen dosya kapsamına göre; sanık müdafinin bilirkişi raporlarının ve kusurun hatalı olduğuna, hapis cezasının adli para cezasına çevrilmesi ve ertelenmesi ya da hükmün açıklanmasının geri bırakılması gerektiğine, katılan vekilinin de, eksik incelemeye, bilirkişi raporlarının ve kusurun hatalı olduğuna ilişkin sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Kaza tespit tutanağındaki veriler de dikkate alındığında, 10.12.2006 gecesi saat 18.30 sıralarında, sanığın yönetimindeki ... ile, yerleşim yeri dışında, bölünmüş yolda, İzmir istikametinden Uşak istikametine, yüksek hızla seyir halinde iken, olay mahalli Ürünköy kavşağına mevcut hızıyla girip, yolun sağından soluna doğru geçmeye çalışan ve geçişini tamamlamak üzere olan ölene, önlemsiz şekilde sağ banket üzerinde çarpması sonucu taksirle ölümüne sebebiyet verdiği olayda, mahkemece de olay bu şekilde kabul edilip, sanığa maktüleyle eşit kusur veren Karayolları Trafik Fen Heyeti raporu esas alınarak kurulduğu belirtilen hükümde, temel ceza belirlenirken sanığın kusur durumuna göre asgari sınırdan uzaklaşılarak ceza tayini gerektiğinin gözetilmemesi,
+Kabule göre de;
+Sanığın suçu işleyiş biçimi olumlu değerlendirilip temel ceza alt sınırdan tayin edildiği halde, TCK'nın 50. maddesinin uygulanmasına yer olmadığına karar verilirken aynı husus olumsuz olarak değerlendirilmek suretiyle çelişkiye düşülmesi,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, isteme uygun olarak BOZULMASINA, 03/10/2012 tarihinde oybirliğiyle karar verildi.
