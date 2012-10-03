@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/5291 E. , 2012/6638 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi dahili davalı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, hasımsız açılan mirasçılık belgesi verilmesi istemine ilişkindir.
+6100 Sayılı HMK'nun 6217 S.Y. ile değişik geçici 3/2 maddesi gereğince “Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur.” HMUK'nun 437. maddesi gereğince Sulh Hukuk Mahkemesince verilen kararlarda temyiz süresi hükmün tebliğinden itibaren 8 gündür.
+Somut olayda hüküm temyiz isteminde bulunan davalılar vekiline 09.02.2012 tarihinde tebliğ olunmuş, temyiz dilekçesi sekiz günlük yasal süre geçtikten sonra 20.02.2012 tarihinde verilmiş olduğundan 6100 sayılı HMK'na 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 432/4.maddesi ve 01.06.1990 gün 1989/3,1990/4 sayılı İçtihadı Birleştirme Kararı gereğince temyiz isteminin REDDİNE, 03.10.2012 tarihinde oybirliğiyle karar verildi.
