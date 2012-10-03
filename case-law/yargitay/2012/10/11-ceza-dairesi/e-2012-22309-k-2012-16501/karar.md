@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2012/22309 E. , 2012/16501 K.
+
+"İçtihat Metni"
+213 sayılı Yasaya muhalefet suçlarından sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Beyşehir Asliye Ceza Mahkemesince verilen 10.03.2009 gün 2006/309 Esas, 2009/72 Karar sayılı hükmün katılan vekili ile sanık tarafından temyizi üzerine Dairemizin 21.12.2011 gün 2011/11471-23825 Esas-Karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının vaki itirazı üzerine 05.07.2012 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Yasa’nın 99. maddesi ile değişik 5271 sayılı CMK.nun 308. maddesi uyarınca Yargıtay Ceza Genel Kurulunun 10.07.2012 gün 285-933 Esas-Karar sayılı gönderme kararı ile dosya dairemize gönderilmekle gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3 maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.10.2012 gününde oybirliğiyle karar verildi.
