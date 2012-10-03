@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/1934 E. , 2012/20618 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 32/1, 57/1-2. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanık hakkında ceza verilmesine yerolmadığına ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü sanığın müştekinin ikamet ettiği binanın zemin katında bulunan restorandaki böcekleri ilaçladıktan sonra, restoranın havalandırmasından sızan ilacın apartmanın dairelerine sızması üzerine, müştekinin basit tıbbi müdahale ile giderilebilecek derecede yaralanması ile sonuçlanan olayda, Adli Tıp Kurumu 4. İhtisas Kurulunun 30/06/2008 tarihli raporunda, sanığın, isnat edilen suçu işlediği esnada fiilin hukuki anlam ve sonuçlarını idrak etme ve bu fiil ile ilgili olarak davranışlarını yönlendirme yeteneğinin bulunmadığı, bu sebeple hakkında TCK'nın 32/1 ve TCK'nın 57. maddesinin tatbikinin gerektiğinin belirtilmesi üzerine mahkeme tarafından, sanık hakkında TCK'nın 32/1. maddesi gereğince ceza verilmesine yer olmadığına ve TCK'nın 57/1. maddesi gereğince yüksek güvenlikli sağlık kurumunda koruma ve tedavi amaçlı güvenlik tedbiri uygulanmasına karar verildiği ve bu kararın temyize tabi olduğu anlaşılmakla, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, atılı suçun kanuni unsurlarının oluşmadığına ve beraat kararı verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/10/2012 tarihinde oybirliğiyle karar verildi.
