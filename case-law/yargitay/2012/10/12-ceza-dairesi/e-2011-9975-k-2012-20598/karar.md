@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/9975 E. , 2012/20598 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-c maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'un Kaynarca ilçesi Kızılcaali köyünde kendi oturduğu evin bahçesinde suç tarihinde diğer sanık ...'ın kullandığı kepçe ile izinsiz olarak kazı yaptıklarından bahisle jandarma tarafından tutanak tutulmuş ise de, mahkemece olay yerinde yapılan keşifte, kazı işleminin yapıldığı yer olarak gösterilen tarlanın tamamının ekili olduğu, üzerinde ıspanak, lahana ve benzeri ürünler bulunduğunun tespit edildiği, dosya içerisinde mevcut bilirkişi raporuna göre, arazi ve çevresinin 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu kapsamında tesçil edilmiş sit alanları dışında olduğu, olay yeri incelemesinde de suç mahallinde aynı kanun çerçevesinde değerlendirilebilecek herhangi bir kültürel bulguya rastlanmadığı, dava konusu izinsiz kazı alanı ve çevresinde 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu kapsamında taşınır ve taşınmaz nitelikte herhangi bir kültür varlığının tespit edilemediğinin bildirildiği, sanıkların kepçe ile bahçede bulunan taşları temizlediklerine ilişkin aksi ispatlanamayan savunmaları karşısında suç kastı ile hareket etmedikleri değerlendirilmekle;
+Yapılan yargılama sonunda yüklenen suç açısından sanıkların kastının bulunmadığı, suç kastı ile hareket etmedikleri gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların cezalandırılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 03.10.2012 tarihinde oybirliğiyle karar verildi.
