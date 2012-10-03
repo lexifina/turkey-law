@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9814 E. , 2012/9760 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve Taşıt Kanununa aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ..... Sulh Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 19/06/2012 gün ve 2012/224 E. 2012/214 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
