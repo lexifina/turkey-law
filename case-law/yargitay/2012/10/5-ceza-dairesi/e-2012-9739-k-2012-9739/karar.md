@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9739 E. , 2012/9739 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar .... ve ...'nin yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 3. Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanık ... Müdafii Av.... tarafından 13/04/2011 havale tarihli dilekçesiyle itiraz edilmiş olduğu, bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
