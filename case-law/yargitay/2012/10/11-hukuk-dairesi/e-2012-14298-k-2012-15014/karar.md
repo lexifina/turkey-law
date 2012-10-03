@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/14298 E. , 2012/15014 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki uyuşmazlık, istihkak istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 12. Hukuk Dairesinin görevine girmektedir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 12. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 03.10.2012 tarihinde oybirliğiyle karar verildi.
