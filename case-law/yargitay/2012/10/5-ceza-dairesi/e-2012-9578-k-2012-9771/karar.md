@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9578 E. , 2012/9771 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar... (....) ... ve ...'ın yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi içeriğine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 28/09/2011 gün ve 2007/284 E. 2011/180 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
