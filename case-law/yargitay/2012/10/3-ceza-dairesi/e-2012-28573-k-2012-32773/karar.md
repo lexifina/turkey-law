@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2012/28573 E. , 2012/32773 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Dairemizin 19/10/2011 tarih ve 2009/12273 esas, 2011/14641 karar sayılı kararına karşı Yargıtay C.Başsavcılığı tarafından 10/07/2012 tarih ve 2007/276153 sayılı itiraznamesi ile, “Sanık hakkında dosyada sabıka kaydı bulunmamakta ise de Uyap ortamında alınan sabıka kaydına göre Şırnak Sulh Ceza Mahkemesi'nce 27.05.2003 tarihinde TCK'nin 491/ilk, 522, 59/2, 647 sayılı Kanun'un 4-6. maddelerinden verilip, 27.05.2003 tarihinde kesinleşen 237.250.000 TL para cezası bulunmakta olup para cezası ertelenmiştir. Sanığın ise 10/10/2001 tarihinde verilerek, 27/05/2003 tarihinde kesinleşen mahkumiyet hükmünün sabıkadan silinme koşulları oluşmadan 30/10/2006 tarihinde incelemeye konu yaralama suçunu işlediği anlaşılmaktdır. Tüm bu değerlendirmeler dikkate alındığında sanığın 5271 sayılı CMK'nin 5728 sayılı yasa ile değişik 6. fıkrasının (a) bendinde yer alan kasıtlı bir suçtan mahkum olmamış bulunması objektif şartını yerine getirmediği ve hakkında bu yönde uygulama yapılmasının mümkün bulunmadığı anlaşılmaktadır.Bozma kararının kaldırılarak... ” Yüksek Yargıtay Ceza Genel Kurulu'na dosyanın gönderilmesinden sonra 05/07/2012 tarih ve 6352 sayılı yasanın 99. maddesiyle ile 5271 sayılı CMK'nin 308. maddesine eklenen 2 ve 3. bentler ile aynı yasanın geçici 5. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli hakkındaki Kanun'a eklenen geçici 5. madde hükmü uyarınca Yüksek Yargıtay Ceza Genel Kurulu'nca henüz karara bağlanmayan dosyanın itirazen incelenmek üzere dairemize gönderilmesi üzerine yapılan temyiz incelemesinde;
+Gereği görüşülüp düşünüldü:
+1- Yerinde görülen Yargıtay Cumhuriyet Başsavcılığı'nın itirazının KABULÜNE,
+2- Dairemizin 19.10.2011 tarih 2009/12273 esas, 2011/14641 karar sayılı kararının KALDIRILMASINA,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 03.10.2012 gününde oybirliğiyle karar verildi.
