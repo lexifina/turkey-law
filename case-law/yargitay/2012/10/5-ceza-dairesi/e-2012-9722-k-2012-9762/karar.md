@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9722 E. , 2012/9762 K.
+
+"İçtihat Metni"2911 sayılı Kanuna aykırılık ve terör örgütü adına suç işlemek suçlarından sanık ...'nin yapılan yargılanması sırasında; ... Çocuk Ağır Ceza Mahkemesiyle ... 1. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Çocuk Mahkemesinin 06/01/2011 gün ve 2010/669 E. 2011/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
