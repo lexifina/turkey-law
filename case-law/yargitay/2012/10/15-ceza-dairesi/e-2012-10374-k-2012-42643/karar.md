@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/10374 E. , 2012/42643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kavgada silah boşaltmak
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Mala zarar verme suçundan kurulan mahkumiyet hükmü zorunlu müdafiinin yüzüne karşı verilmiş olup, sanığın müdafii atandığından haberi olmadığı bu nedenle temyiz süresinin gerekçeli kararın sanığa tebliğ edildiği 20.07.2010 tarihinde başladığı ve 26. 07.2010 tarihli temyiz başvurusunun süresinde olduğu kabul edildiğinden tebliğnamedeki red düşüncesine katılınmayarak yapılan incelemede;
+Sanığa yüklenen mala zarar verme suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK’ nun 102/4. maddesinde öngörülen 7 yıl 6 aylık dava zamanaşımının, suç tarihi olan 13.08.2004 tarihinden inceleme tarihine kadar gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’ un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nun 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+2-Kavgada silah boşaltmak suçundan tesis edilen hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşıldığından 5271 Sayılı CMK'un 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12.maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 Sayılı CMK'un 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay C.Başsavcılığına GÖNDERİLMESİNE, 03.10.2012 tarihinde oybirliğiyle karar verildi.
