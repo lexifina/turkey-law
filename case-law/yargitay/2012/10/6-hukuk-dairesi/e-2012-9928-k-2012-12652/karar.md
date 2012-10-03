@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/9928 E. , 2012/12652 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlu tarafından yasal süresinde itiraz edilmemesi nedeniyle takibin kesinleşmesi üzerine davacı alacaklı icra mahkemesine başvurarak taşınmazın tahliyesi isteminde bulunmuştur. Mahkemece istemin reddine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+Dosya içinde bulunan icra dosyasının incelenmesinden ödeme emrinin davalı borçluya 11/01/2012 tarihinde tebliğ edildiği, ödeme emrinde 30 günlük ödeme süresinin verilmediği anlaşılmaktadır. ...nun 269/1. maddesi göndermesi ile Borçlar Kanunu'nun 260. maddesi gereğince yasal ödeme süresi olan otuz günlük sürenin borçluya verilmemesi durumunda tahliye istenemez ve bu ödeme emrinin geçerli bir ödeme emri olduğu kabul edilemez. Mahkemece bu gerekçe ile tahliye isteminin reddine karar verilmesi gerekirken, borcun ödenmiş olduğu gerekçesiyle davanın reddine karar verilmesi doğru değil ise de, bu yanlışlığın giderilmesi için kararın bozulup yeniden yargılama yapılmasında yarar görülmediğinden kararın değiştirilmiş bu gerekçe ile DÜZELTİLEREK ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 03.10.2012 tarihinde oybirliğiyle karar verildi.
