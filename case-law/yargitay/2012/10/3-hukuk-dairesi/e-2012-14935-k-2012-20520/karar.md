@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/14935 E. , 2012/20520 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 11.500,00 TL'nin 15.04.2006 tarihinden itibaren yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Dava, harici araç satışı nedeniyle sebepsiz zenginleşmeye dayanan iade davasıdır. BK. nun 101. maddesi uyarınca; davalının dava tarihinden önce temerrüde düşürüldüğü iddia ve ispat edilmediğinden, sebepsiz zenginleşmeden kaynaklanan alacağa dava tarihinden itibaren faize hükmedilmesi gerekirken, alacağın ödendiği tarihten itibaren faize hükmedilmesi doğru görülmemiştir. Ancak, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden bu yöne ilişkin temyiz itirazlarının kabulü ile hükümdeki ''...15.04.2006 tarihinden ....'' ibaresinin karar metninden çıkartılarak yerine "...dava tarihinden itibaren..” ifadesinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 512.30 TL bakiye temyiz harcının temyiz edene yükletilmesine, 03.10.2012 tarihinde oybirliği ile karar verildi.
