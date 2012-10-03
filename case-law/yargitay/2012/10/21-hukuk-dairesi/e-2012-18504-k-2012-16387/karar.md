@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2012/18504 E. , 2012/16387 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+:2-...
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin iş bölümü alanı, 9.2.2011 gün ve 6110 sayılı Yasa'nın 8.maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14.maddesi gereğince Yargıtay Büyük Genel Kurulu'nun 9.2.2012 gün ve 2012/1 sayılı kararı ile belirlenmiştir.
+İş mahkemesinden verilen İnceleme konusu karar, Hizmet sözleşmesinden doğan alacağın tahsiline yönelik yapılan icra takibine itirazın iptaline ilişkin olup belirgin şekilde Dairemizin iş bölümü alanı dışında bulunmakta ve niteliği bakımından Yargıtay 9. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 9. Hukuk Dairesine GÖNDERİLMESİNE, 03.10.2012 gününde oybirliği ile karar verildi.
