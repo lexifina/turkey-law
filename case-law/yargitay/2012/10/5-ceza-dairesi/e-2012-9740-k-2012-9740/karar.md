@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9740 E. , 2012/9740 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 2. Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanık ... tarafından 12/07/2011 havale tarihli dilekçesiyle itiraz edilmiş olduğu, bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
