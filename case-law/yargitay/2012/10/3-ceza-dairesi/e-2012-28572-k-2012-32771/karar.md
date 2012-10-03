@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2012/28572 E. , 2012/32771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Dairemizin 18/01/2011 tarih ve 2009/17179 Esas, 2012/1548 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 10/07/2012 tarih 2007/271337 sayılı itiraznamesi ile, “CMK'nin değişik 231/6-a. maddesinde, hükmün açıklanmasının geri bırakılması kararı verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması şartına yer verilmiştir. Sanığın en lehine olan, 4778 sayılı Kanun'un 31. maddesi ile değişik 3682 sayılı Adli Sicil Kanunu'nun 8. maddesi uyarınca, sanığın adli sicil kaydında yer alan hırsızlık, dolandırıcılık, sahtecilik suçlarının kayıttan silinmeleri infaz tarihinden itibaren 10 yıl geçmesi ile mümkün olacaktır. Sanığa ilişkin adli sicil kayıtları incelendiğinde, sanığın sahtecilik suçu nedeniyle aldığı cezanın 11/08/2000 tarihinde yerine getirildiği anlaşılmaktadır. Bu mahkumiyetin kayıttan silinebilmesi için yerine getirme tarihinden itibaren 10 yıllık sürenin geçmesi gereklidir. İncelemesi yapılan dosyadaki suç tarihi itibari ile, sanığın henüz kayıttan silinme şartları taşımayan mahkumiyet kaydı bulunmaktadır. Bu durumda sanık hakkında CMK' nin 231/5. maddesinin uygulanma alanı bulunmamaktadır... ” Yüksek Yargıtay Ceza Genel Kurulu'na dosyanın gönderilmesinden sonra 05/07/2012 tarih ve 6352 sayılı Yasanın 99. maddesiyle ile 5271 sayılı CMK'nin 308. maddesine eklenen 2 ve 3. bentler ile aynı yasanın geçici 5. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli hakkındaki Kanun'a eklenen Geçici 5. madde hükmü uyarınca Yüksek Yargıtay Ceza Genel Kurulu'nca henüz karara bağlanmayan dosyanın itirazen incelenmek üzere dairemize gönderilmesi üzerine yapılan temyiz incelemesinde;
+Gereği görüşülüp düşünüldü:
+1) Yerinde görülen Yargıtay Cumhuriyet Başsavcılığı'nın itirazının KABULÜNE,
+2) Dairemizin 18/01/2012 tarih 2009/17179 esas, 2012/1548 karar sayılı kararının KALDIRILMASINA,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 03/10/2012 gününde oybirliğiyle karar verildi.
