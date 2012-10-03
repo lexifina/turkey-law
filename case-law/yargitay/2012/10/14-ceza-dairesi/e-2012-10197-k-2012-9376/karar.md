@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/10197 E. , 2012/9376 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanık ... ,'nın yapılan yargılaması sonunda; atılı suçlardan beraatine dair Tekirdağ Çocuk Mahkemesinden verilen 26.01.2011 gün ve 2008/69 Esas, 2011/16 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama aşamasında, davaya konu yaralama eyleminin mağdure ...,'dan zorla senet almak maksadıyla işlendiği iddia edilmiş olmasına göre, fiilin sübutu halinde eylemin senet yağması suçunu oluşturabileceği gözetilerek bu ve buna bağlı olarak kişiyi hürriyetinden yoksun kılma suçlarına ait davaya bakma, delilleri tayin ve takdiri ile suç vasfını belirleme görevinin üst dereceli ağır ceza mahkemesine ait olduğu düşünülerek 5235 sayılı Kanunun 11, 12 ve CMK.nın 4. maddeleri uyarınca görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.10.2012 tarihinde oybirliğiyle karar verildi.
