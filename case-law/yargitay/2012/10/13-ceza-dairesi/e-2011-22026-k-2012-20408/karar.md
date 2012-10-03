@@ -1,0 +1,16 @@
+(Kapatılan)13. Ceza Dairesi 2011/22026 E. , 2012/20408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bina içerisinde muhafaza olunan eşya hakkında hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanıklar hakkında hırsızlık ve geceleyin işyeri dokunulmazlığını bozma suçları ile sanık ... hakkındaki mala zarar verme suçları bakımından yapılan incelemede;
+Birden fazla kişi ile birlikte geceleyin işyeri dokunulmazlığını ihlal eden sanıklar hakkında TCK'nın 119/1-c maddesinden artırım yapılmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık ...'ın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle mala zarar verme suçları açısından ve sanıklar hakkındaki geceleyin işyeri dokunulmazlığını bozma suçları bakımından da Ceza Genel Kurulu'nun 04.03.2008 tarih ve 647/43 ile 23.03.2004 tarih ve 41/70 sayılı kararlarında da belirtildiği üzere; TCK'nın 119/1-c maddesinin uygulanmamış olması sebebiyle sanıklara hükmolunan cezalar CMK'nın 231/5-14. maddesindeki hükmün açıklanmasının geri bırakılması müessesesinin uygulanabilirlik sınırları içerisine girmiş ise de; sanıkların sabit kabul edilen eylemine uyan asıl cezalarına bir kat arttırım yapılmak suretiyle 3 yıl olarak belirleneceğinden ve aksi hal sanığın; önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasını sağlayacak, sanığa daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacağından, hükmolunması gereken ceza miktarı itibariyle, CMK'nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına olanak bulunmadığı anlaşılmıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA,
+B-Sanık ... hakkındaki mala zarar verme suçları bakımından yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesi uyarınca ve bu maddenin 6.fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de gözetilerek; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 03.10.2012 gününde oybirliğiyle karar verildi.
