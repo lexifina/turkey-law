@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9839 E. , 2012/9784 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 3. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği ... İlçesinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2012 tarihinde oybirliğiyle karar verildi.
