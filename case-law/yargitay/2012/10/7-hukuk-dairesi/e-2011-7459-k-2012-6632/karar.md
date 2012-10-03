@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2011/7459 E. , 2012/6632 K.
+
+"İçtihat Metni" Dava konusu taşınmaza komşu 1838 ve 1839 parsel sayılı taşınmazlar hakkında görülen Kadastro Mahkemesinin 1992/145 Esas- 1996/13 karar sayılı ve 1994/139 Esas- 1997/121 karar sayılı dava dosyalarının getirtilerek dosyaya konulması, dosyanın geçirdiği safahat dikkate alınarak dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin en kısa sürede eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.10.2012 gününde oybirliği ile karar verildi.
