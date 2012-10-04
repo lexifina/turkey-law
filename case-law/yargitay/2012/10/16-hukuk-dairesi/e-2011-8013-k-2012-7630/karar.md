@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2011/8013 E. , 2012/7630 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Dedeler köyü kadastro çalışma alanı içinde kalan 101 ada 31, 32, 33, 34, 35, 36, 39, 40, 41, 42, 43 ve 44, 104 ada 2, 108 ada 61, 62 ve 77, 114 ada 5 ve 22, 115 ada 15 parsel sayılı 2649.90, 2649.92 (32,33 ve 34), 2649.91 (35 ve 36), 4357.44 (39, 40, 41, 42, 43 ve 44), 5664.14, 2259.47, 2729.19, 37548.43, 69727.51, 40054.92 ve 2402.39 metrekare yüzölçümündeki taşınmazlar, toprak tevzii çalışması sonucu oluşan tapu kaydı nedeni ile davalı Hazine adına tespit edilmiştir. Davacılar ... ve müşterekleri tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile eşit paylarla davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.10.2012 gününde oybirliği ile karar verildi.
