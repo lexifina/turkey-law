@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7481 E. , 2012/14288 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın ... AŞ., ...,..., ...AŞ., ..., ... AŞ. ve ... haklarında mahkemenin kararı kesinleşmiş olduğundan, yeniden hüküm kurulmasına yer olmadığına, diğer davalılar yönünden davanın kabulüne yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.Altınay Atay gelmiş, diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dosya içerisinde bulunan 26.12.2011 tarihli dilekçe ile borçlusu ... AŞ., ... AŞ., ... ve ... vekillerinin İstanbul 2.İcra Müdürlüğüne verdikleri dilekçe ile dava konusu 2001/19800 esas sayılı icra dosyasına yapılan itirazların geri alındığı ve takip konusu borcun kabul edildiğini belirttiklerinden bu davalılar yönünden verilen dilekçe içeriği değerlendirilerek bir hüküm kurulması gerekirken bu yön gözden kaçırılarak anılan davalılar yönünden yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün davacı yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900.00.-TL. duruşma vekalet ücretinin davalılardan alınarak davacıya ödenmesine, peşin harcın istek halinde iadesine, 04.10.2012 gününde oybirliğiyle karar verildi.
