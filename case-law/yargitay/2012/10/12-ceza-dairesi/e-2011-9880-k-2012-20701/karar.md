@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/9880 E. , 2012/20701 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-c maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin, ... uzmanlarınca durumun tespit edildiği tarihten farklı şekilde “24/01/2008” olarak gösterilmesi, mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Türkiye Kömür İşletmeleri Kurumu S. S. Güney Ege Linyitleri İşletmesi Müessese Müdürlüğü tarafından düzenlenen kömür çıkarma ihalesini, sanığın görev yaptığı Öz-Eser firmasının kazandığı ve hazırlanan proje çerçevesinde ihale konusu işe başlandığı, sanığın şantiye şefi olarak çalıştığı bu işte çalışma sırasında oluşan hafriyatın bir kısmının 1. derece arkeolojik sit alanına boşaltıldığı, bununla birlikte sanığın, işin asıl sahibinin adı geçen Müessese Müdürlüğü olduğu ve bu kurum tarafından projede hafriyat boşaltma yeri olarak gösterilen alana toprak yığımı yapıldığına dair savunması ile müze uzmanlarınca 24/11/2008 tarihinde yapılan kontrolde, 1. derece arkeolojik sit alanına dökülen toprak ve molozların geri alındığının, bu çalışma esnasında 1. derece arkeolojik sit alanına herhangi bir fiziki müdahalenin söz konusu olmadığının belirtilmesi karşısında, mahkemece sanığın suç işleme kastı ile hareket etmediği gerekçesiyle beraatine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın kastının bulunmadığı, işletme projesinde belirtilen hafriyat alanına dökülen malzemenin sit alanına kaymasında sanığın kastının mevcut olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 04/10/2012 tarihinde oybirliğiyle karar verildi.
