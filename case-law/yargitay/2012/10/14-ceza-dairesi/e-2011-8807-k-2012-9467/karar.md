@@ -1,0 +1,5 @@
+14. Ceza Dairesi 2011/8807 E. , 2012/9467 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Bozüyük Asliye Ceza Mahkemesinden verilen 27.11.2008 gün ve 2006/245 Esas, 2008/327 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmün, duruşmada şikâyetçi olduğunu beyan ederek katılanlığına karar verilen ...’a tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından, varsa eklenmesi, aksi halde anılan tebligat noksanlığının giderilmesi ve ayrıca Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ekli tebliğnamenin, katılanlardan ...,'ye tebliği ile tebellüğ belgeleriyle verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.10.2012 tarihinde oybirliğiyle karar verildi.
