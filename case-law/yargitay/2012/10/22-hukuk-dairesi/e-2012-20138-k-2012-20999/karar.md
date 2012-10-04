@@ -1,0 +1,22 @@
+(Kapatılan)22. Hukuk Dairesi 2012/20138 E. , 2012/20999 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yılılk izin, fazla mesai, ulusal bayram genel tatil ile kullandırılmayan iş arama izni parası alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi iş sözleşmesinin haksız feshedildiğini ileri sürerek kıdem ve ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, kullandırılmayan iş arama izni parasına ilişkin alacağının ödetilmesini talep etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece isteklerin kısmen kabulüne karar verilmiştir.
+Hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine karar verilmiştir.
+2-Taraflar arasında olan uyuşmazlık davacı işçinin ulusal ve genel tatil günlerinde çalışıp çalışmadığı fazla mesai yapıp yapmadığı fazla mesai yapmış ve sözü edilen günlerde çalışmış ise bu çalışmalarına ilişin ücretlerin ödenip ödenmediği yönlerine ilişkindir.
+
+Ulusal bayram ve genel tatil günlerinde çalışma iddiasıyla fazla mesai yaptığını ve sözü edilen günlerde çalıştığın ispat yükü işçiye çalışma olgusunun ispatlanması halinde ücretlerinin ödendiğini ispat yükü ise işverene düşmektedir.
+Fazla çalışma ile ulusal bayram ve genel tatil günlerinde çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri yazışmaları delil niteliğindedir. Ancak fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların tanık beyanlarıyla sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalarda bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda, hükme esas alınan bilirkişi raporunda fazla mesai konusunda hesap yapılırken davacı ile birlikte işten çıkarılan ve menfaat birliktelikleri olan tanık anlatımları dikkate alınmıştır. Mahkemece fazla çalışma konusunda sadece bu iki tanık anlatımına dayanılarak hüküm kurulması hatalıdır. Oysa çalışmanın geçtiği yer resmi kuruma ait olup alt işverene verilen işi ihale ile alan firmalardaki tüm çalışma süresine ait bordrolar ve eğer banka hesabına ücret ödemesi yapılıyorsa bunlara ilişkin ekstreler getirtilmelidir. Ayrıca işyerinde yapılan çalışmalara ilişkin görev tanımları, işyerine giriş ve çıkışları gösteren kayıtlar ile puataj belgeleri dosya arasına alınmalı, işyerinde kaç personel çalıştığı, bunların sözü edilen işyerinde haftada kaç gün, kaç saat çalıştıkları, ve çalışmaların ne şekilde gerçekleştirildiği, işçilerin tümü için aynı saatlerde mi yoksa nöbet usulüne göre mi çalışmalar yapıldığı belirlenip tüm deliller birlikte değerlendirilerek gerekirse işyerinde uzman bilirkişi aracılığıyla keşif yapılarak fazla mesai, genel ve hafta tatili günlerinde çalışmasının olup olmadığı araştırılıp belirlenmelidir. Mahkemece yazılı şekilde eksik inceleme ile karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 04.10.2012 gününde oybirliğiyle karar verildi.
