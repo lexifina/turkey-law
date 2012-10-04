@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7981 E. , 2012/6708 K.
+
+"İçtihat Metni" Dava, kurum zararının giderilmesi istemine ilişkin olup, davalıların çoğunluğu davacı kurumun atama tasarrufu ile görevlendirdiği görevlilerdir. Temyiz istemi kurum görevlilerini de kapsamaktadır.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 04.10.2012 tarihinde oybirliğiyle karar verildi.
