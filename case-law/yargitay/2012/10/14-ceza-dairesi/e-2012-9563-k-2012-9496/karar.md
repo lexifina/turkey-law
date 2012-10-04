@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9563 E. , 2012/9496 K.
+
+"İçtihat Metni"
+Hayasızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Gebze 2. Sulh Ceza Mahkemesinden verilen 25.05.2011 gün ve 2010/616 Esas, 2011/531 Karar sayılı hükme yönelik temyiz talebinin reddine dair aynı Mahkemenin 22.12.2011 tarihli Ek Kararının süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü;
+492 sayılı Harçlar Kanununun 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 13. maddesi ile değişik (1) sayılı tarifesinde belirlenen temyiz harcının süresi içinde yatırılmadığından, gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 04.10.2012 tarihinde oybirliğiyle karar verildi.
