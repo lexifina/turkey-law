@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2011/7676 E. , 2012/7628 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü kadastro çalışma alanı içinde kalan 136 ada 31 parsel sayılı 928.39 metrekare yüzölçümündeki taşınmaz, ırmak yatağı niteliği ile davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyada toplanan delillere göre taşınmazın kıyı kenar çizgisi dışında olup özel mülkiyete konu olabilecek nitelikte olduğu anlaşılmaktadır. Ancak 3402 sayılı Kadastro Kanunu'nun 14. ve 17. maddelerindeki koşulların davacı taraf yararına gerçekleşip gerçekleşmediği konusunda yapılan araştırma hüküm kurmaya yeterli değildir. Sağlıklı sonuca varılabilmesi için mahallinde yeniden keşif yapılarak 3 kişilik ziraat mühendislerinden oluşan bilirkişi kurulundan dosyadaki tüm raporlar da değerlendirilmek sureti ile taşınmazın imar ve ihyasının hangi tarihte tamamlandığı hususunda rapor alınmalı, bu konuda tanıklar yeniden dinlenilmek sureti ile hangi tarihten itibaren zilyetliğin sürdürüldüğü kesin olarak belirlenmeli, zilyedin iradesi dışında ve geçici olarak meydana gelen nedenlerin (sel, su baskını, yangın ve benzeri gibi) iktisaba engel olmayacağı göz önünde bulundurulmalı, aynı nedenle açılan ve Yargıtay’dan geçerek kesinleşen bitişik ve çevre parsellerdeki uygulama da göz önünde bulundurulmalı, komşu parsel tutanak ve dayanakları yerine uygulanmalı, teknik bilirkişilere keşfi takibe imkan verir kroki düzenlettirilmeli, bundan sonra toplanan tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir. Eksik araştırma ve inceleme ile yazılı olduğu şekilde hüküm kurulması isabetsiz olup davacı vekilinin temyiz itirazları yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 04.10.2012 gününde oybirliğiyle karar verildi.
