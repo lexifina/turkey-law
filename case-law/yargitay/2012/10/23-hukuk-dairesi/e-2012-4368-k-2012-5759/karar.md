@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/4368 E. , 2012/5759 K.
+
+"İçtihat Metni"...
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün bozulmasına ilişkin olarak Dairemizin 004.06.2012 gün ve 2012/2537 Esas 2012/3917 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayet olunan vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Şikayetçi vekili, borçlunun vergi borcu nedeniyle araç kaydı üzerine 01.07.2010 tarihinde haciz uygulandığını, ... Müdürlüğü'nün 2011/1168 sayılı dosyasında aracın satıldığını ve tanzim edilen 23.12.2011 tarihli sıra cetvelinde para artmadığından ödeme yapılmasına yer olmadığına karar verildiğini, 6183 sayılı Yasanın 21. maddesi gereğince sıra cetvelinde satış bedelinin garameten paylaştırılmasına dahil edilmeleri gerektiğini ileri sürerek, sıra cetvelinin iptalini talep etmiştir.
+Şikayet olunanlar vekili, müvekkillerinin satılan araç üzerindeki haczinin 07.04.2005 tarihli olduğunu, 15.12.2011 tarihli sıra cetvelinde müvekkillerinin takip dosya numarasının yanlış yazıldığını, şikayetçi tarafın aynı mahkemenin 2012/3 esasına kayıtlı sıra cetveline itiraz davası açtığını, bu kez sıra cetvelindeki maddi hatanın düzeltilerek 23.12.2011 tarihli sıra cetvelinin tanzim edildiğini, sıra cetvelinin doğru olduğunu savunarak, şikayetin reddini talep etmiştir.
+Mahkemece, icra müdürlüğünce tanzim edilen 15.12.2011 tarihli sıra cetvelinde paylaştırmanın birinci sırada ... ile şikayet olunanlar arasında garameten yapıldığı, sıra cetvelinde şikayet olunanların takip dosyası numarası hatalı yazılmış ise de daha sonra hatanın düzeltilerek hazırlanan 23.12.2012 tarihli sıra cetvelinin taraflara tebliğ edildiği, sıra cetvelinin 6183 sayılı yasanın 21/1. ve 69. maddelerine uygun tanzim edildiği gerekçesiyle şikayetin reddine dair verilen karar şikayetçi vekilinin temyiz istemi üzerine Dairemizin 04.06.2012 tarih ... sayılı ilamıyla bozulmuştur.
+Bu kez, şikayet olunan vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre İİK’nun 366.maddesi ve HUMK’nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak ...gelir kaydedilmesine, 04.10.2012 tarihinde oybirliğiyle karar verildi.
