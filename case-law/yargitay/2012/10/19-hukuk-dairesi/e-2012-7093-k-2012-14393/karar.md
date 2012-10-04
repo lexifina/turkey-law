@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7093 E. , 2012/14393 K.
+
+"İçtihat Metni"
+Müşteki ... ile sanıklar ....aralarındaki 1086 sayılı Kanununa aykırılık davası hakkında...Asliye Hukuk Mahkemesinden verilen 27.04.2012 gün ve 341-89 sayılı hükmün temyiz edilmemiş sayılması üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Dava, ....Asliye Hukuk Mahkemesi’nin 2007/24 Esas sayılı derdest dosyasında verilen davalı ......ye kereste fabrikasındaki makina ve ekipmanların satışının ve buna ilişkin işlemlerin dava sonuçlanıncaya kadar ihtiyati tedbiren durdurulmasına ilişkin karara muhalefet eden kişilerin cezalandırılması istemine ilişkindir.
+Ayancık Cumhuriyet Başsavcılığı’nın 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 113/A maddesine aykırılık suçu nedeniyle 22.09.2011 gün ve 2011/203 nolu iddianame ile açılan davanın görüldüğü...Sulh Ceza Mahkemesince 6100 sayılı HMK.nun 398.maddesi uyarıca görevli ve yetkili mahkemenin ihtiyati tedbir kararı veren mahkeme olan...Asliye Hukuk Mahkemesi olduğu gerekçesiyle mahkemenin görevsizliğine,16.02.2012 günü karar verilmiş ve karar temyiz edilmeksizin kesinleşmiştir.
+Mahkemece 6100 sayılı HMK.nun 01.10.2011 tarihinde yürürlüğe girdiği bu eldeki davanın yeni Kanun yürürlüğe girmeden evvel açılarak esasa alındığı, Ayancık Sulh Ceza Mahkemesince yapılan yargılamada bir kısım sanıkların ve müştekinin savunma ve beyanları alınması suretiyle büyük ölçüde delillerin toplandığı, 6100 sayılı HMK.nun geçici 1.maddesi gereğince 1086 sayılı HUMK.nun 113/A maddesine aykırı eylem sebebiyle açılan davanın...Sulh Ceza Mahkemesi’nde bakılması gerektiği gerekçesiyle dosyanın merci tayini için Yargıtay’a gönderilmesine karar verilmiştir.
+Merci tayini, mahkemeler arasında oluşan olumsuz görev uyuşmazlığının Yargıtay’ca çözümlenmesi amacını taşımakta olup, merci tayini için dosyanın Yargıtay’a gönderilebilmesi her iki mahkeme tarafından verilen görevsizlik kararının kesinleşmesi koşuluna bağlıdır.
+Somut olayda mahkemece verilen görevsizlik kararı temyizi kabil kararlardan olup, temyiz edildiğine dair dosyada bilgi ve belgeye rastlanılamadığı gibi henüz kesinleşmediğinden merci tayini de bu aşamada değerlendirilemeyeceğinden temyiz edilmeksizin Dairemize gönderilen dosyanın tetkiksiz olarak mahkemesine iadesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahkemesine tetkiksiz İADESİNE, 04.10.2012 gününde oybirliğiyle karar verildi.
