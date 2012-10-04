@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Hukuk Dairesi",
+  "chamber_as_listed": "23. Hukuk Dairesi",
+  "esas_no": "2012/4317",
+  "karar_no": "2012/5701",
+  "decision_date": "2012-10-04",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=552021000",
+  "source_id": "552021000",
+  "source_sha256": "fbb0d1a714e50eb4ee39050ea18976cce4ceb1bdc164b46e61cd4e1863df121b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:552021000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
