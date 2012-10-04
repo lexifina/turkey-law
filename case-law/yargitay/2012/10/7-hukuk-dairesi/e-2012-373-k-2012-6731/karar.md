@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/373 E. , 2012/6731 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... mirasçılarından ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece davacı mirasçısının talebi hakkında verilen 1980/54 E., 2006/108 K. sayılı hükmün Dairemizin 2010/5061-2011/4008 E.K. sayılı ilamı ile onandığı, kararın kesinleştiği, son hükümle de aleyhinde herhangi bir hukuksal durum yaratılmadığı anlaşılmaktadır. Az yukarıda açıklanan nedenler gözetildiğinde davacı ... mirasçılarından ...'ın hükmü temyizde hukuksal yararı bulunmadığından temyiz inceleme isteğinin REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 04.10.2012 gününde oybirliği ile karar verildi.
