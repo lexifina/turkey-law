@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2012/14924 E. , 2012/33191 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+5521 sayılı İş Mahkemeleri Kanununun 8 inci maddesine göre, iş mahkemelerince verilen nihaî kararlara karşı kanun yoluna başvurma süresi, karar yüze karşı verilmişse nihaî kararın taraflara tefhimi, yokluklarında verilmiş ise tebliği tarihinden itibaren sekiz gündür.
+6100 sayılı Hukuk Muhakemeleri Kanununun 118/1, 343 ve 365 inci maddeleri uyarınca, dilekçenin temyiz defterine kaydedildiği tarihte temyiz yapılmış sayılır. Yasanın 344 üncü maddesi gereğince, temyiz dilekçesi verilirken, başvuru harcı ve tebliğ giderleri de dâhil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir.
+Davalı vekiline temyiz posta masrafının yatırılması konusunda meşruhatlı tebligat gönderilmiş, davalı vekili tarafından masraf süresinde yatırılmadığı gerekçesiyle temyiz talebi ek kararla reddedilmiştir.
+Bu ret kararı davalı vekiline 12.03.2012 tarihinde tebliğ edilmiş ancak ret kararının temyizi 20.03.2012 tarihinde yapılmıştır. Bilindiği üzere halen temyize ilişkin hükümleri yürürlükte olan 1086 Sayılı Kanun’un 432. maddesinin 5. fıkrasına göre temyizin reddi kararı tebliğden itibaren yedi gün içinde temyiz edilebilir. Buna göre temyizin reddi kararının temyizi süresinde olmadığından davalı vekilinin temyiz talebinin süre aşımı nedeniyle REDDİNE 04.10.2012 gününde oybirliği ile karar verildi.
