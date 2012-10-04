@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/38875 E. , 2012/42803 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten yaralama, kişilerin huzur ve sükununu bozma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+İddianamedeki nitelendirme ve sevke, suçların en ağırını teşkil eden ve 5237 sayılı TCK.nun 86/2. maddesinde düzenlenen kasten yaralama eylemine, uygulamaya, temyizin kapsamı ve Yargıtay Büyük Genel Kurulunun 12.05.2011 gün ve 2011/1 sayılı kararına göre temyizi inceleme görevi yüksek 3. Ceza dairesine ait olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı’na GÖNDERİLMESİNE, 04.10.2012 tarihinde oybirliğiyle karar verildi.
