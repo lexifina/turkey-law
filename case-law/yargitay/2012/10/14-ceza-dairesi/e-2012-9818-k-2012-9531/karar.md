@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9818 E. , 2012/9531 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçtan 3 kez mahkûmiyetine ilişkin kurulan hükümlere karşı sanığın vâki temyiz talebinin reddine dair Elazığ 2. Asliye Ceza Mahkemesinden verilen 09.03.2012 gün ve 2010/256 Esas, 2011/549 sayılı Ek kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın gıyabında verilip 31.12.2011 gününde usulüne uygun şekilde tebliğ edilen 03.11.2011 tarihli hükümleri 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık kanuni süreden sonra 05.03.2012 havale tarihli dilekçe ile temyiz etmiş olduğu anlaşılmakla, temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 04.10.2012 tarihinde oybirliğiyle karar verildi.
