@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/11299 E. , 2012/42839 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçundan hükmolunan cezanın miktar ve nev’i itibariyle hükümden önce 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Yasanın 3/B maddesi ile değişik 1412 sayılı CMUK' un 305. maddesinin 1. bendi gereğince 2000 TL'ye kadar para cezalarına dair hükümler kesin olduğundan, sanığın temyiz isteğinin CMUK' nın 317. maddesi gereğince REDDİNE, 04.10.2012 tarihinde oybirliğiyle karar verildi.
