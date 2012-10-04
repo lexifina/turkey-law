@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2012/3790 E. , 2012/5706 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen iflasın ertelenmesi davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 16.02.2012 gün ve 2011/4509 Esas 2012/1110 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi müdahil Maliye Bakanlığı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili şirketin iflas erteleme talebinde bulunduğunu ve iflasının bir yıl süre ile ertelenmesine karar verildiğini, kararın kesinleştiğini, erteleme süresi içinde iyileştirme projesinin uygulandığını, şirketin bir kısım borçlarının tamamen kapatıldığını, bir kısım borçlarının ise yapılandırılarak ödenmesine başlandığını, şirketin hızla borca batıklıktan kurtulmakta olduğunu, erteleme süresinin uzatılması halinde borca batıklıktan tamamen kurtulacağını ileri sürerek, iflas erteleme süresinin bir yıl daha uzatılmasına karar verilmesini talep etmiştir.
+Mahkemece, davacının iflas erteleme sürecinde yeniden sermaye arttırımı yaptığı, borçlarının önemli bir bölümünü ödediği ve alacaklılarının önemli bir bölümü ile yeniden yapılandırma yapmak sureti ile sözleşme imzaladığı, borca batıklığın gerilediği, şirketin yeni iş alımı çalışmaları yaparak, bir kısım bağlantılar sağladığı, bir kısım projelerin tamamlanmak üzere olduğu ve borca batıklığın devam ettiği, iyileşme umudunun da sürdüğü, bu haliyle uzatma şartlarının oluştuğu gerekçesiyle, erteleme süresinin önceki erteleme süresinin dolduğu tarih olan 30.07.2010 tarihinden itibaren geçerli olmak üzere bir yıl uzatılmasına dair verilen karar, müdahil Maliye Bakanlığı vekilinin temyiz istemi üzerine, Dairemizin 16.02.2012 tarih, 2011/4509 E. 2012/1110 K. sayılı ilamıyla onanmıştır.
+Bu kez, müdahil Maliye Bakanlığı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, müdahil Maliye Bakanlığı vekilinin karar düzeltme isteminin REDDİNE, takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 04.10.2012 tarihinde oybirliğiyle karar verildi.
