@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/3261 E. , 2012/33121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Katılanın şikayetçi olmasına karşılık, sanığın yargılama süresince zararı giderme hususunda hiçbir girişimde bulunmamış olması ve zararın giderildiğine dair dosyaya sunulmuş bilgi-belge bulunmaması karşısında, CMK'nin 231. maddesi şartlarının somut olayda gerçekleşmediği anlaşıldığından, tebliğnamenin belirtilen husustaki 'bozma' istemli görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre yerinde görülmeyen temyiz diğer itirazlarının reddine, ancak;
+TCK'nin 51. maddesi gereğince uzun süreli hapis cezası ertelenen sanık hakkında aynı maddenin 3. fıkrası gereğince belirlenen denetim süresinin ceza müddetinden az olamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, Yargıtay Ceza Genel Kurulu'nun 11.05.2010 tarih ve 2010/4-8-112 Esas-Karar sayılı kararında belirtildiği üzere aleyhe değiştirme yasağı kapsamına girmeyen bu hususla ilgili olarak; hüküm fıkrasının denetim süresi belirlenmesine ilişkin 5. fıkrasının ''sanığın TCK'nin 51/3. maddesi uyarınca takdiren 1 yıl 2 ay süre ile denetim altında bulundurulmasına, bu süre içinde kasıtlı bir suç işlemediği takdirde cezanın infaz edilmiş sayılmasına, aksi takdirde cezanın infaz edileceğinin kendisine ihtarına' şeklinde değiştirilmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.10.2012 gününde oybirliğiyle karar verildi.
