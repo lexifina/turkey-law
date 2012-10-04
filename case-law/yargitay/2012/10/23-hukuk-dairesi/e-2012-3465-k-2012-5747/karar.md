@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2012/3465 E. , 2012/5747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili ile arkadaşlarının depreme dayanaklı evler yapmak amacıyla bir araya gelerek iki adet arsa aldıklarını, bu arsalar alınırken, arsaların, tapu kaydının ve inşaat ruhsatının davacı adına çıkarılmasına karar verildiğini, 2001 yılında kooperatif kurulana kadar tüm tahsilat ve harcamalar için kasa defteri tutulduğunu, kooperatif kurulduktan sonra arsaların tapu kaydının ve yapı ruhsatının kooperatife devredildiğini, davacının inşaatlar bitmeden davalı kooperatiften ayrıldığını, kooperatif kurulduktan sonra davacının ödediği aidatların geri ödenmesine rağmen, davacının kooperatif kurulana kadar yatırdığı aidatların ödenmediğini ileri sürerek, 14.944,00 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının kooperatif kurulmadan önceki harcalamaları kooperatiften isteyemeyeceğini, alacağın zamanaşımına uğradığını, kasa defterlerinin delil niteliğinde olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacının kooperatif kurulmadan önce 10.060,00 Dolar harcama yaptığı gerekçesiyle, davanın kısmen kabulü ile 13.281,96 TL'nin davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1) Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+2) Dava, alacak istemine ilişkindir.
+Davalı tarafça, süresinde zamanaşımı def'inde bulunulmasına rağmen, mahkemece bu konuda olumlu veya olumsuz bir karar verilmemiş olması doğru olmamıştır.
+3) Kabule göre ise, davacı tarafça, çıkma payı alacağı 22.11.2007 tarihinde ihtirazi kayıtsız alındığına göre, mahkemece, kooperatif uygulamaları konusunda uzman bilirkişi aracılığı ile davalı kooperatifin defter, kayıt ve belgeleri üzerinde inceleme yapılarak, ödenen bu tutarın ne şekilde hesaplandığı, talep edilen alacağın tamamı ya da bir kısmının çıkma payı hesabında değerlendirilip değerlendirilmediği hususlarında rapor alınıp, oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, yazılı şekilde eksik incelemeye dayalı olarak karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04.10.2012 tarihinde oybirliğiyle karar verildi.
