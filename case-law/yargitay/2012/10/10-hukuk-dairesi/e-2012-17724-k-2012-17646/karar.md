@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/17724 E. , 2012/17646 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... İnş. ve Tes. Malzemeleri San. Tic. Ltd. Şti. arasındaki dava hakkında Bakırköy 10. İş Mahkemesinden verilen 02.02.2010 günlü ve 870/36 sayılı hükmün davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Ticaret Sicil Memurluğunun cevabi yazısından şirketin tasfiyesine karar verildiği anlaşılmakta olup, Mahkemece davalı şirketin ticaret sicil kayıtları getirtilerek, davalı şirketin iflas edip-etmediği de araştırılarak, gıyabi hükmün,
+1-Şirketin tasfiye sürecine girdiğinin anlaşılması durumunda, şirketi temsile yetkili tasfiye memuruna yöntemince tebliğ edilerek,
+2-İflasına karar verildiğinin anlaşılması durumunda ise; iflasına dair mahkeme kararı getirtilip, İcra İflas Kanunu’nun 226/1 fıkra ve maddesine göre, masanın kanuni temsilcisi iflas idaresi olduğundan, iflas idare memurlarının ismi tespit edilerek gıyabi hükmün, aleyhine hüküm kurulan ve isimleri tespit edilen iflas idare memurlarına yöntemince tebliğ edilerek,
+Temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerin uygulanması gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.10.2012 gününde oybirliğiyle karar verildi.
