@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/817 E. , 2012/16657 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıkların daha az vergi ödemek maksadıyla gerçeğe aykırı belgelerle ithalat yapmak istedikleri bu amaçla sanıklar ... ile ... tarafından sahte belgelerin ibraz edildiği, diğer sanık ...'ın ise serbest dolaşım giriş beyannamesinin imzalandığı iddia olunması karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenebilmesi bakımından; fotokopisi dosya içersinde bulunan Başbakanlık Gümrük Müşteşarlığı Gümrük Başkontrolörünce düzenlenen 09.07.2004 gün ve 06-345/9 sayılı Raporun onaylı örneğinin getirtilerek incelenmesi, suça konu fatura ve diğer belgelerin asıllarının, temin edilememesi halinde onaylı suretlerinin intikalinin sağlanması, ibraz ve onaylarındaki doğruluklarının Malezya yetkili makamlarından sorulması, sanıklar hakkında kaçakçılık suçundan açılan davanın varlığının tespiti halinde dosyasının hükümden önce getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ayrıca ithalat işlemine konu olan malların rayiç bedelleri konusunda bilirkişiden rapor aldıktan ve toplanan deliller bir bütün halinde değerlendirildikten sonra sonucuna göre sanığın hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 05/10/2012 gününde oybirliğiyle karar verildi.
