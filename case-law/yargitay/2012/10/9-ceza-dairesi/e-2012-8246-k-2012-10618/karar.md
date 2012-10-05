@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2012/8246 E. , 2012/10618 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Muhafaza görevini kötüye kullanma suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanununun 289/1, 289/1-2.cümle, 62, 50/1-a ve 52/2. maddeleri uyarınca 740,00 Türk lirası ve 20,00 Türk lirası adli para cezaları ile cezalandırılmasına dair Turhal Sulh Ceza Mahkemesinin 19.10.2009 tarihli ve 2009/461 esas, 2009/470 sayılı kararını kapsayan dosya ile ilgili olarak;
+Yedieminlik kurumunun yediemine yalnızca kendisine teslim edilen hacizli malı saklama ve iade etme yükümlülüğü yüklediği, yedieminin satış yerine götürme yükümlülüğünün bulunmadığı, sırf hacizli malın satış yerine götürülmemesinin suçun maddi öğesini oluşturmaması karşısında, atılı suçun da oluşmayacağı gözetilmeden, yazılı şekilde mahkumiyet kararı verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 27.06.2012 tarih ve 2012/11003/38968 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 19.07.2012 tarih ve 2012/186579 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Turhal Sulh Ceza Mahkemesinin 19.10.2009 tarih ve 2009/461 esas ve 2009/470 sayılı kararının CMK’nın 309.maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; Sanığın beraatine ve cezanın çektirilmesine, dosyanın gereği için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2012 tarihinde oybirliğiyle karar verildi.
