@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/9120 E. , 2012/17541 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :580-206
+
+Dava, iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelirlerden oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle; iş kazasından doğan rücu tazminatı istemine ilişkin davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26’ncı maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı Kararı ile 26’ncı maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiş olması; 26. maddedeki anılan cümlenin iptali ile Kurumun rücu hakkının, kanundan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin, tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gerekirken; mahkemece, gelirde meydana gelen artışları da içerir şekilde hesaplama yapılarak hüküm kurulmuş ise de; tazminine hükmedilen miktarın, bağlanan ilk peşin sermaye değerli gelirlerin davalının kusuru karşılığını oluşturan kısmını aşmamış bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 05.10.2012 gününde oybirliğiyle karar verildi.
