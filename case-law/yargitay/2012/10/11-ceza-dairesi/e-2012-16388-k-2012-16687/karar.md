@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2012/16388 E. , 2012/16687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sahtecilik suçundan: 765 sayılı TCK.nun 342/1, 80. maddeleri uyarınca 2 yıl 4 ay hapis cezasıyla cezalandırılmasına,
+Dolandırıcılık suçundan: 5237 sayılı TCK.nun 158/1-f, 52/2, 53/1. maddeleri uyarınca 2 yıl hapis ve 12.000 lira adli para cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına dair.
+
+I-Sanık hakkında “dolandırıcılık” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II- Sanık hakkında “resmi belgede sahtecilik” suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak:
+5237 sayılı TCK'nun 43. maddesinde, 765 sayılı TCK'nun 80. maddesinden farklı olarak 'değişik zamanlarda' denilmesi nedeniyle aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, suça konu çeklerin alınan mal karşılığı olarak aynı anda katılana verilmek suretiyle kullanıldığının anlaşılması karşısında;
+5237 sayılı TCK'nun 43. maddesi kapsamında zincirleme suç koşullarının oluşmadığı, senet sayısının TCK'nun 61. maddesi uyarınca temel cezanın tayininde nazara alınması ve buna göre lehe Yasanın tespiti gerektiği gözetilmeden, anılan Yasanın 43. maddesindeki artırım oranının fazla olduğundan bahisle 765 sayılı TCK hükümleri uyarınca ceza tayin olunması suretiyle lehe Yasanın hatalı belirlenmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, kazanılmış hakların saklı tutulmasına, 05.10.2012 gününde oybirliğiyle karar verildi.
