@@ -1,0 +1,30 @@
+(Kapatılan)22. Hukuk Dairesi 2012/13817 E. , 2012/21197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı Üniversite vekili Üniversitenin merkezinin Eskişehir olduğunu, davacının çalıştığı yerin Tunceli'deki öğrenci irtibat bürosu olduğunu, bu sebeple yetkili mahkemenin Eskişehir İş Mahkemeleri olduğunu, davacıyı işten çıkaranın diğer davalı şirket olduğunu, bu konuda müvekkilinin davacıya karşı herhangi bir yükümlülüğü bulunmadığını, bu sebeple müvekkiline bu davanın yöneltilmesinin yerinde olmadığını, davanın husumet yönünden de reddinin gerektiğini savundu.
+Mahkemece davacının savunması alınmadan davranışı veya verimi ile ilgili sebeplerle iş sözleşmesinin feshedilemeyeceği, fesihte iddia olunan davranışların 4857 sayılı İş Kanunu'nun 25'inci maddenin (II) numaralı bendindeki istisnalara dahil olmadığından fesih öncesi davacı işçinin savunmasının alındığına ilişkin belge bulunmadığından feshin usulsüz, geçersiz olduğu gerekçesi ile davacının alt işverendeki işine iadesine, işe iade sebebiyle doğan tazminat alacaklarından asıl ve alt işverenin 4857 sayılı Kanunu'nun 2. maddesi uyarınca müteselsilen sorumlu tutulmasına karar verilerek, davacının asıl talebi kabul olunduğundan terditli isteği olan kıdem ve ihbar tazminatı yönünden davanın reddine karar verilmiştir.
+Karar davalılar vekili tarafından temyiz edilimiştir.
+Taraflar arasında iş sözleşmesinin feshinin haklı veya geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı Kanun’un 18 ve devamı maddeleridir.
+
+4857 sayılı Kanun’un 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+4857 sayılı Kanun’un 18. maddesi bakımından işçinin davranışlarından kaynaklanan sebepler, işçinin aynı Kanun'un 25/II. maddesinde öngörülen sebepler niteliğinde ve ağırlığında olmayan, işyerinde işin görülmesini önemli ölçüde olumsuz etkileyen, sözleşmeye aykırı davranışlarıdır. İşçinin davranışı ancak işyerinde olumsuzluklara yol açması halinde geçerli sebep olabilir. İşçinin sosyal açıdan olumsuz bir davranışı, toplumsal ve etik açıdan onaylanmayacak bir tutumu işyerinde üretim ve iş ilişkisi sürecine herhangi bir olumsuz etki yapmıyorsa geçerli sebep sayılamaz.
+4857 sayılı Kanun’un 20. maddesinin ikinci fıkrasına göre feshin geçerli sebebe dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Somut olayda; davalı Üniversite ile hizmet alım sözleşmeleri imzalayan alt işverenler nezdinde temizlik elemanı olarak çalışan, davalı üniversiteye ait Tunceli Bürosu'nda istihdam edilen davacının iş sözleşmesi irtibat bürosu bilgilerini dışarı sızdırması, resmi evraklardan bazı bilgiler alması, yazılı sözlü uyarılara rağmen çalışma düzenine uymaması, büro çalışanlarını tehdit etmesi, güven sarsıcı ve işyeri düzenini bozucu davranışları sebebi ile 4857 sayılı Kanun'un 25. maddesi gereği tazminatsız ve bildirimsiz feshedilmiştir.
+Tunceli büro yöneticisi tanık ... duruşmadaki ifadesinde "söz verip, sözünde durmuyordu. Güven olayı kalmamıştı. Dosyalardaki bilgilerin büro içerisindeki bazı bilgilerin dışarıya sızdırılması gibi olaylar vardı. Öğrencilerden ödenmesi gereken taksit parasını aldığını tespit ettik. Öğrencilerden ismini Ejder olarak hatırlamadığım bir tanesi askerlik belgesi için geldiğinde kaydının yenilenmediğini söyledik. Kendisi bize davacıya kastederek "arkadaşa para verdiğini" söyledi. Davacının böyle bir görevi, sorumluluğu yoktur." şeklinde beyanda bulunmuş; diğer tanık ... ise "büromuzdan evrak alınmasına ilişkin olay büro yerinin satın alınması sebebi ile büroda bulunan belgeleri alıp şahıs ile ilgili bankada hesap araştırması yapmıştır. Bunu bizzat Güntaş isimli Halk Bankası çalışanı söylemiştir." şeklinde beyanda bulunmuştur. Davacı hakkında 02.05.2011 tarihinde yanlış tutum ve davranışları sebebi ile öğrenci ve personel bilgilerinin güvenliği konusunda kendisine duyulan güvenin kalmadığı bu tutum ve davranışlarını tekrarlaması halinde iş sözleşmesinin sona erdirileceği konusunda uyarı yapıldığı, 27.07.2011 tarihinde feshe konu davranışlarını tekrarlaması sebebi ile tutunak tutulduğu, tüm büro personelinin davacı ile çalışmak istemediği dosya kapsamından anlaşılmaktadır. Davacının uyarılmasına rağmen işyerinde olumsuzluklara sebebiyet verecek tavır ve davranışlarda bulunması geçerli fesih sebebidir. Davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü hatalı olup, bozmayı gerektirmiştir.
+Belirtilen sebeplerle; 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 131,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.200,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının isteği halinde davalıya iadesine, kesin olarak 05.10.2012 tarihinde oybirliği ile karar verildi.
