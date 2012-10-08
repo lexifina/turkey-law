@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/3972 E. , 2012/5789 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, borçlu hakkında ... 21.İcra Müdürlüğü'nün 2009/35 sayılı dosyası ile takip başlattıklarını, 30.01.2009 tarihinde borçlunun taşınmazına kesin haciz konulduğunu, şikayet olunanın kesin haczinin ise 15.02.2009 tarihli olduğunu, 10.İcra Müdürlüğü'nün 2009/521 sayılı dosyası ile taşınmaz satış bedelinin paylaştırıldığını, düzenlenen sıra cetvelinde şikayet olunanın haczinin daha sonra olmasına karşın 27.01.2011 tarihli sıra cetvelinde ilk sırada gösterildiğini ve 2. sırada gösterilen Vergi Dairesi ile birlikte paylaştırmaya dahil edildiğini, artan para olmadığından diğer alacaklılara pay ayrılmadığını, hacizleri önceki tarihli olduğundan kendi alacaklarının birinci sırada yeralması ve garameten paylaştırmaya katılmaları gerektiğini ileri sürerek, sıra cetvelinin iptali ile yeniden sıra cetveli düzenlenmesini talep etmiştir.
+Şikayet olunan vekili, sıra cetvelinin hukuka uygun olduğunu ve şikayetin süresinde olmadığını savunarak, şikayetin reddini istemiştir.
+Mahkemece, davanın kabulü ile şikayetçinin garameye katılarak yeniden sıra cetveli düzenlenmesine dair kararın Daire'mizin 29.11.2011 tarih ve 2011/1820-2225 esas ve karar sayılı ilamı ile "sıra cetvelinin iptali ile yeniden sıra cetveli düzenlenmesine karar verilmesi" gerekçesi ile bozulması üzerine, bozma ilamına uyularak yapılan yargılama sonucunda, şikayetin kabulüne, sıra cetvelinin iptaline ve yeniden sıra cetveli düzenlenmesine karar verilmiştir.
+Kararı, şikayet olunan vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, şikayet olunan vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından, yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 08.10.2012 tarihinde oybirliğiyle karar verildi.
