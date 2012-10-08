@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/9384 E. , 2012/16809 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Açığa atılan imzanın kötüye kullanılması
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın, kardeşi katılandan miras payının devri nedeniyle aldığı imzalı boş senedi anlaşmaya aykırı olarak doldurup, icraya koymasının suç tarihi itibariyle yürürlükte bulunan 765 sayılı TCK'nun 509/1. maddesi kapsamında kaldığı anlaşılmakla değişen suç vasfı nedeniyle sanığa yüklenen “açığa atılan imzanın kötüye kullanılması” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen dava zamanaşımının, kesici son işlem olan sorgusunun yapıldığı 27.07.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 08.10.2012 gününde oybirliği ile karar verildi.
