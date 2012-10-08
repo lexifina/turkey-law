@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/22783 E. , 2012/25197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında verilen hükmün kanun yoluna başvurmaksızın kesinleştiği, kararın infazı aşamasında 1412 sayılı CMUK.nun 305. maddesinin 2. fıkrasının 1. bendinin iptaline ilişkin Anayasa Mahkemesinin 23.07.2009 tarih ve 2006/65-2009/114 sayılı kararının 07.10.2010 tarihinde yürürlüğe girmesi nedeniyle hükmün temyizi kabil hale geldiği gerekçesiyle Mahkemece 27.10.2010 tarihli ek karar ile hükmün yeniden tebliğine karar verilmesini müteakip anılan kararın tebliği üzerine katılan temsilcisi tarafından temyiz edilmiş ise de;
+Hükümlerin temyize tabi olup olmadığı hüküm tarihindeki yasal düzenlemelere göre belirlenmekte olup Anayasa Mahkemesinin iptal kararının Anayasanın 153/5. maddesi uyarınca geriye yürümemesi karşısında kesinleşen 28.04.2006 tarihli hükmün temyizinin mümkün olmadığı anlaşıldığından dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyeti Başsavcılığına TEVDİİNE, 08.10.2012 günü oybirliğiyle karar verildi.
