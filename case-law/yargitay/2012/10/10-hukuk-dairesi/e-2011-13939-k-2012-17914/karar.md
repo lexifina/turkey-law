@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2011/13939 E. , 2012/17914 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :61-375
+
+Dava, hizmet tespiti ve prime esas kazancın tespiti istemine ilişkindir
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalıya ait 34 ... 73 plakalı takside şoför olarak 15.04.2000-04.03.2008 tarihleri arasında eksik gösterilen hizmet sürelerinin aylık 1.250.00 TL ücretle tespitine karar verilmesini istemiştir. Mahkemece, davanın kabulü ile; davacının 15.04.2000-04.03.2008 tarihleri arasında aylık asgari ücretin 2.8 katı ücretle davalı işyerinde çalıştığının tespitine karar verilmiştir
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalıların sair temyiz itirazlarının reddi gerekir.
+2-Yargıtay Hukuk Genel Kurulu’nun, 20.10.2010 T., 2010/10-480 E., 2010/523 K. sayılı ilamında belirtildiği üzere, 5510 sayılı Sosyal Sigortalar Ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Sosyal Sigortalar Kanununun 79/10. maddesidir.
+Bu kapsamda hizmet tespitine yönelik davalarda, davacının çalışmasının gerçekliği, işin ve işyerinin kapsam ve niteliği dikkate alınarak, ücretinin ve davalı Sosyal Güvenlik Kurumu’na, davalı işveren tarafından ödenen ve ödenmesi gereken primlerin miktarının belirlenebilmesi amacıyla, prime esas kazancın tespitinde, gerçek ücretin esas alınması koşuldur.
+Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel Kurulu’nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır.
+Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları, ücret bordroları gibi belgelerle ispatı mümkündür.
+Yazılı delille ispat sınırın altında kalan miktar için yine HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK’nun 289. maddesi gereğince tanık dinletilebilir. Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinletilmesi mümkündür .
+Somut uyuşmazlıkta; davacı, tespitini istediği 15.04.2000-04.03.2008 tarihleri arasındaki prime esas kazançlarının belirlenmesini de talep etmiş, mahkemece davacının bu tarihler arasında asgari ücretin 2.8 katı ücret ile çalıştığının tespitine karar verilmişti
+Mahkemenin;davacının davalıya ait işyerinde çalıştığı olgusunun kabulü yerinde ise de; davacının tespitine karar verilen süredeki prime esas kazançlarının belirlenmesinde yukarıdaki esaslar dahilindeki deliller celp edilip, değerlendirilmeden hüküm kurulması ve hükmün kabulüne karar verildiği anlaşıldığına göre yargılama gideri, vekalet ücretinin davalılardan müştereken ve müteselsilen tahsiline karar verilmesi gerekirken, ''davalı ... ... '' tahsiline karar verilerek hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ya iadesine, 08.10.2012 gününde oybirliğiyle karar verildi.
