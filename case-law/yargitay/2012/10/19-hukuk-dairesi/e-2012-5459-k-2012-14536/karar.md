@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/5459 E. , 2012/14536 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Dava, İİK'nun 89. maddesi gereğince 3. kişiye gönderilen haciz ihbarnamesinden dolayı borçlu olunmadığının tespiti istemine ilişkindir.
+Davalı vekili, davacıya gönderilen 1. ve 2. haciz ihbarnamelerine süresi içinde itiraz edilmediğinden 3. ihbarnamenin gönderildiğini bildirerek, davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna göre, davalı tarafça, davacı şirket çalışanı olan Hülya Gökaygur'a karşı kambiyo senedinden doğan alacağının tahsili için başlatılan takibin kesinleşmesi üzerine, davacı tarafa İİK'nun 89. maddesi kapsamında 1. ve 2. haciz ihbarnameleri ile maaş haciz müzerekelerinin de gönderildiği, davacı tarafça yazılan yazılarla her iki maaş haczine ilişkin yazılı cevap verildiği, ancak açık biçimde itiraz edilmediğinden 3. haciz ihbarnamesinin gönderildiği, kambiyo senedine özgü takipten doğan şekilde İİK 89. kapsamında davacıya maaş haczine yönelik olduğu açıkça anlaşılan şekilde haciz ihbarnamesi gönderilmesinin İİK. 355 ve 356. maddelerine uygun olmadığı, 3. haciz ihbarnamesinin açıkça hukuka aykırı olduğu, zira şikayet yolu ile ilk iki ihbarnamenin iptali yolunun kapandığı, üçüncü kişinin davacı şirkette herhangi bir alacağının bulunmadığı, menfi tespit davası açılmasına 1. ve 2. haciz ihbarnamesine itiraz etmemek suretiyle davacının kendi kusuruyla sebebiyet verdiğinden kötü niyet tazminatı koşullarının oluşmadığı gerekçeleriyle davanın kabulü ile 3. haciz ihbarnamesinden dolayı davalıya borçlu olmadığının tespitine, kötü niyet tazminatı talebinin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.10.2012 gününde oybirliğiyle karar verildi.
