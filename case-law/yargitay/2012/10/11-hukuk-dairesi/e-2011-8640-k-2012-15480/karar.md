@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/8640 E. , 2012/15480 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Konya 2. Asliye Hukuk Mahkemesi’nce verilen 19/04/2011 tarih ve 2010/333-2011/160 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin müvekkilinden para tahsil ettiğini ve ödemediğini, bunun üzerine müvekkili tarafından davalı şirket aleyhine açılan davada Essen Asliye Hukuk Mahkemesince 10.225,84 Euro ana paranın 25.09.2000 tarihinden itibaren işleyecek %5 faizi ile birlikte ödenmesine karar verildiğini ileri sürerek Essen Asliye Hukuk Mahkemesi'nce verilen kararın tenfizini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesi sunmadığı gibi duruşmalara da katılmamıştır.
+Mahkemece, iddia ve tüm dosya kapsamına göre tenfizi istenen mahkeme kararının Uluslararası Adli Yardımlaşma Kurallarına göre tebliğ edilmediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve her ne kadar davalı davaya cevap vermediği halde mahkeme kararında davalının cevap dilekçesi verdiği yönünde ibarelere yer verilmesi usule aykırı ise de mahkeme kararının Lahey Sözleşmesi'ne göre tebliğ edilmemesi nedeniyle anılan hususun neticeye müessir bulunmaması karşısında davacı vekilinin aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Ancak, davalı taraf karar tarihine kadar kendisini vekil ile temsil ettirmediği halde davalı lehine ücreti vekalete karar verilmesi doğru olmamış, kararın bu nedenle davacı yararına bozulmasına karar vermek gerekmiş ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK'nun (HMK'nun geçici 3. maddesi atfıyla) 438. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle mahkeme kararının hüküm bölümünün 3 nolu bendinin hükümden çıkartılmasına, kararın bu şekilde DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 08/10/2012 tarihinde oybirliğiyle karar verildi.
