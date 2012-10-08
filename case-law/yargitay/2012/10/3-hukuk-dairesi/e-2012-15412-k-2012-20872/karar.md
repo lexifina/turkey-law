@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/15412 E. , 2012/20872 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 5.000,00 TL ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü ve kısmen reddi cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, kamulaştırmasız el atma nedeniyle 2009-2010 yılı için 5000,00 TL ecrimisilin tahsili istenilmiştir.Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm, süresinde davalı tarafından temyiz edilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.Ancak, gelir metoduna göre ecrimisil bedelinin tayininde, münavebe ürünlerinin dekara verim miktarları ile 2009 yılı hasat dönemi satış fiyatları, dekar başına üretim giderlerinin İlçe Tarım Müdürlüğünden sorulduktan sonra bilirkişi kurulundan denetim imkânı sağlayacak şekilde rapor alınmak suretiyle sonucuna göre belirlenen ecrimisile hükmedilmesi gerekirken eksik inceleme ile karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, 08/10/2012 tarihinde oybirliğiyle karar verildi.
