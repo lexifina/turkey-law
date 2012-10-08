@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12609 E. , 2012/9574 K.
+
+"İçtihat Metni"
+Kötü muamele suçlarından (3 kez) sanık ...'ın yapılan yargılaması sonunda; eylemlerinin kasten yaralama suçlarını (3 kez) oluşturduğunun kabulü ile mahkûmiyetine dair Tekkeköy Sulh Ceza Mahkemesinden verilen 10.09.2009 gün ve 2008/327 Esas, 2009/646 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 3. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükümlerin ONANMASINA, Hakimler ve Savcılar Yüksek Kurulu Genel Kurulunun 15.06.2012 gün ve 347 sayılı Kararı uyarınca Tekkeköy Sulh Ceza Mahkemesi kapatıldığından dosyanın Samsun Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2012 tarihinde oybirliğiyle karar verildi.
