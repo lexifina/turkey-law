@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/19420 E. , 2012/16728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1-Sanıklar ... ve ...: CMK'nun 223/7. maddesi gereğince Red,
+
+I) Sanıklar ... ve ... hakkında verilen karara karşı katılan vekilinin temyiz itirazlarının incelenmesinde:
+Sanıklar hakkında aynı hususta mükerrer açılan kamu davasının 5271 sayılı CMK'nun 223/7. maddesi uyarınca reddi gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II) Sanıklar ... ve ... hakkındaki beraat kararına karşı katılan vekilinin temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK'nun 102/4. maddesinde öngörülen asli dava zamanaşımının ve “resmi belgede sahtecilik” suçu yönünden ise hüküm tarihinden önce yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu, aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, sanıkların sorgularının yapıldığı 27.01.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle dolandırıcılık suçu yönünden 765 sayılı TCK'nun 102/4, 5271 sayılı CMK'nun 223/8 ve “resmi belgede sahtecilik” suçu yönünden 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 08.10.2012 gününde oybirliği ile karar verildi.
