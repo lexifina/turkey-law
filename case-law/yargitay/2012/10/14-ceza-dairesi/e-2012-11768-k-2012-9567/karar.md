@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/11768 E. , 2012/9567 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Afyonkarahisar 1. Ağır Ceza Mahkemesinden verilen 17.03.2010 gün ve 2010/17 Esas, 2010/63 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii ve hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizce 15.05.2012 tarihinde, temyiz kapsamına, Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararı ve 6110 sayılı Kanunun 8. maddesi ile değişik Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevinin Yüksek 5. Ceza Dairesine ait bulunduğu gerekçesiyle görevsizlik kararı verildiği halde, dosyanın sehven yine Dairemize gönderildiği anlaşılmakla, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.10.2012 tarihinde oybirliğiyle karar verildi.
