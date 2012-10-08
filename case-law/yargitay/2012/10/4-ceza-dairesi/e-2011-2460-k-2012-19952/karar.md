@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2011/2460 E. , 2012/19952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1- Görevi yaptırmamak için direnme suçuna ilişkin temyiz incelemesinde;
+Hükmün açıklanmasının geri bırakılmasına yönelik kararın niteliğine göre yalnızca itiraz yolu açık ve dolayısıyla yapılan başvurunun mahallinde bu doğrultuda değerlendirilmesinin gerekli olduğu anlaşıldığından,
+Sanık ... müdafiinin tebliğnameye uygun olarak, temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA, CMK'nın 264/2 maddesi uyarınca itiraz hakkında inceleme yapılmak üzere; dosyanın karar mahkemesine GERİ GÖNDERİLMESİNE,
+2- Hakaret suçuna ilişkin temyiz incelemesinde ise;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5271 sayılı CMK'nın 5728 sayılı Yasa ile değişik 231/5 maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Anılan maddenin 6/c fıkrasında belirtilen zarar kavramından, YCGK'nın 03.02.2009 gün ve 2008/250-2009/13 sayılı kararında belirtildiği üzere, yalnızca basit bir araştırma ile belirlenecek maddi zararların anlaşılması gerekmektedir. Anılan zarar, ölçülebilir, belirlenebilir (somut) maddi zarara ilişkin olup manevi nitelikte zararı kapsamamaktadır. Yeni Türk ceza mevzuatında, ceza yargılamasında şahsi hak davası bulunmaması karşısında TCK'nın sistematiğinde etkin pişmanlık gibi cezayı azaltan yada sona erdiren nedenler yönünden manevi zarara bir hukuki sonuç bağlanmadığından dar yorum ilkesi uyarınca öngörülen zararın maddi zarar olarak anlaşılmasında yasal zorunluluk bulunmaktadır. CMK'nın 231/9 maddesi uyarınca maddi bir zarar bulunması halinde sanığın mağdura verdiği zararın aylık taksitler halinde giderilmesi koşuluyla da hükmün açılanmasının geri bırakılabileceğinin gözetilmesi gerekmektedir.
+Mahkemece, görevi yaptırmamak için direnme suçundan hükmün açıklanmasının geri bırakılması, hakaret suçundan ise suç işlemekten çekinmesine sebep olacağı kanaatine varılan sanık hakkında TCK'nın 51. maddesi uyarınca hapis cezasının ertelenmesi kararları verilmesine karşın hakaret suçunda mağdurun giderilmesi gereken somut maddi zararlarının ne olduğu açıklanıp gösterilmeden ve sanığa ait adli sicil belgesinde sabıkası bulunmadığı gözetilmeden, sanığın müştekinin zararını gidermediği biçimindeki yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08.10.2012 tarihinde oybirliğiyle karar verildi.
