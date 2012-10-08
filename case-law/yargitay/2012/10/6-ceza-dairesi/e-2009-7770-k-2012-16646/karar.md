@@ -1,0 +1,18 @@
+6. Ceza Dairesi 2009/7770 E. , 2012/16646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+I-Sanıklar ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+
+Sanıklara yüklenen ve 765 sayılı TCK'nın 492/1-son maddesinde belirtilen hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4, 104/2. maddeleri ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 143, 66/1-e, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3.maddeleri ışığında, zamanaşımı bakımından 765 sayılı Yasa hükümlerinin sanıklar yararına olması ve aynı Yasanın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık genel dava zamanaşımının suç tarihi olan 07/11/2002 tarihlerinden inceleme tarihine kadar geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanlarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi aracılığıyla 1412 sayılı CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE,
+
+II-Hükümlü ... hakkında kurulan hükmün incelenmesinde;
+
+Ankara 10.Asliye Ceza Mahkemesinin 11/03/2003 günlü, 2002/1454-2003/172 sayılı hükümlülük kararının, hükümlü ... tarafından temyiz edilmeksizin adı geçen hükümlü yönünden kesinleştiği; anılan kararın o yer C.Savcısı tarafından temyizi üzerine, Yargıtay 10. Ceza Dairesinin 24.10.2005 gün ve 2004/4652-2005/13635 sayılı ilamıyla özetle “5237 sayılı TCY’nın 7. maddesi, 5252 sayılı Yasanın 5349 sayılı Yasayla değişik 9.maddesi uyarınca, sanığın hukuki durumunun yeniden değerlendirilmesi ve bozmadan sanık ...'ın da yararlanmasına” denilerek bozulmasına karar verildiği ve Mahkemece yeniden yargılama yapılıp bozmaya uyularak, bozma ilamından hükmü temyiz etmeyen hükümlü ...'da yararlandırılarak 29.06.2006 günlü kararın verildiği anlaşılmışsa da; 5252 sayılı Yasanın 9. maddesinde Yasa koyucu sonradan yürürlüğe giren yasa hükümleri uyarınca yapılacak uyarlama yargılaması ve sonuçlarını özel olarak düzenlemiş bulunduğundan, somut olayda 5320 sayılı Yasanın 8/1. maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK’nın 325. maddesi hükmünün lehe yasa değerlendirmesi gerekçesiyle yapılan bozmalarda uygulama koşul ve olanağının bulunmadığı; hükümlü ... hakkında verilen 11/03/2003 günlü, 2002/1454-2003/172 sayılı hükümlülük kararının kendisi yönünden temyiz edilmeksizin kesinleştiği gerçeğinin, yasa koyucunun iradesine aykırı yöntemle çözülemeyeceği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 18.09.2007 gün ve 2007/125-2007/186 sayılı kararında da açıklandığı üzere, bozma ilamı sonrasındaki yargılamanın, temyiz olunmaksızın kesinleşmesi nedeniyle lehe Yasanın belirlenmesine ilişkin olduğu kabul edilen hükümlü ... hakkındaki uyarlama yargılaması ile genel hükümlere göre hakkındaki yargılama süren sanıklar ... ve ... hakkındaki davanın, farklı hükümlere bağlı olması ve birlikte görülemeyeceği gözetilip, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca hükümlü ... hakkındaki davadan ayrılmasına karar verildikten sonra, uyarlama yapılması zorunluluğunun gözetilmemesi,
+Bozmayı gerektirmiş, hükümlü ... savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle istem gibi BOZULMASINA, 08/10/2012 tarihinde oybirliğiyle karar verildi.
