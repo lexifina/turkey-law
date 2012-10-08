@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/10223 E. , 2012/21060 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-2; 5237 sayılı TCK'nın 62, 53, 54. maddeleri gereğince mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Manisa -Turgutlu karayolu üzerinde güvenlik güçlerinin ... mevkiinde park halinde bir otomobil görmeleri üzerine çevrede yaptıkları kontrolde, kazı seslerinin geldiği alana doğru gittikleri, sanığın jandarmaları görmesi üzerine kazı alanındaki diğer şahıslara yüksek sesle “gelen var kaçın durmayın” diye haber verdiği, diğer beş şahsın dere yatağından yamaca doğru kaçtıkları, sanığın da kaçarken yakalandığı olayda; sanığın savunmasında çeşme başında yüzünü yıkamak için durduğunu, kazı ile ilgisinin olmadığını beyan etmesi karşısında, sanığın aracında yapılan aramada altın aramada kullanılan dedektör ve aparatları ile olay yerindekilerle benzer özellikte ip ve çivilerin ele geçirildiği, 2863 sayılı kanun kapsamında tescilli veya 6. Madde gereği korunması zorunlu yerlerden olmadığı tespit edilen kazı alanında da kazma, kürek, matkap, ip, levye bulunduğu, kazı alanındaki çukurun 8 metre derinliğinde, yüzeydeki çapının 5 metre, dip çapının 2 metre olduğu, çukurun her türlü kültür varlığının çıkabileceği derinlikte olduğu, ayrıca olay yerinden alınan parmak izlerinden bir kısmının sanığın parmak izleriyle uyuştuğu gözetilerek;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafinin sanığın suçu işlemediği, hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 08.10.2012 tarihinde oybirliğiyle karar verildi.
