@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/16763 E. , 2012/16785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+2004 takvim yılında sahte fatura kullanılarak kurumlar vergisi ziyaına neden olunması karşısında gerekçeli karar başlığındaki suç tarihinin 16.04.2005 olarak mahkemesince düzeltilmesi mümkün görülmüş, suç tarihini Haziran 2004 olarak kabul ederek zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasını isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+Sanığın, Deka İnş. Tur. Elekt. Org. San. ve Tic. Ltd. Şti., Mermerler Hafriyat Nak. San. ve Tic. Ltd. Şti. ve Prestij oto kiralama isimli firmalara ait 30 adet faturayı yasal defter kayıtlarına intikal ettirmek suretiyle kullandığının iddia edilmesi ve sahte olduğu iddia edilen suça konu faturaları düzenleyen şirketler hakkında da 23.08.2005, 17.03.2008 ve 02.10.2009 gün ve VDENR-2005-1217/46, VDENR-2008-1005/11 ve VDENR-2009-1812/28 sayılı Vergi Tekniği Raporlarının düzenlendiğinin anlaşılması karşısında; sözü edilen raporlara istinaden şirket yetkilileri hakkında dava açılıp açılmadığı araştırılıp, açılmışsa sözü edilen dava dosyaları celbedilerek özetlerinin ayrıntılı olarak tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin dosyaya intikalinin sağlanması, suça konu faturaların düzenleyen firmaların kayıtlarında ne şekilde yer aldığı hususu araştırılıp tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 08.10.2012 gününde oybirliğiyle karar verildi.
