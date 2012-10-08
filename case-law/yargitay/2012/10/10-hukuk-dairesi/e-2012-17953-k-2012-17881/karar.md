@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2012/17953 E. , 2012/17881 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :749-350
+
+Dava, sigortalılık başlangıç tarihinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Yasanın 60/G maddesinde yer alan, “18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir.” Düzenlemesi karşısında; aynı Yasanın Geçici 54. maddesi uyarınca 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacı sigortalının; 18 yaşını ikmal ettiği tarihin sigortalılık başlangıcı olarak kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün (1). paragrafındaki “işe giriş bildirgesi gereğince, ilk defa sigortalı hizmetine başlangıç tarihinin 01.04.1981 olduğunun ve bu tarihin yaşlılık aylığının bağlanmasında hesaba alınması gerektiğinin Kabul ve Tespitine” ifadelerinin silinerek, yerine, “01.04.1981 tarihli işe giriş bildirgesinin verildiği tarihte henüz 18 yaşını ikmal etmediğinden, ikmal ettiği 15.06.1983 tarihinin sigortalılık süresinin başlangıç tarihi olduğunun, bu tarihin yaşlılık aylığının bağlanmasında hesaba alınması gerektiğinin kabul ve tespitine, bu tarih öncesine ilişkin 01.04.1981 işe giriş tarihli bildirge ile de 1 gün çalışmış olduğunun tespitine,” ifadelerinin eklenmesine, gerekçenin ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 08.10.2012 gününde oybirliği ile karar verildi.
