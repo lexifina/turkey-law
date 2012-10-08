@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/10246 E. , 2012/12912 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere göre, temyiz eden davalı vekilinin hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak; paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekirken, yargılama giderlerinin davalıdan tahsili ile davacıya verilmesine karar verilmesi doğru değil ise de, bu yanlışlığın giderilmesi için hükmün bozularak yeniden yargılama yapılmasında usul ekonomisi açısından yarar görülmediğinden, hüküm kısmının 6.bendinde yazılı "davalıdan alınarak davacıya verilmesine" ibaresinin çıkarılarak yerine "tapu kaydındaki payı oranında davalıdan alınarak davacıya verilmesine" ibaresi eklenerek hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 438.maddesi gereğince düzeltilerek ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 08.10.2012 tarihinde oybirliğiyle karar verildi.
