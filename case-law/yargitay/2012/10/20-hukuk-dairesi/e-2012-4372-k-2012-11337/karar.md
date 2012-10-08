@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4372 E. , 2012/11337 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., 28.05.2009 havale tarihli dilekçesi ile, ... köyü'nde yörede 4999 sayılı Yasanın 4. maddesi ile 6831 sayılı Yasanın 9. maddesine eklenen son fıkra gereğince yapılan vasıf ve mülkiyet değişikliği dışında aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hataların düzeltilmesi çalışmasında, kazandırıcı zamanaşımı zilyetliği altında bulunan taşınmazının orman içerisine alındığı iddiası ile 4000 m² yüzölçümlü taşınmazının orman sınırları dışarısına çıkarılması istemiyle dava açmıştır.
+Davalı ... Yönetimi vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, 6831 sayılı Yasanın 9. maddesinin son fıkrası gereğince 30 günlük askı ilân süresi içerisinde dava açılmadığı gerekçesiyle davanın REDDİNE karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava, 4999 sayılı Yasanın 4. maddesi ile 6831 sayılı Yasanın 9. maddesine eklenen son fıkra gereğince yapılan vasıf ve mülkiyet değişikliği dışında aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hataların düzeltilmesi çalışmasına itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 sayılı Yasaya göre 1947 yılında yapılıp 04.09.1948 tarihinde kesinleşen orman tahdidi bulunmaktadır. Daha sonra 6831 sayılı Yasaya göre yapılıp 23.10.2002 – 23.04.2003 tarihleri arasında ilân edilerek kesinleşen evvelce sınırlaması yapılmamış yerlerde orman kadastrosu ve 2/B madde, evvelce sınırlaması yapılan yerlerde ise aplikasyon ve 2/B madde uygulaması ile 6831 sayılı Yasanın 9. maddesine 4999 sayılı Yasanın 4. maddesi ile eklenen son fıkra gereğince yapılıp 18.09.2008 – 18.10.2008 tarihleri arasında ilân edilerek kesinleşen vasıf ve mülkiyet değişikliği dışında aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hataların düzeltilmesi çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 6831 sayılı Yasanın 9. maddesine 4999 sayılı Yasanın 4. maddesi ile eklenen son fıkra gereğince yapılan vasıf ve mülkiyet değişikliği dışında aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hataların düzeltilmesi çalışmasına karşı 30 günlük askı ilân süresi içinde dava açılabileceğine ve davacı tarafından süresinde açılmış bir davanın bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden gerçek kişiye yükletilmesine 08/10/2012 günü oybirliği ile karar verildi.
