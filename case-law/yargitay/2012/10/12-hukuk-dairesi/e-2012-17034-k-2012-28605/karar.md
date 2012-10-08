@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2012/17034 E. , 2012/28605 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Tekirdağ 2. İcra Hukuk Mahkemesi
+TARİHİ : 24/04/2012
+NUMARASI : 2011/129-2012/99
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+7201 sayılı Tebligat Kanununun bilinen adrese tebligatı düzenleyen 10 maddesinin 1.fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı yasanın 3.maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Yine, 7201 sayılı Tebligat Kanununun tebliğ imkânsızlığı ve tebellüğden imtina başlıklı 21. maddesine 6099 sayılı yasanın 5. maddesi ile eklenen 2. fıkrasında; “Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.” hükmü yer almaktadır.
+Ayrıca 7201 sayılı Tebligat Kanununun 23/8.maddesi uyarınca, tebligatın adres kayıt sistemindeki adrese yapılması durumunda buna ilişkin kaydın tebligat evrakı üzerine yazılması zorunludur. Bir diğer anlatımla 7201 sayılı Tebligat Kanununun 21/2.maddesine göre tebligat yapılabilmesi için, tebliği çıkaran mercice, tebligat çıkarılan adresin, muhatabın, adres kayıt sistemindeki adresi olduğuna dair tebliğ evrakı üzerine kayıt düşülmesi zorunludur.
+11.01.2011 tarihli 6099 sayılı Tebligat Kanunu Ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun 19.01.2011 tarihinde Resmi Gazetede yayınlanmış olup, Aynı kanunun 18.maddesi uyarınca, somut olaya uygulanması gereken yukarıda belirtilen düzenlemeler bu tarihte yürürlüğe girmiştir. Bu nedenle 19.01.2011 tarihinden sonra yapılacak tebliğ işlemlerinde anılan yasal düzenlemelerin uygulanması zorunludur.
+Somut olayda 13.04.2011 tarihli satış ilanı tebliğ evrakı üzerinde tebligat adresinin, muhatabın adrese dayalı kayıt sistemindeki adresi olduğuna ilişkin icra müdürlüğünce konulmuş bir kayıt bulunmadığından Tebligat Kanunu'nun 21/2. maddesini uygulama imkanı yoktur
+Bu durumda borçluya yapılan satış ilanı tebliği işlemi usulsüzdür.
+İİK’nun 127. maddesi gereğince borçluya satış ilanının tebliğ edilmemiş olması ya da tebliğ işleminin usulsüz yapılması başlı başına ihalenin feshi nedenidir.
+O halde mahkemece şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken eksik inceleme ile yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.10.2012 gününde oybirliğiyle karar verildi.
