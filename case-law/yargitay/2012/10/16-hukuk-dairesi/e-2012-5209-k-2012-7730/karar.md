@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5209 E. , 2012/7730 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Genel kadastro sırasında Yaylaçayı Köyü 105 ada 89, 108 ada 3, 109 ada 1, 111 ada 16, 30 ve 190, 118 ada 82 ve 92 parsel sayılı 2699,80, 7687,77, 19242,70, 21261,12, 27528,46, 12774,35, 817,54 ve 1387,16 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim, pay satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle İsmail oğlu ... adına tespit edilmiştir. Davacılar ...vekili, askı ilanından önce kadastro tespitlerine esas alınan 04.04.1958 tarihli vekaletnamenin geçersiz olduğu, çekişmeli taşınmazlarda davacıların anneleri ...'den gelen miras payları oranında haklarının bulunduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine ve çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 09.10.2012 gününde oybirliği ile karar verildi.
