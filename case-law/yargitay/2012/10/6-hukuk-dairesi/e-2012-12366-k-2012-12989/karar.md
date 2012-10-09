@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/12366 E. , 2012/12989 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi (Şişli 5.SHK.)
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yedi adet bağımsız bölüm hakkında ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere taşınmazların değerinin satış aşamasında yeniden tespit edilebileceğinin, bağımsız bölüm niteliğindeki taşınmazların aynen taksiminin mümkün olmadığının anlaşılmasına göre davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak Harçlar Kanunu uyarınca karar tarihi itibariyle taşınmazın satış bedeli üzerinden %09,9 harç alınması gerekirken %09 harç alınması doğru değil ise de, bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasının harca ilişkin yedinci bendindeki "binde dokuz" ibaresinin çıkartılarak yerine %09,9 rakamının yazılması suretiyle hükmün düzeltilmesine 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek 1086 sayılı HUMK.nın 438.maddesi uyarınca bu düzeltilmiş haliyle ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 09/10/2012 tarihinde oybirliğiyle karar verildi.
