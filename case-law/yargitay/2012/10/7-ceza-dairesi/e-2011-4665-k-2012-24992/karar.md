@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/4665 E. , 2012/24992 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı yasaya aykırılık
+HÜKÜM : Zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Malen sorumlu ... vekilinin katılma talebi konusunda olumlu veya olumsuz bir karar verilmemiş ise de 5271 sayılı CMK'nun 260.maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip, ...'ın suçtan zarar görme olasılığına göre kurulan hükmü temyize hakkı bulunduğu belirlenerek,
+Sanık ... hakkında ... plakalı aracı, sanıklar ... ve .... hakkında ... plakalı aracı, sanıklar ... ve ... hakkında... plakalı aracı, sanık ... hakkında ... plakalı aracı sahte belgelerle yurda kaçak olarak soktukları iddiası ile kamu davası açılmış olup ... ve ... plakalı araçlara iddianame tarihinden sonra el konulduğu diğer araçlara ise el konulamadığı anlaşılmakla suç tarihinin iddianame tarihi olan 23.02.2004 tarihi olduğu kabul edilerek yapılan incelemede;
+Karar tarihi itibariyle, suç tarihinde yürürlükte bulunan ve sanıkların lehlerine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı tamamlanmadığı halde yazılı şekilde hüküm kurulması karşısında hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, temyiz inceleme tarihi itibariyle anılan maddeler gereğince zamanaşımı süresi tamamlandığından sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu ... ve ... plakalı kaçak olduğu anlaşılan araçların 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13/1 madde fıkrası yollamasıyla 5237 sayılı TCK.nun 54/4 maddesi gereğince müsaderesine, müsadere gerçekleştiği taktirde araçlar için alınan teminatların hak sahiplerine iadesine, aksi halde teminatların hazineye irat kaydına 09.10.2012 günü oybirliğiyle karar verildi.
