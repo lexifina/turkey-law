@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/3153 E. , 2012/33657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Suçta kullanılan eşyanın müsaderesi için zamanaşımı süresi içinde her zaman müsadereye ilişkin karar alınabileceğinden, bu eksiklik bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.10.2012 gününde oybirliğiyle karar verildi.
