@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/21410 E. , 2012/21142 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 50/1-a, 50/4, 52/4. maddeleri uyarınca mahkumiyet,
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme isteminin, hükmedilen cezanın adli para cezasından ibaret olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede:
+Hapis cezasının adli para cezasına çevrildiği sırada bir yılın 365 gün yerine 360 gün olarak kabulüyle sanık hakkında günlüğü 20,00 TL üzerinden, 910 gün karşılığı 18.200,00 TL yerine 900 gün karşılığı 18.000,00 TL adli para cezasına hükmolunarak sanığa eksik ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeyle karar verildiğine, sanığa hükmolunan adli para cezasının ertelenmesi gerektiğine ilişkin ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle 5237 sayılı TCK'nın 52/3. maddesine ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafında yer alan “ günlüğü takdiren 20 TL hesabıyla” ibaresinden önce gelmek üzere “ 910 gün karşılığı ve aynı Kanunun 52/2. maddesi gereğince ” ifadesinin ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.10.2012 tarihinde oybirliğiyle karar verildi.
