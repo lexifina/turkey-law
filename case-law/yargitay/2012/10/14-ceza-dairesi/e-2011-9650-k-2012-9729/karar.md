@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9650 E. , 2012/9729 K.
+
+"İçtihat Metni"
+Alenen hayasızca harekette bulunma suçundan sanık ... ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Şişli 1. Sulh Ceza Mahkemesinden verilen 22.04.2008 gün ve 2006/739 Esas, 2008/290 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın olay günü yol üzerinde alenen göğüslerini ve kalçalarını açmak suretiyle teşhircilik yaptığından bahisle tutanak tutulup, soruşturma evresinde yeminsiz olarak dinlenen tutanak tanıklarının kovuşturma evresinde dinlenmeksizin sanığın savunmasına itibar edilerek eksik inceleme ile hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.07.2011 gün ve 1364 sayılı kararı ile Şişli Adliyesi kapatıldığından, dosyanın yargı çevresinin bağlandığı İstanbul 14. Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.10.2012 tarihinde oybirliğiyle karar verildi.
