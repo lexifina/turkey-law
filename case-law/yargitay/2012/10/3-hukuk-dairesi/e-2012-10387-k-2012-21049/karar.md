@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/10387 E. , 2012/21049 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde ve ıslah dilekçesinde ... 6.Noterliğinin 23.08.2007 fesih ve 36637 sayılı Gayrimenkul Satış Vaadi Sözleşmesi ile satın aldığı dairenin devrinin imkansızlığı nedeniyle 98.093,24 TL'nin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması Davalı Vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı ve vekili gelmedi. Aleyhine temyiz olunan Davacı Vek.Av.... geldi. Gelen vekilin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 09.10.2012 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 4.451.70 TL bakiye temyiz harcının temyiz edene yükletilmesine, 09.10.2012 tarihinde oybirliğiyle karar verildi.
