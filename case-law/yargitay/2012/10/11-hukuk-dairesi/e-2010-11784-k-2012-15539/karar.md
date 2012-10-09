@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/11784 E. , 2012/15539 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 10/06/2010 tarih ve 2009/107-2010/127 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 09/10/2012 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davacı vekili Av. ... .... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin MACHKA ve MAÇKA ibareli markalarının tanınmış marka sayılması için 26.02.2008 tarihinde davalıya yaptıkları istemin nihaî olarak YİDK.kararı ile reddedildiğini ileri sürerek, YİDK.kararının iptali ile müvekkiline ait anılan markaların 556 sayılı tanınmış bir marka olduğunun kabulüne karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili,davacı markasının tanınmış marka sayılması kanısına ulaşılmasının mümkün olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna göre, davacının MAÇKA ibareli markalarının, kapsamında yer alan giyim ve benzeri ürünler bakımından geniş bir coğrafyada kullanılan, yazılı ve görsel tanıtım araçlarıyla gerçekleştirilen kuvvetli reklâm ve yaygın dağıtım ile reklâm ve haberlerle davacı teşebbüsüne sıkı sıkıya bağlı olan, ürünlerinin taşıdığı garanti ve kalite ile bilinen, müşteri, akraba, dost ve düşman ayrımı yapılmaksızın, coğrafi sınır, kültür ve yaş farkı gözetilmeksizin, tüm insanlar tarafından refleks hâlinde hemen hatırlanan bir marka olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz edenden alınmasına, 09/10/2012 tarihinde oybirliğiyle karar verildi.
