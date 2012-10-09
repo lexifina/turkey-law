@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/12573 E. , 2012/9706 K.
+
+"İçtihat Metni"
+Hayasızca hareketlerde bulunma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; şikâyetten vazgeçme nedeniyle davaların düşmesine dair Kahramanmaraş 3. Sulh Ceza Mahkemesinden verilen 26.05.2009 gün ve 2008/1010 Esas, 2009/554 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamından sanıkların bir kimseye karşı herhangi bir cinsel eylemde bulunmadan ve hayasızca hareket boyutunda olmaksızın kısa bir süre cinsel organlarını göstermeden yalnızca pantolonlarının fermuarı ile oynamaları şeklinde gerçekleştiği anlaşılan eylemlerinin suç teşkil etmediği gözetilerek beraatleri yerine, takibi şikâyete bağlı olmayan hayasızca hareketlerde bulunma suçundan şikâyetten vazgeçme nedeniyle davaların düşmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 09.10.2012 tarihinde oybirliğiyle karar verildi.
