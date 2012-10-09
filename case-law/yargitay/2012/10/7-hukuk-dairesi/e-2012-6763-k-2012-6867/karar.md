@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/6763 E. , 2012/6867 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün kısmen davacı taraf yararına BOZULMASINA ilişkin olarak daireden verilen 12.06.2012 gün ve 2011/5201-2012/4418 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı tarafından istenilmekle, dosyadaki belgeler okundu. Gereği görüşüldü:
+Davacı tarafın karar düzeltme istemi, faizin niteliğine yönelik temyiz itirazının reddine ilişkin olup, dava dilekçesinde açıkça avans faizi istenmediği gözetildiğinde bu yöne ilişen dairemiz kararında bir isabetsizlik bulunmamaktadır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 09.10.2012 gününde oybirliği ile karar verildi.
