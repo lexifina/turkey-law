@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/17898 E. , 2012/20868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İtimadı suistimal sonucu hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Hükümlü ... hakkında kurulan hükmün temyiz incelemesinde;
+19.02.2002 gün ve 2000/1971-2002/186 sayılı hükmün sanık ... müdafiinin yasal süresi içerisindeki temyizi üzerine, Yargıtay 7. Ceza Dairesinin 27.06.2005 günlü kararı ile, 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için diğer yönleri incelenmeyen hükmün bozulmasına, bozmadan, hükmü temyiz etmeyen sanık ...'nın da yararlandırılmasına karar verilmiş ise de; 5320 sayılı Yasanın 8/1. maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK'un 325. maddesinin düzenleniş amacının, aynı konumda olan sanıkların farklı ceza almalarını ve kararlar arasında çatışmayı önlemektir. Bu açıklamalar ışığında, hükmün, diğer yönleri incelenmeden bozulmasından, hükmü temyiz etmeyen sanığın yararlanma olanağı bulunmadığından, sanık ... hakkındaki hükmün, kesinleşen kararın uyarlanması niteliğinde olduğu ve bu nedenle, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 18.09.2007 gün ve 2007/125-2007/186 sayılı kararında da açıklandığı üzere, temyiz olunmaksızın kesinleşmesi nedeniyle lehe Yasanın belirlenmesine ilişkin olduğu kabul edilen hükümlü ... hakkındaki uyarlama yargılaması ile genel hükümlere göre hakkındaki yargılama süren sanık ... hakkındaki davanın, farklı hükümlere bağlı olması ve birlikte görülemeyeceği gözetilip, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca ayırma kararı verilmesi gerekirken yargılamaya devam olunarak hükümlü ... hakkında yazılı biçimde karar verilmesi,
+Bozmayı gerektirmiş, hükümlü ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA,
+2-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanığa atılı hırsızlık suçunun gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. ve 104/2. maddelerine göre hesaplanan 7 yıl 6 aylık zamanaşımının suç tarihi olan 07.10.2000 ile inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞMESİNE, 09.10.2012 gününde oybirliğiyle karar verildi.
