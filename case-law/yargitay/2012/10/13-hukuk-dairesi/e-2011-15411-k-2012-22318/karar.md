@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/15411 E. , 2012/22318 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... vekili avukat ... , 2-... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 17.3.2011 gün ve 7-50 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat Korhan Berke geldi, davacı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizce incelenmesinde lüzum görülen ilgili ... Cumhuriyet Savcılığı 2007/9444 – 2007/10637 - 2008/974 soruşturma sayılı dosyalarının ve akabinde açılmış ceza davaları var ise o ceza dosyalarının, ilgili ... 11. Asliye Ticaret Mahkemesi 2008/64E. Sayılı dosyasının incelenmek üzere dosyaya eklendikten sonra dosyanın dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 9.10.2012 gününde oybirliğiyle karar verildi.
