@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2012/12060 E. , 2012/14765 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı banka vekili, müvekkili bankaca davalı mirasçıların murisi ...'ya kullandırılan kredi borcunun ödenmemesi nedeniyle icra takibi başlatıldığını, takipte borçlunun vefatı üzerine davalı-mirasçılarının takibe dahil edildiğini, mirasçıların takibe itiraz etmeleri nedeniyle takibin durduğunu ileri sürerek davalı-mirasçıların itirazlarının iptaline, takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar ... ve ... 21.11.2011 tarihli duruşmadaki beyanlarında; davanın reddini istemişlerdir.
+Davalı ... 'ya usulüne uygun olarak tebligat yapıldığı halde davalı cevap dilekçesi sunmamış, duruşmalara katılarak beyanda da bulunmamıştır.
+Mahkemece yapılan yargılama sonunda toplanan delillere göre; icra takip dosyasında ödeme emrinin borçlu ...'ya 04.05.2010 tarihinde tebliğ edildiği, ödeme emrine adı geçen borçlu tarafından itiraz edilmediğinden anılan borçlu yönünden takibin kesinleştiği, borçlunun takip kesinleştikten sonra 20.10.2010 tarihinde öldüğü, davacı banka vekilinin 06.07.2011 tarihli dilekçe ile mirasçılar aleyhine ödeme emrinin çıkartılmasını talep ettiği, aynı esas sayılı takip dosyası üzerinden borçlulara ödeme emrinin tebliğ edildiği, İİK'nın 53/2. maddesi gereğince asıl borçlu takibe süresinde itiraz etmediğinden takip kesinleşmiş olup bu aşamada mirasçılara yöneltilecek takibin ilk takibin devamı niteliğinde olduğundan mirasçılara ödeme emri çıkarılmadan takibe mirasçılara karşı devam edilmesinin isteneceği, mirasçılara karşı devam edilecek olan takibin muris sağ olsaydı nasıl bir usul uygulanması gerekiyorsa o usulün mirasçılar hakkında da uygulanacağı, bu durumda hukuken kesinleşmiş ve durmamış icra takibine davalı-mirasçıların itirazlarının iptalinin talep edilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı banka vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 10.10.2012 gününde oybirliğiyle karar verildi.
