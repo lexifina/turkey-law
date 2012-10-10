@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/2683 E. , 2012/6934 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, niteliği ve içeriği itibariyle 745 ada 427 parsel sayılı taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespitine ilişkindir.
+Davalılar ... ve arkadaşları kesin hükme dayanmışlar, mahkemece de dava konusu taşınmazın dayanılan kesin hükmün kapsamında kaldığı gerekçe gösterilerek hüküm kurulmuştur. Dava konusu 745 ada 427 parsel sayılı taşınmaz üzerindeki 3 katlı binanın 1/3 payının Mersin Asliye 2. Hukuk Mahkemesinin 7.5.2009 tarih 2008/166-2009/210 E.K. Sayılı kesin hükmün kapsamında kaldığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak kesin hüküm kamu düzenine ilişkin, istek olmasa bile yargılamanın her aşamasında mahkemece resen gözetilmesi gerekli olumsuz dava koşullarındandır. Öte yandan aynı taşınmaz yada taşınmazlarla ilgili olarak kesin hükmün varlığı halinde sonraki günlü uyuşmazlıkların önceki günlü kesin hükme göre çözümlenmesi zorunludur. Gerçekten bu hukuksal olgu sağlıklı sonuca varmanın temel koşullarındandır.
+Mahkemece bu hukuksal olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 10.10.2012 gününde oybirliği ile karar verildi.
