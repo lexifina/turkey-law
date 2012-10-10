@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10943 E. , 2012/10091 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılmak, tehdit, ihaleye fesat karıştırmak, 6136 sayılı Kanuna aykırılık ve suç işlemek amacıyla örgüt kurmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 17. Ağır Ceza Mahkemesiyle ... 22. Ağır (TMK 10. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 22. Ağır (TMK 10. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Ağır Ceza Mahkemesinin 12/07/2012 gün ve 2012/137 E. 2012/80 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2012 tarihinde oybirliğiyle karar verildi.
