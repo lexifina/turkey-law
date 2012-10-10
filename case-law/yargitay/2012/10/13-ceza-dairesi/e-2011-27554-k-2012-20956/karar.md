@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/27554 E. , 2012/20956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'un diğer sanıklarla önceden verdikleri karar doğrultusunda hırsızlık suçuna doğrudan katıldığı gözetilmeden, hakkında 765 sayılı TCK'nun 64/1. maddesi delaletiyle 493/1-son maddesi yerine yazılı şekilde karar verilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Ceza Genel Kurulu'nun 04.03.2008 tarih ve 647/43 ile 23.03.2004 tarih ve 41/70 sayılı kararlarında da belirtildiği üzere; sanık hakkında 765 sayılı TCK'nun 65/3. maddesinin uygulanmamış olması sebebiyle, ceza 1 yıl 9 ay hapis olarak belirlenmiş ve 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, 5728 sayılı Yasanın geçici madde: 1/1. fıkrası yollamasıyla, aynı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231/5-14. maddesindeki hükmün açıklanmasının geri bırakılması müessesesinin uygulanabilirlik sınırları içerisine girmiş ise de; sanığın sabit kabul edilen eyleminin mahkeme uygulamasına göre cezasının 3 yıl 6 ay olarak belirleneceğinden ve aksi hal sanığın; önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasını sağlayacak, sanığa daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacağından, hükmolunması gereken ceza miktarı itibariyle hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'un temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA, 10.10.2012 tarihinde oybirliğiyle karar verildi.
