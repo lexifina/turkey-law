@@ -1,0 +1,17 @@
+(Kapatılan)13. Ceza Dairesi 2011/18175 E. , 2012/21008 K.
+
+"İçtihat Metni"
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında hırsızlık ve mala zarar verme suçlarında kurulan hükmün temyiz incelemesi neticesinde;
+Sanığın önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrür hükümlerinin uygulanması sırasında en ağır cezanın tekerrüre esas alınması gerekirken ... Asliye Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesinden alınan hükümlülüklerin birlikte tekrrüre esas alınnmış olması,
+Bozmayı gerektirmiş, sanık...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "TCK’nun 58. maddesinin uygulanmasına" ilişkin bölümün çıkarılarak, yerine "Sanık ...'in ... Asliye Ceza Mahkemesinin 14.02.2005 tarihinde kesinleşen, 07.09.2006 tarihinde yerine getirilen, 23.12.2004 tarih, 2004/255-596 E-K. sayılı ilamı ile 9 ay 9 gün hapis cezasına hükümlü olduğu ve sanığın söz konusu ilamının tekerrüre esas teşkil ettiği anlaşılmakla; sanığın cezasının TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün temyiz incelemesi neticesinde;
+Sanığın önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak ;
+1-Sanık hakkında 5271 sayılı CMK'nın 253 ve 254. maddeleri uyarınca uzlaşma hükümlerinin değerlendirilmesi gerektiğinin gözetilmemesi,
+2-İşyeri dokunulmazlığını ihlal suçundan TCK'nın 116/2. maddesi yerine aynı yasanın 116/3. maddesi ile uygulama yapılması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, sanık hakkında aleyhe temyiz bulunmadığından 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 10.10.2012 gününde oy birliğiyle karar verildi.
