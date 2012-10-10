@@ -1,0 +1,5 @@
+(Kapatılan)13. Ceza Dairesi 2012/20381 E. , 2012/21325 K.
+
+"İçtihat Metni"
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılmasına ilişkin verilen kararın 5271 sayılı Yasa'nın 231/12. maddesi uyarınca itiraz yolu açık olup temyizi olanaklı olmadığından, itiraz merciince karar verilmek üzere, dosyanın incelenmeksizin, mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 10.10.2012 gününde oybirliğiyle karar verildi.
