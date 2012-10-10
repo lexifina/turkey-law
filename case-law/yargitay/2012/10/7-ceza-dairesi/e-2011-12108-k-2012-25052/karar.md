@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/12108 E. , 2012/25052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- UYAP kayıtlarında yapılan incleme sonucu; sanık ...'in 03/11/2007 yılında işlediği benzer eylemi nedeniyle Aşkale Asliye Ceza Mahkemesinin 2008/11 esas sayılı dosyasında yargılandığının anlaşıldığı, söz konusu dosyanın incelenmesinde Aşkale İlçe Jandarma Komutanlığı'na gelen bir ihbarı üzerine 03/11/2007 günü saat 22:30 sularında Varan Kargo Firmasına ait kamyonun kapalı kasa bölümünde sanık ...'ın yurdun değişik yerlerine gönderdiği kaçak sigaranın ele geçirildiği, bu soruşturma sırasında sanığın ikamet ettiği ve işyerinin bulunduğu Erzurum ili güvenlik güçlerine bilgi verildiği ve 04/11/2007 günü saat 03:15 sularında güvenlik güçlerince sanıklar ... ve ...'a ait Erzincankapı caddesinde bulunan Sancak Askeri Malzemeleri isimli işyerinde ve Harput Mah. Nil Sokak No: 8 adresinde bulunan evlerinin karşısındaki garajda yapılan aramada muhtelif miktarda kaçak sigara ve el feneri bulunduğu cihetle, dosyaların birleştirilerek delillerin birlikte değerlendirilmesi suretiyle sanıkların hukuki durumlarının tayin ve takdirinin gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2- Kabule göre de; Sanıkların sabıkasında bulunan mahkumiyetinde hükmedilen para cezasının miktarına göre kesin nitelikte olduğu ve 5320 sayılı yasanın 8.maddesi gereğince yürürlükte bulunan CMUK'nun 305/son maddesi gereğince de kesin nitelikte hükümlerin tekerrüre esas alınamayacağı düzenlendiğine göre, sanıklar hakkında TCK'nun 58.maddesinde düzenlenen tekerrür hükümlerinin uygulanamayacağı gözetilmeden yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca hükmün BOZULMASINA, 10/10/2012 günü oybirliğiyle karar verildi.
