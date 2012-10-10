@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7946 E. , 2012/14789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı HMK'nun 114. maddesi uyarınca davanın reddine yönelik olarak verilen hükmün davalı vekili ile süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili; taraflar arasında ticari ilişku bulunduğunu, bu ilişki nedeniyle müvekkilinin borcu bulunmadığı halde davalının icra takibi başlattığını belirterek müvekkilinin takip dosyasında davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece; davacının verilen kesin sürede gider avansını karşılamadığı gerekçesiyle HMK'nun 114. maddesi uyarınca davanın dava şartı eksikliği nedeniyle reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1- Davalı vekili katılma yoluyla temyiz dilekçesinde hükme ilişkin itirzalarını da ileri sürmüş ise de, sözkonusu dilekçe temyiz defterine kaydedilmemiş olduğu gibi, harcının da yatırılmadığı anlaşıldığından, davalı vekilinin temyiz isteminin bu nedenle reddi gerekmektedir.
+2- Davacı vekilinin temyizine gelince; dava, 31.08.2009 tarihinde 1086 sayılı HUMK yürürlükte iken açılmıştır. 1086 sayılı HUMK'nu yürürlükten kaldıran 6100 sayılı HMK 01.10.2011 tarihinde yürürlüğe girmiştir. 6100 sayılı Kanun'un 120. maddesine göre davacı, yargılama harçları ile Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı dava açarken mahkeme veznesine yatırmak zorundadır.
+Adalet Bakanlığınca çıkarılan ve 30.09.2011 tarihli 28070 sayılı Resmi Gazetede yayımlanan gider avansı tarifesinin 4. maddesinde dava açılırken davacının ödemesi gereken avanslar gösterilmiştir. 6100 sayılı HMK'nun 448. maddesine göre kanun hükümleri tamamlanmış işleri etkilememek kaydıyla derhal uygulanır. Davanın açılış tarihi gözetildiğinde tarifenin 4/d maddesinde yer alan 50 TL'nin ödenmesi istenemez. Davanın bulunduğu aşamaya göre tarifenin 4/a maddesinde yer alan tüm tebligat giderinin ödenmesi de istenemez. Mahkemece 110 TL olarak gösterilen gider avansının hangi kalemlerden olduğu açıkça belirtilmediği gibi, 6100 sayılı HMK 448 maddesi hükmü gözetilmeden, gider avansı saptanıp davacıya kesin süre verildiği anlaşılmaktadır. Gider avansı ile ilgili ara karar davanın açılış tarihi gözetildiğinde, HMK'nın 448. maddesine aykırı olması nedeniyle davanın usulden reddi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenle hükmün temyiz eden davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 10.10.2012 gününde oybirliğiyle karar verildi.
