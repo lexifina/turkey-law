@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2012/28579 E. , 2012/33964 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetine dair,
+
+Dairemizin 07.03.2012 tarih 2011/13423 esas 2012/8639 sayılı düzeltilerek onama kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 17.05.2012 tarih 2008/23877 sayılı itiraznamesi ile;sanık ...'ın temyiz incelemesinden önce ölümü nedeniyle kamu davasının düşürülmesine karar verilmesi; sanık ... yönünden ise mahkumiyetine esas suç 5237 sayılı TCK'nin 86/2. maddesi ile ilgili olup bu maddede seçimlik cezadan hapis cezasının uygulanması tekerrür halinde 5237 sayılı TCK'nin 58/3. maddesi gereğince zorunlu olduğu, hükmün düzeltilerek onanması halinde ise sanık lehine olan 5237 sayılı TCK'nin 50. ve 51. maddeleri ile seçimlik ceza olan adli para cezası uygulanamayacağından tekerrür hükümlerinin uygulanmasına ilişkin kısım çıkartılarak dairemizin düzeltilerek onanması ile ilgili kaldırılarak düşme ve bozma talebiyle Yüksek Yargıtay Birinci Başkanlığına dosyanın gönderilmesinden sonra 05.07.2012 tarih ve 6352 sayılı Yasanın 99. maddesiyle ile 5271 sayılı CMK'nin 308. maddesine eklenen 2 ve 3. bentler ile aynı yasanın geçici 5. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli hakkındaki Kanuna eklenen geçici 5. madde hükmü uyarınca Yüksek Yargıtay Ceza Genel kurulunca henüz karara bağlanmayan dosyanın itirazen incelenmek üzere Dairemize gönderilmesi üzerine yapılan incelemede;
+Gereği görüşülüp düşünüldü:
+1) Yerinde görülen Yargıtay Cumhuriyet Başsavcılığının itirazının KABULÜNE,
+2) Dairemizin 07.03.2012 tarih 2011/13423 esas 2012/8639 sayılı düzeltilerek onama kararının KALDIRILMASINA,
+a) Sanık ... yönünden yapılan incelemede;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, ... ve ... oğlu, ..., 25.01.1963 doğumlu, ... TC kimlik numaralı ...’in mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce 10.06.2010 tarihinde öldüğünün anlaşılması karşısında, sanık hakkında açılan kamu davasının 5237 sayılı TCK’nin 64/1. maddesi gereğince düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince sanık hakkında açılan kamu davasının 5237 sayılı TCK’nun 64/1 maddesi yollaması ile 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE,
+a)Sanık ... yönünden yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın dosyada mevcut adli sicil kaydında bulunan ve tekerrüre esas alınan hüküm, halen yürürlükte bulunan 1412 sayılı CMUK'un 305. maddesine göre kesin olan mahkumiyetlerin tekerrüre esas alınamayacağı gözetilmeden sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 10.10.2012 gününde oybirliğiyle karar verildi.
