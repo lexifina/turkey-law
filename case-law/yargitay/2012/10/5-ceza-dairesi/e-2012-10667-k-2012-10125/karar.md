@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10667 E. , 2012/10125 K.
+
+"İçtihat Metni"
+Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, dava konularının farklı olmasına, dava dosyalarının onaylı örneklerinin getirilmesi olanağının mevcut olmasına göre; davaların birlikte yürütülmesinde yarar görülmediğinden ... 3. Asliye Ceza Mahkemesinin 2012/353 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2012 tarihinde oybirliğiyle karar verildi.
