@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/6523 E. , 2012/6938 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 09.04.2012 gün ve 2011/4671-2012/2531 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü: Karar düzeltme isteğinde bulunan davacı Hazine 22.04.2011 gün ve 2010/90-2011/445 E.K. sayılı karara karşı temyiz yoluna başvurmadığından sözkonusu mahkeme kararı davacı yönünden kesinleşmiştir. Bu nedenle dairenin ONAMA kararına karşı karar düzeltme isteğinde bulunamaz. Bu sebeplerle davacı Hazine'nin karar düzeltme isteminin REDDİNE, 10.10.2012 gününde oybirliği ile karar verildi.
