@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9862 E. , 2012/10122 K.
+
+"İçtihat Metni"Suç örgütü kurma, yönetme, üye olma ve Kaçakçılık Yasasına aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05/08/2011 gün ve 2011/538 E. 2011/421 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2012 tarihinde oybirliğiyle karar verildi.
