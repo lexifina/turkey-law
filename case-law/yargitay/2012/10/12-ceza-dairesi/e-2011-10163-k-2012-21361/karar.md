@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/10163 E. , 2012/21361 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hükü : 2863 sayılı Kanunun 74/2. cümle, 5237 sayılı TCK'nın 62/1, 50, 52/4. maddeleri gereğince mahkumiyet,
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, 2007 yılı Mart ayı içerisinde Banaz ilçesi, Ulupınar Köyü, Tokas deresi mevkiinde tarihi eser bulmak amacıyla kaçak kazı yaptıkları, temyize gelmeyen sanık ...'in cep telefonuyla çektiği anlaşılan görüntülere göre sanıkların kazı yaptıkları yerden bir adet haç ve iki adet kandilliği çıkardıkları, sanıkların bu şekilde elde ettikleri tarihi eserlerin ele geçirilemediği, sanıklardan ...'in Uşak ili Güre Jandarma Karakoluna müracaat ederek kaçak kazı sonucu elde edilen tarihi eserlerin satılmasından sonra kendisine verileceği vaat edilen paranın ödenmemesi sebebiyle diğer sanıkları ihbar ettiği, sanıkların, dosya içeriside mevcut çekilen cep telefonu kayıtlarındaki kişilerin kendileri olduklarını kabul edip bu görüntülerin sanıklardan Orhan'ın bağ evinde çekildiğini, görüntülerde görünen haçın demirden yapılma maddi değeri olmayan eski bir haç olduğunu iddia ettikleri, ancak kaçak kazı yapıldığı iddia edilen yerde Banaz Jardarma Komutanlığı'nın 13.04.2007 tarihli olay yeri tespit tutanağına göre, 8 yerde 1 metreye yakın kazı çukurlarının bulunduğunun tespit edildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların suçu işlemediklerine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 10.10.2012 tarihinde oybirliğiyle karar verildi.
