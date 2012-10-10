@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2012/15700 E. , 2012/17034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR :
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin iş bölümü alanı, 09/02/2011 gün ve 6110 sayılı Yasa'nın 8. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Yargıtay Büyük Genel Kurulu'nun 09/02/2012 gün ve 2012/1 sayılı kararı ile belirlenmiştir.
+Asliye Hukuk Mahkemesinden verilen inceleme konusu gönderme kararı, hizmet sözleşmesinden doğan uyuşmazlığa ilişkin olup belirgin şekilde Dairemizin iş bölümü alanı dışında bulunmakta ve niteliği bakımından Yargıtay 13. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+Sonuç: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 13. Hukuk Dairesine GÖNDERİLMESİNE, 10/10/2012 gününde oybirliğiyle karar verildi.
