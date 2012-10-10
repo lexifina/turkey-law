@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/21778 E. , 2012/21350 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b; 5237 sayılı TCK'nın 62/1, 51. maddeleri gereğince mahkumiyet, erteleme.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanunun 65/b maddesinde düzenlenen hapis cezası miktarının alt sınırının 2 yıl olduğu gözetilmeden, sanık hakkında temel hapis cezasının 1 yıl olarak eksik tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Konya Kültür ve Tabiat Varlıkları Koruma Kurulu'nun 03.10.1991 gün ve 1136 sayılı kararıyla 1. derece doğal sit alanı olarak tescil edilen Beyşehir Gölü Milli Park sahasında bulunan göl içindeki adada, sanığın dosya içerisinde mevcut bilirkişi raporlarına göre, iki oda ve teras, terasın üzerinde fırın olduğu, birinci odanın tuğla kullanılarak yapılan yığma bir yapı olduğu, her iki odanın çatısının oluklu çinko ile kaplı olduğu, fırın ve müştemilatının tuğla ile yapıldığı ve yığma fırın kapağının çelik olduğu, adanın eğimli olması sebebiyle, düzgün bir yüzey elde edebilmek için kuru taş duvar ile zeminin düzenlendiği, bu zeminin betonlanarak kullanılır duruma getirtildiği, yapının inşaasında, dışarıdan getirtilen ve adada bulunan doğal taşların, çatıda ve ahşap odada inşaat ahşabı ile doğramalık ahşabın, tuğla ve harcın, az miktarda betonun kullanıldığı, suça konu yapının birinci derece doğa sit alanı ve milli park sınırları içerisinde bulunduğu bu nedenle 2863 sayılı Kanunun 9. maddesi ve 2873 sayılı Kanunun 14/e maddesi ile yasaklanan inşai faaliyet olduğunun bildirildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın suç işleme kastının bulunmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 10.10.2012 tarihinde oybirliğiyle karar verildi.
