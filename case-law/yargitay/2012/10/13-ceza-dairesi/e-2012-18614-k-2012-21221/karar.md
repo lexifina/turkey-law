@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2012/18614 E. , 2012/21221 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Hükümlüler ... ve ... hakkında kurulan hükümlerin temyiz incelemesinde,
+Hükümlüler ... ve ... hakkında kurulan 07.12.2006 gün ve 2004/228 Esas 2006/502 Karar sayılı önceki hükmün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlüler hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Hükümlüler hakkındaki kararın kesinleşmesinden sonra, aynı dosyada sanık olan ... ve ... ilişkin ilk hükmün, adı geçen sanıklar müdafiileri tarafından temyiz edilmesi ve Yargıtay 6. Ceza Dairesi tarafından sanıklar ... ve ... ilişkin yönünden hükmün bozulması üzerine, hakkında hüküm kesinleşmiş olan ... ve ...'nın tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle, ... ve ... hakkında yeniden kurulan 2. hükme yönelik, hükümlüler müdafiinin konusu bulunmayan temyiz itirazının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE, 5252 sayılı Kanun'un 9/3. maddesine göre, gereğinin takdiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+B-Sanıklar ıklar ... ve ... hakkında kurulan hükmün temyiz incelemesine gelince;
+Sanıkların eylemine uyan hırsızlık suçunun gerektirdiği cezaların türü ve üst sınırına göre; 765 sayılı TCK'nın 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının suç tarihi olan 08.09.2003 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiilerinin bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞMESİNE, 10.10.2012 tarihinde oybirliğiyle karar verildi.
