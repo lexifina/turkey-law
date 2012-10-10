@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/6023 E. , 2012/10796 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAHİLİ DAVALILAR:3)...
+4)...
+5)...
+6) ...
+
+Taraflar arasındaki maddi hasarlı trafik kazasına ilişkin dava da verilen karar davalı ... vekili tarfından temyiz edilmekle dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yerel mahkeme hükmünün davalı ... vekili ile dahili davalı ...’a tebliğine dair belgeye dosyada rastlanılamadığından, adı geçene hüküm tebliğ edilmişse tebliğ belgesinin dosyaya konulması, ya da kayıtlar üzerinde inceleme yapılarak tebliğ tarihinin saptanıp bildirilmesi, aksi halde hükmün davalılara usulen tebliği ile temyiz süresi beklendikten sonra geri çevrilmesi için dosyanın yerel mahkemeye İADESİNE, 10/10/2012 gününde oybirliğiyle karar verildi
