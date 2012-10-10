@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2012/28869 E. , 2012/33770 K.
+
+"İçtihat Metni"Kasten yaralama suçundan suca sürüklenen çocuk ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e, 31/3, 62/1 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Bakırköy 6. Çocuk Mahkemesinin 14/02/2012 tarihli ve 2011/668 Esas, 2012/77 sayılı kararına karşı Adalet Bakanlığı'nın 15.08.2012 tarih ve 2012/13787-48105 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 29.08.2012 tarih ve 2012/223517 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Kararın gerekçe bölümünde "hakkında Hükmün Açıklanmasının Geri Bırakılması uygulanmasına" şeklinde yazılmasına rağmen hüküm fıkrasında hükmün açıklanmasının geri bırakılmasına karar verilmemek suretiyle gerekçe ile hüküm arasında çelişkiye sebebiyet verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ileri sürülen düşünceler yerinde görüldüğünden Bakırköy 6. Çocuk Mahkemesinin 14.02.2012 ... ve 2011/668 Esas, 2012/77 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (a) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.10.2012 gününde oybirliğiyle karar verildi.
