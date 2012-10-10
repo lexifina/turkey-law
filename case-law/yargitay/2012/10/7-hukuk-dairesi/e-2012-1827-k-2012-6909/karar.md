@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/1827 E. , 2012/6909 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, davacı tarafından kendi adına tapulu taşınmaz üzerinde bulunan muhdesatın kendisine ait olduğunun tespiti ile davalının muhdesata el atmasının önlenmesi talebine ilişkindir.
+Dava konusu 98 parsel sayılı taşınmazın davacı adına kayıtlı olduğunun anlaşılmasına göre taşınmaz üzerinde bulunan bina niteliğindeki muhdesatın kendisine ait olduğunun tespitini istemekte hukuki yararının bulunmadığı açıktır.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere, tarafların ortak tanık olarak gösterdikleri ...'ün beyanlarına ve hüküm yerinde gösterilen gerekçelere göre davalının taşınmaz üzerinde bulunan binanın zemin üstü 1.katında bulunan ve davacı tarafından yaptırılan dairenin davacının rızası ile davalı ...'ün kullanımına bırakıldığı dosya kapsamıyla belirlenmiştir.
+Hal böyle olunca davalının taşınmazda haksız el atmasının bulunmadığının da anlaşılmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2.75 TL harcın hükmü temyiz eden davacıdan alınmasına, 10.10.2012 gününde oybirliği ile karar verildi.
