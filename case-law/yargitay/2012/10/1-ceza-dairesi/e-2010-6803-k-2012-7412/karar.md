@@ -1,0 +1,18 @@
+1. Ceza Dairesi 2010/6803 E. , 2012/7412 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2010/240166
+MAHKEMESİ : Bartın Ağır Ceza Mahkemesi
+TARİHİ VE NO : 23/02/2010, 2009/291 (E) ve 2010/18 (K)
+SUÇ : Olası kast ile öldürme
+
+TÜRK MİLLETİ ADINA
+Sanık Ahmet hakkında maktul Lütfi'yi olası kastla öldürme suçundan kurulan hükmün incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, takdire ilişen cezayı azaltıcı sebebinin niteliği ve haksız tahrikin varlığı takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde gerekçenin yetersiz olduğuna, yasal savunma koşullarının varlığına, katılanlar vekilinin haksız tahrik bulunmadığına, takdiri indirim maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Oluşa ve dosya içeriğine göre; sanık Ahmet'in maddi sıkıntı nedeniyle maktul Lütfi'den faiziyle ödenmek üzere borç para aldığı ve bu nedenle yazılı bono imza ederek maktule verdiği, olay tarihinden yaklaşık 6 gün önce sanığı gören maktulün borcun zamanında ödenmemesi nedeniyle sanığa hakaret ettiği, sanığın da kolluk güçlerine şikayette bulunduğu ancak sonra şikayetini geri aldığı, olay tarihinde akşam saatlerinde sanığın kahvehanede oturduğu sırada maktulün alkollü şekilde yanında arkadaşı Rıza da olduğu halde etrafta bulunanların duyacağı şekilde küfür ederek sanığı dışarı çağırdığı ve parayı ödeyemiyorsa evinden karısını getirsin diyerek bağırdığı, kahvede bulunanların sanığı dışarı bırakmak istemedikleri ancak sanığın çıktığı, maktulün hakaretlerine devam ederek yanında bulunan Rıza ile birlikte sanığı darp etmeye başlamaları üzerine sanığın da üzerinde bulunan tabancayı çektiği, maktulün sanığın silah bulunan el bileğini tutarak müdahale etmek istediği sırada sanığın ateşi sonucu karnından aldığı ateşli silah yaralanmasına bağlı olarak hayatını kaybettiği olayda;
+a)Sanığın yoğunlaşan husumet nedeniyle kahveden dışarı çıkarak tabancasını çekip atışa hazır hale getirmesi, tetik hakimiyetini bırakmadan maktulün elinde bulunan silaha müdahalesi için bileğini tutmasına rağmen hayati bölge olan karın bölgesine silahını ateşlemiş olması karşısında kastının maktulü öldürmeye yönelik olduğu ve haksız tahrik altında kasten insan öldürme suçundan hüküm kurulması gerektiği gözetilmeden yazılı şekilde olası kastla insan öldürme suçundan hüküm kurulması,
+b)Adli sicil kaydına ve dosyaya getirtilen onaylı ilam örneğine göre; sanığın Bartın Sulh Ceza Mahkemesi'nin 26.09.2007 tarih ve 2007/422-682 karar sayılı ilamı uyarınca aldığı erteli 5 ay hapis cezasının 31.10.2007 tarihinde kesinleştiğinin anlaşılması karşısında, hakkında TCK.nun 58 maddesinin uygulanması gerektiğinin düşünülmemesi,
+c) Kabule göre de;
+Maktulün, sanığı darp edip birden fazla hakaret etmesinden ibaret haksız tahrik oluşturan eylemlerinin niteliği, devamlılığı ve ulaştığı boyut dikkate alınarak; 1/4 ila 3/4 arasında cezadan indirim öngören TCK.nun 29. maddesi ile yapılan uygulama sırasında, cezadan makul oranda indirim yapılması yerine yazılı şekilde asgari oranda indirim yapılması,
+Bozmayı gerektirmiş olup, sanık müdafiinin ve katılanlar vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 10/10/2012 gününde oybirliği ile karar verildi.
+10/10/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... huzurunda ve duruşmada savunmasını yapmış bulunan sanık A.. M.. müdafii avukat ...yokluğunda 11/10/2012 gününde usulen ve açık olarak anlatıldı.
