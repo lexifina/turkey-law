@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/10651 E. , 2012/17127 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti usulüne aykırı terk etmek
+HÜKÜM : Mahkumiyet
+
+1- Ayrıntıları, Yargıtay Ceza Genel Kurulunun 14.02.2012 tarih ve 2011/505, 509, 513, 21.02.2012 tarih ve 2011/506, 510, 511 ve 621 esas sayılı kararlarında da açıklandığı üzere, İİK.nun 337/a maddesinde düzenlenen “ticareti usulüne aykırı terk etmek” suçunun ticaret şirketleri müdür ve yetkililerince de işlenmesinin mümkün olduğu cihetle; ticaret şirketi yetkilisi olan sanığa isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi ve bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu ticaret şirketinin ticareti terk edip etmediği yönünde zabıta araştırması yaptırılarak ve kayıtlı olduğu vergi dairesi müdürlüğünden mükellefiyetinin devam edip etmediği sorularak, sonucuna göre hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+2- Kabule göre de, İİK'nun 352. maddesi uyarınca, dava ve cezanın aynı Yasanın 354. maddesinde yazılı sebeplerden düşeceğinin kararda belirtilmesi gerektirmesi ve bu maddenin uygulanması halinde 5237 sayılı TCK’nun 50/1-b maddesinin uygulanamayacağı gözetilmeksizin, sanık hakkında verilen hapis cezasının, zararın tamamen tazmini suretiyle giderilmesi seçenek yaptırımına çevrilmesine karar verilmesi,
+Yasaya aykırı, sanık temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11/10/2012 gününde oybirliğiyle karar verildi.
