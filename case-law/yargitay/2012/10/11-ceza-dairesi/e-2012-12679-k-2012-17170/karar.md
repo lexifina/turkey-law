@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/12679 E. , 2012/17170 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+
+Borçluları farklı olan suça konu senetlerin katılan bankaya 11.09.1998 ve 30.11.1998 tarihinde verildikleri anlaşılmakla, gerekçeli karar başlığında "27.11.1998" olarak yanlış yazılan suç tarihleri 30.11.1998 ve 11.09.1998 kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “memur olmayan kimsenin resmi belgede sahteciliği” suçunun 1.6.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK. nun 204/1. maddesinde öngörülen cezasının miktarı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suçların işlendiği 30.11.1998 ve 11.09.1998 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 11.10.2012 gününde oybirliğiyle karar verildi.
