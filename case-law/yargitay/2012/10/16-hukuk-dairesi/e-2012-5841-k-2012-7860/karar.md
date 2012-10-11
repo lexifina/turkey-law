@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5841 E. , 2012/7860 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Kışla Mahallesi çalışma alanında bulunan 1125 ada 71 parsel parsel sayılı 500,00 metrekare yüzölçümündeki taşınmaz, ... Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacılar ..., ... tarafından davalılar Hazine ve ... ... aleyhine ... Asliye Hukuk Mahkemesinde açılan tescil davası davaya konu parsel hakkında tutanak düzenlenmiş olması nedeniyle ... Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulü ile dava konusu 1125 ada 71 parsel parsel sayılı taşınmazın 1/2 payının davacı ... Karakaya, 1/2 payının davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.10.2012 gününde oybirliği ile karar verildi.
