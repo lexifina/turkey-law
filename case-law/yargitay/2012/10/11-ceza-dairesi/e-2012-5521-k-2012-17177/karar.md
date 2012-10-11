@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/5521 E. , 2012/17177 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Belge sayısı gözetilerek hapis cezasının alt sınırdan ayrılarak belirlenmesi gerektiğinin düşünülmemesi isabetsizliği, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ayrıntısı Yargıtay Ceza Genel Kurulunun 23.02.2010 gün ve 6-230/32 E, K sayılı kararında da belirtildiği üzere, 5237 sayılı TCK’nun 51/3. maddesindeki deneme süresinin kazanılmış hakka konu olamayacağı cihetle, cezası ertelenen sanık hakkındaki deneme süresinin alt sınırının mahkum olunan ceza süresinden az olamayacağının gözetilmemesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 5237 sayılı TCK’nun 51/3. maddesinin uygulanmasına ilişkin bölümde yer alan “ 1 yıl” ibaresi yerine “ 1 Yıl 8 ay” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.10.2012 gününde oybirliği ile karar verildi.
