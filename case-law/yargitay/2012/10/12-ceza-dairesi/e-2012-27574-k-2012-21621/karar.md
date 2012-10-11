@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/27574 E. , 2012/21621 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Karşılıksız Çek Düzenleme
+Hüküm : 10/04/2012 tarih 2012/310 esas, 2012/232 karar sayılı kararına karşı katılan vekilinin itirazının reddine,
+
+Karşılıksız çek keşide etmek suçundan sanık ... hakkında Mersin 2. Asliye Ceza Mahkemesince yapılan yargılama sonunda, 01.10.2009 tarihinde, 2008/824 esas ve 2009/728 karar sayı ile verilen beraat hükmünün katılan vekili tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 01.03.2012 tarihinde 6273 sayılı Kanun'un yürürlüğe girmesi nedeniyle incelenmeksizin dosyanın mahalline iade edildiği, mahkemesince evrak üzerinde yapılan inceleme neticesinde, 10.04.2012 tarihli, 2012/310 esas, 2012/232 karar sayılı karar ile “5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5. maddesi gereğince sanık hakkında çek düzenleme ve çek hesabı açma yasağına hükmedilmesine yer olmadığına” ilişkin verilen karara katılan vekili tarafından itiraz edilmesi üzerine, Mersin 4. Ağır Ceza Mahkemesi'nin 17.05.2012 tarihinde verdiği 2012/404 değişik İş sayılı kararı ile itirazın reddine karar verildiği, katılan vekili tarafından belirtilen karar temyiz edildiğinden, Yargıtay Cumhuriyet Başsavcılığınca temyiz talebinin reddi isteğiyle dava dosyasının tebliğname ekinde gönderilmesi üzerine, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 271/4. maddesine göre, itiraz üzerine verilen kararlar kesin nitelikte olduğundan, Mersin 4. Ağır Ceza Mahkemesi'nin 17.05.2012 tarih ve 2012/404 Değişik İş sayılı kararına yönelik katılan vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE, 11.10.2012 tarihinde oybirliğiyle karar verildi.
