@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2012/15249 E. , 2012/17195 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+1-Dava 15.1.1998 tarihinde gerçekleşen iş kazasında ölen sigortalının hak sahiplerinin uğramış olduğu maddi ve manevi zararın giderilmesi istemine ilişkindir.Hüküm Asliye Hukuk Mahkemesince verilmiştir.HUMK 432/1.maddesi uyarınca temyiz süresi 15 gün olup bu süre ilamın taraflardan her birine tebliği ile işlemeye başlar .Somut olayda ilam temyiz isteminde bulunan ... vekiline 2.4.2009 tarihinde tebliğ edilmiş temyiz ise yasal 15 günlük süre içinde 14.4.2009 tarihinde gerçekleştirilmiştir.
+Her ne kadar temyiz incelemesi sırasında maddi hata sonucu Dairemizin 3.10.2010 gün ve 2010/4536 E,2011/7470 k sayılı kararı ile hükmün İş Mahkemesince verildiği 5521 sayılı İş Mahkemeleri Kanunun 8.maddesi hükmüne göre İş Mahkemelerinde verilen nihai karaların yasal 8 günlük süre içinde temyizinin gerektiği davalılardan ... vekiline kararın 4.4.2008 tarihinde tefhim edilmesine rağmen temyizin 14.4.2009 tarihinde gerçekleştiği yasal 8 günlük temyiz süresinin fazlası ile geçtiği gerekçesiyle davalının temyiz isteminin süre aşımı nedeni ile reddine karar verilmiş ise de hükmün Asliye Hukuk Mahkemesince verildiği ve davalının yasal 15 günlük sürede temyiz istemini gerçekleştiği görülmekle bu davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03..10.2010 tarih ve 2010/4536 E, 2011/7470 K sayılı kararının kaldırılarak davalı vekilinin temyiz itirazlarının incelenmesine geçildi.
+2-Dosyadaki yazılara toplanan delillere ve bozma doğrultusunda yapılan yargılama kapsamında hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle, dayanağı maddi delillere ve özellikle bu delillerin taktirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazlarının reddi ile hükmün onanmasına karar vermek gerekmiştir. .
+SONUÇ: Yukarıdaki nedenlerle Dairemizin 03.10.2010 tarih ve 2010/4536 E, 2011/7470 K sayılı kararının kaldırılarak mahkemenin 4.4.2008 tarihli davanın kısmen kabulüne ilişkin kararın ONANMASINA, 11/10/2012 gününde oybirliğiyle karar verildi.
