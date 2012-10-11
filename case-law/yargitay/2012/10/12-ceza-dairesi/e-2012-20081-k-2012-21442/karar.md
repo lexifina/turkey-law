@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20081 E. , 2012/21442 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Yangın Sonucu Ölüme Neden Olma
+Hüküm : 765 sayılı TCK'nın 383/2-son, 59/2, 647 sayılı Kanun'un 6. maddeleri uyarınca mahkumiyet, (Tüm sanıklar için)
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay tarihinde sanıklardan ...'nün genel müdürlüğünü yaptığı,...'ın kalite kontrol sorumlusu olduğu... Hanım ...'in gıda teknikeri olarak çalıştığı Doğan Gıda Sanayi Ticaret A.Ş. ait bisküvi fabrikasında staj yapan sanık ...’ün aynı işyerinde staj yapmakta olan mağdure ..., ... ve ölen ... ile birlikte hazırladıkları açık alev kaynağında mikrobiyoloji deneyi yapmakta iken ...'ün elindeki alkol şişesini deney masasının üzerinde bulunan pamuğun üzerine yoğun bir şekilde dökmesi sonucunda ortaya çıkan alev topunun ve oluşan patlamanın, masanın karşı tarafındaki ..., ... ve ...’in giysilerini ve bedenlerini yakması sonucunda mağdurlar ... ve ...’nın yaralanmalarına, ölen ...’in vücudunda oluşan yanık sonucu ölümüne sebebiyet verdiği olayda, sanıkların eylemlerinin 765 sayılı TCK'nın 383/2. maddesinde tanımlanan yangın ve infilak kapsamında bulunmadığı 5237 sayılı TCK'nın 7. maddesi gözetilerek 765 saylı TCK'nın 455/2 veya 5237 sayılı TCK'nın 85/2. maddesinde düzenlenen taksirle ölüme neden olma suçunu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı olduğundan, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, suç vasfı yönünden kazanılmış hak olmayacağı gözetilerek, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanıkların ceza süresi yönünden kazanılmış haklarının saklı tutulmasına, 11.10.2012 tarihinde oybirliğiyle karar verildi.
