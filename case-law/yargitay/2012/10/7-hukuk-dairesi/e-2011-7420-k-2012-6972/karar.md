@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/7420 E. , 2012/6972 K.
+
+"İçtihat Metni" Taraflar arasındaki dava sonucunda verilen hükmün Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle duruşma için tebliğ edilen 2.10.2012 günü belirlenen saatte temyiz eden ... geldi, gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyada belgeler incelendi. Gereği görüşüldü:
+Marmaris Kadastro Mahkemesinin 2009/1887-2010/826 E-K sayılı, Marmaris Asliye 2.Hukuk Mahkemesinin 1995/4 Esas sayılı dava dosyalarının ilgili mahkemelerinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.10.2012 tarihinde oybirliği ile karar verildi
