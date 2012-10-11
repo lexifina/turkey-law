@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2011/15256 E. , 2012/9847 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Hatay 4. Asliye Ceza Mahkemesinden verilen 19.03.2008 gün ve 2006/526 Esas, 2008/204 Karar sayılı hükümlerin Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan hürriyeti tahdit suçunun, 765 sayılı TCK.nın 179/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4. maddesine göre 5 yıllık asli zamanaşımına tâbi olduğu, sanıkların sorgusunun yapıldığı 30.04.2007 ve 26.03.2007 tarihinden inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle kurulan hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 11.10.2012 tarihinde oybirliğiyle karar verildi.
