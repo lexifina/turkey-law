@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2274 E. , 2012/6992 K.
+
+"İçtihat Metni" Dava, abonelik sözleşmesine dayalı itirazın iptali istemine ilişkindir. Taraflar tacirdir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren iş bölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (19).Hukuk Dairesine ait olmakla birlikte (1) ve (13) Hukuk Daireleri tarafından aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 11/10/2012 gününde oybirliği ile karar verildi.
