@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/3718 E. , 2012/21592 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 51, 53/6. maddeleri gereğince mahkumiyet,
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, Üst Cumhuriyet Savcısı ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 06.11.2007 gün ve 167/222 sayılı kararında belirtildiği üzere Ağır Ceza Mahkemesi nezdindeki Cumhuriyet Savcılarının yargı çevresindeki Asliye ve Sulh Ceza Mahkemelerinin hükümlerine karşı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi gereğince tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil tefhimle başlayacağı 11.03.2009 tarihinde verilen hükme karşı 28.04.2009 tarihinde yapılan temyiz isteminin süresinde olmadığı anlaşılmakla, üst Cumhuriyet savcısının temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca REDDİNE ,
+Sanığın temyiz itirazlarına gelince;
+1- İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, olay sonucu bir kişinin basit tıbbi müdahale ile giderilebilecek şekilde, bir kişinin kemik kırığının hayati fonksiyonlarını ağır derecede etkileyecek şekilde yaralandığı nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari haddin çok üzerinde temel ceza tayin edilerek teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+2- 5237 sayılı TCK'nın 51/2. maddesi gereğince cezanın ertelenmesi mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir ise de, sözü edilen maddi zararın nelerden ibaret olduğu ve miktarı hususunda mahkemece tespit yapılmadan mağdurların uğradığı maddi ve cismani zararların belgelenebilir olanları karşılaması koşuluyla ertelemeye karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 11.10.2012 tarihinde oybirliğiyle karar verildi.
