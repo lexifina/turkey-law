@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2011/5558 E. , 2012/43540 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2010/2266
+MAHKEMESİ : İzmir 6. Asliye Ceza Mahkemesi
+TARİHİ : 28/04/2009
+NUMARASI : 2007/592 (E) ve 2009/323 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Olay hakkında bilgisi olduğu bildirilen tanık K.. O.. dinlenilmeden ve tanık T.. Ş..’ in soruşturma evresinde, sanığın katılanın yüzüne karşı “pezevenk” dediğini söylerken kovuşturma evresinde katılanın yokluğunda babasına yönelik küfür ettikleri şeklindeki beyanları arasındaki çelişki giderilmeden, giderilemediği takdirde hangi anlatımın hangi nedenle üstün tutulduğu belirlenip tüm kanıtlar birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda katılanın tazminat istemi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen suçtan doğan ve hakimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “katılan tarafın uğradığı maddi ve manevi zararları gidermemesi ve ileride bir daha suç işlemeyeceği konusunda olumlu bir kanaat oluşmaması” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafii ve O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 11.10.2012 tarihinde oybirliğiyle karar verildi.
