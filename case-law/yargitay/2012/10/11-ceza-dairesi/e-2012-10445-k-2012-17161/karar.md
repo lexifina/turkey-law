@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/10445 E. , 2012/17161 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1) Sanık ... için:
+Lehe olduğu değerlendirilen 765 sayılı TCK.nun 342/1,80,59 maddeleri gereğince sanığın 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına.CMK.nun 231/5 maddesi gereğince hükmün açıklanmasının geri bırakılmasına.
+2) Sanıklardan ... ve ... için: Atılı suçu işledikleri sabit olmadığından beraatlerine.
+
+1-Müdafinin sanık ... hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair karara yönelen temyiz istemi yönünden yapılan incelemede;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararlar, 5271 sayılı CMK.nun 231/12. maddesi gereğince itiraz yasa yoluna tabi olup temyiz edilebilecek hükümlerden olmadığı anlaşılmakla; sanık müdafiinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE, 5271 sayılı CMK.nun 264/2. maddesi uyarınca başvurusunun itiraz dilekçesi olarak kabulü ile gereğinin mahallinde takdir ve ifası için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Katılan vekilinin sanıklar ... ve ... hakkında kurulan beraat hükümlerine yönelen temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “memur olmayan kimsenin resmi belgede sahteciliği” suçunun, suç tarihinden sonra 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suçun işlendiği 31.07.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 11/10/2012 gününde oybirliğiyle karar verildi.
