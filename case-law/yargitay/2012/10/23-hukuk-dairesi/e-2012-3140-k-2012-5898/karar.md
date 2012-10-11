@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/3140 E. , 2012/5898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı kooperatif vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... ile davacı asil ... gelmiş olmakla duruşmaya başlanarak hazır bulunanların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, müvekkilinin hisse devri sureti ile davalı kooperatife üye olduğunu, üyeliğin dava dışı önceki üyelere kur'ada isabet eden konutun devri nedeni ile müvekkiline ait olmasına rağmen, konutun müvekkiline teslim edilmediğini ileri sürerek, dava konusu taşınmazın mülkiyetinin müvekkiline aidiyetine ve teslimine, davalı adına olan tapu kaydının da iptali ile müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkili kooperatifin üyesi olmadığını, davacının 08.07.2000 tarihinde kooperatif başkanı ile anlaşma yaptığını, ancak başkanın tek başına anlaşma yapmaya yetkisi olmadığını, davacının 12.10.2000 tarihinde üyelikten istifa ettiğini ve kooperatifi ibra ettiğini savunarak, davanın reddini istemiştir.
+Mahkemece, Yüksek 16. Hukuk Dairesi'nin 16.09.2008 gün 2008/4722 Esas 2008/5274 Karar sayılı bozma ilamına uyularak yapılan yargılama sonunda, davacının üyelik ve hisse devri yolu ile davalı kooperatife 13.12.2000 tarihinde ortak olduğu ve adına daire tahsis edilebilmesi için gerekli şartları taşıdığı gerekçesiyle, davanın kabulü ile dava konusu taşınmazın davalı kooperatif adına olan tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiştir.
+Karar, davalı kooperatif vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı kooperatif vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı kooperatif vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 11.10.2012 tarihinde oybirliğiyle karar verildi.
