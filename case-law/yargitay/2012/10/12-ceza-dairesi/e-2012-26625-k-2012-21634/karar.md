@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/26625 E. , 2012/21634 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 04.04.2012
+
+Karşılıksız çek keşide etmek suçundan sanık Mükerrem Aslan Ekinci'nin, 5941 sayılı Çek Kanunu'nun 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Kayseri 2. Sulh Ceza Mahkemesinin 09/02/2012 tarihli ve 2011/937 esas, 2012/37 sayılı kararına yönelik sanık müdafii tarafından yapılan itirazın reddine ilişkin Kayseri 6. Asliye Ceza Mahkemesinin 04/04/2012 tarihli ve 2012/141 değişik sayılı kararını kapsayan dosya incelendi.
+Üzerinde yazılı bulunan düzenleme tarihine göre kanunî süresi içerisinde ibrazında, çekle ilgili olarak karşılıksızdır işlemi yapılması hâlinde çek hesabı sahibi gerçek veya tüzel kişi hakkında, çek düzenleme ve çek hesabı açma yasağı idari yaptırım kararı verilebileceği düzenlemesini getiren, 5941 sayılı Çek Kanunu'nun 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun'un 3. maddesi ile değişik 5/1. maddesi hükmünün, çeki tüzel kişi yetkilisi olarak imzalayan ve çek hesabı sahibi olmayan sanık Mükerrem Aslan Ekinci hakkında uygulama yeri olmadığı gözetilerek itirazın kabulü yerine yazılı gerekçe ile reddine karar verilmesinde isabet görülmediğinden bahisle,
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 06/08/2012 gün ve B.03.0.CİG.0.00.00.04-105-38-4188-2012/13028/46309 sayılı yazılı istemlerine müsteniden ihbar ve Yargıtay Cumhuriyet Başsavcılığının 16.08.2012 gün ve 2012/21883 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kayseri 6. Asliye Ceza Mahkemesi'nin 04/04/2012 tarihli ve 2012/141 değişik işi sayılı kararı, 2012/28 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.10.2012 tarihinde oybirliğiyle karar verildi.
