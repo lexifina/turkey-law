@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4751 E. , 2012/6973 K.
+
+"İçtihat Metni" Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 02.10.2012 günü belirlenen saatte temyiz edenler ... vd. vekili Av.... ve Hazine vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Korkuteli Kadastro Mahkemesinin 2008/459-2010/107 E.K. sayılı dava dosyasının ilgili mahkemeden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi dosyaya konulması, dosyanın yerel mahkemesine İADESİNE, 11.10.2012 tarihinde oybirliği ile karar verildi.
