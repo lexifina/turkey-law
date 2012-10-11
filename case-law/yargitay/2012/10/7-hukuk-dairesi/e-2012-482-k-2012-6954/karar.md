@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/482 E. , 2012/6954 K.
+
+"İçtihat Metni" Dava niteliği ve içeriği itibariyle kadastro tespitine itiraz istemine ilişkindir.
+Temyiz talebinde bulunan davalı ...'a temyiz giderini 7 günlük hak düşürücü süre içerisinde yatırması, aksi halde temyiz isteminden vazgeçmiş sayılacağı ihtarını içerir muhtıra 18.10.2011 tarihinde Tebligat Kanunu'nun 21.maddesine göre usulüne uygun tebliğ edilmiş, davalı ise verilen süre içerisinde temyiz giderlerini mahkeme veznesine yatırmamıştır. Hal böyle olunca mahkemece davalının temyiz talebi hakkında bir karar verilmeksizin dosyanın temyizen incelenmek üzere gönderilmesi isabetsiz olup, öncelikle davalının temyiz talebi hakkında mahkemece bir karar verilmesi için dosyanın yerel mahkemesine İADESİNE, 11.10.2012 gününde oybirliği ile karar verildi.
