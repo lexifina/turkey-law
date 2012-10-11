@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5792 E. , 2012/7938 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Çatma Köyü 109 ada 22 parsel sayılı 10232,04 metrekare yüzölçümündeki taşınmaz, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ..., 109 ada 23 parsel sayılı 11535,94 metrekare yüzölçümündeki taşınmaz ve aynı nedenlerle davalı ... adına tespit edilmiştir. Davacı Hazine, 4753 sayılı Yasa uyarınca oluşan tapu kaydına dayanarak dava açmıştır. Davacı ... ise, 109 ada 22 parsel sayılı taşınmaza yönelik olarak irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda, davacı Hazinenin davasının reddine, davacı ...'in davasının kabulüne, çekişmeli 109 ada 22 parsel sayılı taşınmazın ... adına, 109 ada 23 parsel sayılı taşınmazın ise tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.10.2012 gününde oybirliği ile karar verildi.
