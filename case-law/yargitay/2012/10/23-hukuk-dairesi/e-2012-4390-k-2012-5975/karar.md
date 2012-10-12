@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/4390 E. , 2012/5975 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, kooperatif üyeliğinden istifa eden davalının haksız yere işgal ettiği daireden tahliyesi ve işgal tazminatına mahkum edilmesi amacıyla açtıkları davanın kabulüne karar verildiğini, davalının bu davadan sonra da aynı yeri işgal etmeye devam etmesi üzerine, bu kez 13.02.2010 tarihinden 28.02.2011 tarihine kadar toplam 6.750,00 TL ecrimisil bedelinin tahsili amacıyla başlatılan icra takibine haksız yere itiraz ettiğini ileri sürerek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kooperatif üyeliğinden istifa eden müvekkilinin, ödemiş olduğu aidatlar nedeniyle kooperatiften alacaklı olduğunu, alacakların karşılıklı takas mahsubu gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacı, davalı aleyhine daha önce açtığı tahliye ve ecrimisil davasında tespit edilen aylık 500,00 TL ecrimisil bedeline göre bu davanın konusu icra takibinde ondört ay için 7.000,00 TL ecrimisil ve 364,06 TL işlemiş faiz talep etmiş ise de, kooperatif üyeliğinden istifa eden davalının buna karşılık davacıdan 103.274,13 TL çıkma payı alacağı bulunduğu, istifa eden ortaklara yapılacak geri ödemelerin üç yıl ertelenmesine ilişkin kooperatif genel kurulunda alınan kararın geçerli olmadığı, bu nedenle davalının takas mahsup def'inin yerinde olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1) Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde değildir.
+2)Dava, ecrimisil bedelinin tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
+Mahkemece, takas ve mahsup netleştirilen miktar üzerinden yapılmalıdır. Hükmün her iki tarafın alacak tutarları açıkça belirtilip yazılması suretiyle kurulması gerekirken, infazda tereddüt yaratacak şekilde genel ifadelerle "davalının takas mahsup savunması kabul edilerek davanın reddine." şeklinde hüküm kurulması doğru olmamıştır.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, 12.10.2012 tarihinde oybirliği ile karar verildi.
