@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2012/8989 E. , 2012/15992 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 4. Asliye Hukuk Mahkemesi’nce verilen 23/02/2012 tarih ve 2010/207-2012/46 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 12/10/2012 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Almanya Aschaffenburg Asliye Mahkemesi tarafından verilen 02.01.2009 tarihli 1 O 272/08 numaralı kararın kesinleştiğini ileri sürerek, tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekillerinin diğer temyiz itirazlarının reddi gerekmiştir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir.
+Dairemizce tenfiz davaları nitelikleri itibariyle eda davası değil, tespit davası mahiyetinde kabul edilmesi nedeniyle maktu harca hükmedilmesi gerekirken, nisbi harca hükmedilmesi doğru görülmeyip kararın bu nedenle bozulması gerekirse de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7. maddesi uyarınca hükmün, aşağıda yazılı olduğu şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle, temyiz itirazının kabulü ile kararın (HÜKÜM) bölümünde yer alan 3. paragrafın hükümden çıkarılarak yerine “Alınması gereken 21,15 TL maktu harcın peşin alınan 2.237,10 TL harçtan mahsubu ile fazla alınan 2.215,95 TL harcın karar kesinleştiğinde istek halinde davacıya iadesine” cümlesinin konulmasına ve 5. paragrafın hükümden çıkarılarak yerine “Davacı tarafından ödenen 17,15 TL başvuru harcı ile 21,15 TL maktu karar harcı ve 45,50 TL tebligat gideri olmak üzere toplam 46,80 TL yargılama giderinin davalıdan alınarak davacıya verilmesine” cümlesinin konulmasına, hükmün düzeltilmiş bu haliyle ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12/10/2012 tarihinde oybirliğiyle karar verildi.
