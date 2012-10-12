@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16252 E. , 2012/17241 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+Sanığın, suç tarihinde Dedeoğulları Turizm İnş.San.Tic.Ltd. şirketi muhasebecisi olarak şirkete ait 2006 yılının 01,02,03,04 ve 05. aylarına ilişkin yaptığı bildirimlerin sahte olduğunun iddia olunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, kısmi denetim raporu ve ilgili diğer rapor ya da raporların aslı ya da onaylı suretleri ile iddiaya konu olan bildirge ve belgelerin içinde bulunduğu sigortalı sicil dosyalarının, işyerine ait ticari defter ve belgeler ile sicil dosyasının getirtilip incelenmesi, gerektiği takdirde iddianın doğruluğunun tespiti bakımından bilirkişi raporu alınması, sigortalı gösterilen kişilerin duruşmaya celbi ile tanık olarak dinlenmeleri, kuruma bildirilen sigortalılar hakkında açılmış soruşturma ya da davanın olup olmadığının araştırılması, açıldığının belirlenmesi halinde davaların birleştirilmesi, mümkün olmaması halinde özetinin duruşma tutanağına geçilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ve toplanan tüm deliller birlikte değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdiri gerektiği gözetilmeden, eksik soruşturmayla beraate hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12/10 /2012 gününde oybirliğiyle karar verildi.
