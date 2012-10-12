@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/9282 E. , 2012/17247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 2003 takvim yılı için: Beraat
+2004 takvim yılı için: Mahkumiyet
+
+Karar başlığında yanlış gösterilen suç tarihlerinin 16.04.2004 ve 16.04.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+I-Sanığın 2004 takvim yılında sahte fatura kullanmak suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Aynı takvim yılı içerisinde farklı dönemlerde birden çok sahte fatura kullandığının anlaşılması karşısında hakkında zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamış, sanığın davranışları itibariyle ileride suç işlemeyeceği yolunda olumlu kanaat gelmediği gerekçesiyle sanık hakkında cezanın ertelenmesine yer olmadığına karar veren mahkemenin kabulünde isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonucunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görümeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA,
+II-Katılan vekilinin sanık hakkında “2003 takvim yılında sahte fatura kullanmak” suçundan kurulan beraat hükmüne yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanığa yüklenen "sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 16.04.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASI, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan bu kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 12.10.2012 gününde oybirliğiyle karar verildi.
