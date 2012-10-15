@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/22104 E. , 2012/17391 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği, kamu kurumu aleyhine dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I-Sanık ... müdafiinin, "memurun resmi belgede sahteciliği" suçundan kurulan mahkumiyet hükmüne yönelik temyizinin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Tüm sanıklar hakkında "dolandırıcılık" suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu kurumu aleyhine dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen 5 yıllık asli zamanaşımının, kesici son işlem olan mahkûmiyet kararlarının verildiği 16.04.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafileri, sanık ... ve Sanık Behçet Tekay'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen asli zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 15.10.2012 gününde oybirliği ile karar verildi.
