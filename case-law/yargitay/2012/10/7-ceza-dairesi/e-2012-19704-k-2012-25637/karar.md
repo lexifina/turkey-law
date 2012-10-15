@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2012/19704 E. , 2012/25637 K.
+
+"İçtihat Metni"
+Üçüncü kez alkollü araç kullanmak eyleminden dolayı kabahatli ... hakkında 2918 sayılı Karayolları Trafik Kanunu'nun 48/5.maddesi uyarınca Ankara Cumhuriyet Başsavcılığının 23/08/2011 tarihli ve 2011/4214 kabahat, 2011/3934 sayılı idari yaptırım kararıyla uygulanan 3.600,00 Türk lirası idari para cezasını müteakip, sürücü belgesinin 5 yıl süreyle geri alınması talebinin reddine dair Ankara 8. Sulh Ceza Mahkemesinin 09/03/2012 tarihli ve 2011/4255-4255 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 25.05.2012 gün ve 31165 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.06.2012 gün ve KYB. 2012-152271 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, sanığın alkollü araç kullanma suçunu daha önce 12/03/2007 ve 11/10/2009 tarihlerinde olmak üzere iki kez işlediğinin anlaşılması karşısında, 2918 sayılı Kanun'un 48/5.maddesinde yer alan"...geriye doğru beş yıl içerisinde üç veya daha fazlasında ise, sürücü belgeleri beş yıl süreyle geri alınır..." hükmü uyarınca, mahkemesince sürücü belgesinin 5 yıl süreyle geri alınmasına karar verilmesi gerektiği gözetilmeden itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Ankara 16. Asliye Ceza Mahkemesinin 20.04.2012 gün ve 2012/122 D.İş sayılı kararının CMK'nun 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 15.10.2012 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+5326 sayılı yasanın 3/a bendi "idari yaptırım kararlarına karşı kanun yoluna ilişkin hükümleri, diğer kanunlarda aksine hüküm bulunmaması halinde uygulanır" şeklinde düzenlenmiştir.
+Ceza Genel Kurulunun 10.03.2009 gün ve 38/55 sayılı kararında ehliyetin geri alınması hükmünün temyizi kabil ve Yargıtay denetimine tabi olduğuna dair bir başka Genel Kurul Kararı gerekçe olarak gösterilmiştir.
+5326 sayılı Kabahatler Kanununun 19.maddesi "saklı tutulan hükümler" başlığı altında diğer kanunlarda kabahat karşılığında öngörülen belirli bir süre için (a) (b) (c) (d) bentlerinde belirtilen yaptırımlara ilişkin hükümlerin, ilgili kanunlarda bu kanun hükümlerine uygun değişiklik yapılıncaya kadar saklıdır şeklinde düzenlenmiş, (c) bendinde de "Ruhsat veya ehliyetin geri alınması yer almış olup, kabahatler kanununda düzenlenen başvuru ve itirazla ilgili hükümlerin uygulanmayacağı açıkça belirtilmiştir.
+İzah edilen nedenler karşısında 2918 sayılı yasanın 48.maddesi gereği verilen ehliyetin geri alınması yaptırımı temyize tabi olup asliye cezaya itiraz dilekçesi temyiz dilekçesi olarak görülüp Yargıtaya gönderilmesi gerektiğinden itiraz ile ilgili verilen hüküm hukuken yok hükmünde olduğundan ve sulh ceza kararı da henüz kesinleşmediğinden kanun yararına bozma talebinin reddi gerektiği düşüncesiyle çoğunluğun kabule dair kararına katılmıyorum.
+
+...
