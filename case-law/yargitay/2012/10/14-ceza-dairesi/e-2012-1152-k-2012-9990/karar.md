@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1152 E. , 2012/9990 K.
+
+"İçtihat Metni"Kara ulaşım aracını kaçırma ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 22.04.2009 gün ve 2005/309 Esas, 2009/352 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
