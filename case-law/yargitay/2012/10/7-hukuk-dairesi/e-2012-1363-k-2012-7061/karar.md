@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1363 E. , 2012/7061 K.
+
+"İçtihat Metni" Dava, Mera Komisyonu kararının iptali ile mera sınırının tespiti istemine ilişkin olup, hüküm Kadastro Mahkemesince verilmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında aynı işlere bakan 16. ve 7. Hukuk Daireleri arasında yapılan paylaşma sonucu dava dosyasının 16. Hukuk Dairesi'ne düştüğü, adı geçen dairece dava dosyası aidiyet kararı ile 14. Hukuk Dairesine gönderildiği, 14. Hukuk Dairesi de Kadastro Mahkemesince verilen karara karşı temyiz yoluna başvurulduğundan temyiz incelemesini yapma görevi Yüksek (16).Hukuk Dairesine ait olup dosya YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA gönderilmesi yerine sehven Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
