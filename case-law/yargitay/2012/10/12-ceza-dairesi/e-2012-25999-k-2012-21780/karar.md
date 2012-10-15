@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/25999 E. , 2012/21780 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Aydın ili Merkez ilçe Cumhuriyet mahallesinde ve Kentsel sit sınırları içerisinde kalan, İzmir 2 numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 25.06.2003 tarih ve 11730 sayılı kararı ile belirlenen kentsel sit sınırları içerisinde kalan, mülkiyeti Devlet Demir Yolları işletmesi Genel Müdürlüğüne ait ,tapunun 17 pafta 6397 Ada 1 parsel numarasında kayıtlı taşınmaz üzerinde, izinsiz olarak dondurma satış büfesi, tekel malzemesi satış büfesi ve lokanta yapıldığına dair 04.06.2010 tarihinde tespit yapıldığı, 21.10.2010 havale tarihli iddianamede suç tarihinin 25.06.2003 olduğu iddia edilmiş ise de; sanığın savunmasında tekel büfesini 2010 yılında yaptığını, dondurma tezgahını son sekiz yıldır sezonluk olarak kullandığını, lokantanın işletmeciliğini ise 1993 yılından beri yaptığını, bildirim yapılması üzerine buralardaki inşai yapıları kaldırdığını beyan etmesi karşısında; suç tarihinin 2010 yılı olduğu anlaşılmakla tebliğnamedeki zamanaşımı nedeniyle düşme öneren görüşe iştirak edilmemiştir.
+Dosya kapsamındaki üniversitede öğretim görevlisi sanat tarihi uzmanı bilirkişinin 15.06.2011 tarihli raporu ve ek raporunda; tekel büfesi ve dondurma satış büfesinin kaldırıldığı yerine yaz sezonunda kullanılan dondurma tezgahı konulduğu, bu durumun kanuna aykırılık teşkil etmediği, lokantanın da kaldırıldığı fiziki ve inşai müdahale olmadığı belirtilmekle;
+Yapılan yargılama sonunda demonte malzemelerden yapılan dava konusu eklentiler 2863sayılı kanunun 9. maddesi kapsamında inşai ve fiziki müdahale sayılmadığı, yüklenen fiilin unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin suçun sait olduğuna ilişkin ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
