@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2009/14424 E. , 2012/18192 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Tanık Kasım Erdoğan'ın olayın hemen ardından alınan 01.11.2005 tarihli beyanında; evinin penceresinden dışarı baktığında Tedaş'a ait makina ikmal parkında bulunan aracın üzerinde bir, aracın yanında da bir kişi olmak üzere iki kişinin araçtan bir şeyler söktüklerini ve evinin önündeki sokaktada 18-20 yaşlarında bir şahsın etrafı gözetlediğini gördüğünü ve karanlık olduğundan şahısları tanımak için dikkatlice baktığını, kendilerini görse tanıyabileceğini söylediği; 01/11/2005 tarihli teşhis tutanağında dört kişi arasından sanığı ve hakkında yaş küçüklüğü nedeniyle evrakı tefrik edilen Sadrettin Yıldız'ı teşhis ettiği ancak 23/12/2005 tarihli duruşmada teşhis işlemi sırasında olay günü gördüğü kişinin sanık olduğunu kesinlikle söylemediğini beyan etmiş olması karşısında; öncelikle yaşının küçük olması nedeniyle soruşturması ayrı yürütülen şüpheli Sadrettin Yıldız hakkındaki evrakın akıbeti araştırılıp, dava açıldığının saptanması halinde ve olanaklı ise her iki dava dosyasının birleştirilmesi, olanaklı değil ise evrakı ve/veya dava dosyası getirtilip incelenip, gereğinde beyanına da başvurulması ayrıca teşhis işleminde hazır bulunan tutanak mümzilerinin yapılan teşhis işlemi ile ilgili andlı beyanları da saptanarak işlem ile ilgili görüntü kayıtlarının da olup olmadığı sorulup varsa dosya içerisine eklenmesi sağlandıktan sonra tanığın mahkeme beyanlarına hangi sebeplerle üstünlük sağlandığı yeterli ve inandırıcı gerekçeler ile açıklanıp beyanlar arasındaki açık çelişkiler giderilmeden eksik inceleme ile yetinilip yerinde ve yeterli olmayan gerekçeyle yazılı biçimde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 15/10/2012 tarihinde oybirliği ile karar verildi.
