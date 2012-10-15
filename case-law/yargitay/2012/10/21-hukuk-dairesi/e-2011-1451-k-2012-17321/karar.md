@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2011/1451 E. , 2012/17321 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVALILAR :
+
+Davacı, davalılardan işverene ait işyerinde 01/01/1998 tarihinden itibaren geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dava,1998 yılı Ocak ayı ile 10/11/2006 tarihleri arasındaki hizmet tespiti istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde isteğin kabulüne ,davacının davalı ... San. Tic. Ltd işyerinde 15.02.1998-21/05/2005 tarihleri arasında çalıştığının tespitine karar vermiştir.
+Sigortalılığa ilişkin “hizmet tespiti” davaları, ... hakkına ilişkin olarak ortaya çıkan davalardır. Yasal dayanağını 506 sayılı Yasanın 6. ve 79/10. (5510 sayılı yasa açısından ise 86/9.) maddelerinden almaktadır. Sözü edilen 6.madde de, çalıştırılanların, işe alınmaları ile kendiliğinden sigortalı olacakları, sigortalı olmak hak ve yükümünden kaçınılamayacağı ve vazgeçilemeyeceği belirtilmiştir. Anılan yasanın 79/10. maddesinde ise, sigortalıların, çalışmalarının tespiti ile ilgili dava açabilecekleri hükme bağlanmıştır. Bu bakımdan, hizmet tespitine ilişkin davalar ... hakkı ve kamu düzeni ile ilgili olup, kişi iradesi belirleyici etkiye sahip değildir. İçerisinde bulunduğu yasal statünün belirlediği durum doğrudan dikkate alınır. Bu nedenle hakim, kendiliğinden araştırma yapma yetkisine sahiptir. Bu yetki kapsamında, gerektiğinde tanık ve diğer deliller yoluyla doğrudan gerçeği bulma yükümü bulunmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+.Dosyadaki kayıt ve belgelerden , davacının talep ettiği dönemlere ilişkin ... sicil nolu davalı işyerinden 15.7.1999-31/10/1999 ,1/5/2000-29/5/2002 arası,... sicil nolu davalıya ait başka bir işyerinden 29/5/2002-31/10//2004 ,21/5/2005-10/11/2006 tarihleri arasında sigortalı çalışmasının bulunduğu,mahkemenin yetersiz tanık beyanları doğrultusunda ve ... sicil nolu davalıya ait başka bir işyerinden kuruma verilen dönem bordroları getirtilmeden karar verdiği, çalışma olgusunun yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmediği anlaşılmaktadır.
+Yapılacak iş, davacının hem ... sicil nolu davalıya ait diğer işyerinden işyeri özlük dosyasını, Kurumda bulunan sigortalı ve işyeri sicil dosyalarını, dönem bordrolarını getirtmek, işyerinin Yasa kapsamına alınma tarihi ile tespiti istenen dönem içerisinde Kurumun denetim ve kontrol ile görevlendirilmiş memurlarınca yapılan bir denetim olup olmadığını sormak, öncelikle dava konusu dönemi kapsar biçimde bordro tanıklarını dinlemek, gerek görüldüğü takdirde Kurumdan sorulmak suretiyle veya zabıta araştırması ile tespit edilecek komşu işyerlerinin işverenleri veya bu işverenlerin resmi kayıtlarına geçmiş çalışanların beyanlarına başvurmak, davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınıp araştırma genişletilerek tüm deliller birlikte değerlendirilip sonucuna göre karar vermekten ibarettir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden ... San. Tic. Ltd. Şti'ye iadesine
+15/10/2012 gününde oybirliğiyle karar verildi.
