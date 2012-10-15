@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2012/3319 E. , 2012/7583 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+ÖLDÜRÜLEN : ...
+KATILANLAR : ..., ..., ..., ...
+MÜŞTEKİ : ...
+SUÇ : Kardeşini öldürme
+HÜKÜM : 5237 sayılı TCK.nun 82/1-d, 63 ve 54 maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nin kasten kardeşini öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturmaya, tahrik bulunduğuna, takdire vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 15.10.2012 gününde oybirliği ile karar verildi.
+...
