@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6340 E. , 2012/9978 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan ceza verilmesine yer olmadığına dair ... Asliye Ceza Mahkemesinden verilen 29.01.2008 gün ve 2007/210 Esas, 2008/28 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+29.01.2008 günlü celsede, açıkça müdahale talebinin olmadığını belirten ve usulüne uygun katılan sıfatını da almayan mağdure vekilinin temyize yetkisi bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 15.10.2012 tarihinde oybirliğiyle karar verildi.
