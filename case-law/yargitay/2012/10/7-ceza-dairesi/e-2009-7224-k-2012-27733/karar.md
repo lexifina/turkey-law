@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/7224 E. , 2012/27733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 677 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, ertelemeye ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 11.08.2005 tarihli iddianameyle 677 sayılı yasaya muhalefet suçundan açılan ve mahkemenin temyiz incelemesine konu dosyası ile birleştirilmesine karar verilen 2005/155 Esas sayılı dosyasında Adli Emanetin 2005/479 sırasında kayıtlı eşya hakkında mahallinde her zaman bir karar verilmesi mümkün görülmüştür.
+Üfürükçülük, nüshacılık ve falcılık suçunun oluşması için bu fiillerin menfaat temini amacına yönelik olarak mutat meşgale haline getirilmesi, bunlarla uğraşanların halk tarafından üfürükçü, nüshacı ve falcı unvanı ve sıfatlarıyla tanınmış olması gerektiği, bu hususların suçun unsurlarından olduğu gözetilmeden uygulama imkanı bulunmayan 5237 sayılı TCK.nun 43. maddesinin tatbik edilmesi;
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak CMUK.nun 322. maddesi uyarınca bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasındaki "sanığın eylemini süreklilik halinde gerçekleştirdiği anlaşıldığından TCK.nun 43. maddesi uyarınca 1/4 oranında artırım yapılarak 3 ay 22 gün hapis ve 562 YTL adli para cezası ile cezalandırılmasına" ibaresi çıkarılarak, sonuç cezanın 2 ay 15 gün hapis ve 375 TL adli para cezasına indirilmesi ve kısa süreli hürriyeti bağlayıcı cezanın miktarı dikkate alınarak TCK.nun 52/2. maddesi uyarınca günlüğü takdiren 20 TL. den hesap edilip paraya çevrilerek sanığın 1.500,00 TL. adli para cezası ile cezalandırılmasına, sair hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15.10.2012 günü oybirliğiyle karar verildi.
