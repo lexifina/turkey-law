@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2012/7022 E. , 2012/11232 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ
+
+-KARAR-
+
+Mahkeme kararındaki nitelendirmeye göre dava, elatmanın önlenmesi ve yıkım, karşı dava temliken tescil isteklerine ilişkin olup, mahkemece asıl davanın kabulüne, karşı davanın reddine karar verildiği hükmün davalı karşı davacı tarafından her iki davaya yönelik olarak temyiz edildiği anlaşılmaktadır.Davaların sonuçlanması için öncelikle temliken tescile yönelik temyiz itirazlarının karara bağlanması gerekmekte olup, buna yönelik temyiz itirazlarını inceleme görevi dairemizin görevi dışındadır.
+Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 1 sayılı kararı ile aynen kabul edilen ve Resmi Gazetede yayımlanarak 01.03.2012 tarihinde yürürlüğe giren hukuk dairelerine ilişkin işbölümü uyarınca temyiz incelemesi Yargıtay 14.Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden 14.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 15.10.2012 tarihinde oybirliğiyle karar verildi.
