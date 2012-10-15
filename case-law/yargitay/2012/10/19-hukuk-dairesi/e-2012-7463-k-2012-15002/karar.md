@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7463 E. , 2012/15002 K.
+
+"İçtihat Metni"Davacı ... A.Ş. vek. Av. ... ile davalılar 1- ... vek. Av. ... 2- ... 3- ... vek. Av. ... 4- ... 5- ... 6- ... 7- ... aralarındaki itirazın iptali davası hakkında İzmir 4. Asliye Ticaret Mahkemesinden verilen 30.09.2010 gün ve 773-399 sayılı hükmün davacı vekili ile davalılardan ..., ... vek. Av. ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Dairemizin 01.12.2011 tarihli geri çevirme kararında hükmün ve davacının temyiz dilekçesinin karar başlığında davalı olarak gösterilen Iagmourova Çelikcan'a tebliğ edilmişse belgesinin eklenmesi, tebliğ edilmemişse tebliğinin sağlanması istenilmiş, mahkemece sadece davacı vekiline bildirimde bulunulmuş, davacı vekilinin 08.05.2012 havale tarihli (adı geçen kişi hakkındaki kararı temyizden vazgeçtikleri yönündeki) dilekçesi eklendikten sonra dosya Dairemize gönderilmiştir. Dairemiz geri geçirme kararları gereğinin titizlikle yerine getirilmesi ile adı geçen davalıya hükmün ve davacı vekilinin temyiz dilekçesi tebliğ edilmişse tebligatların eklenmesi, tebliğ edilmemişse tebliğinin sağlanarak yasal sürelerin dolmasını müteakip yeniden Dairemize gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2012 gününde oybirliğiyle karar verildi.
