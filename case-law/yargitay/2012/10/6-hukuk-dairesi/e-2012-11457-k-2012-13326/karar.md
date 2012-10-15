@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/11457 E. , 2012/13326 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacak nedeni ile davalı borçlu ...’ın hissesine murisinden intikal edecek bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece, davanın kabulüne, taşınmazın ortaklığın satılarak giderilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, hükmün dayandığı gerekçelere, taşınmazın aynen taksiminin mümkün olmamasına ve satışın umum arasında açık artırma yoluyla yapılacağının anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak, hükmün 4.bendinde borçluya isabet eden satış bedelinin borca yetecek miktarının icra dosyasına aktarılması ve artan kısmın borçlu davalıya ödenmesine karar verilmesi doğru değilse de, bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden, hükmün 4.bendinin hükümden çıkarılarak 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca hükmün düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09,9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 15.10.2012 tarihinde oybirliğiyle karar verildi.
