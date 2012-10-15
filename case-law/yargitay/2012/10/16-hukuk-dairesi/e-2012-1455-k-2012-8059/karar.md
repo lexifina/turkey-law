@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/1455 E. , 2012/8059 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu Ortaköy Köyü 540 parsel sayılı 4000 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle Hasan oğlu ... adına tespit ve tescil edilmiş, ... tarafından 5.2.2001 tarihinde davalı ...’ye satılarak devredilmiştir. Davacılar ... ve arkadaşları tapu kaydına dayanarak davalı hakkında dava açmışlar, tapu kaydının payları oranında iptali ile adlarına tesciline karar verilmesini talep etmişlerdir. Davalı vekili, taşınmazın kadastro tespitinin 21.5.1993 tarihinde kesinleştiğini 3402 sayılı Kadastro Kanunu’nun 12/3. fıkrasında belirtilen 10 yıllık hak düşürücü sürenin dolduğunu belirterek açılan davanın reddine karar verilmesini istemiştir. Mahkemece yapılan yargılama sonunda davanın 10 yıllık hak düşürücü süre içinde açılmaması nedeniyle reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.10.2012 gününde oybirliği ile karar verildi.
