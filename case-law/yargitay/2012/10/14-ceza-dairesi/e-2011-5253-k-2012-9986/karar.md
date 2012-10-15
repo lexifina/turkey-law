@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/5253 E. , 2012/9986 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 11.06.2007 gün ve 2006/905 Esas, 2007/479 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların, mağdurenin ağzını kapatarak zorla araca bindirme eylemlerinin 5237 sayılı TCK.nın 109/2. maddesinde belirtilen suçu oluşturduğu gözetilmeden, temel cezanın TCK.nın 109/1. maddesi ile belirlenip devam eden uygulamalar buna göre yapılmak suretiyle sanıklara noksan ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
