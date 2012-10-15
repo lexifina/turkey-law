@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/25920 E. , 2012/21755 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 1- 2863 Sayılı Kanuna Aykırılık suçundan: 5271sayılı CMK'nın 223. maddesi gereğince kamu davasının düşürülmesine,
+2- İmar kirliliğine neden olmak suçundan : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkındaki kamu davasının düşmesine, İmar kirliliğine neden olmak suçundan sanığın beraatine ilişkin hüküm katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bodrum İlçesi, Turgutreis Beldesi, Akyarlar Tuzla Aspat Mevkii, 14/2-6 pafta, 2650 parsele kayıtlı III. Derece Arkeolojik Sit alanı içerisindeki taşınmazın (Kalekent Konut Yapı Kooperatifi) 13 nolu bağımsız bölümünde, ruhsat ve eklerine aykırı izinsiz olarak kaçak binanın sağ yan cephesine zemin kat ve birinci kata hitap eden betonarme aksamlı kapalı alan oluşturulduğu, binanın ön cephesine zemin kata hitap eden yanları tuğla duvar üzeri ahşap pergole ile kapatılıp oda oluşturmak suretiyle inşaat yaptığına ilişkin Bodrum Belediyesi görevlileri tarafından 15/12/2008 tarihinde tespit yapıldığı, 27.01.2010 tarihli kolluk tutanağında: sanığın bahse konu 13 nolu binadaki eklentileri 2001 yılı ocak şubat ayları içerisinde yaptırdığı, kalekent sitesi şantiye sorumlusu Niyazi Şahintaş'ın beyanından anlaşıldığı belirtilmekle; davaya konu yerde konusunda uzman, aralarında inşaat mühendisi bilirkişinin de bulunduğu tarafsız bilirkişilere inceleme yaptırılarak, dava konusu taşınmazın ruhsata aykırı yapıldığı iddia edilen bölümlerinin ne zaman yapıldığının, bu itibarla suç tarihinin kuşkuya yer vermeyecek şekilde tespiti gerekirken, konusunda uzman olmayan kolluk görevlilerince düzenlenen tutanağa itibarla suç tarihinin 2001 olduğu kabulü ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
