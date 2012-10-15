@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2012/7410 E. , 2012/11202 K.
+
+"İçtihat Metni"
+MAHKEMESİ : NEVŞEHİR 1.ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/01/2012
+NUMARASI : 2009/70-2012/4
+
+Yanlar arasında görülen elatmanın önlenmesi ve tazminat davası sonunda, yerel mahkemece davanın, kısmen kabulüne ilişkin olarak verilen karar davacılar ve davalı yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+Dava, elatmanın önlenmesi ve eski hale getirme bedeli olarak tazminat isteklerine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Ne var ki, dava dilekçesinde sadece eski hale getirme bedeli olarak istenilen tazminat yönünden değer bildirildiği, elatmanın önlenmesi isteği yönünden bir değer bildirilmediği, yargılama sırasında da bu yönden harç ikmali yapılmadığı anlaşılmaktadır.
+Hemen belirtilmelidir ki; iddianın içeriği ve ileri sürülüş biçiminden davanın taşınmaz malın aynına ilişkin olduğu ve konusunu oluşturan hakkın para ile değerlendirilmesinin mümkün bulunduğu açıktır. Bu tür bir davada, HUMK'nun 413. (6100 sayılı HMK'nun 120.) ve 492 sayılı Harçlar Kanununun 16.maddesi uyarınca dava değerinin elatılan yerin değeri ile talep edilen ecrimisil veya tazminatın toplamından, elatmanın önlenmesi isteğinin yanında yıkım isteği de varsa dava değeri elatılan yerin değeri ile yıkımı istenilen yapı değerinin toplamından (4.3.1953 tarih 10/2 Sayılı İ.B.K.) ibaret olacağı ve belirlenen bu değer üzerinden Harçlar Kanununun 26, 27, 28, 30 ve 32 maddelerinin öngördüğü şekilde işlemlerin yerine getirileceği ve gerekli olan harcın alınacağı tartışmasızdır.
+Öte yandan, Harçlar Kanunu harç alınmasını veya tamamlanmasını yanların isteklerine bırakmamış; değinilen yönün mahkemece kendiliğinden (re'sen) gözetilmesini hükme bağlamıştır. 492 Sayılı Kanunun 32.maddesinde ise yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı vurgulanmış,30.madde hükmünde de " ...muhakeme sırasında tespit olunan değerin dava dilekçesinde bildirilen değerden fazla olduğu anlaşılırsa yalnız o celse için muhakemeye devam olunur; takip eden celseye kadar noksan değer üzerinden peşin karar ve ilam harcı tamamlanmadıkça davaya devam olunmaz. HUMK'nun 409.maddesinde (6100 sayılı Yasanın 150. maddesi) gösterilen süre içinde dosyanın muameleye konulması noksan olan harcın ödenmesine bağlıdır." düzenlemesine yer
+Hal böyle olunca, öncelikle davada ileri sürülen elatmanın önlenmesi isteği bakımından dava değeri belirlenerek harç ikmalinin sağlanması, ondan sonra işin esası bakımından bir hüküm kurulması gerekirken, anılan husus gözardı edilerek yazılı olduğu üzere karar verilmiş olması doğru değildir.
+Davacılar ve davalının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 15.10.2012 tarihinde oybirliğiyle karar verildi.
