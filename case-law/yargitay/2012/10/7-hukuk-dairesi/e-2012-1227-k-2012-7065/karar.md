@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1227 E. , 2012/7065 K.
+
+"İçtihat Metni" Davacı ... Tüzel Kişiliği tarafından ayrı ayrı verilen 11.01.2010 havale tarihli dava dilekçelerinde belirttiği ... Köyü 117 ada 1, 2, 3 , 120 ada 1, 2, 3, 121 ada 1 ve 122 ada 1 parsel sayılı taşınmazlara ait kadastro tutanak suretlerinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.10.2012 gününde oybirliği ile karar verildi.
