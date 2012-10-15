@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5125 E. , 2012/9982 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 8. Asliye Ceza Mahkemesinden verilen 11.06.2008 gün ve 2008/69 Esas, 2008/364 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan mahkûmiyet hükmünün kendisi tarafından 14.10.2008 tarihli dilekçe ile temyiz edildiği, ancak tebliğnamede bu temyiz talebi hakkında görüş bildirilmediği anlaşıldığından, adı geçen sanık hakkında ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.10.2012 tarihinde oybirliğiyle karar verildi.
