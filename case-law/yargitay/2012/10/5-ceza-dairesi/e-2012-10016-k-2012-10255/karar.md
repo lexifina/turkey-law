@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10016 E. , 2012/10255 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; ... 9. Asliye Ceza Mahkemesiyle ... 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 32. Asliye Ceza Mahkemesi ile ... 9. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/10/2012 tarihinde oybirliğiyle karar verildi.
