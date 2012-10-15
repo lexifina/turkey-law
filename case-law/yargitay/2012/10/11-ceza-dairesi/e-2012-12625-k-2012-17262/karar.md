@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/12625 E. , 2012/17262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Temyiz incelemesi için Dairemizce gönderilen Ankara 6. Ağır Ceza Mahkemesinin 2006/314 Esas numarasında kayıtlı dosyasının ve Uyap sistemindeki evrakların incelenmesinde; Mahkemenin 20.12.2006 tarihli 2006/314 Esas ve 2006/599 Karar sayılı kararının bulunduğu ve Yargıtay Cumhuriyet Başsavcılığı' nca düzenlenen 30.04.2012 tarihli tebliğnamenin bu kararı esas aldığı, Uyap sisteminde yapılan sorgulamada ise, Mahkemece 20.12.2006 tarihinde kurulan bu hükme yönelik sanıklar müdafileri ve katılan vekili tarafından yapılan temyiz itirazları üzerine Dairemizin 07.12.2009 tarihli ilamı ile hükmün bozulmasına karar verildiği, mahkemece bozma üzerine yeniden verilmiş bir karara dosya kapsamı ve Uyap sisteminde rastlanılmadığı ancak Ankara Cumhuriyet Başsavcılığı tarafından Yargıtay Cumhuriyet Başsavcılığına yazılan 31.07.2012 tarihli yazı ile Ankara 6. Ağır Ceza Mahkemesine ait 2010/34 Esas sayılı dosyanın 6-2010/169669 sayı ile eksiklik yönünden mahalline gönderildiğinin belirtildiği, mahalline gönderilen bu dosyanın bozma ilamından önceki esas ve karar numarasının da Dairemizce incelenen dosya ile örtüştüğü anlaşılmakla, eksik belgelerin teminiyle bu hususta düzenlenecek ek tebliğnameyle birlikte dosyanın yeniden Dairemize gönderilmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/10/2012 gününde oybirliğiyle karar verildi.
