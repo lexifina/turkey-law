@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/11705 E. , 2012/17365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Ortadan kaldırma
+
+Gerekçeli karar başlığında yanlış ve eksik gösterilen suç tarihlerinin suça konu faturaların KDV indiriminde kullanılması nedeniyle 26.01.2003 ve 21.01.2004 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1-Katılan vekilinin sanık hakkında ''2002 takvim yılında sahte fatura kullanmak'' suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ''2002 takvim yılında sahte fatura kullanmak'' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Katılan vekilinin sanık hakkında ''2003 takvim yılında sahte fatura kullanmak'' suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "2003 takvim yılında sahte fatura kullanmak" suçunun kanunda gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 21.01.2004 suç tarihinden hüküm tarihine kadar dolmadığı gözetilmeden, kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak anılan sürenin temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.10.2012 gününde oybirliğiyle karar verildi.
