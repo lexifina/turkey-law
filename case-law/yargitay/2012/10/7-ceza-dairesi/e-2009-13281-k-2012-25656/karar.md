@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/13281 E. , 2012/25656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 sayılı yasaya muhalefet
+HÜKÜM : Kamu davasının düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5187 sayılı Basın Kanununun 26/1.maddesine göre, basılmış eserler yoluyla işlenen veya bu kanunda öngörülen diğer suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay içinde açılması gerekir. Anılan maddenin 2.fıkrasına göre dava açma süresinin başlangıcı, eserin Cumhuriyet Başsavcılığına teslim edildiği tarih, teslim edilmemişse öğrenildiği tarihtir. Şayet teslim edilmişse bu tarihin dava açma süresinin başlangıcına esas alınacağı, gazete nüshasının usulünce teslim edilmediğinin anlaşılması ve Cumhuriyet Başsavcılığının bu suçu daha önce öğrendiğine ilişkin bir delilin de bulunamaması halinde, suçun en geç şikayet dilekçesinin verildiği tarihte öğrenildiği ve CMK'nın 175.maddesi uyarınca kamu davasının da iddianamenin kabulüyle açılmış olacağından anılan yasada öngörülen 2 aylık hak düşürücü dava açma süresinin bu tarihe göre belirlenmesi gerekir.
+Buna göre dava konusu suçun şikayete tabi bulunmadığı Cumhuriyet Savcısının temyiz dilekçesinde tekzip metninde yayınladığı nüshanın kendisine teslim edilmediğini beyan etmesi karşısında, suça konu düzeltme ve cevap metninin yayımlananan gazete nüshasının Cumhuriyet Başsavcılığına teslim tarihleri araştırılıp, dava açma süresinin teslim tarihinden başlayacağı da dikkate alınıp buna göre iddianamenin kabul edildiği 18.01.2007 tarihine kadar iki aylık hak düşürücü sürenin geçirilip geçirilmediğinin belirlenmesinden sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği düşünülmeden, eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekili ve o yer C.savcısının temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 CMUK.nın 321.maddesi uyarınca hükmün BOZULMASINA, 15/10/2012 günü oybirliğiyle karar verildi.
