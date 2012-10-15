@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2372 E. , 2012/7059 K.
+
+"İçtihat Metni" Temyiz incelenmesine konu dava, abone olmaksızın su kullanımından kaynaklanan alacak için başlatılan icra takibine yönelik davalı tarafın itirazının iptali istemine ilişkindir. Ankara 8. Sulh Hukuk Mahkemesi'nin temyiz incelmesine konu 2005/515 E. sayılı dava dosyası içeriği incelendiğinde ... İcra Müdürlüğünün 2004/1327 sayılı icra dosyasının ya da dosya suretinin dosyada bulunmadığı anlaşılmıştır.
+Hal böyle olunca, ... İcra Müdürlüğünün 2004/1327 sayılı dosyasının, dosya içine konulmasının sağlanması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.10.2012 gününde oybirliği ile karar verildi.
