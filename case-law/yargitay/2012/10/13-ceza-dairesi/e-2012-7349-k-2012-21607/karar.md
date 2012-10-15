@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2012/7349 E. , 2012/21607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yakınanın 15.04.2003 tarihli oturumda, kapıları kilitli olarak park halinde iken çalınan Mercedes marka aracı, polis tarafından bulunup kendisine teslim edildiğinde, aracı çalıştırabilen İngiliz anahtarına benzeyen bir aletin kontağında takılı bulunduğunu, aracın kapı kilidinde de herhangi bir hasar bulunmadığını beyan etmesi ve 24.11.2001 tarihli teslim tutanağına göre de, suça konu aracın kontağında yıldız anahtar tabir edilen aletin takılı olduğunun belirtilmesi karşısında; mahkemece sanığın eyleminin 5237 sayılı TCK’nın 142/2-d. maddesine uyan suçu oluşturduğu kabul edilerek, anılan madde ile uygulama yapılmasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünce benimsenmemiş, 5237 sayılı TCK’nın 61. maddesi uyarınca temel ceza belirlenirken çalınan aracın değeri dikkate alınarak alt sınır aşılarak ceza uygulaması yapılması gerekirken, yetersiz ve oluşa uygun düşmeyen gerekçe ile yazılı şekilde hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamış, sanık hakkında 5237 sayılı TCK’nın 53. maddesi uygulanmamış ise de, mahkumiyetin doğal sonucu olarak infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 5237 sayılı TCK’nın 7/3. maddesi dikkate alınmadan 58. madde ile yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık hakkındaki “58. maddenin uygulanmasına” ilişkin bölümün çıkartılması suretiyle,eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.10.2012 tarihinde oybirliğiyle karar verildi.
