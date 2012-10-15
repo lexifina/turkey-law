@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3088 E. , 2012/7995 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Kumköyü çalışma alanında bulunan 177 ada 93 parsel sayılı 34047.47 metrekare yüzölçümündeki taşınmaz vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adlarına payları oranında tespit edilmiştir. Davacı ... ve arkadaşları kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacıların davalarının reddine, müdahil Hazinenin davasının kabulüne ve çekişmeli 177 ada 93 parsel sayılı taşınmazın Hazine adına tesciline karar verilmiş; hüküm, davacı ... ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve taşınmazın niteliği itibariyle zilyetlikle iktisaba elverişli yerlerden olmadığının belirlenmesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.10.2012 gününde oybirliği ile karar verildi.
