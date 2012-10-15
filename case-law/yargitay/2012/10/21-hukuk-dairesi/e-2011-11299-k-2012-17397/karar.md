@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2011/11299 E. , 2012/17397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR :
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin iş bölümü alanı, 9.2.2011 gün ve 6110 sayılı Yasa'nın 8.maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14.maddesi gereğince Yargıtay Büyük Genel Kurulu'nun 9.2.2012 gün ve 2012/1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, Tüketici Mahkemesince verilen, tazminat talebine ilişkin olup belirgin şekilde 14'ncü maddenin kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay 13. Hukuk Dairesinin işbölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 13. Hukuk Dairesine GÖNDERİLMESİNE, 15/10/2012 gününde oybirliği ile karar verildi.
