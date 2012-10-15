@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/11293 E. , 2012/11275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dosya içinde bulunan Seyhan İlçe Belediye Başkanlığı'nın 15.08.2012 tarihli yazısından, dava konusu taşınmaza ilişkin 10.09.1999 tarihli imar planının Adana 1. İdare Mahkemesi'nin 2006/1058 Esas - 2007/855 Karar sayılı dosyasında iptal edildiği belirtilmiş olup, idare mahkemesinde açılan davanın akıbetinin araştırılarak, karar kesinleşmiş ise kararın kesinleşme şerhli onaylı örneğinin getirtilerek dosyaya konulmasından,
+2-Kamulaştırma (değerlendirme) tarihi olan 08.07.2011 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından sorulup alınacak cevap yazılarının dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere iade edilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE,15.10.2012 gününde oybirliğiyle karar verildi.
