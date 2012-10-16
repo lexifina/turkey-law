@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/9326 E. , 2012/17473 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : ... :765 sayılı TCK.nun 342/1. maddesi gereğince 2 yıl hapis cezası
+... : Hakkında açılan davanın CMK.nun 223/7 maddesi gereğince reddine
+
+I- Sanık ... hakkındaki mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık ... hakkında beraat ve sanık ... hakkındaki red kararlarına yönelik temyiz itirazlarına gelince;
+Sanık ... hakkında Ankara 2. Ağır Ceza Mahkemesinin 18.07.2002 gün, 2002/85 esas, 2002/212 karar sayılı dosyasında dava konusu edilen çekler ile başka şahsa ciro edildiği anlaşılan suça konu Z3108781 numaralı çekin farklı olması sebebiyle davaların mükerrer olmadığı gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı ise de; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen resmi belgede sahtecilik suçunun lehe olan 5237 sayılı TCK.nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı 24.09.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı
+Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e ve CMK.nun 223/8 maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.10.2012 gününde oybirliğiyle karar verildi.
