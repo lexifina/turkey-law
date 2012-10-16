@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8732 E. , 2012/11614 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ilçesi, ... beldesi, ... mahallesi, 311 ada 156 parsel sayılı 2061,03 m² yüzölçümündeki taşınmaz, çayırlık niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalı adına tespit edilmiştir. Davacı Hazine, davalı yararına imar, ihya ve zilyetlikle taşınmaz edinme koşullarının oluşmadığını iddia ederek, tespitin iptali ile taşınmazın Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın kısmen kabulüne kısmen reddine, çekişmeli taşınmazın kadastro tespitinin iptaline, fen bilirkişi rapor ve krokisinde (A) harfiyle işaretli 961,49 m² bölümün orman niteliğiyle Hazine, (B) harfiyle işaretli 1099,54 m² bölümün ise davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine ve davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava; kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (A) bölümünün orman sayılan, (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve (B) bölümü üzerinde adına tescil kararı verilen kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve yatırdığı peşin temyiz harcının istek halinde iadesine, Hazineden harç alınmasına yer olmadığına 16/10/2012. gününde oybirliği ile karar verildi.
