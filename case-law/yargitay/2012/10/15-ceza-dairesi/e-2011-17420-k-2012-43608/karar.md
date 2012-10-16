@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2011/17420 E. , 2012/43608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklara atılı Dolandırıcılık suçunun gerektirdiği cezaların miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4. maddesine göre, hesaplanan beş yıllık asli dava zamanaşımının 20.06.2007 tarihli karar ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla; 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi uyarınca diğer yönleri incelenmeksizin hükmün BOZULMASINA, aynı Yasanın 322.maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK'nın 223/8.maddesi gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 16.10.2012 tarihinde oybirliğiyle karar verildi.
