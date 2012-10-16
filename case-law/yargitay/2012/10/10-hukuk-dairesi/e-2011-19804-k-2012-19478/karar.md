@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2011/19804 E. , 2012/19478 K.
+
+"İçtihat Metni"
+... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... ve Dağıtım Hizmetleri Ticaret A.Ş. adına Av. ... arasındaki dava hakkında İstanbul 10. İş Mahkemesinden (kapatılan Beyoğlu 1. İş Mahkemesinden) verilen 30.06.2011 günlü ve 599/395 sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya kapsamından aleyhine hüküm kurulan davalı ... İleti ve Dağıtım Hizmetleri Ticaret A.Ş.’nin, 17.10.2007 tarih, 6917 sayılı Türkiye Ticaret Sicili Gazetesinin 132 -133 sayfalarında ... Abonelik Dağıtım ve Pazarlama Basım Yayın Hizmetleri Ticaret A.Ş. tarafından devir alınmasına ilişkin 27.09.2007 tarihli birleşme sözleşmesinin ve söz konusu birleşme sözleşmesinin 10.10.2007 tarihinde davalı ... İleti ve Dağıtım Hizmetleri Ticaret A.Ş. Genel Kurulu tarafından onaylandığının ilan edildiği dikkate alındığında davalı ... İleti ve Dağıtım Hizmetleri Ticaret A.Ş.’nin infisah olduğu anlaşılmıştır.
+
+Bu nedenlerle; gıyabi hükmün ... Abonelik Dağıtım ve Pazarlama Basım Yayın Hizmetleri Ticaret A.Ş.’nin, 17.10.2007 tarih, 6917 sayılı Türkiye Ticaret Sicil Gazetesinde ilan edilen “..., ..., ... ... Cad. ... Merkezi .. Blok Kat:.. No:...” adresine yöntemince tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.10.2012 gününde oybirliğiyle karar verildi.
