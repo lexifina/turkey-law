@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9469 E. , 2012/10002 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 15. Asliye Ceza Mahkemesinden verilen 22.06.2010 gün ve 2009/1132 Esas, 2010/537 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 27.08.2010 tarihinde tebliğ olunan hükmü, CMUK.nın 310. maddesinin 1. fıkrasında öngörülen ve tebliğden başlayan bir haftalık süreden sonra 03.02.2011 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, süresinden sonra vâki temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 16.10.1012 tarihinde oybirliğiyle karar verildi.
