@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/11633 E. , 2012/17470 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Ortadan kaldırma
+
+Haksız olarak ele geçirilen çekleri tahsile koymak fiilinin 765 sayılı Yasanın 509/2. maddesi yollamasıyla aynı Yasanın 342/1 (5237 sayılı Yasanın 204/1) maddesinde yer alan suçu oluşturduğu ve 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "resmi belgede sahtecilik" suçunun lehe olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı 10.06.2003 tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının anılan madde uyarınca düşürülmesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan hüküm fıkrasından "765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılmasına" ibaresinin çıkartılıp yerine "5237 sayılı TCK'nun 66/1-e, 67/4 ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.10.2012 gününde oybirliği ile karar verildi.
