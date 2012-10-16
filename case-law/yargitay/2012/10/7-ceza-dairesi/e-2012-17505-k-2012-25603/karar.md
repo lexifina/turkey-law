@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/17505 E. , 2012/25603 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'nun 51/2-A. maddesine aykırı davranmak eyleminden dolayı ... hakkında 130,00 Türk lirası idarî para cezası uygulanmasına dair Menemen Bölge Trafik Denetleme İstasyon Amirliğinin 13/03/2010 tarihli ve FN906936 sıra nolu trafik idarî para cezası karar tutanağına karşı yapılan başvurunun reddine ilişkin Menemen Sulh Ceza Mahkemesinin 29/12/2011 tarihli ve 2010/575 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 27/03/2012 gün ve 18376 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 19/04/2012 gün ve KYB. 2012/100111 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Kararın gerekçe bölümünde "itirazın kabulüne ve 13/03/2010 tarihli, 906936 seri nolu trafik ceza tutanağının iptaline dair aşağıdaki şekilde hüküm kurulmuştur" yazılmasına rağmen, hüküm fıkrasında "idarî yaptırım kararına dair itirazın reddine" denilmek suretiyle gerekçe ile hüküm arasında çelişkiye sebebiyet verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Menemen Sulh Ceza Mahkemesi'nin 29/12/2011 gün ve 2010/575 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına, 16.10.2012 günü oyçokluğuyla karar verildi.
