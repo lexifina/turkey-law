@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9458 E. , 2012/17461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen 07.02.2006 günlü hükmün 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre sanığa tebliğ işleminin usulüne uygun olmaması nedeniyle geçersiz olduğu gibi ayrıntıları Yargıtay Ceza Genel Kurulunun 30.06.2009 gün, 5-81/196 sayılı kararında gösterildiği üzere, CMK’nun 232/6 ve 34/2. maddelerine uygun olarak kararda temyiz süresinin başlangıcının usulüne uygun olarak gösterilmemesi nedeniyle öğrenme üzerine sanık müdafii tarafından yapılan temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “defter ve belge ibraz etmemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 13.10.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.10.2012 gününde oybirliği ile karar verildi.
