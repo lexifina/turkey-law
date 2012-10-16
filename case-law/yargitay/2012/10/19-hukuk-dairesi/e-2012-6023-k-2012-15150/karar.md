@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/6023 E. , 2012/15150 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkilinin davalı şirketten 15.07.2009 tarihinde teslim edilmek üzere 47 ton demir sipariş ettiğini, aralarındaki ticari ilişki dolayısıyla oluşan güven nedeniyle herbiri 10.000' er TL bedelli olmak üzere toplam 40.000-TL bedelli 4 adet çek keşide ederek davalı şirkete verdiğini, ancak siparişlerin teslim edilmediği gibi çeklerin de iade edilmediğini, davacının çekleri ödemek zorunda kaldığını belirterek, müvekkilinin davalıya borçlu olmadığının tespitine, sözkonusu çekler için ödenen toplam 40.000-TL' nin dava tarihi itibariyle yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı ile müvekkili arasında bir cari hesap ilişkisi bulunduğunu, davaya konu çeklerin bu açık hesaptan kaynaklanan alacaklarına mahsuben alındığını, davacının iddialarının sebepsiz zenginleşme amaçlı olduğunu, bu nedenle davanın reddine ve davacı aleyhine alacağın %40' ından aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonucunda, davalının defterlerine göre; davacıya borçlu olduğunun anlaşıldığı, davalının dava tarihinden sonra yaptığı ve belgeleyemediği çıkış işleminin geçerli olmadığı, karşılıksız kalmasına rağmen ödenen çek bedellerinin istirdatı gerektiği belirtilerek, davanın kabulüne ve toplam 40.000-TL tutarındaki çeklerin bedelinin dava tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.10.2012 gününde oybirliğiyle karar verildi.
