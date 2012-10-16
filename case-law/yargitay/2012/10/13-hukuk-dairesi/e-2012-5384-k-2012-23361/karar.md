@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/5384 E. , 2012/23361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki ayıplı malın bedelinin iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, ithalatçısı ... Ltd. Şti. olan buzdolabını davalı diğer şirketten 2000 dolara satın aldığını ve ancak faturanın 3030 TL olarak düzenlendiğini, yetkili servis tarafından getirilen ve montajı yapılan buzdolabının kullanma kılavuzu olmadığı gibi teslimden iki hafta sonra üst kapaktaki LCD ekranda çizikler olduğunu fark ettiğini davalılara durumu bildirmesine rağmen aynı model ile değişim yapılamayacağının söylendiğini ileri sürerek ödediği bedelin faiziyle beraber tahsilini istemiştir.
+Davalılar, teşhir ürünü veya iade mal olmadığını, teslim sırasında itirazda bulunulmadığını savunarak davanın reddini dilemişlerdir.
+Mahkemece, davacıya satılan ürünün teşhir ürünü olduğu kabul edilerek buzdolabının ön panelinin davalılar tarafından değiştirilmesine, değiştirmenin mümkün olmaması halinde KDV dahil 3030 TL'nın yasal faiziyle tahsiline karar verilmiş; hüküm, davacı ve davalı ... ... Ltd. Şti. tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm temyiz itirazlarının reddi gerekir.
+2012/5384-23361
+2-Dosya içinde bulunan bilgi ve belgeler ile alınan bilirkişi raporundan davaya konu buzdolabının teşhir ürünü olduğu, LCD ekranında çiziklerin bulundğu ve bu haliyle ayıplı mal niteliğini taşıdığı anlaşılmakta olup, esasen mahkemeninde kabulü bu yöndedir. Tüketici yasası gereği ayıplı mal nedeniyle davacının seçimlik haklarından biriside ayıplı malın iadesi ve ödenen bedelin tahsilidir. Tüketici yasa ile kendisine tanınan 4 seçimlik hakkından birini tercih etmekte özgürdür. Davacı eldeki davada ayıplı ürün bedelinin tahsilini istemekte olup, yasa gereği bu talepte bulunma hakkı vardır. Dava konusu ürün ayıplı olduğu içinde davacıya talebi doğrultusunda bedelin iadesi gerekir. Mahkemece, dava konusu ürünün davalıya iadesi koşulu ile ödenen bedelin malın davalılara iade tarihinden itibaren faiziyle tahsiline karar verilmesi gerekirken, davacının talep etmediği buzdolabının ön panelinin değiştirilmesine karar verilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz olunan kararın davacı yararına BOZULMASINA, aşağıda dökümü yazılı 135,00 TL kalan harcın davalıdan alınmasına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 16.10.2012 gününde oybirliğiyle karar verildi.
