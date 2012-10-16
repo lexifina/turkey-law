@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/10005 E. , 2012/10005 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 1. Sulh Ceza Mahkemesinden verilen 28.03.2008 gün ve 2006/591 Esas, 2008/202 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosyada mevcut 08.06.2005 tarihli olay tutanağını düzenleyen polis memurları ... ..., ..., ... ve ... ...'ın tanık olarak dinlenilmesinden sonra tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının tayin ve takdiri gerekirken, bir kısmı dosya kapsamı ile ilgili bulunmayan soyut gerekçelerle beraat kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.10.2012 tarihinde oybirliği ile karar verildi.
