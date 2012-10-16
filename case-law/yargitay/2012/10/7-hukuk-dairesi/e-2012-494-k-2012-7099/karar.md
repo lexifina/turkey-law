@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/494 E. , 2012/7099 K.
+
+"İçtihat Metni" 1-Davacılar ... ve ... ve davalılar ... ve ...'in kök miras bırakanı ... ve ... oğlu 1898 doğumlu, 1978 yılında vefat eden ... ile ... mirasçıları adına aynı çalışma alanı içinde tespit edilen taşınmazlar olup olmadığı var ise taşınmazların tespit tutanak örnekleri ile kesinleşmiş iseler tapu kayıtlarının Tapu Sicil Müdürlüğü'nden,
+2-Dava dışı 149 ada 4 parsel sayılı taşınmazın kadastro tespit tutanağının onaylı örneği ile dayanağı belgeler, tutanak kesinleşmiş ise tapu kaydının Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek yeniden yazışmaya ve yargılama giderine meydan verilmeksizin eksikliklerin tümüyle yerine getirilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.10.2012 gününde oybirliği ile karar verildi.
