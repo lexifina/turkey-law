@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3308 E. , 2012/7113 K.
+
+"İçtihat Metni" Dava, elektrik borcu bulunmadığını, tespiti istemine ilişkindir. Karar Sulh Hukuk Mahkemesince verilmiştir. Dosyanın Yargıtay'a geliş tarihi itibariyle temyiz incelemesi görevi Dairemize ait değildir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (3). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın Yüksek Hukuk Daireleri Başkanlar Kurulu'na SUNULMASINA, 16.10.2012 gününde oybirliğiyle karar verildi.
