@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/9915 E. , 2012/11745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... köyünde 313 parsel sayılı 9650,00 m² yüzölçümündeki taşınmazın tapuda davalı Hazine adına kayıtlı olduğunu, yörede 1948 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını iddia ederek, davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili ve davalıların el atmalarının önlenmesi istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin 10.05.2010 günlü harita bilirkişi krokisinde (A1) harfi ile gösterilen 1237,25 m², (A2) harfi ile gösterilen 352,35 m² ve (A3) harfi ile gösterilen 7,61 m² bölümlerinin tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline, Hazinenin müdahalesi olmadığından Hazine aleyhine el atma talebinin reddine, davalı ...’in el atmasının önlenmesine karar verilmiş, hüküm davalılar Hazine ve ... tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1948 yılında 6831 sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda dava konusu taşınmaz kısmen orman sınırları içinde bırakılmış, daha önce yapılan arazi kadastrosunda ise taşınmazın, daha önce yapılan orman kadastrosu sınırları içinde olduğu göz önünde bulundurulmadan, hata sonucu ikinci kere kadastrosu yapılarak özel mülk olarak tespit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu (A1) harfi ile gösterilen 1237,25 m², (A2) harfi ile gösterilen 352,35 m² ve (A3) harfi ile gösterilen 7,61 m² bölümlerinin orman kadastrosu içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalı ...'den onama harcı alınmasına yer olmadığına ve yatırdığı peşin temyiz harcının istek halinde iadesine, Hazineden harç alınmasına yer olmadığına 16/10/2012
+gününde oybirliği ile karar verildi.
