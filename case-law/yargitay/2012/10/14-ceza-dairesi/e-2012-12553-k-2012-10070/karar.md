@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12553 E. , 2012/10070 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair hükme karşı sanığın temyiz talebinin reddine ilişkin Karşıyaka 1. Sulh Ceza Mahkemesinden verilen 24.08.2010 gün ve 2009/1163 Esas, 2010/1054 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle ek kararın ONANMASINA, 16.10.2012 tarihinde oybirliğiyle karar verildi.
