@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7016 E. , 2012/10082 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanık ... ile fuhşa aracılık etmek suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair ... 4. Asliye Ceza Mahkemesinden verilen 20.03.2008 gün ve 2007/761 Esas, 2008/132 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16.10.2012 tarihinde oybirliğiyle karar verildi.
