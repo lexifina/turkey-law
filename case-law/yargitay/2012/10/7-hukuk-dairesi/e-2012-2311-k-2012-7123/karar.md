@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2311 E. , 2012/7123 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ... ve davalı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA davacı taraftan harç peşin alındığından yeniden alınmasına yer olmadığına, peşin alınan harcın mahsubu ile geriye kalan 127,35 TL harcın davalı ...'ndan alınmasına, 16.10.2012 gününde oybirliği ile karar verildi.
