@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7517 E. , 2012/7131 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 03.07.2012 gün ve 2012/1634-5217 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı tarafından istenilmekle,dosyadaki belgeler okundu. Gereği görüşüldü:
+İlk hükmün davanın esası yönünden davalı lehine reddine karar verildiği ve davacı tarafın temyizi üzerine hükmedilen tazminat miktarı yönünden davalı taraf aleyhine bozulduğu, şu halde davacı taraf yararına tazminat miktarının belirlenmesi yönünden önceki bozma ile kazanılmış hak doğmadığı, oluşan kazanılmış hakkın “indirimsiz tarife üzerinden” hesaplama yapılmasına ilişkin olduğu gözetildiğinde açıklanan yönlere ilişen Dairemiz bozma kararında bir isabetsizlik bulunmamaktadır.
+Karar düzeltme nedeni olarak ileri sürülen sair yönler ise Daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunandan alınmasına, red harcı peşin ödendiğinden yeniden alınmasına yer olmadığına, 16.10.2012 gününde oybirliği ile karar verildi.
