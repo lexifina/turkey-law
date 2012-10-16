@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2011/11391 E. , 2012/19466 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :851-206
+
+Dava, 5434 sayılı Kanun kapsamında T.C. Emekli Sandığı iştirakçisi iken ölen murisi eşinin vefat tarihinden itibaren ölüm aylığı bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Yasanın Geçici 4. maddesinde, “Bu Kanunun yürürlüğe girdiği tarih itibarıyla 8/6/1949 tarihli ve 5434 sayılı Kanuna göre; aylık, tazminat, harp malûllüğü zammı, diğer ödemeler ve yardımlar ile 8/2/2006 tarihli ve 5454 sayılı Kanunun 1 inci maddesine göre ek ödeme verilmekte olanlara, bu Kanunla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Kanunda kendileri için belirtilmiş olan şartları haiz oldukları müddetçe bunların ödenmesine devam olunur. Ancak, 5 ilâ 10 yıl arasında fiili hizmet süresi olan iştirakçilerden dolayı dul ve yetim aylığı almakta olanların, aylık ve diğer ödemeleri, bu Kanunun 32'nci, 34'üncü ve 37'nci maddelerindeki şartları haiz oldukları müddetçe devam edilir. Bu madde kapsamına girenlerin aylıklarının bağlanması, artırılması, azaltılması, kesilmesi, yeniden bağlanması, toptan ödemeleri, ilgi devamı, ihya ve borçlanmaları, diğer ödemeler ve yardımlar ile emeklilik ikramiyeleri hakkında bu Kanunla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Kanun hükümlerine göre işlem yapılır ve bu maddenin uygulanmasında mülga 2829 sayılı Kanun hükümleri ayrıca dikkate alınır…” hükmüne yer verilmiştir.
+Öte yandan Mahkemelerin görevi ve yargı yolu “kanun” ile belirlenmiş olup, kamu düzenine ilişkin olduğundan yargılamanın her safhasında mahkemece re’sen nazara alınır. (HMK 1. madde)
+Yukarıda açıklanan ilkeler ışığında davaya konu somut olayda; İş Mahkemelerinin, 5521 sayılı Kanun ile kurulmuş istisnai nitelikte özel mahkemeler olduğu nazara alınıp davacı tarafın talebi yöntemince açıklattırılmalı, şayet 5434 sayılı Yasaya göre aylık bağlanması gerektiği istemine ilişkinse; Davaya konu uyuşmazlığın, dayanağı işlemin ve olayların meydana geldiği tarih itibariyle yürürlükte bulunan 5434 sayılı Kanun’dan kaynaklanmakta olduğu, görev alanına girmediğinden İş Mahkemelerinde çözümlenmesi mümkün olmadığından idari yargının görevli olduğu gözetilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 16.10.2012 gününde oybirliğiyle karar verildi.
