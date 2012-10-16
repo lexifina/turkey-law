@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2855 E. , 2012/7130 K.
+
+"İçtihat Metni" Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 09.10.2012 günü belirlenen saatte temyiz eden ... vekili Av.... ve aleyhine temyiz istenilen ... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dava, eczacılık diplomasının kiralanmasından bir başka deyişle adi ortaklıktan kaynaklanan alacak istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere taraflarca kanuna aykırı sözleşme yapılmış olmasına, sebepsiz zenginleşme hükümlerine dayanılarak da taraflara bir hak kazandırmayacağına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 16.10.2012 gününde oybirliği ile karar verildi.
