@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/23129 E. , 2012/25600 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'nun 36.maddesine aykırılıktan ... hakkında Antalya Cumhuriyet Başsavcılığı'nın 15.08.2011 tarihli ve 2011/7731 kabahat, 2011/7712 sayılı idari yaptırım kararı ile uygulanan 600,00 Türk Lirası idari para ceasına yönelik itirazın reddine dair ANTALYA 5.Sulh Ceza Mahkemesinin 12.01.2012 tarihli ve 2011/749 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 03.08.2012 gün ve 46139 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 16.08.2012 gün ve KYB. 2012-218585 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+İçten patlamalı motor ile çalışmayan elektrikli bisiklet için sürücü belgesi gerektiğine dair 2918 sayılı Karayolları Trafik Kanunu'nda herhangi bir düzenleme bulunmaması ve kanunda açıkça düzenlenmiş olan "motorlu bisiklet" kavramının idarenin düzenleyici işlemi olan yönetmelikle genişletilemeyeceği gözetilmeksizin itirazın kabulü yerine yazılı gerekçe ile reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Antalya 5.Sulh Ceza Mahkemesinin 12.01.2012 gün ve 2011/749 değişik iş sayılı kararının CMK.nun 309/4-a maddesi uyarınca BOZULMASINA, idari para cezasının kaldırılmasına 16.10.2012 günü oybirliğiyle karar verildi.
