@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/13265 E. , 2012/10104 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanıklar Gülüser Durmaz ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 05.06.2009 gün ve 2008/775 Esas, 2009/475 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 Karar sayılı ilamında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın, maddi zarar olduğu, manevi zararı kapsamadığının belirtilmesi ve olayda katılanın dosyaya yansıyan maddi bir zararının bulunmadığı da gözetilmeden 5271 sayılı CMK.nın 231. maddesinde öngörülen diğer koşullar tartışılarak hükmün açıklanmasının geri bırakılmasına yer olup olmadığına karar verilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 17.10.2012 tarihinde oybirliği ile karar verildi.
