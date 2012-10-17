@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9950 E. , 2012/10368 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 25. Asliye Ceza Mahkemesiyle ... 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 25. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Ağır Ceza Mahkemesinin 26/09/2011 gün ve 2011/263 E. 2011/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2012 tarihinde oybirliğiyle karar verildi.
