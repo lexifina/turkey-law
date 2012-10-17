@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10027 E. , 2012/10421 K.
+
+"İçtihat Metni"Banka ve kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve...'in yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 22/11/2011 gün ve 2010/231 E. 2011/614 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2012 tarihinde oybirliğiyle karar verildi.
