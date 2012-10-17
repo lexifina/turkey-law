@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/4249 E. , 2012/17609 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıkların, katılan ...' na ait ve katılan ... ile diğer şikayetçiler adına tanzimli çek koçanlarını kargodan ele geçirerek sahte olarak tanzim edip kullandıkları ve çeklerden iki tanesinin fotokopinin ele geçirildiği iddiasıyla açılan kamu davasında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından ele geçirilen diğer çeklerin kullanılması ile ilgili İzmir Cumhuriyet Başsavcılığı ve başka yerlerde yürütülen diğer soruşturmaların sonuçlarının ve açılmış başka davaların olup olmadığının araştırılması, bu soruşturmalar sonunda dava açılmış ise dosyalarının getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi ve mümkün olması halinde dosyaların birleştirilmesi, aksi halde bu davayı ilgilendiren belgelerin onaylı birer örneklerinin dosyaya intikal ettirilmesi ayrıca sanık ... müdafiinin müvekkilinin kimliğini kullanan kişinin ... isimli bir şahıs olduğunu savunması karşısında; adı geçen şahsın açık kimliğinin tespiti ile hakkında bu konularda dava açılıp açılmadığının araştırılması ve dava açılmamış ise bu husus değerlendirilip açılması halinde davaların birleştirilmesi ile deliller bir bütün halinde değerlendirilip sonucuna göre sanıkların hukuki durumlarının tayini gerektiği gözetilmeden eksik inceleme ve gerekçeye dayalı olarak yazılı şekilde beraat kararları verilmesi,
+Yasaya aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 17.10.2012 gününde oybirliği ile karar verildi.
