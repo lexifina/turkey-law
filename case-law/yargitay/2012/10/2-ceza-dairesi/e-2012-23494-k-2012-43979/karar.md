@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/23494 E. , 2012/43979 K.
+
+"İçtihat Metni"
+Elektrik enerjisi hırsızlığı suçundan sanık ... hakkında Silivri 2.Asliye Ceza Mahkemesinin 01.02.2010 tarih 2009/718, 2010/81 Sayılı mahkumiyet kararının, sanık müdafii tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 05.06.2012 gün, 2012/12609-16037 sayılı ilam ile 13.03.2003 tarihli suç tutanağından dolayı açılan kamu davasının zamanaşımı nedeniyle CMK.'nun 223/8.maddesi uyarınca düşürülmesine, 22.12.2004 tarihli tutanaktan dolayı kurulan hükmün düzeltilerek onanmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 01.08.2012 gün, 2011/156435 sayılı itirazı üzerine dosya dairemize gönderilmekle, 5271 Sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 Sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'ın, hüküm ve inceleme tarihleri arasında 03.05.2010 günü öldüğünün anlaşılması nedeniyle hakkındaki kamu davasının düşürülmesine karar verilmesi gerektiğine ilişkin Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 05.06.2012 gün ve 2012/12609-16037 sayılı zamanaşımı nedeniyle düşme ve düzeltilerek onama kararlarının KALDIRILMASINA karar verilerek yapılan incelemede;
+Sanığın hüküm tarihinden sonra 03.05.2010 tarihinde öldüğünün, UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, hükmün 1412 Sayılı CMUK.'nun 321.maddesi uyarınca BOZULMASINA, aynı yasanın 322.maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davalarının 5237 TCK.nun 64/1. ve 5271 sayılı CMK.nun 223/8.maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.10.2012 tarihinde oybirliğiyle karar verildi.
