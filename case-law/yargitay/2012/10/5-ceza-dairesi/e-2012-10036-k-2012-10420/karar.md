@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10036 E. , 2012/10420 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'nin yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, dosyanın ... Ağır Ceza Mahkemesince yetkisizlik kararıyla ... Ağır Ceza Mahkemesine gönderildiği, ... Ağır Ceza Mahkemesince de Ağır Ceza Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verildiği, dosyanın bu haliyle dairemize gönderildiği karşılıklı iki mahkemece verilmiş bir yetkisizlik kararının bulunmadığı, bu nedenle henüz ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2012 tarihinde oybirliğiyle karar verildi.
