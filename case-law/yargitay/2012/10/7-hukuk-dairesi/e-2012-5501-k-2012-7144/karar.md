@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5501 E. , 2012/7144 K.
+
+"İçtihat Metni" 1-Seferihisar Sulh Hukuk Mahkemesinin 2010/284 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının ilgili mahkemeden getirtilerek dosya içerisine konulması,
+2-Dava konusu muhdesatların üzerinde bulunduğu 1524, 1540, 1541 ve 2020 parsel sayılı taşınmazların maliki ... kızları ... ile ...'ün verasete esas teşkil edecek şekilde aile nüfus kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilmesi ya da adı geçenlere ait yakın tarihli mirasçılık belgesinin taraflardan temini ile evraka eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.10.2012 gününde oybirliği ile karar verildi.
