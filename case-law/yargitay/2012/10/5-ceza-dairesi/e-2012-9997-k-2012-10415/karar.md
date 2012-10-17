@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/9997 E. , 2012/10415 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 30. Asliye Ceza Mahkemesiyle ... 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 30. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 19. Ağır Ceza Mahkemesinin 03/05/2012 gün ve 2012/163 E. 2012/98 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2012 tarihinde oybirliğiyle karar verildi.
