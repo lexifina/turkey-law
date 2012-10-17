@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/21261 E. , 2012/17627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : TCK'nun 345, 80, 59 ve 5237 sayılı Yasanın 53, 51/1-b maddeleri uyarınca 11 ay 20 gün hapis cezasının ertelenmesine
+
+Suça konu belgelerin Ankara 14. İş Mahkemesinin 2008/320 esas nolu dosyasına ibraz edilerek kullanıldığının anlaşılması karşısında suç tarihi 2008 yılı olduğu cihetle tebliğnamedeki zamanaşımı nedeniyle bozma-düşme isteyen düşünceye iştirak edilmemiştir.
+Katılan ... tarafından, sanığın ortağı olduğu şirket aleyhine açılan tazminat davasıyla ilgili Ankara 14. İş Mahkemesinin 2008/320 esas nolu dosyası üzerinden yapılan yargılama sırasında suça konu tebliğname başlıklı belge, sigortalı işe giriş bildirgesi ve ücret hesap pusulasının onaysız fotokopi şeklinde sanık tarafından dosyaya ibraz edilerek kullanıldığı, katılanın sözkonusu fotokopi belgelerde kendi adına atfen atılmış olan imzaların sahte olduğunu farkedip 01.12.2008 günü Ankara Cumhuriyet Başsavcılığı'na yaptığı şikayet üzerine başlatılan soruşturma neticesinde belgelerdeki imzaların katılana ait olmayıp sanığın eli ürünü olduğunun tespit edildiğinin iddia ve kabul olunmasına göre; Yargıtay Ceza Genel Kurulu'nun 14.10.2003 gün ve 232/250 sayılı kararında açıklandığı üzere, sunulan suça konu belge fotokopilerinin onaysız olup, bu yönüyle suret belge özelliği taşımadıkları, hukuki sonuç doğurmaya elverişli nitelikte olmadıkları ve aldatıcılık yetenekleri bulunmadığı cihetle yüklenen suçun yasal unsurlarının oluşmadığı gözetilmeden beraati yerine yazılı şekilde sanığın mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, 17.10.2012 gününde oybirliğiyle karar verildi.
