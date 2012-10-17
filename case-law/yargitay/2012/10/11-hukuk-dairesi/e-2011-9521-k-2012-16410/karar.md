@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2011/9521 E. , 2012/16410 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3. Sulh Hukuk Mahkemesi’nce verilen 02/03/2011 tarih ve 2010/560-2011/169 sayılı kararın Yargıtayca incelenmesi davalı Anadolu Anonim Türk Sigorta Şirketi vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline dava dışı ... ve ...in sağlık sigorta poliçesiyle sigortalı olduğunu, sigortalılar araçları ile seyir halinde iken davalıların sürücüsü, maliki ve zorunlu mali mesuliyet sigortacısı olduğu aracın çarpması sonucu yaralandıklarını, kazada araç sürücüsünün % 100 kusurlu olduğunu, olay nedeniyle 1.740 TL hastaneye tedavi gideri ödediklerini ileri sürerek, anılan miktarın davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, sigortalıların kaza sonucu yaralandıkları, davacının tedavi giderini ödediği, hasardan davalıların sorumlu olduğu gerekçesiyle, davanın kabulüne, 1.740 TL'nin davalılardan tahsiline karar verilmiştir.
+Kararı, davalı Anadolu Anonim Türk Sigorta Şirketi temyiz etmiştir.
+Dava, sağlık sigorta poliçesine dayalı olarak, davacının sigortalısına ödediği tedavi giderinin rücuen tahsili istemine ilişkin olup, 25.02.2011 tarih ve 6111 sayılı Yasa'nın 59. maddesi 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesini başlığı ile birlikte değiştirmiş ve trafik kazasına bağlı olarak gerçekleşen tüm sağlık hizmet bedellerinin SGK tarafından karşılanacağını, trafik kazalarına sağlık teminatı sağlayan zorunlu sigortalarda; sigorta şirketlerince belirlenen primlerin ve Güvence Hesabınca tahsil edilen katkı paylarından belirli bir oranın Sosyal Güvenlik Kurumuna aktarılacağını, yine aynı Yasa'nın geçici 1 nci maddesi ile de bu kanunun yayınlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağını düzenlemiştir.
+Tüm bu açıklamalar ışığında, 6111 sayılı Yasa'nın 59 ve geçici 1 nci maddesinin somut olaya uygulama olanağının olup olmadığının mahkemece değerlendirilmesi gerekmekte olup, yerel mahkeme kararının yukarıda açıklanan nedenlerle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı Anadolu Anonim Türk Sigorta Şirketinin temyiz itirazının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı Anadolu Anonim Türk Sigorta Şirketi'ne iadesine, 17.10.2012 tarihinde oybirliğiyle karar verildi.
