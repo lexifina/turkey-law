@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2012/21554 E. , 2012/20386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, trafik kazası sonucu oluşan ölüm nedeniyle maddi ve manevi tazminat istemine ilişkin olup, temyiz incelemesi Dairemizin görevi dışında bulunduğundan, dosyanın görevli 4. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 17.10.2012 tarihinde oybirliği ile karar verildi.
