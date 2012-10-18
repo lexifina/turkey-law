@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/8000 E. , 2012/30025 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana 1. İcra Hukuk Mahkemesi
+TARİHİ : 30/12/2011
+NUMARASI : 2011/754-2011/1135
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece verilen kısa kararda "Davalı vekilinin %40 inkar tazminat taleplerinin şartları oluşmadığından tedbir kararı verilmediğinden bu yöndeki taleplerinin reddine" karar verilmesine karşın, gerekçeli kararda; "Müşteki vekilinin dava açılırken ihtiyati tedbir talebi kabul edilip takip ertelendiğinden ve takibe konu alacağın %40 oranındaki tazminatın davacıya (müştekiden) tahsili ile davalıya ödenmesine, "şeklinde hüküm kurulmak suretiyle kısa karar ile gerekçeli karar arasında çelişki meydana getirilmiştir.
+T.C. Anayasası, yargılamada aleniyet ilkesini benimsemiştir. Buna göre, yargılama açık olarak yapılacak ve HMK.nun 297/2. maddesi hükmü gereğince de yargılama sonunda verilen kararda taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde açıkça gösterilecektir. Aynı kanunun 298/2. maddesi hükmü ise sonradan yazılacak gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağını amirdir. Bu nedenle mahkeme hükmü tek olduğundan ve kısa kararla aynı sonuçları taşıyacağından kısa karar ve gerekçeli karar arasında çelişki halinde ortada yasaya uygun bir hükmün varlığından söz edilemez. Nitekim Yargıtay İçtihatları Birleştirme Genel Kurulu'nun 10.04.1992 tarih ve 7/4. sayılı kararında, kısa kararla gerekçeli kararın çelişkili bulunmasının bozma nedeni sayılacağı belirtilmiş olup, mahkemece yapılacak iş; önceki karar ile bağlı olmaksızın çelişki giderilmek suretiyle yeni bir karar vermekten ibarettir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/10/2012 gününde oybirliğiyle karar verildi.
