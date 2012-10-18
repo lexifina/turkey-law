@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2262 E. , 2012/7237 K.
+
+"İçtihat Metni" Dava,iş yeri su aboneliği borcundan kaynaklanan itirazın iptali istemine ilişkindir. Abonelik davalının esnaf işletmesine kayıtlıdır.
+Davanın niteliği, tarafların sıfatı, temyizin kapsamı, dosyanın geliş tarihi dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren iş bölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (3). Hukuk Dairesine ait olmakla birlikte Yüksek Yargıtay (11). ve (13). Dairelerince de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla dördüncü defa gönderme kararı verilemeyeceğinden temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 18.10.2012 tarihinde oybirliğiyle karar verildi.
