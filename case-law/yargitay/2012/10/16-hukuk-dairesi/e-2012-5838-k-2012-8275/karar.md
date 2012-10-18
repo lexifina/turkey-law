@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5838 E. , 2012/8275 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Şıhlar Köyü çalışma alanında bulunan 665 ada 4 ve 7 parsel sayılı 4519,28 ve 1172,82 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altındaki yerlerden olmaları nedeniyle Hazine adına tespit edilmiştir. 4 parsel sayılı taşınmazın beyanlar hanesine "taşınmaz üzerindeki kargir bina ...'e aittir", 5 parsel sayılı taşınmazın beyanlar hanesine ise "taşınmaz üzerindeki ahşap yapı Muhammet Özkayaya aittir", şerhleri konulmuştur. Davacı ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında ..., aynı nedenlerle taşınmazların adına tescil edilmesi istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ve katılan vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.10.2012 gününde oybirliği ile karar verildi.
