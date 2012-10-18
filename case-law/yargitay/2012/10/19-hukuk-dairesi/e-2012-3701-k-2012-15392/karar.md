@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2012/3701 E. , 2012/15392 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılardan ... vek. Av. ...'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Yerel mahkemenin yargılamayı sonuçlandırdığı kısa kararda "davanın reddine" denildiği halde, gerekçeli kararda "davanın reddine, davacının asıl alacağın %40'ı oranında icra inkar tazminatına mahkum edilmesine" denilmiştir. Böylece tefhim edilen kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Bu hal HUMK'nun 381/2 (HMK 298/2) maddesine aykırılık teşkil ettiğinden 10.04.1992 gün ve 1991/7 Esas, 1992/4 Karar sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca bir hüküm kurulmak üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin şimdilik incelenmesine yer olmadığına, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 900,00.-TL. duruşma vekalet ücretinin davalılardan alınarak davacıya ödenmesine, peşin harcın istek halinde iadesine, 18.10.2012 gününde oybirliğiyle karar verildi.
