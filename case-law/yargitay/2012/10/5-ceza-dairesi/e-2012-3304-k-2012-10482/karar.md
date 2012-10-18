@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2012/3304 E. , 2012/10482 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükmolunan ceza tutarı itibariyle koşulları bulunmadığından sanık ... müdafiin duruşma isteminin CMUK'nın 318. maddesi uyarınca reddi ile incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar hakkında ihaleye fesat karıştırma suçundan iddianame ile kamu davası açıldığı, 3628 sayılı Yasanın 14 ve 18. maddelerine göre hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü'nün duruşmadan haberdar edilmesi gerektiği, ancak dosyada hazinenin duruşmadan haberdar edildiğine ve temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında, evvela davanın hazineye haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde anılan tebligat noksanlığı giderilerek hazine tarafından hükmün temyiz edilmesi durumunda bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2012 tarihinde oybirliğiyle karar verildi.
