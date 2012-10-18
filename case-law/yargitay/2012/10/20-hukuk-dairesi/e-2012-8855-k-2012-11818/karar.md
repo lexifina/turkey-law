@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8855 E. , 2012/11818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ve Orman Yönetimi vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... köyü, Yalacıdere mevkiinde bulunan ve sınırları belirtilen taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Yasanın 713. maddesi hükmüne göre taşınmazın adına tescilini istemiştir. Mahkemece, davanın kabulü ile (A) harfi ile gösterilen 12832,57 m2 yüzölçümündeki taşınmazın davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1953 yılında 3116 sayılı Yasa hükümlerine göre yapılan orman tahdidi ile 16.10.1996 tarihinde ilân edilerek kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır. Genel arazi kadastrosu 1969 yılında yapılmış ve sonuçları 16.03.1970 - 14.04.1970 tarihleri arasında ilân edilerek kesinleşmiştir. Dava tarihi ile kesinleşme tarihi arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu; üzerinde 25-30 yaşlı, düzenli olarak dikilmiş 350 adat zeytin ağacı, 10 - 15 yaşlı 700 adet kiraz ile 10 - 20 yaşlı, 70 adet erik ve 10 - 20 yaşlı, 8 adet incir ağacının bulunduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 18/10/2012 günü oybirliği ile karar verildi.
