@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/25012 E. , 2012/44254 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+İddianamedeki sevk maddeleri ile nitelendirmeye, 14.02.2011 tarihli 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6110 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8.maddesi ile değişik 2797 sayılı Yargıtay Kanunu’nun 14.maddesine ve Yargıtay Büyük Genel Kurulunun 12.05.2011 tarihli ve 2011/1 sayılı kararına, temyiz isteminin içeriğine göre, sanığa yüklenen temyize konu 5237 sayılı TCK'nın 86/1.maddesinde düzenlenen kasten yaralama suçunun temyiz incelemesinin Yargıtay 3.Ceza Dairesinin görevine dahil olduğu anlaşılmakla; dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 18.10.2012 gününde oybirliğiyle karar verildi.
