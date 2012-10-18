@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/12035 E. , 2012/30062 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kartal 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/02/2012
+NUMARASI : 2012/34-2012/115
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte gönderilen ödeme emri tebligatı borçluya tebliğ edilememiştir. Takip dosyasında müşteki borçlu yönünden yapılan 19.02.2010 tarihli icra takip işleminin üzerinden 6 aylık zamanaşımı süresi geçtikten sonra 19.10.2011 tarihinde işlem yapılmıştır. Borçluya 16.01.2012 tarihinde ödeme emri tebliği üzerine çekin takip öncesi zamanaşımına uğradığını iddia ederek icranın geri bırakılması istemiyle icra mahkemesine başvurulduğu anlaşılmıştır. Başvuru bu hali ile İİK.nun 169/a maddesi kapsamında takip öncesi zamanaşımı itirazına ilişkin olup aynı maddenin 5.fıkrası gereğince itirazın kabulü ile takibin duracağı hükmü düzenlenmiştir. Bu nedenle mahkemece takibin durdurulması yerine icranın geri bırakılmasına karar verilmesi isabetsiz olup hükmün bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından karar düzeltilerek onanmalıdır.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Kartal 1. İcra Mahkemesi'nin 17.02.2012 tarih ve 2012/34 esas ve 2012/115 karar sayılı kararının hüküm bölümünün 2.bendinde yer alan " İİK'nun 71/2 maddesi delaletiyle 33/a maddesi uyarınca Kartal 1.İcra Müdürlüğü'nün 2009/6763 esas sayılı icranın geri bırakılmasına" sözcüklerinin karar metninden çıkartılarak yerine; "İİK'nun 169/a-5.maddesi gereğince takibin durdurulmasına" sözcüklerinin yazılmasına, mahkeme kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/10/2012 gününde oybirliğiyle karar verildi.
