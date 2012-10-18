@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2010/2576 E. , 2012/10511 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet, düşme
+TEMYİZ EDENLER : Sanıklar müdafiileri, Katılan vekili
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... C.Başsavcılığınca düzenlenen 15/11/2001 gün 1999/1309 Esas sayılı ek iddianamenin asıl ya da onaylı sureti yerine fotokopisinin dosya içerisinde bulunduğu, ayrıca sanıklar hakkında zimmet suçundan iddianame ile kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek hükümlerin bildirilmesinin gerektiği, ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Hazineye haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıkları giderilerek tebellüğ belgelerinin ve Hazine tarafından hükümlerin temyiz edilmesi durumunda dilekçeleri ile 15/11/2001 gün 1999/1309 Esas sayılı ek iddianamenin asıl ya da onaylı suretinin eklenmesi ve ek tebliğname de düzenlendikten sonra iade edilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2012 tarihinde oybirliğiyle karar verildi.
