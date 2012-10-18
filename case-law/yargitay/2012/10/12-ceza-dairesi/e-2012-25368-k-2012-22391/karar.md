@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/25368 E. , 2012/22391 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1374,15 TL maddi, 1200 TL manevi tazminatın davalıdan alınarak davacıya verilmesine,
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Duruşmalı inceleme yapılarak davalı vekiline CMK'nın 142/7. maddesi gereğince dava dilekçesi ile duruşma gününü bildirir davetiye tebliğ edilmiş, davalı vekilinin 22.07.2008 tarihli cevap dilekçesinin dosyaya ibraz edilmiş, davacı ve vekiline usulune uygun duruşma günü tebliğ edilmiş ve 17.11.2008 tarihli duruşmada davacının bizzat dinlenmiş, davaya muvafakat vermiş olması, davacının tutuklu kaldığı süre nazara alındığında tayin olunan tazminatın makul oranda olduğu anlaşılmış, tutuklandığı tarihte asker olan davacının tutuklama nedeniyle askerliğinin uzaması da nazara alındığında kazanç kaybının asgari ücret üzerinden hesaplanması isabetli bulunmuş olduğundan tebliğnamedeki 1, 2, 3 nolu bozma düşüncesine iştirak edilmemiş, asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu tatili, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair itirazlarının reddine, ancak;
+Talep bulunmaması nedeniyle, davacının ceza davasında kendisini vekil ile temsil ettirdiği gerekçesiyle hesaplanan 1100 TL vekalet ücretinin maddi tazminat miktarına dahil edilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, bu cihetin yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki maddi tazminat miktarının 274,15 TL'ye indirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.10.2012. tarihinde oybirliğiyle karar verildi.
