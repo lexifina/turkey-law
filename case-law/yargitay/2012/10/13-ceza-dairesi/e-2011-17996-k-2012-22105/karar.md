@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/17996 E. , 2012/22105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Hükümlü ... hakkında eylemi nedeniyle kurulan hükme yönelik temyiz itirazının incelenmesinde:
+Hükümlü ... hakkında kurulan ... Asliye Ceza Mahkemesi'nin 11.11.2003 gün ve 2003/81-2003/202 sayılı önceki hükmünün temyiz edilmeksizin kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı kararında açıklandığı gibi, adı geçen hükümlü hakkındaki temyiz edilmeksizin kesinleşen ilk hüküm, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabilir ve genel yargı ile uyarlama yargısı birlikte yürütülemez.
+Söz konusu hükmün sanık ... tarafından yasal süresi içerisindeki temyizi üzerine, Yargıtay 10. Ceza Dairesi'nin 15.11.2005 günlü kararı ile, 5237 sayılı Yasa hükümleri uyarınca değerlendirme yapılması için diğer yönleri incelenmeyen hükmün bozulmasına, karar verilmesi üzerine, hakkında hüküm kesinleşmiş olan ...'ın tekrar yargılama sürecine dahil edilerek, 2. hükmün kurulduğu anlaşılmaktadır. Kurulan bu ikinci hüküm, hukuki değerden yoksun ve yok hükmünde olduğundan, hukuken varlık kazanmayan bir kararın temyiz davasına konu edilmesi de mümkün değildir.
+Bu nedenlerle, ...'ın hakkında yeniden kurulan 2. hükme yönelik, hükümlü müdafiinin konusu bulunmayan temyiz itirazlarının 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE, 5252 sayılı Kanun’un 9/3. maddesine göre, gereğinin takdiri yönünden, mahkemesine gönderilmesi için dosyanın incelenmeden Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II- Sanık ... hakkında eylemi nedeniyle kurulan hükme yönelik temyiz itirazının incelenmesinde:
+Suç tarihinde 15-18 yaş grubu aralığında olan sanığın, arkadaşı olan hükümlü ile birlikte şikayetçilerin park halindeki araçlarının muhkem olan camlarını kırarak ya da kapı kilidini işlevini yitirecek surette zorlamak suretiyle açarak çalmaya teşebbüs etmesi şeklindeki eylemine uyan 5237 sayılı TCK'nın 142/1-b maddesindeki hırsızlık suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 66/1-e, 66/2. maddelerinde öngörülen 5 yıl 4 aylık asli dava zamanaşımının karar tarihi olan 13.02.2007 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 18.10.2012 gününde oy birliğiyle karar verildi.
