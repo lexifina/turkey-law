@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/20012 E. , 2012/24053 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak, itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı vekili, müvekkili şirket ile davalı arasında ......Noterliğinin 23.08.1999 tarih ve 5658 yevmiye nolu gayrimenkul satış vaadi sözleşmesi uyarınca daire satın alındığını ve devir gerçekleşmediği için, protokol gereği düzenlenen 15/03/2006 vade tarihli 35.000.USD bedelli senedi takibe koyduklarını, borçlunun itirazı üzerine takibin durduğunu borçlu itirazının iptalini ve inkar tazminatına hükmedilmesini, söz konusu senetten doğan 67.000,00Tl alacağın davalıdan faizi ile tahsilini talep etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece davanın kabulü ile itirazın iptaline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti 2012/20012-24053
+ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. 4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Somut olay değerlendirildiğinde, dosya içerisinde bulunan 23.08.1999 tarihli kat karşılığı inşaat sözleşmesinde davalının müteahit olarak yer aldığı ve dava edilen taşınmazın bu sözleşme ile ona bırakılan dairelerden olduğu, bu sebeple davacı tüketici ile müteahit davalı arasında konut satımından kaynaklanan bir uyuşmazlık bulunduğu anlaşılmaktadır. Bu durumda davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalı tarafın diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Birinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalı tarafın temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18.10.2012 gününde oybirliğiyle karar verildi.
