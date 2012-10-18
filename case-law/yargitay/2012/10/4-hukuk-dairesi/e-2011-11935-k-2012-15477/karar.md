@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/11935 E. , 2012/15477 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl. vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 25/04/2002 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/07/2003 günlü kararın Yargıtay’ca incelenmesi davalılar İbrahim ... ve ... vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, adam öldürme eylemine dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... ve ... tarafından temyiz edilmiştir.
+Dosya kapsamından; davacıların desteğinin, davalılar ile kavga ettiği, hep birlikte öleni darp ettikleri, davalılardan ...'in demir sopa ile vurarak maktülü öldürdüğü, davalılar ... ve ...'un ölümle biten kavgada ölene el uzatmak suçundan cezalandırıldıkları, ceza kararının kesinleştiği anlaşılmaktadır. Somut olayın açıklanan bu gelişim biçimi itibariyle; davacıların desteğinin ölümü ile davalılardan ... ve ...' un kavgada ölene el uzatmak biçimindeki eylemi arasında uygun nedensellik bağı bulunmamaktadır. Adı geçen davalılar, öldürme eylemini gerçekleştiren fail değillerdir. O halde, adam öldürme eyleminden dolayı maddi ve manevi tazminat ile sorumlu tutulamazlar. Bu davalılara yönelik istemin reddi gerekir. Mahkemece, bu davalılar bakımından da davanın kısmen kabulü yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle davalılar ... ve ... yararına BOZULMASINA, bozma nedenine göre davalıların öteki temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine18/10/2012 gününde oybirliğiyle karar verildi.
