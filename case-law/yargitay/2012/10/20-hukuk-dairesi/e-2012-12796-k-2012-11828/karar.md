@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12796 E. , 2012/11828 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+- K A R A R -
+
+Dava dosyası 16. Hukuk Dairesi tarafından “Dava konusu taşınmaz ormana bitişik olup, Hazine davada taraf olmakla, orman araştırması yönünden inceleme yapılmasına gerek olduğu” bildirilerek dairemize gönderilmiş ise de: çekişmeli 111 ada 21 parsel sayılı 2317,40 m2 yüzölçümündeki taşınmaz tarla vasfıyla belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı gerçek kişi adına tespit edilmiş ve Hazine 21.09.2007 tarihli dava dilekçesiyle çekişmeli taşınmazın kadimden beri köy tarafından mera olarak kullanıldığı ve taşınmazın niteliği gereği mera vasfında olduğunu ve taşınmazın davalı adına yapılan tespitinin iptaliyle mera olarak sınırladırılmasını ve özel sicile kaydını talep ederek dava açmıştır. Davacı Hazine münhasıran çekişmeli taşınmazın mera olduğu iddiasıyla dava açmış olup, temyiz talebinde de taşınmazın mera vasfında olan yerlerden olduğunu bildirmiş olduğundan ve davada Orman Yönetiminin taraf olmadığı gibi mahkemece de orman incelemesi yapılmadığı, Hazine tarafından taşınmazın mera vasfında olduğu bildirilerek dava açılmış olup Orman Yönetimi ile ilgili bir çekişme söz konusu olmadığı gibi orman araştırmasını gerektiren bir husus da olmadığından davanın temyiz incelemesi dairemizin görevi dışında kalır.
+SONUÇ: Dairemiz ile 16. Hukuk Dairesi arasında anlaşmazlık konusu olmuş ve her iki daire diğerini görevli sayarak görevsizlik kararı vermiştir. Bu durumda, gerekli inceleme yapılıp görevli dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesine 18/10/2012 günü oybirliği ile karar verildi.
