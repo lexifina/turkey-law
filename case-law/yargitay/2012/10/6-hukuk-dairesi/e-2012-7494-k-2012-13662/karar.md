@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/7494 E. , 2012/13662 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira parası nedeniyle başlatılan icra takibine itirazın iptali ve tahliye istemine ilişkindir. Mahkemece davanın kabulü ile itirazın iptaline, takibin devamına kiralananın tahliyesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak, tahliye yönünden bir yıllık kira miktarı üzerinden ve ayrıca alacak yönünden de alacak miktarı toplamları üzerinden harç alınması gerekeceği göz önünde tutulmaksızın yazılı şekilde maktu harç alınmasına karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmın çıkarılarak yerine “alınması gereken 124,74 TL ilam harcından peşin alınan 26,75 TL nin mahsup edilerek bakiye 97,99 TL harcın davalıdan alınmasına" ibaresinin eklenmek suretiyle hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 438.maddesi gereğince düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 18/10/2012 tarihinde oybirliğiyle karar verildi.
