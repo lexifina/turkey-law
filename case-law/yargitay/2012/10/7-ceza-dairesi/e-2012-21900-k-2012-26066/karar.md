@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/21900 E. , 2012/26066 K.
+
+"İçtihat Metni"
+5187 sayılı Basın Kanunu'na muhalefet eyleminden dolayı Orhangazi 3. Göz Gazetesi imtiyaz sahibi ve sorumlu müdürü olan ...'ın anılan Kanun'un 18. maddesi gereğince 10.000 Türk lirası adli para cezası ile cezalandırılmasına dair Orhangazi Sulh Ceza Mahkemesinin 09/03/2012 tarihli ve 2012/26 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 19.06.2012 gün ve 36765 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 09.07.2012 gün ve KYB. 2012-177190 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, imtiyaz sahibi ve sorumlu müdür ... hakkında cezalandırılma talebini içerir iddianame bulunmadığı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Orhangazi Sulh Ceza Mahkemesi'nin 09.03.2012 gün ve 2012/26 Değişik iş sayılı kararının CMK'nun 309/4 maddesi uyarınca BOZULMASINA, cezanın kaldırılmasına, 18.10.2012 günü oybirliğiyle karar verildi.
