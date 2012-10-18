@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2012/15993 E. , 2012/21974 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 01/08/2010 gününden başlayarak yıllık 19.562 TL+KDV olarak tesbiti istenilmiştir. Mahkemece davanın kısmen kabulü ile yıllık kira parasının 11.877,07 TL olarak tesbiti cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davada, 01/08/2010 tarihinden itibaren yıllık kira parasının tespiti istenilmiş, mahkemece endeks uygulamasına göre yıllık 11.877,07 TL kira parasına hükmedilmiştir.Hükmü davacı vekili temyiz etmektedir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücreti Tarifesinin 9.maddesine göre "Kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur."Mahkemece, Avukatlık Ücret Tarifesinin 9.maddesi hükmü gözetilmek suretiyle davacı taraf lehine vekalet ücretine hükmedilmesi gerekirken, tarife dışına çıkılarak fazla vekalet ücreti tayini doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 18/10/2012 tarihinde oybirliğiyle karar verildi.
