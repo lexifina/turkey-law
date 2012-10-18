@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/102 E. , 2012/7179 K.
+
+"İçtihat Metni" Mahkemece adına tescil kararı verilen davacı ..., ... ile davalılar ..., ..., ..., ... ve ... adına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmazlar olup olmadığı sorulup saptanarak varsa kadastro tespit tutanak örnekleri ile tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.10.2012 gününde oybirliği ile karar verildi.
