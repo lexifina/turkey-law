@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2012/8035 E. , 2012/9441 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+Şikayetçi borçlu mirasçıları aleyhlerinde yapılan ipotekli takipte, icra müdürlüğünce 06.03.2012 tarihinde yapılan dosya kapak hesabının yanlış ve fahiş olduğunu, öncelikle doğru kapak hesabı yapılıncaya kadar satışın tedbiren durdurulmasını bilahare de kapak hesabının iptaliyle, bilirkişi vasıtasıyla kapak hesabının yeniden yapılmasını icra mahkemesinde talep ettikleri, mahkemece şikayetin sadece satışın durdurulmasına ilişkin olduğu kabul edilerek satışın durdurulması talebinin reddine karar verildiği görülmektedir.
+İİK.nun 16/1.maddesi gereğince; ''Konunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere, icra ve iflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir.'' Aynı Kanunun 18/3.maddesinde de; ''Aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir.'' düzenlemesine yer verilmiştir.
+Bu durumda mahkemece yukarıdaki yasal düzenlemeler kapsamında, şikayetçilerin icra müdürlüğünün 06.03.2012 tarihli dosya kapak hesabına karşı yaptıkları şikayetin incelenerek oluşacak sonucuna göre bir karar verilmesi yerine, taleplerinin sadece satışın durdurulmasına ilişkin olduğu kabul edilerek eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
+SONUÇ: Şikayetçi borçlular vekilinin temyiz isteminin kabulü ile mahkeme kararının 6100 sayılı HMK. nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK.nun 388/4. (HMK m.297/ç) ve İİK.nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 19.10.2012 gününde oybirliğiyle karar verildi.
