@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/11016 E. , 2012/16670 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Hukuk Mahkemesi’nce verilen 26/01/2010 gün ve 2008/125-2010/3 sayılı kararı onayan Daire’nin 24/04/2012 gün ve 2010/6803-2012/6681 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, diğer paydaşlarla birlikte dava dışı limitet şirketi kurduklarını, peşin sermaye bedelinin ödendiğini, ortaklarca taahhüt edilen sermaye paylarının ödenmesi gayesi ile her bir kurucu ortağın münferiden tasarrufa yetkili olduğu müşterek hesap açılmasına karar verildiğini, anasözleşmeye göre davalının 1 yıl süreyle şirketi temsil ve ilzama yetkili kılındığını, anılan hesaba ‘Turgaz Ltd.Şti. sermaye katılım payı’ açıklamasıyla toplam 48.950.00 TL yatırıldığını, şirket hesaplarına aktarılmadığını, hesap bakiyesinin 22.01.2007 tarihinde sıfırlandığını, paranın bizzat davalı veya onun talimatı ile çekildiğini, zimmetine geçirildiğini, ihtarlara rağmen iade edilmediğini, tahsili için yapılan icra takibinin itirazla durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve %40 oranında inkar tazminatının hüküm altına alınmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2010/6803 Esas,2012/6681 Karar sayılı ilamıyla onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 19/10/2012 tarihinde oybirliğiyle karar verildi.
