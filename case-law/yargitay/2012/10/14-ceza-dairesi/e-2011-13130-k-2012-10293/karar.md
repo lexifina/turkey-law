@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2011/13130 E. , 2012/10293 K.
+
+"İçtihat Metni"
+
+Hayâsızca hareketlerde bulunma suçundan sanık ...’nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Amasya Sulh Ceza Mahkemesinden verilen 03.12.2009 gün ve 2009/493 Esas, 2009/837 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın, 5237 sayılı TCK.nın 53/1.c maddesindeki haklardan; kendi alt soyu yönünden koşullu salıverilme tarihine, kendi alt soyu dışındakiler bakımından ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün bu sebepten dolayı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan aynı Kanunun 322. maddesinin verdiği yetkiye dayanarak, hükümde yer alan 5237 sayılı TCK.nın 53. maddesinin uygulanmasına ilişkin bölüm hükümden çıkartılarak yerine “5237 sayılı TCK.nın 53/3. maddesi gereğince 53/1.c maddesindeki haklardan kendi alt soyu yönünden sanığın koşullu salıverilmesi tarihine kadar TCK.nın 53/1. maddesindeki diğer haklardan ise aynı Kanunun 53/2. maddesi uyarınca cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19.10.2012 tarihinde oybirliğiyle karar verildi.
