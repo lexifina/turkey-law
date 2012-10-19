@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/12943 E. , 2012/10297 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, 2863 sayılı Kanuna aykırılık ve kasten yaralama suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan beraatine dair Çarşamba 2. Asliye Ceza Mahkemesinden verilen 01.02.2008 gün ve 2007/98 Esas, 2008/17 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... ile suçtan zarar gören Kültür ve Turizm Bakanlığı vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 8. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümleri suçtan zarar gören Kültür ve Turizm Bakanlığı vekillerinin 29.05.2012 ve 07.06.2012 havale tarihli dilekçeleri ile temyiz ettikleri ancak bu temyiz dilekçeleri ile ilgili tebliğname içeriğinde herhangi bir görüş bildirilmediği gibi, katılan ...'ın 04.02.2008 günlü süre tutum dilekçesi ile suç ayrımı yapmaksızın verilen hükümleri temyiz etmesine rağmen yine tebliğnamede katılan ...'ın temyiziyle ilgili olarak kasten yaralama suçu dışındaki suçlardan verilen hükümlere ilişkin görüş bulunmadığı anlaşıldığından, belirtilen hususlarda ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.10.2012 tarihinde oybirliğiyle karar verildi.
