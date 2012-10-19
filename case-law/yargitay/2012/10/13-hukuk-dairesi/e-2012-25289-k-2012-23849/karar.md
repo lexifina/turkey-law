@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/25289 E. , 2012/23849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+Dava, elektrik abonelik sözleşmesinden kaynaklanmakta olup, kararın temyizen incelenmesi görevi 7.Hukuk Dairesine aittir.
+Ne var ki 7.Hukuk Dairesince görevsizlik kararı verildiği için görevli dairenin belirlenmesi için dosyanın Yüksek 1.Başkanlığa gönderilmesi gerekir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 1.Başkanlığına GÖNDERİLMESİNE, 19.10.2012 gününde oybirliğiyle karar verildi.
