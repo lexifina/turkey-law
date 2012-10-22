@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/26634 E. , 2012/22580 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Taksirle yaralama suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanununun 89/1 ve 52. maddeleri uyarınca 3.000 Türk lirası adli para cezası ile cezalandırılmasına dair Kocaeli 2. Sulh Ceza Mahkemesinin 27/03/2012 tarihli ve 2011/571 esas, 2012/459 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; Kocaeli Ticaret Sicili Memurluğunun 27/02/2012 tarihli yazı cevabı itibariyle, olay tarihinde sanık ...'ün, ... Turizm İnşaat, Ticaret Yatırım Anonim Şirketinin yöneticisi olmadığı gözetilmeden, sanığın beraati yerine, yazılı şekilde karar verilmesinde isabet görülmediği gerekçeleriyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması luzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 29/06/2012 gün ve B.03.0.CİG.0.00.00.04-105-41-5093-2012/11191/39567 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 20/07/2012 gün ve 2012/189551 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kocaeli 2. Sulh Ceza Mahkemesinin 27.03.2012 tarih ve 2011/571-2012/459 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, sanık hakkında atılı suçdan verilen cezanın çektirilmemesine ve sanığın suçu sabit olmadığından beraatine, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2012 tarihinde oybirliğiyle karar verildi.
