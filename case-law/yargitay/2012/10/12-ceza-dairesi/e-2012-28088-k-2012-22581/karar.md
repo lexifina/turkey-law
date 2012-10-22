@@ -1,0 +1,5 @@
+12. Ceza Dairesi 2012/28088 E. , 2012/22581 K.
+
+"İçtihat Metni"
+Dairemizce verilen 04.07.2012 gün ve 18108/16926 sayılı kararda, 6136 sayılı Kanuna muhalefet suçundan verilen hükümle ilgili olarak inceleme yapılarak bu hususun karara derc edilmesi ve karardaki maddi hatanın düzeltilmesi talep edilmekle,
+5320 sayılı Kanunun 8. maddesi kapsamında talep değerlendirildi: Dosyanın incelenmesinde, her iki suçla ilgili olarak inceleme yapılarak 6136 sayılı Kanun kapsamında bulunan silahla işlendiği iddia olunan taksirle öldürme suçunun suç niteliğindeki yanılgı nedeniyle bozulmasına karar verildiği, açıkça onanmayan bir hükmün bozulmuş sayılacağı, mahkemece kabul edilecek niteliğe göre zamanaşımı ve müsadere konusu da dahil olmak üzere yeniden uygulama yapılması gerektiği, bu nedenle 6136 sayılı Kanun yönündeki hükmün de onanmadığı, dolayısıyla incelemesiz bırakılan veya maddi hata kapsamında değerlendirilebilecek bir husus bulunmadığı anlaşıldığından, Yargıtay Cumhuriyet Başsavcılığının talebinin REDDİNE, 22/10/2012 tarihinde oybirliğiyle karar verildi.
