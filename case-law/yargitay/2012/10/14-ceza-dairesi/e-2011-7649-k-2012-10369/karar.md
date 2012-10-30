@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2011/7649 E. , 2012/10369 K.
+
+"İçtihat Metni"
+
+Konut dokunulmazlığını ihlal, mala zarar verme ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ..., ..., ... ve ... ile kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılamaları sonunda; sanık ...'in beraatine, sanık ...'nin atılı suçlardan mahkûmiyetine, sanıklar .., ... ve ... 'in mala zarar verme suçundan beraatlerine, diğer atılı suçlardan mahkûmiyetlerine dair Balıkesir 2. Asliye Ceza Mahkemesinden verilen 24.06.2008 gün ve 2008/75 Esas, 2008/775 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi tüm müdafii ve katılanlar vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında düzenlenen iddianameye göre, hakkında kişiyi hürriyetinden yoksun kılma suçundan dava açılıp mahkemece bu suçtan beraat kararı verildiği ve bu hüküm de katılanlar vekili tarafından temyiz edildiği halde, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 01.12.2009 günlü, 2008/278506 sayılı tebliğnamede bu konuda görüş bulunmadığı anlaşıldığından, bu hususta ek tebliğname düzenlenmesinden sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.10.2012 tarihinde oybirliğiyle karar verildi.
