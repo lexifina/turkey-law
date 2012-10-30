@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/24506 E. , 2012/26449 K.
+
+"İçtihat Metni"
+5607 sayılı Kaçakçılıkla Mücadele Kanununa aykırılık suçundan sanık ...'nin anılan Kanunun 3/1, 5237 sayılı Türk Ceza Kanununun 62, 52/2, 51. maddeleri gereğince 1 yıl 8 ay hapis ve 80,00 Türk lirası adli para cezası ile cezalandırılmasına, cezalarının ertelenmesine dair, Mardin 1.Asliye Ceza Mahkemesinin 25.04.2012 tarihli ve 2012/186-261 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 08.08.2012 gün ve 46828 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 13.09.2012 gün ve KYB. 2012-235431 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, dosya içerisinde herhangi bir resmi kimlik belgesi bulunmayan Suriye vatandaşı olduğu yazılı hayali bir kişi hakkında mahkumiyet hükmü kurulamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Mardin 1.Asliye Ceza mahkemesinin 25.04.2012 gün ve 2012/186 esas, 2012/261 sayılı kararının CMK.nun 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 30.10.2012 günü oybirliğiyle karar verildi.
