@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1154 E. , 2012/7302 K.
+
+"İçtihat Metni" 1-Davacı tarafın tutunduğu Asliye Hukuk Mahkemesi'ne ait 26/01/1954 tarih, 1954/14-24 E.K sayılı dava dosyasının mahkemesinden getirtilerek dosyaya konulması,
+2-Dava konusu taşınmaza komşu 123 ada 88, 89, 90, 91, 96, 99 ve 94, ... kadastro çalışma alanı içinde kalan 127 ada 10, 11 ve 12 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.10.2012 gününde oybirliği ile karar verildi.
