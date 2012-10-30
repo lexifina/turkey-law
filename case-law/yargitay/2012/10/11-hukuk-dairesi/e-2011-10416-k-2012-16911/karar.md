@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/10416 E. , 2012/16911 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Hukuk Mahkemesi’nce verilen 22/02/2011 tarih ve 2009/57-2011/81 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi Can Sibel Meral tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin müvekkilinden tahsil ettiği parayı geri ödemediğini, müvekkilince davalı şirket aleyhine Nürnberg-Fürth Asliye Hukuk Mahkemesine açılan davanın müvekkili lehine sonuçlandığını, yabancı mahkeme kararının kesinleştiğinin 29.06.2005 tarihinde karara şerh edildiğini ileri sürerek, Nürnberg-Fürth Asliye Hukuk Mahkemesi'nin 09 0 3825/04 numaralı gıyabi kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yabancı mahkeme kararının usulüne uygun olarak müvekkiline tebliğ edilmediğini, bu nedenle savunma haklarının kısıtlandığını, kararın gerekçeden yoksun olması nedeni ile Türk Kamu Düzeni'ne ve davacının müvekkili şirketin ortağı olup verilen kararın TTK'nun 329 ve 405. maddelerine aykırı olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm kanıtlara göre, söz konusu mahkemenin gıyapta verdiği tenfize konu kararın, usulüne uygun olarak davalıya tebliğ edilmediği, MÖHUK.nun 50. maddesi gereğince ortada kesinleşmiş bir karar olduğundan söz edilemeyeceği, kesinleşmenin dava ön şartı olup kesinleşmeyen ilamlara karşın tenfiz istenemeyeceği, doğrudan posta yolu ile tebliğ yoluna gidilmesinin, davalının savunma hakkını kısıtladığı gibi esasen MÖHUK.nun 54/c maddesi gereğince kamu düzenine de aykırı olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı,davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz edenden alınmasına, 30/10/2012 tarihinde oybirliğiyle karar verildi.
