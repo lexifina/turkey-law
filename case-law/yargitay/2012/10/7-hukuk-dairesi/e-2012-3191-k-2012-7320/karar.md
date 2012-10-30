@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3191 E. , 2012/7320 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının anlaşılmasına, haksız eylem sonucu oluşan zararın belirlenmesi yargılamayı gerektirdiğinden likit bir alacak olarak kabul edilemeyeceğine ve bu nedenle de icra inkar tazminatı verilemeyeceğine göre, mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 30.10.2012 gününde oybirliği ile karar verildi.
