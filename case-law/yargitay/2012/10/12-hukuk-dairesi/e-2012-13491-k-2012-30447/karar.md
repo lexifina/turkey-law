@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/13491 E. , 2012/30447 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 2. İcra Hukuk Mahkemesi
+TARİHİ : 01/03/2012
+NUMARASI : 2011/790-2012/184
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, dayanak senedin miktara ilişkin kısmında ve vadede tahrifat yapıldığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, itirazın kabulüne karar verilerek alacaklı aleyhine tazminata ve para cezasına hükmedildiği anlaşılmaktadır.
+İİK.nun 169/a-6 maddesi hükmüne göre, itirazın esasa ilişkin nedenlerle kabulü halinde, kötü niyeti veya ağır kusuru bulunan alacaklı aleyhine takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata hükmedilir. Aynı maddenin beşinci fıkrası hükmüne göre ise, itirazın kabulü kararı ile takip durur.
+Somut olayda, takibe konu senette tahrifat yapılması nedeniyle asıl alacağın 30.000,00 TL kısmının ve işlemiş faizinin iptal edildiği görülmektedir. Yukarıda açıklana İİK.nun 169/a maddesinde, alacaklı aleyhine tazminata ilişkin düzenleme getirildiği halde, para cezasına ilişkin hükme yer verilmemiştir. Bu durumda, mahkemece, İİK.nun 169/a-5 maddesi hükmüne aykırı olarak takibin durması yerine iptaline karar verilmesi ve İİK.nun 169/a-6.maddesi hükmüne aykırı olarak alacaklı aleyhine para cezasına hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile, Kadıköy 2.İcra Mahkemesinin 01/03/2012 tarih ve 2011/790 E.-2012/184 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan “iptaline” ifadesinin karar metninden çıkarılmasına, yerine “durmasına” ifadesinin yazılmasına, üçüncü bendinde yer alan “ ve %10'u oranında para cezası” ifadesinin karar metninden çıkarılarak düzeltilmesine, kararın düzeltilmiş bu şekli ile İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.10.2012 gününde oybirliğiyle karar verildi.
