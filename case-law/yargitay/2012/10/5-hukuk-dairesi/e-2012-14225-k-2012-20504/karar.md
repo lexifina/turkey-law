@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2012/14225 E. , 2012/20504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 11.04.2012 gün ve 2012/1196 Esas - 2012/7472 Karar sayılı ilama karşı davacılar vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkin davada, davanın kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelerden; davacılardan ...'ın aynı parsele ilişkin kesinleşen davada, tapu kayıtlarına göre 8 nolu parselde 46/182; 12 nolu parselde 34/140 payı karşılığına hükmedildiği, iş bu davada ise; dava konusu taşınmazlardaki tapu kayıt maliki .... .... mirascısı sıfatıyla muristen gelen paya ilişkin istemde bulunduğu ve 8 nolu parselde murisin 46/182 payının 1/3'ü ile 12 nolu parselde murisin 35/140 payının 1/3'üne hükmedildiği, dolayısıyla kesin hükümden bahsedilmeyeceği bu kez yapılan incelemede anlaşılmakla davacılar vekilinin karar düzeltme isteminin kabulüyle, Dairemizin 11.04.2012 gün 2012/1196-7472 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahallinde yapılan keşif sonucu alınan rapor uyarınca taşınmazların dava tarihindeki değerinin biçilmesi ve bedelinin davalı idareden tahsiline karar verilmesi doğru olduğu gibi, el atılan taşınmazlar, yol durumuna dönüştürüldüğünden, 4721 sayılı T.M.K’nun 999.maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazı yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, ... Belediye Başkanlığından aşağıda yazılı kalan onama ve temyize başvurma harçlarının alınmasına, davacılardan peşin alınan karar düzeltme harçlarının istenildiğinde iadesine, 30.10.2012 gününde oybirliğiyle karar verildi.
