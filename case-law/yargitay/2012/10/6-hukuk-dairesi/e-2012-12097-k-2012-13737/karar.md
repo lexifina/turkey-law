@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/12097 E. , 2012/13737 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar Dairemizin 2/4/2012 gün ve 1421-5144 sayılı ilamı ile onama-bozma kararı verilmesi üzerine bu defa davalı-davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1- Davacının karar düzeltme istemi yönünden; 5219 sayılı kanunla değişen 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinin III.fıkrasının 1 numaralı bendinde miktar veya değeri 6 milyar TL (6 Bin TL)'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin kararların düzeltilmesinin istenemeyeceği hüküm altına alınmıştır. Parasal sınırlar 21.7.2004 tarihinde yürürlüğe girmiştir.
+5236 Sayılı Kanunun 19.maddesi ile eklenen Ek 4.madde uyarınca da parasal sınırların her takvim yılı başından geçerli olmak üzere Maliye Bakanlığı’nca tespit edilen yeniden değerleme oranında arttırılacağı öngörülmüştür.
+Olayımızda:Davanın değeri hüküm tarihi itibariyle 9.350.-TL’den az olduğundan karar düzeltmeye tabi değildir.Yukarıda açıklanan nedenlerle davacının karar düzeltme dilekçesinin REDDİNE, red esasa ilişkin olmadığından para cezasının tayinine yer olmadığına,
+2-Davalı yönünden karar düzeltme istemine gelince; Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı yasanın 442.maddesi gereğince takdiren 200.00.-TL para cezasının karar düzeltme isteyen davalıdan alınmasına, karar düzeltme harcı davacıdan peşin alındığından başkaca harç alınmasına yer olmadığına, istek halinde davacıdan peşin alınan karar düzeltme harcının davacıya iadesine, 30/10/2012 tarihinde oybirliğiyle karar verildi.
