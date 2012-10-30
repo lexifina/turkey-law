@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5225 E. , 2012/8379 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Elvanlı Köyü Çalışma alanında bulunan 102 ada 134 parsel sayılı 2953,66 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki bahçenin kullanıcısının ... oğlu ...olduğu şerhi verilerek tarla niteliği ile davalı ... adına tespit ve tescil edilmiştir. Davacı, çekişmeli parselin kendi zilyetliğinde olduğu ancak adının ... olmasına rağmen ... olarak şerh verildiği iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde geçen ibarenin iptali ile beyanlar hanesinin bu bölümüne "Taşınmaz ve üzerindeki bahçe ... oğlu ...'nın kullanımındadır" ibaresinin şerh düşülmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, hükmün genel mahkemece oluşturulmuş olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.10.2012 gününde oybirliği ile karar verildi.
