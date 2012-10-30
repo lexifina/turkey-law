@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2012/26464 E. , 2012/21470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 02.03.2010 tarih ve 9-42/44 sayılı kararına göre; sanık hakkında kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden hükmün açıklanmasının geri bırakılması kurumu, denetim süresi içinde kasten yeni bir suçun işlenmemesi ve yükümlülüklere uygun davranılması halinde, geri bırakılan hükmün ortadan kaldırılarak kamu davasının 5271 sayılı CMK'nın 223. maddesi uyarınca düşürülmesi sonucu doğurduğundan, bu niteliğiyle sanık ile devlet arasındaki cezai nitelikteki ilişkiyi sona erdiren düşme nedenlerinden birisini oluşturmaktadır. Objektif koşulların varlığı halinde, diğer kişiselleştirme hükümlerinden önce ve re'sen mahkemece değerlendirilerek, uygulanması yönünde kanaate ulaşıldığı takdirde, hiçbir isteme bağlı olmaksızın öncelikle uygulanacak, koşullarının bulunmadığı veya uygulanmaması yönünde kanaate ulaşıldığı taktirde ise diğer kişiselleştirme nedenleri değerlendirilebilecektir.
+Sanığa yüklenen kendisine bağışlanan taşınmaz üzerine ruhsatsız olarak bina yapması suretiyle imar kirliliğine neden olma suçunun kişilere ve kamu idaresine karşı doğrudan bir zarara yol açtığının kanıtlanmamış bulunması ve ruhsatsız yapının eski hale getirilmesinin ise ancak TCK'nın 184/5. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilecek olması karşısında, TCK'nın 184/5. maddesinde yer alan etkin pişmanlık ve CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanma olanağının, birbirinden bağımsız olarak ele alınıp değerlendirilmesi gerektiği gözetilmeden, "eski hale getirme durumunda dava düşeceğinden, şartları gerçekleşmediğinden, CMK'nın 231. maddesinin uygulanması halinde 5 yıl süreyle denetime tabi tutulacağından ve aleyhe sonuç doğacağından" biçimindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasının uygulanmamasına karar verilmesi,
+Yasaya aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/10/2012 tarihinde oybirliğiyle karar verildi.
