@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/11428 E. , 2012/13857 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkin olup, mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... ve ... Kayyımı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazın taksiminin mümkün bulunmamasına, satış aşamasında taşınmaza yeniden kıymet takdir edileceğine göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılamada kendisini vekille temsil eden davalı kayyım vekili yararına yazılı gerekçe ile eksik vekâlet ücreti takdiri doğru değil ise de, bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasının 5 nolu bendinin kaldırılarak yerine “kendini vekille temsil eden davalı ... ve ... kayyımı lehine 900,00 TL vekalet ücreti takdiri ile payları oranında tüm paydaşlardan alınarak davalıya verilmesine” ibaresi eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 31.10.2012 tarihinde oybirliğiyle karar verildi.
