@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2012/7452 E. , 2012/8394 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, sadece kullanım kadastrosundan kaynaklanan zilyetlik şerhine değil, taşınmazın aynına ilişkin olup çekişmeli parselin mera olması nedeniyle orman sınırı dışına çıkarma işleminin iptali ile mera olarak sınırlandırılması ve zilyetlik şerhinin kaldırılması talep edilmiş, mahkemece de taşınmazın 2/B arazisi olup olmadığı araştırılarak değerlendirilerek karar verilmiştir. Davanın temelini taşınmazın öncesinin tarla mı, yoksa mera mı olduğu teşkil etmekte ve zilyetlik şerhinin de taşınmazın mera olduğu iddiasıyla kaldırılması talep edilmektedir. Davanın açıklanan bu şekliyle kullanım kadastrosu davası değil, taşınmazın aynına ilişkin bir dava olduğu ortaya çıkmaktadır. Hal böyle olunca temyiz incelemesinde görevli Daire Yargıtay 20. Hukuk Dairesidir. Yargıtay 20. Hukuk Dairesince de Dairemize aidiyet kararı verildiği anlaşıldığından görevli Dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 31.10.2012 gününde oybirliği ile karar verildi.
