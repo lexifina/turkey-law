@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/5849 E. , 2012/7346 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece oluşturulan önceki günlü hüküm katılan davacı ...'ın temyizi üzerine dairenin 21.02.2008 günlü 2007/5102, 2008/633 E-K. sayılı ilamı ile bozulmuştur. Davalı ...'ın aleyhine olan önceki günlü hükmü temyiz etmediği dosya içeriği ile saptanmış olup hal böyle olunca davalı ... aleyhindeki önceki günlü hükmün kesinleştiği açıktır. Mahkemece bozma ilamı üzerine oluşturulan temyize konu sonraki tarihli hüküm ile de davalı ... aleyhine önceki günlü hükümden farklı bir hukuksal durum yaratılmadığı hususu gözönüne alındığında davalı ...'ın sonraki günlü hükmü temyiz etmesinde hukuksal bir yararının bulunmadığı kuşkusuzdur.
+Açıklanan bu nedenlerle hükmü temyizde hukuksal yararı bulunmayan davalı ...'ın temyiz inceleme isteğinin REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 31.10.2012 gününde oybirliği ile karar verildi.
