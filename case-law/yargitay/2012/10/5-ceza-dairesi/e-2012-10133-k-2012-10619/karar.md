@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10133 E. , 2012/10619 K.
+
+"İçtihat Metni"556 sayılı KHK. muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 1. ... ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. ... ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 14/11/2011 gün ve 2011/453 E. 2011/1167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2012 tarihinde oybirliğiyle karar verildi.
