@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/23520 E. , 2012/44622 K.
+
+"İçtihat Metni"
+
+Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında Kumru Cumhuriyet Başsavcılığının 12.12.2007 tarihli iddianamesi ile açılan kamu davasının, yakınanın şikayetten vazgeçmesi nedeniyle düşürülmesine ilişkin Kumru Sulh Ceza Mahkemesinin 16.04.2008 tarih 2007/159-2008/24 Sayılı kararının, O Yer Cumhuriyet Savcısı tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 07.03.2012 gün, 2010/13900-2012/5423 sayılı ilam ile “5237 sayılı TCY.nın 73/6.maddesi gereğince sanığın şikayetten vazgeçmeyi kabul edip etmediği hususunda beyanı alınarak sonucuna göre hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi” gerekçesiyle hükmün bozulmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 26.04.2012 gün, 2008/178771 sayılı itirazı üzerine dosya dairemize gönderilmekle, 05.07.2012 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6352 Sayılı Yasanın 99.maddesi ile 5271 Sayılı CYY.nın 308.maddesine eklenen 2. ve 3.fıkralar uyarınca yapılan incelemede;
+Dosya incelenerek gereği düşünüldü:
+Şikayetten vazgeçme nedeniyle verilen düşme kararının sanığa tebliğ edilmesi üzerine hükmü temyiz etmemesi nedeniyle şikayetten vazgeçmeyi zımnen kabul ettiği yönündeki Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE, Dairemizin 07.03.2012 gün, 2010/13900-2012/5423 sayılı bozma kararının KALDIRILMASINA karar verilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle Kumru Sulh Ceza Mahkemesinin 16/04/2008 gün ve 2007/159 Esas – 2008/24 Karar sayılı hükmünün istem gibi ONANMASINA, 31/10/2012 gününde oybirliğiyle karar verildi.
