@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2012/412 E. , 2012/6614 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-..., 3-..., 4-..., ... Mirasçıları 1-...2-..., 3-..., 4-..., 5-... ile davalılar 1-... İnşaat San. ve Tic. Ltd. Şti., 2-..., 3-Nurettin Akaya, 4-..., 5-..., 6-..., 7-..., 8-... arasındaki davadan dolayı ... 7. Asliye Hukuk Hakimliğince verilen 29.12.2009 gün ve 2007/161-2009/430 sayılı hükmü onayan Dairemizin 12.10.2011 gün ve 2010/6152-2011/5853 sayılı ilâmı aleyhinde davalılar ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı ...'a dava dilekçesinin ve mahkeme kararının tebliğ edildiği ... Mahallesi 28. Cadde 202 Sokak 7/5 ... adresi tapudan sorularak tespit edilmiş ise de, davalı ... bu adresin kendisine ait olmadığını, tapuya bildirdiği adresin Maçka Sokak 42/5 Seyranbağları/... olduğunu ileri sürdüğü ve bir kısım belgeler ibraz ettiğinden;
+1-Mahkemece öncelikle ... ... Mahallesi 27395 ada 16 parsel sayılı taşınmazın zemin kat 5 nolu bağımsız bölümün ...tarafından ...'a devri ile ilgili 24.08.2001 gün ve 7547 yevmiye nolu resmi senet düzenlemesi sırasında davalı alıcı ...'ın tapuya bildirdiği açık adresinin ... Tapu Müdürlüğü'nden sorularak tespit edilmesi,
+2-Davalı ...'in bildirdiği adresin ... 23. Cadde 202 Sokak No:7/5 .../... olduğunun tespit edilmesi halinde dosyanın başkaca bir işlem yapılmaksızın karar düzeltme incelemesi yapılmak üzere Dairemize gönderilmesi,
+3-Davalı ...'in tapuya bildirdiği adresin bir önceki bentte yazılı adresten başka bir adres olduğunun saptanması halinde mahkeme kararı ile Dairemiz onama ilâmının ...'ın Dairemize verdiği dilekçesinde bildirdiği Duralialıç Mahallesi ...Caddesi No:71 ... Sitesi D Blok Daire:46 .../... adresine tebliğine çıkartılıp, temyiz süresinin geçmesi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 31.10.2012 gününde oybirliğiyle karar verildi.
