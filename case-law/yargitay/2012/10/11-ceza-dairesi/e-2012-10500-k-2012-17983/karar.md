@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/10500 E. , 2012/17983 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte yazar kasa fişi düzenlemek
+HÜKÜM : Düşme
+
+Sanığın 1999 takvim yılında "sahte yazar kasa fişi düzenlemek" suçunu işlediği iddia olunarak 213 sayılı VUK.nun 359/b-1. maddesi uyarınca cezalandırılması talebiyle Ankara 10. Ağır Ceza Mahkemesine açılan kamu davasında suç ve iddianame tarihi itibariyle Ağır Ceza Mahkemesinin görevli olduğu gözetilmeden 24.09.2009 tarihinde 5235 sayılı Yasanın 11. maddesi gereğince davaya bakmak görevinin Asliye Ceza Mahkemesine ait olduğundan bahisle görevsizlik kararı verilmiş ve mahkemece de karşı görevsizlik kararı yerine esastan dava sonuçlandırılmış ise de; dava zamanaşımı gerçekleştiğinden bu husus bozma nedeni yapılmamış, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "sahte yazar kasa fişi düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün istem gibi ONANMASINA, 31.10.2012 gününde oybirliği ile karar verildi.
