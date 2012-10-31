@@ -1,0 +1,18 @@
+12. Hukuk Dairesi 2012/13157 E. , 2012/30991 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bandırma İcra Hukuk Mahkemesi
+TARİHİ : 03/04/2012
+NUMARASI : 2011/190-2012/110
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değilse de;
+İİK'nun 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra mahkemesince, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tesbit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir. Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Somut olayda, meskeniyet iddiası nedeniyle haczedilmezlik şikayetinde bulunulan taşınmazın tamamı borçlu adına kayıtlı olup, tapu kaydında B.İ. H. Mah., 131 ada, 1 nolu p.9 no'lu bağımsız bölümde kayıtlı mesken olduğu görülmektedir.
+Hükme esas alınan bilirkişi raporunda; taşınmazın değerinin 35.000,00 TL olduğu ve satılması halinde yeni alınabilecek borçlunun haline münasip evin en az 60.000,00 TL değerde olacağı bildirilmiştir. Rapor bu hali ile hüküm kurmaya elverişli değildir. Zira takip hukukunda asıl olan borcun ödenmesi olup, borçlunun mutlaka meskeniyet şikayetinde bulunduğu yerde veya o yere yakın yerde meskeninin bulunması zorunlu değildir. Bu nedenle borçlunun daha mütevazi niteliklere sahip yerlerde, daha küçük haline münasip meskeni edinebileceği miktarın belirlenmesi, ayrıca borçlu ile birlikte oturan kişilerin gelir durumlarının araştırılması ve bu kişilerin borçlunun bakmakla yükümlü olduğu kişilerden olup olmadığının da tesbiti zorunludur.
+Mahkemece yapılacak iş; bilirkişilerden belirtilen hususlar da gözönünde bulundurulmak suretiyle ek rapor alınarak açıklandığı üzere, borçlunun meskeninin
+.
+bulunduğu yerden daha mütevazi koşullara sahip yerlerde haline münasip evi alabileceği değerin belirlenmesi ve diğer yukarıda açıklanan hususların da tespiti gerekir. Bu tespitlerden sonra borçlunun haline münasip ev alabileceği miktar, mahcuzun değerinden az ise mahcuzun satılarak, borçlunun haline münasip ev alması için gerekli bedelin kendisine, artanın alacaklıya ödenmesine, satışın borçlunun haline münasip ev alabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken, eksik inceleme ile ve yetersiz rapora dayalı olarak yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31/10/2012 gününde oybirliğiyle karar verildi.
+
+.
