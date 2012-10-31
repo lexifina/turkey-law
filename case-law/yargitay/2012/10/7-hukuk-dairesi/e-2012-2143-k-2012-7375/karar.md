@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/2143 E. , 2012/7375 K.
+
+"İçtihat Metni" ... Bankası Genel Müdürlüğü ile ... İnş. Taah. Tic. ve San. Ltd. Şti. arasında imzalanan ... Bahçecik Kalıcı Konutlar Teknik Alt Yapı Tesisi İnşaatı Sözleşmesinin eki “Yapı İşleri Şartnamesinin” dosya içinde bulunmadığı anlaşılmakla söz konusu şartnamenin aslı ya da onaylı örneğinin getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.10.2012 gününde oybirliği ile karar verildi.
