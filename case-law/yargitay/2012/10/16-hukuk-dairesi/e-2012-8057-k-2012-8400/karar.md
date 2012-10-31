@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2012/8057 E. , 2012/8400 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 115 ada 4 parsel sayılı 5828.77 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde “6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve “taşınmazın 1980 tarihinden beri İbrahim oğlu ...'in kullanımınında olduğu” şerhi verilerek Hazine adına tespit edilmiştir. Davacı Hazine, taşınmazda davalının kullanımının bulunmadığı, Kaymakamlıkça haksız müdahalesinin men'ine karar verildiği iddiasına dayanarak tutanağın beyanlar hanesindeki zilyetlik şerhinin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 115 ada 4 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın davalının fiili kullanımında bulunduğu kabul edilmek sureti ile davanın reddine karar verilmiştir. Ne var ki, hüküm tarihi olan 05.06.2012 tarihinden önce 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi, "Hazine tarafından kişiler aleyhine açılan davalar ile ilgili davaların durdurulacağı" hükmünü içermektedir. Hal böyle olunca anılan yasa maddesi uyarınca işlem yapılması zorunlu olup, temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine yer olmadığına, 31.10.2012 gününde oybirliğiyle karar verildi.
