@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10593 E. , 2012/10632 K.
+
+"İçtihat Metni"İzinsiz hint keneviri ekmek suçundan sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 17/05/2006 gün ve 2004/63 E. 2006/177 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2012 tarihinde oybirliğiyle karar verildi.
