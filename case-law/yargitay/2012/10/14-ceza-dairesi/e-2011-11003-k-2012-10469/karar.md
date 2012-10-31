@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/11003 E. , 2012/10469 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 5. Asliye Ceza Mahkemesinden verilen 18.11.2009 gün ve 2007/644 Esas, 2009/812 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluş ve kabule göre, sanıkların katılana yönelik hürriyetten yoksun kılma eylemini cinsel amaçla gerçekleştirdikleri halde, TCK.nın 109/5. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 31.10.2012 tarihinde oybirliğiyle karar verildi.
