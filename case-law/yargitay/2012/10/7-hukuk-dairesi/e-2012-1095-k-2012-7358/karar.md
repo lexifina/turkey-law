@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1095 E. , 2012/7358 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 321 parsel sayılı 15.080,00 m² yüzölçümündeki taşınmaz tapu kaydına, miras yoluyla gelen hakka dayanılarak davalılar ... ve paydaşları adına tespit edilmiştir. İtirazı komisyonca reddedilen davacı Hazine, tapu kayıt miktar fazlasının Hazine'ye ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 321 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.10.2012 gününde oybirliği ile karar verildi.
