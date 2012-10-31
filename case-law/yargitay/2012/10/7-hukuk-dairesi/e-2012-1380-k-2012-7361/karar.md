@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1380 E. , 2012/7361 K.
+
+"İçtihat Metni" 1-Davacı ...'nun avukat ...'e vekaletname verip vermediğinin belgelendirilmesi, adıgeçen avukat davacı tarafından vekil tayin edilmiş ise vekaletname aslı veya onaylı örneklerinin dosya içine konulması, vekaletname verilmediği tespit edildiği taktirde mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca davacı ...'ya yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi;
+2-Tarafların ortak miras bırakanı ... ve mirasçıları adına aynı çalışma alanı içinde tespit edilen taşınmazlar olup olmadığı, var ise taşınmazların tapu kayıtları ile ilk tesis tarihinden itibaren tüm dayanak belgelerinin Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğü'nden,
+3-105 ada 274 parsel sayılı taşınmazın tutanağının onaylı örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulmasına, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek yeniden yazışmaya ve yargılama giderine meydan verilmeksizin tümüyle yerine getirilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.10.2012 gününde oybirliği ile karar verildi.
