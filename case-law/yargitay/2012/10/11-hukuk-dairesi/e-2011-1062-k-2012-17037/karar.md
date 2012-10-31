@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2011/1062 E. , 2012/17037 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 22/12/2009 tarih ve 2006/113-2009/354 sayılı kararın Yargıtayca incelenmesi davalı TPE vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava HUMK’nun 3494 sayılı kanunla değişik 348/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verildikten ve dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “O LA LA” ibareli markanın sahibi olduğunu, davalının, bu marka ile karıştırma ihtimali bulunacak derecede benzer nitelikteki “Danone Yoğurtlu Tatlı o la la + Şekil” ibaresini marka olarak tescil ettirmek üzere davalı TPE’ne başvuruda bulunduğunu, başvuruya yapılan itirazın TPE Markalar Dairesi'nce reddedildiğini, bu kararın yeniden incelenmesi talebinin de nihai olarak YİDK tarafından reddedildiğini ileri sürerek, TPE YİDK'nun 2004-M-1853 sayılı kararının iptalini, tescili halinde markanın hükümsüzlüğünü ve sicilden terkinini talep ve dava etmiştir.
+Davalı TPE vekili, kurum işlem ve kararlarının yerinde olduğunu savunarak, davanın reddini istemiştir.
+Davalı şirket temsilcisi, yargılamaya katılmamış, davaya cevaplarını bildirmemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, ilaveler nedeniyle, davalı başvurusu ile davacı markası aynı sayılmazlar ise de, genel intiba, görünüm, okunuş ve anlam olarak karıştırılma ihtimali bulunacak derecede benzer oldukları, başvuru ve davacı markasının kapsamlarında yer alan malların aynı veya benzer bulundukları, markalar arasında KHK’nin 8/1-b bendi anlamında bağlantı kurulma ihtimali dahil karıştırılması ihtimali bulunduğu gerekçesiyle, davanın kabulüne, TPE YİDK'nun 11.10.2004 günlü M-1853 sayılı kararının iptaline, 2002/05892 sayılı markanın hükümsüzlüğüne ve sicilden terkinine karar verilmiştir.
+Kararı davalı TPE vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı TPE vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPE vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,00 TL temyiz ilam harcının temyiz eden davalı TPE'den alınmasına, 31/10/2012 tarihinde oybirliğiyle karar verildi.
