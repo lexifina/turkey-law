@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/10977 E. , 2012/17032 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Akhisar 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 30/12/2010 tarih ve 2010/8-2010/583 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili bankaca S.S. 1055 Sayılı Akhisar Merkez ve Köyleri Tütün Tarım Satış Kooperatifi'ne 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesi'ne dayanılarak 550.000.000.000-TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu senetlerin imzalanmasıyla davalıların kooperatifin bankaya olan borcundan asıl borçlu sıfatıyla sorumlu olduklarını ileri sürerek, 8.457,00 TL alacağın dava tarihinden itibaren işleyecek %26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Bir kısım davalılar vekili, aldıkları kredi borcunu kooperatife ödediklerinden davalıların bankaya karşı sorumluluklarının bulunmadığını savunarak, davanın reddini istemiştir.
+Diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, Dairemiz bozma ilamına uyularak, bilirkişi raporu ve dosya kapsamına göre, davalı borçlular tarafından kasa tahsil fişleri ve Akhisar Yaprak Tütün İşletme Müdürlüğü'nün cevabi yazısında belirtildiği üzere teslim edilen ve tütünü satın alan firma tarafından düzenlenen müstahsil makbuzunda belirtilen davaya konu borç için kooperatif alacağına mahsuben alacaklarından yapılan kesintilerle birlikte toplam 3.207,00 TL ve ödeme yapıldığı, böylece davaya konu kredi borcunun sözleşmenin 3. maddesinde düzenlenen şekilde kooperatife ödendiği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı harçtan muaf olduğundan harç alınmasına mahal olmadığına, 31/10/2012 tarihinde oybirliğiyle karar verildi.
