@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2012/23491 E. , 2012/44644 K.
+
+"İçtihat Metni"
+
+Hakaret suçundan sanık ... hakkında Mihalıççık Cumhuriyet Başsavcılığının 09.09.2008 tarihli iddianamesi ile açılan kamu davasında, sanığın hakaret suçundan cezalandırılmasına ilişkin Mihalıççık Sulh Ceza Mahkemesinin 15.06.2009 tarih 2008/66 esas sayılı kararının, sanık tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 26.06.2012 gün, 2010/30679, 2012/17440 sayılı ilam ile “sanığın eyleminin cezaevi koğuşunda gerçekleşmiş olması karşısında hakaret suçunun aleniyet unsurunun gerçekleşmediği gözetilmeden 5237 sayılı TCK’nun 125/4 madde ve fıkrasının uygulanması suretiyle fazla ceza belirlenmesi” gerekçesiyle hükmün bozulmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 03.08.2012 gün, 2012/23491 sayılı itirazı üzerine dosya dairemize gönderilmekle, 05.07.2012 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6352 Sayılı Yasanın 99.maddesi ile 5271 Sayılı Ceza Muhakemesi Kanununun 308.maddesine eklenen 2. ve 3.fıkralar uyarınca yapılan incelemede;
+Oluş ve dosya içeriği karşısında Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden, 6352 sayılı Yasa ile değişik 5271 sayılı Kanunun 308.maddesinin 3.fıkrası gereğince itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesine 31.10.2012 tarihinde oybirliğiyle karar verildi.
