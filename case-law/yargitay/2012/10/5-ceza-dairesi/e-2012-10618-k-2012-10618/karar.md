@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10618 E. , 2012/10618 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 6. Asliye Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 6. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 15. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, ... ilçesinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2012 tarihinde oybirliğiyle karar verildi.
