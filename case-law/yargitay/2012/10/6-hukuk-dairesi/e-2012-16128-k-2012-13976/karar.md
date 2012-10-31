@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/16128 E. , 2012/13976 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Uyuşmazlık, satış parasının dağıtımına ilişkin memur işleminin şikayete ilişkindir.
+Bu durumda temyiz incelemesi dairemizin görevi dışında bulunduğundan dosyanın görevli Yargıtay 12. Hukuk Dairesine gönderilmesine, 31.10.2012 tarihinde oybirliğiyle karar verildi.
