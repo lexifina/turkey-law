@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/10864 E. , 2012/22420 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 20.000 TL (ıslah ile 150.000 TL) alacağın ödeme tarihindeki en yüksek avans faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü ile 150.000 TL'nin 31.08.2010 tarihinden itibaren değişen oranlarda yasal faiziyle tahsiline dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması taraf vekillerince istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vek.Av.... ile Av.... geldiler. Davalı ve vekili gelmedi.. Gelen davalı vekillerinin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 01.11.2012 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 6.682.50 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 01.11.2012 tarihinde oybirliğiyle karar verildi.
