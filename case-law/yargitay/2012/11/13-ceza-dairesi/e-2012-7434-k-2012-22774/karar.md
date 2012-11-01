@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2012/7434 E. , 2012/22774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Davaya konu suçun 28.09.2005 gününü 29.09.2005 sabahına bağlayan gece işlendiği, başka bir suç soruşturması kapsamında 26.09.2005-26.12.2005 tarihleri arasında [TELEFON] numaralı hattı kullandığı düşünülen sanık, iletişimin tespiti suretiyle dinlenirken suçun işlendiği tarihte saat 04.05 sıralarında dosya içinde bulunan ve dosyaya konu çalınan kasanın taşınması içerikli konuşmanın kayda alındığı, dosya konusu olmayan başka bir suç soruşturması kapsamında sanığın üzerinde 06.10.2005 tarihinde yapılan aramada ele geçirilen ve kullandığı değerlendirilen ... 6100 marka ve model ... imei ve ... 6230 marka ve model 357082004402787 imei numaralı iki adet cep telefonunun ele geçerildiği, iletişimin tespiti esnasında sanığın kullandığı düşünülen 0 537578 31 68 numaralı hattın sanık tarafından kullanılıp kullanılmadığını tespit amacıyla sanıktan ele geçirilen cep telefon cihazları ile söz konusu hattın kullanılıp kullanılmadığının imei numarası üzerinden araştırılması, hattın kayden abone sahibi gözüken ...
+isimli kişinin ifadesinin alınarak, hattın bilgi ve rızası dışında alınıp alınmadığının, rızası ile alınmış ise olay tarihinde kim tarafından kullanıldığının sorulması, hattın aboneliğinin rızası dışında alınmış olması halinde ise sözleşme ve özellikle ekindeki nüfus cüzdan fotokopisi getirtilerek üzerinde bulunan yazının sanığın el ürünü olup olmadığının tespiti için rapor alınması ile sonucuna göre karar verilmesi gerekirken eksik araştırma ile sanık hakkında yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 01.11.2012 tarihinde oybirliğiyle karar verildi.
