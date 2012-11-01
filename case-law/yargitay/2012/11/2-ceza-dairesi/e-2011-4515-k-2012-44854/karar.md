@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2011/4515 E. , 2012/44854 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2009/148840
+MAHKEMESİ : Trabzon 2. Sulh Ceza Mahkemesi
+TARİHİ : 09/02/2009
+NUMARASI : 2008/565 (E) ve 2009/105 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Katılan Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’ nun 231. Maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği,katılan sanığın adli sicil kaydına göre sabıkasız olduğu dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, dosya içerisindeki bilgi ve belgelerin incelenmesinde katılan sanığa yüklenen hakaret suçundan kaynaklanan maddi zararın bulunmaması nedeniyle,hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231. Maddesinin 6. Fıkrasının a ve c bentlerinde gösterilen nesnel (objektif) koşulların gerçekleştiği gözetilerek; katılan sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. Fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “ Suç işleme eğilimi ve mağdurun zararlarını gidermemiş olması,” biçimindeki yasal ve yeterli olmayan gerekçe ile katılan sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş katılan sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı istem gibi BOZULMASINA, 01.11.2012 gününde oybirliğiyle karar verildi.
