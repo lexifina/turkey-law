@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/11302 E. , 2012/17218 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 20/10/2009 gün ve 2005/362-2009/136 sayılı kararı onayan Daire’nin 13/04/2012 gün ve 2010/15478-2012/6029 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin Dünya’da onbeş, Türkiye’de ise dokuz yıldan buyana kullanılan ultrasonik kaynak sistemini sanki ilk kez kendisi keşfetmiş gibi Türk Patent Enstitüsü nezdinde 2004/00868 numarası ile adlarına tescil ettirdiğini, ultrasonik kaynak yöntemi ile plastik torba üretimine ilişkin bu tekniğin Amerika ve Tayvan’da Tükiye’de kullanılmaya başlanmasından on yıl önce kullanılmakta olduğunu, bu nedenlerle de 551 sayılı KHK’nın 156/1 maddesinde belirtilen yenilik niteliğine sahip bulunmadığını ileri sürerek 2004/00868 sicil numaralı faydalı model belgesinin hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep etmiştir.
+Davalı vekili, davacı tarafın iddialarının ürünün yeni olmadığına ilişkin değil, ürünün üretilme tekniğinin yeni olmadığına ilişkin bulunduğunu savunarak davanın reddini istemiştir.
+Mahkemece, davacı tarafın dava konusu faydalı model belgesinin yenilik unsurunu taşımadığını iddiasını ispat edemediği gerekçesiyle davanın reddine dair verilen karar davacı vekili tarafından temyizi üzerine Dairemizin 13/04/2012 tarihli kararı ile onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 01/11/2012 tarihinde oybirliğiyle karar verildi.
