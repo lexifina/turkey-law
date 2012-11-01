@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/10721 E. , 2012/18180 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti usulüne aykırı terk etmek
+HÜKÜM : Mahkumiyet
+
+Anayasa'nın 36. maddesi ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde belirtilen adil yargılanma hakkı gözönünde bulundurularak, ticareti terk suçlarında duruşma davetiyesinin sanığın terk ettiği ileri sürülen adresine Tebligat Kanunu'nun 35. maddesine göre yapılan tebligat geçersiz olup, savunma hakkının kısıtlanması sonucunu doğuracağından sanığa Tebligat Kanununda 11/01/2011 tarih ve 6099 sayılı Kanunla yapılan değişiklikler de dikkate alınmak suretiyle yeniden usulüne uygun olarak duruşma davetiyesinin tebliğini (Tebligat Kanununun 35. maddesi dışında) müteakip yargılamaya devam edilerek, sanık müdafiinin temyiz dilekçesinde belirttiği, aynı eyleme ilişkin mükerrer davanın bulunup bulunmadığı araştırılarak, mükerrer cezalandırılmaya neden olunmaması açısından anılan dava dosyalarının getirtilip incelenmesi, karara çıkmış ise özetinin ayrıntılı şekilde tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra borçlu şirketin ticareti terk edip etmediği yönünde merkez ve şube adreslerinde zabıta araştırması yaptırılarak sonucuna göre hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 01/11/2012 günü oybirliğiyle karar verildi.
