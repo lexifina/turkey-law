@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/2154 E. , 2012/7428 K.
+
+"İçtihat Metni" Kilis Sulh Hukuk Mahkemesinin 2010/1358-2011/375 E.K. Sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE,01.11.2012 tarihinde oybirliğiyle karar verildi.
