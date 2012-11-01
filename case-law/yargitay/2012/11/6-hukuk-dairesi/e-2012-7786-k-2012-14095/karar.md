@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/7786 E. , 2012/14095 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi (miras nedenli)
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet traktör ve yedi adet taşınmaz hakkında ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış sureti ile giderilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmişti.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, hükmün taşınır ve taşınmazın tamamına yönelik ve taşınmazın değerinin satış aşamasında tespit edilebileceğinin anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak her ne kadar taşınır mallardaki ortaklığın giderilmesi davalarında maktu harç alınması gerekirken (%09) nispi harç alınması doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmının kaldırılarak yerine “taşınmazların satış bedeli üzerinden %09 oranında, satışa konu traktör yönünden maktu 15,60 TL harcın taraflardan hisseleri oranında alınmasına” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına, taşınır mal için ise aşağıdaki temyiz harcının temyiz edenden alınmasına, 01.11.2012 tarihinde oybirliğiyle karar verildi.
