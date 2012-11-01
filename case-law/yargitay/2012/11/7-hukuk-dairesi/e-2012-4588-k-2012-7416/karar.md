@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/4588 E. , 2012/7416 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İhtiyati tedbir talep eden davacı, 544 ada 12 parsel sayılı taşınmaz üzerindeki evin kendisi tarafından yaptırıldığını, taşınmazdaki payının icra yolu ile satıldığını, yapılan satış işleminin iptali davası açacağını ileri sürerek Kula İcra Müdürlüğünün 2011/712 E. sayılı takip dosyasındaki tahliye işleminin durdurulması için ihtiyati tedbir talebinde bulunmuştur.
+Mahkemece, HMK'nın 391. maddesine göre koşulların bulunması halinde ancak uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebileceği, davanın mülkiyet tespiti davası olup taşınmazda davacının payının bulunmadığı gerekçeleri ile evrak üzerinde yapılan inceleme sonucunda talebin reddine karar verilmiştir.
+Kararı ihtiyati tedbir isteyen davacı vekili temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, karar yerinde gösterilen gerekçelere göre mahkemece ihtiyati tedbir isteminin reddedilmesinde usul ve yasaya aykırılık bulunmamasına göre, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile ihtiyati tedbire ilişkin kararın ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 01.11.2012 gününde oybirliği ile karar verildi.
