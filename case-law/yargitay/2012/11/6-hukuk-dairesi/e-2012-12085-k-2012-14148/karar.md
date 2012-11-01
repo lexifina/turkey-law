@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/12085 E. , 2012/14148 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı, kira alacağının tahsili amacıyla tahliye istekli başlattığı icra takibinin itiraz edilmeksizin kesinleşmesi üzerine icra mahkemesine başvurarak kiralananın tahliyesini istemiştir. Mahkemece kiralananın tahliyesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davacı sözlü kira sözleşmesine dayanarak 2.6.2011 tarihinde başlattığı icra takibi ile 2010 Temmuz ile 2011 Haziran ayları arası kira bedelinin tahsilini istemiş, ödeme emri davalıya Tebligat Kanunu 21. maddesine göre 13.6.2011 tarihinde tebliğ edilmiştir. Davalı borçlu 03.10.2011 tarihli itiraz dilekçesi ile tebligattan 26.9.2011 tarihinde haberdar olduklarını ve borcu bulunmadığını belirterek itiraz etmiş ve ödeme emrinin usulsüz olduğundan bahisle ödeme emrinin düzeltilmesi için ... 19. İcra Hukuk Mahkemesinin 2011/1375 esasında şikayette bulunmuştur. Mahkeme gerekçesinde istemin reddedildiği belirtilmiştir. İstanbul 19.İcra Hukuk Mahkemesinin 2011/1375 Esas 2012/176 sayılı kararın kesinleşmediği ve dosyanın temyiz aşamasında olduğu dosya kapsamından anlaşılmaktadır. Ödeme emrinin tebliğ tarihinin düzeltilmesine ilişkin şikayetin kabulüne karar verilmesi durumunun bu davayı etkileyeceği kuşkusuzdur. Bu nedenle ...19.İcra Hukuk Mahkemesinin 2011/1375 Esas 2012/176 sayılı kararın kesinleşmesinin beklenilmesi ve varılacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir
+SONUÇ:Kararın yukarıda açıklanan nedenle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 01.11.2012 tarihinde oybirliğiyle karar verildi.
