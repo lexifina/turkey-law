@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4602 E. , 2012/7424 K.
+
+"İçtihat Metni" Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, mirası red olgusunun kişinin mirasçı sıfatını sona erdirmeyeceğinden mirasçılık belgesinde mirasçı olarak gösterilmesine engel bir neden oluşturmamasına, red olgusunun ancak terekenin tasfiyesi sırasında tasfiyeyi yapacak mahkeme tarafından dikkate alınması gerekmesine, davacının isteminin bu nedenle yasaya aykırı bulunmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 01.11.2012 gününde oybirliği ile karar verildi.
