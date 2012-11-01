@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4288 E. , 2012/7422 K.
+
+"İçtihat Metni" 1-Pozantı Asliye Hukuk Mahkemesinin 24.03.2010 tarih 2009/59-2010/140 E.K. sayılı tapu iptali ve tescil davasına ilişkin kararın kesinleşmiş ise kesinleşme şerhini de içerir şekilde onaylı karar örneğinin ilgili mahkemeden,
+2-Dava konusu muhdesatın üzerinde bulunduğu 157 ada 7 parsel sayılı taşınmazın güncel tapu kaydının ve varsa ifraz haritasının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.11.2012 gününde oybirliği ile karar verildi.
