@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/24009 E. , 2012/18193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve başkasının kimlik bilgilerini kullanmak
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve başkasının kimlik bilgilerini kullanmak” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 19/08/2004 ve 12/10/2004 tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 01.11.2012 gününde oybirliği ile karar verildi.
