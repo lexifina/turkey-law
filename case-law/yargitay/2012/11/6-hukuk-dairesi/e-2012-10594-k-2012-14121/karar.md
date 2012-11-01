@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/10594 E. , 2012/14121 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması isteminde bulunmuştur. Mahkemece itirazın kaldırılması isteminin kısmen kabulüne karar verilmesi üzerine karar davacı ve davalı tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 01.02.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı tarafından 26.05.2011 tarihinde başlatılan icra takibinde 21.561,00-TL kira parasının tahsili talep edilmiş olup bu istek üzerine düzenlenen 13 örnek ödeme emri kiracı ...'e tebliğ edilememiştir. İ.İ.K.'nun 269. maddesinde ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının merciden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Ödeme emri tebliğ edilmediğinden anılan maddedeki süreler işlemez. Borçlunun haricen takibi öğrenip, icra dairesine itiraz etmesi, yasanın emredici hükümleri karşısında duruma etkili değildir. Bu durumda mahkemece, istemin reddine karar vermek gerekirken yazılı gerekçe ile kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 01/11/2012 tarihinde oybirliğiyle karar verildi.
