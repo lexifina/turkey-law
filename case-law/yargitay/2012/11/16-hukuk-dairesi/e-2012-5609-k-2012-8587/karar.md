@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/5609 E. , 2012/8587 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında 390 ada 489 parsel sayılı 21675.60 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeni ile ... adına tespit ve tescil edilmiştir. Davacı ..., kesinleşmiş mahkeme ilamına dayanarak ve Hazineyi hasım göstermek sureti ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın HUMK.nun 409. maddesi gereğince açılmamış sayılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Avukatlık Asgari Ücret Tarifesinin 7. maddesinde “Görevsizlik, yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda, tarifede yazılı ücretin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarları geçemez.” şeklinde düzenleme getirilmiş olup davalı Hazine kendisini vekil ile temsil ettirdiğine ve vekil de duruşmalara girerek davayı takip ettiğine göre söz konusu tarife uyarınca davalı Hazine lehine vekalet ücreti verilmesi gerekirken bu husus göz ardı edilerek yazılı şekilde hüküm kurulması isabetsiz olup davalı Hazine vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 01.11.2012 gününde oybirliğiyle karar verildi.
