@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8331 E. , 2012/8694 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Sultanbeyli İlçesi Ahmet Yesevi Mahallesi 250 ada 15 parsel sayılı 756,81 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve ..., çekişmeli taşınmazın kendi kullanımlarında olduğu iddiasıyla adlarına zilyetlik şerhi verilmesi istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve üzerindeki beş katlı bina ile birlikte çekişmeli taşınmazın 1987 yılından beri davacılar ... ve ...'ın 1/2'şer pay oranında kullanımlarında olduğunun şerhine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın 3402 sayılı Yasa'nın 12/3. maddesinde öngörülen süre içinde açılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.11.2012 gününde oybirliği ile karar verildi.
