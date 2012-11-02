@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/23625 E. , 2012/18490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 1-Sanık ... hakkında açılan kamu davasının 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince zamanaşımı nedeni ile düşürülmesine dair,
+2- Sanık ...'ın beraatına dair,
+
+1--Katılan vekilinin sanık ... hakkında açılan kamu davasının dava zamanaşımı nedeniyle ortadan kaldırılması hükmüne yönelik temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında “2002, 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan beraat kararlarına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde
+Dosya içeriğine göre; sanık ...'ın temsilcisi olduğu şirket tarafından en son 2005 takvim yılının Nisan ayında matrahlı KDV beyannamesi verildiği, bu tarihten sonra düzenlediği iddia olunan sahte faturalara rastlanılmamış olması karşısında suç tarihinin 31.04.2005 kabulü ile yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002, 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden
+yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.11.2012 günü oybirliğiyle karar verildi.
