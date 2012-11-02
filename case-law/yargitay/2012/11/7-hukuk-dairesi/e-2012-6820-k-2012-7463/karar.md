@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6820 E. , 2012/7463 K.
+
+"İçtihat Metni" Dava, sebepsiz zenginleşmeden kaynaklanan istirdat istemine ilişkindir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (13). Hukuk Dairesine ait olmakla birlikte Dairemizce daha önce bu konuda 5.7.2012 tarihli ve 2012/4483-2012/5306 E.K. sayılı görevsizlik kararı verildiği halde anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'na SUNULMASINA, 02.11.2012 gününde oybirliğiyle karar verildi.
