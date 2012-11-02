@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2012/13347 E. , 2012/11937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Dosya içeriğine göre dava, BK'nun 18.maddesine dayalı tasarrufun iptali istemine ilişkindir.
+Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14. maddesine göre temyiz inceleme görevi Yüksek 4.Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 2.11.2012 tarihinde oybirliğiyle karar verildi.
