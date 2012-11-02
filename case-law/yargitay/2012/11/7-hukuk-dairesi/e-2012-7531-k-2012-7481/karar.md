@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/7531 E. , 2012/7481 K.
+
+"İçtihat Metni" Davalı ... vekili Avukat ...’ne 7.Hukuk Dairesinin 8.5.2012 tarih ve 2011/5602-2012/3269 E.K. sayılı ilamının 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.11.2012 tarihinde oybirliği ile karar verildi.
