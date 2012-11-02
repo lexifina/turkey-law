@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/25882 E. , 2012/22779 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Karar Tarihi : 17.11.2011
+
+2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na aykırılık suçundan sanık ...'ın, anılan Kanun'un 5, 24, 70, 5237 sayılı Türk Ceza Kanunu'nun 62 ve 52. maddeleri gereğince 1 yıl 3 ay hapis ve 20.000 Türk lirası adlî para cezası ile cezalandırılmasına 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair İzmir 15. Asliye Ceza Mahkemesinin 27/09/2011 tarihli ve 2011/242-605 sayılı kararına karşı sanık müdafii tarafından yapılan itirazın, sanığın sabıkalı olduğundan bahisle kabulü ile anılan kararın kaldırılmasına ilişkin İzmir 4. Ağır Ceza Mahkemesinin 17/11/2011 tarihli ve 2011/1244 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, sanığın sabıkasında yer alan Afyon Ağır Ceza Mahkemesinin 26/03/1982 tarihli ve 1982/138-40 sayılı ilâmının adlî sicilden silinme koşullarının oluştuğu ve hükmün açıklanmasının geri bırakılmasına engel teşkil etmediği gözetilmeden, itirazın reddi yerine sanığın aleyhine olacak şekilde kabulüne karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 21/06/2012 gün ve B.03.0.CİO.0.00.00.04-105-35-4301-2012/10623/37121 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 09.07.2012 gün ve 177197 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, İzmir 4. Ağır Ceza Mahkemesinin 17/11/2011 tarihli ve 2011/1244 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2012 tarihinde oybirliğiyle karar verildi.
