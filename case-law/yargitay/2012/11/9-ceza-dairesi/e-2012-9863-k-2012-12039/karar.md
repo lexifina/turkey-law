@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2012/9863 E. , 2012/12039 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Muhafaza görevini kötüye kullanma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 289/1, 62/1 ve 52/2. maddeleri gereğince iki kez 1.500,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Ankara 3. Sulh Ceza Mahkemesinin 27.09.2010 tarihli ve 2010/1105 esas, 2010/1451 sayılı kararı ile ilgili olarak;
+
+Dosya kapsamına göre, sanığın savunmasında rahatsızlığı nedeniyle malları satış yerine götüremediğini bildirmesi ve dosyada hacizli malların teslim amacı dışında tasarruf edildiğine ilişkin ikrar, tespit veya benzeri herhangi bir delilin de görülememesi karşısında; ayrıntıları Yargıtay 10. Ceza Dairesinin 30.06.2010 tarihli ve 2010/16597-12855 sayılı ilâmında açıklandığı üzere, vedia sözleşmesinin bir türü olan yedieminlik kurumunun yediemine yüklediği muhafaza ve iade görevinin yalnızca kendisine teslim edilen yerde saklama ve iade etme yükümlülüğü yüklediği, hacizli malı satış yerine götürme yükümlülüğünün bulunmadığı ve olaydaki gibi bir durumda mahkemece yerinde yapılacak inceleme sonucunda hacizli malların amacına uygun olarak muhafaza edilmekte olunduğunun ve teslim amacına aykırı bir şekilde tasarruf edilmediğinin saptanılması durumunda suçun oluşmaması nedeniyle beraat kararı verilmesi gerektiği gözetilmeden yazılı şekilde mahkûmiyet hükmü kurulmasında isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 13.09.2012 tarih ve 2012/14499/52046 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 03.10.2012 tarih ve 2012/245228 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Ankara 3. Sulh Ceza Mahkemesi’nin 27.09.2010 tarih, 2010/1105 esas ve 2010/1451 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; hükümlünün beraatine ve cezanın çektirilmemesine, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.11.2012 tarihinde oybirliğiyle karar verildi.
