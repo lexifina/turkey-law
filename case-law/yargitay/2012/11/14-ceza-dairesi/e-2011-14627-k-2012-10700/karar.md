@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14627 E. , 2012/10700 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Trabzon 1. Asliye Ceza Mahkemesinden verilen 26.04.2007 tarihli ve 2007/29 Esas, 2007/99 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın kişiyi hürriyetinden yoksun kılma eyleminin cinsel amaçla işlendiğinin anlaşılması karşısında, cezasının TCK.nın 109/5. maddesi ile artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 02.11.2012 tarihinde oybirliğiyle karar verildi.
