@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/19310 E. , 2012/10649 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bor Asliye Ceza Mahkemesinden verilen 02.06.2009 gün ve 2008/157 Esas, 2009/166 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sisteminden (UYAP) temin edilen nüfus kayıt örneğine göre, sanık ...'un 06.01.2011 tarihinde öldüğü anlaşıldığından, hükmün BOZULMASINA, 1412 sayılı CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının sanığın ölmesi nedeniyle TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 02.11.2012 tarihinde oybirliğiyle karar verildi.
