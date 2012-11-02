@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/2511 E. , 2012/7470 K.
+
+"İçtihat Metni" Mahkemenin gerekçeli kararının davacı vekiline tebliğ edildiğine dair belge dosyada bulunmamaktadır. Karar tebliğ edilmişse tebliğ belgesinin dosyaya konulması, yoksa gerekçeli kararın davacı vekiline tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.11.2012 gününde oybirliği ile karar verildi.
