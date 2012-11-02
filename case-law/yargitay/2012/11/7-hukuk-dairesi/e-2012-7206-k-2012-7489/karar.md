@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7206 E. , 2012/7489 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 11.4.2012 gün ve 2011/4718-2012/2618 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... ve ... ... ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Duruşma istemi ise masraf yatırılmadığından yerinde görülmemiştir. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 203 TL para cezasının davalı ... ve ... ... ...'dan alınmasına, ret harcı peşin alındığından yeniden alınmasına yer olmadığına, 02.11.2012 gününde oybirliği ile karar verildi.
