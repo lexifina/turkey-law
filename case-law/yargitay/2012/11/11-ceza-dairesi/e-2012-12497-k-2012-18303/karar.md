@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/12497 E. , 2012/18303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 1-..., ..., ..., ..., ... : 2001 yılında sahte belge düzenlemek suçundan 765 sayılı TCK nun 102/4 ve 104/2 . maddelerinin uygulanması ile kamu davasının ortadan kaldırılmasına dair.
+2-... : 2002 takvim yılında sahte belge düzenlemek suçuna yönelik olarak ; 213 sayılı VUK nun 359/b-1 . maddesi uygulanması ile 24 ay hapis cezası ile cezalandırılmasına dair.
+
+1-2001 takvim yılında sahte fatura düzenlemek suçundan kurulan hükmün temyizinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-2002 takvim yılında sahte fatura düzenlemek suçundan sank ... hakkında kurulan hükme yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322.maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 02.11.2012 gününde oybirliği ile karar verildi.
