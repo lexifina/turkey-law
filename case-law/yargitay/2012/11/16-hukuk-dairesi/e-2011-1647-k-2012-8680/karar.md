@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2011/1647 E. , 2012/8680 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Polat Köyü 1068 parsel sayılı 4.881 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiş, ancak kadastro mahkemesinde derdest başka bir dava nedeniyle 1068 parselin dava kapsamında olmadığından söz edilerek tespitin olağan usule göre tamamlanmasına ilişkin kesinleşen hükmü uyarınca taşınmaz ... adına tespit ve tapuya tescil edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmış; 1068 parsel davalı hale getirilmiş ve dava dosyası ile tutanak birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın ... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.11.2012 gününde oybirliği ile karar verildi.
