@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1309 E. , 2012/7449 K.
+
+"İçtihat Metni" 1-Dava konusu 447 ada 7 parsel sayılı taşınmaza komşu 447 ada 8 ve 9 parsel sayılı taşınmazlara ait kesinleşme durumunu gösterir tutanak örneklerinin Tapu Sicil Müdürlüğünden davalı ise dava dosyalarının Mahkemesinden,
+2-Davacı ...'ın tutunduğu 1289 yoklama, 71 sayılı sicilden gelen 6.6.1965 tarih 33 sayılı tapu kaydının kadastro tespitleri sırasında revizyon görüp görmediği Tapu Sicil ve Kadastro Müdürlüklerinden sorulup belirlenerek revizyon görmüş ise bu taşınmazlara ait tutanak örneklerinin Tapu Sicil Müdürlüğünden,
+3-Kabataş Asliye Hukuk Mahkemesine ait 2000/71 Esas sayılı dosyasının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.11.2012 gününde oybirliği ile karar verildi.
