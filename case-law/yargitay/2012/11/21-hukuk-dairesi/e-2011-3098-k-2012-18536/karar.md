@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2011/3098 E. , 2012/18536 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 15/08/2007 - 08/08/2008 tarihleri arasında çalıştığının tespitiyle diğer çalışmalarıyla birleştirilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre davacının tüm davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, davacının 15.8.2007- 8.8.2008 tarihleri arasında davalı işyerinde çalıştığının tespiti istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile davacının 15.8.2007 tarihinden itibaren 4 ay çalıştığının tespitine, fazlaya ilişkin talebin reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden davalı işyerinin 2.7.1991 tarihinde 506 sayılı Yasa kapsamına alındığı, uyuşmazlık dönemine ait dönem bordrolarının getirtildiği,davacının SGK kaydının ve hizmet cetvelinin dosya arasına alındığı anlaşılmaktadır
+Davanın yasal dayanağını oluşturan 506 sayılı yasanın 79. maddesi bu tip hizmet tesbiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir.
+Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olayda dinlenen davacı tanıklarının işyeri çalışanı olmadığı, davalı tanıklarının çalışma olgusunu tam olarak doğrulamadığı ve çalışmayı gösteren başkaca delil de bulunmadığından istemin kısmen kabulüne karar verilmiş ise de, taraf tanıklarının beyanları arasındaki çelişki giderilmeden ve bu tür davaların kamu düzenini ilgilendirdiği, resen araştırma yapılmasının gerekeceği gözardı edilerek sonuca gidilmesi hatalı olmuştur.
+Yapılacak iş, davalı işyerinin uyuşmazlık dönemine ait dönem bordrolarında çalışmaları bulunanlar içerisinden adları resen belirlenecek bordro tanıklarının beyanlarına başvurmak, bordro tanıklarının beyanlarının yetersiz olması durumunda davanın kamu düzenini ilgilendirdiği de dikkate alınarak araştırmanın genişletilip işyerinin bir çiftlik olması da gözönüne alınarak ilgili köy muhtarı, köy ihtiyar heyeti üyeleri, köy bekçisi, Çiftçi mallarını Koruma Kurumu bekçisinin isimleri zabıta marifetiyle belirlenip beyanlarına başvurularak, işin nevi, çalışma saatleri açıklattırılıp tüm deliller birlikte değerlendirilmek suretiyle çıkacak sonuca göre bir karar vermektir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacıya yükletilmesine, temyiz harcının istek halinde davalılardan ...'a iadesine, 02.11.2012 gününde oybirliğiyle karar verildi.
