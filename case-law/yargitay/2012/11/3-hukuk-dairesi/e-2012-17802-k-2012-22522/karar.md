@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/17802 E. , 2012/22522 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 7,140 TL ecrimisilin yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacı vekili dilekçesinde; fazlaya ilişkin haklarını saklı tutarak 7,140 TL ecrimisilin faizi ile tahsiline karar verilmesini talep etmiştir.Davalıya yöntemine uygun olarak dava dilekçesi tebliğ edilmiş, davalı cevap dilekçesi vermediği gibi duruşmalara da katılmamıştır.
+Mahkemece; bilirkişi raporu doğrultusunda taleple bağlı kalınarak davanın kabulüne karar verilmiş, mahkeme kararı davalı vekili tarafından temyiz edilmiştir.Konusu para olan alacak davalarında görevli mahkeme, dava dilekçesinde istenen asıl alacağın miktarına göre belirlenir.(HUMK.2,2.madde) Ancak, alacaklı dava açarken fazlaya ilişkin haklarını saklı tutmuş ise o takdirde alacağın tamamı çekişmeli demektir ve HUMK 4.maddesi gereğince mahkemenin görevi dava edilen alacak miktarına göre değil, alacağın tamamına göre belirlenir.Bu durumda; hükme esas alınan bilirkişi raporuna göre, çekişmeli alacak miktarı 9.399 TL olup bu miktar, dava tarihi olan 03/05/2011 tarihi itibari ile Sulh Hukuk Mahkemesinin parasal görev sınırı olan 7.780 TL'yi geçtiğinden davada Asliye Hukuk Mahkemesi görevlidir.Mahkemece; görevsizlik kararı verilmesi gerekir iken işin esası ile ilgili hüküm kurulması doğru görülmemiş, kararın bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 02/11/2012 tarihinde oybirliğiyle karar verildi.
