@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/5961 E. , 2012/10691 K.
+
+"İçtihat Metni"Konut dokunulmazlığının ihlâli ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ... ve ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetlerine dair Ortaköy (Aksaray) Asliye Ceza Mahkemesinden verilen 05.06.2007 gün ve 2005/327 Esas, 2007/116 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlerin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar hakkında konut dokunulmazlığının ihlâli suçundan verilen hükümlere ilişkin temyize gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazların reddine,
+Ancak,
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde öngörülen sınırın 2 yıla çıkarılması ve anılan Kanunun 2. fıkrası ile de 231/14. maddesindeki soruşturması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece kurulan hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.11.2012 tarihinde oybirliğiyle karar verildi.
