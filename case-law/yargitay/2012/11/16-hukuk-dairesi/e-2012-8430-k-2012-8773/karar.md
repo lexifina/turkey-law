@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8430 E. , 2012/8773 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında 1618 ada 24 parsel sayılı 1.858,30 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve "iş bu taşınmazın bahçe vasfında olduğu ve kullanıcısı belirlenemediğinden ... adına tespiti yapıldığı" şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde kendi adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne ve çekişmeli taşınmazın kadastro tutanağının beyanlar hanesindeki "iş bu taşınmaz bahçe vasfında olduğu ve kullanıcısının belirlenemediği" ibarelerinin kaldırılarak "iş bu taşınmaz, bahçe olarak Belgüzar oğlu 13.02.1948 doğumlu ...'ün fiili kullanımındadır" şerhinin yazılmasına karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.11.2012 gününde oybirliği ile karar verildi.
