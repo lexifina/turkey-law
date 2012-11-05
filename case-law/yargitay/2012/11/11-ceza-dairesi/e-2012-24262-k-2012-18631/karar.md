@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2012/24262 E. , 2012/18631 K.
+
+"İçtihat Metni"
+
+213 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Menderes Asliye Ceza Mahkemesince verilen 17.06.2008 gün 2007/567 Esas, 2008/887 Karar sayılı hükmün sanık ile Cumhuriyet savcısı tarafından temyizi üzerine Dairemizin 10.07.2012 gün 2012/18-13666 Esas-Karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının vaki itirazı üzerine dosya dairemize gönderilmekle gereği görüşüldü:
+Sanığın yerel mahkemece verilen kararı en geç, bu suçtan dolayı infaz için yakalandığı ve tebliğnamenin kendisine verildiği 18.02.2009 tarihinde öğrenmesine rağmen 07.05.2009 tarihinde temyiz ettiği anlaşıldığından bu hususa ilişen itirazın kabulüyle, Dairemizin 10.07.2012 gün 2012/18-13666 Esas-Karar sayılı ilamının kaldırılmasıyla, 17.06.2008 tarihinde tefhim edilen hükmü Cumhuriyet savcısının tefhim tarihinde ve sanığın ise en geç müddetnamenin kendisine verildiği 18.02.2009 tarihinde öğrenmesine rağmen, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen yasal süre geçtikten sonra, 07.05.2009 tarihli dilekçeleri ile temyiz ettikleri anlaşıldığından, temyiz istemlerinin aynı yasanın 317. maddesi uyarınca REDDİNE, 05.11.2012 gününde oybirliğiyle karar verildi.
