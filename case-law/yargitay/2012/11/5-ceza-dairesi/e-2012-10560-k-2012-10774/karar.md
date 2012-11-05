@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10560 E. , 2012/10774 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ordu 2. Asliye Ceza Mahkemesiyle Ordu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ordu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 10/06/2011 gün ve 2011/526 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ordu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu Ağır Ceza Mahkemesinin 10/06/2011 gün ve 2011/526 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
