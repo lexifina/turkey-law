@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11700 E. , 2012/10769 K.
+
+"İçtihat Metni"Silahla nitelikli kasten yaralama, 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Gebze 2. Asliye Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Asliye Ceza Mahkemesinin 22/06/2012 gün ve 2012/1072 E. 2012/1253 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
