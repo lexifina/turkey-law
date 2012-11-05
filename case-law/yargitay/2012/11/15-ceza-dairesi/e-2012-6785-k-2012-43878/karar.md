@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/6785 E. , 2012/43878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında 13.05.2009 olarak yazılan suç tarihinin 12.05.2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanıkların birden fazla polis memuruna karşı direnmek suretiyle, görevi yaptırmamak için direnme suçunu hukuksal anlamda tek bir fiile gerçekleştirilmeleri nedeniyle Ceza Genel Kurulu'nun 02.03.2010 gün ve 259-47 sayılı kararında açıklandığı üzere aynı nevi'den, fikri içtimanın koşulları gerçekleşmiş bulunduğundan, anılan suçtan tayin olunan cezanın TCK.nın 43/2 maddesiyle arttırılması gerektiği gözetilmeden sanıklar hakkında eksik ceza tayin edilmesi, sanık ...'ün kovuşturma başladıktan sonra ve fakat hüküm verilmezden önce etkin pişmanlık göstermesi nedeniyle mala zarar verme suçundan hakkında verilen cezadan TCK'nun 168/2. maddesi gereğince indirim yapılması gerekirken, aynı Yasanın 168/1. maddesinde belirtilen oranda indirim yapılması ve sanık ...'ın adli sicil kaydına göre tekerrüre esas olabilecek ilam bulunması karşısında, ilamın kesinleşme ve infaz tarihlerini içerir şekilde onaylı suretinin dosya arasına getirtilip incelenerek tekerrüre esas olup olmadığının tartışılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05.11.2012 tarihinde oybirliğiyle karar verildi.
