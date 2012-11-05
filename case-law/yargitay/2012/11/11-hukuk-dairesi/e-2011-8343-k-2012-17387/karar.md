@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/8343 E. , 2012/17387 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Akhisar Sulh Hukuk Mahkemesi’nce verilen 20.01.2011 tarih ve 2006/331-2011/87 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ...... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili bankaca S.S. 1055 Sayılı Akhisar Merkez ve Köyleri Tütün Tarım Satış Kooperatifine 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesine dayanılarak 550.000.000.000 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu senetlerin imzalanmasıyla davalıların kooperatifin bankaya olan borcundan asıl borçlu sıfatıyla sorumlu olduklarını ileri sürerek, 3.975,00 TL alacağın dava tarihinden itibaren işleyecek %26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı ... vekili, müvekkilinin kooperatife ödeme yapmak suretiyle borcunu ödediğini savunarak, davanın reddini istemiştir.
+Diğer davalılar, davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, TEKEL tarafından verilen cevapta kooperatifin 1581 sayılı Tarım Kredi Kooperatifleri ve Birlikleri Kanunu gereği TEKEL'e gönderdiği 13/01/2000 tarih ve 2000/292 sayılı rehin işlemleri konulu yazıya istinaden kooperatif adına, üretici-kooperatif üyesi borçlulardan kredi borcuna karşılık kesintilerin yapıldığı aynı şekilde özel şirketlerinde kooperatif adına üretici-kooperatif üyesi davalılardan bu borca karşılık kesintiler yaptıkları sonucuna ulaşıldığı, yapılan ödemelerin borcu fazlasıyla karşıladığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı harçtan muaf olduğundan harç alınmasına mahal olmadığına,05.11.2012 tarihinde oybirliğiyle karar verildi.
