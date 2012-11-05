@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2012/18242 E. , 2012/22868 K.
+
+"İçtihat Metni"İTİRAZ
+
+Hırsızlığa teşebbüs ve mala zarar verme suçlarından sanık ... hakkında yapılan duruşma sonunda; hırsızlığa teşebbüs suçundan mahkumiyetine ilişkin ... 2. Asliye Ceza Mahkemesince verilen 30.11.2007 tarih 2007/982 Esas, 2007/1016 Karar sayılı hükmün sanığın temyizi üzerine Dairemizin 12.03.2012 tarih ve 2011/3823 Esas-2012/5589 Karar sayılı ilamı ile oy birliği ile bozulması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 08.05.2012 tarih ve 2008/88615 sayılı yazısı ile verilen kararın düzeltilerek Onanması yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih 2011/473-2012/320 sayılı kararı ile 6352 sayılı Yasanın 99 ve 101.maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzere dosya 10.07.2012 gününde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı’nın 08.05.2012 tarih ve 2008/88615 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 12.03.2012 tarih ve 2011/3823 Esas-2012/5589 Karar sayılı Bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 05/11/2012 gününde oybirliğiyle karar verildi.
