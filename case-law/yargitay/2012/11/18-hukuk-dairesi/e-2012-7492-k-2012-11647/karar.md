@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/7492 E. , 2012/11647 K.
+
+"İçtihat Metni" MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 15. maddesinin son fıkrası hükmüne göre, bilirkişilerce yapılan değer tespitinde, idarece belgelerin mahkemeye verildiği günün (dava tarihinin) esas alınması gerekir. Somut olayda idarece belgelerin mahkemeye verildiği güne göre 2011 yılı verilerinin getirtilip buna göre bedel tespiti yapılması gerektiğinde kuşku yoktur. Her ne kadar taşınmazın yerinde yapılan inceleme ve bilirkişi kurulunun raporunu düzenlediği tarihte dosya içerisinde bulunduğu söylenen 2011 yılı verileri üzerinden hesaplama yapıldığı rapor ile belirtilmiş ise de; 2011 yılı verilerinin dosya içerisinde yer almadığı gözönünde tutularak bilirkişi kurulunca münavebeye alınan ürünlere ilişkin 2011 yılı resmi verilerinin getirtilip dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.11.2012 gününde oybirliğiyle karar verildi.
