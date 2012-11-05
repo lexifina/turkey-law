@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/10979 E. , 2012/17376 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Akhisar 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 30/12/2010 tarih ve 2009/426-2010/582 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava dışı S.S. 1055 nolu Akhisar Merkez ve Köyleri Tütün Tarım Satış Kooperatifince 11/10/1999 tarihli Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesine dayanarak ortaklarına verilmek üzere müvekkili bankadan 550.000 TL kredi alındığını, kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin müvekkiline temlik edildiğini, ortakların sözleşmelerde imzalarının olması sebebi ile temlikten haberdar olduklarını, bu senetten kaynaklanan alacağın davalılarca bankaya ödenmediğini ileri sürerek, 10.035 TL alacağın dava tarihinden itibaren işleyecek değişken faizi ile birlikte davalılardan tahsilini istemiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonunda, toplanan delillere ve benimsenen bilirkişi raporuna dayanılarak, kooperatif tarafından 12/10/1999 tarihli ve 7 sayılı müşterek ve müteselsil borç senedi başlıklı kredi sözleşmesi ile davalılara toplam 2.205,00 TL kredi kullandırıldığı, kredi sözleşmesine kooperatifin Ziraat Bankasından aldığı krediler karşılığında borçlu ortak kısmında kredi kullanan ve kefil olarak davalıların isimlerinin yazılı olduğu "müşterek ve müteselsil borç senedi" başlıklı senette alacaklılar arasında da teselsül durumu yaratılarak borcun önce kooperatife ödeneceğinin belirtildiği, davalı borçluların müstahsil makbuzlarıyla davaya konu borç için kooperatif alacağına mahsuben alacaklarından yapılan kesintilerin hesaplanan borç miktarından fazla olduğu, kredi borcunun sözleşmenin 3. maddesinde düzenlenen şekilde kooperatife ödendiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı taraf Ziraat Bankası A.Ş. harçtan muaf olduğundan dolayı, harç alınmasına mahal olmadığına, 05/11/2012 tarihinde oybirliğiyle karar verildi.
