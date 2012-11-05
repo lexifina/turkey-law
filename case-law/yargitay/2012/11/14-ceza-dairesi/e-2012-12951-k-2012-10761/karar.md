@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12951 E. , 2012/10761 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çorum 1. Asliye Ceza Mahkemesinden verilen 08.12.2011 gün ve 2010/510 Esas, 2011/533 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilip 17.01.2012 tarihinde usulüne uygun olarak tebliğ edilen hükmün sanık müdafii tarafından yasal bir haftalık süreden sonra 23.02.2012 havale tarihli dilekçe ile temyiz edildiği anlaşıldığından temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE 05.11.2012 tarihinde oybirliğiyle karar verildi.
