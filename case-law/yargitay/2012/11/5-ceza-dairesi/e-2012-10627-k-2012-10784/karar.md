@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10627 E. , 2012/10784 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 6. Sulh Ceza Mahkemesiyle İzmir 14. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 14. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Sulh Ceza Mahkemesinin 01/06/2011 gün ve 2011/1354 E. 2011/257 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
