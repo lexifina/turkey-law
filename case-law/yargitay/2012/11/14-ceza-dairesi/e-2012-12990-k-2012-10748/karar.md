@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12990 E. , 2012/10748 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan beraatine dair Sakarya 2. Sulh Ceza Mahkemesinden verilen 24.05.2011 gün ve 2010/742 Esas, 2011/558 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kovuşturma aşamasında beyanı alınmayan ve soruşturma aşamasında şikâyetçi olmayan 17 yaşındaki mağdurenin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek, CMK.nın 237. ve devamı maddeleri gereğince usulüne uygun şekilde başvurarak katılan sıfatını almaması karşısında, mağdure zorunlu vekilinin hükmü temyiz etme ... bulunmadığından, temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 05.11.2012 tarihinde oybirliğiyle karar verildi.
