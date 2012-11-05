@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10748 E. , 2012/10748 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Bulanık Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... Ağır Ceza Mahkemesinin 21/05/2012 gün ve 2012/219 E. 2012/171 K. sayılı GÖREVSİZLİK kararına karşı sanık tarafından yapılan itiraz ile ilgili olarak CMK'nın 5/2 ve 268/3-c maddelerine göre itiraz merciince itirazın usulünce incelenip bir karar verilerek görevsizlik kararının kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, incelenmeyen dosyanın gereği için mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
