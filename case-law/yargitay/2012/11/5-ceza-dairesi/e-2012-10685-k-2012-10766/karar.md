@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10685 E. , 2012/10766 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Adana 5. Ağır Ceza Mahkemesiyle Adana 1. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Çocuk Mahkemesinin 12/06/2012 gün ve 2012/699 E. 2012/637 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
