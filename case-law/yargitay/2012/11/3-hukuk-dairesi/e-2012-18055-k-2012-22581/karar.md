@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/18055 E. , 2012/22581 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava geçersiz satıma göre oluşan zararın tazminine ilişkindir. Mahkemece yapılan nitelendirme satım akdine göre tazmini nitelikte bir meblağın tahsiline ilişkin hüküm ittihaz olunmuştur.2797 sayılı yasanın 14.maddesi ve 6110 sayılı yasanın 8.maddesi hükmü gereğince mahkemece sebepsiz zenginleşme nitelendirmesi yapılmamış olup 14/02/2011 gün 27846 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 09/02/2011 gün 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair ve anılan 2797 sayılı yasanın 14.maddesi gereğince BK.'nun 2.kısmında yer alan sözleşmeden kaynaklanan (satım) dava sonucunda verilen hüküm olduğundan kararın inceleme mercii Yargıtay 13.Hukuk Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır. Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Daireleri Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanını Yargıtay Birinci Başkanlığına gönderilmesine, 05/11/2012 tarihinde oybirliğiyle karar verildi.
