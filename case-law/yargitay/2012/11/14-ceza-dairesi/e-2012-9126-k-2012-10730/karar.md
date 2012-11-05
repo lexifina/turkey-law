@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/9126 E. , 2012/10730 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma (1 kez) ve diğer atılı suçlardan ise (2 kez) mahkûmiyetine dair verilen hükümlere karşı sanığın temyiz talebinin reddine ilişkin Bartın Asliye Ceza Mahkemesinden verilen 22.02.2012 gün ve 2010/318 Esas, 2011/870 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddine Ek Kararın ONANMASINA, 05.11.2012 tarihinde oybirliğiyle karar verildi.
