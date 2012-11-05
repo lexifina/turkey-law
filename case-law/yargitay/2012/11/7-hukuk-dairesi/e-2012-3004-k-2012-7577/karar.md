@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3004 E. , 2012/7577 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtay'ca incelenmesi davalı ASKİ Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, asıl dosyada kaçak su kullanımından kaynaklanan alacak bakımından istenen miktarda borçlu olmadığının tespiti istemine, birleşen dosyada kaçak su kullanımından kaynaklanan alacak için başlatılan icra takibine itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 384,66 TL harcın davalı taraftan alınmasına, 05.11.2012 gününde oybirliği ile karar verildi.
