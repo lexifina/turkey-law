@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5718 E. , 2012/18630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa aykırılık
+HÜKÜM : CMK'nun 223/7. maddesi uyarınca mükerrer açılan davanın reddi
+
+Sanık hakkında daha önce İzmir Cumhuriyet Başsavcılığının 2007/77193 soruşturma ve 2007/13922 sayılı iddianamesiyle, Turka çelik Tic. Ltd. Şti' nden aldığı sahte faturaları kullanması nedeniyle kamu davası açılmasına karşın, İzmir Cumhuriyet Başsavcılığının 2008/29659 soruşturma, 2008/22837 sayılı iddianamesiyle Yekta Nakliye Tic. Ltd. Şti' nden alınan farklı sahte faturaların kullanıldığının iddia olunduğu ve kamu davalarının mükerrer olmadığı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak sanığa yüklenen suçun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihi olan 21.04.2004'den itibaren temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 05.11.2012 gününde oybirliğiyle karar verildi.
