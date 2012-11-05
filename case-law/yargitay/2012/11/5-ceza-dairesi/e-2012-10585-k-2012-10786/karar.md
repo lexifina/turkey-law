@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10585 E. , 2012/10786 K.
+
+"İçtihat Metni"Karşılıksız çek düzenlemek suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 3. Sulh Ceza Mahkemesiyle Konya 10. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 10. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Sulh Ceza Mahkemesinin 27/10/2011 gün ve 2010/7052 E. 2011/1923 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
