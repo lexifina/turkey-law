@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10581 E. , 2012/10751 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Edremit 1. Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 1. Asliye Ceza Mahkemesinin 02/01/2012 gün ve 2011/557 E. 2012/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
