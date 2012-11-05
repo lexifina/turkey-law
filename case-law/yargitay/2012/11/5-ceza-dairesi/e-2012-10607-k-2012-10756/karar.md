@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10607 E. , 2012/10756 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'un yapılan yargılanması sırasında; Konya 3. Ağır Ceza Mahkemesiyle Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesine ve Konya 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 19/12/2011 gün ve 2011/257 E. 2011/437 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
