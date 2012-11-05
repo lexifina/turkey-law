@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10565 E. , 2012/10772 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'ün yapılan yargılanması sırasında; Ankara 9. Ağır Ceza Mahkemesiyle Ankara 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 9. Ağır Ceza Mahkemesinin 29/12/2011 gün ve 2011/389 E. 2011/296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
