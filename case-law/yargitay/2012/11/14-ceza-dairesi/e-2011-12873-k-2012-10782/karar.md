@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/12873 E. , 2012/10782 K.
+
+"İçtihat Metni"Hâyasızca hareketlerde bulunma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bakırköy 8. Sulh Ceza Mahkemesinden verilen 05.11.2008 gün ve 2007/405 Esas, 2008/616 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın adli sicil kaydında bulunan ve Zeytinburnu 1. Asliye Ceza Mahkemesinden verilen 2002/86 Esas, 2003/515 sayılı, 25.05.2004 tarihinde infaz edilen hüküm tekerrüre esas olduğu halde, sanık ... hakkında tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.11.2012 tarihinde oybirliğiyle karar verildi.
