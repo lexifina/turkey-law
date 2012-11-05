@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10592 E. , 2012/10785 K.
+
+"İçtihat Metni"Tüzel kişi sorumlusunun karşılıksız çek düzenlemesi suçundan sanık ...'ın yapılan yargılanması sırasında; ... 13. Sulh Ceza Mahkemesiyle Lüleburgaz 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Lüleburgaz 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Sulh Ceza Mahkemesinin 13/12/2010 gün ve 2010/3001 E. 2010/306 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
