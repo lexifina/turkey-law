@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/17515 E. , 2012/22602 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Davacı vekili; davacıların murisinin davalı ...'nın kullandığı motorsikletin kaza yapması sonucu öldüğünü belirterek; motorsiklet sürücüsü ..., araç maliki ..., kazaya neden olduğu iddia edilen koyunların maliki ve idarelerici ... ve ...aleyhine maddi ve manevi tazminat davası açmıştır.Dosyanın temyiz incelemesi için gönderildiği Yargıtay 4. Hukuk Dairesi uyuşmazlığın bir bölümünü Borçlar Yasasının 56.maddesine ilişkin bulunduğu gerekçesi ile dosyayı Dairemize gönderimiştir.Ancak, uyuşmazlık trafik kazası sonucu oluşan ölüm nedeniyle destekten yoksun kalmadan kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, davanın niteliğine göre inceleme görevi Yargıtay 4.Hukuk Dairesinindir.Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Yargıtay Birinci Başkanlığına gönderilmesine, 05.11.2012 gününde oybirliğiyle karar verildi.
