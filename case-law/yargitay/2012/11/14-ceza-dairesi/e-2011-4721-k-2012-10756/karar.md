@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4721 E. , 2012/10756 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Erzurum 1. Ağır Ceza Mahkemesinden verilen 26.03.2007 gün ve 2006/59 Esas, 2007/104 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ile müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ile müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.11.2012 tarihinde oybirliğiyle karar verildi.
