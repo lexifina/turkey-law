@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/11679 E. , 2012/14155 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, borçlu ortağın alacaklısı tarafından İİK.'nun 121. maddesi uyarınca icra mahkemesinden alınan yetkiye dayalı olarak açılan iki adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazların ortaklığının satılarak giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak; satıştan elde edilecek paradan borçlu ortağın payına düşecek kısmın icra dosyasına gönderilmesine karar verilmesi doğru değil ise de, bu yanlışlıkların düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden, hüküm fıkrasının borçlu ortağa ait payın icra dosyasına gönderilmesine ilişkin 5. bendinin hükümden çıkartılması suretiyle hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek 1086 Sayılı HMUK.nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 05.11.2012 tarihinde oybirliğiyle karar verildi.
