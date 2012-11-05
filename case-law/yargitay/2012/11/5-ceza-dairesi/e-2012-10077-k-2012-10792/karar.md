@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10077 E. , 2012/10792 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçundan sanık ...'nın yapılan yargılanması sırasında; Sakarya 4. Sulh Ceza Mahkemesiyle İzmir 10. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 4. Sulh Ceza Mahkemesinin 21/02/2012 gün ve 2011/70 E. 2012/197 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
