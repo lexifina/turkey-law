@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10092 E. , 2012/10757 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 4. Asliye Ceza Mahkemesiyle Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 4. Asliye Ceza Mahkemesinin 22/02/2012 gün ve 2011/430 E. 2012/80 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
