@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5873 E. , 2012/10760 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma (iki kez) suçlarından sanıklar ... ve ...'nın bozma üzerine yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Elbistan 2. Asliye Ceza Mahkemesinden verilen 27.11.2007 gün ve 2006/400 Esas, 2007/283 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia, savunma ve duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.11.2012 tarihinde oybirliğiyle karar verildi.
