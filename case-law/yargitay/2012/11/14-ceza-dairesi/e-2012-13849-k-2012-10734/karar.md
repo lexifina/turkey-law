@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13849 E. , 2012/10734 K.
+
+"İçtihat Metni"Aralarında evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Diyarbakır 2. Sulh Ceza Mahkemesinden verilen 10.02.2011 gün ve 2010/1806 Esas, 2011/99 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün, O Yer Cumhuriyet Savcısı tarafından CMUK.nın 310/3. maddesinde öngörülen ve tefhimden başlayan bir aylık süreden sonra 16.03.2011 havale tarihli dilekçeyle temyiz edildiği anlaşıldığından, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.11.2012 tarihinde oybirliğiyle karar verildi.
