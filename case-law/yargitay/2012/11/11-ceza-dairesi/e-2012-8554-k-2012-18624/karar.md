@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8554 E. , 2012/18624 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suça konu 4 adet sahte bononun müşteki ...'dan alınan mal karşılığı aynı anda sahte olarak düzenlendiği ve müştekiye verildiği olayda, sanık hakkında suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 80. maddesi uyarınca zincirleme suç hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulmuş, CMK'nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yüklenen suçun unsurlarının oluşmadığına, suç vasfının tayininde hataya düşüldüğüne, savunma hakkının kısıtlandığına ve lehe hükümlerin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 05.11.2012 gününde oybirliği ile karar verildi.
