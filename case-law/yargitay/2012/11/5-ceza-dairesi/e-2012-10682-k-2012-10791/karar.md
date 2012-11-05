@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10682 E. , 2012/10791 K.
+
+"İçtihat Metni"Uyuşturucu madde imal ve ticareti, kullanmak için uyuşturucu madde kabul etmek veya bulundurmak suçlarından sanık ...'ın yapılan yargılanması sırasında; Ereğli (Konya) Ağır Ceza Mahkemesiyle Ereğli (Konya) Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) Ağır Ceza Mahkemesinin 09/12/2011 gün ve 2011/166 E. 2011/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
