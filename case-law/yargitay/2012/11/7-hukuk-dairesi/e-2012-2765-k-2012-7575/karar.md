@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2765 E. , 2012/7575 K.
+
+"İçtihat Metni" Temyiz incelemsine konu dava, kaçak elektrik kullanımından kaynaklanan alacak bakımından istenen miktarda borçlu olmadığının tespiti istemine ilişkindir. Şanlıurfa 3. Asliye Hukuk Mahkemesi'nin temyiz incelemesine konu dava dosyası içeriği incelendiğinde, Şanlıurfa 5. Asliye Ceza Mahkemes'nin 2008/472 E. sayılı ceza dosyasının ya da dosya suretinin tamamının dosyada bulunmadığı anlaşılmıştır.
+Hal böyle olunca, Şanlıurfa 5. Asliye Ceza Mahkemesi'nin 2008/472 E. sayılı dosyasının veya onaylı suretinin dosya içine konulmasının sağlanması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.11.2012 gününde oybirliği ile karar verildi.
