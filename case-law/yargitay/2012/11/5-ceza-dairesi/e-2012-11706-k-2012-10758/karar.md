@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11706 E. , 2012/10758 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 2. Ağır Ceza Mahkemesiyle İzmir 10. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesinin 27/12/2010 gün ve 2008/325 E. 2010/397 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
