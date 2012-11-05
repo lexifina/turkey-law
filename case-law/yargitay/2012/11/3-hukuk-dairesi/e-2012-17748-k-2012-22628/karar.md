@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2012/17748 E. , 2012/22628 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin açılması istenilmiştir. Mahkemece vasiyetnamenin mirasçılara açılıp okunduğunun tespiti cihetine gidilmiş, hüküm bir kısım mirasçılar vekili tarafından t emyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava, Medeni Kanunun 596. maddesinde yer alan vasiyetnamenin açılması ve ilgililere okunması davasıdır. Mahkemece; vasiyetnamenin mirasçılara açılıp okunduğunun tespiti cihetine gidilmiş, hüküm mirasçılardan..., ..., ..., ... vekili tarafından temyiz edilmiştir.
+Medeni Kanunun 596. maddesinde vasiyetnamenin mirasbırakının yerleşim yeri sulh hakimi tarafından açılıp, ilgililere okunacağı, 597. maddesinde de, mirasta hak sahibi olanların herbirine gideri terekeye ait olmak üzere vasiyetnamenin kendilerine ilişkin kısımlarının onaylı bir örneğinin tebliğ edileceği açıklanmıştır.Vasiyetnamenin açılıp okunduğunun tesbit edilmesinin amacı, mirasçıları ve lehine kazandırma yapılan kişileri bilgilendirme ve yasal haklarını kullanmayı temine yönelik bir işlemdir. Bu nedenle, sulh hakiminin görevi, vasiyetnameleri açarak lehine kazandırma yapılan kişi ile yasal mirasçılara vasiyetnamenin onaylı bir örneğini tebliğ ederek, vasiyetnamenin açılması sırasında hazır bulunmak üzere çağrılmasını sağlamaktır.
+Somut olayda; vasiyetnamenin onaylı örneği mirasçılara gönderilmiş ancak mirasçıların bir kısmına gönderilen tebligatların parçasının dönmesi beklenmeksizin karar verilmiştir.
+Vasiyetnamenin açılıp okunması ve davaların hasımsız olarak değil, taraf teşkili sağlandıktan sonra görülmesi gerekir. 6100 sayılı HMK.nun 114/1-d maddesinde taraf teşkili dava şartıdır. Mahkemece; bu yönde de araştırma yapılmadan ve HMK.nun 115/1, 2, 3.maddeleri gereğince dava şartlarının oluşup oluşmadığı incelenmeden yazılı şekilde hüküm kurulması isabetsizdir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.11.2012 tarihinde oybirliğiyle karar verildi.
