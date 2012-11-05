@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10683 E. , 2012/10781 K.
+
+"İçtihat Metni"Otomatik bir sistemi kullanarak hukuki yarar sağlamak suçundan sanık ...'in yapılan yargılanması sırasında; Bursa 3. Asliye Ceza Mahkemesiyle Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bursa 3. Asliye Ceza Mahkemesinin 2012/558 E. 2012/592 K. sayılı görevsizlik kararının itirazen Bursa 5. Ağır Ceza Mahkemesince incelenip 22/05/2012 gün 2012/515 Değişik İş sayılı kararı ile kaldırılmış olmasına ve Bursa'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/11/2012 tarihinde oybirliğiyle karar verildi.
