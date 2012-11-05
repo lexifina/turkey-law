@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2011/21695 E. , 2012/23005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 184/1. maddesinde yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişinin eyleminin suç sayılması, 3194 Sayılı Yasanın 5. maddesinde yer alan “Bina; kendi başına kullanılabilen, üstü örtülü ve insanların içine girebilecekleri ve insanların oturma, çalışma, eğlenme veya dinlenmelerine veya ibadet etmelerine yarıyan, hayvanların ve eşyaların korunmasına yarayan yapılardır.” şeklindeki hüküm karşısında, 31.03.2009 tarihli bilirkişi raporundan anlaşıldığı üzere, suça konu 8,90 x 7,80 = 65,86 m2 ... konstrüksiyon yanları açık saç kaplama çatılı açık sundurmanın, TCK'nın 184/1. maddesinde öngörülen ruhsatsız veya ruhsata aykırı bina yapmak suretiyle imar kirliliğine neden olma suçunu oluşturmadığı, eylemin 3194 sayılı yasanın 32 ve 42. maddeleri kapsamında, idari yaptırıma tabi olduğu gözetilmeden, yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+a-5271 sayılı CMK'nın 231/6-c bendinde düzenlenen hükmün açıklanmasının geri bırakılmasının koşullarından biri de mağdur ya da kamuya verilen maddi, ölçülebilir somut zararın sanık tarafından giderilmesidir. 5237 sayılı TCK'nın 184. maddesinin beşinci fıkrasına göre failin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde açılmış olan kamu davası düşecek olup, hükmolunan ceza bütün sonuçlarıyla ortadan kalkacağından hükmün açıklanmasının geri bırakılmasına karar verilmesi mümkün olmayacaktır. TCK'nın 184. maddesinde tanımlanan suçun işlenmesi ile kamuya doğrudan maddi bir zarar verilmiş olmadığından, CMK'nın 231. maddesinin uygulama olanağı 6.fıkrada gösterilen objektif ve subjektif şartlara göre değerlendirilmelidir.
+Sanığa yükletilen, ruhsatsız bina yapmak suretiyle imar kirliliğine neden olma biçimindeki somut olayda; sanığın sabıkasız olması karşısında "sanığın geçmişte kasıtlı suçtan mahkumiyeti bulunduğu ve zarar giderilmediği" şeklindeki yasal olmayan ve yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b-Mağdur Akşehir Belediye Başkanlığı vekilinin 23.03.2009 tarihli keşifte sanıktan şikayetçi olmadıklarını beyan etmesi karşısında; şikayetten vazgeçmeden dönülemeyeceği gözetilmeksizin 02.04.2009 tarihli celsede şikayetçi olduğunu beyan etmesi üzerine Akşehir Belediye Başkanlığı'nın müdahilliğine, vekilinin de müdahil vekili olarak duruşmalara kabulüne karar verilmesi suretiyle CMK'nın 237. maddesine muhalefet edilmesi ve katılan lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 05.11.2012 tarihinde oybirliğiyle karar verildi.
