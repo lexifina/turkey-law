@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5530 E. , 2012/8869 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Yuvalıdere Köyü çalışma alanında bulunan 148 ada 38 parsel sayılı 2026.57 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve parsel ve içerisindeki fındık ağaçları ... kızı Ayten Berber tarafından kullanılmakta olup halen kendisine ait olduğu şerhi verilerek tarla niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı, çelişmeli taşınmazın kendi zilyetliğinde olduğu ancak soyadının Baba olduğu halde Berber olarak tespit edildiği iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki şerhin iptali ile "parsel üzerindeki fındık ağaçları ... kızı ... tarafından kullanılmakta olup halen kendisine aittir" şerhinin yazılmasına, tapunun beyanlar hanesinin bu şekilde düzeltilmesine karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.11.2012 gününde oybirliği ile karar verildi.
