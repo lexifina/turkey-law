@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/21157 E. , 2012/18753 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte nüfus cüzdanı ve imza sirkülerini bankaya ibraz ederek aldığı kredi kartını kullanmak suretiyle sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın oluşa uygun sübut bulan sahte nüfus cüzdanı ve imza sirkülerini bankaya ibraz ederek aldığı kredi kartını kullanmak suretiyle sahtecilik ve dolandırıcılık eylemlerinde bulunduğu anlaşılmakla; sahtecilik suçunda düzenleme şeklinde noter belgesinin de kullanılmış olması nedeniyle hakkında, 765 sayılı TCK'nun 342/2, 80 (5237 sayılı TCK'nun 204/1-3, 43) maddelerinin uygulanmayarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış ve zamanaşımı süresinin gerçekleştiğine ilişkin tebliğnamedeki görüşe iştirak edilmemiştir.
+Sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3.maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK'nun hükümleri olaya uygulanarak ortaya çıkan sonuçlar denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, hükmün açıklanmasının geri bırakılmama nedenleri de dosya içeriğine uygun olarak gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.11.2012 gününde oybirliği ile karar verildi.
