@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2012/2173 E. , 2012/12137 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün temyizen tetkiki davalılar vekilince istenilmiş dava HDI Sigorta AŞ. vekilince duruşma talep edilmiş, olmakla duruşma için tayin edilen 6.11.2012 Salı günü davacı ... vekili Av. ... ve davalı ... AŞ. vekili Av. ... geldi. Davalı ... AŞ. tarafından gelen olmadı. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı ve davalı ... AŞ. vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+
+Davacılar vekili asıl ve birleşen dava ile, davalı taraflara zorunlu mali sorumluluk sigortası ile sigortalı araç sürücülerinin kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak her bir davalıdan ayrı ayrı poliçe limit olan 80.000 TL destekten yoksun kalma tazminatının temerrüt tarihinden işleyecek avans faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı ... şirketleri vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; asıl davanın kabulü ile, davacı ... için 50.000 TL, Beyza için 30.000 TL destekten yoksun kalma tazminatının 13.12.2007
+
+den işleyecek avans faizi ile davalıdan tahsiline, birleştirilen davanın kabulü ile, davacı ... için 60.000 TL, Beyza için 20.000 TL destekten yoksun kalma tazminatının 30.3.2011 den işleyecek avans faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... şirketleri vekillerinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.Kaza sonucu davacıların murisi Vedat Kocacık ölmüştür. Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının “sigortanın kapsamı” başlıklı A.1. maddesi uyarınca, Sigortacı, poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu'na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder. Ölü sayısı tek olduğu için davacıların talep edebileceği azami ZMSS poliçe limiti kaza tarihi itibariyle 80.000 TL olduğu nazara alınarak davalıların sorumluluğuna hükmetmek gerekirken aksi düşünce ile her bir davalı yönünden ayrı ayrı 80.000'er TL.lik limit kabul edilmesi isabetli değildir.
+3-Davalı HDİ sigorta vekili tarafından hatır taşıması savunması yapılmış olmasına rağmen bu konuda olumlu ya da olumsuz bir değerlendirme yapılmaması doğru değildir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar vekillerinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı ... AŞ. vekilinin, 3 numaralı bentte açıklanan nedenle davalı HDİ Sigorta AŞ. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 900.00 TL vekalet ücretinin davacılardan alınarak duruşmada vekille temsil olunan davalı ...ye verilmesine, duruşmada vekille temsil olunmayan davalı ... AŞ. yararına vekalet
+ücreti takdirine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 6.11.2012 tarihinde oybirliğiyle karar verildi.
