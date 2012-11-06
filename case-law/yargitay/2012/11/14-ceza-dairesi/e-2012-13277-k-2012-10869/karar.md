@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13277 E. , 2012/10869 K.
+
+"İçtihat Metni"Evi terk eden çocuğu ailesini veya yetkili makamları haberdar etmeksizin yanında tutma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Diyarbakır 2. Çocuk Mahkemesinden verilen 11.11.2010 gün ve 2010/265 Esas, 2010/684 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 11.11.2010 tarihinde verilen hükmü, 1412 sayılı CMUK.nın 310. maddesinde öngörülen bir aylık yasal süreden sonra 24.01.2011 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 06.11.2012 tarihinde oybirliğiyle karar verildi.
