@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/374 E. , 2012/10886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Tebliğnamede adına yer verilen ... yönünden temyiz bulunmadığı gözetilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Adli sicil kaydında yer alan sanığın sabıkasına konu 3167 sayılı Kanunun 16. maddesinde düzenlenen karşılıksız çek keşide etme eylemlerinin, 31/01/2012 tarihinde kabul edilen 6273 sayılı Yasa uyarınca idari yaptırıma bağlanması nedeniyle sanığa ait ... 2. Asliye Ceza Mahkemesinin 15/06/2006 tarih ve 2006/77 Esas, 2006/411 Karar sayılı ilamının tekerrüre esas olamayacağının gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak ayrıntıları Ceza Genel Kurulu'nun 07/06/2011 gün ve 2011/9-88 Esas, 2011/116 Karar sayılı ilamında belirtildiği üzere; tekerrüre esas mahkümiyeti bulunan sanık hakkında, tekerrüre esas olmayacak nitelikte başka bir hükümlülüğün tekerrüre esas alınması durumunda, yanılgı nedeniyle hükümde gösterilen ve tekerrüre esas olmayan ilam hükümden çıkartılıp, yerine tekerrüre esas nitelikte diğer ilam yazılmak suretiyle hükmün düzeltilebileceği, ancak 5275 sayılı Yasanın 108/2. maddesindeki infaza eklenecek süre yönünden aleyhe değiştirmeme ilkesinin gözetilmesi gerektiği anlaşılmakla; bu husus yeniden yargılamayı gerektirmediğinden CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak hükümde yer alan TCK'nın 58. maddesinin
+uygulanmasına ilişkin bölümlerin "Sanığın Kahramanmaraş 2. Asliye Ceza Mahkemesinin 2008/119 Esas ve 2009/20 Karar sayılı hükmü ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın ... 2. Asliye Ceza Mahkemesinin 15/06/2006 tarih 2006/77 Esas, 2006/411 Karar sayılı ilamında belirtilen sonuç ceza süresi esas alınarak belirlenmesine” şeklinde değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 06/11/2012 tarihinde oybirliğiyle karar verildi.
