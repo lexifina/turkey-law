@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2012/12195 E. , 2012/16002 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalı .. vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 06.10.2011 gün ve 29-280 sayılı hükmün onanmasına ilişkin Dairemizin 04.04.2012 gün ve 16289-5628 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 203.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 06.11.2012 gününde oybirliğiyle karar verildi.
