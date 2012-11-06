@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5382 E. , 2012/8857 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Mehmet Akif Ersoy Mahallesi çalışma alanında bulunan 189 ada 9 parsel sayılı 307,60 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın bahçe ve bina olarak 20 yıldan beri ...'ın fiili kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli parselin kendi zilyetliğinde olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde bulunan şerhin iptaline, taşınmazın fen bilirkişisi raporunda (A) harfi ile gösterilen 236,75 metrekare yüzölçümündeki kısmının 08.03.2004 tarihinden beri davacı ...'in fiili kullanımında olduğunun, (B) harfi ile işaretli 70,85 metrekare yüzölçümündeki kısmının ise davalı ...'ın fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.11.2012 gününde oybirliği ile karar verildi.
