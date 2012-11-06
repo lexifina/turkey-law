@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5231 E. , 2012/8845 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucu Arpaçbahşiş Köyü çalışma alanında bulunan 1017 parsel sayılı 1172,38 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki bahçe ve meyve ağaçlarının kullanıcısının ... oğlu... olduğu şerhi verilerek tarla niteliği ile davalı Hazine adına tescil edilmiştir. Davacı, çekişmeli taşınmazın kendi zilyetliğinde olduğu ancak adının ... olmasına rağmen ... olarak şerh verildiği iddiasına dayanarak şerhte yazılı isminin düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde geçen ibarenin iptali ile yerine "taşınmaz ve üzerindeki bahçe ile meyve ağaçları ... oğlu ...'ın kullanımındadır." şeklinde şerh düşülmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.11.2012 gününde oybirliği ile karar verildi.
