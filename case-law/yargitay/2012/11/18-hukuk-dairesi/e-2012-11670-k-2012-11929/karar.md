@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/11670 E. , 2012/11929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+retim giderlerinden kaynaklanan 70.771,97 ABD Doları ve 9.939.833.000 TL alacağın sarf tarihinden itibaren faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava ve ıslah dilekçesinde; davalılardan ...'ın davacı üniversitede araştırma görevlisi iken 2457 Sayılı Kanunun 33. maddesi uyarınca yüksek lisans ve doktora eğitimi için Amerika'ya gönderildiğini, ancak üniversite yönetim kurulunun 18.12.1996 tarihli kararıyla ülkeye geri çağrıldığını, davalının 14.11.2001 tarihinde üniversite ile ilişiğinin kesildiğini belirterek
+70.771,97 ABD Doları ve 9.939.833.000 TL eğitim giderinin sarf tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, mahkemece davanın kısmen kabulüne karar verilmiştir.
+Dava, zorunlu hizmet karşılığı olan kurum alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 08.07.2006 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 5535 Sayılı "Bazı Kamu Alacaklarının Tahsil ve Terkinine İlişkin Yasa"nın 2. maddesi ile 2547 Sayılı Yüksek Öğretim Yasasına eklenen Geçici 53. madde hükmü ile 25.02.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6111 sayılı “Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel ... Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun”un Geçici 4. maddesi hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 06.11.2012 gününde oybirliğiyle karar verildi.
