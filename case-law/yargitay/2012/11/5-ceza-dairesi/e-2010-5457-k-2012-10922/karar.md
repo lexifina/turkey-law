@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2010/5457 E. , 2012/10922 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suçları 5237 sayılı TCK'nın 53/1-d maddesindeki yetkinin kötüye kullanılması suretiyle işleyen sanıklar hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince bu bentteki hak ve yetkilerin kullanılmasının yasaklanmasına karar verilmesi gerektiği gözetilmeden sadece, "kooperatif yöneticisi ve denetçisi olmaktan yasaklanmalarına" karar verilmesi, 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek şekilde ve somut gerekçeler de gösterilmek suretiyle ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması zorunluluğuna uyulmayarak, olayın oluş biçimine ve dosya içeriğine uygun olmayan gerekçelerle, sanıkların eylemlerine karşılık hak ve orantılılık kuralları gözetilmeden temel cezanın asgari hadden belirlenmesi; aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanıkların ... Köyü Tarımsal Kalkınma Kooperatifi Yönetim Kurulu üyeleri oldukları, kooperatif parasını zimmetlerine geçirdikleri iddiasıyla yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 16/12/2008 gün ve 2008/146-235 sayılı Kararına göre mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda, 5237 sayılı TCK'nın 55/2. maddesi uyarınca
+zimmetin maddi konusunu oluşturan değerlerin karşılığının müsaderesine karar verilemeceğinin gözetilmemesi,
+Kanuna aykırı ve sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "sanıkların zimmetinde görülen 135.871,47 TL karşılığını oluşturan mal varlığı değerlerinin müsaderesine" şeklindeki cümlenin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 06/11/2012 tarihinde oybirliğiyle karar verildi.
