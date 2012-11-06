@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/9698 E. , 2012/23132 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Müze görevlilerinin 05/01/2007 ve 18/01/2007 tarihli raporları ile ... ili, ...ilçesi, ... köyü, 131 parsel sayılı, suç tarihinden sonra Aydın Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 24/01/2007 tarih ve 660 sayılı kararı ile 1. derece arkeolojik sit alanı sınırlarına dahil edilen taşınmaz üzerinde yapılan kanalizasyon çalışmaları sırasında bir duvarın ortaya çıktığı, üniversite görevlileri tarafından suça konu yerde kazı yapılarak bir mekan ve taban mozaiğinin bulunduğu, kanalizasyon çalışması bittikten sonra tarihi mekanın üzerinin izinsiz olarak kapatıldığı hususlarının tespit edildiği, dava konusu yerde kanalizasyon işinin Belediye tarafından ihale ile Kaya İnşaat isimli şirkete yaptırıldığı ve sanığın bu şirkette inşaat mühendisi olarak görevli olduğu, kanalizasyon çalışmaları sırasında çıkan duvarın müze görevlilerine sanık tarafından haber verildiği gibi bu bildirim üzerine başlayan kazı çalışmalarına sanığın işçileri ile takviyede bulunduğu hususlarının dosya kapsamı ve tanık anlatımları ile sabit olduğu, sanığın suça konu eserin üzerinin kendisi tarafından kapatılmadığına dair savunmasının aksine bir delilin de mevcut bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı, sanığın üzerine atılı suçları işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 06/11/2012 tarihinde oybirliğiyle karar verildi.
