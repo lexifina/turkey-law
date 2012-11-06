@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/8200 E. , 2012/21508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi davacı ve davalı şirketler vekillerince verilen dilekçeler ile istenilmiş, davacı vekilincede temyiz dilekçesinde duruşma isteminde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen 06.11.2012 günü temyiz eden davacı vekili ile davalı ... İnş. Taah. Turizm San. ve Tic. Aş vekilinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden temyiz eden ... .... ve Tic.Ltd. vekili ile aleyhine temyiz olunan davalı ... vekilinin yokluklarında duruşmaya başlanarak davacı ve davalı ... İnş. Taah. Turizm San. ve Tic. Aş vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+1-Dava konusu taşınmazın 1386 m2'lik kısmının kamulaştırılmasına ilişkin belgeler (kamu yararı kararı, Kıymet Taktir Komisyonu raporu, varsa tebligat, kamulaştırma bedeleninin bloke edildiğine dair belge, kamulaştırma bedeli ödenmiş ise buna ilişkin belge, v.s.) Karayolları Genel Müdürlüğünden getirtilerek,
+2-Davacı tarafından; ... ve ... Kaynaklar Bakanlığı Maden İşleri Genel Müdürlüğü tarafından oluşturulan teknik heyetin 16.12.2010 tarihli ve 4173 sayılı makam olurlarıyla mahalinde yapılan inceleme sonucu 337 parselin hammadde üretim sahası ve izin belgesi dışında olduğu tespit edilerek davalı ... İnş. Taah. San. Ltd. şirketi hakkında 15.000,00-TL para cezası kesildiği, ve buna ilişkin itirazın da ... Sulh Ceza Mahkemesinde reddedildiği ileri sürüldüğünden varsa buna ilişkin belgeler ... ve ... Kaynaklar Bakanlığı Maden İşleri Genel Müdürlüğünden istenilerek,
+3-Dava konusu taşınmazın kamulaştırılan kısmına ilişkin (davacı ve davalı ... tarafından) açılmış bir bedel artırım davası bulunup bulunmadığı tespit edilerek, varsa dava dosyası dosya içerisine konularak,
+Alınacak cevaplarla birlikte dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2012 gününde oybirliğiyle karar verildi.
