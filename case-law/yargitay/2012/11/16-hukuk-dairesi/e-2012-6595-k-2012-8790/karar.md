@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/6595 E. , 2012/8790 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 3. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya gönderilmekle Dairemizce yapılan inceleme sonunda 17.10.2011 tarihli karar ile mahkeme hükmünün onanmasına karar verilmiş, bu karara karşı Yargıtay C.Başsavcılığının 29.12.2011 tarihli itirazı üzerine, Ceza Genel Kurulunun 10.07.2012 tarih ve 2011/893 Esas, 2012/683 sayılı kararı ile 6352 sayılı yasanın 99 ve 101. maddeleri uyarınca itirazın Dairemizce değerlendirilmesi için dosya yeniden gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz konusunda inceleme yapılabilmesi için dosyayı temyiz eden Avukat ...'a 05.02.2010 tarihli yetki belgesi veren Avukat ...'ın dosya içerisinde vekaletinin bulunmaması nedeniyle varsa Avukat ...'ın müştekinin vekaletini üstlendiğine dair temyiz tarihi olan 14.04.2010 tarihinden önceki tarihi içeren vekaletname örneğinin temini ile temyiz incelemesi yapılmak üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay C. Başsavcılığına tevdiine, 06.11.2012 gününde oybirliğiyle karar verildi.
