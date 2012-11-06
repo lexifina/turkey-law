@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/1617 E. , 2012/7623 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 89 ve 90 parsel sayılı sırasıyla; 7.505,66 m2 ve 2.353,54 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacılar ... ve ...; miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece davanın kabulüne dava konusu taşınmazların eşit paylarla davacılar ... ve ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 06.11.2012 gününde oybirliği ile karar verildi.
