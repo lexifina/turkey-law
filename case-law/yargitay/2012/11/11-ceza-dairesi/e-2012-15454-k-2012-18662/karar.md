@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15454 E. , 2012/18662 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Suça konu senetlerde, ilk düzenlendiği anda tanzim tarihlerinin bulunmaması nedeniyle özel belge niteliğinde olduklarından, sanığın eyleminin suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 79. maddesi delaletiyle 503/1. maddesindeki dolandırıcılık suçunu oluşturduğundan, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.08.2002 tarihinden hüküm tarihine kadar gerçekleştiği gözetilerek kamu davasının düşürülmesi yerine, duruşmaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 06.11.2012 gününde oybirliğiyle karar verildi.
