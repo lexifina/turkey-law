@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/6614 E. , 2012/8800 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'nın beraatine karar verilmiş, hüküm şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya gönderilmekle Dairemizce yapılan inceleme sonunda 17.10.2011 tarihli karar ile mahkeme hükmünün onanmasına karar verilmiş, bu karara karşı Yargıtay C.Başsavcılığının 03.12.2011 tarihli itirazı üzerine, Ceza Genel Kurulunun 10.07.2012 tarih ve 2011/655 Esas, 2012/466 sayılı kararı ile 6352 sayılı yasanın 99 ve 101. maddeleri uyarınca itirazın Dairemizce değerlendirilmesi için dosya yeniden gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak;
+GEREĞİ GÖRÜŞÜLDÜ:
+Temyize esas konularda inceleme yapılabilmesi için şikayetin dayanağı olan ... 5. İcra Müdürlüğünün 2007/8949 Esas sayılı takip dosyasında ödeme emrinin borçlu şirkete tebliğine ilişkin tebligat parçasının (dosya içerisinde iade edilen tebligat parçası var) dosya içerisinde bulunmaması karşısında ödeme emrinin borçlu şirkete tebliğine ilişkin tebligat parçalarının tamamının ön ve arka yüzleri okunacak şekilde örneklerinin dosya içerisine konulmasının sağlanmasını müteakip temyiz incelemesi yapılmak üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine, 06.11.2012 gününde oybirliğiyle karar verildi.
