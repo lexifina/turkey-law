@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/6698 E. , 2012/8836 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 4. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya gönderilmekle Dairemizce yapılan inceleme sonunda 01.11.2011 tarihli karar ile mahkeme hükmünün onanmasına karar verilmiş, bu karara karşı Yargıtay C.Başsavcılığının 26.12.2011 tarihli itirazı üzerine, Ceza Genel Kurulunun 10.07.2012 tarih ve 2011/830 Esas, 2012/626 sayılı kararı ile 6352 sayılı yasanın 99 ve 101. maddeleri uyarınca itirazın Dairemizce değerlendirilmesi için dosya yeniden gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Temyize esas konularda inceleme yapılabilmesi için şikayete dayanarak yapılan İstanbul 2. İcra Müdürlüğünün 2010/29529 Esas sayılı icra takip dosyasının aslının veya onaylı örneğinin dosya içerisinde bulunması gerekmektedir. Anılan eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yargıtay C.Başsavcılığına tevdiine, 06.11.2012 gününde oybirliği ile karar verildi.
