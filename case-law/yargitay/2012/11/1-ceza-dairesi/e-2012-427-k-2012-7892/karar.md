@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/427 E. , 2012/7892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+1-Oluşa ve dosya içeriğine göre; maktulün sanıklara hakaret etmesinden ibaret olan ve haksız tahrik oluşturan eylemi nedeniyle 12 yıldan 18 yıla kadar hapis cezası öngören TCK.nun 29. Maddesinin uygulanması sırasında, alt ve üst sınırlar arasında, üst sınırdan bir ceza yerine, tahrikin düzeyinin belirlenmesinde yanılgıya düşülerek yazılı biçimde 15 yıl hapis cezasına hükmetmek suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın kasten ...'i öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, sanık ... müdafiinin meşru savunmaya, sübuta, haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanıklara verilen ceza miktarları ile tutuklu kaldıkları süreler dikkate alınarak sanıklar müdafiilerinin tahliye taleplerinin REDDİNE, 06/11/2012 gününde oybirliği ile karar verildi.
