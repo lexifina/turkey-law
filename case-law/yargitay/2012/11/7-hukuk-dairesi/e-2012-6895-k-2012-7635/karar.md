@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6895 E. , 2012/7635 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 18.06.2012 gün ve 2011/3829-2012/4749 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesini davacı ..., Pl. Amb ve Bil. Dan.Malz San. İç. ve Dış. Tic. Ltd. Şti. istemekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 06.11.2012 gününde oybirliği ile karar verildi.
