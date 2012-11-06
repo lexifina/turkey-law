@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/14420 E. , 2012/20448 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 486-904
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyarak ilamında belirtildiği şekilde isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı ile davalılar ..., ... Tur. Taş. San. Tic. Ltd. Şti., ..., ..., ... Avukatları tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Yargılama giderlerinden sayılan ve Hukuk Muhakemeleri Kanununun 323, Avukatlık Kanununun 169 ve Avukatlık Ücret Tarifesinin 1. maddelerinde düzenlenen, ancak müstakil bir varlığı olmayan ve ait olduğu davanın konusunu teşkil eden hak ve alacağa sıkı sıkıya bağlı bulunan avukatlık ücretinin; haksız çıkan tarafa yükletilmesi gerekir. Zira, haksız davranışta bulunan bir kimsenin, bu haksız davranışının bütün sonuçlarından sorumlu tutulması hukukun genel kurallarındandır. Hukuk Muhakemeleri Kanununun, yargılama giderlerinin haksız çıkan tarafa yükletilmesine ilişkin 326. maddesi bu ilkeye dayanmaktadır. Hukuk Muhakemeleri Kanununun 297. maddesi uyarınca hükmün, taraflara yönelik olarak kurulması gerekirken, Avukatlık Kanununun; avukatla iş sahibi arasındaki iç ilişkiyi düzenleyen 164/son maddesine yanlış anlam verilerek, taraflar lehine hükmolunması gereken avukatlık ücretinin; yazılı şekilde davacı ve davalı vekillerine verilmesine karar verilmesi,
+2-Açıldığı tarihteki mevzuat hükümlerine uygun olan davanın, yasal dayanağını oluşturan düzenlemenin, yargılama sürecindeki yasa değişikliğiyle ortadan kalkması nedeniyle kısmen reddinde, tarafların sorumluluğu bulunmadığı halde; her davanın açıldığı tarihteki koşullara göre değerlendirileceği yönündeki usul kuralından hareketle davacının, davada haksız çıkan taraf olarak nitelenip vekalet ücretiyle sorumluluğuna hükmedilmiş olması,
+3-27.06.1956 gün ve 2/14 Sayılı Yargıtay İçtihadı Birleştirme Kararında da açıkça belirtildiği üzere davacıya karşı birlikte sorumlu bulunan birden çok gerçek ve tüzel kişi aleyhine açılan bir davanın, davalılar için müşterek bir sebepten dolayı rddedilmesi halinde, reddedilen miktar gözetilerek tek vekalet ücreti taktir edilmesi gerekirken yazılı şekilde her davalı için ayrı ayrı vekalet ücreti taktir edilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyize dair hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının davacı Kurum yararına vekalet ücreti takdirine ilişkin 3 numaralı bendinde yer alan “vekili” ibaresinin silinerek hüküm fıkrasından çıkarılmasına,
+Davalılar yaranına vekalet ücreti takdirine ilişkin 4,5,6,7,8 numaralı bentlerin silinerek hüküm fıkrasından çıkarılmasına,
+Masraflara ilişkin bendin 9 olan numarasının silinerek 4 numarasının yazılmasına ve kararın bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılar ..., ... Tur.Taş.Teks.San. ve Tic.Ltd.Şti.,..., ... ve ...'dan alınmasına, 06.11.2012 gününde oybirliği ile karar verildi.
