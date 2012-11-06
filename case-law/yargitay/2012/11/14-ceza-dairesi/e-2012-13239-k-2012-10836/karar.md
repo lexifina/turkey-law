@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13239 E. , 2012/10836 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Afyonkarahisar 4. Asliye Ceza Mahkemesinden verilen 25.09.2008 gün ve 2007/124 Esas, 2008/328 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 24.12.2008 tarihinde tebliğ olunan hükmü, CMUK.nın 310. maddesinin 1. fıkrasında öngörülen ve tebliğden başlayan bir haftalık süreden sonra 10.12.2010 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, süresinden sonra vaki temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 06.11.1012 tarihinde oybirliğiyle karar verildi.
