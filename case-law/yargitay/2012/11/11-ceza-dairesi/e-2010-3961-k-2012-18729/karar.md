@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/3961 E. , 2012/18729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahkemece, tekerrüre esas sabıkası bulunan sanık hakkında, 5237 sayılı TCK'nun 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamış; sanığa tayin olunan hapis cezasının yasal sonucu olan hak yoksunluklarına ilişkin 5237 sayılı TCK'nun 53. maddesinin 1. fıkrasının a ve d bendleri uygulanmış, bu maddenin b, c ve e bendlerinde yer alan hakların da aynı maddenin 2 ve 3. fıkraları nazara alınarak uygulanması gerektiği dikkate alınmamışsa da, bunun infaz aşamasında gözetilmesi; gerekçeli karar başlığında yanlış yazılan sanığın TC kimlik numarasının nüfus kayıt örneğine göre düzeltilmesi, 5271 sayılı CMK'nun 232/2-d bendi gereği gerekçeli karar başlığında yazılması gereken sanığın gözaltında kaldığı tarih ve sürenin mahallinde yazılması mümkün görülmüştür.
+Suç tarihinden önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle hakkında 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231. maddesinde düzenlenen "hükmün açıklanmasının geri bırakılması" kararı verilmesi mümkün bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle verilen mahkumiyet hükmünün istem gibi ONANMASINA, 06.11.2012 gününde oybirliği ile karar verildi.
