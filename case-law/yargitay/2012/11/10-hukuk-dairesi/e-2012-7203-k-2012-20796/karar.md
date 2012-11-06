@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2012/7203 E. , 2012/20796 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+No :86-731
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kabulüne karar verilmiştir
+Hükmün, davalı kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin aşağıdaki bend dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 02.03.1994 doğumlu olup, 22.01.2010-02.03.2010 tarihleri arasında geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespitini istemiştir. Mahkemece davacının 22.01.2010-01.03.2010 tarihinde davacının davalı işyerine kesintisiz çalıştığının tespitine karar verilmesinde bir isabetsizlik bulunmamaktadır.
+Ancak 5510 sayılı Kanununun 38/2. maddesindeki “Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” biçimindeki düzenleme dikkate alındığında ve davacının 02.03.1994 doğumlu olması karşısında, 5510 sayılı Kanununun 38/2. maddesi hükmüne göre sigortalılık başlangıç tarihi olarak 18 yaşın ikmal edildiği 02.03.2012 tarihi kabul edilmeli, 22.01.2010-01.03.2010 döneminde primi ödenen süre malullük, yaşlılık, ölüm sigortası yönünden prim ödeme gün sayısına dahil edilmelidir. Aksi biçimde ve yazılı şekilde tesis edilen karar usul ve yasaya aykırı görülmüştür.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Yasasının geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Yasasının 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle; hükmün, (1) nolu bendinde yer alan “22.01.2010-01.03.2010 tarihleri arasında davacının davalı işyerinde kesintisiz olarak çalıştığının tespitine" ifadesi silinerek, yerine, " davacının sigortalılık başlangıç tarihinin 02.03.2012 olduğuna, 22.01.2010-01.03.2010 dönemine ait primlerin, prim ödeme gün sayısına dahil edilmesine" ibaresinin yazılmasına, kısa kararın ve gerekçenin bu şekilde düzeltilmesine ve kararın bu biçimiyle DÜZELTİLEREK ONANMASINA, 06.11.2012 gününde oybirliğiyle karar verildi.
