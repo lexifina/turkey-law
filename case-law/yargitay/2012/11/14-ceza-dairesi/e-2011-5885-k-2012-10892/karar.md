@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/5885 E. , 2012/10892 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Konya 8. Asliye Ceza Mahkemesinden verilen 30.10.2007 gün ve 2006/239 Esas, 2007/842 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve Sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... ve Sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.11.2012 tarihinde oybirliğiyle karar verildi.
