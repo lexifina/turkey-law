@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/19702 E. , 2012/22778 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki alacak davasına dair ... Asliye Hukuk Mahkemesinden verilen 20/12/2011 günlü ve 2009/396 E.- 2011/534 K. sayılı hükmün Onanması hakkında dairece verilen 22/05/2012 günlü ve 2012/8827 E. sayılı ilama karşı davalı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1- Davalı vekili, mahkemece verilen hükmü 28/03/2012 havale tarihli dilekçesi ile temyiz etmiş ve temyiz incelemesinin duruşmalı olarak yapılmasını istemiş ise de; dosyanın duruşma yapılmaksızın incelendiği anlaşılmaktadır.Bu nedenle, HUMK.'nun 440.maddesi gereğince davalı tarafın karar düzeltme talebinin kabulü ile Dairemizin 22/05/2012 gün ve 2012/8827 E.- 2012/12978 K.sayılı onama kararının kaldırılmasına, ... Asliye Hukuk Mahkemesinin 2009/396 E.- 2011/534 K.sayılı dosyasının temyiz incelemesinin duruşmalı olarak yapılmasına ve duruşma gününün 22/01/2013 günü saat 10:30'a bırakılmasına,
+2- İş bu kararın ve duruşma gününün taraflara tebliğine, 06/11/2012 gününde oybirliğiyle karar verildi.
