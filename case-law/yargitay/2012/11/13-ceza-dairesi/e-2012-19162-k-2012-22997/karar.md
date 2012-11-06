@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2012/19162 E. , 2012/22997 K.
+
+"İçtihat Metni"Yankesicilik suretiyle hırsızlık suçundan sanık ...'ın, 765 sayılı Türk Ceza Kanunu'nun 492/7 ve 522. maddeleri uyarınca 8 ay hapis cezası ile cezalandırılmasına dair ... 24. Asliye Ceza Mahkemesinin 24/06/2011 tarihli ve 2007/272 esas. 2011/417 sayılı kararına karşı Adalet Bakanlığının 23.07.2012 tarih ve 2012/12272/43646 sayılı Kanun Yararına Bozma isteminde bulunulduğundan bu işe ait dava dosyasının Yargıtay Cumhuriyet Başsavcılığının 31.07.2012 tarih ve 2012/200693 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAME;
+Dosya kapsamına göre, kayden 15/03/1987 doğumlu olup suçun işlendiği 10/03/2005 tarihinde 18 yaşını ikmâl etmediği anlaşılan sanık hakkında tayin olunan cezadan, 765 sayılı Türk Ceza Kanununun 55/3. maddesi gereğince indirim yapılmamasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olduğu anlaşılmış olmakla,
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ;
+İncelenen dosya içeriğine göre kanun yararına bozmaya atfen düzenlenen ihbarname içeriği yerinde bulunduğundan ... 24. Asliye Ceza Mahkemesinin 24.06.2011 tarih ve 2007/272 esas ve 2011/417 karar sayılı kararının 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+Bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi, Mahkemenin takdiri ve “Tekriri Muhakeme Yasağı” da dikkate alınarak, kanun yararına bozma istemi yerinde görülerek Mahkeme kararının hüküm kısmına “...8 ay hapis cezası ile cezalandırılmasına,” ibâresinden sonra gelmek üzere,
+“Sanığın suç tarihinde 15-18 yaş grubunda bulunması nedeniyle 765 sayılı TCK'nın 55/3. madde ve fıkrası uyarınca hakkında verilen cezasından takdiren 1/3 oranında indirim yapılarak, sanığın neticeten 5 ay 10 gün hapis cezası ile cezalandırılmasına,
+647 sayılı CİK'in 4/2. madde ve fıkrasının âmir hükmü uyarınca sanık hakkında hükmedilen kısa süreli hapis cezasının, suç tarihi ve mahkemenin takdiri göz önüne alınarak günlüğü 12 TL'ndan 1.920,00 TL adli para cezasına ÇEVRİLMESİNE,
+Sanık hakkında verilen adli para cezalarının, kanun yararına bozma olağanüstü kanunyolunun niteliğine, adli para cezalarının miktarına, sanığın sosyal ve ekonomik durumuna göre, 647 sayılı CİK'in 5. maddesi uyarınca biribirini takip eden birer ay ara ile 24 eşit taksitte sanıktan TAHSİLİNE,” ibâresinin mahkeme kararına İLÂVESİNE,
+Mahkeme kararındaki DİĞER HUSUSLARIN AYNEN YERİNDE BIRAKILMASINA,
+Dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 06.11.2012 gününde oy birliğiyle karar verildi.
