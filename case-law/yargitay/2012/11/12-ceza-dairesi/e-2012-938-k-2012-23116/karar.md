@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/938 E. , 2012/23116 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 51, 50/3. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlenmiş olup, ehliyetin yabancı ülkeden alınmış olmasının 5237 sayılı TCK'nın 53/6. maddesinin uygulanmasına engel teşkil etmeyeceği gözetilmeden, “Sanığın ehliyeti yurt dışından alındığından” bahisle, sürücü belgesinin süreli olarak geri alınmamasına karar verilmiş ise de, ayrıca takdirin de bu yönde olduğu belirtildiğinden, bu husus bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin hükme esas alınan raporun hatalı olduğuna, sanığın kusurunun bulunmadığına, cezanın ertelenmesinden sonra denetim süresine hükmolunmasının yasaya aykırı olduğuna ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında sanığa hükmolunan hapis cezasının etrelenmesine karar verildikten sonra, uygulanan Türk Ceza Kanunu maddesinin “51/3,6,7,8” yerine “50/3,6,7,8” olarak gösterilmesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA , ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan,
+hükmün 5. bendinin 2,3 ve 4. paragraflarında yer alan “50/3,50/6,50/7,50/8” maddeleri ibarelerinin “51/3,51/6,51/7,51/8” maddeleri şeklinde düzeltilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 06.11.2012 tarihinde oybirliğiyle karar verildi.
