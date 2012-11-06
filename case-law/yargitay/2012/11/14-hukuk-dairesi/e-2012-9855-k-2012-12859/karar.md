@@ -1,0 +1,26 @@
+14. Hukuk Dairesi 2012/9855 E. , 2012/12859 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 24.06.2009 gününde verilen dilekçe ile elatmanın önlenmesi istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 29.11.2011 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 06.11.2012 günü için yapılan tebligat üzerine temyiz eden davacı vekilleri Av. ... ve Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Davacı, kadim meralarına davalının yayla evi yapmak yoluyla elattığını ileri sürerek, elatmanın önlenmesini ve yayla evlerinin kal’ini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Dava, meraya elatmanın önlenmesi ve kal istemlerine ilişkindir.
+Mera, bir veya birden fazla köy veya kasaba halkına bağımsız veya birlikte tahsis edilmiş ya da kadimden beri hayvan otlatmak amacıyla kullanılan, hak sahiplerinin üzerinde intifa hakkı olan arazi parçasıdır. Devletin hüküm ve tasarrufu altında olan mera, yaylak ve kışlaklar özel mülkiyete geçirilemez, amacı dışında kullanılamaz, zamanaşımı uygulanamaz, sınırları daraltılamaz. (4342 sayılı Mera Kanunu m.3,4)
+
+31.05.1965 tarihli ve 4/2 sayılı Yargıtay İçtihadı Birleştirme Kararı ile “...tek başına bir köye ait bulunan mera, yaylak ve kışlakların tümünün veya bir parçasının bir başka köy sınırı içine alınmış olması halinde, sınır değişikliğinin ikinci köye bir yararlanma hakkı sağlamayacağı ve ilk köyün eskiden olduğu gibi bu yerlerden tek başına yararlanacağı” öngörülmüş olup, bu karar 4342 sayılı Mera Kanununun 29. maddesi ile de yasa hükmü haline gelmiştir. Böylece, bir köy ya da belediye sınırları içinde kalan mera, yaylak ve kışlaklar üzerinde bir başka köy veya belediyenin de intifa hakkı olabileceği kabul edilmiş, idari sınırların aidiyetin belirlenmesinde önemi olmadığı vurgulanmıştır. İdari sınırlar sadece yetkili mahkemenin saptanmasında önem arz eder.
+Meraya elatmanın önlenmesi davası, kadim yararlanma hakkı olan köy veya belediye tüzel kişiliği ya da taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle ... tarafından açılabilir.
+Mera, yaylak ve kışlak davalarında, tahsise ya da kadim kullanma hakkına dayanılabilir. Tahsise dayanıldığında, dayanak belgelerin, ayrıca karşı tarafın savunmasında ileri sürdükleri kayıtların tüm geldileri ile birlikte merciinden getirtilmesi, kadimlik iddiası varsa bu hususun araştırılması, gerektiğinde köyün kuruluş tarihinin ... Bakanlığından sorulması ve köyün kadim ya da muhdes olup olmadığının saptanması gerekir.
+Keşifte dinlenecek yerel bilirkişi ve tanıkların çekişmeli mera veya yayla ile herhangi bir yararlanma ilişkisi bulunmayan, yansız anlatımda bulunabilecek, yöreyi iyi bilen ve çevre köy ya da kasabalarda yaşayan yaşlı kişilerden seçilmesi gerekir.
+Mahkemece yapılacak keşifte; tahsise dayanılıyorsa tahsis kayıtlarının yerel bilirkişi ve tanıklar aracılığı ile uygulanması, dava konusu yeri kapsayıp kapsamadığının belirlenmesi, taşınmazın mera olmadığı iddiasının bulunması halinde varsa çevre taşınmazlara ait kayıtlar da uygulanarak dava konusu yeri ne şekilde okuduğunun çevre taşınmazlarla toprak yapısı kıyaslanarak uzman bilirkişiler aracılığı ile uyuşmazlığa konu yerin ve niteliğinin saptanması gerekir.
+Kadimlik iddiasında ise, yerel bilirkişi ve tanıklara taşınmazın kim tarafından ve ne şekilde kullanıldığı ve sınırları sorularak sonuca gidilmelidir.
+Somut uyuşmazlıkta, davacı, doğusu, ... Köyü sınırı,... tarlası, ...; batısı, sıra tarlalardan kuzeye doğru uzanan hat; kuzeyi, davacıya ait tarlalar ve ...; güneyi, ... ile çevrili tahmini 922 dönüm kadim meralarına davalının yayla evi yapmak yoluyla elattığından elatmanın önlenmesi ile kal
+
+isteminde bulunmuştur. Davalı, 27.04.1936 günlü ve 440 sayılı il idare kurulu kararı ile ...’nın 1/3 payı kendisine diğer payları ise dava dışı köylere tahsis edildiğinden meraların kendilerine ait olduğunu savunmuştur. Anılan tahsis kararı bir krokiye bağlı değildir. Ayrıca, ... Valiliği’nin 15.07.1976 tarihli yazısında, davalının tahsisinin 1946 yılına kadar geçerli olacağı belirtilmiştir. Ayrıca, keşif sırasında dinlenen mahalli bilirkişiler, dava konusu taşınmazın 1972 yılına kadar davacının kullanımında bulunduğunu davacı tanıkları ise dava konusu yerin ...olmadığını ifade etmişlerdir. Bilirkişi raporlarında dava konusu taşınmazda davacıya ait yayla evleri işaretlenmiştir. Tüm bu kanıtlardan dava konusu taşınmazın davacının kadim merası olduğu anlaşılmaktadır.
+Mahkemece, yapılan bu saptamalar uyarınca davanın kabulü gerekirken reddine karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 900TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, peşin harcın istek halinde yatırana iadesine 06.11.2012 tarihinde oybirliği ile karar verildi.
