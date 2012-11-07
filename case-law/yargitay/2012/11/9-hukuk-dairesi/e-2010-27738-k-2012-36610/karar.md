@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2010/27738 E. , 2012/36610 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem ve ihbar tazminatı, fazla mesai ile maaş ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Her ne kadar mahkemece eksik temyiz harcı ve temyiz posta giderinin 7 günlük kesin süreli muhtıranın tebliğine rağmen tamamlanmadığı gerekçesiyle 19.04.2010 tarihli ek karar ile kararın temyiz edilmemiş sayılmasına karar verilmiş ise de;
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’432. madde yollaması ile aynı yasanın 426/D maddesi gereğince işlem yapılması ve 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432-426/F), temyiz defterine kaydı yapılmayan(HUMK. 432-426/C) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 432-426/D) kararlar kesinleşmiş olur.
+Davalı vekilinin süresinde temyiz dilekçesi vermesine rağmen temyiz giderlerini karşılamaması sebebiyle mahkemece muhtıra çıkarıldığı, muhtıranın eksik temyiz giderinin dosyaya yatırılması gerektiği ibaresiyle usulüne aykırı olarak düzenlendiği görülmüştür. Yargıtay Hukuk Genel Kurulu 2007/9-272 E. 2007/282 K. 03.02.2011 tarihli kararında da belirtildiği üzere çıkartılan muhtırada eksik giderin, belirtilen süre içerisinde “mahkeme veznesine” yatırılması değil, yer belirtilmeksizin “yatırmasının-getirmesinin” istenilmesi halinde Yasanın aradığı biçimde ihtar yapıldığı kabul edilemez. Gerçekleşen bu durum karşısında anılan muhtıra geçersizdir. Bu durumda, hükmün temyiz edilmemiş sayılmasının koşulu olarak düzenlenen halin somut olayda gerçekleşmediği kabul edilmektedir. Nitekim eksik temyiz karar harcının ve giderlerinin sonradan dosyaya yatırıldığı makbuzlardan anlaşılmaktadır. Bu nedenle hatalı olan temyiz isteminin reddi kararı kaldırılarak yapılan inceleme sonucunda;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 07.11.2012 tarihinde oybirliği ile karar verildi.
