@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11321 E. , 2012/16118 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin icra takibine konu çek yaprağını kaybettiğini, söz konusu çek yağrağındaki keşideci imzasının müvekkiline ait olmadığını ileri sürerek müvekkilinin borçlu olmadığının tespitine, icra takibinin iptaline ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili bankanın kullanılan kredinin teminatı olarak ciro yolu ile devraldığı çekteki keşideci imzasının sıhhatini kontrol etme yükümlülüğünün bulunmadığını, davacı tarafından söz konusu çek ile ilgili olarak TTK'nın 711. maddesi uyarınca verilmiş bir ödemeden men talimatı bulunmadığını, müvekkilinin senedi iyiniyetli olarak iktisap ettiğini ileri sürerek davanın reddi ile %40 kötü niyet tazminatı verilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen İstanbul Adli Tıp Kurumu Başkanlığı'nın 18.01.2012 tarihli raporuna göre inceleme konusu 30.08.2006 keşide tarihli ve 160.000,00 TL. bedelli çekte davacıya atfen atılan keşideci imzasının davacının eli ürünü olmadığı, bu nedenle söz konusu çekten dolayı sorumlu tutulamayacağı gerekçesiyle davanın kabulü ile icra takip dosyasının dayanağı 30.08.2006 tarihli ve 160.000,00 TL. bedelli çekten dolayı davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm temlik alan davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.11.2012 gününde oybirliğiyle karar verildi.
