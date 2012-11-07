@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10532 E. , 2012/10936 K.
+
+"İçtihat Metni"İhkak-ı hak ve tehdit suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye (İstanbul 49.Asliye) Ceza Mahkemesinin 17/12/2009 gün ve 2004/494 E. 2009/2188 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
