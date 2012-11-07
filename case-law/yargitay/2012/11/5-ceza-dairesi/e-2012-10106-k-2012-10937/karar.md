@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10106 E. , 2012/10937 K.
+
+"İçtihat Metni"Tehdit ve 6136 sayılı Kanuna aykırılık suçlarından sanık ...'nün yapılan yargılanması sırasında; Anamur Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Anamur Asliye Ceza Mahkemesinin 30/11/2011 gün ve 2011/173 E. 2011/538 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
