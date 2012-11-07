@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2009/7686 E. , 2012/19582 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+1-09.05.2006 günlü son oturuma katılan Cumhuriyet Savcısına önceki oturumda başka Cumhuriyet Savcısı tarafından verilen esas hakkındaki mütalaaya katılıp katılmadığı ve ekleyeceği husus bulunup bulunmadığı sorulmadan, hüküm kurulması suretiyle 5271 sayılı CMK’nın 216. maddesine aykırı davranılması,
+
+2- Oluş, olaydan hemen sonra ifadeleri alınan, mağdur ... ile olay tanıkları ..., ... ve ...'ın beyanları ve dosya içeriğine göre; sanıklar ..., ..., ... ve yargılama aşamasında ölen ...'nın, el ve işbirliği içinde mağdur ... dan, tehdit yoluyla para almak için, 05.06.1998 yılında gece 02.30 sıralarında, ölen sanık ... ile sanık ...'ın, kapı zilini çalıp, dışarı çağırdıkları mağdurdan maddi durumunun iyi olduğu gerekçesiyle ''bir milyar TL'' istedikleri, mağdurun "siz sarhoşsunuz, şimdi gidin yarın konuşalım'' dediği, 09.06.1998 yılında, gece vakti, 03.00 sıralarında balkonda oturan mağdura hitaben ... ve ...'ın, ''işyerini yakacağım, seni alnından vuracağım'' şeklinde sözler söyledikleri, 10.06.1998 yılında gündüz vakti, mağdur ...'in, işyerinde olay tanıkları ... ve ...la oturdukları esnada, sanıklar ... ve ...'un içeri girip, sanık ...'in mağdura, ... ve ...ın daha önceden istedikleri paradan bahsederek ''Dediklerini niye yapmıyorsun, sen neden para vermiyorsun'' demesi üzerine, olay tanıkları ve mağdur tarafından sanıklar ... ve ...'ın işyerinden dışarı çıkarıldıkları, aynı gün, 10.06.1998 yılında 17.00 sıralarında, el ve işbirliği içinde sanık ...'ın, elinde bulunan tabanca ile mağdurun işyerinin camına ateş edip kırdığı, olay yerindeki diğer sanıklar, ..., ..., ... ve haklarında zamanaşımı nedeniyle ortadan kaldırma kararı verilip, elinde av tüfeği bulunan ... ile ... ve kimliği belirsiz, 20-25 kişilik grubun ellerinde bulunan molotof kokteyli, taş ve sopalarla,10.06.1998 tarihli olay yeri inceleme ve tespit tutaklarına göre; mağdurun, işyerindeki camında mermi giriş delikleri açıp, camlarını ve aracının ön camını kırmak suretiyle zarar vermeleri şeklinde gerçekleşen olayda; sanıklar ..., ..., ...'un eyleminin, yağmaya teşebbüs suçunu oluşturduğu gözetilmeden, delillerin takdirinde yanılgıya düşülerek, yerinde ve yasal olmayan gerekçeyle yazılı biçimde sanıkların beraatlerine karar verilmesi,
+
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle kısmen isteme uygun BOZULMASINA, 07.11.2012 tarihinde oybirliği ile karar verildi.
