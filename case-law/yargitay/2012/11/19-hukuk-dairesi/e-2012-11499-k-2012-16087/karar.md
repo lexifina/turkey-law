@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11499 E. , 2012/16087 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, mal satışından kaynaklanan faturalara dayalı alacağın tahsili için girişilen icra takibine yönelik itirazın haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, icra takibine konu edilen alacağın bir kısmının çeklerle bir kısmının posta havalesi ile bakiye borcunda fatura içeriği mikser ayıplı çıktığı için davacıya iade edilerek ve yenisinin imali için 5.928 TL.lik malzemenin davacıya teslimi yolu ile ödendiğini, 02.02.2009 tarihli, 1.274,40 TL. bedelli faturanın ise müvekkili ile hiçbir ilgisinin bulunmadığını belirterek davanın reddi ile %40 kötü niyet tazminatının davacıdan tahsilini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde davalının kendi aleyhine delil teşkil etme özelliği taşıyan ticari defterlerinde 18.833,90 TL davacıya borcun göründüğü, davacı defterlerinin de bu bakiyeyi teyid ettiği, davalının savunmaya konu ödemeleri kanıtlayamadığı gerekçeleri ile davanın kısmen kabulüne, takibin 18.833,90 TL üzerinden bu miktara takip tarihinden itibaren avans faizi yürütülmek suretiyle devamına, fazla istemin reddine, hükmolunan miktarın %40’ı oranındaki inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalı yanın ticari defterlerinde kayıtlı olduğu borcu ödediği savunmasını usulüne uygun delillerle kanıtlayamamış olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.11.2012 gününde oybirliğiyle karar verildi.
