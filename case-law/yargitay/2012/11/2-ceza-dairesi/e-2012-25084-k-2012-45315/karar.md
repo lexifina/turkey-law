@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2012/25084 E. , 2012/45315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında suç tarihinin 16.05.1999 yerine, 10.05.1999 olarak yazılması mahallinde düzeltilebilir yazım hatası olarak görülmüştür.
+01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 7/2 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Yasanın 9/3.maddeleriyle Yargıtay İçtihadı Birleştirme Kurulu’nun 23.02.1938 günlü 1937/23–1938/9 sayılı, Yargıtay Ceza Genel Kurulu’nun 25.05.1999 günlü 133/142 sayılı kararları ışığında, somut olayla ilgili sanığın eylemine uyan 765 sayılı TCK’nun 493/1, 102/3 ve 104/2.maddeleriyle 5237 sayılı TCK’nın aynı suça uyan 142/1-b, 116/2-4, 151/1, 66/1-e, 67/4.maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanık yararına olması ve suçun işlendiği 16.05.1999 tarihinden inceleme tarihine kadar 5237 sayılı TCK’nın 66/1-e ve 67/4.maddelerinde öngörülen 12 yıllık dava zamanaşımı süresinin geçmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK’nın 223/8.maddesi gereğince DÜŞÜRÜLMESİNE, 07.11.2012 tarihinde oybirliğiyle karar verildi.
