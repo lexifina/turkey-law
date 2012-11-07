@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/3603 E. , 2012/7691 K.
+
+"İçtihat Metni" Dava konusu muhdesatların üzerinde bulunduğu 269 ada 1124 parsel sayılı taşınmaz maliklerinden ... payı üzerine konulan haciz şerhlerine ilişkin belgelerin ve varsa icra dosyalarının aslının veya onaylı örneklerinin ilgili merciinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.11.2012 gününde oybirliği ile karar verildi.
