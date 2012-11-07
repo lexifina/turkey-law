@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10616 E. , 2012/10946 K.
+
+"İçtihat Metni"Tehdit, güveni kötüye kullanma ve 6136 sayılı Kanuna aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çankırı 2. Asliye Ceza Mahkemesiyle Çankırı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı 2. Asliye Ceza Mahkemesinin 08/02/2012 gün ve 2011/116 E. 2012/55 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
