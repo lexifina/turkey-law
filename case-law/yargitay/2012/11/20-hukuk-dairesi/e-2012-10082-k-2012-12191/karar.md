@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2012/10082 E. , 2012/12191 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında . köyü, 152 ada 2 parsel sayılı 3328 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle bademlik niteliğiyle davalı adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin tespit gibi tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir. Dava, kadastro tespitine itiraza ilişkindir.Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1970 yılında seri bazda yapılıp kesinleşen orman kadastrosu ile daha sonra 1990 yılında yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman kadastro sınırı dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/11/2012 gününde oy birliği ile karar verildi.
