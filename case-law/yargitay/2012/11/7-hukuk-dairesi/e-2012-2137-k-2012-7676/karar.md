@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2137 E. , 2012/7676 K.
+
+"İçtihat Metni" 1-Mahkeme ilamında müdahil olarak 47. sırada adı geçen ...'a ait vekaletname dosya arasında bulunmamaktadır. O halde; vekili olarak adı geçen Avukat ... ...'dan sorularak vekaletnamenin dosyaya ibrazı istenilmeli, aksi halde adı geçene 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği ile temyiz süresinin beklenilmesi,
+2-Davaya konu, iptali istenen mirasçılık belgesine ilişkin İzmir 3.Sulh Hukuk Mahkemesinin 2003/904 esas sayılı dava dosyasının Mahkemesinden,
+3-İptali istenen mirasçılık belgesine esas alındığı bildirilen murisin kızı ... (Muharreme)'e hakkında düzenlenen 1949 tarihli mirasçılık belgesinin bulunduğu yerden getirtilerek dosyaya konulması, dosyanın bizzat Mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.11.2012 gününde oybirliği ile karar verildi.
