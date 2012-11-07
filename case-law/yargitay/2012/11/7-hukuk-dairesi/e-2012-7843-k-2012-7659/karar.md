@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7843 E. , 2012/7659 K.
+
+"İçtihat Metni" Taraflar arasında görülen ortaklığın giderilmesine dair Karasu Sulh Hukuk Mahkemesinin 2004/79 Esas sayılı dosyasının incelenmesinde, davalılar ..., ... ve ...'ın karar başlığında vekili olarak gösterilen Av....'yü vekillikten azlettikleri anlaşıldığna göre adı geçenlerin aleyhine olarak verilen hükmün Av. ...'ye tebliği geçerli değildir.
+O halde davalılar ..., ... ve ...'a aleyhlerindeki hükmün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği ile temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.11.2012 gününde oybirliği ile karar verildi.
