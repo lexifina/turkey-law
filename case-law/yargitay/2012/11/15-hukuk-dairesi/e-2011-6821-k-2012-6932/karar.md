@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2011/6821 E. , 2012/6932 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ...ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, sözleşmenin feshi ile ödenen iş bedelinin iadesi istemiyle açılmış, mahkemece davanın kabulüne dair verilen karar davalı-yüklenici tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle sözleşme feshedilerek ödenen iş bedelinin iadesine karar verildiğinden davacı-iş sahibi yedinde olan 2 adet torbalama makinesinin davalı-yükleniciye iade edileceğinin tabiî bulunmasına göre, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece hüküm altına alınan miktara 09.07.2010 tarihinden itibaren faiz yürütülmüştür. Davacı iş sahibi tarafından davalıya gönderilen 06.07.2010 tarihli iadeli taahhütlü mektup davalıya 09.07.2010 tarihinde tebliğ edilmiş, ihtarda ödenen bedelin 10 gün içinde iadesi istenmiştir. Temerrüd ihtarın tebliğ tarihine 10 gün eklenmesi ile 20.07.2010 tarihinde oluştuğu halde ihtarla tanınan 10 günlük süre nazara alınmadan, alacağa 09.07.2010 tarihinden itibaren faiz yürütülmesi doğru olmamış, kararın bu yönünden bozulması gerekmiş ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 Sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 Sayılı HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca yerel mahkeme kararının hüküm fıkrası 1. bendi ilk satırında yer alan “09.07.2010” tarihinin hüküm fıkrasından çıkarılmasına, yerine “20.07.2010” tarihinin yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 900,00 TL duruşma vekâlet ücretinin davacıdan alınarak davalıya verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 07.11.2012 gününde oybirliğiyle karar verildi.
