@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10703 E. , 2012/10969 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmak ve sahtecilik suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesiyle Gebze 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 05/03/2012 gün ve 2012/152 E. 2012/95 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
