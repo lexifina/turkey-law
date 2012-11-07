@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2012/18038 E. , 2012/21733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12.maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın husumet yokluğu nedeniyle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 2942 sayılı Kamulaştırma Kanununun 12.maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dava; ... ve Tabii Kaynaklar Bakanlığının yapmış olduğu Baraj kamulaştırması sonucu, taşınmazın bulunduğu bölgede yerleşme düzeninin bozulması nedeniyle sosyal ve ekonomik yönden yararlanma olanaklarının kalmadığı iddiası ile açıldığından, husumetin davalı ... ve Tabii Kaynaklar Bakanlığına yöneltilmesi doğrudur.
+Bu nedenle dava konusu taşınmazın arsa mı veya arazi niteliğinde mi olduğu belirlendikten sonra, Kamulaştırma Kanununun 15. maddesi uyarınca oluşturulacak bilirkişi heyetiyle birlikte mahallinde keşif yapılarak, ... Bakanlığınca yapılan baraj inşası için yapılan kamulaştırma sonunda, kamulaştırma sahasına mücavir alanda kaldığı iddia edilen taşınmazın çevrenin sosyal, ekonomik veya yerleşme düzeninin bozulması nedeniyle ekonomik yönden yararlanılmasında herhangi bir kısıtlanma olup olmadığı, kısıtlanma var ise; bu nedenle taşınmazın tespit edilen değerinde meydana gelecek değer azalması oranı belirlenerek, bu hususta alınacak rapor doğrultusunda karar verilmesi gerekirken, yazılı gerekçelerle davanın husumetten reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07.11.2012 gününde oybirliğiyle karar verildi.
