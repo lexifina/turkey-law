@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10566 E. , 2012/10987 K.
+
+"İçtihat Metni"Kaçakçılık ve bozulmuş veya değiştirilmiş gıda ticareti suçlarından sanık ...'ın yapılan yargılanması sırasında; Hakkari Ağır Ceza Mahkemesiyle Şemdinli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şemdinli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hakkari Ağır Ceza Mahkemesinin 06/12/2011 gün ve 2011/201 E. 2011/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
