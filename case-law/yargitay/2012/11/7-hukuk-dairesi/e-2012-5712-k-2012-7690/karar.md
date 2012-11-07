@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/5712 E. , 2012/7690 K.
+
+"İçtihat Metni" Dava konusu muhdesatın üzerinde bulunduğu 118 ada 29 parsel sayılı taşınmazdaki 12.11.2002 tarih 3815, 11.03.2008 tarih 2308 ve 29.04.2008 tarih 4092 yevmiye sayılı işlemler ile varsa önceki günlü işlemlere ait akit tablolarının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.11.2012 gününde oybirliği ile karar verildi.
