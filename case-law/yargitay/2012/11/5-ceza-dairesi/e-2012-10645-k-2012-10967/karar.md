@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10645 E. , 2012/10967 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İzmir 3. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 17/02/2012 gün ve 2012/68 E. 2012/31 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
