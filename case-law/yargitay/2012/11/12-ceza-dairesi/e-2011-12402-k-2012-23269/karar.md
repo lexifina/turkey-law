@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2011/12402 E. , 2012/23269 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Her ne kadar gerekçeli karar hakim tarafından imzalanmamış ise de, kısa kararla gerekçeli kararın hüküm kısmında bir farklılık bulunmaması, kararın zabıt katibi tarafından imzalanmış, kısa kararın da aynı hakim tarafından imzalanmış olup, sahteliğinin iddia edilmemiş olması ve gerekçeli kararın dosyadaki haliyle UYAP ortamında kayıtlı olması karşısında, imza eksikliğinin mahallinde giderilmesi mümkün görülmüş, bu konuda bozma isteyen tebliğnamedeki 2 nolu görüşe iştirak edilmemiş; keza, gerekçeli karar başlığında CMK'nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiş, asli kusurlu olarak kazaya sebebiyet veren sanık hakkında temel ceza tayin edilirken asgari hadden uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye ve beraatine hükmedilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesinde taksit aralığının gösterilmemesi suretiyle TCK'nın 52/4. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 6. Paragrafında yer alan "10 eşit" ibaresinden önce gelmek üzere "aylık taksitler halinde" ibarelerinin eklenerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07.11.2012 tarihinde oybirliğiyle karar verildi.
