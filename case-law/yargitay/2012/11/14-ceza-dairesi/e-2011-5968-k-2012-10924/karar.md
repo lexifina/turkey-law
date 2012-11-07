@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/5968 E. , 2012/10924 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun bırakma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Balıkesir 2. Asliye Ceza Mahkemesinden verilen 14.12.2007 gün ve 2006/804 Esas, 2007/1231 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar müdafiin duruşmalı inceleme taleplerinin, sanıklara tayin olunan cezanın miktarı nazara alınarak 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nın 318. maddesi uyarınca reddiyle incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07.11.2012 tarihinde oybirliğiyle karar verildi.
