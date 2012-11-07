@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10670 E. , 2012/10990 K.
+
+"İçtihat Metni"Görevi kötüye kullanma, sahtecilik, resmi belgenin düzenlenmesi sırasında yalan beyan suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 13/02/2012 gün ve 2012/80 E. 2012/55 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
