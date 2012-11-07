@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/14610 E. , 2012/10911 K.
+
+"İçtihat Metni" Kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve kişiyi hürriyetinden yoksun kılma suçundan ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Akyazı Asliye Ceza Mahkemesinden verilen 02.05.2007 gün ve 2006/365 Esas, 2007/245 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin incelenmesinde,
+Mağdurun soyut beyanları dışında sanıkların üzerlerine atılı suçu işlediğini gösteren inkara yönelik savunmalarının aksine kesin ve inandırıcı herhangi bir kanıtın bulunmaması karşısında sanıkların beraatine karar verilmesi gerekirken yazılı şekilde mahkûmiyetlerine hükmedilmesi,
+Sanık ... hakkında kasten yaralama suçundan kurulan hükmün incelenmesine gelince,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 07.11.2012 tarihinde oybirliğiyle karar verildi.
