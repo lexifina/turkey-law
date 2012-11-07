@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10134 E. , 2012/10943 K.
+
+"İçtihat Metni"Şantaj ve tehdit suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Isparta 2. Asliye Ceza Mahkemesiyle Isparta Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Isparta Ağır Ceza Mahkemesinin itiraz üzerine verdiği 02/07/2012 gün ve 2012/942 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 2. Asliye Ceza Mahkemesinin 19/06/2012 gün ve 2011/200 E. 2012/532 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
