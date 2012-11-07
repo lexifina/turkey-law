@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10104 E. , 2012/10976 K.
+
+"İçtihat Metni"Tehdit, hakaret, kasten yaralama ve genel güvenliği kasten tehlikeye düşürme suçlarından sanık ...'in yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle Mut Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mut Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 16/03/2012 gün ve 2012/88 E. 2012/89 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
