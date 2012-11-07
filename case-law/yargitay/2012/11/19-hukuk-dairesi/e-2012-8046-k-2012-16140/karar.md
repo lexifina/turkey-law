@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/8046 E. , 2012/16140 K.
+
+"İçtihat Metni"Davacı .... ve Dış Tic. A.Ş vek. Av..ile davalı . Tüketim Gıda İnş. Nak. Tur. Tekstil San. ve Tic. Ltd. Şti. aralarındaki itirazın iptali davası hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 17.11.2011 gün ve 312-693 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R -
+1) Hükmü temyiz eden davalı vekili tarafından Harçlar Kanununa göre nisbi temyiz harcı yatırılması gerekirken, maktu temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK'un 434/3. maddesi uyarınca işlem yapılması,2) Eksik harç tamamlanır ise; heyetçe incelenmesine gerek görülen ... 2. İcra Müdürlüğünün 2008/5255 sayılı takip dosyasında davalı borçluya çıkarılan ödeme emri tebliğ evrakının aslının veya arkalı önlü tasdikli bir suretinin eklendikten sonra yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.11.2012 gününde oybirliğiyle karar verildi.
