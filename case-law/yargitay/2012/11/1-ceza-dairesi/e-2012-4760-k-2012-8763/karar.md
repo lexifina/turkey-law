@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2012/4760 E. , 2012/8763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme, bu suça yardım, 6136 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ...: TCY.nın 82/1-a, 29, 62, 53, 58. maddeleri uyarınca 16 yıl 8 ay hapis cezası.
+6136 sayılı Yasanın 13/1, TCY.nın 62, 53, 58. maddeleri uyarınca 1 yıl 8 ay hapis ve 375 TL adli para cezası.
+Sanık ...:
+TCY.nın 82/1-a, 39, 29, 62, 53, 58. maddeleri uyarınca 8 yıl 4 ay hapis cezası.
+Sanık ...:
+TCY.nın 82/1-a, 39, 62, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'nin tasarlayarak insan öldürme ve 6136 sayılı Yasaya aykırılık suçları ile sanıklar ... ve ...'ın tasarlayarak insan öldürmeye yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, sanıklar ... ve ... yönünden tahrike ve takdire, sanık ... yönünden takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiinin bir sebebe dayanmayan, sanık ... müdafiinin sübuta, vasfa, tahrikin varlığına, cezanın fazla olduğuna vesaireye ilişen, müdahiller vekilinin tahrikin bulunmadığına, 62. Maddenin uygulanamayacağına, cezanın az olduğuna, sanıklar ... ve ... hakkında 37. maddenin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık ...'nin tasarlayarak insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerde, tekerrüre esas alınan ilam uyarınca sanığın, 765 sayılı TCK.nun 416/son, 80, 59/2. maddeleri uyarınca 5 ay 25 gün hapis ve 430/2, 59/2. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına karar verildiği, 5237 sayılı TCK.nun 103. maddesi, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 2007/5-253-52 sayılı kararı uyarınca aynı Yasanın 26/2. maddesi ve 06.12.2006 tarih ve 5560 sayılı Yasa ile değişik 5237 sayılı TCK.nun 234/3. maddesi nazara alınarak sanığın tekerrüre esas alınan ilamdaki mahkumiyetin suç olmaktan çıkarıldığı anlaşılmakla, sanık hakkında 5237 sayılı TCK.nun 58. maddesi uyarınca tekerrür hükümlerinin uygulanması bozmayı gerektirmekte ise de bu husus yeniden yargılamayı gerektirmediğinden, "5237 sayılı TCK.nun 58. maddesinin uygulanmasına" ilişkin hükümlerin hüküm fıkrasından çıkarılmasına karar verilmesi suretiyle CMUK.nun 322. maddesiyle tanınan yetkiye dayanılarak DÜZELTİLEN, kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ...'ın tahliye talebinin REDDİNE, 28/11/2012 gününde oybirliği ile karar verildi.
