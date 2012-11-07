@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10564 E. , 2012/10954 K.
+
+"İçtihat Metni"Sahtecilik, suç delillerini yok etme ve suçluyu kayırma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Besni Asliye Ceza Mahkemesiyle Adıyaman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Besni Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 29/03/2011 gün ve 2010/180 E. 2011/72 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
