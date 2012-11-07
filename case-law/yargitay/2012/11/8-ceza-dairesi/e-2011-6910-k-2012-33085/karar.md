@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2011/6910 E. , 2012/33085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, genel güveliği tehlikeye sokacak şekilde silahla ateş etme ve mala zarar verme
+HÜKÜM : 5237 sayılı Yasanın 31/1, 5271 sayılı Yasanın 223/4-b madde ve fıkraları uyarınca ceza verilmesine yer olmadığına
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen 6136 sayılı Yasaya muhalefet etmek, mala zarar verme ve genel güvenliğin kasten tehlikeye sokulması suçlarının yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihi olan 04.03.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), adli emanetin 2005/25 sırasında kayıtlı boş kovanların TCK.nun 36. maddesi gereğince müsaderesine, 07.11.2012 gününde oybirliğiyle karar verildi.
