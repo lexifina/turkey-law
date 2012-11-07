@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/3495 E. , 2012/18910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik, resmi belgenin düzenlenmesinde yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+I- Resmi evrakta sahtecilik suçundan kurulan mahkumiyet hükmüne ilişkin temyiz isteminin incelenmesinde;
+Hükmolunan ceza miktarı itibari ile 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi ile azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Yalan beyanda bulunmak suçundan kurulan mahkumiyet hükmüne ilişkin temyiz isteminin incelenmesine gelince;
+Suç tarihinin, sanığın kendi resmi ile Karşıyaka Nüfus Müdürlüğüne müracaat ederek kendini Şeyhmus Mahmutoğlu olarak tanıtıp yalan beyanda bulunduğu tarih olan 25.10.2004 olarak kabulü ile yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgenin düzenlenmesinde yalan beyanda bulunmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.10.2004 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 07.11.2012 gününde oybirliği ile karar verildi.
