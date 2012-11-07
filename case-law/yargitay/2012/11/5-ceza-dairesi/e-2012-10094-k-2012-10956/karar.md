@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10094 E. , 2012/10956 K.
+
+"İçtihat Metni"Vergi Usul Kanununa aykırılık suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Büyükçekmece 2. Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 2. Asliye Ceza Mahkemesinin 14/02/2012 gün ve 2010/893 E. 2012/188 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
