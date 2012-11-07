@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/12329 E. , 2012/17588 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 04/12/2009 gün ve 2006/85-2009/261 sayılı kararı bozan Daire’nin 19/04/2012 gün ve 2010/15361-2012/6385 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirkete ait ATV logolu televizyon ile KİSS FM logolu radyo yayınlarında müvekkilinin temsil ettiği yorumcu sanatçıların yorumlarını izinsiz ve hak bedeli ödemeden kullandığını, davalı şirketin izinsiz olarak kullandığı müzik yayınından büyük yarar sağladığını ve 5846 sayılı FSEK hükümlerini ihlal ettiğini, 2000-2001-2002 yılı mali hak bedeli olarak davalı şirketin müvekkiline ödemesi gereken bedelin 252.000 USD olduğunu ileri sürerek, davacı birlik üyelerinin icralarını izinsiz ve mali hak bedeli ödemeden kullanımının FSEK’na aykırı olduğunun ve haksız olduğunun tespitine, davalının mali haklara tecavüzün ref’ine ve men’ine, mali hak bedeli ve ilave 3 katı tazminatın fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 20.000 USD’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı defi ile birlikte istenen tazminatın fahiş olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 07/11/2012 tarihinde oybirliğiyle karar verildi.
