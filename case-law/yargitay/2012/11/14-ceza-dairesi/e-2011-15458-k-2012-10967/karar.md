@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15458 E. , 2012/10967 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Ereğli (...) 1. Asliye Ceza Mahkemesinden verilen 01.05.2008 gün ve 2007/375 Esas, 2008/219 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kayden 05.02.1993 doğumlu olup, kovuşturma evresinde istinabe yoluyla dinlendiği 16.04.2008 tarihinde 16 yaş içerisinde bulunan mağdurenin, zorunlu vekil huzurunda sanıklar hakkında şikâyetçi olmadığını beyan etmesi karşısında, hükmü temyize ... bulunmayan vekilinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 07.11.2012 tarihinde oybirliğiyle karar verildi.
