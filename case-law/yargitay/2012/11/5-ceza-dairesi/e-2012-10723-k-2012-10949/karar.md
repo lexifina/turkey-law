@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10723 E. , 2012/10949 K.
+
+"İçtihat Metni"Sahtecilik, hırsızlık ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Ankara 6. Ağır Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, eylemde sahte olarak düzenlenmiş trafik tescil şube müdürlüğüne ait ruhsatın kullanıldığının iddia edilmesine göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 17/04/2012 gün ve 2012/144 E. 2012/94 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2012 tarihinde oybirliğiyle karar verildi.
