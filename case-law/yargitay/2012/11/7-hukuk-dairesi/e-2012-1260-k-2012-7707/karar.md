@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1260 E. , 2012/7707 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Yargıtay 1.Hukuk Dairesi'nin 03.06.2003 tarih, 2003/5152 Esas, 2003/6693 Karar sayılı bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacılar ... ve ...'nin temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 4,00 TL harcın hükmü temyiz eden davacılardan ayrı ayrı alınmasına, 08.11.2012 gününde oybirliği ile karar verildi.
