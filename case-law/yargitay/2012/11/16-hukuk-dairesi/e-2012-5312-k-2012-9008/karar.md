@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5312 E. , 2012/9008 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Manavpınarı Köyü çalışma alanı içerisinde bulunan 119 ada 27 parsel sayılı 5563,10 metrekare yüzölçümündeki tarla niteliğindeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve parsel üzerindeki iki katlı kargir evin 1964 doğumlu ... oğlu ...'ın kullanımında olup halen kendisine ait olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., beyanlar hanesindeki şerhte 1964 olan doğum tarihinin 1967 olarak düzeltilmesi ayrıca taşınmazın niteliğinin de fındıklık olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesine, parsel üzerindeki iki katlı ev ve fındık ağaçlarının 1967 doğumlu ... oğlu ...'ın kullanımında olup halen kendisine ait olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 08.11.2012 gününde oybirliği ile karar verildi.
