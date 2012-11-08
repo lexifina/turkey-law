@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6173 E. , 2012/11053 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Vize Asliye Ceza Mahkemesinden verilen 13.02.2008 gün ve 2006/125 Esas, 2008/5 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii, katılan vekili ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçta kullanılan ... plakalı sanık ...'a ait otomobilin müsaderesi konusunda mahkemesince duruşma açılarak zamanaşımı süresi içinde bir karar verilmesi mümkün görülmüştür.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafii, katılan vekili ve O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 08.11.2012 tarihinde oybirliğiyle karar verildi.
