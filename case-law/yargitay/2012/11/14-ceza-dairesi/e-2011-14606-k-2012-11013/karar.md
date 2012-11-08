@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14606 E. , 2012/11013 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'ın yapılan yargılaması sonunda; tehdit eyleminin kişiyi hürriyetinden yoksun kılma suçunu oluşturduğunun kabulüyle bu ve atılı diğer suçtan mahkûmiyetine dair İnegöl 1. Asliye Ceza Mahkemesinden verilen 25.04.2007 gün ve 2007/123 Esas, 2007/402 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.11.2012 tarihinde oybirliğiyle karar verildi.
