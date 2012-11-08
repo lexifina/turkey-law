@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/2759 E. , 2012/23378 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62, 51/1, 51/3 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafi ve katılanın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Afyon Kocatepe Üniversitesi Adli Tıp Ana Bilim Dalı Başkanlığınca hazırlanan 20.10.2008 tarihli adli raporda mağdur ...'in hayati tehlike geçirecek şekilde yaralandığının belirtilmesine karşın sanık hakkında belirlenen temel cezada TCK'nın 89/2-e maddesi gereğince arttırım yapılmayarak eksik ceza tayini,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümden TCK.'nın 62.maddenin uygulanmasına ilişkin 2.fıkranın çıkarılarak yerine “Mağdurun yaralanmasının yaşamını tehlikeye soktuğu anlaşılmakla, sanığa verilen cezanın 5237 sayılı TCK.nın 89/2-e maddesi gereğince yarı oranında artırılarak 4 ay 15 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA, Sanığın fiilden sonraki ve yargılama sürecindeki gözlemlenen davranışları, cezanın sanığın üzerindeki olası etkileri bir arada değerlendirilerek verilen cezadan TCK ‘nın 62/1. maddesi uyarınca ve takdiren 1/6 oranında indirim yapılarak sanığın 3 AY 22 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA,” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.11.2012 tarihinde oybirliğiyle karar verildi.
