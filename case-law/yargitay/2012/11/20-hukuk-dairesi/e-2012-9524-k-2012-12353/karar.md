@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/9524 E. , 2012/12353 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Dairenin 04.5.2011 tarihli geri çevirme kararında belirtilen eksiklikler tam olarak giderilmemiştir. Bu nedenle;
+Çekişmeli taşınmazların bulunduğu yöreye ait en eski tarihli ve dava tarihinden 15- 20 yıl öncesine ait memleket haritası ile bu memleket haritalarının yapımında esas alınan hava fotoğrafları bulundukları yerlerden getirtildikten sonra getirtilen tahdit haritası, memleket haritası ve hava fotoğrafı ile dava dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritalarının ve hava fotoğraflarının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazların konumunu ... parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterecekleri ayrıca hava fotoğrafları stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazların niteliğinin bu belgelerde ne şekilde görüldüğünü belirtir, bundan ayrı kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 8 ya da 10 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları 1/5000 ölçekli kadastro paftası üzerinde ayrı renkli kalemlerle gösterir şekilde müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 08.11.2012 günü oybirliği ile karar verildi.
