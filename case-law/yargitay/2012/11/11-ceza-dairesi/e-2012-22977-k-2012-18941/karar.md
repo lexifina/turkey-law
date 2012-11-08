@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/22977 E. , 2012/18941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+29.12.2011 gün ve 28157 sayılı Resmi Gazete'de yayımlanan ve yayımlanmasından başlayarak altı ay sonra yürürlüğe giren Anayasa Mahkemesinin 20.10.2011 gün ve 2011/54-142 sayılı kararı ile 6217 sayılı Yasanın 13. maddesi ile 492 sayılı Harçlar Kanunun “IV. Temyiz, istinaf ve itiraz harçları” kısmının “Yargıtay ceza dairelerine yapılacak temyiz başvurularında 40 TL” biçimindeki (b) fıkrasının Anayasa'ya aykırı olduğuna ve iptaline karar verilmiş olması nedeniyle sanığın süresinde yaptığı temyiz isteminin reddine ilişkin karar kaldırılarak yapılan incelemede gereği görüşüldü:
+Sanık hakkında yasal koşulları oluştuğu halde her bir takvim yılında zincirleme suç hükümlerinin uygulanması suretiyle eksik ceza tayini eleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nın 51/7. maddesinde “hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezasının kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir” şeklindeki yasal düzenlemeye aykırı olarak 2007 yılına ilişkin eylem nedeniyle kurulan hükümde “cezanın tamamının” infaz kurumunda çektirilmesine karar verilerek infazı kısıtlayacak şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında 2007 yılına ilişkin eylemden kurulan hükümdeki 51/7. maddesinin uygulanmasına ilişkin bölümde yer alan “cezanın tamamının” ibaresi çıkarılıp yerine “cezanın kısmen veya tamamen” denilmek suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan 2007 yılına ilişkin suçtan kurulan hükmün DÜZELTİLEREK diğer yıllardan kurulan hükümlerin DOĞRUDAN ONANMASINA, 08.11.2012 gününde oybirliğiyle karar verildi.
