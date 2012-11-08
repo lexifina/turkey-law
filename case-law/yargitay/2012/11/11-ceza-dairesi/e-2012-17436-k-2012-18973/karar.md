@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/17436 E. , 2012/18973 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Alacaklıyı zarara uğratmak için mevcudu eksiltmek
+HÜKÜM : Şikayet hakkının düşürülmesine dair
+
+Şikayetçi vekilinin 10.01.2011 tarihli dilekçesinde sanığın, Çankaya İlçesi, Kültür Mahallesi, 1077 ada, 33 parsel sayılı taşınmazdaki 15 nolu bağımsız bölümü, alacaklıyı zarara uğratmak kastıyla, 25.05.2010 tarih ve 8652 yevmiye numarası ile üçüncü kişi Serkan Kızılbayır'a sattığını bildirerek şikayetçi olduğu, mahkemece 15 nolu bağımsız bölümün 22/06/2007 tarihinde ...'a satıldığı gerekçesiyle şikayet hakkının düşürülmesine karar verildiği anlaşılmış ise de, 15.04.2011 tarihli Çankaya Tapu Sicil Müdürlüğünün yazısına göre sanık adına 16 nolu bağımsız bölümün bulunduğu, şikayet dilekçesinde 15 nolu bağımsız bölüm değil, 16 nolu bağımsız bölümün kastedildiği, bu taşınmazın da 25.05.2010 tarih ve 8652 yevmiye numarası ile noterden satıldığının anlaşılması karşısında şikayetin süresinde yapıldığının kabulü ile Çankaya İlçesi, Kültür Mahallesi, 1077 ada, 33 parsel sayılı taşınmazdaki 16 nolu bağımsız bölümdeki taşınmazın devrine ilişkin satış sözleşmesi getirtilip tüm deliller toplanarak sonucuna göre sanığın hukuki durumun takdiri yerine eksik araştırma ile şikayetin süresinde yapılmadığından şikayet hakkının düşürülmesine karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak istem gibi BOZULMASINA, 08.11.2012 gününde oybirliği ile karar verildi.
