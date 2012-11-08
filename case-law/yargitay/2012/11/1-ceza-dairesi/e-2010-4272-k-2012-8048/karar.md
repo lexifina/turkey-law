@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/4272 E. , 2012/8048 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+1- Sanığın, hedef gözeterek, mağdurun, yaşamsal önemi haiz göğüs ve karın bölgesine, iki kez bıçak darbesi ile vurarak mağdurun yere düşmesi sonucu, olay yerinden ayrıldığı, yaralama eyleminde; mağdurun, sol alt toraks ve batına nafiz delici kesici alet yaralamaları nedeniyle, diafragma tamiri yapıldığı, mide ön yüzünde primer tamiri yapıldığı ve toraks tüpü takıldığı, yaşamının tehlikeye girdiği olayda; zararın ağırlığı dikkate alındığında, 5237 Sayılı Yasanın 9 ila 15 yıl arasında hapis cezası öngören 35. Maddesinin uygulaması sırasında üst sınıra yakın bir ceza tayini yerine, 12 yıl olarak belirlenmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin,takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin, sübuta, delillerin takdirinde hata edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 08/11/2012 gününde oybirliği ile karar verildi.
