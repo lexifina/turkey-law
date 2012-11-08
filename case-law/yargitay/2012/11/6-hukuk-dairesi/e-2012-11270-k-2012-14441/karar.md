@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/11270 E. , 2012/14441 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazların taksiminin mümkün bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak davaya konu olan ve satışına karar verilen taşınırlar hakkında maktu harç alınması gerekirken satış bedeli üzerinden binde 9,9harç alınması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hükmün fıkrasına “satışına karar verilen ... plaka nolu ...marka traktör ile ekipmanları olan 2 adet römork, 1 adet ikili pulluk, 1 adet yedili dip kazan , 1 adet dörtlü pulluk, 1 adet 3lü pulluk, 1 adet kepçe, ve 1 adet tırmık hakkında 21.15 TL maktu harcın veraset ilamındaki oranlar dahiline taraflardan alınmasına ” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA, taşınmazların satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına ve taşınır mal için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 08/11/2012 tarihinde oybirliğiyle karar verildi.
