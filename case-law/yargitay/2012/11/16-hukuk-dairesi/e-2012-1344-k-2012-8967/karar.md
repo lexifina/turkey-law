@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/1344 E. , 2012/8967 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 08.12.2011 tarihli geri çevirme kararı eksiksiz olarak yerine getirilmemiştir. Bu nedenle; Dava konusu taşınmaza bitişik şekilde komşu olan 167 ada 16 parsel sayılı taşınmazın kadastro tutanağının edinme sütununda toprak tevzi komisyonunca 465 parsel olarak sınırlandırıldığı ve dağıtıma tabi tutulduğu, taşınmazın 3 nolu toprak tevzi haritasında yer aldığı belirtilmiş, yine kadastro sırasında aynı taşınmaza uygulanan tapu kaydının da 4753 ve 5618 sayılı Yasalara göre Hazine adına oluşan tapu kaydından geldiği belirlenmiştir. Bu bilgiler ışığında taşınmazın bulunduğu yerde toprak tevzi çalışması yapıldığı anlaşıldığından dava konusu taşınmaz ve komşu taşınmazlara ilişkin olarak toprak tevzi komisyonunca düzenlenen belirtmelik tutanağı, tablendikatif, toprak tevzi paftası, dağıtım cetveli ve diğer belgelerin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2012 gününde oybirliğiyle karar verildi.
