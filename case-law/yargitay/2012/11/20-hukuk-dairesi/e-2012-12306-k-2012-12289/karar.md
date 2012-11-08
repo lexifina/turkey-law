@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12306 E. , 2012/12289 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ilçesi, ... köyü 114 ada 4 parsel sayılı 2177,62 m² yüzölçümündeki taşınmaz, çayırlık niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalı adına tespit edilmiştir. Davacı Hazine, davalı yararına imar, ihya ve zilyetlikle taşınmaz edinme koşullarının oluşmadığını iddia ederek, tespitin iptali ile taşınmazın Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın REDDİNE, çekişmeli taşınmazın tespit gibi tesciline karar verlimiş, hüküm davacı Hazine tarafından temyiz edilmesi üzerine dairenin 09/11/2010 tarih ve 2010/11310 - 13935 sayılı ilâmıyla "Çekişmeli taşınmazın civarında orman bulunmasına rağmen orman; çekişmeli taşınmaz ve çevre taşınmazların otlak kullanıldığı mahalli bilirkişilerce belirtilmesine rağmen mera araştırılması yapılmadığı ve yapılan zilyetlik araştırmasının da yetersiz olduğu" gerekçesiyle bozulmuştur. Mahkemece bozma ilâmına uyulduktan sonra davanın KISMEN KABULÜNE KISMEN REDDİNE, çekişmeli taşınmazın kadastro tespitinin iptaline, fen bilirkişi rapor ve krokisinde (A) harfiyle işaretli 922,44 m² bölümün orman niteliğiyle Hazine, (B) harfiyle işaretli 1255,18 m² bölümün ise davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava; kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temziye konu (B) harfiyle işaretli bölüm orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/11/2012
+gününde oybirliği ile karar verildi.
