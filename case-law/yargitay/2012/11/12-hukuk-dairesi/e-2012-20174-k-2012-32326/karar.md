@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2012/20174 E. , 2012/32326 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 5. İcra Hukuk Mahkemesi
+TARİHİ : 10/04/2012
+NUMARASI : 2012/62-2012/309
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Yediemin ücretine ilişkin şikayetin temyiz incelenmesinde;
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin (REDDİNE),
+2- İhalenin feshi istemine ilişkin temyiz incelemesinde ise;
+İİK. nun 134/2.maddesi uyarınca “ihalenin feshini, Borçlar Kanununun 226 ncı maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler.” Aynı maddenin 6.fıkrasına göre ise; “ satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez.”
+Somut olayda ihalenin feshi istemi 7 günlük hak düşürücü süre geçtikten sonra yapılmıştır. Bu durumda istemin süre aşımı nedeniyle reddi yerine esasının incelenmesi doğru değil ise de sonuçta istem reddedildiğinden karar sonucu itibari ile doğrudur. Bu nedenle alacaklının sair temyiz itirazları yerinde değil ise de;
+İİK. nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Bu durumda şikayetçinin ihalenin feshi istemi süre aşımı nedeniyle ve işin esasına girilmeden reddedileceğinden aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının yukarıda iki nolu bentte yazılı sebeplerle kısmen kabulü ile; Bursa 5. İcra Hukuk Mahkemesinin 10.04.2012 tarih ve 2012/62 E, 2012/309 K. sayılı kararının hüküm bölümünün, %10 para cezasına ilişkin beşinci bendinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/11/2012 gününde oybirliğiyle karar verildi.
