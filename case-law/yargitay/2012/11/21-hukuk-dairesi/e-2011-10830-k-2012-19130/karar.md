@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2011/10830 E. , 2012/19130 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının aşağıdaki bentlerin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava 18.08.2008 tarihinde meydana gelen iş kazası sonucu 34 yaşında ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davacıların maddi ve maddi ve manevi tazminat istemlerinin kısmen kabulüne karar verilmiş ve bu karar süresinde davalı vekilince temyiz edilmiştir.
+Yerel Mahkemenin manevi tazminatın takdirine ilişkin kararı isabetlidir. Ancak maddi tazminatın belirlenmesinde hataya düşüldüğü görülmektedir.
+Mahkemece hükme esas alınan 14.03.2011 tarihli hesap bilirkişi raporunda pasif devre zararının asgari ücret esas alınmak suretiyle yapıldığı görülmektedir. Pasif devre zararının asgari ücretle yapılması gerektiği dairemizin yerleşmiş içtihatlarındandır. Bu hak sahiplerinin pasif devre zararı hesaplanırken asgari ücretin esas alınması yerindedir. Ancak anılan raporda ücretin netleştirilmesi sırasında asgari geçim indiriminin dikkate alınması hatalı olmuştur.
+Gerçekten 01.01.2008 tarihinden itibaren yürürlüğe giren 5615 sayılı yasanın 2.maddesiyle değişik 193 sayılı gelir vergisi kanununun Asgari geçim indirimi başlıklı 32.maddesine göre “Ücretin gerçek usûlde vergilendirilmesinde asgarî geçim indirimi uygulanır. Asgarî geçim indirimi; ücretin elde edildiği takvim yılı başında geçerli olan ve sanayi kesiminde çalışan 16 yaşından büyük işçiler için uygulanan asgarî ücretin yıllık brüt tutarının; mükellefin kendisi için % 50’si, çalışmayan ve herhangi bir geliri olmayan eşi için % 10’u, çocukların her biri için ayrı ayrı olmak üzere; ilk iki çocuk için % 7,5 diğer çocuklar için % 5’idir. Gelirin kısmî döneme ait olması halinde, ay kesirleri tam ay sayılmak suretiyle bu süreye isabet eden indirim tutarları esas alınır. Asgarî geçim indirimi, bu fıkraya göre belirlenen tutar ile 103 üncü maddedeki gelir vergisi tarifesinin birinci gelir dilimine uygulanan oranın çarpılmasıyla bulunan tutarın, hesaplanan vergiden mahsup edilmesi
+suretiyle uygulanır. Mahsup edilecek kısmın fazla olması halinde iade yapılmaz." Öte yandan, pasif devre de herhangi bir işte çalışılmasa bile, sigortalının salt yaşamsal faaliyetlerini sürdürmesinin ekonomik bir değer taşıması nedeniyle bundan yoksun kalan hak sahipleri bakımından bir zarar oluşacağı ve bu zararın karşılanması amacıyla pasif devre zararının hesaplanması gerektiği, bu zararın hesaplanması sırasında esas alınması gereken ücretin asgari ücret olduğu dairemizin giderek Yargıtay’ın yerleşmiş görüşlerindendir. Diğer bir deyişle pasif devre zararının hesaplanması sırasında esas alınan asgari ücret, bir çalışmanın karşılığı değil ekonomik bir değer taşıyan yaşamsal faaliyetlerin sürdürülmesinin karşılığıdır. Bu duruma göre ücretle fiilen çalışanlara uygulanmak için getirilen asgari geçim indiriminin, ücretli bir çalışmanın söz konusu olmadığı pasif devre zararının hesaplanması sırasında dikkate alınamayacağı açık ve seçiktir. Hal böyle olunca da asgari geçim indiriminin dikkate alınmak suretiyle belirlenen ücretle hak sahiplerinin zararlarının hesaplanmasının isabetsiz olduğu açıktır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine 08/11/2012 gününde oybirliğiyle karar verildi.
