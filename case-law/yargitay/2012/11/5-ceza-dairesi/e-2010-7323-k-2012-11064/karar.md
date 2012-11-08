@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2010/7323 E. , 2012/11064 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Sanıklar ... ve ... hakkında görevi kötüye kullanma eyleminden zamanaşımı nedeniyle davanın ortadan kaldırılmasına, sanık ... hakkında görevi kötüye kullanma eyleminden mahkümiyetine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Anayasa Mahkemesi'nin, 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı, iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 3842 ve 5219 sayılı Kanunlar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulu'nun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince sanık ... hakkında görevi kötüye kullanma suçundan tayin olunan cezanın miktarına göre kesin olan hükmün temyizi kabil olmadığından sanık müdafiin ve katılan vekilinin temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, sanıklar ... ve ... hakkında görevi kötüye kullanmaktan verilen ortadan kaldırma kararına yönelik katılan vekilinin temyizine hasren inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar hakkında açılan kamu davalarının 5271 sayılı CMK’nın 223/8. maddesi uyarınca zamanaşımı nedeniyle düşmesine karar verilmesi gerekirken, ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak hükümlerde yer alan "ortadan kaldırılmasına" ibaresinin çıkartılıp, yerine "düşmesine" yazılmak suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 08/11/2012 tarihinde oybirliğiyle karar verildi.
