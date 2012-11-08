@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/28174 E. , 2012/23376 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini taksirle tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 180/1, 62, 52, 53/6.maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle; sanığın temyiz isteminin kararın kesin olduğundan bahisle reddine ilişkin 13.01.2011 tarihli ek kararın kaldırılması suretiyle dosya incelenerek gereği düşünüldü:
+Sanık yönetimindeki kum yüklü kamyonla seyrederken olay yerinde kasadaki kumun üzerine serbest biçimde koymuş olduğu piknik tüpünün kasadan fırlayıp karşı yönden gelen katılan yönetimindeki kamyonetin ön kaputuna düşmesiyle maddi hasar meydana geldiği olayda, trafik güvenliğini taksirle tehlikeye sokma suçunun oluşmayacağı, 5237 sayılı TCK'nın 180. maddesinde düzenlenen, trafik güvenliğini taksirle tehlikeye sokma suçunda karayolu ulaşım araçlarına yer verilmediği, dolayısıyla karayolu üzerinde trafik güvenliğini tehlikeye sokma suçunun ancak kasten işlenebilen suçlardan olduğu ve bu suçun oluşabilmesi için aracın kasıt ya da olası kasıtla kişilerin hayat, sağlık ve malvarlığı açısından tehlike yaratacak bir şekilde sevk ve idare edilmesi gerektiği, suçun taksirle işlenen biçimine 5237 sayılı TCK'da yer verilmediği gibi, koşulları bulunduğu takdirde eylemin 2918 sayılı Karayolları Trafik Kanunu kapsamında değerlendirilebileceği anlaşılmakla, suçun kanuni tipine uymayan eylem nedeniyle sanığın beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.11.2012 tarihinde oybirliğiyle karar verildi.
