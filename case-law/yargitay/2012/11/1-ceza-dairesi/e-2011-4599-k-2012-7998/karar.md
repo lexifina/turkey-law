@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4599 E. , 2012/7998 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Dosya kapsamına göre; olay günü sanığın, eniştesi olan maktulün evinin önünde yüksek sesle müzik dinleyip alkol alarak kendisine aleni hakaretlerde bulunması nedeniyle av tüfeği ile tek el ateş ederek ölümüne sebebiyet verdiği olayda, tahrik oluşturan haksız söz ve eylemler nedeniyle, haksız tahrike ilişkin verilecek cezanın 12 yıldan 18 yıla kadar indirim öngören 5237 sayılı TCK.nun 29. maddesinin uygulanması sırasında, sanık lehine makul oranda indirim yapılması yerine, en üst hadden indirim yapılarak yazılı şekilde eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'nin kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, sanığa verilen cezanın miktarı ve tutuklulukta geçirdiği süre dikkate alınarak sanığın tahliye talebinin reddine, 08/11/2012 gününde oybirliği ile karar verildi.
