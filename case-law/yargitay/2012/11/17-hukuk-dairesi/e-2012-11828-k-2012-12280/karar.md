@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2012/11828 E. , 2012/12280 K.
+
+"İçtihat Metni"Davacı .... ile davalılar ..., ..., ... ve ... aralarındaki dava hakkında ....Asliye Hukuk Mahkemesinden verilen 10.05.2010 gün ve 2003/174 - 2010/196 sayılı hüküm dairemizin 18.04.2012 gün ve 2012/1901 – 2012/4843 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ile davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00'er TL para cezasının davacı ve davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna 8.11.2012 tarihinde oybirliğiyle karar verildi.
