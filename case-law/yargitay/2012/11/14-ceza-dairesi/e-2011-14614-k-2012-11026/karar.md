@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14614 E. , 2012/11026 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bigadiç Asliye Ceza Mahkemesinden verilen 09.10.2006 gün ve 2005/621 Esas, 2006/401 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ile sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün, O Yer Cumhuriyet Savcısının 13.10.2006 havale tarihli dilekçesi ile de temyiz edildiği, tebliğnamede bu temyiz talebi hakkında görüş bildirmediği anlaşıldığından, bu hususta ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.11.2012 tarihinde oybirliğiyle karar verildi.
