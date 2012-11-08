@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/2550 E. , 2012/7752 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, davalının kullandığı elektrik bedelini ödememesi üzerine aleyhine girişilen icra takibine itirazın iptali istemine ilişkindir.
+Mahkemece, davalının davacı kuruma 6111 Sayılı Yasa uyarınca başvurarak borcunu yeniden yapılandırdığı ve ilk taksidini ödediği, bu haliyle davanın konusuz kaldığı, ancak davalının yeniden yapılandırma başvurusunda bulunarak borcu ve davacının haklılık durumunu kabul etmiş olduğu gerekçesiyle yargılama giderleri ve vekalet ücretinin davalıdan tahsiline karar vermiştir.
+Davalı icra takibi sırasında gönderilen ödeme emri üzerine asıl alacağın bir bölümü ile ona göre hesaplanan gecikme faizi ve KDV'sine itiraz etmiştir. Yargılama sırasında yürürlüğe giren 6111 Sayılı Yasadan yararlanmak isteyen davalı 26.05.2011 tarihli dilekçesi ile “eldeki dava konusu borçlarını ihtirazi kayıtla, borcumuzun bulunmaması ve dava lehimize sonuçlanacağından” açıklamasını yaparak başvuruda bulunmuş ve başvuruya dayanarak taraflar arasında 27.6.2011 tarihli taksitlendirme protokolü yapılmıştır.
+Davalı ihtirazi kayıt ile yapılandırma talebinde bulunduğuna göre mahkemece işin esasına girilerek tarafların haklılık durumları belirlenip sonucu çerçevesinde karar verilmesi gerekirken; bu yön gözetilmeden eksik araştırma ve inceleme sonucu yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+SONUÇ; Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 8.11.2012 gününde oybirliği ile karar verildi.
