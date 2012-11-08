@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/5288 E. , 2012/7735 K.
+
+"İçtihat Metni" Davacı ...’ın hükümden sonra 3.5.2011 günü vefat ettiği dosya içeriği ile belirlendiğinden, 7.Hukuk Dairesinin 30.1.2012 tarih ve 2011/2582-2012/412 E.K. sayılı ilamının ... ve ... ... dışındaki mirasçıları ..., ..., Sezai ve ... ...’a 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, karar düzeltme sürelerinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE 08.11.2012 tarihinde oybirliği ile karar verildi.
