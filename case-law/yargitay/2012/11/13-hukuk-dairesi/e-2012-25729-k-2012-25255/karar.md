@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/25729 E. , 2012/25255 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı vekili dava dilekçesinde özetle; taraflar arasında düzenlenen satış sözleşmesi gereğince davalının taksitle ürün satın aldığını, sözleşmede belirlenen tarihlerde taksitleri ödememesi üzerine hakkında icra takibi yapıldığını, davalı tarafından borca ve yetkiye itiraz edildiğini, davalı tarafından ileri sürülen itirazın iptalini ve icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece, taraflar arasında 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında bir tüketici işleminin bulunmadığı, uyuşmazlığın çözümünde Borçlar Kanunu hükümlerinin uygulanması gerektiği ve davaya genel mahkemede bakılması gerektiğinden bahisle görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek
+veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Yine anılan yasanın 3/d maddesinde, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta taraflar arasındaki ilişkinin 4077 sayılı yasanın 6/A maddesi kapsamında kaldığı anlaşılmakta olup, itirazın iptali türünden davalara Tüketici Mahkemesi’nde bakılamayacağına ilişkin herhangi bir hüküm bulunmamaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece genel mahkemelerin görevli olduğu gerekçesiyle görevsizlik kararı verilmesi usul ve yasaya aykırı olup, kararın bozulmasını gerektirir.
+SONUÇ: Davacı tarafından temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, peşin alınan harcın istek halinde iadesine, peşin alınan harcın istek halinde iadesine, 8.11.2012 gününde oybirliğiyle karar verildi.
