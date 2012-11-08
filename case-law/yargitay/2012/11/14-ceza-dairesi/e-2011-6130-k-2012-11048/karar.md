@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6130 E. , 2012/11048 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve kasten yaralamaya teşebbüs ve konut dokunulmazlığının ihlali suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Mut Asliye Ceza Mahkemesinden verilen 19.02.2008 gün ve 2007/104 Esas, 2008/155 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 08.11.2012 tarihinde oybirliğiyle karar verildi.
