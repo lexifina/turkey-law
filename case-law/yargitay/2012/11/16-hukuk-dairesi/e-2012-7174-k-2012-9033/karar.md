@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7174 E. , 2012/9033 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Necip Fazıl Mahallesi çalışma alanı içerisinde bulunan 176 ada 1 parsel sayılı 187,17 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve bahçe olarak 15 yıldan beri ...'ın kullanımında olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davalı ... hakkındaki davanın husumet yokluğu nedeniyle reddine, davalı Hazine ve ... aleyhlerine açılan davanın kabulü ile çekişmeli taşınmazın beyanlar hanesine, taşınmazın 15.01.1990 tarihinden beri davacı ...'ın fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 08.11.2012 gününde oybirliği ile karar verildi.
