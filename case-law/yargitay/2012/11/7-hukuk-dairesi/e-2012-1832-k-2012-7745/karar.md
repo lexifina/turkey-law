@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1832 E. , 2012/7745 K.
+
+"İçtihat Metni" Dosyada taraflar arasındaki abonelik sözleşmesinin sadece birinci sahifesi olup devamı bulunmamaktadır. Dava konusu uyuşmazlığın çözümü açısından sözleşmenin tamamının dosya içerisine konularak gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.11.2012 gününde oybirliği ile karar verildi.
