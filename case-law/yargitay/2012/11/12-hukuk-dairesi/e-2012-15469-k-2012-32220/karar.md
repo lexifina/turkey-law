@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/15469 E. , 2012/32220 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Mersin 1. İcra Hukuk Mahkemesi
+TARİHİ : 10/05/2011
+NUMARASI : 2011/517-2011/493
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 28.02.2012 tarih, 2011/21598E.-2012/5530K. sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının Kadıköy 2. İcra Müdürlüğü’nde borçlu hakkında genel haciz yolu ile icra takibi başlattığı, borçlunun yetki itirazı nedeniyle dosyanın yetkili Mersin İcra Müdürlüğü'ne gönderildiği, Mersin 4. İcra Müdürlüğü'nün 12.06.2009 tarihinde borçluya ödeme emri tebliğ ettiği anlaşılmıştır.
+Yetki itirazı üzerine dosya kendisine gönderilen Mersin 4. İcra Müdürlüğü'nün İİK.nun 60. maddesine göre yeniden ödeme emri düzenlemesi ve borçluya tebliğe çıkartması zorunludur. Yetkili İcra Müdürlüğü tarafından yapılacak olan tebliğden sonra borçlunun itiraz hakkı doğar. Borçlu vekili kendilerine Mersin 4. İcra Müdürlüğü'nce düzenlenmiş bir ödeme emrinin değil, Kadıköy 2. İcra Müdürlüğü'nce düzenlenen önceki ödeme emrinin fotokopisinin tebliğ edildiğini ileri sürmüştür. İcra takip dosyasında Mersin 4. İcra Müdürlüğü'nce düzenlenmiş bir ödeme emrine rastlanmamıştır.
+Yetkili Mersin 4. İcra Müdürlüğü'nün yetkisiz Kadıköy 2. İcra Müdürlüğü tarafından düzenlenen ödeme emri üzerine kendi kaşesini vurarak borçluya tebliğe çıkartması işlemi İİK'.nun 60.maddesine aykırıdır. Yasaya uygun olarak düzenlenmiş geçerli bir ödeme emri bulunmadığı için borçlu hakkında takibe devam edilemez. Bu husus bir hakkın yerine getirilmemesi niteliğinde olup İİK.nun 16/2. maddesi uyarınca süresiz şikayete tabidir .. Bu nedenle mahkemenin, davacı borçluya tebliğ edilen ödeme emrinin iptaline ilişkin kararı yasaya uygun olup hükmün onanması gerekirken bozulduğu anlaşılmakla karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 28.02.2012 tarih ve 2011/21598 E., 2012/5530 K. sayılı bozma kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı alındığından mahsubuna bakiye, 2,75 TL harcın temyiz edenden alınmasına, 08/11/2012 gününde oybirliğiyle karar verildi.
