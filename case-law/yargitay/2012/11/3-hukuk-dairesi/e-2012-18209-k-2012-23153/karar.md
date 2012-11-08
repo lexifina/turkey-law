@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/18209 E. , 2012/23153 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 22425,135 TL tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı ...Ş. tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Tebligat Kanununun 35.maddesine göre; Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.Somut olayda ise; gerekçeli kararın tebliği için davalı ... adına çıkartılan tebligat, adresinden ayrıldığı ve yeni adresinin tesbit edilemediği belirtilerek bila tebliğ iade edilmiş, bunun üzerine davalının adres kayıt sisteminde yerleşim yerinin bulunup bulunmadığı araştırılmadan, eski adresine Tebligat Kanununun 35. maddesi gereğince tebligat yapılmıştır.Bu nedenle, davalı ...'ın adres kayıt sisteminde yerleşim yerinin bulunup bulunmadığı araştırılarak yeni adresinin tesbit edilmesi halinde gerekçeli kararın bu adrese tebliğ edilerek temyiz süresinin beklenilmesi, aksi halde ise derhal gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2012 gününde oybirliğiyle karar verildi.
