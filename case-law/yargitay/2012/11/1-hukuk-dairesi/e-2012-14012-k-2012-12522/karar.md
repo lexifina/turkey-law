@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2012/14012 E. , 2012/12522 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Balıkesir 1. Asliye Hukuk Hakimliğinden verilen 04.06.2007 gün ve 58-172 sayılı kararın Yargıtayca incelenmesi bir kısım davalılar vekilleri tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+Balıkesir İdare Mahkemesi Kararı, bilirkişi raporu ve tüm dosya kapsamı ile, çekişme konusu 1443 ve 1445 parsel sayılı taşınmazların bulunduğu alanda ikinci defa davalı belediyece, 01.11.2001 gün, 138 sayılı meclis kararı ile imar uygulaması yapıldığı, anılan bu imar işleminin iptali için açılan davanın Balıkesir İdare Mahkemesinin 29.01.2008 tarih, 2007/553 esas, 2008/307 karar sayılı ilamı reddedildiği, ret kararının derecattan geçerek 02.04.2012 tarihinde kesinleştiği görülmektedir.
+O halde, dava konusu taşınmazların bulunduğu alanda ikinci bir imar uygulamasının yapıldığı açık olup, dava konusu 1443 ve 1445 parsellerin bulunduğu alanda 2001 yılında yapılan ikinci imar uygulamasına dair tüm kayıt ve belgelerin eksiksiz olarak merciinden teminini ile evrakına eklenmesi, ayrıca, ikinci imar uygulamasına dair işlemin tapu siciline yansıyıp yansımadığı belirlenerek, taşınmazların son halini ve mülkiyet durumunu gösterir çap (tapu) kayıtlarının merciinden istenilerek evrakına eklenmesi için dosya birden çok iade edildiği halde mahkemece istek yerine getirilmeden evrak dairemize gönderilmektedir.
+Bu defa, mahkemece, istek bizzat mahkeme hakimince ele alınarak yukarıda açıklandığı şekilde, çekişme konusu taşınmazların bulunduğu alanda yapılan ikinci imar uygulamasının sicile yansıyıp yansımadığının ilgili tapu sicil müdürlüğü ve belediyeden araştırılması, sicile yansımadı ise nedenin de açıklığa kavuşturulması, alınacak yazı cevaplarının evrakına eklenmesi, yine, dava konusu 1443 ve 1445 parsellerin bulunduğu alanda 2001 yılında yapılan ikinci imar uygulamasına dair tüm kayıt ve belgelerin eksiksiz olarak merciinden teminini ve taşınmazların son halini ve mülkiyet durumunu gösterir çap (tapu) kayıtlarının merciinden istenilerek dosya içine alınması, getirtilen evraklar üzerinde gerekli denetimin yapılması, aksi halde ilgililer hakkında cezai sorumluk doğacağının bilinmesi, talebin karşılandığının belirlenmesi halinde gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2012 tarihinde oybirliğiyle karar verildi.
