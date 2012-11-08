@@ -1,0 +1,21 @@
+(Kapatılan)22. Hukuk Dairesi 2012/4031 E. , 2012/24539 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti, ilave tediye, ikramiye, ücret, giyim ve koruyucu eşya yardımı, izin harçlığı, branş dışı çalıştırma zammı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, davacının kıdem ve ihbar tazminatı, ücret, yıllık izin, fazla çalışma, genel tatil, ilave tediye, giyim yardımı, izin harçlığı, branş dışı çalışma, hafta tatili alacakalarının istemine ilişkindir.
+Davalı ... cevabında, alacakların zamanaşıma uğradığını, davacının vasıfsız işçi olduğunu ve talepleri yerinde olmadığından davanın reddine karar verilmesini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir
+2-Davacı işçinin fazla çalışma yapıp yapmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda, hükme esas alınan bilirkişi raporunda fazla mesai konusunda hesap yapılırken davacı ile birlikte işten çıkarılan ve menfaat birliktelikleri olan tanık anlatımları dikkate alınmıştır. Tanık beyanlarının fazla mesaiye yönelik çalışma konusunun içeriği hakkında da bir beyanları yoktur. Oysa çalışmanın geçtiği yer resmi kuruma ait olup yapılan işlerin mahiyetinin kayıtlarda yer alacağı düşünülerek öncelikle davacının kepçe operatörü olarak hangi tarihler arasında görev yaptığı, bu tarihler arasında kepçe ile gördürülen işlerin neler olduğu, tanık beyanlarındaki gibi mutad bir şekilde fazla çalışmanın yaptırıldığı ne tür bir işin ifa edildiği (yol çalışması, kazı, ... ocağı vb), fazla çalışmanın arızi olup olmadığı, belediye işyerinde uygulanan resmi mesai saatlerinin de valilikten sorulması ve tüm delillilerin bu kapsamda değerlendirilmesi gerekirken tanıkların genellemeler içeren hayatın olağan akışına uygun düşmeyen beyanlarına göre karar verilmesi hatalı olmuştur
+3-Davacının ıslah dilekçesiyle artırdığı taleplerine karşı davalının süresinde yaptığı zamanaşımı defi değerlendirmeden mahkemece yazılı şekilde eksik inceleme ile karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 08.11.2012 gününde oybirliğiyle karar verildi.
