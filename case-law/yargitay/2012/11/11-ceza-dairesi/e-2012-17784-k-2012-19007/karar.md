@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/17784 E. , 2012/19007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Sanıklar ... ve ...: Beraat, mahkumiyet
+
+Katılan vekilinin sanık ...'a yüklenen 2005 takvim yılında, sanık ...'a yüklenen 2003 takvim yılında sahte fatura düzenlemek suçlarından verilen beraat kararlarına, müdafilerinin sanıklar ... ve ... hakkında 2004 takvim yılında sahte fatura düzenlemek suçlarından kurulan mahkumiyet hükümlerine yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "2003-2004-2005 takvim yıllarında sahte fatura düzenlemek'' suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekili ile sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 08.11.2012 gününde oybirliğiyle karar verildi.
