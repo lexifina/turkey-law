@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/3184 E. , 2012/23577 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK nın 89/1, 89/2-b, 22/3, 62/1, 51/1-3-7, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanığın bir nedene dayanmayan sair temyiz itirazlarının reddine;ancak;
+1- Hükme esas alınan bilirkişi raporunda ve kaza tespit tutanağında asli ve tam kusurlu olduğu belirtilen sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, asli kusurlu olarak meydana getirdiği kaza sonucu 1 kişinin kemik kırığı olacak şekilde yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmolunması,
+2- 5237 sayılı TCK'nın 61/2. maddesine aykırı olarak TCK'nın 22/3. maddesinin aynı Kanunun 89/1. maddesi gereğince temel ceza belirlendikten sonra uygulanması gerektiğinin gözetilmemesi,
+3- Dosya içeriği ve mahkemenin kabulüne göre; sanığın kamyoneti ile bölünmemiş iki yönlü yol şerit çizgisi sollama yasağı levhası bulunmayan hafif virajlı ve görüş yetersizliği olan cadde üzerinde seyri sırasında kendi şeridinde seyretmeyip aracının sol kısımları ile aynı cadde üzerinde seyreden motosiklete, motosikletin yolu olan sağ şeritte ön kısmından çarpıp motosiklette yolcu olarak bulunan mağdurun orta derecede kemik kırığı oluşacak şekilde yaralanmasına sebebiyet vermesi şeklinde gerçekleşen eyleminde, bilinçli taksir koşulları oluşmadığı halde yazılı şekilde bilinçli taksir hükümlerinin uygulanması suretiyle fazla ceza tayini;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 09.11.2012 tarihinde oybirliğiyle karar verildi.
