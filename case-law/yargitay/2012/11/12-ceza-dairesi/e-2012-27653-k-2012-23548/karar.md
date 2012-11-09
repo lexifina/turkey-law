@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/27653 E. , 2012/23548 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Karşılıksız çek keşide etmek suçundan sanık ...'ın, 5941 sayılı Çek Kanunu'nun 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Kemer Sulh Ceza Mahkemesinin 10/02/2012 tarihli ve 2010/177 esas, 2012/125 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, üzerinde yazılı bulunan düzenleme tarihine göre kanunî ibraz süresi içinde ibrazında, çekle ilgili olarak karşılıksızdır işlemi yapılması hâlinde çek hesabı sahibi gerçek veya tüzel kişi hakkında, çek düzenleme ve çek hesabı açma yasağı idari yaptırım kararı verilebileceği düzenlemesini getiren, 5941 sayılı Çek Kanunu'nun 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun'un 3. maddesi ile değişik 5/1. Maddesi hükmünün, çeki tüzel kişi yetkilisi olarak imzalayan ve çek hesabı sahibi olmayan sanık ... hakkında uygulama yeri olmadığı gözetilerek hakkında idari yaptırım uygulamasına yer olmadığına karar vermek gerekirken yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle,
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararınbozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09/08/2012 gün ve B.03.0.CİG.0.00.00.04-105-07-4158--2012/13334/47005 sayılı yazılı istemlerine müsteniden ihbar ve Yargıtay Cumhuriyet Başsavcılığının 11.09.2012 gün ve 2012/231983 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kemer Sulh Ceza Mahkemesi'nin 10/02/2012 tarihli ve 2010/177 esas, 2012/125 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2012 tarihinde oybirliğiyle karar verildi.
