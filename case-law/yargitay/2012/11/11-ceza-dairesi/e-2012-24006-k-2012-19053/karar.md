@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/24006 E. , 2012/19053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlamak
+HÜKÜM : Mahkumiyet
+
+Sanığın bir başka suçtan başka yer ceza infaz kurumunda tutuklu olarak bulunduğu esnada, mahkemece duruşmada hazır bulundurulmadan yakalama emri gereğince 18.06.2008 tarihinde savunması alınıp atılı suçlardan hakkında mahkumiyet hükümleri kurulmuş ise de, 5271 sayılı CMK'nun 196/2. maddesinde alt sınırı 5 yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere istinabe yoluyla sorgunun yapılabileceğinin belirtilmesi, sanığın 18.06.2008 tarihli talimat yoluyla alınan savunmasında, ifadesini esas mahkemesi huzurunda vermek istediğine dair bir beyanın bulunmaması, savunmasında soruşturma aşamasında verdiği ifadesini tekrar ile yetinmesi ve üzerine atılı suçu ikrar etmesi de göz önüne alındığında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde adli para cezasına esas alınan birim gün sayısının gerekçe gösterilmeden alt sınırdan uzaklaşılarak tayini suretiyle gerekçede çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmedilen adli para cezası 5 gün’e indirilip, TCK’nun 62/1. maddesinin uygulanması sonucu tekrar 4 gün’e indirildikten sonra mahkemenin takdiri uygulaması da gözetilerek beher günün 20 TL ile çarpılması sonucu sonuç adli para cezasının 180 TL olarak belirlenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan mahkumiyet hükmünün DÜZELTİLEREK ONANMASINA, 09/11/2012 tarihinde oybirliği ile karar verildi.
