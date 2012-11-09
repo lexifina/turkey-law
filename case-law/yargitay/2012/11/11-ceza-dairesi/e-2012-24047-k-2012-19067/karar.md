@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/24047 E. , 2012/19067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Şişli 12. As.C.M)
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002, 2003 ve 2004 takvim yıllarında sahte fatura kullanmak” suçlarının, son fatura tarihlerinin 23.12.2002 ve 31.12.2003 olup KDV indiriminde kullanılması nedeniyle suç tarihlerinin 26.01.2003 ve 21.01.2004 olacağı ve bu halde yasanın gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden yazılı şekilde karar verilmesi yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 09.11.2012 gününde oybirliğiyle karar verildi.
