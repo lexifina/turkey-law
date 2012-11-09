@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/11623 E. , 2012/11103 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 2. Sulh Ceza Mahkemesinden verilen 01.05.2009 gün ve 2007/753 Esas, 2009/565 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kasıtlı suçtan dolayı hapis cezasına mahkûmiyetinin kanuni sonucu olarak sanık hakkında TCK.nın 53. maddesinin uygulanmasına karar verilmemesi, güvenlik tedbiri mahiyetinde olup kazanılmış hakka konu olmayan bu hususun infazda nazara alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.11.2012 günü oybirliğiyle karar verildi.
