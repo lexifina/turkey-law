@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/26632 E. , 2012/23541 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Karşılıksız çek keşide etmek suçundan sanık ...'in, 6273 sayılı Kanun'la değişik 5941 sayılı Çek Kanunu'nun 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmalarına dair Kemer Sulh Ceza Mahkemesinin 23/02/2012 tarihli ve 2012/113-208 sayılı kararını kapsayan dosya incelendi.
+Hükmün son paragrafında kanun yoluna başvuru süresinin başlayacağı zaman (tebliğden itibaren) gösterilmemiş ise de, kanun yoluna başvuru süresi ile ilgili kanun maddelerinin hükümde yazıldığı ve yokluğunda verilen kararın sanığa usulüne uygun tebliğ edilmiş, anılan kararın itiraz edilmeksizin kesinleşmiş olduğu düşünülerek yapılan incelemede,
+5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, ancak dosya kapsamına göre, sanığın çek hesabı sahibi... İnşaat, İthalat, İhracat ve Taahhüt A.Ş'yi temsile yetkili kişi olduğu nazara alındığında, sanık hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle,
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 05/07/2012 gün ve B.03.0.CİG.0.00.00.04-105-07-5373-2012/11604/40661 sayılı yazılı istemlerine müsteniden ihbar ve Yargıtay Cumhuriyet Başsavcılığının 20.07.2012 gün ve 2012/189531 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kemer Sulh Ceza Mahkemesi'nin 23/02/2012 tarihli ve 2012/113 esas, 2012/208 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.11.2012 tarihinde oybirliğiyle karar verildi.
