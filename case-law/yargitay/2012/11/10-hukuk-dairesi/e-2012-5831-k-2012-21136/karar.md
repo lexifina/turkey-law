@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2012/5831 E. , 2012/21136 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2008/92-2011/1230
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, dava dilekçesinde davalılardan işverene ait işyerinde 22.11.1993-12.2007 tarihleri arasında sigortalı olarak çalıştığının tespitini talep etmiştir.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Şu halde yapılması gereken iş; davacının çalıştığını iddia ettiği yer sağlık işyeri olup bu işyerlerinde çalışanların kaydının tutulduğu birlikler, odalar tespit edilip buralardan kayıtların getirtilmesi, davacının alışveriş yaptığını iddia ettiği ecza depolarının görevlileri belirlenip bu görevlilerin tanıklığına başvurulmalı, dosyada dinlenen tanıkların ikametgahlarına ait belgeler getirtilerek komşu olup olmadıkları saptanmalı, tarafların gösterdiği tanıklarla yetilmeyip, re'sen araştırma yapılarak aynı yörede komşu ve benzeri işleri yapan başka işverenler ile, bu işverenlerin çalıştırdığı ve bordrolara geçmiş kişiler saptanarak bilgi ve görgülerine başvurulmalı; tanıkların beyanları arasında, varsa, çelişkiler giderilmeli; davacı tarafından işverene karşı işçi alacaklarına ilişkin olarak dava açılıp açılmadığı araştırılmalı böyle bir dava varsa incelenmeli, işyerinde Kurum tarafından yapılmış tespit ve müfettiş raporu bulunup bulunmadığı araştırılmalı, sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği, ya da, bildirim dışı kaldığı hususu yeterince araştırılmalı; çalışmanın varlığı ve süresi yöntemince araştırılmalı, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ya iadesine, 09.11.2012 gününde oybirliğiyle karar verildi.
