@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6252 E. , 2012/11197 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 1. Asliye Ceza Mahkemesinden verilen 22.11.2007 gün ve 2007/9 Esas, 2007/561 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ile diğer sanıklar ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ... müdafii ile diğer sanıklar ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.11.2012 tarihinde oybirliğiyle karar verildi.
