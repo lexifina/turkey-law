@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12386 E. , 2012/11079 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bartın Ağır Ceza Mahkemesiyle Ankara 12. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 21/10/2010 gün ve 2010/47 E. 2010/121 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
