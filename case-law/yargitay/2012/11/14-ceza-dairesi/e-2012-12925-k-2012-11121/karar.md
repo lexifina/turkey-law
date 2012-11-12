@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12925 E. , 2012/11121 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... 'in yapılan yargılaması sonunda; atılı suçtan beraatine ilişkin kurulan hükme karşı katılan vekilinin vâki temyiz talebinin reddine dair Mudanya Sulh Ceza Mahkemesinden verilen 08.05.2012 gün ve 2011/211 Esas, 2012/231 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.11.2012 tarihinde oybirliğiyle karar verildi.
