@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/4748 E. , 2012/11190 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Adana 3. Asliye Ceza Mahkemesinden verilen 21.06.2007 gün ve 2006/550 Esas, 2007/632 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından yalnızca vekalet ücreti yönünden istenilmesi üzerine dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... müdafii olarak hükmü temyiz eden Av. ...'nin dosya arasında vekâletnamesi bulunmadığı anlaşıldığından, adı geçenden vekâletnamesi olup olmadığı sorulup saptanarak, varsa vekâletnamesinin aslı veya onaylı örneğinin dosya içerisine konmasından sonra dosyanın iade edilmek üzere mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.11.2012 tarihinde oybirliğiyle karar verildi.
