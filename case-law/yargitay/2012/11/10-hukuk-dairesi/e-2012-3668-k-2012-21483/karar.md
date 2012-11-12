@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/3668 E. , 2012/21483 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ...Tekstil Bağ. Paz. Day. Tüketim Mal.San.ve Tic.A.Ş. adına Av. ... ..., 2- Sosyal Güvenlik Kurumu Başkanlığı (devredilen Bağ-Kur Gen. Müd.) adına Av. ..., 3- .... adına Av. ... aralarındaki dava hakkında Antalya 1. İş Mahkemesinden verilen 01/11/2011 günlü ve 311/455 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekil yerine davalı asil ...’ne tebliği usulsüz olduğundan; gıyabi hükmün davalı vekilinin barodan bildirilen adresine veya dosya arasında mevcut vekaletnamedeki adresine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 12.11.2012 gününde oybirliğiyle karar verildi.
