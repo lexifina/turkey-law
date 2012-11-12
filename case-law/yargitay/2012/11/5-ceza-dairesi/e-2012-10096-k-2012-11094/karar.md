@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10096 E. , 2012/11094 K.
+
+"İçtihat Metni"Banka veya kredi kartını kötüye kullanma, özel belge sahtecilik, resmi belgede sahtecilik ve hırsızlık suçlarından sanık ...'in yapılan yargılanması sırasında; Gerede Asliye Ceza Mahkemesiyle Bolu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerede Asliye Ceza Mahkemesinin 15/03/2012 gün ve 2009/34 E. 2012/205 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
