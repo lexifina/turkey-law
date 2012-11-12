@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10856 E. , 2012/11116 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerinin kullanılması ve iftira suçlarından sanık ...'ün yapılan yargılanması sırasında; İskenderun 2. Ağır Ceza Mahkemesiyle İskenderun 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Sulh Ceza Mahkemesinin 20/03/2012 gün ve 2012/248 E. 2012/390 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
