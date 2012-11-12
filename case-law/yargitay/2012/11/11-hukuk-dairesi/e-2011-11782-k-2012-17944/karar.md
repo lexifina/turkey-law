@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/11782 E. , 2012/17944 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Mersin 2. Asliye Ticaret Mahkemesi’nce verilen 31/03/2011 tarih ve 2009/429-2011/101 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının davalı şirketin ortağı iken hissenin tamamını 25.000,00 TL'ye ...'ya devrettiğini, devir kararının tüm ortakların katılımıyla alındığını, hisse devrinin Ticaret Sicil Memurluğu'nca tescil ve Türkiye Ticaret Sicil Gazetesinde ilanının yapılmadığını, halen şirket hissedarı olarak görüldüğünü, bu nedenle davalı şirketin vergi borçlarından sorumlu tutulduğunu ileri sürerek, hisse devrinin tescil işlemlerinin yaptırılması ve şirketteki devir tarihinden önceki ve sonraki dönemlere ilişkin vergi borçlarının ve buna bağlı olarak diğer borçlardan sorumlu olmadığına karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili cevap dilekçesinde özetle; limited şirketlerde hisse devrinin şekil şartlarına tabi olduğunu, tescil ve ilan yapılmadığı için bu satış işleminin geçersiz olduğunu savunarak davanın reddini talep etmiştir.
+Davalı Ulaşım Hay. Tar. Ürn. Oto İnş. Tic. San. Ltd. Şti. davaya cevap vermediği gibi duruşmalara da katılmamıştır.
+Mahkemece, hisse devir işleminin tamamlanması için şirket ortaklarının yeterli çoğunluğunun bu devre muvafakat etmesi gerektiği, bu husus gerçekleşmeden devrin de gerçekleşmeyeceği, davacının da usulüne uygun şekilde hisse devrinin şirket pay defterine kaydedildiğini ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 12/11/2012 tarihinde oybirliğiyle karar verildi.
