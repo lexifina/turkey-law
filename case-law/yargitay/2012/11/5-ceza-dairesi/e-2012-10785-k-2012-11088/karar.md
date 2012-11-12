@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10785 E. , 2012/11088 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek suçundan sanık ...'ün yapılan yargılanması sırasında; Kadıköy 7. Sulh Ceza Mahkemesiyle İstanbul 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Sulh Ceza Mahkemesinin 01/06/2011 gün ve 2011/1240 E. 2011/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
