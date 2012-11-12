@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/12713 E. , 2012/16678 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar T. ... A.Ş. vekili Avukat tarafından, davalılar ... vdl. aleyhine 30/11/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/02/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... vekili ile diğer davalılar taraflarından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava dosyasının incelenmesinde; temyiz eden davalılardan ... vekili ve ...'a kararın tebliğ edildiği, bu davalılar tarafından 24/05/2011 tarihinde adli yardım talebinde bulunulduğundan temyiz dilekçelerinin mahkemeye harç yatırılmadan verildiği, aynı tarihte adli yardım talebinin reddedildiği, bunun üzerine mahkemenin 30/05/2011 tarihli temyiz harcının eksik yatırıldığına ilişkin muhtırasıyla temyiz harcının tamamlanması için temyiz eden tarafa 7 günlük süre verildiği, 20/07/2011 tarihinde mahkemenin ek kararı ile eksik temyiz karar harcının süresinde yatırılmadığından temyiz talebinin reddine karar verildiği, ancak temyiz taleplerinin reddine ilişkin kararın adı geçen davalılara tebliğ edilmeksizin dosyanın temyiz incelemesine gönderildiği anlaşıldığından davalılar ... vekili ve ...'ın temyiz isteminin reddine ilişkin 20/07/2011 tarihli kararın tebliğ edilerek sonucuna göre dosyasının temyiz incelemesi için gönderilmek üzere mahkemesine geri çevrilmesine 12/11/2012 gününde oybirliğiyle karar verildi.
