@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10736 E. , 2012/11083 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve hırsızlık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ağrı 1. Asliye Ceza Mahkemesiyle Ağrı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 02/07/2012 gün ve 2012/120 E. 2012/162 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
