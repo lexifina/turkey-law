@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2011/13767 E. , 2012/19624 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının iş kazası nedeniyle uğradığı manevi zararının giderilmesi istemine ilişkindir.
+Mahkemece isteğin kısmen kabulü ile 2.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davacının, dershane işyerinde temizlik yaparken merdivenin çökmesi sonucu birinci kattan zemin kata düşerek kalçasından yaralandığı, ,yargılama esnasında alınan 29/03/2011 tarihli kusur raporunda dava dışı işveren ...’ın %50, davalı ...’ın %5, davalı ...’ın %5, kazalı davacının %40 kusurlu olduğunun belirtildiği, ancak SGK Teftiş kurulu Başkanlığınca hazırlanan davaya konu olayın iş kazası olup olmadığına ilişkin tahkikat evrakının bulunmadığı,davacıda oluşan sürekli iş göremezlik oranının tespit edilmediği anlaşılmaktadır.
+5510 sayılı Yasa’nın 13. maddesinde İş kazasının 4 ncü maddesinin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği bildirilmiştir.
+Hükmedilecek tazminatın miktarını doğrudan etkilemesi nedeniyle, işçide oluşan meslekte güç kayıp oranının hiçbir kuşku ve duraksamaya yer vermeksizin kesin olarak saptanması gerekir.
+Somut olayda iş kazası olduğu iddia olunan olayın Sosyal Güvenlik Kurumuna bildirilmediği anlaşılmaktadır. Kurumca sigortalıya gelir bağlanabilmesi için öncelikle zararlandırıcı olayın iş kazası niteliğince olup olmadığının tespiti ön sorundur. İş kazasının tespiti ile ilgili ihtilaf Sosyal Güvenlik Kurumunun hak alanının doğrudan ilgilendirmekte olup tazminat davasında kurum taraf değildir. Diğer yandan bir sosyal sigorta olayının iş kazası sayılıp sayılmaması işverenin dahi hak alanını ilgilendirir.
+Yapılacak iş; davacının iş kazası olarak nitelediği olayı Sosyal Güvenlik Kurumuna ihbarda bulunmak, olayın Kurumca iş kazası olarak kabul edilmemesi halinde Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işveren aleyhine “iş kazasının tespiti” davası açması için davacıya önel vermek, tespit davasını bu dava için bekletici sorun yaparak , olayın Kurumca iş kazası olduğunun kabul edilmesi halinde ise davacıya Kuruma müracaat ederek sürekli iş göremezlik oranının belirlenmesi ve giderek iş kazası sigorta kolundan sürekli iş göremezlik geliri bağlanması için önel vermek ve çıkacak sonuca göre bir karar vermekten ibarettir.
+O halde davalılar vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalıların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davalılara iadesine, 12/11/2012 gününde oybirliğiyle karar verildi.
