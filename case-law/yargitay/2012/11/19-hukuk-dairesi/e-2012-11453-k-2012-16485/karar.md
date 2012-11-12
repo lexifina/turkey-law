@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11453 E. , 2012/16485 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, ayıplı araç satışı nedeniyle semenin iadesi veya aracın ayıptan ari misli ile değiştirilmesi, garanti kapsamında alınan parça bedelinin iadesi ile maddi ve manevi tazminat istemine ilişkindir.
+Davalılar ayrı ayrı, davacının süresi içinde ayıp ihbarında bulunmadığını, garanti kapsamında arızaların giderildiğini, üretimden kaynaklanan bir ayıbın söz konusu olmadığını bildirerek davanın reddini istemişlerdir.
+Mahkemece, benimsenen bilirkişi kurulu raporları doğrultusunda; davaya konu aracın yargılama aşamasında davacının elinden çıktığı, aracın iadesinin sözkonusu olamayacağı bu nedenle araçta üretimden kaynaklanan ayıp nedeniyle araç satış bedelinden 7.769,89 TL'nin indirilmesine, davacıdan garanti süresi içinde tahsil edilen 1.591,70 TL parça bedelinin ve araç kiralama ücreti olan 10.000 TL'nin davalılardan alınarak davacıya verilmesine, hükmedilen alacağın 7.769,89 TL'na dava tarihinden itibaren değişen oranlarda avans faizi kalan 11.591,70 TL'na dava tarihinden itibaren değişen oranlarda yasal faiz uygulanmasına karar verilmiş, hüküm davalılar tarafından ayrı ayrı temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle satıcı firma davalı Tekbaş Otomotiv San. ve Tic. Ltd. Şti. tarafından imzalanarak verilen Garanti ve Bakım Kitabında yer alan Garanti Sözleşmesi başlıklı bölümün 7. maddesinin C. fıkrasının 2. bendinde; “satıcı bayi acente, imalatçı/üretici ve ithalatçının müteselsilen sorumlu olacağının belirtilmiş olmasına göre davalılar vekillerinin temyiz itirazlarının reddi ile ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.11.2012 gününde oybirliğiyle karar verildi.
