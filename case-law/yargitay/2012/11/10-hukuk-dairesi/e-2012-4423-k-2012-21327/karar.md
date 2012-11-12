@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/4423 E. , 2012/21327 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :1-215
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, dava dilekçesinde davalılardan işverene ait işyerinde 01.09.1982 tarihinde çalışmaya başladığını davalı işverence 1999 yılından sonraki primlerinin yatırıldığını ve 2004 yılına kadar kesintisiz çalıştığını belirterek, davalı işyerinde sigortalı olarak çalıştığının ve sigorta başlangıç tarihinin 01.09.1982 olduğunun tespitini talep etmiştir.
+Mahkemece, yapılan yargılama sonucunda davanın kabulüne karar verilmiş ise de; mahkemenin kararı eksik inceleme ve araştırmaya dayalıdır.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Şu halde yapılması gereken iş; 1996/2.dönemi ile 2004/1.dönem bordrosunda kayden çalışması bulunan tanık ... ve 1985/2.dönem - 2004/1.dönem bordrosunda kayden çalışması bulunan bordro tanığı ... 'nin beyanlarına başvurulduğu anlaşıldığından davacının 01.04.1982-2004 tarihleri arasındaki kesintisiz çalıştığı yönündeki istemi dikkate alınarak bildirimi yapılamayan dönemlerde kayden çalışması bulunan diğer bordro tanıkları usulünce araştırılarak beyanlarına başvurulmalı; davacı tarafından işverene karşı işçi alacaklarına ilişkin olarak dava açılıp açılmadığı araştırılmalı, var ise celbedilmeli ve işçilik hakları davasında dinlenen tanık anlatımları ile bu dosyada bilgi ve görgüsüne başvurulan tanık anlatımları karşılaştırılmalı, varsa çelişki giderilmeli, işyerinde Kurum tarafından yapılmış tespit ve müfettiş raporu bulunup bulunmadığı araştırılmalı, komşu işyeri çalışan ve işyeri sahipleri zabıta marifetiyle tespit edilerek resen tanık sıfatıyla beyanlarına başvurulmalı, sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu , çalışmanın varlığı ve kesintili olup olmadığı yöntemince araştırılmalı, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12.11.2012 gününde oybirliğiyle karar verildi.
