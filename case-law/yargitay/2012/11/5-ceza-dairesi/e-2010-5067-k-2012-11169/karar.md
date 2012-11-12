@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2010/5067 E. , 2012/11169 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 61/5. maddesindeki sıralamaya göre aynı Kanunun 247/1, 249 ve 248. maddelerinin bu sıraya göre uygulanması gerektiği nazara alınmadan yazılı şekilde hüküm kurulması sonuca etkili görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 05/05/2009 gün, 2009/2-2 Esas ve 2009/115 sayılı Kararında vurgulandığı gibi sanığın adli sicil kaydına konu olan Eskişehir 4. Asliye Ceza Mahkemesinin 03/05/2007 tarih ve 2006/406 Esas 2007/313 Karar sayılı ilamı ile tayin olunan adli para cezasının miktarı itibariyle 1412 sayılı CMUK'nın 305/2. maddesi gereğince kesin olduğu ve aynı Yasanın 305/son maddesi gereğince tekerrüre esas olmayacağı gözetilmeden 5237 sayılı TCK'nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “Sanık hakkında Eskişehir 4. Asliye Ceza Mahkemesinin 03/05/2007 tarih ve 2006/406 Esas, 2007/313 Karar sayılı tekerrüre esas sabıkasının bulunduğu (Sözkonusu kararla sanık hakkında verilen 500 YTL. adli para cezası mahkemesince 25/05/2007 tarihinde kesinleşerek infaza verilmiş olup, yine Eskişehir 4. Asliye Ceza Mahkemesinin
+17/09/2007 tarih ve 2006/406 Esas, 2007/313 Karar sayılı ek kararla 5237 sayılı TCK'nın 50/6. maddesi uyarınca sanığın ödemediği 300 YTL cezası karşılığı cezanın 15 gün hapis cezası olarak infazına karar verilmiş ve ceza 17.10.2007 tarihinde yerine getirilmiştir.) anlaşılmakla 5237 sayılı TCK.nun 58 maddesi ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesi gereğince sanığa hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimli serbestlik tedbiri uygulanmasına,” ibaresinin hüküm fıkrasından çıkartılmak suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 12/11/2012 tarihinde oybirliğiyle karar verildi.
