@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/7301 E. , 2012/10326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Dava dosyası içerisinde bulunan Durağan Tapulama Mahkemesinin 20.1.1984 tarih ve 1978/56 Esas, 1984/2 Karar sayılı kararın hüküm fıkrasında; dava dosyasının görevsizlikle Durağan Asliye Hukuk Mahkemesine gönderilmesine, karar kesinleştikten sonra tapulama tutanaklarının Tapulama Müdürlüğüne tevdiine karar verilmiş ve söz konusu görevsizliğe ilişkin karar 03.12.1987 tarihinde kesinleşmiştir. Kesinleşen bu hükme göre tapulama müdürüne tevdii edilen kadastro tutanakları bakımından müdürlükçe gerekli eksiklikler tamamlandıktan ve kesinleşme şerhi verildikten sonra 1300, 1301 ve 1519 sayılı parsellerle ilgili tapunun oluşturulması için Tapu Sicil Müdürlüğüne gönderilmesi gerekirdi. Bu işlemin yapılıp yapılmadığı veya yapılmamış ise hangi nedenle yapılmadığı konusunda tüm dosyalar kapsamından nedeni anlaşılmamaktadır.
+Bu nedenle, 13.12.1987 tarihinde kesinleşen yukarıda esas ve karar numarası verilen Durağan Kadastro Mahkemesinin hükmü uyarınca 1300, 1301 ve 1519 sayılı tapulama parsellerine ait sicilin oluşturulmasıyla ilgili yetkili ve görevli Kadastro Müdürlüğünce herhangi bir işlem yapılıp yapılmadığı, yapılmış ise, anılan parsellere ait tapu kayıtlarının getirtilerek dosya arasına konulması, sözü edilen hüküm uyarınca hiçbir işlem yapılmamış ise, işlem yapılmama nedeninin yetkili ve görevli Kadastro Müdürlüğünden sorulması, ondan sonra kesinleşen hüküm uyarınca belirtilen parsellere ait kadastro tutanakları ve kesinleşen Tapulama Mahkemesine ait hüküm örneği ile birlikte Tapu Sicil Müdürlüğüne gönderilmesi, sicilin oluşturulması sağlanması ve ondan sonra her üç parselin tapu kayıtları getirtilerek dosyayla birleştirilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 12.11.2012 tarihinde oybirliğiyle karar verildi.
