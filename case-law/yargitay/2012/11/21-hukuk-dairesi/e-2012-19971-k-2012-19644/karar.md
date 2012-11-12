@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2012/19971 E. , 2012/19644 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Dairemizin 16.04.2012 tarihli geri çevirme kararında; davalı ...'nın kat mülkiyetine tabi olup olmadığının, kat mülkiyeti kurulmuş ise talep edilen dönemden itibaren yöneticilerin kim veya kimler olduğunun, yöneticilerin göreve başlama ve ayrılma tarihlerinin, davalı apartmanın kaç daireden oluştuğunun tespitine yarayacak belgeler ilgili yerlerden getirtilerek dosyanın gönderilmesi istenilmişse de; geri çevirme sonrası gelen evraklardan, davalı apartman yönetimine müzekkere yazıldığı, müzekkereye davalı apartmanca verilen cevapta; apartmanda kat mülkiyetinin bulunduğu ve 2003 yılından önceki yıllara ait karar defterleri bulunamadığı belirtilerek sadece yönetici olarak görev yapan kişilerin liste halinde bildirildiği, ancak yöneticilik yapan kişilerin görev tarihlerinin bildirilmediği ve kat mülkiyetine ilişkin evrakların dosya arasına alınmadığı anlaşılmakla; davalı apartmanda görev yapan yöneticilerin görev tarihlerinin ve apartmanın kat mülkiyetine tabi olup olmadığının tespiti için davalı apartman yönetiminden mevcut olan eldeki karar defterleri ve kat mülkiyetinin tespitine yarayacak diğer belgeler davalı apartman yönetiminden ve ilgili tapu müdürlüğünden istenilip dosya arasına alınarak dosyanın gönderilmesi için mahal mahkemesine GERİ ÇEVRİLMESİNE, 12/11/2012 tarihinde oybirliği ile karar verildi.
