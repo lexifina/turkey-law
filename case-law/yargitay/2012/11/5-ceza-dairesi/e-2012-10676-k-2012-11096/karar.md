@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10676 E. , 2012/11096 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Kadıköy 3. Ağır Ceza Mahkemesiyle ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 06/06/2012 gün ve 2012/218 E. 2012/246 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
