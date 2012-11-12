@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2012/9592 E. , 2012/21376 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :430-143
+
+Davacı, 01.11.1996 tarihinden itibaren 2926 sayılı Yasa kapsamında sigortalı olduğunun tespitine karar verilmesini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilin sair temyiz itirazlarının reddi gerekir.
+2-Yargılama giderlerine (hüküm tarihinde yürürlükte bulunan) 6100 sayılı Hukuk Muhakemeleri Kanununun 323. maddesinde yer verilmiştir. 29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, yargılama giderlerine mahkemece kendiliğinden (resen) hükmedilmesi gerekir.
+Eldeki davada; dava dilekçesindeki talebe göre, hüküm altına alınmayan süre yönünden, kabul ret oranına göre yargılama giderine hükmedilmesi gerekirken, hatalı değerlendirme sonucu, yargılama giderinin tamamının davalı Kurumdan tahsiline karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 3. bendine “yargılama giderinin” sözcüklerinden sonra gelmek üzere “kabul ret oranına göre 269,25 TL.sinin” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 12.11.2012 gününde oybirliğiyle karar verildi.
