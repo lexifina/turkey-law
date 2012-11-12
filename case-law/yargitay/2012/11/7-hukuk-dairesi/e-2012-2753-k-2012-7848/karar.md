@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2753 E. , 2012/7848 K.
+
+"İçtihat Metni" Temyiz incelemesine konu dava, elektrik aboneliğinden kaynaklanan alacak için istenilen miktarda borçlu olmadığının tespiti istemine ilişkindir. Şanlıurfa 3. Asliye Hukuk Mahkemesi'nin temyiz incelmesine konu 2009/904 E. Sayılı dava dosyası içeriği incelendiğinde Şanlurfa 3. Asliye Ceza Mahkemesi'nin 2008/411 E. sayılı dosyasının ya da dosya suretinin dosyada bulunmadığı anlaşılmıştır.
+O halde, Şanlurfa 3. Asliye Ceza Mahkemesi'nin 2008/411 E. sayılı dosyasının bu dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.11.2012 tarihinde oybirliğiyle karar verildi.
