@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2010/27243 E. , 2012/37150 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı, kıdem ve ihbar tazminatı, ikramiye, ücretli izin, ücret ve ücret farkı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm duruşmalı olarak davalı avukatı tarafından temyiz edilmiş ise de; HUMK.nun 435.maddesi gereğince duruşma isteğinin süreden reddine ve incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında gazetecinin kıdem hakkı konusunda uyuşmazlık bulunmaktadır.
+5953 sayılı Basın Mesleğinde Çalışanlarla Çalıştırılanlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanunun 6 ncı maddesinde, gazetecinin kıdem hakkı özel biçimde düzenlenmiştir.
+Madde hükmüne göre, meslekte geçecek olan beş yılın büyük önemi vardır. Beş yıl çalışma süresinin dolması ile kıdem tazminatı talep hakkı doğabilmekte ve işveren feshinde uygulanabilecek olan ihbar öneli beş yıllık kıdemin ardından üç aya çıkmaktadır. Yine, dört haftalık yıllık ücretli izne hak kazanabilmek için gazetecinin bir yıllık hizmeti aranmakta, on yılı aşan kıdem halinde ise bu izin süresi altı haftaya çıkmaktadır.
+Gazetecinin meslek kıdemi, gazetecinin meslekte geçirdiği toplam süreyi ifade eder.
+Kıdem tazminatı ve yıllık izin bakımından meslek kıdemi, gazetecinin gazetecilik mesleğine ilk girişinden itibaren geçerli olmaktadır.
+Basın işçisinin başka işverenlere ait işyerlerinde edindiği kıdemi sonraki işverenler açısından belli yükümlülükler getirmektedir. Bunun nedeni, kıdemli gazeteciyi çalıştırmanın işveren için önemli bir fayda sağlaması ve yararlanan işverenin de bunun sonucuna katlanmasının gerekmesidir.
+Yasada kıdem hakkının özel olarak düzenlenmesi, gazetecilik mesleğinin belli bir birikimin sonucu edinilebildiğine işarettir. 5953 sayılı Kanunun 9 uncu maddesi hükmüne göre, gazetecinin sicillerinin mülki amir ve Başbakanlık Basın Yayın Enformasyon Genel Müdürlüğünce tutulması da meslek kıdeminin kayıt altına alınarak korunması çerçevesinde öngörülen bir düzenlemedir.
+Gazetecinin meslek kıdeminin belirlenmesinde, Başbakanlık Basın Yayın Enformasyon Genel Müdürlüğünün kayıtları ile Yasanın 9 uncu maddesi uyarınca işverenin verdiği beyannamedeki bilgilerin işlendiği sicil kayıtları esas alınır. Ancak, gazetecinin meslek kıdeminin daha önce başladığını her türlü yazılı belge ile kanıtlaması mümkündür. Gazeteci ile işveren arasında yazılı bir sözleşme yapılmaması ya da işe başladığının ilgili kurumlara bildirilmemesi hallerinde dahi, meslek kıdeminin her türlü delille ispatı mümkündür.
+Gazetecinin kıdem tazminatına hak kazanabilmesi için meslek kıdeminin en az beş yıl olması şarttır. Ancak, bir defa beş yıllık kıdemin kazanılması durumunda her bir işveren yanında yeni bir beş yıl kıdem şartı aranmaz (Yargıtay 15.7.2008 gün 2008/3638 E, 2008/20448 K.).
+5953 sayılı Kanunun 6 ncı maddesinin sekizinci fıkrasında, bir defa kıdem tazminatı alan gazetecinin kıdeminin yeni işe giriş tarihinden itibaren hesaplanacağı kuralı mevcuttur.
+Anılan hüküm, uygulamada gazetecinin kıdemini sıfırlanması olarak bilinse de, en az beş yıllık meslek kıdeminin sıfırlanması söz konusu olmaz.
+Bahsi geçen düzenleme, gazetecinin aynı dönme için birden fazla kıdem tazminatı almamasını öngörmektedir. Başka bir anlatımla, gazetecinin önceki işverenden kıdem tazminatını alması durumunda, son işverenin önceki döneme ait meslek kıdeminden sorumlu tutulamayacağı kabul edilmelidir.
+5953 sayılı Kanunda öngörülen bazı alacakların gününde ödenmemesi halinde günlük yüzde beş fazlasıyla ödeneceğine dair kuralın Anayasa’ya aykırılığı itiraz olarak ileri sürülmüştür.
+Anayasa Mahkemesinin 12.08.2008 gün ve 2005/28 E, 2008/122 K. sayılı kararında, ücret ve fazla çalışma ücretlerin gününde ödenmeme koşuluna bağlı olan söz konusu yaptırımın, kamuoyunu doğru bilgilendirme görevi olan gazetecileri işverene karşı koruma amacını taşıdığı ve gazetecilerin basın özgürlüğünün sağlanması noktasında önemli bir işlev gördüğü açıklanmış ve Anayasa’ya aykırılık istemi oybirliği ile reddedilmiştir.
+Basın çalışanlarıyla ilgili 5953 sayılı Yasada kıdem tazminatı hesabında giydirilmiş ücret üzerinden hesaplama yapılacağı öngörülmemiştir. Bu nedenle kıdem tazminatı brüt ücret üzerinden hesaplanmalı ve 193 sayılı Gelir Vergisi Kanunun 25/7 maddesine göre kıdem tazminatının yirmidört aylığı aşmayan tutarı için gelir vergisi uygulanmamalıdır.
+5953 sayılı Kanunda kıdem tazminatı tavanı öngörülmemiş olmakla, hesap yönünden bir üst sınırlama da bulunmamaktadır.
+Yine anılan Yasada fesih tarihinden itibaren faiz ödeneceği ve bankalarca mevduata uygulanan en yüksek faize hükmedileceği yönünde bir düzenleme de yer almamıştır. Bu itibarla gazetecinin kıdem tazminatı için fesih tarihinden itibaren bankalarca mevduata uygulanan en yüksek faize karar verilmesi doğru olmaz. İşverenin temerrüde düşürüldüğü tarih ya da dava tarihinden itibaren yasal faize karar verilmelidir.
+Somut olayda; sarı basın kartından davalı iş yerinde çalışmadan öncede meslek kıdemi 5 yıldan fazla olduğu anlaşılan davacı gazetecinin, Basın İş Kanunu kapsamında davalı işverende 25.05.2001- 07.01.2006 tarihleri arasında geçen ve 4 yıl 7 ay 12 gün süren ilk dönem çalışması davacının ve mahkemenin de kabulünde olduğu üzere, çalıştığı derginin kapanması nedeniyle kıdem ve ihbar tazminatı ödenerek son bulmuştur.
+Hükme esas alınan bilirkişi raporunda; davalıda fasılalı geçen hizmet süresi bütün kabul edilerek ve ilk çalışması sonunda ödenen kıdem tazminatı faizi ile düşülerek kalanının kabulüne karar verilmiştir.
+Davacının ilk çalışma dönemi kıdem ve ihbar tazminatı ödenerek tasfiye edildiğinden kıdem tazimatı hesabında önceki hizmet süresinin nazara alınması mümkün değildir. Kıdem tazminatı sadece 1 yıl 6 ay 28 gün süren ikinci çalışma dönemi için hesaplanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 12.11.2012 gününde oybirliğiyle karar verildi.
