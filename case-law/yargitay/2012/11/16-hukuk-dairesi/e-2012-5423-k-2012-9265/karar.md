@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5423 E. , 2012/9265 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu Gaziler Köyü 126 ada 14 ve 84 parsel sayılı 347.27 ve 371.09 metrekare yüzölçümündeki taşınmazlardan 126 ada 14 parsel irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılardan ... adına,126 ada 84 parsel ise aynı gerekçelerle davalı ... adına tespit ve tescil edilmiştir. Davacı ... Genel Müdürlüğü, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların bir bölümünün tapu kaydının iptali ile davacı adına tesciline karar verilmesi istemi ile dava açmıştır. Davalılar irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanmışlar, açılan davanın reddine karar verilmesini istemişlerdir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.11.2012 gününde oybirliği ile karar verildi.
