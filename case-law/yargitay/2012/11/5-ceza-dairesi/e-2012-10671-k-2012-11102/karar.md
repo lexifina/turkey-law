@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10671 E. , 2012/11102 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Sarıkaya Asliye Ceza Mahkemesiyle Boğazlıyan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Boğazlıyan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/05/2012 gün ve 2012/605 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boğazlıyan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarıkaya Asliye Ceza Mahkemesinin 03/03/2012 gün ve 2011/68 E. 2012/61 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
