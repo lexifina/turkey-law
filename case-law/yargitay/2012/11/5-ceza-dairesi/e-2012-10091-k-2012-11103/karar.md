@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10091 E. , 2012/11103 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Biga Asliye Ceza Mahkemesiyle Çanakkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çanakkale Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/06/2012 gün ve 2012/551 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Biga Asliye Ceza Mahkemesinin 05/04/2012 gün ve 2012/290 E. 2012/400 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
