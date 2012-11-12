@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/9131 E. , 2012/19085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak ve düzenlemek
+HÜKÜM : Beraat
+
+I-) Katılan vekilinin “2004 takvim yılında sahte fatura kullanmak” suçu nedeniyle verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “2004 takvim yılında sahte fatura kullanmak” suçunun yasada gerektiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususta 1412 sayılı CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II-) Katılan vekilinin “2005 takvim yılında sahte fatura kullanmak” suçundan açılan kamu davası nedeniyle verilen hükme yönelik temyizine gelince;
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, Bakırköy Cumhuriyet Başsavcılığının 26.06.2007 tarih ve 2007/3571 esas sayılı iddianamesi ile Gelir İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı'nın 21.03.2007 tarihli mütalaası, vergi suçu ve vergi inceleme raporlarından farklı olarak sanık hakkında, “ 2004 ve 2005 takvim yıllarında sahte fatura kullanmak” suçlarından kamu davasının açıldığı, sahte fatura kullanmak ve düzenlemek suçlarının birbirinden ayrı ve bağımsız suçları oluşturup, birbirine dönüşmeyeceği ve “sahte fatura kullanmak” suçundan yargılama koşulu olan mütalaa da bulunmadığı gözetilmeden, iddianame dışına çıkılmak suretiyle vergi incelemesine konu olmasına rağmen, dava konusu
+yapılmayan “2005 takvim yılında sahte fatura düzenlemek” suçundan yazılı şekilde hüküm
+kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.11.2012 gününde oybirliğiyle karar verildi.
