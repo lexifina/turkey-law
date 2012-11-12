@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10816 E. , 2012/11091 K.
+
+"İçtihat Metni"Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek suçundan sanık ...'in yapılan yargılanması sırasında; Marmaraereğlisi Sulh Ceza Mahkemesiyle İstanbul 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Marmaraereğlisi Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Sulh Ceza Mahkemesinin 15/12/2011 gün ve 2011/323 E. 2011/1740 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
