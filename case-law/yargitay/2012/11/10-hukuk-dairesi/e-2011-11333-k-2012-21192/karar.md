@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/11333 E. , 2012/21192 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Nak.İnş.Ltd.Şti. adına Av. ... 2-... Yapı Tasarım İnş.San. ve Tic.A.Ş. adına Av. ... 3-... arasındaki dava hakkında Bakırköy 7. İş Mahkemesinden verilen 07.06.2011 günlü ve 602/332 sayılı hükmün, davacı Kurum ve davalılardan ... Yapı Tasarım İnş.San. ve Tic.A.Ş. Avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içeriğinde mevcut bulunan Gelir Bağlama Kararında, sigortalının 01.07.2010 tarihinde kontrol kaydı bulunmasına rağmen, kontrol kaydının sonucunun mahkemece araştırılmamış olduğu anlaşılmakla, kontrol muayenesi sonucu düzenlenen rapor uyarınca sürekli işgöremezlik oranının değiştirilmesine karar verilip verilmediği hususunun Kurumdan sorularak, Kurumdan alınacak cevabı yazı eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 12.11.2012 gününde oybirliğiyle karar verildi.
