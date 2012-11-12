@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2012/9414 E. , 2012/12800 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, kayden maliki olduğu 3740 ve 3742 parsel sayılı taşınmazlarının, kandırılmak suretiyle temin edilen vekaletnameye istinaden vekili ... Yaman tarafından vekilin oğlu davalı ...'e muvazaalı olarak temlik edildiğini, yine 3741 sayılı parselin kamulaştırılması sonucu tahsil edilen bedelinin de kendisine ödenmediğini, sürerek, tapu iptali ve tescil, olmazsa tazminat ile ayrıca kamulaştırma bedeline ilişkin alacak isteklerinde bulunmuştur.
+Bir kısım davalılar, davanın reddini savunmuşlardır.
+Mahkemece, vekalet görevinin kötüye kullanılması suretiyle 3740 ve 3742 sayılı parsellerin davalı ...'e temlik edildiği, anılan taşınmazların imar görerek 757 ada 2, 3 ve 4 sayılı parseller oldukları, 3741 sayılı parselin ise D.S.İ. Genel Müdürlüğü tarafından kamulaştırılmış olup, kamulaştırma bedellerinin davalı ...'e ödendiği gerekçesiyle, davalı ... yönünden davanın kabulüne, diğer davalılar bakımından davanın reddine ilişkin karar Dairece "......vekalet görevinin kötüye kullanıldığı saptanmak suretiyle 3740 ve 3742 parsel sayılı taşınmazlar bakımından tapu iptal ve tescil isteğinin kabulüne karar verilmiş olması doğru olduğuna göre; davalı ...’ın bu yöne değinen temyiz itirazları yerinde değildir. Reddine.Ancak; 3741 sayılı parselin kamulaştırılması nedeniyle alacak isteği bakımından, ... Asliye Hukuk Mahkemesi’nin 14.09.2006 tarih ve 152-227 sayılı kararıyla hükme bağlanan ve kesinleşen 27.549,41.-TL. üzerinden ve faiz isteği de gözetilmek suretiyle hüküm kurulması gerekirken, faize faiz yürütür şekilde ve davacının yapmadığı masrafları kapsar biçimde fazla bedele hükmedilmiş olması doğru değildir.Diğer yandan kabule göre de; harç ve vekalet ücretinin keşfen belirlenen ve harcı tamamlanan iptal tescil davasına konu taşınmazların değerleri ile hükmedilen alacak toplamı üzerinden belirlenmesi gerekirken, fazla harç ve vekalet ücretine hükmedilmesinin de isabetsiz" olduğuna değinilerek bozulmuş,mahkemece bozma ilamına uyularak yapılan yargılama sonucunda 27.549,41.-TL kamulaştırma bedel farkının icra dosyasına ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya ödenmesine,fazlaya ilişkin kamulaştırma bedel farkına yönelik talebin reddine karar verilmiştir.
+Karar, davalı ... vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalı ...'in temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 11.329.26.-TL. bakiye onama harcının temyiz edenden alınmasına, 12.11.2012 tarihinde oybirliğiyle karar verildi.
