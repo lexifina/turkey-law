@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/11069 E. , 2012/12450 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A
+Kadastro sırasında ... köyü, 288 ada 37 ve 270 ada 6 parsel sayılı sırasıyla 758,47 m² ve 3361.06 m2 yüzölçümündeki taşınmazlar, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tesbit edilmiştir. Davacı Hazine, taşınmazların ham toprak niteliğinde olduğu ve 3402 sayılı Kanunun 14. maddesindeki zilyetlikle taşınmaz edinme koşullarının oluşmadığını iddia ederek, taşınmazların Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın reddine ve dava konusu parsellerin tesbit gibi ... mirasçıları adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen ... mirasçıları yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/11/2012 gününde oybirliği ile karar verildi.
