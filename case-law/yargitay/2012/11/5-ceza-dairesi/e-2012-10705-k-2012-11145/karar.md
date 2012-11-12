@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10705 E. , 2012/11145 K.
+
+"İçtihat Metni"Kanuna aykırı toplantı ve gösteri yürüyüşü düzenlemek suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Diyarbakır 5. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Asliye Ceza Mahkemesinin 13/03/2012 gün ve 2012/208 E. 2012/181 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
