@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10720 E. , 2012/11125 K.
+
+"İçtihat Metni"Hırsızlık ve mala zarar verme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mardin 2. Asliye Ceza Mahkemesiyle Mazıdağı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Mazıdağı Asliye Ceza Mahkemesi ile Mardin 2. Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/11/2012 tarihinde oybirliğiyle karar verildi.
