@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1788 E. , 2012/7845 K.
+
+"İçtihat Metni" Davalı ... mirasçılarından ..., ...'a aleyhindeki mahkeme hükmünün tebliğini içeren belge dosyada bulunmamaktadır. İlgililere mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde mahkeme hükmünün 7201 Sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.11.2012 gününde oybirliği ile karar verildi.
