@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2011/21082 E. , 2012/23501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'ın önceden kasıtlı suçtan hükümlülükleri bulunması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- Suç tarihinde adli sicil kaydı bulunmayan sanık ... hakkında belirlenen cezanın iki yıldan aşağı olması karşısında; hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nın 231. maddesi uyarınca ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de gözetilerek hükmün açıklanmasının geri bırakılması hükümlerinin değerlendirilmesi zorunluluğu,
+2- Müştekinin suça konu cep telefonlarını soruşturma aşamasında iade alması, geri kalan zararının bir kısmını sanık ...'ın babasının gidermesi ve müştekinin ek beyanında da kalan zararını da istememesi dikkate alınarak, sanıklar hakkında TCK'nın 168/1-4 maddesindeki etkin pişmanlık hükümlerinin uygulanma koşulları araştırılmadan hüküm kurulması
+3- 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasanın 108/4, 5, 6. fıkralarında “Hakim, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıverilmeye ilişkin hükümler uygulanır. Hakim, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir.”hükmünü düzenlemiştir. Buna göre denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek mahkemeye aittir.
+Buna göre; hüküm kurulurken mükerrir olan sanık hakkında TCK’nın 58/7. maddesi uyarınca “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra da denetimli serbestlik tedbirinin uygulanmasına” karar verilmesiyle yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de her suç bakımından belirlenmesi,
+4- CMK'nın 232. maddesine aykırı olarak kararda, suç yerinin belirtilmemesi
+Bozmayı gerektirmiş, sanık ... müdafii ve sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 12.11.2012 tarihinde oybirliği ile karar verildi.
