@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3314 E. , 2012/7849 K.
+
+"İçtihat Metni" Dava, haksız fiil niteliğinde olan kaçak elektrik kullanımına dayalı itirazın iptali istemine ilişkindir. Karar Sulh Hukuk Mahkemesince verilmiş ve dosya 27.02.2012 tarihinde Yargıtay'a gelmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı ve karar veren mahkeme dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (3).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 12.11.2012 tarihinde oybirliğiyle karar verildi.
