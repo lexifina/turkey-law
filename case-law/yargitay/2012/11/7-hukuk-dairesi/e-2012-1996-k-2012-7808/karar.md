@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1996 E. , 2012/7808 K.
+
+"İçtihat Metni" Davalılardan ... ...'ın 15.07.2007 tarihinde öldüğü anlaşıldığından mahkeme hükmünün mirasçıları eşi ... çocukları ..., ..., ...'a usulüne uygun tebliğ edilmediği anlaşılmaktadır. Davalılar ... mirasçılarına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.11.2012 gününde oybirliği ile karar verildi.
