@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/12349 E. , 2012/14627 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına ve hükmün dayandığı gerekçelere göre davalı ... ve ... A.Ş.'nin hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak Harçlar Yasasının 13/j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmın kaldırılarak yerine “satış bedeli üzerinden alınacak harçtan davalı Hazine hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payları oranında paydaşlardan alınmasına” ibaresinin eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15'ar TL’nin mahsubu ile bakiyesinin temyiz edenlerden (Maliye Hazinesi hariç) alınmasına, 12/11/2012 tarihinde oybirliğiyle karar verildi.
