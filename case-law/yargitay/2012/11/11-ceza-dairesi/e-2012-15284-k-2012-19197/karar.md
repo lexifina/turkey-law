@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15284 E. , 2012/19197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mükerrer açılan davanın reddi
+
+Farklı mükellefiyetler adına bastırılan faturaların sahte olarak düzenlenmesi halinde, eylemlerin birbirinden bağımsız ve ayrı suçları oluşturacağı, somut olayda; bir ihbar üzerine ….Ünye/ORDU adresinde 27.05.2005 tarihinde yapılan aramada ele geçen belgelerin incelenmesi üzerine düzenlenen vergi tekniği ve vergi suçu raporları ile aralarında sanık ...’ün de bulunduğu şahıslar hakkında Ünye Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu ve adı geçen Cumhuriyet Başsavcılığınca 19.03.2007 tarih, 2007/36 sayılı tefrik kararı ile her bir mükellefiyet yönünden, bağlı oldukları Vergi Daireleri esas alınarak ayırma ve sonrasında da yetkisizlik kararlarının verildiği, 18.01.2008 tanzim tarihli 2008/369-139 sayılı iddianame ile sanığın Samsun ili Defterdarlığı Gaziler Vergi Dairesinin 798 010 2590 vergi kimlik numarası ve “Lider İnşaat” unvanlı mükellefiyeti nedeniyle işlediği iddia olunan sahte fatura düzenlemek suçu nedeniyle kamu davası açıldığı, bu davaya konu fiilin, yargılaması Ünye Asliye Ceza Mahkemesinde devam eden davaya konu suçlardan ayrı ve bağımsız olması nedeniyle yargılamaya devam olunarak işin esası hakkında bir karar verilmesi gerektiği gözetilmeden, kamu davasının mükerrer açıldığının kabulüyle reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.11.2012 gününde oybirliğiyle karar verildi
