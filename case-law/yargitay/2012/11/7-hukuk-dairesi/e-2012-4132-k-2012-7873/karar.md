@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4132 E. , 2012/7873 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtay'ca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, elektrik aboneliğinin kesilmemesi yönündeki muarazanın giderilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere ve Müşteri Hizmetleri Yönetmeliğinin 9.maddesi gereğince sadece mesken dışındakilerin tadilat projesini sunma yükümlülüğünün bulunmasına, davacının, mesken abonesi olması nedeniyle tadilat projesi verme zorunluluğunun olmadığının anlaşılmasına bu durumda davacıdan tadilat projesi isteyen davalının davanın açılmasına neden olduğunun sabit görülmesine göre mahkemece davanın esası hakkında karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik bulunmadığından davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 13.11.2012 gününde oybirliği ile karar verildi.
