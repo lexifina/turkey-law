@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1686 E. , 2012/7910 K.
+
+"İçtihat Metni" 1-Dava konusu 132 ada 142 ve 143 parsel sayılı taşınmazların bulunduğu bölgede yetkili ve idari merciler tarafından 4753 ve 5618 Sayılı Yasalar uyarınca mera tahsisi yapılıp yapılmadığı, mera tahsisi yapılmış ise mera tahsis kaydı ve dayanağı belgelerin İl Tarım Müdürlüğü'nden;
+2-Dava konusu taşınmazlara komşu 132 ada 127, 247, 144, 146 ve 97 parsel sayılı taşınmazlara ait tespit tutanaklarının onaylı örnekleri ile tutanaklar kesinleşmiş ise tapu kayıtlarının Tapu Sicil Müdürlüğü'nden; getirtilerek dosyaya konulması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek yeniden yazışmaya ve yargılama giderine meydan verilmeksizin tümüyle yerine getirilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.11.2012 gününde oybirliği ile karar verildi.
