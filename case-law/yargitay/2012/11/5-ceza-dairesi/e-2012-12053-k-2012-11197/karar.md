@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/12053 E. , 2012/11197 K.
+
+"İçtihat Metni"298 sayılı Yasaya aykırı hareket etme suçundan sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle Uludere Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16/07/2010 gün ve 2010/565 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uludere Asliye Ceza Mahkemesinin 09/03/2010 gün ve 2010/81 E. 2010/161 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
