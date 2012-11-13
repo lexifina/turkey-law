@@ -1,0 +1,7 @@
+(Kapatılan)20. Hukuk Dairesi 2011/17361 E. , 2012/12639 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar ... ve arkadaşları vekili ile davalılar ... ve arkadaşları vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için Yargıtayca incelenmesine gerek görülen; Dava dosyası yeminleri tahtında keşfe katılan ... uzmanı bilirkişi, jeolog bilirkişi, arkeolog bilirkişi ve harita mühendisi bilirkişiye verilerek, 150 - 200 metre çapında derinliği 3 - 4 metre olan çukur şeklindeki, kot olarak taşınmazın diğer bölümlerine göre daha düşük olup, üzerinde kesme taşlar ve arkeolojik kalıntılar bulunduğu bildirilen bölüm ile ... uzmanı bilirkişi ve jeolog bilirkişinin imar ve ihya edilmediğini ve ziraatte kullanılmadığını bildirdiği (B) bölümünün aynı yer olup olmadığı konusu incelenerek, bu bölümlerin infaza elverişli krokiler düzenlenerek, çekişmeli parselin çap krokisi ile çakıştırılmak suretiyle, bu bölümleri çekşimeli parselin korkisi üzerinde gösteren infaza olanak veren müşterek imzalı ifraz kroksi düzenlettirilerek dosyasına eklenmesi,Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi göndermesiyle H.U.M.K.’nın 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 13/11/2012 günü oy birliği ile karar verildi.
