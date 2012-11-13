@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12132 E. , 2012/11209 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'un yapılan yargılanması sırasında; Eskişehir 2. Ağır Ceza Mahkemesiyle Eskişehir 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 2. Ağır Ceza Mahkemesinin 13/07/2012 gün ve 2012/197 E. 2012/227 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
