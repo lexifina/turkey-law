@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10387 E. , 2012/11289 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair İzmir 16. Asliye Ceza Mahkemesinden verilen 29.04.2009 gün ve 2008/250 Esas, 2009/388 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların savunması ile müştekinin beyanının bulunduğu 10.09.2008 günlü oturuma ait duruşma tutanağının 1 ve 2. sayfasının zabıt katibi tarafından imzalanmadığı anlaşıldığından, bu noksanlığın tamamlanmasından sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.11.2012 tarihinde oybirliğiyle karar verildi.
