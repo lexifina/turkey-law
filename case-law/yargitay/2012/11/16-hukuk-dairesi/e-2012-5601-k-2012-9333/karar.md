@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5601 E. , 2012/9333 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen davalı A.... geldi. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Çatalköprü Köyü 121 ada 28 parsel sayılı 1158,18 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla ... kızı ... ve ... oğlu ... adına tespit ve 25.10.2007 tarihinde tescil edilmiştir. Davacılar ...vekili, 06.01.2010 tarihli dava dilekçesi ile tapu kaydı, pay satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.11.2012 gününde oybirliği ile karar verildi.
