@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/12401 E. , 2012/11199 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Burhaniye Ağır Ceza Mahkemesiyle Burhaniye Sulh Ceza Mahkemesi (Kapanan Gömeç Sulh Ceza Mahkemesi) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Burhaniye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/08/2012 gün ve 2012/1525 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Sulh Ceza Mahkemesi (Kapanan Gömeç Sulh Ceza Mahkemesi) kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 29/08/2012 gün ve 2012/1525 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
