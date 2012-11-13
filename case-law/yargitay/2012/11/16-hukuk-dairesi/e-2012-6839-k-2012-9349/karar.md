@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/6839 E. , 2012/9349 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacılar vekili Avukat ... geldi. Karşı taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli Hisarönü Köyü 315 ada 11 parsel sayılı taşınmaza komşu olan 315 ada 10, 12, 13, 13, 19, 76 ve 77 parsel sayılı taşınmazlarla ilgili kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak; kadastro tespitleri kesinleşmiş olan taşınmazlar hakkında kadastro sonucu oluşmuş sicil kayıtları ile varsa kesinleşmelerine esas olan onaylı ilam örneklerinin (yerel mahkeme ve ilgili Yargıtay Dairesi ilam örneklerinin); kadastro tespitleri kesinleşmemiş taşınmazlara ait dava dosyaları hakkında düzenlenecek dosya inceleme tutanaklarının getirtilerek dosya içine konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2012 gününde oybirliğiyle karar verildi.
