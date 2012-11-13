@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/7993 E. , 2012/14687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağı nedeniyle yapılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece ...nun 4. maddesi gereği dava dilekçesinin görev yönünden reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde 1.7.2008 başlangıç tarihli ve beş yıl süreli sözleşme ile kiracı olan davalı hakkında 2008 yılı kira bedellerinden ödenmeyen 8.000.- TL.nın tahsili amacıyla başlatılan icra takibine davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ve % 40 tazminat talep etmiş, davalı ise davanın reddini savunmuştur.
+1.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 1. maddesinin 1. fıkrası hükmüne göre; bu kanunun yargı yolu ve göreve ilişkin hükümleri, Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmaz. Eldeki dava, kira alacağı istemine ilişkin olup 28.1.2011 tarihinde açılmıştır. Buna göre olaya 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun göreve ilişkin 8. maddesi hükmü uygulanacaktır. Akdin feshi ve tahliye istemi olmaksızın kira alacağı ve tazminat davalarında görevli mahkeme dava değerine bakılarak tayin edilecektir. Olayda; dava değeri 8.000.- TL olup, dava tarihi itibariyle görevli mahkeme Asliye Hukuk Mahkemesidir. Bu nedenle mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırı olup, hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.11.2012 tarihinde oybirliğiyle karar verildi.
