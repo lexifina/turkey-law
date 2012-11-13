@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/9748 E. , 2012/23836 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığı adına katılma talebinde bulunulduğu ve katılma kararı bu yöndeki dilekçeye istinaden verildiği halde, gerekçeli karar başlığında İstanbul VI Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Müdürlüğünün katılan olarak gösterilmesi, inşaatçı bilirkişi raporu ile suç tarihinin 1980 yılı olarak belirlendiği gözetilmeyerek gerekçeli karar başlığında 23/02/2007 olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiş olup;
+23/02/2007 tarihinde Adapazarı Belediyesi görevlileri tarafından düzenlenen inşaat seviye tespit zaptı ile sanık tarafından Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 16/01/1993 tarihli ve 2916 sayılı kararı ile 1. derece doğal sit alanı olarak belirlenen Sakarya ili, Merkez ilçesi, Poyrazlar köyü, 725 parsel sayılı taşınmazda izinsiz olarak bina inşa edildiğinin tespit edildiği, mahkemece icra edilen keşfe katılan mimar ve inşaatçı bilirkişiler tarafından düzenlenen rapor ve ek raporlar ile dosya kapsamında mevcut 1982-1986 yıllarına ait bina vergi makbuzları ve tüm bilgiler değerlendirildiğinde dava konusu bina inşaatının bitim tarihinin 01/01/1980 olup intisap tarihinin 30/12/1980 olduğunun, bu itibarla Kurulun suça konu taşınmazın sit alanı olarak tesciline ilişkin 16/01/1993 tarihli kararından önce yapılmış olduğunun, bu tarihten sonra yeni yapı yapılmadığının belirlendiği anlaşılmakla,
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlenmediğinin sabit olduğu, sanığın üzerine atılı suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik araştırma sonucu beraat karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA,13/11/2012 tarihinde oybirliğiyle karar verildi.
