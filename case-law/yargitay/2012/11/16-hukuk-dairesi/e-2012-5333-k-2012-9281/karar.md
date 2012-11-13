@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5333 E. , 2012/9281 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 131 ada 8, 136 ada 2 ve 11 parsel sayılı 1419,09, 252,22 ve 639,42 metrekare yüzölçümündeki taşınmazlar dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından Asliye Hukuk Mahkemesinde Hazine ve Bolkuş Köyü Tüzel Kişiliği aleyhine açılan tescil davası çekişmeli taşınmazlar hakkında tutanak düzenlenmiş olması nedeni ile Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 131 ada 8 ve 136 ada 2 parsel sayılı taşınmazların davacı ... adına, 136 ada 11 parsel sayılı taşınmazın 5/6 payının davacı ..., 1/6 payının ise dava dışı...adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.11.2012 gününde oybirliği ile karar verildi.
