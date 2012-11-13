@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6486 E. , 2012/11252 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Samsun 2. Asliye Ceza Mahkemesinden verilen 18.09.2007 gün ve 2007/399 Esas, 2007/523 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların zorla araca bindirerek hükmü temyiz etmeyen sanık ...'nın babasına ait eve getirdikleri mağdureyi, şahsına bir zarar vermeksizin burada bırakarak evden ayrıldıkları, mağdurenin telefonla araması üzerine olaydan haberdar olan babasının mağdureyi buradan teslim aldıktan sonra şikâyette bulunduğunun anlaşılması karşısında sanıklar hakkında TCK.nın 110. maddesinin uygulanması gerektiği gözetilmeden fazla ceza tayini,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.11.2012 tarihinde oybirliğiyle karar verildi.
