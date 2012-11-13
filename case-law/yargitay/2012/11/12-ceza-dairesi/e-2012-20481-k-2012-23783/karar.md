@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2012/20481 E. , 2012/23783 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini taksirle tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 180/1,62/1,50/1-a,52,63 maddeleri uyarınca mahkumiyet
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sürücü belgesiz ve 65 promil alkollü sanığın, yönetimindeki otomobille, gece vakti, aydınlatmanın bulunmadığı yerleşim yeri sınırları dahilinde, kontrolsüz hemzemin geçitten geçerken, aracının sol ön tekerini demiryoluna bitişik çukura, farketmemesi nedeniyle düşürmesi sonucu, orta ve arka kısmı demiryolu üzerinde kalan aracına TCDD Denizli-İstanbul seferini yapan trenin duramayarak çarpması sonucu meydana gelen maddi hasarlı kazada, sanığın hemzemin geçitten geçerken gerekli özen ve dikkati göstermemesi şeklinde gelişen taksirli eylemiyle demiryolu ulaşımında, kişilerin hayatı, sağlığı ve malvarlığı bakımından tehlikeye yol açtığı ve sanığa atılı trafik güvenliğini taksirle tehlikeye sokma suçunun yasal unsurları itibariyle oluştuğu anlaşılmakla, sanık hakkında verilen mahkumiyet hükmünde bir isabetsizlik görülmediğinden; sanığın bir nedene dayanmayan ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.11.2012 tarihinde oybirliğiyle karar verildi.
