@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12136 E. , 2012/11221 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 31. Asliye Ceza Mahkemesiyle İstanbul 48. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 48. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 02/05/2011 gün ve 2011/131 E. 2011/423 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
