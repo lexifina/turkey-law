@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7269 E. , 2012/9284 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu 118 ada 60 parsel sayılı 9586,24 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tescil edilmiştir. Davacı ..., tapu kaydına ve zilyetliğe dayanarak davalı adına kadastroca oluşan tapu kaydının iptali ve taşınmazın adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazın tapu kaydının iptali ile fen bilirkişi krokisinde (A) harfi ile gösterilen bölümünün davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Her ne kadar davacının dayanağı olan tapu kaydının uygulaması yeterli değilse de; kadastroca oluşturulan tapu kaydının zilyetliğe dayalı olduğu ve temyiz konusu bölüm üzerinde kadastro tespit gününe kadar davacı yararına 3402 sayılı Yasa'nın 14. maddesinde öngörülen edinme koşullarının gerçekleştiği toplanıp değerlendirilen delillerle belirlenmiş olup, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 13.11.2012 gününde oybirliği ile karar verildi.
