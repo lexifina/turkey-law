@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11754 E. , 2012/11206 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'ın yapılan yargılanması sırasında; Konya 3. Ağır Ceza Mahkemesiyle Konya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 6. Asliye Ceza Mahkemesinin 08/02/2012 gün ve 2009/1366 E. 2012/100 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
