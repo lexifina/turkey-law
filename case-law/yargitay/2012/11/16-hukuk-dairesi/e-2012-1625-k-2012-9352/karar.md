@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/1625 E. , 2012/9352 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında temyize konu olan Dilekli Köyü 165 ada 220 parsel sayılı 1258.71 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına, 165 ada 221 parsel sayılı 2030.65 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına; 165 ada 222 parsel sayılı 1213.29 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla ... oğlu ... ve ... kızı ... adına tespit ve 03.03.2005 tarihinde tescil edilmiştir. Davacı Hazine temsilcisi 17.07.2007 tarihli dava dilekçesi ile tapu kaydına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.11.2012 gününde oybirliği ile karar verildi.
