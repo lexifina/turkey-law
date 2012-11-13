@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5098 E. , 2012/9322 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Gürsu Köyü çalışma alanında bulunan 113 ada 13 parsel sayılı 3368,77 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit hisse ile davalılar... ve ...; 113 ada 14 parsel sayılı 2924,52 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit hisse ile davalılar ...ve ...; 113 ada 16 parsel sayılı 3589,84 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ...; 113 ada 17 parsel sayılı 2538,93 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adlarına tespit edilmiştir. Davacı Hazine, tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.11.2012 gününde oybirliği ile karar verildi.
