@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12390 E. , 2012/11195 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; Tavşanlı Ağır Ceza Mahkemesiyle Tavşanlı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tavşanlı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tavşanlı Asliye Ceza Mahkemesinin 03/07/2012 gün ve 2010/148 E. 2012/448 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/11/2012 tarihinde oybirliğiyle karar verildi.
