@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/2987 E. , 2012/8218 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+1-Oluşa ve dosya kaspsamına göre; olay günü maktulenin, kızına karşı saldırgan bir tavır sergileyerek taşla vurması sebebiyle araya girerek kendisini tutan sanığa tekme atıp hakaret etmesi üzerine sanığın, maktulenin boynunu sıkmak suretiyle öldürdüğü olayda; basit şekilde yaralama ve hakaretten ibaret haksız tahrik teşkil eden söz ve davranışlarının ulaştığı boyut dikkate alınarak; 18 ile 24 yıl arasında hapis cezası öngören 5237 sayılı TCK.nun 29. maddesi uygulamasında alt ve üst sınırlar arasında makul bir ceza tayini yerine yazılı şekilde 18 yıl hapis cezasına hükmedilmek suretiyle eksik ceza verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın eşini kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, meşru savunmaya, tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 13/11/2012 gününde oybirliği ile karar verildi.
