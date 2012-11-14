@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9731 E. , 2012/19440 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın 13.11.2000 tarihinde müştekinin işyerinden çalınan 7149896 seri numaralı boş çeki sahte olarak 28.04.2001 tarih ve 6.750.000.000 TL meblağ yazarak doldurarak haklarındaki evrak tefrik edilen...ve...kardeşlere verip kullanmak suretiyle müsned suçları işlediklerinin iddia olunması karşısında, suça konu çekin iddianamede ayrıntıları belirtilen 7149896 seri numaralı 28.04.2001 keşide tarihli ve 6.750.000.000 TL meblağlı olmasına rağmen, sehven 18.05.2001 keşide tarihli, 1.875.000,000. TL bedelli dosyayla ilgisi olmayan çekin adli emanetin 2003/211 sırasına kayden alındığı, bundan sonraki tüm yargılama aşamalarında bu çek dava konusu çekmiş gibi işlem yapıldığı, mahkemenin iğfal kabiliyetine ilişkin gözleminin, bilirkişi raporlarının bu çek esas alınarak değerlendirildiği ve buna dayanılarak hüküm kurulduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; suça konu çekin verildiği...ve...isimli şahıslar hakkında tefrik edilen soruşturmanın akıbeti araştırılarak, suça konu çek aslının dosyaya celbedilip yargılamanın bu çek üzerinden yapılması ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden davayla ilgisi olmayan çek üzerinden yargılama yürütülerek eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 14.11.2012 gününde oybirliğiyle karar verildi.
