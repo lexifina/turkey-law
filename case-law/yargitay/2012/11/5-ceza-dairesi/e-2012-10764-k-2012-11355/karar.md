@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10764 E. , 2012/11355 K.
+
+"İçtihat Metni"2313 sayılı Kanuna aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; Mardin 2. Asliye Ceza Mahkemesiyle Mardin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mardin 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 09/11/2010 gün ve 2010/132 E. 2010/200 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
