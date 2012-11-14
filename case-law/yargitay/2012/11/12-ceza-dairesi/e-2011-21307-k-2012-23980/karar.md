@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/21307 E. , 2012/23980 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hükü : 2863 sayılı Kanunun 65/b; 5237 sayılı TCK'nın 62/1,52/4, 51/1. maddeleri gereğince mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkûmiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, Antalya Kültür ve Tabiat Varlıkları Koruma Bölge Kurulu'nun 29.02.2008 gün ve 571 sayılı kararıyla 1. derece doğal sit alanı olarak tescil edilen, Antalya ili, Manavgat ilçesi, Karabük köyü, Pelitdibi mevkii, 151 ada, 10 parselde bulunan yerde, jandarmanın önleyici hizmet devriyesi yaptığı esnada sanığın inşaat çalışması için temel duvarı ördüğüne dair olay yeri tespit tutanağı tutulduğu, dosya içerisinde mevcut bilirkişi raporlarına göre, davaya konu inşaatın 10 x 10 metre ebatlarında, 100 metrekare alanlı, ev olarak yapılmak üzere subasman halinde bir inşaat olduğu, bu inşaatın dış duvarlarının tabii zeminden ortalama 70 cm yüksekliğinde ve 55 cm kalınlığında olarak harç dolgulu taş duvar olduğunun bildirildiği, sanığın savunmasında söz konusu yerin sit alanı olduğunu bilmediğini, sit alanı olduğunu öğrendiğinde faaliyeti durdurduğunu beyan eden savunması karşısında, söz konusu yerin sit alanı tescil edildiğine dair kararın usulüne uygun olarak ilan edilip edilmediğinin araştırılarak ilan edilmiş ise söz konusu tutanakların dosya içerisine celbi ile sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayalı mahkumiyet kararı verilmesi,
+Kabule göre de; sanığın adli sicil kaydında bulunan Serik Sulh Ceza Mahkemesi'nin 2004/8 E. 2006/66 K. sayılı ilamının tekerrüre esas olduğunun gözetilmemesi,
+Kanuna aykırı olup, katılan vekilin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14.11.2012 tarihinde oybirliğiyle karar verildi.
