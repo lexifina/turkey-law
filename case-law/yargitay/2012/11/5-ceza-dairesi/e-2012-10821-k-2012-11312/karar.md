@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10821 E. , 2012/11312 K.
+
+"İçtihat Metni"Tehlikeli maddeleri izinsiz bulundurma ve nakil suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle Tokat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tokat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 28/06/2012 gün ve 2012/851 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 28/06/2012 gün ve 2012/851 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
