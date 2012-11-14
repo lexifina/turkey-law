@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2011/6838 E. , 2012/7112 K.
+
+"İçtihat Metni"Davacı-k.davalı ... İnş.Mak.San.Tic.Ltd.Şti. ile davalı-k.davacı Milli Savunma Bakanlığı İç Tedarik Bölge Başkanlığı arasındaki davadan dolayı ... 11. Asliye Ticaret Mahkemesince verilen 05.07.2007 gün ve 2005/361-2007/374 sayılı hükmü onayan Dairemizin 01.06.2011 gün ve 2010/1021-2011/3232 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle davacı yüklenicinin ticaret ünvanı “... İnş.Mak.San. ve Tic. Ltd.Şti.” olup, yerel mahkemenin gerekçeli kararının başlığında “... Mak.San. ve Tic. Ltd.Şti.” olarak yazılması maddi hataya dayalı olup mahkemesince her zaman tamamlanabileceğinin tabiî olmasına göre, tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00'şer TL para cezasının karar düzeltme isteyen taraflara, bakiye 5,70 TL red harcının karar düzeltme isteyen davacı-k.davalıya yükletilmesine, 21.01.1982 gün ve 2588 Sayılı Kanun’la değiştirilen 492 Sayılı Harçlar Kanunu’nun 13. maddesine eklenen (J) bendi gereğince davalı-k.davacıdan harç alınmasına yer olmadığına, 14.11.2012 gününde oybirliğiyle karar verildi.
