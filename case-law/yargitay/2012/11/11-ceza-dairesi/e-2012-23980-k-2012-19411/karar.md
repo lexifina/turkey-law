@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23980 E. , 2012/19411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Tekerrüre esas sabıkası olan sanık hakkında TCK.nun 58. maddesinin uygulanmamasındaki isabetsizlik ile sahte fatura düzenlemek suçunun defter ve belgeleri ibraz etmemek suçunu da kapsadığı belirtilerek, defter ve belgeleri ibraz etmemek suçundan hüküm kurulmaması ve sanık hakkında “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarını işlediği iddiası ile kamu davası açıldığının anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu’nun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere her takvim yılının ayrı ve bağımsız suçları oluşturduğu, aynı takvim yılında farklı tarihlerde birden çok sahte fatura düzenlenmesi durumunda ise faturaların adet ve tutarları, zarar miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınarak temel ceza alt sınırdan uzaklaşılarak tayin edilip zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak her bir takvim yılı için ayrı hüküm kurulması gerektiği gözetilmeden yazılı şekilde tek hüküm kurulması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 14.11.2012 gününde oybirliği ile karar verildi.
