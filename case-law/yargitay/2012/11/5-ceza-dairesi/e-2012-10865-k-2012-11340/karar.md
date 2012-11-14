@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10865 E. , 2012/11340 K.
+
+"İçtihat Metni"Tehdit, konut dokunulmazlığını ihlal etmek ve mala zarar vermek suçlarından sanık ...'ün yapılan yargılanması sırasında; Tire Asliye Ceza Mahkemesiyle Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/06/2012 gün ve 2012/501 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tire Asliye Ceza Mahkemesinin 29/02/2012 gün ve 2011/277 E. 2012/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
