@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10826 E. , 2012/11333 K.
+
+"İçtihat Metni"Hırsızlık ve belgede sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, eylemin TCK'nın 158/1-d maddesi kapsamında olması ihtimaline göre, yerinde görülmeyen İzmir 7. Ağır Ceza Mahkemesinin 17/06/2011 gün ve 2011/225 E. 2011/169 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
