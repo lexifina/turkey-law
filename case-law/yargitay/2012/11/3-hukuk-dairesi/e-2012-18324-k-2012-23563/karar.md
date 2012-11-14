@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/18324 E. , 2012/23563 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 6.418 TL'lik takibe vaki itirazın iptali ile inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1086 Sayılı HUMK döneminde açılan davalara ilişkin olarak eski kanun hükümlerinin uygulanması istisnai olarak HMK geçici 1 ve 2.maddelerinde düzenlenmiştir. 6100 Sayılı HMK’nın geçici 1.maddesine göre ''Bu Kanunun, senetle ispat, istinaf ve temyiz ile temyizde duruşma yapılmasına ilişkin parasal sınırlarla ilgili hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan dava ve işlerde uygulanmaz.'' Buna göre, dava tarihi itibariyle (01.04.2011) somut olayda 1086 sayılı HUMK.nun temyize ilişkin hükümlerinin uygulanması gerektiği sonucuna ulaşılmaktadır.Mahkeme hükmü davacı vekiline, 02.05.2012 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK’nun 437.maddesinde öngörülen sekiz günlük yasal süre geçirildikten sonra 14.05.2012 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebilir. Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin SÜRE YÖNÜNDEN REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 14.11.2012 tarihinde oybirliğiyle karar verildi.
