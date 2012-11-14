@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2012/889 E. , 2012/8266 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+1 ) Katılanlar.... ve ...'in, sanık ... hakkında kurulan 6136 sayılı Yasaya aykırılık ve mağdur ...'yı tehdit suçlarından açılan kamu davasına katılma ve bu suçlardan kurulan hükümleri temyiz etme hak ve yetkileri olmadığından, katılanlar vekilinin sanık ... hakkında 6136 sayılı Yasaya aykırılık ve tehdit suçlarından kurulan hükümlere yönelik temyiz isteminin, CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2) Oluşa, dosya içeriğine ve gösterilen gerekçeye göre; sanığın maktulü tasarlayarak öldürmesi suçunda haksız tahrikin varlığını kabul eden mahkeme uygulamasında bozma nedeni dışında bir isabetsizlik bulunmadığından, olayda haksız tahrik bulunmadığından bahisle bozma öneren tebliğname düşüncesi benimsenmemiştir.
+3 ) Sanık ... hakkında maktul ...'yi tasarlayarak öldürme, tehdit ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerin incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği ve tasarlayarak öldürme suçunda haksız tahrikin varlığı kabul edilmiş, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde haksız tahrik nedeiyle cezadan daha fazla indirim yapılması gerektiğine, temel cezaların alt sınırdan tayin edilmesi gerektiğine, TCK.nun 43. maddesinin uygulanma koşullarının bulunmadığına yönelen, katılanlar ... ve ... vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A) Sanık ... hakkında tehdit ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),
+B ) Sanık ... hakkında tasarlayarak maktul ...'yi öldürme suçundan kurulan hüküm yönünden;
+Oluşa ve dosya içeriğine göre; maktul ...'nin, sanık ...'ın 28 yıldır aynı evde dini nikahla karı koca hayatı yaşadığı ve çocuklarının annesi olan tanık Refika'yla birlikteliğinden ibaret haksız tahrik oluşturan eylemi nedeniyle, 18 yıldan 24 yıla kadar hapis cezası öngören TCK.nun 29.maddesi gereğince asgari oranda indirim yapılması yerine, 21 yıl hapis cezası tayin edilerek sanığa eksik ceza tayini,
+Bozmayı gerektirmiş olup, katılanlar ... ve ... vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 14.11.2012 gününde oybirliği ile karar verildi.
+13/11/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı Mehmet Bayhan'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'nun yokluğunda 15/11/2012 gününde usulen ve açık olarak anlatıldı.
