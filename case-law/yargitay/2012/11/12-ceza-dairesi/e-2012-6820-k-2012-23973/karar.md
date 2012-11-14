@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/6820 E. , 2012/23973 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkumiyet
+
+Taksirle .öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, sanık hakkında tayin edilen cezanın yanlış hesaplandığına ilişkin, katılanların ise, sanığa daha fazla ceza verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddine, ancak,
+Avrupa İnsan Hakları Sözleşmesinin 6/1, Anayasanın 141/3, 5271 sayılı CMK'nın 34/1, 230/1-c, 5320 SY.nın 8/1 maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'un 308/7. maddeleri uyarınca mahkeme kararlarının, sanıkları, mağdurları, Cumhuriyet savcısını ve de herkesi inandıracak ve Yargıtay denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerde tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemece ulaşılan sonuçların iddia savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, bu suretle dava konusu eylemin oluşup oluşmadığı, oluşmuş ise suç olarak tanımlanıp tanımlanmayacağı konusundaki mahkeme kabulünün, duraksamaya yol açmayacak biçimde kararda gösterilmesi gerekirken, bu ilkelere uyulmadan, mahkemece daha önce bozulan karara atıfta bulunmak suretiyle hüküm kurulması,
+Kanuna aykırı sanık müdafinin ve katılanların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 14/11/2012 tarihinde oybirliği ile karar verildi.
