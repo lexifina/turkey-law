@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/6121 E. , 2012/9389 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Gümüşsüyü Mahallesi çalışma alanında bulunan 1865 ada 28 parsel sayılı 243,01 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve üzerindeki evin 30 yıldan beri kimlik bilgilerine ulaşılamayan ...'ın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı, çekişmeli parselin tespit tutanağında kimlik bilgilerinin yazılmadığını belirterek, kimlik bilgilerinin ... oğlu ...'den olma 01.6.1953 doğumlu ... olarak düzeltilmesi talebiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli parselin tespit gibi tesciline, beyanlar hanesinin aynen bırakılmasına, beyanlar hanesinde kullanıcı ...'ın baba adının ... olarak eklenmesine, Kadastro Genel Müdürlüğüne karşı açılan davanın husumet nedeniyle reddine karar verilmiş; hüküm, davalılar adına Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.11.2012 gününde oybirliği ile karar verildi.
