@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/26009 E. , 2012/19433 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin İzmir 1. Asliye Ceza Mahkemesince verilen 24.07.2007 gün 2006/638 Esas, 2007/492 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 19.09.2012 gün 2009/23788-12501 Esas-Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının itirazı ile dosya dairemize gönderilmekle UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra ancak, Dairemizin kararından önce 26.06.2011 tarihinde vefat ettiği anlaşıldığından bu hususa ilişen itirazın kabulüyle, Dairemizin 19.09.2012 gün 2009/23788-12501 Esas-Karar sayılı ilamının kaldırılmasına karar verilerek gereği görüşüldü;
+Güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 26.06.2011 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK.nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmekte, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanığın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca DÜŞÜRÜLMESİNE, 14.11.2012 gününde oybirliğiyle karar verildi.
