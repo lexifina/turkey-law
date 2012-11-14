@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10848 E. , 2012/11302 K.
+
+"İçtihat Metni"Kasten yaralama ve hırsızlık suçlarından sanık ...'ın yapılan yargılanması sırasında; Burhaniye Ağır Ceza Mahkemesiyle Gömeç Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gömeç Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Ağır Ceza Mahkemesinin 20/06/2012 gün ve 2012/248 E. 2012/282 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
