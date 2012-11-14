@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/1031 E. , 2012/34250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şeklide kasten silahla ateş etme
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+28.04.2008 tarihli Ankara Polis Laboratuvarı müdürlüğü ekspertiz raporunda suça konu silahın gaz ayırıcı parçasının daire şeklinde olması, bu nedenle ses gaz fişekleri ile yasak niteliğe haiz özel nitelikteki fişekleri atabilme imkanına sahip olduğunun belirtilmesi karşısında, davaya konu tabancanın marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip dosya kül halinde Adli Tıp kurumuna gönderilerek silahın üretim izni verilen orjinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile gerektiğinde üretici firmadan da sorularak, 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanıp sonucuna göre söz konusu tabancanın gaz tabancası olduğunun anlaşılması halinde, ateşlenebilen bir silahın işlevine uygun ve sonuç doğurmaya elverişli bulunmayan "kuru sıkı" olarak tabir edilen tabanca ile yerleşik yerde ateş etme şeklindeki eylemin, 5326 sayılı Kabahatler Kanunu'nun 36/1. madde ve fıkrasında tanımı yapılan gürültüye neden olma kapsamında olup idari yaptırımı gerektireceği ve anılan Yasanın 18/1. madde ve fıkrası hükmü gözönüne alındığında mülkiyetin kamuya geçirilmesinin de mümkün olmayacağı gözetilmeden, eksik araştırmayla yazılı biçimde beraat kararı verilmesi,
+Yasaya aykırı o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 14.11.2012 gününde oybirliğiyle karar verildi.
