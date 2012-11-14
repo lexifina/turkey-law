@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10795 E. , 2012/11313 K.
+
+"İçtihat Metni"1163 sayılı Kanuna aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 8. Sulh Ceza Mahkemesiyle Şişli 6. (İstanbul 19.) Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesine istinaden ve ... 8. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şişli 6. (İstanbul 19.) Sulh Ceza Mahkemesinin 18/05/2011 gün ve 2011/381 E. 2011/665 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
