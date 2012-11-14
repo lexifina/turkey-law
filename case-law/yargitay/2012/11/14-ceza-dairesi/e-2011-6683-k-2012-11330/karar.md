@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6683 E. , 2012/11330 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Silifke 2. Asliye Ceza Mahkemesinden verilen 25.03.2008 gün ve 2007/28 Esas, 2008/146 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, O Yer Cumhuriyet Savcısı ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.11.2012 tarihinde oybirliğiyle karar verildi.
