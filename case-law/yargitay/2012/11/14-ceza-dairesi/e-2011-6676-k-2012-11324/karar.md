@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/6676 E. , 2012/11324 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 3. Asliye Ceza Mahkemesinden verilen 17.04.2008 gün ve 2006/906 Esas, 2008/338 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.11.2012 tarihinde oybirliğiyle karar verildi.
