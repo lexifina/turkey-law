@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7868 E. , 2012/16716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkilinin çeke dayalı alacağını başlattığı icra takibi ile davalıdan tahsil ettiğini, davalının zamanaşımı itirazının icra müdürlüğü tarafından reddi üzerine bu karara karşı icra hukuk mahkemesine başvurulduğunu, icra hukuk mahkemesince icranın geri bırakılmasına karar verildiğini, davalının yaptığı ödemenin istirdatı için müvekkili aleyhine icra takibi başlattığını, yapılan tahsilatın yasal olduğunu belirterek, müvekkilinin takip nedeniyle davalıya borçlu olmadığının tespitine, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davacının İİK.nun 33/a maddesi uyarınca dava açmadığını, zamanaşımı kararının kesin hüküm haline geldiğini bildirerek davanın reddini istemiştir.
+Mahkemece; zamanaşımına uğrayan bir borcun eda edilmesinde yasal bir engel olmadığı, davalının borçsuzluğunu ileri sürmeyip yalnızca zamanaşımına dayandığına göre bu borcun rızaen veya icra dosyasından yapılan tahsilat ile ödenmiş olmasının sonucu değiştirmeyeceği, icra mahkemesince verilen icranın geri bırakılması kararının alacaklının tahsilatından sonra olması nedeniyle davalının borçsuzluğunu sağlamayacağı gerekçesiyle davalının davacı hakkında yürüttüğü istirdata yönelik takip nedeniyle davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 14.11.2012 gününde oybirliğiyle karar verildi.
