@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2009/2129 E. , 2012/29291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 Sayılı Yasaya Aykırılık
+HÜKÜM : Sanıkların beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Kararın niteliğine, sanıklar ... ve ... 'a ceza verilecek olması halinde, hükmolunacak cezanın neve'i ve miktarı ile, bu sanıkların satışına aracı oldukları ve satın aldıkları 9 şişe viskinin gümrüklenmiş değerine göre, 21 Temmuz 2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5219 sayılı Kanunun 2/A-c ve 3/B madde ve fıkraları ile değişik HUMK’nun 427 ve 1412 sayılı CMUK’nun 305/1.maddelerine göre hükmün temyizi kabil bulunmadığından, 5320 sayılı Yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 317.maddesi uyarınca, müdahil idare vekilinin sanıklar ... ve ... haklarındaki temyiz isteğinin REDDİNE,
+2-Müdahil idare vekilinin sanık ... hakkındaki temyizine gelince;
+Gürcistan vatandaşı olan sanık ... hazırlıkta, Polise ve Cumhuriyet savcısı ile sulh ceza hakimine verdiği ifadelerinde dava konusu 75 şişe viskiyi Gürcistan'dan aldığını, bu viskileri ... isimli arkadaşı aracılığı ile parça parça 3'er litre halinde gümrük kapısından giriş çıkış yapan kişiler vasıtası ile yurda sokup biriktirdiğini ve bunları Hopa'dan Marmaris'e getirdiğini, 9 şişe viskiyi diğer sanıklar aracılığı ile sattığını açıkladığı cihetle yolcu beraberi getirilen eşyanın gümrük vergilerinden muaf tutulması için eşyanın muafiyetten yararlanan yolcuya ait olması ve kendi parası ile alması gerektiği ve söz konusu eşyanın miktar ve mahiyeti itibariyle de ticari nitelikte bulunmaması gerekmektedir.
+Sanık ...'nin suç konusu 75 şişe viskiyi, diğer yolcuların eşyasıymış gibi muafiyet kapsamında yurda soktuğu ve eşyanın ticari miktar ve mahiyette olması nedeniyle, dava konusu eşyaların muafiyet kapsamında değerlendirilemeyeceği gözetilerek, sanığın mahkumiyetine karar verilmesi gerektiği nazara alınmadan oluş ve dosya içeriğine uygun düşmeyen gerekçelerle yazılı şekilde hüküm tesisi,
+Yasaya aykırı, müdahil vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan CMUK.nun 322.maddesi uyarınca istem gibi BOZULMASINA, 14.11.2012 günü oybirliğiyle karar verildi.
