@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10806 E. , 2012/11322 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sincan 1. Ağır Ceza Mahkemesiyle Sincan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 1. Ağır Ceza Mahkemesinin 30/12/2011 gün ve 2011/308 E. 2011/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
