@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10780 E. , 2012/11336 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nun yapılan yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesiyle Sarayköy Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarayköy Sulh Ceza Mahkemesinin 29/03/2012 gün ve 2011/413 E. 2012/137 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
