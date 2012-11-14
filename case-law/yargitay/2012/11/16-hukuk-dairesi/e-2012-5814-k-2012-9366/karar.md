@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/5814 E. , 2012/9366 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Necip Fazıl mahallesi çalışma alanında bulunan 211 ada 2 parsel sayılı 176,71 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve bahçe olarak kullanıcısının tespit edilmediği şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli parselin kendi zilyetliğinde olduğu iddiasına dayanarak adına zilyetlik şerhi verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesine 09.11.1995 tarihinden beri davacı ...'in fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delilerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak; çekişmeli taşınmazın kimsenin kullanımında olmadığına ilişkin mevcut şerh iptal edilmeden şerh verilmesi isabetsiz olup, bozma nedeni ise de; yapılan bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının 2. bent, 2. satırında yer alan "tapu kaydının "sözcüklerinden sonra " beyanlar hanesindeki iş bu taşınmaz bahçe olarak kullanıcısı tespit edilemediğinden ... adına tespit edilmiştir şerhinin iptaline ve" sözcüklerinin yazılarak hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 14.11.2012 gününde oybirliğiyle karar verildi.
