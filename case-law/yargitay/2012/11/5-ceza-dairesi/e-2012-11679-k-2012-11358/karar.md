@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11679 E. , 2012/11358 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 1. Asliye Ceza Mahkemesiyle Gaziantep 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, dosyanın Dairemizin 30/05/2012 gün ve 2012/5566 E. 2012/6039 K. sayılı ilamı ile Gaziantep 2. Ağır Ceza Mahkemesinin kararının kesin olduğu gerekçesiyle tevdii kararıyla mahalline iade edildiği, bu nedenle çözümü gereken uyuşmazlık bulunmadığı anlaşılmakla dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
