@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/11097 E. , 2012/21873 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Sanayi ve Ticaret Ltd.Şti. 2-... İnşaat Taahhüt Mobilya ve Ticaret San.Ltd.Şti. 3-... 4-... Yapı Sanayi ve Ticaret A.Ş. ve ihbar olunanlar 1-Başbakanlık ... Başkanlığı adına Av. ... ... 2-... Sigorta A.Ş. Arasındaki dava hakkında Sakarya İş Mahkemesinden verilen 15.06.2011 günlü ve 310/441 sayılı hükmün, davacı Kurum Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... Yapı Sanayi ve Ticaret A.Ş. hakkında, diğer davalıların vekilleri olan Av. ... ve Av. ... yönünden düzenlenmiş vekaletname var ise getirtildikten, yoksa gerekçeli karar aleyhine hüküm kurulan anılan davalıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 14.11.2012 gününde oybirliğiyle karar verildi.
