@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5800 E. , 2012/9362 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Mehmet Akif Ersoy Mahallesi çalışma alanında bulunan 189 ada 14 parsel sayılı 206,75 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın bahçe olarak 20 yıldan beri ... evladı...'in fiili kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli parselin kendi zilyetliğinde olduğu ancak adının ... olmasına rağmen kadastro tespit tutanağında...olarak tespit edildiği iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesinde geçen ... olan adının nüfus kayıtları doğrultusunda ... olarak düzeltilmesine ve bu şekilde tapu kaydının beyanlar hanesine şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın 3402 sayılı Yasa'nın 12/3. maddesinde öngörülen süre içerisinde açılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.11.2012 gününde oybirliği ile karar verildi.
