@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10813 E. , 2012/11328 K.
+
+"İçtihat Metni"Taksirli iflas suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tuzla Sulh Ceza Mahkemesiyle Kadıköy 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tuzla Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 7. Sulh Ceza Mahkemesinin 21/03/2011 gün ve 2011/1654 E. 2011/114 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
