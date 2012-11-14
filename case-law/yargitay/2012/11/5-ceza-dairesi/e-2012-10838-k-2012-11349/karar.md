@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10838 E. , 2012/11349 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Ağır Ceza Mahkemesinin 05/04/2012 gün ve 2011/529 E. 2012/86 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
