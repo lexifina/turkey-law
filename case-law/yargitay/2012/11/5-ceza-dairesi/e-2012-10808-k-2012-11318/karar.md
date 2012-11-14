@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10808 E. , 2012/11318 K.
+
+"İçtihat Metni"Tehdit, hakaret, hırsızlık ve işyeri dokunulmazlığını ihlal suçlarından sanık ...'in yapılan yargılanması sırasında; Yayladağı Asliye Ceza Mahkemesiyle Hatay 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yayladağı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 2. Ağır Ceza Mahkemesinin 28/06/2012 gün ve 2012/159 E. 2012/164 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
