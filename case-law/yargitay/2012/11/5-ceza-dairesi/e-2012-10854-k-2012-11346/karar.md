@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10854 E. , 2012/11346 K.
+
+"İçtihat Metni"Sahtecilik, dolandırıcılık ve banka kredi kartlarının kötüye kullanılması suçlarından sanık ...'ın yapılan yargılanması sırasında; Gaziantep 15. Asliye Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 15. Asliye Ceza Mahkemesinin 07/05/2012 gün ve 2012/183 E. 2012/256 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
