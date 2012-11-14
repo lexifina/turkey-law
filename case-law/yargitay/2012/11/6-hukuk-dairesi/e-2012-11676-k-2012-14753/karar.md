@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/11676 E. , 2012/14753 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ölü davalı ... mirasçıları tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; Dava konusu edilen ve satışına karar verilen taşınmazın son gelen tapu kayıt örneğine göre yeni pay sahibi olan paydaşlardan Mehmet Erdem davaya dahil edilmemiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK.nun 27. maddesi hükmüne göre davanın tarafları, müdahiller kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Mahkemece duruşma gününden haberdar edilmek suretiyle adı geçen paydaşın yöntemine uygun şekilde davaya dahil edilmesi ölü ise mirasçılık belgesinin ibrazının sağlanması ve varsa mirasçılarının davaya dahil edilip taraf teşkili tamamlandıktan sonra işin esasına girilerek bir karar verilmesi gerekirken, noksan taraf teşkili ile yazılı şekilde karar verilmesi doğru olmayıp, hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.11.2012 tarihinde oybirliğiyle karar verildi.
