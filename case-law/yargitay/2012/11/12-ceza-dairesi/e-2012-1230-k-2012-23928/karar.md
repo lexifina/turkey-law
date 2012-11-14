@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/1230 E. , 2012/23928 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme, yardım ve bildirim yükümlülüğüne aykırı hareket etme
+Hüküm : Sanık ... hakkında TCK'nın 85/1, 62, 50/1-a, 4, 52-2-4, 53/6. maddeleri uyarınca mahkumiyet; sanıklar ..., ... hakkında beraat
+
+Taksirle öldürme suçundan sanık ...'ın mahkumiyetine, yardım ve bildirim yükümlülüğünün yerine getirilmemesi suçundan ise sanıklar ... ve ...'ın beraatlerine ilişkin hükümler, sanık ... müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Sanık ...'ın olay tarihinde kullandığı aracıyla gece saatlerinde seyir halindeyken yolun sağ tarafından yaya geçidi olmayan yerden yola giren yayaya çarparak ölümüne neden olduğu olayda diğer sanıkların ... içerisinde bulunmadığı ve meydana gelen ölüm olayında, yardım ve bildirim yükümlülüğünü yerine getirmeme, sanıklar ... ve ... tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık ... hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin kusur durumuna, katılanlar vekilinin ise sanık ...'a az ceza verildiğine ve diğer sanıkların beraat etmemesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ... ve ... hakkındaki beraat, sanık ... hakkındaki mahkumiyet hükümlerinin isteme uygun ONANMASINA, 14.11.2012 tarihinde oybirliğiyle karar verildi.
