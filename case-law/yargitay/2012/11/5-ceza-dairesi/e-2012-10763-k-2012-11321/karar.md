@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10763 E. , 2012/11321 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ... Bayrak'ın yapılan yargılanması sırasında; ... 15. Ağır Ceza Mahkemesiyle Büyükçekmece 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 25/06/2012 gün ve 2012/251 E. 2012/274 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
