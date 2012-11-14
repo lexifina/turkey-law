@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/24744 E. , 2012/19475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Kanuna muhalefet
+HÜKÜM : Düşme
+
+1) Katılan vekilinin, "2001 takvim yılında işlenen 213 sayılı Kanun'a muhalefet" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “213 sayılı Kanun'a muhalefet" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı 01.12.2001 suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürüldüğü gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Katılan vekilinin, "2002, 2003, 2004 takvim yıllarında işlenen 213 sayılı Kanun'a muhalefet" suçlarından kurulan hükümlere yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “213 sayılı Kanun'a muhalefet” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 01.12.2002, 01.12.2003 ve 01.10.2004 suç tarihlerinden hüküm tarihine kadar gerçekleşmediği gözetilmeden, yazılı şekilde zamanaşımı nedeniyle düşme hükümleri kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak, inceleme tarihi itibariyle anılan sürelerin gerçekleştiği anlaşıldığından aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı Yasa'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.11.2012 gününde oybirliğiyle karar verildi.
