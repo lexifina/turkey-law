@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/4122 E. , 2012/16737 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer davalılar taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin eşi ...’ın şizofreni hastası olduğunu, Bartın Devlet Hastanesinin 27.03.2009 tarihli raporuna dayalı olarak mahkemenin 21.10.2009 tarihli kararı ile eşi ...’ın vasi tayin edildiğini, bu tarihten kısa bir süre önce ...’ın davalı ... tarafından kandırılarak 4-5 evraka imzasının alındığını, kısıtlının elinden bu şekilde alınan senedin ciro edilerek diğer davalı ... tarafından icra takibine konu edildiğini ileri sürerek müvekkilinin eşi kısıtlı ...’ın davalılara borçlu olmadığının tespiti ile cebren tahsil edilen tutarların istirdatına karar verilmesini talep ve dava etmiştir.
+Davalı ... duruşmada davayı kabul etmediğini, ... ile arasında borç-alacak ilişkisinin olduğunu belirterek davanın reddini istemiştir.
+Davalı ... vekili müvekkilinin iyiniyetli 3.kişi olduğunu savunmuştur.
+Mahkemece yapılan yargılama, toplanan deliller, benimsenen Adli Tıp Kurumu raporuna göre, dava konusu bononun düzenleme tarihinde ...’ın fiil ehliyetine haiz olduğu gerekçeleri ile davanın reddine tedbir kararı ile takibin durmasına sebebiyet verildiği için asıl alacağın %40’ı oranındaki tazminatın davacıdan alınarak davalı ...’ye ödenmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 14.11.2012 gününde oybirliğiyle karar verildi.
