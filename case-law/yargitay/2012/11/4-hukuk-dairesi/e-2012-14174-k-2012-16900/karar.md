@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/14174 E. , 2012/16900 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı İçişleri Bakanlığı vekili Avukat ... tarafından, davalı ... aleyhine 09/09/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dair verilen 19/04/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, rücuan tazminat istemine ilişkindir. Mahkemece yetkisizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Yerel mahkeme kararı yetkisizliğe ilişkindir. 01/10/2012 tarihinde yürürlüğe girmiş olan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 331/2 maddesi hükmüne göre; “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise, talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum eder.” Şu durumda, mahkemece verilen yetkisizlik kararı uyarınca davaya yetkili mahkemede devam edilecek olması nedeniyle, yapılan masrafların davacı üzerinde bırakılması ve vekalet ücretine hükmetmesi anılan yasa hükmüne uygun değildir. Ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK’nun geçici 3. maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK’nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenle hüküm fıkrasının avukatlık ücretine ilişkin 4 numaralı ve yapılan masrafların davacı üzerinde bırakılmasına dair 5 numaralı bendlerinin çıkarılmasına, diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu şeklinin ONANMASINA 14/11/2012 gününde oybirliğiyle karar verildi.
