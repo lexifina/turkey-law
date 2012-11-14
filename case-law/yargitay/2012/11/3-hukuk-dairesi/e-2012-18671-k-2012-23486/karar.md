@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/18671 E. , 2012/23486 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+.
+Dava dilekçesinde vasiyetnamenin yerine getirilmesi istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalılardan Ayşe Baş tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dava dilekçesinde, eşi olan muris müteveffa ...'nin noterlikçe düzenlediği vasiyetnamesiyle 35 Ada, 12 Parsel de kayıtlı arsasını davacıya vasiyet ettiğini, vasiyetnamenin açılıp okunduğunu, vasiyetçinin diğer mirasçıları çocukları davalılar tarafından daha önce vasiyetnamenin iptali davası açtıklarını ve reddolduğunu böylece vasiyetnamenin kesinleştiği ileri sürülerek tenfizine karar verilmesi talep ve dava edilmiştir.
+Davalılar, 08.06.2012 tarihli celsedeki beyanlarında “...bu nedenle mirastan hakkımıza düşen payları istiyoruz...” diye beyanda bulunmuşlardır.Mahkemece; davanın kabulü ile muris vasiyetçi adına kayıtlı tenfize konu 35 Ada, 12 Parseldeki taşınmazın tapu kaydının iptali ile davacı adına kayıt ve tesciline karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.Vasiyetnamenin tenfizi davalarında da tenkis def'i her zaman ileri sürülebilir.
+Somut olayda; davalıların yukarıda bahsi geçen 08.06.2012 tarihli celsedeki beyanın değerlendirilerek tenkis def'i ile ilgili olumlu olumsuz bir karar verilmeden yazılı şekilde eksik inceleme ve araştırma ile hüküm tesisi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 14.11.2012 tarihinde oybirliğiyle karar verildi.
