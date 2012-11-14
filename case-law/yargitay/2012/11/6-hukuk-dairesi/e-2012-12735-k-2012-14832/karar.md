@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/12735 E. , 2012/14832 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne, taşınmazın satılarak paydaşlığın giderilmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak, davacının dava dilekçesinde belirttiği 1293 ada 15 parsel sayılı taşınmazın taraflarla ilgisinin bulunmadığı anlaşılmakla tarafların kimlik bilgileri tapuya bildirilmek suretiyle taraflarla ilgili olan taşınmazın 2903 ada 15 parsel olarak tespit edildiği ve tapu kaydının gönderildiği, yargılamanın bu parsel üzerinden yürütüldüğü gözardı edilerek hüküm kısmında 1293 ada 15 parsel yazılmış olması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından ''1293 ada 15 parsel...'' ibaresi çıkarılarak yerine ''.... 2903 ada 15 parsel...'' ibaresi yazılmak sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 14.11.2012 tarihinde oybirliğiyle karar verildi.
