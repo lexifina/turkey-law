@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5452 E. , 2012/9358 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Arpaçbahşiş Köyü çalışma alanında bulunan 340 ada 22 parsel sayılı 3356,34 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki bahçe ile meyve ağaçları ... oğlu ...'ın kullanımında olduğu şerhi verilerek tarla niteliği ile davalı ... adına tespit ve tescil edilmiştir. Davacı, kullanım şerhinde soyadının yanlış yazıldığını belirterek, şerhle yazılı soyadının "..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinin "taşınmaz ve üzerindeki bahçe ile meyve ağaçları ... oğlu ...'ın kullanımındadır." şeklinde düzeltilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve hükmün Sulh Hukuk Mahkemesince oluşturulmuş olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.11.2012 gününde oybirliği ile karar verildi.
