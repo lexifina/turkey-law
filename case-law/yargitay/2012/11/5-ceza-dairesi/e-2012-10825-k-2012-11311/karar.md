@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10825 E. , 2012/11311 K.
+
+"İçtihat Metni"5846 sayılı Kanuna aykırılık suçundan sanık ...'nın yapılan yargılanması sırasında; Dikili Asliye Ceza Mahkemesiyle İzmir 1. Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dikili Asliye Ceza Mahkemesinin 26/01/2010 gün ve 2008/139 E. 2010/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
