@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10845 E. , 2012/11303 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'ün yapılan yargılanması sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle İstanbul 32. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 32. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Ağır Ceza Mahkemesinin 08/06/2012 gün ve 2012/125 E. 2012/202 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2012 tarihinde oybirliğiyle karar verildi.
