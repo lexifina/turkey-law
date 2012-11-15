@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11684 E. , 2012/11416 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Adana 2. Sulh Ceza Mahkemesiyle Adana 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Sulh Ceza Mahkemesinin 15/11/2011 gün ve 2011/52 E. 2011/2525 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
