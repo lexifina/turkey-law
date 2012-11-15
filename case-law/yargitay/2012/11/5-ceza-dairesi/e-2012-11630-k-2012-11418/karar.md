@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11630 E. , 2012/11418 K.
+
+"İçtihat Metni"6762 sayılı Türk Ticaret Kanununa muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; Ümraniye 2. Sulh Ceza Mahkemesiyle Kartal Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 2. Sulh Ceza Mahkemesinin 08/04/2012 gün ve 2009/2114 E. 2011/438 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
