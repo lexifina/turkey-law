@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2011/19939 E. , 2012/24091 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 67/2, 5237 sayılı TCK'nın 62, 53/1, 63 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında bulunan, İzmir 20. Asliye Ceza Mahkemesi'nin 12/05/2006 tarih, 2000/762 Esas, 2006/441 Karar sayılı ilamın tekerrüre esas olup hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6 maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Korunması gerekli taşınır kültür varlıklarını alıcı kılığındaki kolluk kuvvetlerine satmak isterken yakalanan sanığın kültür varlığı ticaretine aykırılık suçundan mahkumiyetine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir kazı sırasında gözüne ilişen eserleri topladığına, bu eserleri koleksiyonculara veya müzeye vermeye hazırlanırken zabıtanın kendisini evinden aldığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 67/2 maddesinde adli para cezasının azami haddinin beş bin gün olarak düzenlendiği, 5237 sayılı TCK'nın 52/1 maddesinde de adli para cezasının beş günden az olamayacağının hükme bağlandığı, sanık hakkındaki cezanın teşdiden tayin edildiğine dair bir gerekçe de gösterilmediği anlaşılmakla, kanunun uygulanmasında hata yapılmak suretiyle temel adli para cezasının yedi yüz otuz gün olarak fazla tayini,
+Kabule göre de;
+Sanık hakkında tayin edilen adli para cezasının taksitlendirilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ilk paragrafında yer alan gün adli para cezası miktarının “5 tam gün” ve paraya çevrildikten sonraki miktarın “100 TL” olarak, ikinci ve yedinci paragraflarındaki adli para cezası miktarının ayrı ayrı “80 TL” olarak düzeltilmesi, yedinci paragrafın başına “5237 sayılı TCK'nın 52/4 maddesi uyarınca” ibaresinin eklenmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/11/2012 tarihinde oybirliğiyle karar verildi.
