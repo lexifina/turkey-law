@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/4549 E. , 2012/11409 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılmaya teşebbüs suçlarından sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; katılan mağdureler ... ve ...'ye karşı atılı suçtan beraatlerine, katılan mağdure ...'a karşı atılı suçtan mahkûmiyetlerine dair Alaşehir Ağır Ceza Mahkemesinden verilen 12.09.2006 gün ve 2005/380 Esas, 2006/270 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ve katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların Cumhuriyet Savcılığında verdiği ifade tutanakları ile katılan mağdureler ..., ... ve ...'nün jandarmada verdiği ifade tutanakları dosya içerisinde bulunmadığından, kolluktan ve taraf vekillerinden de araştırılıp temin edilerek bunların aslı ya da onaylı suretlerinin konmasından sonra iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.11.2012 tarihinde oybirliğiyle karar verildi.
