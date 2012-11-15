@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/15308 E. , 2012/33341 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Aksaray İcra Hukuk Mahkemesi
+TARİHİ : 16/03/2012
+NUMARASI : 2011/327-2012/88
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafindan bonolara dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçildiği, örnek 10 numaralı ödeme emri tebliği üzerine, borçlu vekilinin İİK.nun 168/4.maddesinde öngörülen yasal 5 günlük süre içerisinde icra mahkemesine başvurarak takibin dayanağı olan 05.05.2010 tanzim, 15.08.2010 ve 15.04.2011 vade tarihli senetlerin bedel kısmında tahrifat yapılarak 5.000 TL'nin 15.000 TL olarak değiştirilerek, senet bedelinde tahrifat yapıldığına yönelik itirazda bulunduğu görülmüştür.
+TTK.nun 690. maddesinin göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 588/1. maddesi gereğince, bono bedeli hem yazı ve hem de rakamla gösterilip de iki bedel arasında fark bulunursa yazı ile belirlenen bedele itibar olunur. Ancak bu kural rakam ile değer bildiren bölümde tahrifat yapılmaması halinde uygulanır. Somut olayda dayanak bononun rakamla değer belirten bölümünde tahrifat yapıldığı iddiası olup bu husus açıklığa kavuşturulmadığı için bononun yazı ile değer belirten bölümüne itibar edilmesi mümkün değildir. Ancak, bu durumda senedin tahrifattan önceki miktar için geçerli sayılması gerekir (HGK. 14.05.2003 T. 2003/12-347 E. 2003/345 K.).
+İcra takibinin dayanağı olan bonoların bedel bölümünün 5.000 TL'iken tahrifatla 15.000 TL haline dönüştürüldüğü yaptırılan bilirkişi incelemesi ile tespit edilmiştir. Bu durumda alacaklının tahrifat öncesine ait senet bedeli üzerinden takibe devam hakkı vardır. Borçlu, İ.İ.K.nun 169/a maddesinde belirlenen koşullarda takip alacaklısına herhangi bir ödeme yaptığını da ispatlayamadığına göre mahkemece takibin, borçlunun da kabulünde olan 10.000 TL üzerinden devamına karar verilmesi gerekirken, takibin tümden iptali yönünde hüküm tesisi de doğru değildir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/11/2012 gününde oybirliğiyle karar verildi.
