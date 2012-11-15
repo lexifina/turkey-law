@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2012/19259 E. , 2012/25495 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dosya içerisinde, davalı ... Ticaret A. Ş.'nin temyiz talebinin reddine ilişkin verilen 18.03.2011 tarihli ek kararın davalı ... Ticaret A. Ş. vekiline tebliğ edildiğini gösterir tebligat parçasına rastlanmamıştır. Bu husustaki usuli işlemlerin ikmalinden sonra tebliğ evrakının eklenerek gönderilmesi ve uyuşmazlığa esas Tekkeköy Asliye Mahkemesinin ilgili işe iade dosyasının celbi için dosyanın GERİ ÇEVRİLMESİNE, 15.11.2012 günü oy birliği ile karar verildi.
