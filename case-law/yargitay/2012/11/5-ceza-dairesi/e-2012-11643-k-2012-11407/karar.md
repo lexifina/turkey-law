@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11643 E. , 2012/11407 K.
+
+"İçtihat Metni"Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 2. Sulh Ceza Mahkemesiyle Gaziosmanpaşa 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Sulh Ceza Mahkemesinin 12/12/2011 gün ve 2011/347 E. 2011/1709 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
