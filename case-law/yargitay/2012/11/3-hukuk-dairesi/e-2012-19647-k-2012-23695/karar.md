@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/19647 E. , 2012/23695 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 700.000,00 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı Vek.Av.... geldi. Aleyhine temyiz olunan davacı Vek.Av.... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra nevakısın giderilmesi bakımından dosya mahalline geri çevrilmiş, bu kez yeniden gelmekle; belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine,31.174,65 TL bakiye temyiz harcının temyiz edene yükletilmesine, 15.11.2012 günü oybirliğiyle karar verildi.
