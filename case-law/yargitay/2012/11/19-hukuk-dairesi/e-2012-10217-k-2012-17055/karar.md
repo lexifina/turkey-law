@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2012/10217 E. , 2012/17055 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1) ... A.Ş. vek. Av. ... 2) ... İnş. Taah. Tem. Tic. Ltd. Şti. aralarındaki menfi tespit davası hakkında Ankara 6. Sulh Hukuk Mahkemesinden verilen 31.10.2011 gün ve 1528-2379 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Mahkemece, her ne kadar davalı ... Şirketi'nin yetkilisi olduğundan bahisle, mahkemece verilen gerekçeli karar ile davacının verdiği temyiz başvuru dilekçesi davalı sıfatı ile ...'in mernis adresine TK'nun 21. maddesine göre tebliğ edilmiş ise de, mahkemece öncelikle, davalı olarak gösterilen ... Şirketinin Ticari adının açık bir şekilde belirlenmesinden sonra, ticaret sicilinden en son ticari adının ve adresinin sorularak, gerekçeli karar ve temyiz başvuru dilekçesinin şirket adına tebliğe çıkartılması, gerekirse Tebligat Kanunu'nun 35/4 maddesi uyarınca işlem yapılması, bu şekilde gerekçeli karar ve davacı tarafından verilen temyiz başvuru dilekçesi usulüne uygun bir şekilde davalı ... Şti'ne tebliğ edildikten sonra dosyanın gönderilmesi ve ayrıca, dava konusu edilen senedin arkalı önlü fotokopisini içeren Ankara 23. İcra Müdürlüğü'nün 2009/4918 esas sayılı takip dosyasının da onaylı bir suretinin eklenmesinden sonra dava dosyasının gönderilmesi için dosyanın GERİ ÇEVRİLMESİNE, 15.11.2012 gününde oybirliğiyle karar verildi.
