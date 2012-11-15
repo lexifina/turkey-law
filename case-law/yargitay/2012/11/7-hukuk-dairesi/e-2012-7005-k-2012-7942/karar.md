@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7005 E. , 2012/7942 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 24.4.2011 gün ve 2011/6007-2012/2975 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... ve paydaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 203 TL para cezasının karar düzeltme isteğinde bulunan davalı ... ve paydaşlarından alınmasına, peşin alınan ret harcının mahsubu ile fazla alınan 80,75 TL harcın davalı ... ve paydaşlarına iadesine, 15.11.2012 gününde oybirliği ile karar verildi.
