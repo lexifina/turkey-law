@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2012/4044 E. , 2012/10538 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ile Hazine ve Hacımuslu Köyü Tüzel Kişiliği aralarındaki tescil davasının kabulüne dair Kurşunlu Sulh Hukuk Mahkemesinden verilen 02.03.2011 gün ve 249/52 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Davacı babasından kendisi ve kardeşlerine intikal eden taşınmazın bir kısmının kadastro çalışmalarında 137 ada 1 ve 136 ada 1 parsel sayısı ile adlarına tespit ve tapuya tescil edilmişken kalan kısmının paftasında yol olarak bırakıldığını açıklayarak yol olarak bırakılan yerin adlarına tapuya tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi 01.12.2010 tarihli yargılama oturumunda taşınmaz yol vasfında bulunduğundan davanın reddine karar verilmesini savunmuş, davalı ... temsilcisi ise aynı yargılama oturumunda açılan davayı kabul ettiğini bildirmiştir.
+Mahkemece, davanın kabulüne karar verilmesi üzerine; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava, kadastro çalışmaları sırasında yol boşluğu olarak kadastro dışı bırakılan taşınmazın Türk Medeni Kanununun 713/1 ve 3402 sayılı Kadastro Kanununun 14. maddesi hükümleri uyarınca tescili isteğine ilişkindir. Kadastro dışı bırakma işleminde, taşınmazın geometrik durumu belirlenmediğinden bir tespit işlemi değil ise de, görevlilerce bir yerin tescile tabi olmadığı saptanarak hukuksal durum belirlenmiş olduğundan yapılan bu işlem, bir kadastro işlemidir. Yargıtay’ın kararlılık kazanan uygulamalarına göre; tespit dışı bırakılan bir yerin, Türk Medeni Kanununun 713/1 ve 3402 sayılı Kadastro Kanununun 14. maddesi hükümlerine göre tapuda tescil edilebilmesi için, tespit dışı bırakılma işleminin yapıldığı tarihten, dava tarihine kadar 20 yıldan fazla süre ile anılan maddelerde belirtilen koşullar altında tasarruf edilmesi gerekir. Kural bu olmakla beraber Daire uygulaması gereğince, tespit dışı bırakılma tarihinden itibaren makul süre içerisinde açılan davalarda, tespit dışı bırakılma tarihinden önceki zilyetliğin kazanma bakımından nazara alınacağı kabul edilmiştir. Somut olayda, toplanan delil ve belgelere göre tespit dışı bırakılma işleminin yapıldığı 02.11.2006 tarihinden davanın açıldığı 20.09.2010 tarihine kadar 20 yıllık kazanma süresi dolmadığı gibi dava da makul süre içinde açılmamıştır. Açıklanan nedenle davanın reddine karar vermek gerekirken yazılı şekilde hüküm kurulması doğru değildir.
+Davalı Hazine temsilcisinin temyiz itirazları bu bakımdan yerinde görüldüğünden kabulü ile usul ve kanuna aykırı görülen yerel mahkeme hükmünün 6100 sayılı ...nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddesi uyarınca BOZULMASINA, HUMK.nun 440/III-2 bendi gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 15.11. 2012 tarihinde oybirliğiyle karar verildi.
