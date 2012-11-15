@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10972 E. , 2012/11402 K.
+
+"İçtihat Metni"Taksirle öldürme suçundan sanık ...'in yapılan yargılanması sırasında; Kelkit Asliye Ceza Mahkemesiyle Gümüşhane Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gümüşhane Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kelkit Asliye Ceza Mahkemesinin 19/04/2012 gün ve 2012/1 E. 2012/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
