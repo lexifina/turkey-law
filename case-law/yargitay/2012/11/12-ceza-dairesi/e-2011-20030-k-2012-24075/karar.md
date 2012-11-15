@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2011/20030 E. , 2012/24075 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 53/1, 51. maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna Aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Gayri Menkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 10/03/1979 gün ve A-1605 sayılı kararı ile 1. derece arkeolojik sit alanı olarak tescil edilen yere izin almaksızın bina inşa ettiği, bu nedenle mahkemece sanığın mahkumiyetine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, suç işleme kastının bulunmadığına; katılan vekilinin, sanık hakkında tayin edilen cezanın ertelenmemesi gerektiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5237 sayılı TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen hükümlü hakkında sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmeksizin, bu hak yoksunluğunun tamamen uygulama dışı bırakılması,
+2- Sanık hakkında tayin edilen gün para cezasının miktarı belirlenirken, adli para cezasının taksitlendirilmesine karar verilirken ve denetim süresine hükmedilirken uygulanan kanun maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi,
+Kanuna aykırı olup, sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının (d) bendinin başına “5237 sayılı TCK'nın 52/2 maddesi uyarınca” ibaresinin; (e) bendinin başına “5237 sayılı TCK'nın 52/4 maddesi uyarınca” ibaresinin; (h) bendinin başına “5237 sayılı TCK'nın 51/3 maddesi uyarınca”
+ibaresinin ve (f) bendinden sonra gelmek üzere hükme “Sanığın cezası ertelendiğinden, 5237 sayılı TCK'nın 53/3. maddesi uyarınca, aynı Kanunun 53/1-c maddesinde belirtilen kişisel hak yoksunluğunun, sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanmasına yer olmadığına” cümlesinin eklenmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/11/2012 tarihinde oybirliğiyle karar verildi.
