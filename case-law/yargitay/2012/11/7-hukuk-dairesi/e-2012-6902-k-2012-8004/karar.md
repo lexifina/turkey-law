@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/6902 E. , 2012/8004 K.
+
+"İçtihat Metni" Dava konusu 250 parsel sayılı taşınmaza komşu ve dava konusu olduğu anlaşılan 249 parsel sayılı taşınmazın dava dosyasının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi halde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kurulu'na, ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.11.2012 tarihinde oybirliğiyle karar verildi.
