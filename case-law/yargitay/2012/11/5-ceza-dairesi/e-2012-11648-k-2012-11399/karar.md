@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11648 E. , 2012/11399 K.
+
+"İçtihat Metni"Tehdit ve genel güvenliğin kasten tehlikeye sokulması suçlarından sanık ...'nin yapılan yargılanması sırasında; Küçükçekmece 10. Asliye Ceza Mahkemesiyle Bakırköy 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 14. Ağır Ceza Mahkemesinin 24/05/2012 gün ve 2012/211 E. 2012/167 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
