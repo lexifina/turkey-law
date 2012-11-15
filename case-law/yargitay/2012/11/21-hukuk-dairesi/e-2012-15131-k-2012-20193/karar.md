@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2012/15131 E. , 2012/20193 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı murisi, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacılar ve davalılardan ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1-Hüküm İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre ise İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm temyiz eden davacılar vekilinin yüzüne karşı 15.4.2009 tarihinde tefhim edildiği halde temyiz 14.5.2009 tarihinde yapılmıştır.Şu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.Davacıların temyiz isteminin 1.6.l990 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak süre aşımı yönünden reddine karar vermek gerekmiştir.
+2-Davalı ... Bakanlığının temyizine gelince ;
+Dava, iş kazası sonucu ölen sigortalının hak sahiplerinin açmış olduğu maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile kararda yazdığı şekli ile anne ve baba yönünden maddi ve manevi kardeşler yönünden ise manevi tazminatın yasal faizi ile birlikte davalılar ..., ..., ... ve Erko Limited şirketinden müştereken ve müteselsilen tahsiline karar verilmiştir.
+Uyuşmazlık, davalı ... Bakanlığının asıl işveren sıfatıyla maddi ve manevi zararların giderilmesinden sorumlu olup olmadığı noktasında toplanmaktadır.
+Gerek 4857 sayılı Yasanın 2/6 ve gerekse 5510 sayılı Yasa'nın 12/son maddesi ile yürürlükten kalkan Sosyal Sigortalar Kanununun 87/2. maddesinde; aracının hukuksal açıdan tarifi yapılmış kimlerin aracı veya halk arasındaki deyimi ile "taşeron" sayılacağı belirlenmiştir. Buna göre; aracıdan bahsedilebilmek için; öncelikle üst işveren ve bunun tarafından ortaya konulan bir iş olmalı ve görülmekte olan bu işin bölüm ve eklentilerinden bir iş alt işverene devredilmelidir. Çoğu kez bina inşaat işlerinde görüldüğü gibi, ana binayı veya asıl işi bitirmekle yükümlü bir işveren, bu işin doğrama, döşeme, su tesisatı gibi bölümlerini aracılara devretmektedir. Bu gibi durumlarda üst-alt işveren ilişkisinden söz edilebilir. Buna karşı, bir işin bütünüyle bir işverene devri durumunda veya anahtar teslimi denilen biçimde işin verilmesi durumunda, artık üst-alt işveren ilişkisi ortada bulunmamaktadır. Arsanın veya binanın salt maliki olmak ve ihale makamı olarak işi bütünüyle devretme durumlarında, ortada aracı denilen kurumdan söz edilemez. Zira burada iş tamamıyla ve bütün olarak bağımsız bir işverene devredilmektedir.
+Dava konusu olayda, davalı ... vekili, diğer davalı Er-Ko İnşaat Limited Şirketi ile aralarında "anahtar teslimi " sözleşme bulunduğunu beyan ederek asıl işveren sıfatıyla sorumlu olmadıklarını iddia etmiş taraflar arasında akdedilen 3.10.2005 tarihli Doğubeyazıt Kültür Binası ikmal inşaatını anahtar teslimi ve götürü bedel usulü yapıldığı eser sözleşmesinin (inşaat sözleşmesinde ) 15.2.maddesinde açıkça işin anahtar teslimi olduğu belirtilmiştir.Bu durumda davalı ... Bakanlığının iş kazası nedeniyle davacıların maddi ve manevi zararlarının giderilmesinden asıl işveren sıfatıyla sorumlu olmayacağı ve yapılan işin davalı Bakanlığın asıl işinin bir parçası durumunda olmadığı açıkça ortadadır.Davalı Bakanlık yönünden davanın reddi yerine olayda uygulanma imkanı bulunmayan kusursuz sorumluluk ilkelerinden hareketle maddi ve manevi zarardan sorumlu tutulması usul ve yasaya aykırı olup bozmayı gerektirir.
+O halde, davalı ... Bakanlığının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 15/11/2012 gününde oybirliğiyle karar verildi.
