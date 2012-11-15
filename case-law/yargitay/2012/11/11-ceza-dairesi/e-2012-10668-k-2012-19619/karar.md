@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/10668 E. , 2012/19619 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememesi
+HÜKÜM : Beraat
+
+Şikayetçi vekili 15.02.2011 havale tarihli şikayet dilekçesinde sanığın, “İİK'nun 333/a maddesindeki, ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödememesi” suçundan da cezalandırılmasına karar verilmesini talep ettiği halde bu konuda hüküm kurulmadığı görülmekle, mahkemesince mahallinde bir karar verilmesi olanaklı görülmüştür.
+I- Şikayetçi vekilinin İİK'nun 345/a maddesindeki “sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememesi” suçundan sanık ... hakkında kurulan hükme yönelik olarak yapılan temyiz itirazlarının incelenmesinde;
+İstanbul Ticaret Sicil Memurluğunun 25.05.2011 tarih ve 76631 sayılı yazısına göre sanığın borçlu şirketin yetkili temsilcisi olmaması nedeniyle fiilin faili olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan şikayetçi vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Şikayetçi vekilinin sanık ... hakkında kurulan hükme yönelik olarak yapılan temyiz itirazlarının incelenmesine gelince;
+İİK'nun 345/a maddesindeki suçun oluşabilmesi için, aynı Yasanın 179 ve 6762 sayılı TTK’nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; öncelikle borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde bilirkişi incelemesi yaptırılarak, şirketin iflasının istenmesinin gerekip gerekmediğinin tespiti için şikayet tarihi itibariyle icra takip dosyası borcu pasifler hanesine dahil edilerek, borçlu şirketin muhasebecisinden ticari defterleri temin edilip, bilançolar ve banka hesapları üzerinde bilirkişi incelemesi yaptırıldıktan sonra hukuki durumunun takdiri gerekirken eksik inceleme ile yazılı şekilde beraat karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15/11/2012 günü oybirliğiyle karar verildi.
