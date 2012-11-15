@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10669 E. , 2012/11417 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Karakoçan Sulh Ceza Mahkemesinden verilen 20.03.2009 gün ve 2008/58 Esas, 2009/20 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.11.2012 tarihinde oybirliğiyle karar verildi.
