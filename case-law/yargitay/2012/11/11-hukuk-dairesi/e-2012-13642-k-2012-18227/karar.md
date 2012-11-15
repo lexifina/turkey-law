@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2012/13642 E. , 2012/18227 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Adana 2. Asliye Ticaret Mahkemesi’nce verilen 14.12.2010 gün ve 2010/195-2010/614 sayılı kararı bozan Daire’nin 06.07.2012 gün ve 2011/3612-2012/12112 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2012 tarihinden itibaren karar düzeltme sınırı 10.300,00 TL’ye yükseltilmiştir.
+Somut olayda, 1.747,50 TL maddi, 10.000,00 TL manevi tazminatın tahsili istemine ilişkin olarak açılan davada mahkemece maddi tazminatın kabulüne, manevi tazminatın ise kısmen kabulüne ilişkin olarak verilen kararın davalı vekili tarafından temyiz edilmesi sonucu Dairemizin 06.07.2012 günlü ilamında açıklanan nedenlerle davalının maddi tazminata yönelik tüm temyiz itirazları reddedilerek, karar manevi tazminata ilişkin olarak davalı yararına bozulmuş olup, bu ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuş ise de bozmaya konu kısmın manevi tazminat istemine ilişkin olup, manevi tazminata konu miktarın da yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 15.11.2012 tarihinde oybirliğiyle karar verildi.
