@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2011/19209 E. , 2012/24178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimler kurulunun takdirine göre; suçun sanık ... tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasanın 108/4,5,6. fıkralarında “Hakim, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıverilmeye ilişkin hükümler uygulanır. Hakim, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir.”hükmünü düzenlemiştir. Buna göre denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek mahkemeye aittir.
+Buna göre; hüküm kurulurken mükerrir olan sanık hakkında TCK’nın 58/7. maddesi uyarınca “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra da denetimli serbestlik tedbirinin uygulanmasına” karar verilmesiyle yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+2- 5237 sayılı TCK'nın 58. maddesi ve 5275 sayılı CGTİHK'nun 108/2. maddesi uyarınca sanığın tekerrüre esas birden fazla ilamı olduğundan, ... Sulh Ceza Mahkemesinin 2000/580 E- 2001/119 karar sayılı ilamı yerine, en ağırı olan ... 1. Asliye Ceza Mahkemesinin 2000/518-1061 karar sayılı ilamının tekerrüre esas alınması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, kurulan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği
+yetkiye dayanılarak, TCK’nın 58/6. maddesinin uygulanmasına ilişkin hüküm fıkrasından “ takdiren 1 yıl süre ile” kelimeleri çıkarılmak suretiyle, yine hüküm fıkrasının 5237 sayılı TCK'nın 58. maddesi ile ilgili kısmına, ... Sulh Ceza Mahkemesinin 2000/580 E- 2001/119 karar sayılı ilamı nedeniyle yapılan uygulamadan daha ağır netice doğmamasının infaz sırasında gözetilerek “sanığın” ibaresinden sonra gelmek üzere “... 1. Asliye Ceza Mahkemesinin 2000/518-1061 karar sayılı ilamı gereğince” ibaresinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/11/2012 tarihinde oybirliğiyle karar verildi.
