@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2011/9022 E. , 2012/46079 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın hüküm tarihinden sonra 14.12.2009 tarihinde öldüğünün UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 Sayılı TCK'nın 64/1. ve 5271 Sayılı CMK'nın 223/8. maddeleri uyarınca düşürülmesine karar verilmesinin gerekmesi nedeniyle hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden 5320 Sayılı Kanun'un 8/1.maddesi uyarınca halen yürürlükte bulunan 1412 Sayılı CMUK'nın 322.maddesinin verdiği yetkiye dayanılarak sanık hakkında açılan kamu davasının 5271 Sayılı CMK'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 15.11.2012 tarihinde oybirliğiyle karar verildi.
