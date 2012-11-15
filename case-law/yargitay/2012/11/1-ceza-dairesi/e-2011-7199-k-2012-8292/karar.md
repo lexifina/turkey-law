@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/7199 E. , 2012/8292 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama, 6136 Sayılı Yasaya Aykırılık
+HÜKÜM : 5237 Sayılı TCK.nun 86/1-3-e, 87/1-d, 62, 53, 6136 Sayılı Kanunun 13/1, CMK.nun 231.maddeleri uyarınca; 5 yıl 10 ay hapis cezası ile cezalandırılmasına, 10 ay hapis cezası, 375 TL adli para cezaları ile cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına ilişkin.
+
+TÜRK MİLLETİ ADINA
+Katılan vekilinin 12.04.2011 havale tarihli dilekçe ile yokluğunda karar verilen 05.04.2011 tarihinde tebliğ edilen hükmü temyiz ettiği; ancak temyiz dilekçesinde soruşturma aşamasında dosyayı incelemek ve fotokopi alabilmek için vekaletname ibraz ettiğini, davanın takibiyle ilgili müvekkili ile anlaşamadığını, müvekkiline ulaşamadığını, bu nedenle tebligatı iade ettiğini, müvekkilin kendisine tebligat çıkarılmasını talep ettiğini, hak kaybı olmaması için usulen kararı temyiz ettiğini belirttiği, mağdur ...'ın 26.01.2011 tarihli talimatla alınan ifadesinde, şikayetçi olduğu, mağdur sıfatıyla davaya katılmayı talep ettiği, 08.03.2011 tarihli duruşmada katılan olarak duruşmalara kabulüne karar verildiği, katılana yokluğunda verilen hükmün, usulüne uygun olarak tebliğ edilmediği anlaşılmakla, gerekçeli kararın katılana usulüne uygun olarak tebliği, tebligatın yapıldığını gösteren belge ve gerekçeli temyiz dilekçesi vermesi halinde dilekçenin dosyaya eklenmesi ve bu hususta ek tebliğnamede düzenlendikten sonra dosyanın geri gönderilmesi amacıyla dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 15/11/2012 gününde oybirliği ile karar verildi.
