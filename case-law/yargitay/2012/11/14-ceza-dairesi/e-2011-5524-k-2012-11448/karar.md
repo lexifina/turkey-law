@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/5524 E. , 2012/11448 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığını ihlal suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Sincan 1. Asliye Ceza Mahkemesinden verilen 15.05.2008 gün ve 2007/488 Esas, 2008/515 Karar sayılı hükmün ve aynı sayılı 24.07.2008 günlü temyiz isteminin reddine ilişkin Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanığın, yüzüne karşı verilen hükümleri 16.05.2008 tarihinde temyiz ettiği, temyizin süresinde olduğu, sanığın bu dilekçesi mahkemeye ulaşmadan önce, sonraki tarihte verdiği 21.7.2008 günlü dilekçesine istinaden temyiz isteminin reddine karar verildiği anlaşıldığından, Mahkemenin sanığın temyiz isteminin reddine dair 24.07.2008 gün ve 2007/488 Esas, 2008/515 sayılı Ek Kararı kaldırılarak gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.11.2012 tarihinde oybirliğiyle karar verildi.
