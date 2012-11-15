@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/10153 E. , 2012/14925 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere ve hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak; Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir. Davada davalı ...’nın kendisini vekille temsil ettirmiş olmasına rağmen adı geçen davalı lehine vekalet ücretine hükmedilmemiş olması doğru değil ise de; bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hükme “Davalı ... kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi uyarınca hesaplanan 900,00 TL maktu vekalet ücretinden kendi payı düşüldükten sonra kalan kısmının paydaşlardan payları oranında alınarak davalı ...'ya verilmesine” ibaresi eklenmek suretiyle hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK 438.maddesi uyarınca DÜZELTİLMESİNE ve düzeltilmiş bu şekli ile ONANMASINA ve peşin alınan 21.15.-TL temyiz harcının isteği halinde temyiz edene iadesine, 15.11.2012 tarihinde oybirliğiyle karar verildi.
