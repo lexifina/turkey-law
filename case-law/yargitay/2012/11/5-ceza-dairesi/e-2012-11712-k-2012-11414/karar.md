@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11712 E. , 2012/11414 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret ve silahla tehdit suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Espiye Asliye Ceza Mahkemesiyle Giresun Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Giresun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Espiye Asliye Ceza Mahkemesinin 06/05/2011 gün ve 2011/50 E. 2011/193 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
