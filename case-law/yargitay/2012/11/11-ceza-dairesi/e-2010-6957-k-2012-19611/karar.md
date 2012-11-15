@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/6957 E. , 2012/19611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte kredi kartı kullanmak suretiyle yarar sağlamak
+HÜKÜM : Mahkumiyet
+
+Sahte oluşturulan kredi kartı ile farklı tarihlerde ve değişik işyerlerinde birden fazla alışveriş yapıldığının belirlenmesi karşısında, sanık hakkında koşulları bulunduğu halde 5237 sayılı TCK’nun 43. maddesinin uygulanmaması suretiyle eksik ceza belirlenmesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamış olup bu nedenle ayrıntıları Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün ve 47/43 sayılı kararında açıklandığı üzere, sanığın, somut olayda şartları bulunmasına rağmen TCK'nun 43. maddesinin uygulanmaması şeklinde daha önce bir kez tanınmış olan atıfetin genişletilmesi suretiyle hakkaniyete aykırı, adalet ve eşitlik ilkelerinin zedelenmesine yol açacak biçimde önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan ikinci kez mahkûmiyetin sonuçlarını da kapsayacak şekilde yararlandırılması mümkün bulunmadığından sanığa neticeten 1660 TL adli para cezası tayini gerekirken hatalı uygulama ile 1666 TL olarak fazla ceza tayini isabetsizliğine ilişen tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Adli emanetin 2006/3542 sırasında kayıtlı suça konu belgelerin akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı, ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “ Adli emanetin 2006/3542 sırasında kayıtlı suça konu belgelerin dosyada delil olarak saklanmasına” ibaresi eklenilmek suretiyle sair yönleri eleştiri dışında usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 15.11.2012 gününde oybirliğiyle karar verildi.
