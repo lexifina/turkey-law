@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2066 E. , 2012/7973 K.
+
+"İçtihat Metni" 1-Kadastro Mahkemesinin 2005/17 Esas sayılı dosyasının getirtilerek dosyaya konulması,
+2-... mirasçıları olan ... eşi ... ile ... evladı ...'e aleyhlerindeki hükmün tebliğine dair tebliğ belgesi dosyada bulunmamaktadır. Adı geçenlere mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması aksi halde adı geçenlere 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.11.2012 gününde oybirliği ile karar verildi.
