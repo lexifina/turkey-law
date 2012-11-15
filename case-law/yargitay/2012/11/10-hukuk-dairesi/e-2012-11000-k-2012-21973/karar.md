@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2012/11000 E. , 2012/21973 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 497-374
+
+Dava, muayene ve tedavi nedeniyle yapılan yol giderleri ve gündeliklerin ödenmesi istemine ilişkindir.
+Mahkeme, yazılı biçimde davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosya içeriğinden, genel sağlık sigortalısı olduğu anlaşılan davacının, bakmakla yükümlü olduğu 2007 yılı doğumlu hak sahibi oğlu ...’ın tedavisi için, Adana’daki resmi sağlık merkezlerinden, tedavisinin önceden beri takip edildiği Ankara Gülhane Askeri Tıp Akadamesi’ne refakatli olarak sevki yapılarak, tedavisine devam edildiği anlaşılmaktadır.
+5510 sayılı Yasanın 65. maddesi “Hekimin veya diş hekiminin muayene veya tedavi sonrası tıbben göreceği lüzum üzerine genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin sağlık hizmetinden yararlanmaları için muayene ve tedavi edildikleri yerleşim yeri dışına yapılan sevkinde, ayakta tedavilerde kendisinin ve bir kişi ile sınırlı olmak üzere refakatçisinin gidiş ve dönüş yol gideri ve gündelikleri; yatarak tedavilerde ise gidiş ve dönüş tarihleri için gündelikleri ile yol gideri Kurumca karşılanır. Genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin yatarak tedavileri sırasında, hekimin veya diş hekiminin tıbben göreceği lüzum üzerine yanında kalan refakatçinin yatak ve yemek giderleri bir kişi ile sınırlı olmak üzere Kurumca karşılanır. Yurt içinde veya yurt dışına yapılan sevkler nedeniyle ödenecek gündelik, yol, yatak ve yemek giderlerinin tutarı 72 nci maddede belirtilen Sağlık Hizmetleri Fiyatlandırma Komisyonu tarafından belirlenir. Sürekli iş göremezlik veya malûllük durumlarının tespiti, kontrolü veya periyodik sağlık muayenesi amacıyla yapılan sağlık hizmeti giderleri ile yol ve gündelik giderleri de bu madde hükümlerine göre ödenir. Bu maddenin uygulanmasına ilişkin usûl ve esaslar Kurum tarafından çıkarılacak yönetmelikle düzenlenir.” hükmünü içermektedir.
+Mahkemece, davacıya talebi açıklatılarak, tedavi nedeniyle ödenmesi gereken yol gideri ve gündeliklerinden Kurumca karşılanması gereken tutarlar 5510 sayılı Yasanın 72. maddesi kapsamında Sağlık Hizmetleri Fiyatlandırma Komisyonundan sorulup, gerekirse bu yönde bilirkişi incelemesi de yaptırılmak suretiyle alacak belirlenip, infaza elverişli şekilde alacağın hüküm altına alınması gerekirken, yol gideri ve gündeliklerin ödenmemesine ilişkin Kurum işleminin iptali şeklinde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 15.11.2012 gününde oybirliğiyle karar verildi.
