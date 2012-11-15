@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5202 E. , 2012/7992 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, resen atık su abonesi yapılan davalının aleyhine girişilen icra takibine karşı ileri sürülen itirazın iptali istemine ilişkindir. Mahkemece dava kısmen kabul edilmiş, kararı taraflar temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve karara dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının ayrı ayrı reddi ile kararın ONANMASINA, davacıdan harç peşin alındığından yeniden alınmasına yer olmadığına, davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, 15/11/2012 gününde oybirliği ile karar verildi.
