@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/7089 E. , 2012/11443 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kocaeli 5. Asliye Ceza Mahkemesinden verilen 13.05.2008 gün ve 2007/600 Esas, 2008/179 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Nüfus kaydına göre, suç tarihi itibarıyla yaşı küçük mağdurenin velisi olan annesi müştekinin 13.05.2008 tarihli duruşmada sanıktan şikâyetçi olmadığını beyan ettiği halde, aynı duruşmada katılma talebinde bulunan mağdurenin zorunlu vekilinin aynı tarihli duruşmada davaya katılma talebinin kabulüyle mağdurenin davaya katılmasına dair verilen karar usul ve kanuna aykırı olup temyize hak vermeyeceğinden, mağdur vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 15.11.2012 tarihinde oybirliğiyle karar verildi.
