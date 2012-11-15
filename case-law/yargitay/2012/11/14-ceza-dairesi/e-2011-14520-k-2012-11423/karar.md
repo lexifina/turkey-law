@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14520 E. , 2012/11423 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ..., ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; sanıklar ... ..., ..., ..., ...'in atılı suçtan mahkûmiyetlerine diğer sanıkların atılı suçtan beraatlerine dair Konya 8. Asliye Ceza Mahkemesinden verilen 28.12.2006 gün ve 2006/48 Esas, 2006/1029 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili ve sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan vekilinin temyiz dilekçesinde verilen kararın re'sen takdir edilecek sair sebeplerle bozulmasını talep ettiği, ancak tebliğnamede sanıklar ... ve ... haklarında verilen beraat hükümlerine ilişkin temyize ve görüşe yer verilmediği anlaşılmakla, bu hususta ek tebliğname düzenlenmek üzere incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.11.2012 tarihinde oybirliğiyle karar verildi.
