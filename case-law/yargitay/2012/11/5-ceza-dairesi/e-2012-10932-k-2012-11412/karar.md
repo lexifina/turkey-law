@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10932 E. , 2012/11412 K.
+
+"İçtihat Metni"213 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 43. Asliye Ceza Mahkemesiyle Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çatalca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 43. Asliye Ceza Mahkemesinin 06/02/2012 gün ve 2012/110 E. 2012/55 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/11/2012 tarihinde oybirliğiyle karar verildi.
