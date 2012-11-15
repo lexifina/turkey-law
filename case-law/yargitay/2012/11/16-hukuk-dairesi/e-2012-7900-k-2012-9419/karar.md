@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7900 E. , 2012/9419 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahallinde keşif yapılarak, dinlenilecek yerel bilirkişi ve taraf tanıklarından taşınmazın geçmişte ne durumda bulunduğu, kime ait olduğu, kimden nasıl intikal ettiği, kim tarafından ne zamandan beri ve ne suretle kullanıldığı hususlarının etraflıca sorulup, maddi olaylara dayalı olarak açıklattırılması; bilirkişi ve tanık sözlerinin komşu parsel tutanak ve dayanaklarıyla denetlenmesi; alınan beyanlar ile önceki keşiflerde dinlenilen mahalli bilirkişi ve tespit bilirkişilerinin beyanları arasında çelişki ortaya çıktığı takdirde giderilmeye çalışılması, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 177 ada 6 sayılı parselin tespit gibi ... adına tesciline karar verilmiş; hüküm, davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 15.11.2012 gününde oybirliği ile karar verildi.
