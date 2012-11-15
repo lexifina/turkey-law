@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2011/7209 E. , 2012/7136 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalılar ... vs. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 07.09.2011 tarih ve 2004/328-2011/442 sayılı hükmün duruşmalı olarak temyizen tetkiki taraf vekillerince istenmiş olmakla duruşma için tayin edilen günde davacılar vekili Avukat ... ile davalılar ..., vekili Avukat ..., davalı asiller ..., ... geldi. Davalı ... temsilcisi gelmedi. Hazır bulunan taraflar avukatları ile davalı asiller dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+İncelenmesine gerek görüldüğünden, dava dışı arsa sahipleri ile davalı kooperatif arasında 09.10.1992 tarihinde düzenlenen kat karşılığı inşaat sözleşmesine konu ... İli ... İlçesi ... Paşa Mahallesi 15148 ada 1 parsel sayılı taşınmaza ait tapu kaydının ilk tesisinden itibaren tüm tedavüllerini gösterir şekilde ve özellikle davacılar ... ve ...’in 26.10.2000 tarihinde pay iktisaplarına ilişkin resmi senet akit tabloları ile taşınmaz üzerinde kat irtifâkı kurulmuş ise kat irtifâkına ilişkin tüm belgelerin Tapu Müdürlüğünden, davalı ...’nin ticaret sicil dosyasının da bütünüyle Ticaret Sicil Memurluğundan istenilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.11.2012 gününde oybirliğiyle karar verildi.
