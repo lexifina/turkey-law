@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2010/7012 E. , 2012/11454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK’nın 61. maddesindeki sıralamaya uygun olarak anılan Yasanın 249. maddesinin 43. maddeden önce uygulanması gerektiğinin gözetilmemesi sonuç ceza değişmediğinden, TCK'nın 43. maddesi ile uygulama yapılırken 8 yıl 16 ay 15 gün yerine 9 yıl 4 ay 15 gün hapis cezasına hükmolunması ise sonuç cezanın doğru olarak belirlenmesi sebebiyle sonuca etkili olmadığından bozma nedeni sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 53/5. maddesinde yer alan "... cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kötüye kullanılmasının yasaklanmasına karar verilir" şeklindeki düzenlemeye göre; cezanın bir katından anlaşılması gerekenin, cezanın kendisi olup sanık hakkında hükmedilen 3 yıl 10 ay 25 gün hapis cezasını geçemeyeceği gözetilmeden 5 yıl süreyle kamu görevlerini üstlenmekten yasaklanma kararı verilmesi, kanuna aykırı ve temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca, hüküm fıkrasından 53/5. maddesinin uygulanmasına ilişkin kısmın çıkarılıp, mahkemenin takdiri de gözetilerek hüküm fıkrasına "suçun 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesi nedeniyle anılan Yasanın 53/5. maddesi uyarınca takdiren 3 yıl 10 ay 25 gün süreyle cezanın infazından sonra işlemek üzere kamu görevlerini üstlenmekten yasaklanmasına" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15/11/2012 tarihinde oybirliğiyle karar verildi.
