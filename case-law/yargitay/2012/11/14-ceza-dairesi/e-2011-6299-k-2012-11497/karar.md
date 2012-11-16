@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/6299 E. , 2012/11497 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'ün yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, tehdit suçundan beraatine dair İzmir 8. Asliye Ceza Mahkemesinden verilen 04.06.2007 gün ve 2007/104 Esas, 2007/394 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Mahkemece, sanığa isnad edilen tehdit eylemi oluşa uygun şekilde kişiyi hürriyetinden yoksun kılma suçunun unsuru olarak kabul edildiği ve bu nedenle herhangi bir hüküm tesisi gerekmediği halde, müstakil eylem gibi ayrıca beraatine karar verilmesi,
+Kanuna aykırı, sanık müdafii ve O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin CMK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus mahkemece kabul edilen ve oluşada uygun bulunan bir husus olup, ayrıca araştırma yapmayı gerektirmediğinden, CMK.nın 322. maddesinin verdiği yetkiye dayanarak tehdit suçu ile ilgili kurulan hükmün 4. maddesindeki "beraatine kelimesinin hükümden çıkarılarak, yerine "Ayrıca hüküm kurulmasına yer olmadığına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun hükümlerin DÜZELTİREK ONANMASINA, 16.11.2012 tarihinde oybirliğiyle karar verildi.
