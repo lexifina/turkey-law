@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2011/15784 E. , 2012/11462 K.
+
+"İçtihat Metni"
+İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Birecik Asliye Ceza Mahkemesinden verilen 04.12.2008 gün ve 2007/76 Esas, 2008/370 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelendi;
+CMK.nın 34/2, 231/2 ve 232/6. maddeleri gereğince hükümlerde başvurulacak kanun yolu, süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.11.2006 gün ve 2006/6-213 Esas, 2006/229 sayılı Kararında açıklandığı üzere; aynı Kanunun 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, sanığın yokluğunda verilen 04.12.2008 günlü hükümde ise “7 gün içerisinde Yargıtaya temyizi mümkün olmak üzere…” denilmek sûretiyle temyiz şekli ve başvuru süresi başlangıcının gösterilmemesi nedeniyle aynı Kanunun 40 ve devamı maddelerine göre temyiz süresinin geçirilmesinde sanığın kusurunun bulunmadığı ve eski hale getirme nedeninin oluştuğu nazara alınıp, hükmün kesinleşmediği anlaşıldığından; sanık müdafiin 15.12.2008 tarihli dilekçesinin süresinde verilmiş temyiz başvurusu olarak kabulüne karar verildikten sonra gereği düşünüldü:
+Kişiyi hürriyetinden yoksun kılma suçundan verilen hükmün incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+İftira suçundan kurulan hükmün incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık müdafiin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık mağdurlar hakkında kovuşturma başlamadan önce iftirasından döndüğü halde, hakkında TCK.nın 269/2. maddesinde düzenlenen etkin pişmanlık hükmünün uygulanmaması suretiyle fazla cezaya hükmedilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.11.2012 tarihinde oybirliğiyle karar verildi.
