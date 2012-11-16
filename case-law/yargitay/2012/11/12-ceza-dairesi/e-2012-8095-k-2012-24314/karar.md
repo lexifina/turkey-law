@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/8095 E. , 2012/24314 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1,61, 62,51, 51/3-6-7-8. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UYAP sisteminden temin edilen nüfus kayıt örneğinden sanık Abdülkadir Koç' un temyiz aşamasında 28/7/2011 tarihinde öldüğünün anlaşılması karşısında, sanık hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşmesine karar verilmesi gerektiği anlaşılmakla, hükmün bu sebepten BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK’nın 64 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının ölüm nedeniyle DÜŞMESİNE, 16/11/2012 tarihinde oybirliğiyle karar verildi.
