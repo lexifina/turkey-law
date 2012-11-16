@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8054 E. , 2012/11474 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Tokat 1. Sulh Ceza Mahkemesinden verilen 14.09.2007 gün ve 2005/364 Esas, 2007/472 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun 765 sayılı TCK.nın 421/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 15.02.2005’den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 16.11.2012 tarihinde oybirliğiyle karar verildi.
