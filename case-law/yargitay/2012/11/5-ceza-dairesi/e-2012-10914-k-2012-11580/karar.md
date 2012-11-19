@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10914 E. , 2012/11580 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret, tehdit, korku, kaygı veya panik doğurabilecek şekilde silahla ateş etme ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Bursa 5. Ağır Ceza Mahkemesiyle Karacabey Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karacabey Asliye Ceza Mahkemesinin 29/12/2011 gün ve 2010/677 E. 2011/1032 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
