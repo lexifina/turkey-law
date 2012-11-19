@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11763 E. , 2012/11559 K.
+
+"İçtihat Metni"Kasten yaralama, kasten yaralamaya teşebbüs, korku, kaygı ve panik doğurabilecek şekilde silahla ateş etme suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Silifke 1. Ağır Ceza Mahkemesiyle Mut Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mut Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 1. Ağır Ceza Mahkemesinin 11/05/2012 gün ve 2012/153 E. 2012/185 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/ 2012 tarihinde oybirliğiyle karar verildi.
