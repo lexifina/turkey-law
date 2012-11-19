@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12149 E. , 2012/11593 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ...'ın yapılan yargılanması sırasında; Samsun 2. Ağır Ceza Mahkemesiyle Samsun 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Ağır Ceza Mahkemesinin 29/06/2012 gün ve 2012/182 E. 2012/196 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
