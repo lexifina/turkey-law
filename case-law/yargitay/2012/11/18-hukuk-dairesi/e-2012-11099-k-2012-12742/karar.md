@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/11099 E. , 2012/12742 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili ile davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Davalı ... vekili mahkeme kararını davacı vekilinin temyiz dilekçesinin tebliği üzerine katılma yolu ile temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren ve ayrıca ödenmesi gereken temyiz harcının alındığına dair belge ya da bilgi dosyada bulunmamaktadır. Söz konusu dilekçenin mahkeme temyiz defterine süresinde kaydedilmediğinin ve harcının yatırılmadığının inceleme sonucu anlaşılması halinde keyfiyetin tutanakla tespitinden, süresinde kayıt yapılmış ve harcı da alınmışsa kayıt tarihi bildirilmekle birlikte harcın alındığına dair belgenin dosyasına konulmasından, deftere kaydı yapılmış ve ancak temyiz harcı alınmamışsa HUMK nun 2494 Sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanmasından,
+2-Gerekçeli karar ve temyiz dilekçesi davalılardan ...'na Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de, komşu imzası alınmadığından yapılan işlem Tebligat Yasası'nın 21. ve Tüzüğün 28. maddelerine uygun değildir. Adı geçen davalılara, 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 Sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 Sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli karar ve temyiz dilekçesi tebliğ edilip temyiz ve cevap sürelerinin beklenmesinden,
+3-Dahili davalı ...'na tebligat mazbatasının üzerine mernis adresi olduğu da yazılarak tebliğe çıkarılan gerekçeli karar ve temyiz dilekçesi Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 Sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de; işlem yapılan adresin adı geçen davalının adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus müdürlüğünden adı geçen
+davalının adresi sorulup belgesinin dosya içerisine konulması, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı bir adres ise o adrese gerekçeli karar ve temyiz dilekçesinin tebliğe çıkarılıp tebliğinin sağlanması veya davalının nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurumlar ve zabıtadan araştırılarak gerekçeli karar ve temyiz dilekçesinin yöntemince tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+4-Davacı vekiline davalı ...'ın temyiz dilekçesinin tebliğ edildiğine dair belgeye dosya içinde rastlanmamıştır. Temyiz dilekçesi tebliğ edilmişse belgenin dosyaya konulması, edilmemişse tebliğ edilerek cevap süresinin beklenmesinden,
+5-Dava konusu taşınmazın 07.11.2011 olan değerlendirme, emsal alınan 8431 ada 2 ve 8474 ada 2 parsel sayılı taşınmazların sırasıyla 18.05.2009, 09.12.2010 olan satış tarihleri itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise ne oranda düşüldüğünün belediye imar müdürlüğü ve tapu müdürlüğünden,
+6-Dava konusu taşınmaz ile emsal alınan 8431 ada 2 ve 8474 ada 2 parsel sayılı taşınmazların bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2011 yılındaki ... vergisine esas asgari m² değerlerinin belediye başkanlığından,
+7-Dava konusu taşınmaz üzerindeki ağaçların yaş ve cinslerine göre rayiç değerlerini gösterir listenin gıda, tarım ve hayvancılık il müdürlüğünden,
+Getirtilip dosyaya konulduktan,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2012 gününde oybirliğiyle karar verildi.
