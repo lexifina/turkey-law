@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11742 E. , 2012/11534 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Batman 1. Asliye Ceza Mahkemesiyle Bakırköy 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 29. Asliye Ceza Mahkemesinin 03/01/2012 gün ve 2012/18 E. 2012/18 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
