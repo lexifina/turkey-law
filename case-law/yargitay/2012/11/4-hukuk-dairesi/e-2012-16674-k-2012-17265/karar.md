@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/16674 E. , 2012/17265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine, temyizin kapsamına, uyuşmazlığın taraflar arasında düzenlenen gayrımenkul satış vaadi sözleşmesinin gereğinin davalı tarafından zamanında yerine getirilmeyerek sözleşme konusu taşınmazın davacı adına devir ve tapuya tescil edilmemesi nedeniyle taşınmazda meydana gelen zararın istenmiş bulunmasına ve davacı tarafından, gayrımenkul satış vaadi sözleşmesinin gereğinin yerine getirilmesi için açılan tapu iptal ve tescil davasının kabulüne ilişkin kararın verilmesi üzerine, bu karara dayanılarak eldeki bu tazminat davasının açılmış olmasına göre; uyuşmazlığın aslına bakan dairenin tazminat isteğine de bakması gerektiğinden temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 14. Hukuk Dairesine aittir. Ne var ki anılan dairece de görevsizlik kararı verildiğinden daireler arasındaki olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekir.
+SONUÇ: Açıklanan nedenlerle, dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna gönderilmesine 19/11/2012 gününde oybirliğiyle karar verildi.
