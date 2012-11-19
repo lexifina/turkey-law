@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10892 E. , 2012/11561 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 2. Ağır Ceza Mahkemesiyle Bakırköy 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 10. Ağır Ceza Mahkemesinin 14/11/2011 gün ve 2011/384 E. 2011/266 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
