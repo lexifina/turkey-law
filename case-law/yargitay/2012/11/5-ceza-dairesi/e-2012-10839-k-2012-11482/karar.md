@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10839 E. , 2012/11482 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Sakarya 3. Sulh Ceza Mahkemesiyle Sakarya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 3. Sulh Ceza Mahkemesinin 10/04/2012 gün ve 2012/116 E. 2012/448 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
