@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12427 E. , 2012/11479 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kalecik Sulh Ceza Mahkemesiyle Kalecik Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Kalecik Sulh Ceza Mahkemesi ile Kalecik Asliye Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
