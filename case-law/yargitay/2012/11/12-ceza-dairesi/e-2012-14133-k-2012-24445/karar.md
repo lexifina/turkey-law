@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/14133 E. , 2012/24445 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 89/1, 89/2-b, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçsuz olduğuna, beraatine karar verilmesi gerektiğine, hükmün açıklanmasının geri bırakılmamasına, takdiri indirim uygulanmamasına ve oluşa ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden aykırı olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında katılan ... Resim vekilinin CMK'nın 239. maddesi uyarınca Baro tarafından atanmış olması nedeniyle katılan ... Resim yararına avukatlık ücretine hükmedilemeyeceği, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasından vekalet ücreti tayinine ilişkin 7. Bendin çıkartılması, yargılama giderleri bölümüne "254 TL zorunlu müdafii ücreti" ibaresi eklenerek "toplam 433.00 TL" ibaresinin "687.00 TL" olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 19.11.2012 tarihinde oybirliğiyle karar verildi.
