@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/11014 E. , 2012/12849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Davalılardan ..., ..., ..., ... ve ...'e gerekçeli karar ve temyiz dilekçesinin tebliğ edildiğine ilişkin dosyada bilgi ve belge bulunmamaktadır. Tebliğ edildi ise belgelerin dosya içerisine konulması yoksa gerekçeli karar ve temyiz dilekçesinin adı geçen davalılara yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+2-Gerekçeli karar davalı ...'a Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de muhatabın adreste bulunup bulunmadığı soruşturulmadığı gibi haber verilen komşunun imzası alınmadığından yapılan tebliğ Tebligat Yasası'nın 21. ve Tüzüğün 28. maddesi hükümlerine uygun değildir. Adı geçen davalıya 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilip gerekçeli karar tebliğ edilerek temyiz süresinin beklenmesinden,
+3-Davalılardan ... ve.... tebligat mazbatasının üzerine mernis adresi olduğu da yazılarak tebliğe çıkarılan gerekçeli karar Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasasının 21.maddesi gereğince tebliğ edilmiş ise de; tebligat yapılan adresin davalıların adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus müdürlüğünden davalıların adresi sorulup belgesinin dosya içerisine konulması, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan dosyanın gönderilmesi, farklı bir adres ise o adrese gerekçeli kararın tebliğe çıkarılıp tebliğinin sağlanması veya davalıların nüfus müdürlüğünde kayıtlı adresi yoksa adresi araştırılarak yöntemince gerekçeli kararın tebliği sağlanıp temyiz süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2012 gününde oybirliğiyle karar verildi.
