@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1935 E. , 2012/8013 K.
+
+"İçtihat Metni" Davalı ... vekili Av....'e mahkeme hükmünün usulüne uygun tebliğ edilmediği anlaşılmaktadır. 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün adı geçen vekile tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.11.2012 gününde oybirliği ile karar verildi.
