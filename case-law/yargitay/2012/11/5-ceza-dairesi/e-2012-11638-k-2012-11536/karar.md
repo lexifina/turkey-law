@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11638 E. , 2012/11536 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartını izinsiz kullanmak suretiyle yarar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Keşan Asliye Ceza Mahkemesiyle Küçükçekmece 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Keşan Asliye Ceza Mahkemesinin 19/09/2011 gün ve 2011/469 E. 2011/456 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
