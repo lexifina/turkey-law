@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12060 E. , 2012/11574 K.
+
+"İçtihat Metni"Tehdit ve silahla tehdit suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Sincan 1. Ağır Ceza Mahkemesiyle Sincan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 1. Ağır Ceza Mahkemesinin 16/07/2012 gün ve 2012/265 E. 2012/323 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
