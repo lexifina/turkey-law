@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10964 E. , 2012/11522 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, nitelikli dolandırıcılık ve resmi belgenin düzenlenmesi sırasında yalan beyan suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Malatya 2. Sulh Ceza Mahkemesiyle Malatya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Malatya 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 1. Ağır Ceza Mahkemesinin 19/07/2012 gün ve 2012/223 E. 2012/270 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
