@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/12284 E. , 2012/18483 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Akhisar 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 07/02/2012 tarih ve 2011/265-2012/60 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından Akhisar Merkez ve Köyleri Tütün Tarım Satış Kooperatifine 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri kredi sözleşmesine dayanılarak 550.000 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu temlik işlemi ile kooperatifin alacakla ilgili tasarruf hak ve yetkisinin kalmadığını, borçluların borçlarından kurtulmaları için kural olarak alacağı yeni alacaklı olan müvekkili bankaya ödemeleri gerektiğini, kooperatif ile ortakları arasında müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlen 7.063 TL alacağın dava tarihinden itibaren işleyecek % 26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar davaya cevap vermemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, borçlular tarafından ibraz edilen kasa tahsil fişleri ve müstahsil makbuzları incelendiğinde davalı borçluların davaya konu borç için kooperatif alacağına mahsuben alacaklarından yapılan kesintilerle ödeme yaptıklarının anlaşıldığı, kredi borcunun sözleşmenin 3. maddesinde düzenlenen şekilde kooperatife ödendiğinin kabulünün gerektiği gerekçesiyle, davanın dava tarihinden önce ölen Münire Demir yönünden husumet yokluğu nedeniyle, diğer davalılar yönünden esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı taraf harçtan muaf olduğundan harç alınmasına mahal olmadığına, 19/11/2012 tarihinde oybirliğiyle karar verildi.
