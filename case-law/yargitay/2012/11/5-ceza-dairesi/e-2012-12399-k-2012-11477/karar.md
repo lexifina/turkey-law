@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/12399 E. , 2012/11477 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama ve basit kasten yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Yığılca Asliye Ceza Mahkemesiyle Düzce Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Düzce Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/08/2012 gün ve 2012/802 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yığılca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düzce Ağır Ceza Mahkemesinin 14/08/2012 gün ve 2012/802 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
