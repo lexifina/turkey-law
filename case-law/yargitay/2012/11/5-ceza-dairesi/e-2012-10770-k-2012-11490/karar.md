@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10770 E. , 2012/11490 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; Urla Asliye Ceza Mahkemesiyle İzmir 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Urla Asliye Ceza Mahkemesinin 24/01/2012 gün ve 2009/748 E. 2012/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
