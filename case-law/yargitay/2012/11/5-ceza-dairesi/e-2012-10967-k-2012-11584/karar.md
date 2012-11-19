@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10967 E. , 2012/11584 K.
+
+"İçtihat Metni"Taksirle birden fazla kişinin yaralanmasına neden olma ve taksirle ölüme neden olma suçlarından sanık ... ve müşteki sanık ...'nin yapılan yargılanmaları sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Antalya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanık ve müşteki sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 2. Ağır Ceza Mahkemesinin 31/05/2012 gün ve 2012/157 E. 2012/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
