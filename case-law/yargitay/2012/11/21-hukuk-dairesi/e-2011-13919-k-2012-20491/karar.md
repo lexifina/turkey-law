@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2011/13919 E. , 2012/20491 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı vekilince duruşma talep edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 435/2. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+KARAR
+1-Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici nedenlere göre, davacının aşağıdaki bendin kapsamı dışında sair temyiz itirazlarının reddine,
+2-Dava, iş kazası sonucu sürekli iş göremezlik nedeniyle maddi ve manevi zararların istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, 24.834,09 TL maddi ve 14.000 TL manevi tazminatın kaza tarihi olan 05.06.2007 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesini karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; iş kazası sonucu davacının sürekli iş göremezlik oranının % 14.2 olduğu, Sosyal Güvenlik Kurumu Teftiş Kurulu Başkanlığı tarafından olayın iş kazası olduğunun tespit edildiği, olayın meydana gelmesinde, davacı işçinin % 30, davalı asıl işveren Soli Gemi A.Ş.’nin % 20, davalı alt işveren Yurtsever Denizcilik Ltd. Şti.’nin % 50 oranında kusurlu bulundukları, bilirkişi hesap raporunda 2. seçenek olan davacının aylık 1.200,00 TL ücret ile çalıştığı kabul edilerek yapılan hesaplamada 49.497,43 TL maddi zararı bulunduğunun belirtildiği, mahkemece hesap raporunda belirtilen miktardan % 20 oranında hakkaniyet indirimi yapıldıktan sonra, Sosyal Güvenlik Kurumu tarafından davacıya bağlanan gelirlerin en son peşin sermaye değeri tenzil edilerek çıkan sonuca göre maddi tazminat isteminin karara bağlandığı anlaşılmıştır.
+Davanın bu yönüyle yasal dayanağını, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanununu oluşturmaktadır. Kanunun 55. maddesinde, “ Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır. Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri ile ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez. Hesaplanan tazminat, miktar esas alınarak hakkaniyet düşüncesi ile artırılamaz veya azaltılamaz.”hükmüne yer verilmiştir. Öte yandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır”. 6098 sayılı Kanunun 55. maddesi de kamu düzenine ilişkin emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Yukarıda açıklanan ilkeler doğrultusunda, iş kazasına dayalı olarak sigortalının sürekli iş göremezliği nedeniyle hesaplanan maddi zararlarından hakkaniyet indirimi yapılabilmesi mümkün değildir.
+Mahkemece bu maddi ve hukuki olgular dikkate alınmadan bilirkişi hesap raporunda tespit edilen maddi zarar miktarından hakkaniyet indirimi yapılarak hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı tarafın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+19.11.2012 gününde oybirliğiyle karar verildi.
