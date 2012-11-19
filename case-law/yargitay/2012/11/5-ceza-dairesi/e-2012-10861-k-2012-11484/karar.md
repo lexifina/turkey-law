@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10861 E. , 2012/11484 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 10. Sulh Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Sulh Ceza Mahkemesinin 06/10/2011 gün ve 2011/651 E. 2011/1352 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
