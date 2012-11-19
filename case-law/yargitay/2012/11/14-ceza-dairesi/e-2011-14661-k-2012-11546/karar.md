@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14661 E. , 2012/11546 K.
+
+"İçtihat Metni"
+Yağma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; eylemlerinin kişiyi hürriyetinden yoksun kılma suçunu oluşturduğunun kabulü ile mahkûmiyetlerine dair Malatya 2. Ağır Ceza Mahkemesinden verilen 23.01.2008 tarihli ve 2005/9 Esas, 2008/22 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına Resmî Gazete'nin 18.02.2012 gün ve 28208 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2012 tarihinde oybirliğiyle karar verildi.
