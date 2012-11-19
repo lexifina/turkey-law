@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/12232 E. , 2012/12874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak gider alacağının ödenmemesi nedeni ile yapılan takibe itirazın iptali ve %40 inkar tazminatı istenilmiştir. Mahkemece görevsizlik kararı verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Gerekçeli karar davalılara Tebligat Yasasının 21.maddesi gereğince tebliğ edilmiş ise de yapılan işlem Tebligat Yasasının 21. ve Tüzüğün 28. maddelerine uygun değildir. Adı geçen davalılara 7201 Sayılı Tebligat Yasası ve Tüzük’te öngörülen yöntemlere uygun olarak ve 7201 Sayılı Tebligat Yasası’nın 19.01.2011 günü yürürlüğe giren 6099 Sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli kararın tebliği sağlanıp temyiz sürelerinin beklenmesinden,
+2-Dava konusu taşınmazın ada ve parsel numaraları tarafların bilgisine başvurularak tespit edilip sözü edilen anayapının üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, bir ya da birden fazla parsel üzerinde olup olmadığı, birden fazla parsel üzerinde bulunuyorsa 5711 Sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantılarını sağlamak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kaydı ve yönetim planı örneklerinin tapu müdürlüğünden,
+3-Takibe konu alacaklarla ilgili kararların alındığı ve aidatların belirlendiği kat malikleri kurulu kararlarını da içeren karar defterinin yönetimden,
+4-Takibe konu aidatların belirlendiği kat malikleri kurulu toplantılarına davalıların katılıp katılmadığı, katılmamış iseler bu kararların davalılara tebliğ edilip edilmediği, edilmiş ise buna ilişkin belgelerin varsa bu dönemlere ilişkin işletme projesinin aslı veya onaylı örneği ile işletme projesinin davalılara tebliğine ilişkin belgelerin yönetimden,
+5-Davaya konu ... 2.İcra Müdürlüğü'nün 2011/23709 ve 2011/23710 sayılı icra dosyalarının icra müdürlüğünden ve ... 17.Sulh Hukuk Mahkemesi'nin 2010/1186 esas sayılı dosyanın mahkemesinden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2012 gününde oybirliğiyle karar verildi.
