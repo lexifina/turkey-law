@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12407 E. , 2012/11594 K.
+
+"İçtihat Metni"Hukuki ilişkiye dayanan alacağın tahsili amacıyla tehdit ve yaralama suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 7. Ağır Ceza Mahkemesiyle ... 11. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 03/09/2012 gün ve 2012/340 E. 2012/272 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
