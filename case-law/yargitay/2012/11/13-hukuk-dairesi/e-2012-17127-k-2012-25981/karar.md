@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/17127 E. , 2012/25981 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki bedel iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, TOKİ Kentpark Konakları olarak adlandırılan toplu konut projesi kapsamında davalı idare temsilcisinden 04.10.2010 tarihinde bağımsız bölüm satın aldığını, taşınmaz satış sözleşmesinin ASB Madencilik ... Taahhüt Ticaret ve Sanayi Ltd. Şti ile imzaladığını, ... 41. Noterliği'nin 08.11.2005 tarihli ... Konutları Arsa Satışı Karşılığı Gelir Paylaşımı İşine Ait Sözleşme içeriğine göre dava dışı.... Şti'nin davalı idarenin temsilcisi olduğunu, ASB Ltd. Şti. ile Al-Reş Ltd Şti'nin ortaklarının aynı kişiler olması sebebi ile kardeş şirketler olduğunu, bu sebeple ASB Ltd. Şti'nin davalının temsilcisi olduğunu belirterek dava konusu taşınmazın tapusunun başka kişiler üzerine olmasından dolayı dava konusu taşınmazın davacı adına tesciline , mümkün olmadığı takdirde ödenen 99.400,00 TL'nin faizi ile iadesini talep etmiştir.
+Davalı, 14.10.2010 tarihli taşınmaz satış sözleşmesinin ASB Madencilik ... İnşaat ve Taahhüt Ltd Şti ile imzalandığını ve taşınmaz satış bedelinin de ASB Ltd. Şti'ne ödendiğini, dava konusu konutun dahil olduğu projeye ilişkin olarak “... Konutları Arsa Satışı Karşılığı Gelir Paylaşımı İşine Ait” sözleşmenin ise idare ile dava dışı.... arasında imzalandığını, yüklenicinin ASB Ltd. Şti. olmadığını, davacının satış sözleşmesi imzalamış olduğu ASB Ltd. Şti. ile herhangi bir hukuksal ilişkisi olmadığını, her iki şirketin farklı tüzel kişiliği olması sebebi ile davanın reddini talep etmiştir
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, 4077 Sayılı Yasa'ya istinaden açılan satın alınan taşınmazın tapusunun iptali ile tescili mümkün olmadığı takdirde ödenen bedelin iadesi davasıdır. 04.10.2010 tarihli taşınmaz satış sözleşmesi davacı ile dava dışı ASB Madencilik ... İnşaat Taahhüt Tic. Ve San. Ltd. Şti. arasında yapılmış olup taraflar arasında düzenlenmiş başkaca bir sözleşme bulunmamaktadır. Davacının dava dilekçesinde belirtiği ... 41. Noterliği'nin 08.11.2005 tarihli ... Konutları Arsa Satışı Karşılığı Gelir Paylaşımı İşine Ait Sözleşme ise dava dışı.... ile TOKİ Başkanlığı arasında imzalanmıştır. Bu durumda davacı aralarında hukuki ilişki bulunmayan davalı idareden herhangi bir talepte bulunamaz. O halde mahkemece husumet yönünden red kararı verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenle, hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 19.11.2012 gününde oybirliğiyle karar verildi.
