@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10127 E. , 2012/11508 K.
+
+"İçtihat Metni"Yaralama, çocuğun kaçırılması ve alıkonulması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Yatağan Sulh Ceza Mahkemesiyle Muğla 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yatağan Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 13/06/2012 gün ve 2012/180 E. 2012/176 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
