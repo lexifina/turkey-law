@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2011/3018 E. , 2012/38620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın savunmasının önceden tespit edilmesine göre CMK'nin 194/2. maddesi uyarınca tebliğnamenin (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+Sanık ...'ın adli sicil kaydındaki daha ağır cezayı gerektiren Kartal 5. Asliye Ceza Mahkemesinin 04.12.2007 tarih 2007/232 Esas ve 2007/972 Karar sayılı mahkumiyetinin tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 5320 sayılı Yasa uyarınca halen yürürlükte bulunan 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında tekerrüre esas daha ağır olan "sanığın Kartal 5. Asliye Ceza Mahkemesinin 04.12.2007 tarih 2007/232 Esas ve 2007/972 Karar sayılı mahkumiyeti ile mükerrir olduğu anlaşıldığından TCK'nin 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonda denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürülükte bulunan 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Erzincan 2. Asliye Ceza Mahkemesinin 07.11.2007 ... ve 2007/322 Esas - 545 Karar sayılı ilamı esas alınarak belirlenmesine" şeklinde değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.11.2012 gününde oybirliğiyle karar verildi.
