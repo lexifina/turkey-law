@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/20258 E. , 2012/23848 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava, karşılıklı taahhütleri içeren sözleşme uyarınca davalı tarafa ödenilen satış bedelinin iadesi istemine ilişkin olup, taraflar sözleşme kapsamında edimlerini yerine getirdiklerini savunmuştur.
+Uyuşmazlık hakkında verilen 03.06.2010 tarihli karar, Yargıtay 13.Hukuk Dairesinin 03.12.2011 gün ve 2010/12266 E.-2011/1570 K.sayılı ilamı ile "Davaya konu bu sözleşme karşılıklı taahhütleri içeren bir sözleşmedir. Davalı, davaya cevap vermediğine göre davayı inkar etmiş sayılır. Öyle olunca mahkemece, tarafların sözleşme kapsamında edimlerini yerine getirip getirmedikleri araştırılarak sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisinin usul ve yasaya aykırı olduğu" gerekçesiyle bozulmuş, yerel mahkemece anılan bozma ilamına uyularak hüküm tesis edilmiştir.Davanın niteliğine göre inceleme görevi Yargıtay 13.Hukuk Dairesinindir.Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Yargıtay Birinci Başkanlığına gönderilmesine, 19.11.2012 gününde oybirliğiyle karar verildi.
