@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10910 E. , 2012/11547 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Küçükçekmece 6. Asliye Ceza Mahkemesiyle Silivri 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 1. Asliye Ceza Mahkemesinin 22/05/2012 gün ve 2012/379 E. 2002/402 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
