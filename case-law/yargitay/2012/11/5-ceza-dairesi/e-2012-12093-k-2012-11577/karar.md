@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12093 E. , 2012/11577 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'in yapılan yargılanması sırasında; Isparta Ağır Ceza Mahkemesiyle Isparta 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta Ağır Ceza Mahkemesinin 07/08/2012 gün ve 2012/308 E. 2012/256 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
