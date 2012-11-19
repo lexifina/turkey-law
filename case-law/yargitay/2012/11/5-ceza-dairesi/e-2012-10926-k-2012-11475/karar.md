@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10926 E. , 2012/11475 K.
+
+"İçtihat Metni"Yaralama, tehdit, hakaret ve konut dokunulmazlığını ihlal etme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Isparta 2. Asliye Ceza Mahkemesiyle Isparta Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Isparta Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/07/2012 gün ve 2012/1012 Değişik İş sayılı Kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 2. Asliye Ceza Mahkemesinin 26/06/2012 gün ve 2012/154 E. 2012/546 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
