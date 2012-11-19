@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12111 E. , 2012/11573 K.
+
+"İçtihat Metni"Silahla tehdit ve yaralama suçlarından sanık ...'ın yapılan yargılanması sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Sındırgı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sındırgı Asliye Ceza Mahkemesinin 18/12/2008 gün ve 2008/145 E. 2008/221 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
