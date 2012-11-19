@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11753 E. , 2012/11587 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle İstanbul 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1 maddesine ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Asliye Ceza Mahkemesinin 10/05/2012 gün ve 2008/711 E. 2012/ 926 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
