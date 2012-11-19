@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11644 E. , 2012/11551 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan yapılan soruşturma sırasında yetkili Cumhuriyet Savcılığının belirlenmesi talebiyle ilgili olarak yapılan yargılama sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 2. Ağır Ceza Mahkemesinin 20/04/2012 gün ve 2012/344 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
