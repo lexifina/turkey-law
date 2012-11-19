@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/3598 E. , 2012/8087 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, kaçak su kullanımından kaynaklanan alacak için başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece, davalının 6111 sayılı Yasaya dayalı borçların yeniden yapılandırılması talebinin başvuru usulsüzlüğü gerekçesi ile reddedildiği belirtilerek davacının bilirkişi raporunda belirlenen borcu esas alınarak davanın kısmen kabulüne karar verilmiştir.
+Dosya içeriğine göre davalının 6111 sayılı Yasaya dayalı borcun yapılandırılması istemi, davacı tarafından başvurunun usulsüz yapıldığı gerekçesi ile red edilmiş, ancak bu red kararına karşı davalı İdare Mahkemesinde işlemin iptali davası açmıştır. Söz konusu iptal davası eldeki davanın sonucunu etkileyici niteliktedir. Zira idari yargıda verilebilecek iptal kararı üzerine, davalının yeniden yapılandırma talebinin kabülü söz konusu olacaktır.
+O halde mahkemece, İdare Mahkemesindeki davanın bekletici sorun yapılarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması doğru görülmemiştir.
+2-Bozma neden ve şekline göre davalının diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 19.11.2012 gününde oybirliği ile karar verildi.
