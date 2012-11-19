@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12073 E. , 2012/11578 K.
+
+"İçtihat Metni"Kasten yaralama ve mala zarar verme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 6. Ağır Ceza Mahkemesiyle Bakırköy 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 29. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 6. Ağır Ceza Mahkemesinin 18/07/2012 gün ve 2012/256 E. 2012/201 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
