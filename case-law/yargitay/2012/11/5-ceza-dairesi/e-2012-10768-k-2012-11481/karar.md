@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10768 E. , 2012/11481 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İzmir 12. Asliye Ceza Mahkemesiyle İzmir 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 11. Ağır Ceza Mahkemesinin 22/06/2012 gün ve 2012/254 E. 2012/220 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
