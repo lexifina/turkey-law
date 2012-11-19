@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12116 E. , 2012/11568 K.
+
+"İçtihat Metni"Taksirle ölüme ve yaralanmaya neden olma suçlarından sanık ...'ın yapılan yargılanması sırasında; Sakarya 1. Ağır Ceza Mahkemesiyle Karasu Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karasu Asliye Ceza Mahkemesinin 14/03/2012 gün ve 2011/228 E. 2012/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
