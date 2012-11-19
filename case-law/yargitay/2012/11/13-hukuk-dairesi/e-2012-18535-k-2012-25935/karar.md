@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/18535 E. , 2012/25935 K.
+
+"İçtihat Metni"
+
+... ile...i temsilen tasfiye memuru.... vekili Avukat ... aralarındaki dava hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 23.2.2012 tarih ve 284-15 sayılı hükmün Dairenin 20.6.2012 tarih ve 11682-16222 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+Davacı, davalıdan satın aldığı tıbbi malzemeler nedeniyle, 13.11.1998 tarihli taahhütname gereğince fiyat farkı doğduğunu ileri sürerek, 1.703,734 doların; bu dosya ile birleştirilen iki dosya ile de 5.159,42 dolar, 2108 dolar ve 9.309,53 TL'nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuş asıl ve birleştirilen davaların reddine dair Mahkeme kararı, Dairemizce onanmıştır.
+Davacı bu kez, karar düzeltme talebinde bulunmuştur.
+Davacı, davalıdan satın aldığı tıbbi malzemeler nedeniyle fiyat farkı doğduğunu belirterek, asıl ve birleştirilen davaları açmıştır. Mahkemece verilen ilk kararda, açılan davalar reddedilmiş; Dairemizce bu karar bozulmuştur. Bozma kararınmızda, davacının taahhütname gereğince fiyat farkı isteyebileceği, ancak faturalardaki fiyatların fatura tarihleri itibariyle uygun olup olmadığı, eğer fiyat farkı olmuş ise davalıdan ne miktar alacak isteyebileceği, ancak faturalardaki fiyatların fatura tarihleri itibariyle uygun olup olmadığı, eğer fiyat farkı oluşmuş ise davalıdan ne miktar alacak isteyebileceği konusunda, bilirkişiden rapor alınması gerektiği belirtilmiştir. Mahkemece, Dairemizin bozma kararına uyulmuş ve bilirkişilerden iki kez rapor alınmıştır. Ancak bu raporlarda, Bozma kararında belirtildiği şekilde bir inceleme yapılmamış; sadece davacının fiyat belirleme yetkisini MK'nun 2.maddesine uygun şekilde kullanmadığı belirtilmiştir. Mahkemece, bozmadan sonra alınan raporlara uyarak asıl ve birleştirilen davalar reddedilmiştir. Mahkemece, konusunda uzman bilirkişi heyetinden rapor alınmalı, Dairemizin bozma kararında belirtilen şekilde inceleme yapılarak, sonucuna 2012/18535-25935
+uygun bir karar verilmelidir. Kararın bu nedenle bozulması gerekirken, zuhulen onandığı bu kez yapılan inceleme ile anlaşıldığından, davacının karar düzeltme talebinin kabulü ile Dairemizin onama kararının kaldırılmasına ve Mahkeme kararının bozulmaına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin kabulüne, Dairemizin 20.6.2012 gün 2012/11682-16222 sayılı onama kararının kaldırılmasına ve mahkeme kararının BOZULMASINA, 19.11.2012 gününde oybirliğiyle karar verildi.
