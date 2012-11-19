@@ -1,0 +1,36 @@
+11. Hukuk Dairesi 2012/15563 E. , 2012/18458 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+VEKİLİ :AV. ...
+DAVALILAR :1-...
+2-...
+3-...
+4-...
+5-M.........
+6-...
+VEKİLİ :AV. ...
+7-...
+
+Taraflar arasında görülen davada Akhisar 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 22.02.2012 tarih ve sayılı2009/489-2012/157 kararın Yargıtayca incelenmesi davacı vekili ile bir kısım davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından Akhisar Merkez ve Köyleri Tütün Tarım Satış Kooperatifine 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesine dayanılarak 550.000 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu temlik işlemi ile kooperatifin alacakla ilgili tasarruf hak ve yetkisinin kalmadığını, borçluların borçlarından kurtulmaları için kural olarak alacağı yeni alacaklı olan müvekkili bankaya ödemeleri gerektiğini, kooperatif ile ortakları arasında müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlenen sözleşmelerde yer alan ibarelerle ortakların temlikten haberdar olduklarını ileri sürerek, 5.700 TL alacağın dava tarihinden itibaren işleyecek % 26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Bir kısım davalılar vekili ve davalı ... davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, müşterek ve müteselsil borç senedinde senetten doğan borcun önce kooperatife ödeneceğinin belirtildiği, kredi sözleşmesine dayanan alacağın, alacağın temliki hükümlerine göre davacıya temlik edildiği, davacıya herhangi bir ödeme yapılmadığı, ancak borçlular tarafından ibraz edilen kasa tahsil fişleri, ayrıca Akhisar Yaprak Tütün İşletme Müdürlüğü'nden celbedilen kayıtlara göre davalı borçluların davaya konu borç için
+.../...
+
+2012/15563
+2012/18458
+S/2
+
+kooperatif alacağına mahsuben alacaklarından yapılan kesintilerle ve nakit olarak ödeme yaptıkları, vade tarihinden önce ve sonra yapılan ödemeler mahsup edildikten sonra davalıların yasal faizi ile birlikte toplam 1.807,02 TL borçlarının kaldığı, bu durumda davaya konu kredi borcunun sözleşmenin 3. maddesinde düzenlenen şekilde kooperatife kısmen ödendiğinin kabulünün gerektiği gerekçesiyle, davanın kısmen kabulüne, 1.807,02 TL'nın dava tarihinden itibaren 422,34 TL asıl alacak üzerinden işleyecek tarımsal kredilere uygulanan faiz oranı ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
+Kararı, davacı vekili ve bir kısım davalılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekili ile bir kısım davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili ve bir kısım davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı harçtan muaf olduğundan harç alınmasına mahal olmadığına, aşağıda yazılı bakiye 86,18 TL temyiz ilam harcının temyiz eden bir kısım davalılardan alınmasına, 19.11.2012 tarihinde oybirliğiyle karar verildi.
+
+Bir Kısım Davalılar
+107,33 H
+21,15 PH
+86,18 BH
+21.11.2012-Y/K
+
+..........
