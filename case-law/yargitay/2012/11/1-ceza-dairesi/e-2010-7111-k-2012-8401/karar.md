@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/7111 E. , 2012/8401 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından hüküm kurulurken 5237 sayılı TCK.nun 63.maddesi uygulanmamış ise de; bu hususun infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+2) Sanığın, mağdur ...'ı öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanık ...'in, 6136 sayılı Yasaya aykırılık ve mağdur ...'a yönelik suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde, 6136 sayılı Yasaya aykırılık suçunun niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri, düzeltme ve bozma nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin herhangi bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+A) Sanığın 6136 sayılı Yasaya aykırılık suçundan hüküm kurulurken takdiri indirim yapılmasının dayanağı olarak suç tarihi itibarı ile yürürlükte olmayan 765 sayılı TCK.nun 59. maddesinin gösterilmesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından, uygulama olanağı bulunmayan "765 sayılı TCK.nun 59/2.maddesi gereğince" ibaresinin çıkarılarak, yerine "5237 sayılı TCK.nun 62. maddesi gereğince" ibaresinin eklenmesi suretiyle CMUK.nun 322.maddesi gereğince DÜZELTİLEN hükmün (ONANMASINA),
+B) Sanığın mağdure Türkan'ı öldürmeye teşebbüs suçu yönünden;
+Oluşa ve dosya kapsamına göre; sanık ...'in evliliğinde sorunlar yaşadığı, eşinin olaydan önce evi terkederek annesi mağdure Türkan'ın evine yerleştiği, olay günü kayınvalidesi mağdure ve mağdurenin kızı Nurcan ile çarşıda karşılaşan sanığın, mağdureden eşiyle barışmasına yardımcı olmasını istediği, mağdurenin bu isteğe karşı "sizi boşatacağım" diye karşılık vermesi üzerine sinirlenip tahrike kapılan sanığın, ruhsatsız silahına mermi sürmeye çalıştığı, ancak başaramadığı, bu fırsattan faydalanan mağdure ile kızının olay yerinden kaçmaya başladıkları, sanığın da elindeki tabancayla mağdureyi kovaladığı sırada olay yerinde bulunan polis memurlarınca yakalandığı olayda; sanık hakkında kasten yaralamaya teşebbüs suçundan hüküm kurulması gerektiği düşünülmeksizin, yazılı şekilde öldürmeye teşebbüs suçundan karar verilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 19/11/2012 gününde oybirliği ile karar verildi.
