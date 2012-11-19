@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/10874 E. , 2012/11564 K.
+
+"İçtihat Metni"Silahla tehdit, kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesiyle Salihli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Salihli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09/05/2012 gün ve 2012/565 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 21/03/2012 gün ve 2012/302 E. 2012/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
