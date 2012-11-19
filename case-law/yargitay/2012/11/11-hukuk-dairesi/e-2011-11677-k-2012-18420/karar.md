@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/11677 E. , 2012/18420 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 2. Asliye Ticaret Mahkemesi’nce verilen 16/05/2011 tarih ve 2009/439-2011/254 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin eski çalışanı Haldun Sessizoğlu’nun, müvekkili şirket hesaplarının bulunduğu davalı bankadan şirket yetkilisinin imzasını taklit ederek kendisi için müteaddit defalar paralar çektiğini, müvekkilinin şikayeti üzerine Haldun Sessizoğlu’nun yargılanarak cezalandırıldığını, talimatlardaki imzaların davacı şirket yetkilisine ait olup olmadığını incelemeden ödeme yapan bankanın dikkat ve özen yükümlülüğünü yerine getirmeyerek zarardan sorumlu olduğunu ileri sürerek, 29.300 TL’nin, haksız fiilin tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının talimatı üzerine şube nezdindeki imza örnekleri ile karşılaştırılarak Haldun Sessizoğlu’na ödemenin yapıldığını, davacının öncelikle hesabından usulsüz para aldığını iddia ettiği kişiye başvurması gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna dayanılarak, davacı şirketin davalı bankadaki hesabından davacı şirket yetkilisi Mehmet Enis Alkoçlar'ın eli ürünü olmayan 5 adet sahte talimatla davacı şirket çalışanı Haldun Sessizoğlu'na yapılan toplam 29.300,00 TL ödemenin davacı şirketin ticari defterlerine işlenmek sureti ile kasaya aktarılmış olduğu, böylelikle olay sebebi ile davacı şirketin zararının oluşmadığı, davanın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz edenden alınmasına, 19.11.2012 tarihinde oybirliğiyle karar verildi.
