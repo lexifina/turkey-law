@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10908 E. , 2012/11563 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Antalya 3. Ağır Ceza Mahkemesiyle Antalya 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 3. Sulh Ceza Mahkemesinin 04/11/2011 gün ve 2011/551 E. 2011/1282 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
