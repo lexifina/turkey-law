@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11744 E. , 2012/11544 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve başkalarına ait kimlik bilgilerini kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 51. Asliye Ceza Mahkemesiyle Ankara 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 51. Asliye Ceza Mahkemesinin 10/05/2012 gün ve 2012/608 E. 2012/320 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
