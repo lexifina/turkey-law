@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12069 E. , 2012/11571 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'in yapılan yargılanması sırasında; Ödemiş Ağır Ceza Mahkemesiyle Tire Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tire Sulh Ceza Mahkemesinin 30/01/2012 gün ve 2010/13 E. 2012/49 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/11/2012 tarihinde oybirliğiyle karar verildi.
