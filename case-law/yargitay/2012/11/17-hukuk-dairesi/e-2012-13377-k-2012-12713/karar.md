@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2012/13377 E. , 2012/12713 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+-K A R A R-
+
+Dosya Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'nca temyiz incelemesi yapılması için Daireye gönderilmiş ise de;
+Yerel mahkemece davanın kabulüne dair verilen 15.7.2009 gün, 2009/304-1547 E/K. Sayılı hüküm davalı vekilinin temyizi üzerine, Dairenin 18.3.2010 gün ve 2009/8891,2010/2378 E/K. Sayılı ilamı ile özetle davalı taraf aleyhine fazla tazminata karar verildiğinden bahisle bozulmuş, Dairenin bu bozma kararı üzerine yerel mahkemece verilen (2.hüküm) 27.10.2010 tarih, 2010/1656-2416 sayılı “Direnme” kararı davalı vekilinin temyizi üzerine, Yargıtay Hukuk Genel Kurulunun 06.4.2011 gün, 2011/17-153 E.2011/90 K.sayılı kararı ile usul yönünden bozulmasına karar verilmiş, bu defa; yerel mahkemece, YHGK'nun bozma ilamına uyulduktan sonra, 15.7.2009 gün ve 2009/304 Esas numarası üzerinden verilen önceki (1.hüküm) kararda direnilmesine karar verilmiş, bu hüküm de davalı vekili tarafından temyiz edilmiş, son olarak Daireye gönderilen dosyadaki temyizin direnme kararına ilişkin olduğundan bahisle, Dairenin 04.5.2012 gün, 2012/3487-5647 sayılı kararıyla, temyiz incelemesinin Yargıtay Hukuk Genel Kurulunca yapılması gerektiğinden dosyanın Yüksek Birinci Başkanlığa gönderilmesine karar verilmiş iken; Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'nun 03.10.2012 gün ve 2012/2889-3902 sayılı kararıyla, olay sehven Özel Daireler arasındaki görev uyuşmazlığı şeklinde değerlendirilerek, temyiz inceleme görevinin Dairece yapılmasına karar verildiği anlaşılmaktadır.
+Açıklanan nedenlerle, direnme kararına ilişkin temyiz incelemesinin Yargıtay Hukuk Genel Kurulunca yapılması gerektiğinden ve dosyanın sehven Daireye gönderildiği anlaşılmakla, dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmek üzere Yüksek Birinci Başkanlığa SUNULMASINA, 19.11.2012 tarihinde oybirliğiyle karar verildi.
