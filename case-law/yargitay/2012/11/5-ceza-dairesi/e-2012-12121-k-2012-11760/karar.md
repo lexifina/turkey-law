@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12121 E. , 2012/11760 K.
+
+"İçtihat Metni" Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Bingöl Ağır Ceza Mahkemesiyle Bingöl Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl Ağır Ceza Mahkemesinin 03/08/2012 gün ve 2012/150 E. 2012/171 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
