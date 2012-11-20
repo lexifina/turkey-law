@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/9439 E. , 2012/19918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-) 04.10.2006 tarihinde davaya katılmasına karar verilen Akbank T.A.Ş'nin, suça konu çeklerden kaynaklanan alacağını 31.01.2008 tarihinde alacağın temliki yoluyla Girişim Varlık A.Ş'ne devrettiği ve 03.02.2011 tarihinde Girişim Varlık A.Ş'nin müdahilliğine karar verildiğinden, Akbank T.A.Ş'nin katılan sıfatının kalmadığı anlaşılmakla, hükmü temyiz yetkisi bulunmayan Akbank T.A.Ş adına vekilinin temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+2-) Sanıklar müdafilerinin temyizlerine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 13.08.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 20.11.2012 gününde oybirliğiyle karar verildi.
