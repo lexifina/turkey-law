@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/4616 E. , 2012/6793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline itiraz davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 25.01.2012 gün ve 2011/1046 Esas, 2012/371 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl davada davacı-birleşen davada davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Hukuk Muhakemeleri Kanunu Yönetmeliği’nin 48/11. maddesinde; " Kanun yoluna başvurulan dava veya işler, görevli daire doğru bir şekilde belirlendikten sonra kanun yolu formu ve dizi pusulası UYAP üzenden hazırlanarak ilgili mercie gönderilir" hükmüne yer verilmiştir.
+Avrupa İnsan Hakları Sözleşmesi’nin “adil yargılanma hakkı”na ilişkin 6. maddesinde öngörülen “davanın makul süre içinde görülmesi” kavramının zorunlu içeriğinden birisi de dosyaların temyiz incelemesi için süresinde ve eksiksiz biçimde Yargıtay’a gönderilmesidir. Bu nedenle hem iç hukuk açısından hem de Türkiye’nin tarafı olduğu uluslararası sözleşmeler bakımından uyuşmazlığın kesin hükümle sonuçlanmasına kadar geçen tüm süreçlerin titizlikle ve hızlı bir şekilde gerçekleştirilmesi bu işle görevli olanların sorumluluğu altındadır.
+6100 sayılı HMK’nun 450, Geçici 1. ve 3. maddeleri uyarınca uygulanmasına devam olunan HUMK'un 433/3. maddesi hükmü gereği Yargıtay’a gönderilecek dosyaların ve eklerinin dizi listesinin hazırlanması zorunludur. Bu nedenle temyiz edilen dosyalar ve ekli dosyalar dizi pusulası ile Yargıtay’a gönderilmeli ve anılan kanun hükmünün uygulanmasında gerekli özen gösterilmelidir.
+Dava dosyası, daha önce, 29.06.2011 tarihli dosya gönderme formunda yer alan eklerin dosya içine konulması için geri çevrilmişti. Mahkemece, geri çevirme gereklerine uymadan, yeni bir dosya gönderme formu düzenlenerek, forma 26 adet dosyanın eklendiği belirtilmiş ise de, belirtilen eklerin hiçbirisi eklenmeden dosya Dairemize gönderilmiştir.
+Bu durumda, dosya gönderme formunda eklendiği belirtilen dosyalar eklendikten sonra dava dosyasının Yönetmeliğin 48/11. maddesinde gösterildiği biçimde düzenlenmesi, klasörlere ve dosyadaki evraka sıra numarası verilmesi ve bu çerçevede dizi listesi hazırlanmak suretiyle Dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, 20.11.2012 tarihinde oybirliğiyle karar verildi.
