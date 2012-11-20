@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9771 E. , 2012/19905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+24.03.2009 günlü oturumda şikayetçi ...'in yüzüne karşı tefhim olunan hükmün, vekili tarafından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen yasal süreden sonra 17.06.2009 havale tarihli dilekçe ile temyiz edildiği anlaşılmakla vaki temyiz isteminin aynı Kanunun 317. maddesi uyarınca REDDİ ile vekilinin katılan ... adına yapılan temyizine hasren yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 19.03.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK'nun 223/8 maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 20.11.2012 gününde oybirliğiyle karar verildi.
