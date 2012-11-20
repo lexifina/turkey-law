@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/6834 E. , 2012/19892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Belgelerde sahtecilik suçlarında; aldatma yeteneği bulunup bulunmadığının takdirinin mahkemeye ait olması nedeniyle, adli emanetin 2007/3 numarasında kayıtlı suça konu belgeler incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, denetime olanak verecek şekilde sahte belge asıllarının dosya içerisine konulması, kararın gerekçe bölümünde aldatma yeteneğine sahip olup olmadığının tartışılması ve neticesine göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+2- Kabul ve uygulamaya göre de; 5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, suça konu sahte sürücü belgesi ile ticari taşıt kullanım belgesinin sanıktan aynı anda ele geçirildiği gibi dosya kapsamına göre bu belgelerin farklı zamanlarda düzenlendiğine dair kesin delil bulunmadığı anlaşıldığından zincirleme suç hükümlerinin uygulanamayacağı, eylemin bütün halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı ancak, birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20.11.2012 gününde oybirliği ile karar verildi.
