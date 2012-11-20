@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2012/14037 E. , 2012/13399 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Denizli 1. Asliye Hukuk Hakimliğinden verilen 14/07/2011 gün ve 2004/432 esas 2011/297 karar sayılı hükmün onanmasına ilişkin olan 24.05.2012 gün ve 12831-6035 sayılı kararın düzeltilmesi süresinde davalılar vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK.'nun 440.maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3.maddesi yollamasıyla karar düzeltme isteğinin REDDİNE, davalılardan usulün 442/3. maddesi ve 4421 sayılı Yasa gereğince takdiren 203.00.'er -TL para cezası ile 41.00.-TL red harcının alınarak Hazineye gelir kaydına, 20.11.2012 tarihinde oybirliğiyle karar verildi.
