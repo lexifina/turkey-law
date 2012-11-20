@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2010/13361 E. , 2012/18693 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi’nce verilen 17.06.2010 tarih ve 2006/745 - 2010/352 sayılı kararın duruşmalı olarak incelenmesi asıl ve birleşen davalarda davacılar vekili tarafından istenmiş olup, duruşma için belirlenen 20.11.2012 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalılardan ... ve ... vekili Av. ..... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Asıl ve birleşen dava, davalı yöneticilerin dava dışı şirketi zarara uğrattığı iddiasına dayalı tazminat istemine ilişkin olup, TTK`nun 1460. madde hükmüne göre, ortakların ortaklık veya birbirleriyle olan davaları basit yargılama usulüne tabidir. Hüküm tarihinde yürürlükte olan HUMK'nun 176/11.madde ve bendinde ise basit yargılama usulüne bağlı tutulan dava ve işlere adli aravermede de bakılacağı öngörülmüştür.
+Mahkeme ilamı, davacılar vekili Av....'ya 02.08.2010 tarihinde tebliğ edilmiş olup, karar başka vekilleri tarafından HUMK'nun 432/1. madde hükmünde yazılı 15 günlük yasal temyiz süresi geçirildikten sonra 20.08.2010 günü temyiz edilmiştir. Aynı Yasa’nın 432/4.maddesi uyarınca süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.03.1990 gün ve ¾ sayılı İçtihadı Birleştirme Kararı gereğince Yargıtay tarafından da bu yönde karar verebileceğinden, temyiz isteminin süre yönünden reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenle, davacılar vekilinin temyiz isteminin, HUMK'nun 432/4. madde hükmü gereğince süre yönünden REDDİNE, takdir edilen 900,00 TL duruşma vekalet ücretinin davalılardan alınarak davacılardan ... ile Payende Ceren Çizmeciye verilmesine, aşağıda yazılı bakiye 25,15 TL temyiz ilam harcının temyiz edenden alınmasına, 20.11.2012 tarihinde oybirliğiyle karar verildi.
