@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/11738 E. , 2012/11629 K.
+
+"İçtihat Metni"Hırsızlık ve basit yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Sarıkaya Asliye Ceza Mahkemesiyle Boğazlıyan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Boğazlıyan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/06/2012 gün ve 2012/726 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sarıkaya Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boğazlıyan Ağır Ceza Mahkemesinin 29/06/2012 gün ve 2012/726 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
