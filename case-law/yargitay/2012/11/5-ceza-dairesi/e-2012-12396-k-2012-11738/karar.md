@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12396 E. , 2012/11738 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Sarıgöl Asliye Ceza Mahkemesiyle Alaşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sarıgöl Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 27/05/2010 gün ve 2010/144 E. 2010/128 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
