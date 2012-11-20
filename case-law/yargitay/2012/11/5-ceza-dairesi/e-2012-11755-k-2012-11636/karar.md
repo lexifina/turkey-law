@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11755 E. , 2012/11636 K.
+
+"İçtihat Metni"Kişiyi hürrüyetinden yoksun kılma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çine Asliye Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çine Asliye Ceza Mahkemesinin 07/03/2012 gün ve 2011/220 E. 2012/67 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
