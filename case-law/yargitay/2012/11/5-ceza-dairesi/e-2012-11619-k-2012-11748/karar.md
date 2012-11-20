@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11619 E. , 2012/11748 K.
+
+"İçtihat Metni"Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ümraniye 1. Ağır Ceza Mahkemesiyle Ümraniye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ümraniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ümraniye 1. Asliye Ceza Mahkemesinin 13/05/2010 gün ve 2005/164 E. 2010/308 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
