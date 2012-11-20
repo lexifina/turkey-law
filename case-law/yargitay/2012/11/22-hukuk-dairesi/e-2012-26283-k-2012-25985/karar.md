@@ -1,0 +1,19 @@
+(Kapatılan)22. Hukuk Dairesi 2012/26283 E. , 2012/25985 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+İş sözleşmesinin davalı işveren tarafından geçerli ve haklı sebep olmadan savunması da alınmadan, sendikal faaliyetleri sebebi ile feshedildiğini belirten davacı işçi, feshin geçersizliğine ve işe iadesine, dört aylık boşta geçen süre ücretinin ve işe başlatılmama halinde ödenmesi gereken tazminatın feshin sendikal sebeple yapılması sebebi ile üç yıllık brüt ücreti tutarında belirlenmesine karar verilmesini talep etmiştir.
+Davalı işveren vekili, davacının iş sözleşmesinin performans düşüklüğü sebebi ile geçerli sebeple feshedildiğini, feshin sendikal sebeple yapıldığı iddialarının doğru olmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, feshin geçerli sebebe dayalı yapılmadığının kabulü ile davacının işe iadesine, sendikal baskı ispatlanamadığından feshin sendikal sebeple yapılmadığına karar verilmiştir.
+Karar davacı ve davalı vekilleri tarafından temyiz edilmiştir.
+4857 sayılı İş Kanunu’nun 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+2821 sayılı Sendikalar Kanunu’nun “Sendikaya üye olup olmama hürriyetinin teminatı” başlıklı 31. maddesini üçüncü fıkrasına göre; "İşveren, bir sendikaya üye olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında işin sevk ve dağıtımında, işçinin mesleki ilerlemesinde, işçinin ücret, ikramiye ve primlerinde, sosyal yardım ve disiplin hükümlerinde ve diğer hususlara ilişkin hükümlerin uygulanması veya çalıştırmaya son verilmesi bakımından herhangi bir ayrım yapamaz;" beşinci fıkrasına göre;" İşçiler, sendikaya üye olmaları veya olmamaları, iş saatleri dışında veya işverenin rızası ile iş saatleri içinde, işçi sendika veya konfederasyonlarının faaliyetlerine katılmalarından dolayı işten çıkarılamaz." Aynı maddenin altıncı fıkrasına göre ise; "Sendika üyeliği veya sendikal faaliyetlerden dolayı iş sözleşmesinin feshi halinde ise, İş Kanununun 18., 19., 20. ve 21'inci madde hükümleri uygulanır. Ancak, İş Kanununun 21. maddesinin birinci fıkrası uyarınca ödenecek tazminat işçinin bir yıllık ücret tutarından az olamaz." denilmektedir.
+Dosya içeriğine göre fesih için geçerli bir sebebin varlığı davalı işverence ispatlanamadığından mahkemece feshin geçersizliğine karar verilmiş olması isabetlidir.
+Ancak; feshin sendikal sebebe dayanıp dayanmadığı hususunda yapılan araştırma ve inceleme yetersizdir. Dosya içeriğine göre sendikanın yetki tespiti başvurusunda bulunup bulunmadığı ve yetki alıp almadığı ile işyerinde fesih tarihi itibari ile çalışan işçi sayısı, üyelikten çekilenlerden çalıştırılan işçi olup olmadığı dosya içeriğinden anlaşılamamaktadır. Feshin sendikal sebebe dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli ve toplanacak deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 20.11.2012 gününde oy birliği ile karar verildi.
