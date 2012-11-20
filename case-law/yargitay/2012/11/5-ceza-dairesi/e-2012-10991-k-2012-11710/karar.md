@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10991 E. , 2012/11710 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... Turizm Taah. Tic. San. Ltd. Şti. vekilinin itirazının incelenmesi sırasında; Ankara 11. Sulh Ceza Mahkemesiyle Adana 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Ankara 11. Sulh Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Adana 3. Sulh Ceza Mahkemesinin 07/07/2010 gün ve 2010/1639 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
