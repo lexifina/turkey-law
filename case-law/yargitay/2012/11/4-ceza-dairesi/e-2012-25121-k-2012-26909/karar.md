@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2012/25121 E. , 2012/26909 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanıklara atılı konut dokunulmazlığını ihlal suçunun, 19.12.2006 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5560 sayılı Yasa'nın 24. maddesi ile değişik 5271 sayılı CMK’nın 253. maddesinin 1. fıkrasının "b" bendi uyarınca; soruşturulması ve kovuşturulması şikayete bağlı olup olmadığına bakılmaksızın uzlaşma kapsamındaki suçlardan olmasına karşın, 5271 sayılı CMK’nın 253. ve 254. maddeleri uyarınca uzlaştırma işlemleri yapılmadan eksik kovuşturma ile yazılı şekilde mahkumiyet hükmü kurulması,
+2-5271 sayılı CMK’nın 5728 sayılı Yasa ile değişik 231. maddesinin 6/c fıkrasında belirtilen zarar kavramından, Dairemizce de benimsenen YCGK'nın 03.02.2009 gün ve 2008/250- 2009/13 sayılı kararında belirtildiği üzere, yalnızca basit bir araştırma ile belirlenecek maddi zararların anlaşılması gerekmektedir. Anılan zarar, ölçülebilir, belirlenebilir (somut) maddi zarara ilişkin olup manevi nitelikte zararı kapsamamaktadır.
+Sanıklardan ...'in sabıkasız olması, sanık ...'in adli sicil kaydındaki ilam yönünden 6273 sayılı Kanun ile değişik, 5941 sayılı Çek Kanunu ile 3167 sayılı Çekle Ödemelerin ve Çek Hamillerinin Korunması Hakkında Kanun yürürlükten kaldırılmış, eylemin unsurları ve yaptırımları farklı biçimde yeniden düzenlenmesi diğer sanık ... Dağerin ise sabıkalarının silinme koşullarının gerçekleştiğinin anlaşılması ve mahkemece sanıkların davranışları olumlu bulunarak haklarında takdiri indirim ve yeniden suç işlemeyecekleri kanaatine varılarak hükmolunan hapis cezalarının ertelenmesi karşısında, sanıklara yükletilen konut dokunulmazlığını ihlal suçunda giderilmesi gereken maddi bir zararın da bulunmadığı gözetilerek, CMK’nın 231. maddesi uyarınca sanıkların kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurulup yeniden suç işleyip işlemeyecekleri hususundaki kanaate göre bir değerlendirme yapılması ve sonucuna göre karar verilmesi gerekirken, yasal olmayan gerekçelerle hükmün açıklanmasının geri bırakılmasının uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanıklar ..., ... ve ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20.11.2012 tarihinde oybirliğiyle karar verildi.
