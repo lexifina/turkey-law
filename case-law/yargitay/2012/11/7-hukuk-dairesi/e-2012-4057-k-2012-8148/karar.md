@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/4057 E. , 2012/8148 K.
+
+"İçtihat Metni" Davacının istirdat davasına konu ettiği ödeme belgesinin dosya içerisinde bulunmadığı anlaşılmakla; ödeme belgesinin öncelikle taraflardan istenilmesi, ödeme belgesinin temin edilememesi halinde, gerekirse davalı ...Ş.'ye müzekkere yazılarak "davacının hangi tarihte ödeme yaptığının" sorularak alınan cevabın dosyaya konulması ve dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.11.2012 gününde oybirliği ile karar verildi.
