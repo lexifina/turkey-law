@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7253 E. , 2012/8125 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak dairemizce verilen 10.05.2012 gün ve 2011/4856 E, 2012/3318 K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... Yapı. Dek. Proje Taah. San. Tic. A.Ş. tarafından istenilmekle, dosyadaki belgeler okundu. Gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanunun 440/I maddesi hükmüne göre, karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyene ilamın tebliğ edildiği 02.07.2012 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 30.07.2012 günü arasında yasada öngörülen l5 günlük süre geçmiştir. Bu nedenle karar düzeltme dilekçesinin süre yönünden REDDİNE, peşin alınan red harcının istek halinde ilgilisine iadesine, 20.11.2012 gününde oybirliği ile karar verildi.
