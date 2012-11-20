@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11651 E. , 2012/11633 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sincan 4. Asliye Ceza Mahkemesiyle Sincan 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 4. Asliye Ceza Mahkemesinin 02/03/2012 gün ve 2012/114 E. 2012/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
