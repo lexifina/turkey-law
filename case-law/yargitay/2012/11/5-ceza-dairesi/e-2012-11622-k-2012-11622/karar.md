@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11622 E. , 2012/11622 K.
+
+"İçtihat Metni"Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılanması sırasında; Rize 2. Asliye Ceza Mahkemesiyle Sultanbeyli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Rize 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sultanbeyli 2. Asliye Ceza Mahkemesinin 05/10/2010 gün ve 2010/651 E. 2010/965 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
