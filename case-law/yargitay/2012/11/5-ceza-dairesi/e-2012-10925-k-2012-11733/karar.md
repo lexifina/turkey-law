@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10925 E. , 2012/11733 K.
+
+"İçtihat Metni"Dolandırıcılık ve yaralama suçlarından sanıklar ..., ... ve ...'in yapılan yargılanmaları sırasında; Osmaniye 1. Ağır Ceza Mahkemesiyle Kadirli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli Asliye Ceza Mahkemesinin 13/04/2012 gün ve 2012/281 E. 2012/211 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
