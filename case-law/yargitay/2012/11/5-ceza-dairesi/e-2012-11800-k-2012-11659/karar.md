@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11800 E. , 2012/11659 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kemer Asliye Ceza Mahkemesiyle İstanbul 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer Asliye Ceza Mahkemesinin 09/03/2012 gün ve 2011/690 E. 2012/163 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
