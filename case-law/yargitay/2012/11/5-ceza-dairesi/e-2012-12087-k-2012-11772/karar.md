@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12087 E. , 2012/11772 K.
+
+"İçtihat Metni"İdari para cezasına (trafik para cezası) itirazdan dolayı yapılan yargılama sırasında; Bakırköy 10. Sulh Ceza Mahkemesiyle Ankara 8. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Ankara 8. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 10. Sulh Ceza Mahkemesinin 09/04/2012 gün ve 2012/336 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
