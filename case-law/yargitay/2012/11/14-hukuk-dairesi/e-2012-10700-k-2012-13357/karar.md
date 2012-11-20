@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2012/10700 E. , 2012/13357 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 15.05.2008 gününde verilen dilekçe ile yüklenicinin temlikine dayalı ... iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 26.01.2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 20.11.2012 günü için yapılan tebligat üzerine temyiz eden davalı Resmigüzel Yaylagül vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, yüklenicinin temliki işlemine dayalı ... iptali ve tescil istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı arsa sahibi... vekili temyiz etmiştir.
+Dosyada yer alan bilgi ve belgelerden; davalı arsa sahibi ile dava dışı yüklenici... arasında 23.06.2004 tarihli arsa payı karşılığı inşaat sözleşmesi bulunduğu, yüklenicinin 1308 ada 10 sayılı parsel üzerindeki binayı yapmasına karşılık dava konusu bağımsız bölümünde aralarında bulunduğu bir kısım bağımsız bölümlerin arsa sahibi tarafından bedel olarak arsa payı karşılığı verilmesinin kararlaştırıldığı anlaşılmaktadır.
+Davacı, tescilini dava konusu yaptığı ve sözleşmeyle yükleniciye bırakılan bağımsız bölümü, 28.09.2004 ve 22.02.2005 tarihli satış vaadi sözleşmeleri ile yükleniciden şahsi hakkını temlik aldığını ileri sürmüştür.
+
+Gerçekten, arsa payı karşılığı inşaat sözleşmesindeki edimlerin yerine getirilmesi halinde yüklenici, sözleşmeyle devri kararlaştırılan bağımsız bölüm tapularının verilmesini doğrudan arsa sahibinden isteyebileceği gibi, bu hakkını Borçlar Kanununun 162. maddesinden yararlanarak ve yazılı olması koşuluyla üçüncü kişilere de devredebilir. İşte davadaki istemin dayanağı yüklenicinin yaptığı bu temlik işlemidir.
+Bir tanımlama yapmak gerekirse alacağın temliki, alacaklı ile onu devralan üçüncü şahıs arasında borçlunun rızasına ihtiyaç göstermeden yapılabilen ve sadece kazandırıcı bir tasarruf işlemi niteliği taşıyan şekle bağlı bir akittir. Ne var ki, yapıldığı sırada temlik işlemine vakıf olmayan borçlu (davalı arsa sahibi) yeni alacaklının ifa talebi üzerine önceki alacaklıya (dava dışı yükleniciye) karşı ne gibi itiraz ve defi hakkına sahipse bunları yeni alacaklıya (davacı üçüncü kişiye) da ileri sürebilir hale gelir (BK m.167).
+Ancak, yapılan temlik işlemine dayanan tarafın (davacının), temlik işleminin varlığını temlik işleminde bulunan kişiye (yükleniciye), yapılan temlik sebebiyle de şahsi hak kazandığını borçluya (arsa sahibine) karşı kanıtlaması gerekir. Bu bakımdan denilebilir ki, bu gibi davalarda yükleniciyle arsa sahipleri arasında zorunlu dava arkadaşlığı vardır. O yüzden de, davada 23.06.2004 tarihli sözleşmenin yüklenici olan tarafı ...’in de yer alması gerekmektedir.
+Yapılan bu saptamalar karşısında mahkemece yapılması gereken iş, davacıya yüklenici aleyhine dava açılmak üzere uygun bir süre vermek, açılırsa o davayı eldeki dava dosyası ile birleştirmek, yüklenicinin HMK’nun 27. maddesi uyarınca savunma ve delillerini toplamak, istem sonucu hakkında bundan sonra bir karar vermek olmalıdır.
+Değinilen bu hususun bir yana bırakılması doğru olmadığından, karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 900 TL Yargıtay duruşma vekalet ücretinin davacıdan alınıp davalı Resmigüzel Yaylagül’e verilmesine, 20.11.2012 tarihinde oybirliğiyle karar verildi.
