@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12404 E. , 2012/11750 K.
+
+"İçtihat Metni"Silahla tehdit ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...'ın yapılan yargılanması sırasında; Osmaniye 2. Ağır Ceza Mahkemesiyle Kadirli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli Asliye Ceza Mahkemesinin 26/03/2012 gün ve 2012/243 E. 2012/157 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
