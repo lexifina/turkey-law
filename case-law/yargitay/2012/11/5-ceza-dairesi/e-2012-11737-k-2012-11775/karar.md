@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/11737 E. , 2012/11775 K.
+
+"İçtihat Metni"Resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Karaman Ağır Ceza Mahkemesiyle Ereğli (Konya) Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Karaman Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25/07/2012 gün ve 2012/538 Değişik İş sayılı kararın zımni yetkisizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Karaman Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) Ağır Ceza Mahkemesinin 22/05/2012 gün ve 2012/69 E. 2012/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
