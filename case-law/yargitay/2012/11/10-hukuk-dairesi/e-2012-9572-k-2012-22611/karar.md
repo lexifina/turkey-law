@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2012/9572 E. , 2012/22611 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2010/51-2012/91
+
+Dava, hizmet tespiti istemine ilişkinidir.
+Mahkeme, davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1 -Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar avukatlarının yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+2 -Yargılama giderleri (hüküm tarihinde yürürlükte bulunan) 6100 sayılı Hukuk Muhakemeleri Kanununun 323. maddesinde sayılarak, ğ bendinde vekâlet ücretine de yer verilmiştir. 29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden (resen) hükmedilmesi gerekir.
+Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır(HMK m. 326/2).Hukuk Muhakemeleri Kanununun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur.
+Eldeki davada; mahkemece, davanın kısmen kabulüne, kısmen reddine karar verilmesine rağmen, davalılar lehine, avukatla temsil edildiklerinden, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekalet ücretine karar verilmesi ve davalıların kabul ret oranına göre yargılama giderinden sorumlu tutulması gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması,
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; hüküm fıkrasının, vekalet ücreti ve yargılama giderinin düzenlendiği 4. paragrafın tamamen silinerek, yerine, “Karar tarihindeki avukatlık asgari ücret tarifesine göre hesaplanan 1.200,00 TL. maktu vekalet ücretinin, davacıdan alınarak kendisini vekille temsil ettiren davalılara verilmesine, davacı için karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre hesaplanan 1.200,00 TL maktu vekalet ücreti ile davacı tarafından yapılan 435,20 TL yargılama giderinden, kabul red oranına göre 405,90 TL.’nin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, bakiye yargılama giderinin davacı üzerine bırakılmasına,” cümlesi yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... Mak. Taş. Otom. San. Tic. Ltd. Şti.'den alınmasına, 20.11.2012 gününde oybirliğiyle karar verildi.
