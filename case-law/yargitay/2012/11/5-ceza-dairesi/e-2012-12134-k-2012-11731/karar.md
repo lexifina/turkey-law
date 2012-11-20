@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12134 E. , 2012/11731 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında, Kartal 1. Ağır Ceza Mahkemesiyle Kartal 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 7. Asliye Ceza Mahkemesinin 25/11/2011 gün ve 2008/1094 E. 2011/579 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
