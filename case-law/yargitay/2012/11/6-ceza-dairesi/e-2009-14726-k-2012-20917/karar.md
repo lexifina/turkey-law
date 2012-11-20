@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2009/14726 E. , 2012/20917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+I-Sanık savunmanının, temyiz isteminin reddine ilişkin hükme yönelik temyizinin incelemesinde;
+
+Dosya içeriğine ve gerekçeye göre sanık ... savunmanının temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan 03.01.2006 gün ve 2004/32 esas, 2005/1086 karar sayılı temyiz isteminin reddine ilişkin kararın istem gibi ONANMASINA,
+
+II-O yer Cumhuriyet Savcısının sanık hakkında kurulan mahkumiyet hükmüne yönelik temyizinin incelemesine gelince;
+
+Sanığın eylemine uyan 765 sayılı TCK'nun 492/7. maddesinde belirtilen suç için öngörülen cezanın türü ve yukarı sınırına göre, aynı Yasanın 102/4, 104/2. maddeleri ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun aynı suça uyan 142/2-b, 66/1-e, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı Yasa hükümlerinin sanık yararına olması ve aynı Yasanın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının suç tarihi olan 26.12.2003 gününden inceleme tarihine kadar geçmiş bulunması,
+
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazı ve tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 20.11.2012 tarihinde oybirliğiyle karar verildi.
