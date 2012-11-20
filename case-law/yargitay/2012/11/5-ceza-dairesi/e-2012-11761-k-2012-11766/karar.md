@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11761 E. , 2012/11766 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 15. Asliye Ceza Mahkemesiyle İstanbul 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 15. Asliye Ceza Mahkemesinin 20/01/2012 gün ve 2012/54 E. 2012/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
