@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12145 E. , 2012/11749 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve 5464 sayılı Kanuna muhalefet etme suçlarından sanık ...'in yapılan yargılanması sırasında; Van 2. Ağır Ceza Mahkemesiyle Van 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Asliye Ceza Mahkemesinin 14/12/2010 gün ve 2010/405 E. 2010/423 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
