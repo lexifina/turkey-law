@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/11147 E. , 2012/24506 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sahibi olduğu Marmaris ilçesi, Çamlı köyü, Köylük mevkii, 17 pafta, 751 parsel sayılı, Taşınmaz Kültür ve Tabiat Varlıkları Yüksek Kurulunun 11.12.1986 tarih ve 2753 sayılı kararı ile tescil edilen 1. Derece Doğal Sit alanı ile Muğla Kültür ve ve Tabiat Varlıkları Koruma Bölge Kurulunun 12/06/2003 tarihli ve 2495 sayılı kararı ile uygun bulunan “Gökova Özel Çevre Koruma Bölgesinde” yer alan taşınmazda izinsiz olarak çalı ve böğürtlen temizliği yapıldığının ihbarı üzerine jandarma görevlileri tarafından yapılan tespitte 50 m2'lik alanda kepçe ile çalı temizliği yapıldığının, herhangi bir ağaca zarar verilmediğinin, çalışmanın muhtar tarafından daha önce durdurulduğunun tespit edildiği, sanığın savunmasında suça konu yerin sit alanı olduğunu bilmediğini, öğrenince çalışmaya son verdiğini ve ilgili yerlerden daha sonra izin aldığını belirttiği, yargılama aşamasında Muğla Kültür ve ve Tabiat Varlıkları Koruma Bölge Kurulunun 17/04/2008 tarih ve 3926 sayılı kararı ile sanığın suça konu yerde çalı ve yabancı otları temizleme isteğinin uygun olduğuna karar verildiği, bu itibarla sanığa atılı suçun manevi unsurunun bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda yüklenen suçun kanunda suç olarak tanımlanmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik ve yetersiz inceleme ile beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 20/11/2012 tarihinde oybirliğiyle karar verildi.
