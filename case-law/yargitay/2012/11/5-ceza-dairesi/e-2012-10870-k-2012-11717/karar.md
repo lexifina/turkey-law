@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10870 E. , 2012/11717 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Burdur Ağır Ceza Mahkemesiyle, Artvin Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Artvin Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 15/02/1012 gün ve 2012/38 E. 2012/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
