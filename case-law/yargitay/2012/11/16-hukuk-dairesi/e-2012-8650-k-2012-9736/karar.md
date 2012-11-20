@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8650 E. , 2012/9736 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucu, Tokatköy Köyü çalışma alanında bulunan 2025 ada 26 parsel sayılı 791,76 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki bir katlı binanın 16 yıldan beri ... oğlu ...’in kullanımında olduğu, taşınmazın tamamının askeri yasak bölgede kaldığı şerhi verilerek, bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli parselin kendi zilyetliğinde olduğunu belirterek lehine zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulü ile dava konusu 2025 ada 26 parsel sayılı taşınmazın tapudaki beyanlar hanesindeki kullanım şerhinin iptali ile beyanlar hanesine “İş bu taşınmaz 16 yıldan beri İsmet kızı ... kullanımındadır.” şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.11.2012 gününde oybirliği ile karar verildi.
