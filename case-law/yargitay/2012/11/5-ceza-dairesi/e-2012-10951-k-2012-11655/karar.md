@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10951 E. , 2012/11655 K.
+
+"İçtihat Metni"Silahla ve birden fazla kişiyle yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 1. Ağır Ceza Mahkemesiyle Bakırköy 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 10. Ağır Ceza Mahkemesinin 17/04/2012 gün ve 2012/125 E. 2012/117 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
