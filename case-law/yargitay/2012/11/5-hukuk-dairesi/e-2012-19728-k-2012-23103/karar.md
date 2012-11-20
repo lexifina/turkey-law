@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2012/19728 E. , 2012/23103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün ...'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece 5999 sayılı Yasanın geçici 6. maddesi uyarınca davalı idareye uzlaşma başvurusu yapılmadığından dava şartı yokluğu gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+2942 sayılı Kamulaştırma Kanununa 5999 sayılı Kanunla eklenen Geçici 6. Maddedeki hükümlerin 6111 sayılı Kanunun Geçici 2. Maddesi uyarınca 04.11.1983 tarihinden sonraki kamulaştırmasız el koyma işlemlerinde de uygulanacağı kabul edilmiştir.
+5999 sayılı Kanunla eklenen Geçici 6. Maddesinin 1. fıkrasında “taşınmazlara malikin rızası olmaksızın fiili olarak el konulması sebebiyle malik tarafından ilgili idareden tazminat talebinde bulunulması halinde öncelikle uzlaşma yoluna gidilmesi esastır.” hükmü getirilmiştir. Ancak;
+... İçtihadı Birleştirme Büyük Genel Kurulunun 16.05.1956 gün ve 1956/1-6 sayılı kararı uyarınca idarece taşınmazına kamulaştırmasız el atılması halinde malik müdahalenin önlenmesi talebinde bulunabileceği gibi, bu fiili duruma razı olması halinde el konulan yerin bedelini talep edebilir.
+Bu hüküm uyarınca taşınmazına el konulan malik her zaman mahkemeye müracaat ederek tazminat davası açabilir. 5999 sayılı Kanunla getirilen uzlaşmaya gidilmesi hali kişinin dava açma hakkını ortadan kaldırmaz.
+Kanunda, uzlaşmanın önerilmesinin amacı kişinin mahkemeye müracaat hakkını ortadan kaldırmak değil, malikin idareye başvurması halinde uzlaşma yolunun denenmesidir. İdare uzlaşma talebinde bulunan malik ile uzlaşma görüşmelerine başlamakla yükümlüdür. Malikin idareye başvurmadan doğrudan doğruya dava açması hukukun temel prensiplerinden biri olan hak arama özgürlüğüne ilişkindir.
+Diğer bir deyişle 5999 sayılı Kanunla getirilen Geçici 6. maddenin 1. fıkrasındaki uzlaşma için idareye başvurma; dava şartı olmadığı gibi, taşınmaz maliki dava açmakla uzlaşmak istemediği yönündeki iradesini ortaya koymuştur.
+Ayrıca dava konusu taşınmaza fiilen el atılmamış ise de; taşınmazın 1/1000 ölçekli uygulama imar planında park alanı olarak ayrıldığı, ... Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek imar planında park, yol ve okul alanı vb. gibi kamu hizmetine ayrılmış bulunan yerlere el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içinde davalı idarece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle davacıların, taşınmaz bedelinin tahsilini talep edebilecekleri gözetilerek, işin esasına girilip yapılacak inceleme sonucuna göre hüküm kurulması gerektiği düşünülmeden, yazılı gerekçelerle red kararı verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde ödeyene iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20.11.2012 gününde oybirliğiyle karar verildi.
