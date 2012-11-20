@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/1054 E. , 2012/8471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+1-Oluşa, dosya içeriğine ve mahkemenin gerekçesine göre, sanıklar hakkında canavarca his saiki ile ve eziyet çektirerek öldürme suçundan hüküm kurulmasında bir isabetsizlik görülmediğinden, tebliğnamedeki olayda canavarca hisle ve eziyet
+çektirmek suretiyle öldürme suçunun unsurlarının bulunmadığına yönelen ve bu hususta düzeltme öneren düşünce benimsenmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, sanık ... hakkında takdire ilişen cezayı azaltıcı sebebin niteliği, sanıklar ... ve ... hakkında ise cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin sübuta, sanık ... müdafiinin eksik incelemeye, sübuta, suç niteliğine, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye, sanık ... müdafiinin eksik incelemeye, suç niteliğine, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin kısmen tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarına ve tutukluluk süresine göre sanık ...'ın tahliye talebinin reddine, 20/11/2012 gününde oybirliği ile karar verildi.
