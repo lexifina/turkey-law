@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3547 E. , 2012/9638 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu 318 parsel sayılı 77.000 metrekare yüzölçümündeki taşınmaz kadim kullanım nedeni ile mera niteliği ile tespit edilmiş ve sınırlandırma 11.03.1986 tarihinde kesinleşmiştir. İl Tarım Müdürlüğü'nün 04.08.2004 tarihli işlemi ile tahsis amacı değiştirilerek ham toprak niteliği ile Hazine adına tescil edilmiştir. Davacı ... ve müşterekleri vekili, 14.09.2009 tarihli dava dilekçesi ile tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazın davacılar adına tescili istemi ile Kadastro Mahkemesine dava açmıştır. Mahkemece yapılan yargılama sonunda, mahkemenin görevsizliğine, dosyanın yetkili ve görevli Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, Asliye Hukuk Mahkemesince yapılan yargılama sonunda hak düşürücü süre ve ek sürenin dolduğu gerekçesi ile davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.11.2012 gününde oybirliği ile karar verildi.
