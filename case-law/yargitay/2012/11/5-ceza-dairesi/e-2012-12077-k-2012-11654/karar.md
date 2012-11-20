@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12077 E. , 2012/11654 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Lüleburgaz 2. Asliye Ceza Mahkemesiyle Özalp 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Lüleburgaz 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Özalp 1. Asliye Ceza Mahkemesinin 05/04/2012 gün ve 2011/256 E. 2012/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
