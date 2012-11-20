@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11678 E. , 2012/11661 K.
+
+"İçtihat Metni"Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık suçundan sanık ...'nin yapılan yargılanması sırasında; Edremit 2. Asliye Ceza Mahkemesiyle Burhaniye Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çerçevesinde bulunan Edremit 2. Asliye Ceza Mahkemesi ile Burhaniye Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
