@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2011/12153 E. , 2012/22548 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :985-804
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkeme, davanın kabulüne karar vermiştir.
+Hükmü, davalı Kurum avukatının temyiz etmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre davalı Kurum vekilinin, sair temyiz itirazlarının REDDİNE,
+2-)Baro pulu, kredi kaynağı olarak alınması; vergi, resim ve harç gibi bir mali yüküm olmaması ve HMK.nın 323. maddesi uyarınca bir yargılama gideri olarak kabul edilmesinin mümkün bulunmamasına karşın; yargılama masrafına eklenmek suretiyle baro pulu bedelinden davalıların sorumlu tutulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Yasasının geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Yasasının 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün "3" numaralı bendinin silinerek, yerine, "Davacı tarafından yapılan 175,00 TL. bilirkişi ücreti, 107,87 TL. posta tebligat ve müzekkere gideri olmak üzere; toplam 282,87 TL. yargılama giderinin davalıdan alınarak davacıya verilmesine," bendinin eklenmesine ve hükmün bu biçimiyle DÜZELTİLEREK ONANMASINA, 20.11.2012 gününde oybirliğiyle karar verildi.
