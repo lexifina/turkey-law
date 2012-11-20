@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11722 E. , 2012/11638 K.
+
+"İçtihat Metni"Sıvı haldeki enerji nakline ait tesiste hırsızlık ve rüşvet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ceyhan Ağır Ceza Mahkemesiyle Adana 6. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ceyhan Ağır Ceza Mahkemesinin 06/03/2012 gün ve 2007/76 E. 2012/109 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
