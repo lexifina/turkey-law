@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11555 E. , 2012/17266 K.
+
+"İçtihat Metni"
+İhtiyati hacze itiraz eden: ... Halı Mobl. Day. Tük. Mall. Tic. Ltd. Şti. vek. Av. ... ile İhtiyati haciz ... Day. Tük. Mall. .... Deri Teks. İnş. Turz. San. Ve Tic. A.Ş. vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 12.12.2011 gün ve 917 D-... 937 sayılı hükmün bozulmasına ilişkin Dairemizin 19.04.2012 gün ve 2215-6669 sayılı ilamına karşı ihtiyati haciz isteyen vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+İİK'nun 265’inci maddesi “İhtiyati haciz kararına itiraz” başlığını taşımakta iken, 4949 sayılı Kanun ile başlığı “ihtiyati haciz kararına itiraz ve temyiz” olarak değiştirilmiş; ayrıca madde metninde yapılan değişikliklerin yanı sıra, “İtiraz üzerine verilen karara karşı temyiz yoluna başvurulabilir. Yargıtay bu başvuruyu öncelikle inceler ve verdiği karar kesindir. Temyiz, ihtiyati haciz kararının uygulanmasını durdurmaz.” şeklindeki son fıkra eklenmiştir. İİK’nun 265’inci maddesi, ihtiyati haciz isteminin kabulü halinde, borçlunun ve üçüncü kişilerin bu karara itiraz edebilecekleri, itiraz üzerine verilen karara karşı temyiz yolunun açık bulunduğu, Yargıtay'ın temyiz incelemesi üzerine vereceği kararın da kesin olacağı hükmünü taşımaktadır (HGK 15.10.2008 T, 2008/19-626 E, 2008/629 K ;HGK, 05.12.2007 T, 2007/11-977 E., 2007/935 K; HGK, 23.11.2005 T, 2005/11-576 E, 2005/638 K). İhtiyati haciz kararına itiraz üzerine Yargıtay’ın temyiz incelemesi sonucu verdiği kararlara karşı karar düzeltme isteminde bulunulamayacağından karar düzeltme isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine 20.11.2012 gününde oybirliğiyle karar verildi.
