@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11775 E. , 2012/11763 K.
+
+"İçtihat Metni"2313 sayılı Yasaya muhalefet etme suçundan sanık ...'in yapılan yargılanması sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesiyle Pazarcık Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pazarcık Asliye Ceza Mahkemesinin 03/05/2012 gün ve 2012/136 E. 2012/141 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
