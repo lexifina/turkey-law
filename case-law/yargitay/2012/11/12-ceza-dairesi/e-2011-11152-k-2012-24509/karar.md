@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/11152 E. , 2012/24509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde jandarma tarafından ifa edilen önleyici hizmet devriyesi sırasında, sanığın evinin bahçesinde tarihi eser niteliğine haiz eşyaların görülmesi üzerine Cumhuriyet savcılığı tarafından verilen ve daha sonra yasal süresi içerisinde Söğüt Sulh Ceza mahkemesi tarafından onaylanan arama emrine istinaden sanığın Oluklu köyünde bulunan evinde ve müştemilatında yapılan aramada, tarafsız arkeolog bilirkişi tarafından yapılan inceleme neticesinde 2863 sayılı kanunun 23 maddesi gereğince korunması gerekli taşınır kültür varlığı kapsamına giren etnografik nitelikte, müzede bulundurulması gereken, tasnif ve tescile tabi eserler oldukları belirlenen, 1 adet hançer, 2 adet kılıç ve 1 adet kasaturanın ve 5 adet üzerleri kabartmalı mermerin ele geçirildiği,sanığın savunmasında,suça konu mermerleri bulduğunu, hançer ve kılıçların ise kendisine dedesinden miras kaldığını savunduğu anlaşılmış olup sanığın kültür varlığı ticareti yaptığına dair, savunmanın aksine delil mevcut olmadığı anlaşılmakla,
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, sanığı cezalandırmaya yeterli herhangi bir delil bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik ve yetersiz inceleme ile beraat kararı verildiğine, sanığa kültür varlığı ticaretine aykırılık suçundan dolayı da ceza verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 20/11/2012 tarihinde oybirliğiyle karar verildi.
