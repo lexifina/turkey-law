@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2012/8730 E. , 2012/23125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla duruşma için belirlenen 20.11.2012 günü temyiz eden davacılar vekili Av. ...'un yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davalı idare vekilinin yokluğunda duruşmaya başlanarak davalı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; dava konusu taşınmazın 16.01.2008 onay tarihli 1/1000 ölçekli uygulama imar planında kısmen park, kısmen yol alanında kaldığı anlaşılmıştır.
+Yapılan keşif ve alınan bilirkişi raporları sonucunda, dava konusu taşınmaza fiilen el atılmadığı tespit edilmiş ise de; Hukuk Genel Kurulu’nun 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek imar planında park, yol ve okul alanı gibi kamu hizmetine ayrılmış bulunan yerlere el atılmamış olsa dahi 3194 sayılı İmar Kanunun 10 maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde imar palanındaki konumuna göre sorumlu davalı idarece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikinin süresi belirsiz şekilde mülkiyet hakkının kısıtlanması nedeniyle bedeli ödenmelidir.
+Her ne kadar 1/1000 ölçekli imar planının kesinleştiği tarihten itibaren 5 yıllık süre dolmamış ise de, söz konusu imar uygulamasının 18.08.2004-19.03.2005 tarihli 1/5000 ölçekli imar planına uygun olarak yapıldığı ve bu planda da taşınmaz yol ve park alanı olarak ayrıldığından, işin esasına girilerek sonucuna göre hüküm kurulması gerekirken, yazılı gerekçelerle davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, davacılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 900,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 20.11.2012 gününde oybirliğiyle karar verildi.
