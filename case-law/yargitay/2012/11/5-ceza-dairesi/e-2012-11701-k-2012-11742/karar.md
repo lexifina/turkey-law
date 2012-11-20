@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/11701 E. , 2012/11742 K.
+
+"İçtihat Metni"Silahla birden fazla kişi ile tehdit ve mala zarar verme suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Silivri Ağır Ceza Mahkemesiyle Silivri 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Silivri Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/07/2012 gün ve 2012/802 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 2. Asliye Ceza Mahkemesinin 15/06/2012 gün ve 2011/129 E. 2012/389 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
