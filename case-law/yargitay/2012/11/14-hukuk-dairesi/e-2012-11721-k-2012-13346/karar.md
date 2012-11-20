@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2012/11721 E. , 2012/13346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 19.10.2011 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 10.05.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacı, davalıların müşterek murisi ...'in maliki bulunduğu 189 parsel sayılı taşınmazdaki 2/200 hissesi ile 190 parsel sayılı taşınmazdaki 2/200 hissesinin tamamını .../... Noterliğinin 04.04.1996 tarih ve ...yevmiye nolu düzenleme şeklinde satış vaadi sözleşmesi ile 200.000.000 TL bedel karşılığında satmayı vaat ve taahhüt ettiğini, ...'in 18.01.2000 tarihinde vefat ettiğini, davalı mirasçıların tapuda ferağ vermeye yanaşmadığı, dava konusu taşınmazların kendi adına tescilini istemiştir.
+Davalı, satış vaadi sözleşmesi üzerinden on yıldan fazla zaman geçtiğini, zamanaşımı definde bulunarak davanın reddini savunmuştur.
+Mahkemece, davacının satış vaadi sözleşmesinden davalıya bahsetmediği ve devri için de talepte bulunmadığı, on yıllık zamanaşımı süresi dolduğu gerekçesi ile davanın reddine karar verilmiştir.
+Hükmü davacı vekili temyiz etmiştir.
+Kaynağını Türk Borçlar Kanununun 29. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Türk Borçlar Kanununun 237. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Taşınmaz mal satış vaadi sözleşmesinden doğan davalar için özel bir zamanaşımı süresi öngörülmediğinden Borçlar Kanununun 146. maddesi hükmü gereğince on yıllık zamanaşımı süresi uygulanır ve bu süre sözleşmenin ifa olanağının doğması ile işlemeye başlar. Ancak satışı vaat edilen taşınmaz, sözleşme ile veya fiilen satış vaadini kabul eden kişiye yani vaat alacaklısına teslim edilmiş ise on yıllık zamanaşımı süresi geçtikten sonra açılan davalarda zamanaşımı savunması Türk Medeni Kanununun 2. maddesinde yer alan “dürüst davranma kuralı” ile bağdaşmayacağından dinlenmez.
+Somut olayda, taraflar arasında akdedilen .../... Noterliğinin 04.04.1996 tarih ve ... yevmiye nolu düzenleme şeklinde satış vaadi sözleşmesinin altıncı sayfasında, davacının taşınmazı devir ve teslim aldığı belirtildiğinden zamanaşımı savunması kabul edilemez.
+Yukarıda belirtilen nedenlerle davanın zamanaşımı nedeniyle reddi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 20.11.2012 tarihinde oybirliğiyle karar verildi.
