@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10931 E. , 2012/11746 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırmak ve kullanmak için uyuşturucu veya uyarıcı madde satın almak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çatalca Asliye Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çatalca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 06/02/2012 gün ve 2012/39 E. 2012/29 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
