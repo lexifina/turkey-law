@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/6477 E. , 2012/11660 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ereğli (Konya) 2. Asliye Ceza Mahkemesinden verilen 27.06.2007 gün ve 2007/40 Esas, 2007/233 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... ve sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Her ne kadar katılan ... vekili yüzüne karşı verilen hükmü temyiz etmemiş ise de; kendisine zorunlu vekil atandığından haberdar olmayan ve hüküm tarihi itibariyle 15 yaşını tamamlamış olan katılanın gerekçeli kararın tebliğ edilmesi gerektiği, ancak tebligat yapılmamış olduğu, bu nedenle katılanın temyiz isteminin öğrenme üzerine ve CMK.nın 40/1. maddesi uyarınca eski hale getirme nedeni olarak süresinde olduğu kabul edilerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, katılan ... ve sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.11.2012 tarihinde oybirliğiyle karar verildi.
