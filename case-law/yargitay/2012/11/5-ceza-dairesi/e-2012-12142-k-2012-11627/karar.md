@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12142 E. , 2012/11627 K.
+
+"İçtihat Metni"Cürüm işlemek için teşekkül oluşturmak ve adam kaldırmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 1. Ağır Ceza Mahkemesiyle İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 02/04/2012 gün ve 2003/595 E. 2012/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
