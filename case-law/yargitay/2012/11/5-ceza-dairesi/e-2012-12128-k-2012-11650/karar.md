@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12128 E. , 2012/11650 K.
+
+"İçtihat Metni"Hırsızlık ve konut dokunulmazlığını ihlal suçlarından sanık ...'ın yapılan yargılanması sırasında; Malazgirt Asliye Ceza Mahkemesiyle Muş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malazgirt Asliye Ceza Mahkemesinin 15/05/2012 gün ve 2011/95 E. 2012/231 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
