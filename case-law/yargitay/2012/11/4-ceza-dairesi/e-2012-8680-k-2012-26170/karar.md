@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2012/8680 E. , 2012/26170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- TCK'nın 184/4. maddesinin "Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır" hükmü uyarınca 3. fıkra hariç mücavir alanın maddenin kapsamı dışında tutulması karşısında söz konusu yerin belediye sınırları içinde kalıp kalmadığı ve özel imar rejimine tabi yerlerden olup olmadığı araştırılarak, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçe ile mahkumiyetine karar verilmesi,
+2- Kabule göre de, hükümden önce 08.02.2008 tarihli ve 26781 sayılı Resmi Gazete’de yayınlanarak yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesi 5. fıkrası hükmünün sanık hakkında uygulanıp uygulanmayacağının tartışılmaması,
+Yasaya aykırı ve sanık ...'nün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20.11.2012 tarihinde oybirliğiyle karar verildi.
