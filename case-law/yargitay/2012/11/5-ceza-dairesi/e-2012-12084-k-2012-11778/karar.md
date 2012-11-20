@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12084 E. , 2012/11778 K.
+
+"İçtihat Metni"5271 sayılı CMK'nın 141 ve devamı maddeleri gereğince maddi ve manevi tazminat talebine ilişkin davanın yapılan yargılanması sırasında; Batman Ağır Ceza Mahkemesiyle Midyat Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, davanın niteliğine, dava dilekçesinde olayın anlatılış biçimine ve Midyat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman Ağır Ceza Mahkemesinin 21/05/2009 gün ve 2009/148 E. 2009/117 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
