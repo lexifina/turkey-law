@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11673 E. , 2012/11759 K.
+
+"İçtihat Metni"5271 sayılı CMK'nın 141 ve devamı maddeleri gereğince maddi ve manevi tazminat talebine ilişkin davanın yapılan yargılanması sırasında; Manisa 1. Ağır Ceza Mahkemesiyle Manisa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, davanın niteliğine, dava dilekçesinde olayın anlatılış biçimine ve Manisa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manisa 2. Ağır Ceza Mahkemesinin 25/06/2012 gün ve 2012/131 E. 2012/189 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2012 tarihinde oybirliğiyle karar verildi.
