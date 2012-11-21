@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11631 E. , 2012/11822 K.
+
+"İçtihat Metni"Karşılıksız yararlanma suçundan sanık ...'nin yapılan yargılanması sırasında; ... Fikri ve Sınai Haklar Ceza Mahkemesiyle ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Sulh Ceza Mahkemesinin 04/08/2011 gün ve 2011/2484 E. 2011/502 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
