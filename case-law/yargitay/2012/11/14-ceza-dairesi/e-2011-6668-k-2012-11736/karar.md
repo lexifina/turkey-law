@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/6668 E. , 2012/11736 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Kale (Denizli) Asliye Ceza Mahkemesinden verilen 16.01.2008 gün ve 2006/160 Esas, 2008/20 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin yaşının daha önce mahkeme kararıyla düzeltilmesi veya resmi bir sağlık kurumunda doğması hallerinde yaş düzeltilmesinin yapılması mümkün olmadığından, kemik grafisine dayanarak düzenlenen raporda belirtilen gerçek yaşın zorunluluk nedeniyle fiilen kabul edilebileceği, bunun dışındaki hallerde ise öncelikle nüfus temsilcisi duruşmaya çağrılıp, kayden de bir engel bulunmadığı takdirde mağdurenin yaşının nüfus kaydında düzeltilmesine karar verildikten sonra beraat hükmünün buna dayandırılması gerekirken, bu işlemler yapılmadan doğrudan beraat kararı verilmesi,
+Kanuna aykırı, katılan mağdure vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 21.11.2012 tarihinde oybirliğiyle karar verildi.
