@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/5525 E. , 2012/8199 K.
+
+"İçtihat Metni" Söke Asliye 2. Hukuk Mahkemesinin 25.12.2008 tarih 2008/420-483 E.K. sayılı davacıları ... ve arkadaşları olan 507 parsel sayılı taşınmaza ilişkin açılan muhtdesat tespiti davasına ait dosyanın aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.11.2012 gününde oybirliği ile karar verildi.
