@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2009/20103 E. , 2012/19928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira, resmi belgede sahtecilik
+HÜKÜM : 1)5237 sayılı TCK.nun 204/1, 43/1, 58/6-7, 53/1-3 maddeleri gereğince 3 yıl hapis cezası, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesi ve infazından sonra da denetimli serbestlik tedbirine tabi tutulma , hakkında 53/1-3. madde ve fıkralarının uygulanması
+2)5237 sayılı TCK.nun 268/1. maddesi delaletiyle aynı Kanunun 267/1, 58/6-7, 53/1-3. maddeleri gereğince 1 yıl hapis cezası, cezanın mükerrirlere özgü infaz rejimine göre çektirilmesi ve infazından sonra da denetimli serbestlik tedbirine tabi tutulma, hakkında 53/1-3. madde ve fıkralarının uygulanması
+
+1) Sanığın, "iftira" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi belirtilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanığın, "resmi belgede sahtecilik" suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+a) Belgelerde sahtecilik suçlarında; aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu cihetle, adli emanetin 2008/28 nosunda kayıtlı suça konu nüfus cüzdanı ve sürücü belgesinin celbi sağlanıp incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, denetime olanak verecek şekilde sahte belgelerin asıllarının dosya içerisine konulması, gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Kabule göre de;
+b) Suça konu sahte nüfus cüzdanı ve sürücü belgesinin sanıktan aynı anda ele geçirildiği ve belgelerin farklı zamanlarda düzenlenip kullanıldığına dair delillerin de bulunmadığı cihetle, Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer bir çok kararında açıklandığı üzere, 5237 sayılı TCK'nun 43/1. maddesinde “değişik zamanlarda” denilmesi karşısında, aynı anda birden fazla sahte belgenin kullanılması halinde zincirleme suç hükümlerinin uygulanamayacağı ancak birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden yazılı şekilde zincirleme olarak işlenen resmi belgede sahtecilik suçundan sanık hakkında fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 21.11.2012 gününde oybirliğiyle karar verildi.
