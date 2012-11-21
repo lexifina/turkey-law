@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11647 E. , 2012/11825 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Konya 9. Asliye Ceza Mahkemesiyle Konya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 9. Asliye Ceza Mahkemesinin 05/06/2012 gün ve 2011/252 E. 2012/564 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
