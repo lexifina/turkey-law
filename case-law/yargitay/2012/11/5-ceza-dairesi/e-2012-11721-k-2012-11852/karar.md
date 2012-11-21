@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11721 E. , 2012/11852 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'in yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle İstanbul 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesine ve İstanbul 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 10/04/2012 gün ve 2012/41 E. 2012/471 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
