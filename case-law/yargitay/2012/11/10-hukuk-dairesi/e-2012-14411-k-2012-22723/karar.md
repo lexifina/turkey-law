@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/14411 E. , 2012/22723 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... Yakıt San. Madencilik Ticaret Limited Şirketi arasındaki dava hakkında Mihalıççık Asliye Hukuk (İş) Mahkemesi tarafından verilen 31.03.2010 günlü ve 7/22 sayılı hükmün temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Önceki geri çevirme kararımızla, gıyabi hükmün vekillikten çekildiğine ya da azledildiğine ilişkin dosyada belge bulunmayan davalı vekili Av. ...'ye tebliği istenmişse de, anılan avukatın vekillikten çekildiğine ilişkin dilekçe ibraz ettiği anlaşılmakla, gıyabi hükmün davalı şirkete; vekili Av. ...'nin nin çekilmeye ilişkin beyanını içeren dilekçesinin birer sureti de eklenerek, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.11.2012 gününde oybirliğiyle karar verildi.
