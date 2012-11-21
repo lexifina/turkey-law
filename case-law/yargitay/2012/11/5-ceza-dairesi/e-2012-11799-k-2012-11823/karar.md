@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11799 E. , 2012/11823 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'nın yapılan yargılanması sırasında; İstanbul 6. Asliye Ceza Mahkemesiyle Kemer Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesine ve İstanbul 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer Asliye Ceza Mahkemesinin 06/04/2012 gün ve 2011/776 E. 2012/293 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
