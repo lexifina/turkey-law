@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10957 E. , 2012/11828 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat davasının yargılaması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 5. Ağır Ceza Mahkemesinin yetkisizlik kararına karşı davacı vekili tarafından 13/07/2012 havale tarihli dilekçeyle itiraz edilmiş olduğu bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
