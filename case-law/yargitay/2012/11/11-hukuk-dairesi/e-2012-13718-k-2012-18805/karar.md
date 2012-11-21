@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2012/13718 E. , 2012/18805 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15.12.2009 gün ve 2009/117-2009/163 sayılı kararı onayan Daire’nin 19.03.2012 gün ve 2010/12838-2012/4090 sayılı kararı aleyhinde davalı ... San.A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+HUMK.nun 5219 sayılı Kanun ile değişik 427/2. maddesi uyarınca 01.01.2012 tarihinden sonra karar düzeltme sınırı 10.300 TL'na yükseltilmiştir. 19/03/2012 tarihinde temyiz incelemesi yapılan birleşen davada davacı ıslahla 6.000 TL maddi tazminat ve 5.000 TL'si manevi tazminat olmak üzere toplam 11.000 TL’nin birleşen davanın davalılarından tahsiline karar verilmesini istemiştir. Mahkemece, birleşen davanın kısmen kabulüne 2000 TL maddi ve 2.000 TL manevi tazminatın birleşen davanın davalıları Plaksan Plak Sanayi A.Ş. ve Liberal Turizm Ticaret ve Sanayi Ltd.Şti.'den tahsiline dair tesis edilen karar, davalı ...Ş. vekilinin temyizi üzerine Dairemizce onanmıştır. O halde, karar düzeltme istemine konu miktar itibariyle davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ... San.A.Ş.'ne iadesine, 21.11.2012 tarihinde oybirliğiyle karar verildi.
