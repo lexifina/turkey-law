@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11736 E. , 2012/11833 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 3. Ağır Ceza Mahkemesiyle Antalya 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 10. Asliye Ceza Mahkemesinin 06/03/2012 gün ve 2009/124 E. 2012/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
