@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2012/13023 E. , 2012/15144 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi(Şişli 3.İcra H.Mah.kapatılan)
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı. tarafından temyiz tebliğ masrafı muhtıraya rağmen yatırılmadığından mahkemece 20.10.2011 tarih ve 564-1267 sayılı kararla temyiz dilekçesi reddedilmiş, red kararı yasal süre içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalı tarafından, temyizin reddine ilişkin karar temyiz edilmiş olup, ek kararın davalıya tebliğ edildiğine ilişkin, tebligat parçası dosya içersinde bulunmamaktadır. UYAP çıktısından alınan tebligat bilgisine göre, kararın temyiz edene 10/12/2011 tarihinde bizzat tebliğ edildiği belirtilmiş ise de, davalı temyizin reddine ilişkin karardan 07/08/2012 tarihinde haberdar olduğunu beyan ederek ek kararı temyiz etmiştir. ... kayıtları ile UYAP'tan alınan kayıtlar arasında uygunluk olmaması halinde, ... kayıtları geçerli olduğundan, öncelikle davalıya temyizin reddine dair kararın tebliğine ilişkin tebligat parçası araştırılarak dosya içerisine alınması, tebligat parçasının bulunamaması halinde, Posta İdaresi'nden ek kararın tebliğine ilişkin tebligat parçasının akıbeti sorularak evraka eklenmesi, bundan sonra gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVİRLMESİNE, 21.11.2012 tarihinde oybirliğiyle karar verildi.
