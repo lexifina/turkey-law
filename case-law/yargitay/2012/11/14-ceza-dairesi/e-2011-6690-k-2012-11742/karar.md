@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/6690 E. , 2012/11742 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Yığılca Asliye Ceza Mahkemesinden verilen 02.05.2008 gün ve 2007/38 Esas, 2008/50 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 35. maddesinde meydana gelen zarar veya tehlikenin ağırlığının yapılacak indirim oranının belirlenmesi bakımından esas kabul edilmiş bulunmasına, mahkemece de bu hüküm uygulanırken takdire dayanılarak ve ayrıca kanuni ve yeterli gerekçe gösterilerek uygulama yapılmış bulunmasına göre tebliğnamedeki bu konuda bozma isteyen düşünceye iştirak edilmemiştir.
+Suçun işleniş biçimi gözetilerek, temel ceza belirlendiği sırada alt sınırdan uzaklaşılması gerekirken yazılı şekilde asgari hadden ceza tayini, ayrıca sanığın hürriyetten yoksun kılma eylemini cinsel amaçla gerçekleştirdiğinin anlaşılması karşısında, TCK.nın 109/5. maddesinin uygulanmaması suretiyle eksik ceza tayini aleyhe temyiz bulumadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.11.2012 tarihinde oybirliğiyle karar verildi.
