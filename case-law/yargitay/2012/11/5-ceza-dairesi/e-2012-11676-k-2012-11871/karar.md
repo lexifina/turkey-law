@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11676 E. , 2012/11871 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...'un yapılan yargılanması sırasında; ... 5. Sulh Ceza Mahkemesiyle İstanbul 21. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 21. Sulh Ceza Mahkemesinin yetkisizlik kararına karşı şikayetçi vekili tarafından 07/02/2012 havale tarihli dilekçeyle itiraz edilmiş olduğu bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
