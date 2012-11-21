@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12095 E. , 2012/11856 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 43. Asliye Ceza Mahkemesiyle Büyükçekmece 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesi içeriğine göre, yerinde görülmeyen Büyükçekmece 3. Asliye Ceza Mahkemesinin 23/02/2012 gün ve 2011/694 E. 2012/270 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
