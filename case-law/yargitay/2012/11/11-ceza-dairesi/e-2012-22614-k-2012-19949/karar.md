@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22614 E. , 2012/19949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Eyüp 6. As.C M.)
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 311. (5271 sayılı CMK’nun 42. ) maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay’ın ilgili dairesi olduğundan, mahkemenin hukuki dayanaktan yoksun olan eski hale getirme ve temyiz taleplerinin reddine ilişkin 21.05.2012 gün ve 2010/894 esas, 2011/680 sayılı ek kararı kaldırılarak, sanık müdafiinin 14.05.2012 havale tarihli dilekçesi ekindeki nüfus kayıt örneğine göre; 23.11.2011 tarihli tebliğ evrakını sanığın teyzesi sıfatıyla tebellüğ eden ... isimli bir yakınının bulunmadığı anlaşılmakla, sanık müdafiinin ıttıla üzerine vaki temyizinin süresinde olduğu belirlenmekle yapılan incelemede gereği görüşüldü;
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin derecesi takdir kılınmış, 5271 sayılı CMK'nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin soruşturmanın eksik yapıldığına, sübutun bulunmadığına, suçun yasal unsurları itibariyle oluşmadığına, cezanın ertelenmemesi ve paraya çevrilmemesinin yasaya aykırı olduğuna, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.11.2012 gününde oybirliğiyle karar verildi
