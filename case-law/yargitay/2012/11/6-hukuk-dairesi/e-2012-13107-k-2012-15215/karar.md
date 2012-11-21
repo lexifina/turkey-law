@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/13107 E. , 2012/15215 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı kayyım Maliye Hazinesi tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Kanunun'da 6099 Sayılı Yasa ile değişikliğe gidilmiştir. 19.01.2011 tarihinde yürürlüğe giren değişiklikle Tebligat Kanunu'nun 10. maddesi T.K.'nun 21/2. maddesi "T.K.'nun 35/2. maddesi" hükmüne göre, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu'nun 35. maddesine göre tebligat yapılması yerinde değildir. Gerekçeli hükmün tebliği, davalılardan ..., ...'a Tebligat Yasasının 35. maddesine göre yapılmış olup, tebligat 6099 Sayılı Yasasın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür.
+Yine davalılar ..., ... ve ... ile ...'a çıkarılan gerekçeli hükmün tebliğine ilişkin evrakın, Tebligat Kanunu'nun 16 maddesine ve tüzüğün 22. maddesine aykırı olarak kardeşi ve yeğeni denilerek tebliğ edilmiş ise de, aynı çatı altında oturup oturmadıkları şerhini içermediğinden, bu haliyle usulsüz olduğu anlaşılmaktadır. Davalılar ... ve ...'e çıkarılan hüküm tebliğ belgesi de Tebligat Kanunu'nun 21.maddesine ve tüzüğün 28. maddesine aykırı olarak komşu imzasını içermediğinden usulsüzdür.
+Gerekçeli hükmün adı geçen davalılara kimlik bilgilerine göre adres kayıt sistemindeki son adresleri tespit edilerek, tespit edilen adreslerine usulünce tebliğ edilmesi, temyiz süresinin beklenilmesi,
+Davalı ...'a hüküm ilanen tebliğ edilmiş ise de askı ilan tutanağına dosyada rastlanmamışır. Askı ilan tutanağının evraka eklenmesi bu davalının nüfus kaydının da araştırılarak evraka eklenmesi,
+Dava konusu taşınmazın son durumunu gösterir tapu kaydının getirtilmesi ve dosyada daha önce gönderilen tapu kayıtlarında zemin tipi ana taşınmaz iken en son gönderilen tapu kaydında zemin tipinin kat irtifakına tabi taşınmaz olarak çelişkili belirtilmesinin nedeni ve taşınmazda kat irtifakının devam edip etmediğinin de ilgili tapu sicil müdürlüğünden sorularak cevabının eklenmesi,
+Davacının ölüm tarihini gösterir kayıt ve mirasçılık belgesinin de ilgilisinden temin edilerek eklenip akabinde inceleme yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.11.2012 tarihinde oybirliğiyle karar verildi.
