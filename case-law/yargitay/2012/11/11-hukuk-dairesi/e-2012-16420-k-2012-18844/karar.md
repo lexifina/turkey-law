@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/16420 E. , 2012/18844 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi’nce verilen 04/06/2010 gün ve 2009/568-2010/178 sayılı kararı bozan Daire’nin 18.05.2012 gün ve 2010/10682 - 2012/8339 sayılı kararı aleyhinde davalı ... dışındaki davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirket temsilcilerinin yüksek faiz verileceği ve parasını istediği zaman geri alabileceği taahhüdünde bulunmaları üzerine müvekkilinin belge karşılığında davalılara 32.865 DM verdiğini, kısa bir süre sonra müvekkilinin parasını istediğini, ancak bu güne kadar kendisine ödeme yapılmadığını, hisse senetlerinin izinsiz olarak halka arz edildiğini, Kombassan Grubu tarafından yapılan usulsüzlüklerin SPK ve diğer resmi kurum raporlarında açıklandığını, davalılar hakkında çeşitli suçlardan suç duyurusu yapıldığını, müvekkilinin şirket ortağı yapılmasının hukuken mümkün olmadığını, kanuna uygun bir ortaklık ilişkisinin kurulmadığını, davalı ... ile yönetim kurulu üyesi olan diğer davalıların zarardan sorumlu olduklarını ileri sürerek, şimdilik 7.500,00 TL’nın faizi ile birlikte müvekkiline ödenmesine ve geçerli bir ortaklık ilişkisinin bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemenin davanın kabulüne dair verdiği kararının Dairemizce bozulması üzerine bu kez ... dışındaki davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... dışındaki davalılar vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... dışındaki davalılar vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 21.11.2012 tarihinde oybirliğiyle karar verildi.
