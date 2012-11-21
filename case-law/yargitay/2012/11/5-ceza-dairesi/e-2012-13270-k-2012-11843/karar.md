@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13270 E. , 2012/11843 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Akhisar Ağır Ceza Mahkemesiyle Akhisar 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Akhisar Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14/08/2012 gün ve 2012/579 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar 2. Asliye Ceza Mahkemesinin 12/06/2012 gün ve 2009/416 E. 2012/593 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
