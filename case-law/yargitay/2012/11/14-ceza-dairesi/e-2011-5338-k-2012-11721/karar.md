@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/5338 E. , 2012/11721 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; sanığın atılı suçtan beraatine dair Bursa 5. Ağır Ceza Mahkemesinden verilen 06.11.2007 gün ve 2007/86 Esas, 2007/337 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, 17 yaşındaki mağdurenin kanuni temsilcisinin rızası olmaksızın evden ayrıldığını bildiği halde ailesini veya yetkili makamları durumdan haberdar etmeksizin bir barakaya götürerek 2 gün birlikte kalmalarının TCK.nın 234/3. maddesinde öngörülen çocuğun kaçırılması veya alıkonulması suçunu oluşturduğu gözetilmeyerek ek savunma ... verilerek bu maddeden mahkûmiyeti yerine kişiyi hürriyetinden yoksun kılma suçundan açılan kamu davasından beraatine karar verilmesi,
+Kanuna aykırı, katılan vekili temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 21.11.2012 tarihinde oybirliğiyle karar verildi.
