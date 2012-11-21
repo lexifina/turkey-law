@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12059 E. , 2012/11847 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kemer Asliye Ceza Mahkemesiyle Sakarya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer Asliye Ceza Mahkemesinin 23/05/2011 gün ve 2011/224 E. 2011/428 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
