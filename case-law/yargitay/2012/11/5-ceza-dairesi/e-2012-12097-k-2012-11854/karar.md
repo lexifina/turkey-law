@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12097 E. , 2012/11854 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Domaniç Asliye Ceza Mahkemesiyle Elazığ 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Domaniç Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 3. Asliye Ceza Mahkemesinin 04/04/2012 gün ve 2012/303 E. 2012/318 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
