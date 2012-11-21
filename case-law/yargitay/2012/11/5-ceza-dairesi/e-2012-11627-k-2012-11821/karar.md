@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11627 E. , 2012/11821 K.
+
+"İçtihat Metni"Hakaret, dolandırıcılık ve tehdit suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Balıkesir 3. Asliye Ceza Mahkemesiyle Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 2. Ağır Ceza Mahkemesinin 23/07/2012 gün ve 2012/182 E. 2012/154 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
