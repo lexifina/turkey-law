@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11760 E. , 2012/11839 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından sanık ...'nun yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle Tuzla 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, icra dairesinin aracı kılınmış olması ihtimaline göre yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 16/07/2012 gün ve 2012/285 E. 2012/196 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
