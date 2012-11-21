@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11710 E. , 2012/11870 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması, iş yeri dokunulmazlığını ihlal ve hırsızlık suçlarından sanıklar ... ve Saim Mertçiftçi'nin yapılan yargılanmaları sırasında; Zile Ağır Ceza Mahkemesiyle Zile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç tarihine göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 14/07/2010 gün ve 2010/76 E. 2010/87 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
