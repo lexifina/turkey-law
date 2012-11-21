@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10955 E. , 2012/11851 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çal Asliye Ceza Mahkemesiyle Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 4. Ağır Ceza Mahkemesinin 04/06/2012 gün ve 2012/112 E. 2012/179 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2012 tarihinde oybirliğiyle karar verildi.
