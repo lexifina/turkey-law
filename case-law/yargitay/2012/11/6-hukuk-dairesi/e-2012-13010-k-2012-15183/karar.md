@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/13010 E. , 2012/15183 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, konut ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece istemin kabulüne karar verilmiş,hüküm davalı vekili tarafından temyiz edilmiştir.
+6570 sayılı Yasanın 7/b maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının İİK’nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
+Davanın süresinde açılıp açılmadığının belirlenebilmesi için öncelikle kira sözleşmesinin başlangıç tarihinin ve süresinin bilinmesi zorunludur. Davacının bildirdiği bu tarihlere davalı karşı çıkarsa uyuşmazlığın tarafların gösterecekleri tanık dahil bütün deliller toplanarak bir hadise olarak çözüme kavuşturulması gerekir.
+Olayımıza gelince; Davanın dayanağı durumundaki 16/03/2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında herhangi bir uyuşmazlık bulunmamaktadır. Sözleşmenin yasa gereği birer yıllık sürelerle uzayarak süregeldiği anlaşılmıştır. Son dönem sözleşme süresi 16/03/2012 tarihinde sona emektedir. Sözleşme süresi bitmeden 09/03/2012 tarihinde açılan dava süresinde değildir. Dava süresi,kamu düzenine ilişkin olup, mahkemece her aşamada re’sen gözetilmesi gerekir. Mahkemece süresinde açılmayan davanın reddine karar verilmesi gerekirken yazılı gerekçe ile istemin kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.11.2012 tarihinde oybirliğiyle karar verildi.
