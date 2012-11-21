@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2011/22380 E. , 2012/24680 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık, mühür bozma
+Hüküm : 1- 2863 sayılı kanuna aykırılık suçu hakkında; 2863 sayılı Kanunun 65/b; 5237 sayılı TCK'nın 62/1, 52/2-4, 51/1-3. maddeleri gereğince mahkumiyet, erteleme.
+2- Mühür bozma suçu hakkında; 5237 sayılı TCK'nın 203, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık ve mühür bozma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trabzon Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu Müdürlüğü’nün 04.12.1998 tarih ve 3332 sayılı kararı ile 1. ve 3. derece doğal sit alanı olarak tescil ve ilan edilen Çaykara ilçesi Uzungöl Beldesi , Yenimahalle, Gölbaşı Mevkii, 2-3 nolu parsellerde bulunan otel inşaatının 10.11.1997 tarihli yapı tatil zaptı ile mühürlenerek durdurulduğu, yapı sahibi Fahrettin Kul'un vefat ettiği, oğlu ...'un kaçak ve mühürlü bulunan otel inşaatına ek kaçak inşaat yaptığına dair 26.03.2007 tarihli yapı tatil zaptının tutulduğu, dosya içerisinde mevcut inşaat mühendisi bilirkişisinin raporuna göre, suça konu otelin 1997 yılında kaçak olarak yapılmış olduğu, davaya konu ilave kısmın ise Kültür ve Tabiat Varlıklarını Koruma Kurulunun 04/12/1998 tarih ve 3332 sayılı kararı ile 3. derece doğal sit alanı ilanından sonra 2007 yılında yapılmış olduğu, yapılan ilave yapıların betonarme, tek katlı taşınmaz yapı niteliğinde olduğu,keşif tarihi itibariyle mührün yerinde bulunamadığı, 26/03/2007 tarihli mühürleme işleminin ikinci mühürleme işlemi olduğunun bildirildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçu işlemediğine ve fazla ceza tayin edildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA, 21.11.2012 tarihinde oybirliğiyle karar verildi.
