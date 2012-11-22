@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/3918 E. , 2012/8564 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1)Sanık ...'ın 6136 sayılı Yasaya aykırılık suçu ile ilgili olarak, 5271 sayılı CMK.nun 231/5. Maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, 23.01.2008 tarihli 5728 sayılı Yasanın 562. maddesi ile değişik CMK.nun 231/12. maddesi uyarınca itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından, mahallince değerlendirme yapılmak üzere temyiz incelemesi dışı bırakılmıştır.
+2)Tayin edilen ceza miktarı itibariyle sanık ... müdafiinin duruşmalı inceleme isteminin, CMK.nun 299/1 ve CMUK.nun 318. maddesi uyarınca, reddine karar verilmiştir.
+3)Sanık ... hakkında hakaret suçundan açılan dava ile ilgili olarak bir karar verilmediği anlaşılmış ise de; bu hususta zamanaşımı süresi sonuna kadar karar verilmesi mümkün görüldüğünden, bozma nedeni yapılmamıştır.
+4)Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'a yönelik öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'nin mağdur ...'a yönelik öldürmeye teşebbüse yardım etme ve mağdur ...'ye yönelik kasten yaralama eylemleri yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre eleştiri nedeni dışında verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının beraat kararları yönünden sübuta, mahkumiyet kararı yönünden haksız tahrikin gerekçesiz uygulandığına, sanık ... müdafiinin eksik incelemeye, sübuta, meşru savunmaya, tahrikin derecesine, teşdidin miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı, tutuklulukta kalınan süre nazara alınarak sanık ... müdafiinin tahliye talebinin (REDDİNE), 22/11/2012 gününde oybirliği ile karar verildi.
