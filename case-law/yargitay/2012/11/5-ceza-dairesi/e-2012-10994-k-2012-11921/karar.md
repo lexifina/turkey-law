@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10994 E. , 2012/11921 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Samsun 2. Asliye Ceza Mahkemesiyle Samsun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Ağır Ceza Mahkemesinin 07/05/2012 gün ve 2012/120 E. 2012/120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
