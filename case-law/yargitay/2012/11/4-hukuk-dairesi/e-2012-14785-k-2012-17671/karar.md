@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/14785 E. , 2012/17671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 16/07/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 19/07/2012 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalının adli yardım talepli olarak açtığı tazminat davası, yerel mahkemece; mahkemenin davaya bakmakla görevli olmadığı, gerek taraf teşkili ve husumete ilişkin hususların, gerekse adli yardım talebinin Yargıtayın görevli ilgili Hukuk Dairesinde tartışılması ve değerlendirilmesi gerekçesiyle dava şartı noksanlığı nedeniyle reddedilmesi üzerine, gerekçeli karar harç yatırılmaksızın yeniden adli yardım istemi ile temyiz olunmuş olup temyiz incelemesi yapılan tarih itibari ile yürürlükte bulunan 6100 sayılı HMK'nın 336/3 maddesi uyarınca "Kanun yollarına başvuru sırasında adli yardım talebi bölge adliye mahkemesine veya Yargıtay'a yapılır" hükmü gözetilerek davalının adli yardım talebinin kabulüne karar verildi. Temyiz incelemesine geçildi.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22/11/2012 gününde oybirliğiyle karar verildi.
