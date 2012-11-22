@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/10649 E. , 2012/11828 K.
+
+"İçtihat Metni"
+Kötü muamele suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ödemiş Sulh Ceza Mahkemesinden verilen 02.07.2009 gün ve 2008/1054 Esas, 2009/753 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosyada örnekleri bulunan iddianamelerden bunlara ilişkin dava dosyalarının irtibat nedeniyle hangi aşamada olduklarının araştırılıp saptanması, derdest ise birleştirilmeleri, sonuçlanmış ise dosyanın getirtilerek incelenmesi ve kesinleşmiş ise dosyaların asıl ya da onaylı örneklerinin konması ile tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumun tayin ve takdiri gerekirken bu husus yerine getirilmeden eksik inceleme ve araştırma ile hüküm kurulması;
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, 22.11.2012 tarihinde oybirliğiyle karar verildi
