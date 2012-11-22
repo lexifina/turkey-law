@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2012/16739 E. , 2012/34503 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili ilamsız icra takibine konu ettiği belgeleri icra dosyasına takip talebi ekinde sunmadığı gibi ödeme emriyle birlikte borçlulara da göndermemiştir. İİK’nun 58/3. maddesi gereğince; alacak bir belgeye dayanmakta ise, belge aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi zorunludur. Hukuk Genel Kurulu’nun 02.02.2000 tarih ve 2000/12-50 E., 2000/47 K. sayılı kararında da açıklandığı üzere, İİK’nun 61/1. maddesi (2). cümlesi gereğince de takip bir belgeye dayanıyor ise, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi gerekir. Bu hükümlerin gereğinin yerine getirilmemesi halinde, borçlunun şikayet yoluyla ödeme emrini iptal ettirme hakkı vardır
+Borçlunun yasal sürede icra dairesine itiraz etmiş olması, şikayet yoluyla mahkemeden ödeme emrinin iptalini istemesine engel teşkil etmez. Zira, borçlu hakkında yeniden ödeme emri tebliği gerekeceğinden yukarıda özetlenen talepte bulunmasında hukuki yararı da vardır.
+O halde mahkemece, şikayetin esasının incelenerek bir karar verilmesi gerekirken yazılı gerekçeyle istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.11.2012 gününde oybirliğiyle karar verildi.
