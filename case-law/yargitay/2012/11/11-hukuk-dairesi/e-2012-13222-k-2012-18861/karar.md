@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/13222 E. , 2012/18861 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26/10/2010 gün ve 2009/209-2010/273 sayılı kararı bozan Daire’nin 27/04/2012 gün ve 2011/216-2012/6948 sayılı kararı aleyhinde davalılar vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 2005/29151 nolu “şekil+DRY TOUCH” ibareli, 20, 22, 23, 24, 25, 26, 27 ve35. sınıflarda tanınmış markanın sahibi olduğunu, davalı şirkete ait 2007/70360 nolu, 17, 20 ve 24. sınıflarda “Latex Touch” ibareli tescil başvurusunun müvekkiline ait markalarla benzer olması nedeniyle tescilinin önlenmesi için müvekkilince yapılan itirazın davalılardan TPE tarafından reddedildiğini ileri sürerek, Türk Patent Enstitüsü Yeniden İnceleme ve Değerlendirme Kurulu’nun 2009/M-2779 nolu kararının iptalini ve davalı şirketin markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, taraf markaları arasında benzerlik ve iltibas tehlikesi bulunmadığı, davacı markasının tanınmış marka olduğu iddiasının ispatlanmadığı ve davalı markasının tescilli bulunduğu emtialar için vasıf bildirmediği gerekçesiyle davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 27.04.2012 günlü ilamında açıklanan nedenlerle davacı yararına bozulmuştur.
+Davalılar vekilleri ayrı ayrı karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 22/11/2012 tarihinde oybirliğiyle karar verildi.
