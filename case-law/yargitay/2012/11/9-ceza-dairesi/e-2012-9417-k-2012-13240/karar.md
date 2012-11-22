@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2012/9417 E. , 2012/13240 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Başkasına ait kimlik bilgilerini kullanmak suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanununun 267/1, 62, 50/1-a ve 52. maddeleri uyarınca 6.000,00 Türk Lirası adli para cezası ile cezalandırılmasına, aynı Kanunun 58/6. maddesi uyarınca cezasının mükerrirlere özgün infaz rejimine göre çektirilmesine dair Büyükçekmece 2. Asliye Ceza Mahkemesinin 11.10.2010 tarihli ve 2009/466 esas, 2010/1192 sayılı kararı ile ilgili olarak;
+Yargıtay 2. Ceza Dairesinin 22.03.2007 tarihli ve 2006/10559 esas, 2007/4396 sayılı ilamında da belirtildiği gibi, 5237 sayılı Türk Ceza Kanununun 58, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sadece özgürlüğü bağlayıcı cezaların mükerrirlere özgü infaz rejimine göre çektirilmesinin mümkün olduğu, adli para cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine imkan sağlayan bir düzenlemenin bulunmadığı gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 03.09.2012 tarih ve 2012/14121/50191 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 21.09.2012 tarih ve 2012/240396 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Büyükçekmece 2. Asliye Ceza Mahkemesinin 11.10.2010 tarih, 2009/466 esas ve 2010/1192 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; hükmün 5237 sayılı TCK'nın tekerrür hükümlerinin uygulanmasına ilişikn 7 ve 8. fıkralarının karardan çıkartılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.11.2012 tarihinde oybirliğiyle karar verildi.
