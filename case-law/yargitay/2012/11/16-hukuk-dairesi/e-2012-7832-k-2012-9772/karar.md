@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7832 E. , 2012/9772 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Karaçayır Köyü kadastro çalışma alanında kalan 134 parsel sayılı 14350 metrekare yüzölçümündeki taşınmaz vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı İsmail Miral adına tespit edilmiştir. İtirazı Komisyonca reddedilen Hazine taşınmazın Hazineye ait olan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın İsmail Miral mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosyada gerekçeli kararın hüküm bölümünün tamamının bulunmadığı anlaşılmış olup yapılan araştırma sonucu da kararın hüküm fıkrasının tamamına ulaşılamamıştır. Gerekçeli kararın 4. sayfasının bulunmadığının mahkemece düzenlenen 22.05.2006 tarihli tutanak ile de belirlenmiş olmasına göre usulüne uygun olarak verilmiş bir karar bulunduğundan söz edilemez. Hal böylece olunca dosyada toplanan mevcut deliller değerlendirilerek yeni bir karar verilmesi zorunlu olup, açıklanan nedenle davacı Hazine vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 22.11.2012 gününde oybirliği ile karar verildi.
