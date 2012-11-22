@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/607 E. , 2012/9767 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 324 ada 3 parsel sayılı 3446,37 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeni ile davalı Hazine adına tespit edilmiş, beyanlar hanesinde ... işgalinde olduğu belirtilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece, yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazın fen bilirkişi rapor ve krokisinde 3/A harfi ile gösterilen bölümünün davacı adına, 3/B harfi ile gösterilen bölümünün davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın temyize konu 3/A harfi ile gösterilen bölümü yönünden dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.11.2012 gününde oybirliği ile karar verildi.
