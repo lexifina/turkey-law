@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11740 E. , 2012/11919 K.
+
+"İçtihat Metni"Alacağını tahsil amacıyla tehdit ve hakaret suçlarından sanık ...'ın yapılan yargılanması sırasında; Lüleburgaz 1. Sulh Ceza Mahkemesiyle Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Lüleburgaz 1. Sulh Ceza Mahkemesinin 12/04/2012 gün ve 2011/133 E. 2012/163 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
