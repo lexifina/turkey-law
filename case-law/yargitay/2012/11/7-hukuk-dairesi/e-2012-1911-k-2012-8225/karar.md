@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1911 E. , 2012/8225 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin süresinde olduğu anlaşılmış ise de duruşma masrafları yatırılmadığından duruşma isteminin reddine, dosyanın duruşmasız olarak incelenmesine karar verildi. Gereği görüşüldü:
+Dava, haksız şikayetten kaynaklanan maddi tazminat istemine ilişkindir. İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harçlar peşin alındığından yeniden harç alınmasına yer olmadığına, 22.11.2012 gününde oybirliği ile karar verildi.
