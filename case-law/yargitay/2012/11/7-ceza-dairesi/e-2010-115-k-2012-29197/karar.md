@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/115 E. , 2012/29197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Mükerrerlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Kanun'un 108.maddesinde, yalnızca mükerrerler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda herhangi bir düzenleme bulunmamaktadır. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106.maddesinde ise, adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrerler hakkında hükmolunan "adli para cezasının" infazına ilişkin bir düzenlemeye yer verilmemiştir.
+Bu durumda, 5237 sayılı TCK.nun 58, 5275 sayılı Kanun'un 106 ve 108.maddeleri birlikte değerlendirildiğinde, sanık hakkında adli para cezasına hükmedildiği cihetle, hakkında mükerrerlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+2- Sanığın tekerrüre esas alınan sabıkasına konu olan Mersin 1. Asliye Ceza mahkemesinin 18/06/2007 tarihli ve 2007/322 esas ve 2007/523 karar sayılı ilamı ile verilen tazmini mahiyette 1.590 TL adli para cezasının miktarı itibariyle, 1412 sayılı CMUK.nın 305/2.maddesi gereğince kesin olduğu ve aynı yasanın 305/son maddesi gereğince tekerrüre esas olmayacağı nazara alınmaksızın, anılan mahkumiyet nedeniyle, 5237 sayılı TCK.nın 58.maddesi gereğince sanık hakkında, mükerrerlere özgü infaz rejiminin uygulanmasına hükmolunması,
+Yasaya aykırı, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, sanık hakkında hükmolunan cezanın mükerrerlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra başlamak üzere denetimli serbestlik tedbirinin uygulanmasına ilişkin kısmın hüküm fıkrasından çıkarılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.11.2012 günü oybirliğiyle karar verildi.
