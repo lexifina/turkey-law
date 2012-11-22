@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10969 E. , 2012/11927 K.
+
+"İçtihat Metni"Tefecilik yapmak suçundan sanık ...'in yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle İzmir 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 15. Asliye Ceza Mahkemesinin 20/06/2012 gün ve 2012/968 E. 2012/903 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
