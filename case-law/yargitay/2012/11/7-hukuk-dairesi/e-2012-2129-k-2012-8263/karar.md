@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/2129 E. , 2012/8263 K.
+
+"İçtihat Metni" Davaya konu 119 ada 16, 119 ada 17 ve 112 ada 52 parsel sayılı taşınmazlara ait tespit tutanak aslı ile varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden, Kadastro Mahkemesinin 2006/45 Esas sayılı dosyanın Mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.11.2012 gününde oybirliği ile karar verildi.
