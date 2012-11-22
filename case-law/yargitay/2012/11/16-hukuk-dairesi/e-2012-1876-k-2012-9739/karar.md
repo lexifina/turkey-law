@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2012/1876 E. , 2012/9739 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Davacı tarafın dayanağı olan tapu kaydının revizyon gördüğü 169 ada 11, 176 ada 21, 22 ve 25 sayılı parseller ile davalı dayanağı olan tapu kaydının revizyon gördüğü 176 ada 14 ve 27 sayılı parsellere ait kadastro tutanaklarının onaylı örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+2- Davalı tarafın dayanağı olan tapu kaydının tescil ilamı ile oluştuğu anlaşılmakla tapu kaydının oluşumuna esas ... Asliye Hukuk Mahkemesinin 18.03.1953 tarih 85 Esas, 18 Karar sayılı dosyasının, davacı Hazine'nin dayanağı olan tapu kaydına ait krokinin ... Kadastro Mahkemesi'nin 1988/179 Esas sayılı dosyasında olduğu anlaşılmakla ... Kadastro Mahkemesi'nin 1988/179 Esas sayılı dosyasının,
+3- Çekişmeli taşınmaza komşu olan 176 ada 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19 ve 23 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı örneklerinin var ise dayanakları olan belgelerin, dava konusu iseler dava dosyalarının, kadastro tespiti ile oluşan tapu kayıtlarının, hükmen kesinleşmiş iseler mahkeme ilamlarının çıkartılarak dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.11.2012 gününde oybirliğiyle karar verildi.
