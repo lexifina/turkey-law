@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12113 E. , 2012/11915 K.
+
+"İçtihat Metni"Sendikal hakların kullanılmasının engellenmesi suçundan sanıklar ..., ... ve ...'nin yapılan yargılanmaları sırasında; Havza Sulh Ceza Mahkemesiyle Havza Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Havza Sulh Ceza Mahkemesiyle Havza Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Vezirköprü Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
