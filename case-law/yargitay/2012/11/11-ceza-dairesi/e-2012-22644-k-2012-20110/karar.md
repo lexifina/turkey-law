@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/22644 E. , 2012/20110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Sanığa yüklenen suçların "2004 ve 2005 yıllarında sahte fatura düzenlemek" olup hakkında düzenlenen 12.05.2006 gün 35 sayılı Vergi Tekniği raporuna göre 2005 yılındaki mal ve hizmet satışlarına ilişkin matrahlı KDV beyanının en son Nisan ayına ait olduğunun anlaşılması karşısında; 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4, 104/2 maddelerinde öngörülen dava zamanaşımının Aralık 2004 ve Nisan 2005 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 22.11.2012 gününde oybirliğiyle karar verildi.
