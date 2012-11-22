@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4399 E. , 2012/13161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20.Hukuk Dairesinin 2009/2713 - 5551 sayılı bozma kararında özetle; “Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ile son yirmi yılda çekilmiş hava fotoğrafları, memleket haritaları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Orman ve Su İşleri Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek bir orman mühendisi ve bir ... elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte ... araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiğinin belirlenmesi; çekişmeli taşınmazların konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli raporun alınması, bu şekilde yapılacak araştırma neticesinde taşınmazların orman sayılan yerlerden olmadığı belirlendiği takdirde bu kez usulüne uygun zilyetlik araştırması yapılarak oluşacak sonuç çerçevesinde bir karar verilmesi” gereğine değinilmiştir. Mahkemece, bozmaya uyulduktan sonra davanın kabulü ile dava konusu 131 ada 8, 79, 99, 117, 135 ve 141, 101 ada 27, 123 ada 26, 29 ve 103 ada 39 sayılı parsellerin tapu kayıtlarının iptali ile davacı ... adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Yasaya göre orman kadastrosu yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 22/11/2012 gününde oybirliği ile karar verildi.
