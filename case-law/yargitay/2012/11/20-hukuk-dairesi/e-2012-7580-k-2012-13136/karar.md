@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7580 E. , 2012/13136 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yörede 2008 yılında yapılan kadastro çalışmaları sırasında... Beldesi, Alçiçek Mahallesi, 322 ada 208 parsel sayılı 4435.09 m2 yüzölçümündeki taşınmaz, bağ niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiası ve tespitin iptali ve orman niteliğinde Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, çekişmeli parselin tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm; Orman Yönetiminin temyizi üzerine Yargıtay 20. Hukuk Dairesince bozulmuştur. Hükmüne uyulan 01/10/2009 tarih, 2009/11682 - 2009/13896 sayılı ilâmda “Mahkemece yapılan araştırma sırasında yöreye ait en eski tarihli hava fotoğrafı getirtilerek incelenmediği gibi uygulanan memleket haritasında taşınmazın yerinin gösterildiği bölümde bağ sembollerinin görülemediği; taşınmaza komşu olan parsellerin tutanak ve dayanakları incelenerek çekişmeli taşınmaz yönünü ne olarak okuduğunun da denetlenmediği açıklanarak yeniden yapılacak keşifte yöreye ait en eski tarihli memleket haritası, amenajman planı ve hava fotoğraflarının yöntemince uygulanması, komşu parsel tutanakları ve dayanaklarının getirtilerek denetlenmesi, taşınmazın 6831 sayılı Yasanın 17/2. maddesi gereğince orman içi açıklığı olup olmadığının da belirlenmesi ve sonucuna göre bir hüküm kurulması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine, çekişmeli parselin tespit gibi davalı adına tapuya tesciline karar verilmiş; bu karar Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/11/2012 gününde oybirliği ile karar verildi.
