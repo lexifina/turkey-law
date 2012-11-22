@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12133 E. , 2012/11922 K.
+
+"İçtihat Metni"Nitelikli yağma, kasten yaralama ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Sincan 2. Ağır Ceza Mahkemesiyle Ankara 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 8. Ağır Ceza Mahkemesinin 02/07/2012 gün ve 2012/271 E. 2012/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
