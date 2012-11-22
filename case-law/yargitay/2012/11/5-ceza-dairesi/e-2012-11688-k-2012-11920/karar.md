@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11688 E. , 2012/11920 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve trafik güvenliğinin kasten tehlikeye sokulması suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Adana 6. Asliye Ceza Mahkemesiyle Adana 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Ağır Ceza Mahkemesinin 05/07/2012 gün ve 2012/329 E. 2012/264 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/11/2012 tarihinde oybirliğiyle karar verildi.
