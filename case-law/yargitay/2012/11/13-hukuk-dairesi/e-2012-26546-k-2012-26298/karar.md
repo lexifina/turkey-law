@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/26546 E. , 2012/26298 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahmekenin görevsizliğine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, 04/06/2010 tarihli ve 11800 sayılı fatura muhteviyatı ile almış olduğu ürünün arızalandığını, arızanın giderilmesi için davalıya yaptığı müracatta arızanın giderilmiş olduğunun söylenerek tarafına iade edildiğini, ancak ürünün arızasının hala devam ettiğini ve kullanamadığını, ürünü ticari amaçla kullandığından ayıplı ürün yüzünden zarara uğramaya devam ettiğini ileri sürerek fatura bedelinin tarafına iade edilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, uyuşmazlığın 4077 sayılı TKHK'dan kaynaklanan (malın ayıplı olması) bir uyuşmazlık olduğundan bahisle görevsizlik kararı verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Davacı, davalı taraftan satın alınan makinenin ayıplı olduğunu belirterek ödenen bedelin tahsili istemiyle eldeki davayı açmıştır.
+4822 sayılı Yasa ile değişik 4077 sayılı TKHK.nun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra, kapsam başlıklı 2.maddesinde “Bu Kanun birinci maddesinde belirtilen amaçlar ile mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” Hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder, Satıcı; kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri
+kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar, Tüketici ise, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder, şeklinde tanımlanmıştır. Bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı (alıcı) 4077 sayılı yasa kapsamında nihai tüketici olmayıp,ticari ve mesleki amaçla malı satın aldığından, davacı Yasanın 3.maddesinde belirtilen “tüketici” tanımına girmemektedir. Şu halde bu davaya bakmaya, genel mahkemeler görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir.Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz.Öyle olunca mahkemece uyuşmazlığın 4077 sayılı TKHK'dan kaynaklanan (malın ayıplı olmasından) bir uyuşmazlık olduğu belirtilerek verilen görevsizlik kararı usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, ikinci bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 21.15 TL harcın istek halinde taraflara iadesine, 22.11.2012 gününde oybirliğiyle karar verildi.
