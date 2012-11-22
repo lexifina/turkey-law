@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Hukuk Dairesi",
+  "chamber_as_listed": "21. Hukuk Dairesi",
+  "esas_no": "2012/20381",
+  "karar_no": "2012/20871",
+  "decision_date": "2012-11-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=780134200",
+  "source_id": "780134200",
+  "source_sha256": "3f66ddf111bb61953ce43e4eb0bc6bb17bea77836c10c4d8727e6e90a969839c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:780134200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
