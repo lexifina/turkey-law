@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/13730 E. , 2012/12908 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ... Yıkama Tekst. Tur. Rest. İşlt. Ltd. Şti ve ... vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 1.802 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda tamamen kusurlu olduğunu belirterek bu meblağın davalı ... şirketi poliçe limiti ile sorumlu olmak üzere ödeme tarihinden işleyecek reeskont faizi ile davalılardan tahsilini talep etmiştir.
+Davalı .... vekili, müvekkili nezdinde diğer davalılara ait araçla ilgili kaza saatinden sonra düzenlenen poliçe bulunduğunu, kaza tesbit tutanağında da aracın trafik poliçesinin olmadığının bildirildiğini belirterek davanın reddini savunmuştur.
+Davalı ... Tekstil Tur. Rest. İşlt. Ltd. Şti. ile ... vekilleri, müvekkillerine ait araç için 11.8.2003 tarihinde davalı sigortacının acentesi tarafından ZMSS poliçesi düzenlendiğini, ancak bu tarihten 15 gün sonra müvekkillerinin haberi olmadan poliçenin acente tarafından iptal edilerek aynı poliçenin bir başkasının adına düzenlendiğini, bu durumun kazadan sonra öğrenildiğini belirterek davanın reddini savunmuştur.
+20.12.2006 gün 2004/1016-2006/1196 sayılı önceki hükmün davalı ... şirketi tarafından temyizi üzerine, Dairenin 27.11.2007 gün 2007/2341-3926 sayılı ile hükmün bozulmasına karar verilmiştir.
+Bozma ilamına uyulmasından sonra mahkemece, davalı .... hakkında açılan davanın husumet nedeniyle reddine, diğer davalılar Standart Yıkama Tekstil Tur. Rest. İşlt. Ltd. Şti. ve Mahidar Sarıgenç hakkında açılan davanın kısmen kabulü ile 1.680 TL tazminatın ödeme tarihinden işleyecek yasal faizi ile bu davalılardan tahsiline karar verilmiş; hüküm, davalılar Standart Yıkama Tekst. Tur. Rest. İşlt. Ltd. Şti ve ... vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalılar Standart Yıkama Tekst. Tur. Rest. İşlt. Ltd. Şti ve ... vekillerinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 74,79 TL kalan onama harcının temyiz eden davalılar Standart Yıkama Tekst. Tur. Rest. İşlt. Ltd. Şti ve ...'den alınmasına 22.11.2012 gününde oybirliğiyle karar verildi.
