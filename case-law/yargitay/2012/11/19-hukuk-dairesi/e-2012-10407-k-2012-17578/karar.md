@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/10407 E. , 2012/17578 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan alacağı iş makinası için peşinat olarak 36.000 $ ödediğini, ancak iş makinasının süresinde teslim edilmemesi üzerine tarafların yeni bir protokol imzalayarak iş makinesinin teslim süresinin uzatıldığını ve ödenecek cezai şart miktarlarının yeniden düzenlendiğini, davalının bu protokol hükümlerine de uymadığını, keşide edilen ihtarnamenin sonuçsuz kaldığını iddia ederek davalı tarafa ödenen 36.000 $, ilk protokol gereği ödemesi gereken cezai şart 21.000 $ ve ikinci teslim süresine kadar olan cezai şart 30.000 $’in faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davacı vekili cevabında, davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davacının sözleşmeyi feshetmekte haklı olup, BK’nun 108.maddesi uyarınca verdiği peşinatı geri isteme hakkının mevcut olduğu, gerek teklif mektubundaki ve gerekse protokoldeki cezai şartın ifanın gecikmesi halinde ifaya ekli olarak ödenmesi gereken cezai şart mahiyetinde olduğu, ifaya ekli cezai şartın sözleşmenin feshi halinde talep edilemeyeceği, sadece protokolde davacıya ödeneceği kararlaştırılan 3.000 USD cezai şartın talep edilebileceği, bu tutar dışındaki cezai şart isteminin sözleşmenin feshedilmiş olması nedeniyle reddi gerektiği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 22.11.2012 gününde oybirliğiyle karar verildi.
