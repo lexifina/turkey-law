@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2012/24314 E. , 2012/34405 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 134/2. maddesinde; "...ihalenin feshi talebi üzerine icra mahkemesi talep tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir..." düzenlemesine yer verilmiştir.
+Somut olayda, ihalenin feshi şikayetinin taraflarca takip edilmemesi nedeniyle mahkemece 24.02.2012 tarihinde HMK.nun 150.maddesi gereğince dosyanın işlemden kaldırılmasına karar verildiği ve yenilendikten sonra 11.05.2012 tarihli 3. celsede de yine tarafların davayı takip etmediğinden bahisle davanın reddine karar verildiği görülmektedir. Bu uygulama İİK.nun 134/2. maddesinin yukarıda açıklanan hükmüne aykırı olup, mahkemece işin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, olayda uygulanma şartları bulunmayan HMK.nun 150. maddesi gereğince davanın açılmamış sayılması yönünde hüküm tesisi isabetsizdir.
+Öte yandan HMK'nun 297. maddesinin (1). fıkrası gereği hükümde "Türk Milleti Adına" ibaresi ile "gerekçeli kararın yazıldığı tarihin" yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/11/2012 gününde oybirliğiyle karar verildi.
