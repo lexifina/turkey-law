@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/5883 E. , 2012/20118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 345 ve 5237 sayılı TCK.nun 62 mad.ce 10 ay H.C.nın 647 sayılı Yasanın 6. mad.ce ertelenmesine (her iki sanık hakkında ayrı ayrı)
+
+Muhasebeci olan sanık ...'ın diğer sanık ...'in yetkilisi olduğu şirketin muhasebeciliğini yaptığı ve birlikte hareket ederek 15.03.2002 tarihli işe giriş bildirgesini katılan adına doldurup imzalayarak İş Mahkemesine verdiklerinin iddia ve kabul olunması karşısında; sanık ...'ın 3568 sayılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu kapsamındaki kişilerden olup olmadığı araştırılarak sonucuna göre "sigortalı işe giriş bildirgesi" düzenlemesi eyleminin anılan Yasanın 2-A maddesinde belirtilen "Muhasebecilik ve Mali Müşavirlik mesleğinin konusu" kapsamındaki işlerden olduğunun kabulü halinde aynı Yasanın 47. maddesi aracılığıyla 765 sayılı TCK' nun 339/1. (5237 sayılı TCK' nun 204/2.) maddesindeki suçu oluşturup oluşturmadığına ilişkin delillerin takdir ve tartışmanın üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek sanıklara yüklenen suçtan görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 22.11.2012 gününde oybirliği ile karar verildi.
