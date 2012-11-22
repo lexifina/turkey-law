@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2012/16692 E. , 2012/34367 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 Sayılı HMK'nun 297/2. maddesinde; "Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü yer almaktadır.
+HGK'nun 08.10.1997 tarih ve 1997/12-517 E.-1997/776 K. sayılı kararında da vurgulandığı üzere, ilamların infaz edilecek kısmı hüküm bölümüdür. Diğer bir anlatımla hüküm içeriğinin aynen infazı zorunludur.
+Somut olayda, temyize konu Ayancık İcra Hukuk Mahkemesi'nin 17/04/2012 tarih ve 2012/2 Esas, 2012/13 Karar sayılı ilamının hüküm kısmında sadece "şikayetin kabulüne" ibaresi kullanılmış, talep hakkında verilen hüküm ile taraflara yüklenen borç ve tanınan haklar, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmemiştir. İlam, bu haliyle infazda şüphe ve tereddüt yaratacak nitelikte olduğu gibi, yukarıda anılan yasa maddesine de aykırı olarak tesis edilmiş olmakla kararın bozulması gerekmiştir.
+Öte yandan HMK'nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde "gerekçeli kararın yazıldığı tarihin" yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Tarafların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre tarafların sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/11/2012 gününde oybirliğiyle karar verildi.
