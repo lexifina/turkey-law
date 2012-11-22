@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/2516 E. , 2012/8219 K.
+
+"İçtihat Metni" Taraflar arasında kaçak elektrik kullanımından ... dava sonucunda verilen kararın, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+21.7.2004 günlü 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Yasayla değişik HUMK’nun 427.maddesi hükmünde öngörülen yargı denetimine ilişkin kesinlik sınırı 2011 yılı itibariyle 1.540 TL olarak saptanmıştır.
+Temyize konu karar toplam 1.021,39 YTL alacak için yapılan takibe itirazın iptali talebinin husumet nedeniyle reddine ilişkin olup anılan yasanın yürürlük gününden sonra oluşturulmuştur. Hal böyle olunca sözü edilen ve incelenmesi istenilen hükmün kesinlik sınırı içerisinde olduğu kuşkusuzdur. Öte yandan niteliği itibariyle kesin olan kararların temyiz edilmeleri halinde temyiz istemi hakkında yerel mahkemece bir karar verileceği gibi 1.6.1990 gün 3/4 sayılı İBK uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebileceği kuşkusuzdur.
+Hal böyle olunca temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ; Az yukarıda açıklanan hukuksal olgulara göre davacının temyiz inceleme isteğinin temyize konu hükmün kesin nitelikte olması nedeniyle REDDİNE, peşin alınan harcın istek halinde ilgilisine iadesine, 22.11.2012 gününde oybirliği ile karar verildi.
