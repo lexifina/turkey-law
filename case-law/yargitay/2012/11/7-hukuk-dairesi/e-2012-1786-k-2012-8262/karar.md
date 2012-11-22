@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/1786 E. , 2012/8262 K.
+
+"İçtihat Metni" 1-Tespit dayanağı olan 1327 tarih 569 sayılı tapu kaydının tüm tedavülleri ile birlikte Tapu Kadastro Genel Müdürlüğü ve yerel Tapu Sicil Müdürlüğünden,
+2-Dava konusu 54 ada 9 parsel sayılı taşınmazın komşu parselleri olan aynı ada 127, 36, 34, 11, 10 sayılı taşınmazların onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden, varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden ve vergi kayıtlarının İl Özel İdaresinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.11.2012 gününde oybirliği ile karar verildi.
