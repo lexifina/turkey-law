@@ -1,0 +1,20 @@
+(Kapatılan)14. Hukuk Dairesi 2012/11604 E. , 2012/13562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 03.06.2010 gününde verilen dilekçe ile Türk Medeni Kanunu'nun 725. maddesi uyarınca tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 07.02.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 725. maddesine dayalı tapu iptali tescil isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Yasal ayrıcalıklar dışında, Türk Medeni Kanununun 684/1 ve 718/2 maddeleri hükümlerine göre, arazinin mülkiyeti ve buna bağlı olan tasarruf hakkı o arazide kalıcı olmak koşuluyla yapılan şeyleri de kapsar. Türk Medeni Kanununun 725. maddesinde bu kuralın istisnalarından birisi düzenlenmiş olup anılan hüküm;
+"Bir yapının başkasına ait araziye taşırılan kısmı, eğer yapıyı yapan malik taşırılan arazi üzerinde bir irtifak hakkına sahip bulunuyorsa, ona ait taşınmaz bütünleyici parçası olur.
+Böyle bir irtifak hakkı yoksa zarar gören malik taşmayı öğrendiği tarihten başlayarak onbeş gün içinde itiraz etmediği, aynı zamanda durum ve koşullar da haklı gösterdiği takdirde, taşkın yapıyı iyi niyetle yapan kimse, uygun bir bedel karşılığında taşan kısım için bir irtifak hakkı kurulmasını veya bu kısmın bulunduğu arazi parçasının mülkiyetinin kendisine devrini isteyebilir" şeklindedir.
+Böylece, muhdesatla arasındaki bağlantı kesilmiş bina sahibine koşulların oluşması halinde ayrılmaz parça niteliğindeki taşkın yapı için üzerinde bulunduğu taşınmaza malik olabilme olanağı tanınmıştır.
+Bunun için:
+Tapuya kayıtlı özel mülkiyete konu bir taşınmaz üzerinde, temelli kalması amacıyla ve üçüncü kişiye ait tapuda kayıtlı taşınmaza taşkın yapılan binanın ayrılmaz parçasını kendi malzemesi ile yapan kişinin iyiniyetli olması, diğer bir anlatımla zeminin kendisine ait olduğu, ya da 5.7.1944 tarihli ve 12/26 sayılı İçtihadı Birleştirme Kararında da belirtildiği gibi mülkiyetin ileride kendisine geçirileceği inancıyla hareket etmesi gereklidir.
+14.2.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca, iyiniyetin ispatı taşkın yapı malikine ait ise de iyiniyet iddia ve savunması def'i olmayıp itiraz niteliği taşıdığından ve kamu düzeni ile ilgili bulunduğundan mahkemece kendiliğinden göz önünde tutulmalıdır.
+Taşkın binanın bulunduğu taşınmaz maliki veya o taşınmazda mülkiyetten başka ayni hak sahibi olup da zarar gören kimselerin, taşınmaza elatıldığını öğrendikleri tarihten itibaren onbeş gün içerisinde itiraz etmeleri, yapı malikinin iyiniyetli sayılması olanağını ortadan kaldırır. İtiraz hiçbir şekle bağlı değildir. Yapının ilerlemesini, zararın büyümesini önlemek için konan bu sürenin başlangıcını objektif olarak saptamak, yapının görünebilir hale gelme tarihinden başlatmak, taşırılan taşınmaz malikinin öğrenmesine engel olan sübjektif (öznel) nedenleri dikkate almamak gerekir. Aksine düşünce bu yöndeki yasa koyucunun amacını ortadan kaldırır. (Sübjektif koşul)
+Somut olayda; davalı hazine mülkiyetinde bulunan tescil harici taşınmaza taşkın olarak inşa edilen binanın yapı ruhsatına ekli rölevede binanın davacıya ait parsel sınırlarına uygun şekilde çizildiği, fakat davacı tarafından sınırlara uyulmaksızın inşa edildiği anlaşıldığından davacının iyiniyetli kabul edilmesi mümkün değildir. Yine davaya konu taşınmazın çap kaydı bulunmaktadır. Çaplı taşınmazlarda davacının iyiniyet iddiası dinlenmeyeceğinden davacının temliken tescil isteminin sübjektif şart gerçekleşmediğinden reddi gerekirken yazılı nedenlerle kabulü doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 23.11.2012 tarihinde oybirliği ile karar verildi.
