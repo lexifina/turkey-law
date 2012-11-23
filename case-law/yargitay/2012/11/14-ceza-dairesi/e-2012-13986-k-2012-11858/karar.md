@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/13986 E. , 2012/11858 K.
+
+"İçtihat Metni"
+Kötü muamele suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Balıkesir l. Sulh Ceza Mahkemesinden verilen 26.02.2010 gün ve 2007/980 Esas, 2010/96 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305/1-3. maddesi gereğince 2.000,00 TL'ye kadar olan para cezaları kesin nitelikte olup, kötü muamele suçundan verilen tür ve miktarı itibarıyla kesin olan hükümlerin temyizi mümkün bulunmadığından, sanıklar müdafii ve katılan vekilinin temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 23.11.2012 tarihinde oybirliğiyle karar verildi.
