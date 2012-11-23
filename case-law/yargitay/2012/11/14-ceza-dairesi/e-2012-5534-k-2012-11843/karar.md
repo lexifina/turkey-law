@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/5534 E. , 2012/11843 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...’nun yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 8. Sulh Ceza Mahkemesinden verilen 22.01.2010 gün ve 2008/822 Esas, 2010/63 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın olay tarihinde elinde tombala malzemeleri olduğu halde “tombala, tombala” diye bağırdığı ve kumar oynatacak kişi aradığı sırada devriye görevi yapan polis ekibinin sanığı görmesi üzerine elindeki tombala malzemelerine el koyup sanığı yakaladıklarının anlaşılması karşısında; sanığın eyleminin kumar oynanması için imkan sağlama suçuna teşebbüs aşamasında kaldığı ve sanığın teşebbüs hükümleri gereğince cezalandırılması gerektiği gözetilmeden, sanık hakkında yazılı şekilde beraat kararı verilmesi,
+Kanuna Aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, 23.11.2012 tarihinde oybirliğiyle karar verildi.
