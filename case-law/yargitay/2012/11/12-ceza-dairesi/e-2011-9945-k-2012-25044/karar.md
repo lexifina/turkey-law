@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/9945 E. , 2012/25044 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : Tüm sanıklar hakkında; Beraat
+
+2863 Sayılı Kanuna Aykırılık suçundan sanıkların beraatlerine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Avea İletişim Hizmetleri A.Ş. bünyesinde görev yapan sanıklar ..., ... ve ... ile Erented İnşaat Taahhüt Ticaret Ltd. Şti.'de tekniker olarak çalışan sanık ... hakkında, mülkiyeti Orman Bakanlığı'na ait olup İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 14/02/1996 gün ve 5576 sayılı kararı ile 1. derece doğal sit alanı olarak tescil ve ilan edilen yere inşai ve fiziki müdahalade bulundukları iddiası ile kamu davası açılmış ise de; Muğla Kültür ve Tabiat Valıklarını Koruma Bölge Kurulu'nun 21/05/2008 tarih ve 4005 sayılı kararı ile Avea A.Ş. tarafından GSM baz istasyonu ve enerji nakil hattı tesisi için önerilen projenin uygun olduğuna karar verildiği, dosya kapsamında mevcut 13/11/2008 tarihli bilirkişi raporunda, hali hazırda baz istasyonunun anılan karara uygun olarak orman yangın gözetleme binasının çatısından kaldırılarak zeminde Turkcell baz istasyonunun yanına, daha önceden yapılmış olduğu ilk yere tekrar kurulduğunun belirtildiği anlaşılmakla, mahkemece sanıkların suç kastı ile hareket etmediklerini kabul ile atılı suçtan beraatlerine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanıkların kastlarının bulunmadığı, davaya konu baz istasyonunun hali hazırda izin verilen ilk yere kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, hükmün isabetsiz olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin isteme uygun olarak ONANMASINA, 23/11/2012 tarihinde oybirliğiyle karar verildi.
