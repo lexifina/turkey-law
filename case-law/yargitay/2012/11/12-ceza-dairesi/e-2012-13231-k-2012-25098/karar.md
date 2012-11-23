@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/13231 E. , 2012/25098 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2,62,53/1,58 maddeleri gereğincemahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+1) 5237 sayılı TCK’nın 53/1. maddesinde düzenlenen güvenlik tedbirlerinin uygulanmasına hükmedilirken, kendi altsoyu üzerinde 53/1-c bendinde yer alan güvenlik tedbirinin koşullu salıverilme tarihine kadar, 53/1-a, b, d, e bentlerindeki güvenlik tedbirlerinin ise mahkum olunan cezanın infazının tamamlanıncaya kadar hükmedileceğinin gözetilmeksizin, TCK'nın 53/1-c maddesindeki haklardan şartla tahliye tarihine kadar yoksun bırakılmasına karar verilmesi,
+2) Sanığın adli sicil kaydında bulunan Isparta 1. Sulh Ceza Mahkemesi'nin 2008/768 Esas 2008/969 Karar sayılı ilamı ile hükmolunan 5 ay hapis cezasının, 2 ay 15 gün kamu hizmetinden temizlik işleri işinde çalıştırılması tedbirine çevrilmesine ilişkin 20/10/2008 tarihinde kesinleşen ilamın tedbirden ibaret olması nedeniyle tekerrüre esas oluşturmayacağı, tekerrüre esas alınabilmesi için, sanığın tedbire uymaması nedeniyle cezanın aynen veya kısmen infazına karar verilmesini gerektiği, dosya kapsamından bu husus anlaşılamadığından, buna ilişkin araştırılma yapılmak ve sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmaycağının değerlendirilmesi gerekirken, eksik incelemeyle 5237 sayılı TCK'nın 58/6-7 maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 23.11.2012 tarihinde oybirliğiyle karar verildi.
