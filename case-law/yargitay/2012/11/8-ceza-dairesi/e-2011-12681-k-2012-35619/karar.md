@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2011/12681 E. , 2012/35619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Sanık ...'de ele geçirilen 5 adet tabanca ile sanık ...'ta ele geçen tabancanın, 25.03.2010 tarihli Kayseri Kriminal Polis Laboratuvarı Müdürlüğü ekspertiz raporuna göre ''ses-gaz fişekleri ve aynı çaptaki özel nitelikli ateşli silah ve fişeklerini attıkları, namluları içerisinde gaz ayırıcı parçalarının mevcut olduğu, ancak bu parçaların daire şeklinde delikli yapıda olması nedeniyle mermi çekirdeği niteliği taşıyan ve ucunda kurşun bulunan ateşli bir silah fişeği niteliği kazanmış çapına uygun özel şekil ve nitelikteki fişekleri atmaya elverişli oldukları, mekanik aksamlarında, özellikle namlu içerisinde ve ortasında boşluk bulunan gaz ayırıcı parçaları gibi teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emare görülmediği” belirtilmekle, tabancaların marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model üretim yılı itibariyle bu silahların üretim şemaları getirtilip üretim izin şemaları ile birlikte dosyalar kül halinde Adli Tıp Kurumuna gönderilerek silahlarda orjinal üretim sonrası mermi geçişine imkan tanıyacak tadilat yapılıp yapılmadığı ve silahların bu halleriyle 6136 sayılı Yasa kapsamında yasak silahlardan olup olmadığına dair rapor aldırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 23.11.2012 gününde oybirliğiyle karar verildi.
