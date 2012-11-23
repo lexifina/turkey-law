@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7040 E. , 2012/13220 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+KARAR
+
+Davacı ... Yönetimi, ... Köyünde orman kadastrosunun 3402 sayılı Kanunun 4. maddesi hükmüne göre yapıldığını, 151 ada 2 parsel sayılı taşınmazların orman sayılan yerlerden olduğunu belirterek ... aleyhine dava açmıştır. Mahkemece husumet yanlış yöneltildiğinden davanın reddine ve dava konusu parselin tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Mahkemece davacı idare tarafından dava dışı ve kadastro tespitinde hak sahibi olmayan davalı aleyhine dava açılmış olduğu gerekçesi ile husumet yokluğu nedeniyle davanın reddine karar verilmiş ise de; mahkemenin kabulü dosya kapsamına uygun bulunmamaktadır. Nitekim karar tarihinden sonra yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Tarafta iradi değişiklik başlıklı" 124. maddesi 1. fıkrasında "Bir davada taraf değişikliğinin ancak karşı tarafın açık rızası ile mümkün olabileceği" belirtiltikten sonra aynı maddenin 3. fıkrasında "Maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebinin, karşı tarafın rızası aranmaksızın hâkim tarafından kabul edileceğine" değinilmiştir. Somut olayda, davacı idare 151 ada 2 parsele yönelik askı ilan süresi içersinde dava açmış, dava dilekçesinde davalı olarak tespit maliki olmayan ... oğlu ...'ı göstermiştir. Davacı ... Yönetimi, dava konusu ettiği parseli doğru göstermesine karşın tespit malikinde yanılgıya düşmüştür.
+O halde, 6100 sayılı HMK'nın 124/3. maddesi gereğince; mahkemece davacı idareye tesbit malikini davaya dahil etmesi için süre verilip, yargılamaya devam olunarak işin esası hakkında hüküm kurulması gerekirken, ... olduğu şekilde hüküm kurulması isabetsizdir. Davacı ... Yönetiminin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile usul ve yasaya aykırı hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 23/11/2012 günü oy birliği ile karar verildi.
