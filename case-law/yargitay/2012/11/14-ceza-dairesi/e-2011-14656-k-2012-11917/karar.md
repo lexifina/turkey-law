@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14656 E. , 2012/11917 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ..., ..., ..., ..., ... ve ...'un yapılan yargılamaları sonunda; kasten yaralama kişiyi hürriyetinden yoksun kılma suçunun unsuru kabul edilerek bu suçtan mahkûmiyetlerine dair Şişli 1. Asliye Ceza Mahkemesinden verilen 13.05.2008 gün ve 2006/605 Esas, 2008/498 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmün katılan vekiline tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair belge bulunmadığından varsa eklenmesi, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesiyle, verildiği takdirde temyiz dilekçesinin içerisine konmasından sonra iade edilmek üzere, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 gün ve 233 sayılı kararı ile Şişli ilçesi adli teşkilatı kapatıldığından, dosyanın İstanbul 14. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.11.2012 tarihinde oybirliğiyle karar verildi.
