@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/8183 E. , 2012/20235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya kapsamı ile uyap üzerinden yapılan incelemede motorlu araç trafik tescil belgelerinin aracın muayenesi bölümünde sahtecilik yapmak suçlarından cezalandırılmaları istemi ile hakkında kamu davası açılan sanığın, benzer suçlardan birçok dosyada daha yargılamasının bulunduğu, suça konu tescil belgelerinde araç sahipleri lehine sahte muayene işlemlerini yapmak için ilgililerle ayrı ayrı görüşüp anlaşarak gerçekleştirdiği sahtecilik eylemleri arasında, ayrıntıları Yargıtay Ceza Genel Kurulunun 12.11.2002 gün 209/379 sayılı kararında açıklandığı üzere subjektif bir bağlantı bulunmadığı gibi sanığın her defasında bir planın parçası olarak değil, aksine yenilenen kasıtla bu eylemleri gerçekleştirmesi nedeniyle bir suç işleme kararından sözedilemeyeceği cihetle, eylemlerinin birbirinden ayrı ve bağımsız suçları oluşturduğundan, tebliğnamedeki aksi düşünceye iştirak edilmemiş, tekerrüre esas sabıkası nedeniyle sanık hakkında 5237 sayılı TCK'nun 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmaması isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.11.2012 gününde oybirliğiyle karar verildi.
