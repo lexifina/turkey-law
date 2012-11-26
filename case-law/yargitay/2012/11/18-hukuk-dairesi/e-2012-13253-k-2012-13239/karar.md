@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/13253 E. , 2012/13239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 22.maddesine dayalı olarak kamulaştırılan malın davacı adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin bir önceki geri çevirme kararında; kamulaştırma evrakının dava konusu taşınmazın bütün maliklerine tebliğ için notere verilip verilmediğinin, tapu maliklerince aynı taşınmazla ilgili daha önce açılmış bir dava olup olmadığının, kamulaştırılan taşınmazın kıymet takdir komisyonu tarafından belirlenip bankaya idarece depo edilen bedelinin davacı tarafından çekilip çekilmediğinin, çekilmiş ise iade edilip edilmediğinin ve buna ilişkin bilgi ve belgelerin ilgili idareden sorulması istendiği halde; davalı idare vekilince dosyaya sunulan 13.07.2012 tarihli yazıda, depo edilen paranın hak sahiplerine ödenip ödenmediğine ve kamulaştırma evrakının tapu maliklerine tebliğ edilip edilmediğine ilişkin bilgi ve belgelerin kurum nezdinde bulunmadığı, ... Büyükşehir Belediyesi Başkanlığı'nda olduğu belirtilmesine rağmen, söz konusu bilgi ve belgeler getirtilmeden dosyanın dairemize gönderildiği anlaşılmıştır.
+Bu nedenle dava konusu taşınmazın tüm maliklerine kamulaştırma evrakının tebliğ için notere verilip verilmediğinin, tapu maliklerince dava konusu taşınmazla ilgili daha önce açılmış bir dava olup olmadığının, kıymet takdir komisyonu tarafından belirlenip bankaya idarece depo edilen bedelin davacı tarafından çekilip çekilmediğinin, çekilmiş ise iade edilip edilmediğinin ve buna ilişkin bilgi ve belgelerin ... İli Büyükşehir Belediyesi Başkanlığı'ndan sorularak alınacak cevap yazılarının dosyaya konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2012 gününde oybirliğiyle karar verildi.
