@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13116 E. , 2012/11955 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın yapılan yargılanması sırasında; Susurluk Sulh Ceza Mahkemesiyle Gebze 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Susurluk Sulh Ceza Mahkemesinin 13/07/2012 gün ve 2012/148 E. 2012/245 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
