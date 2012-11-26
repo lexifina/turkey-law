@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/4363 E. , 2012/20284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Sanıkların CMK.nun 223/2-e maddesi gereğince ayrı ayrı beraatlerine ilişkin
+
+Katılanlar ile sanık ... arasında Demir Plastik San. Tic. A.Ş. sebebi ile ortaklık ilişkisi bulunduğu, sanık ...' in şirket genel müdürü iken genel kurul kararı ile görevine son verildikten sonra anılan şirkete ait 0 532 ... 60, 0 532 ... 22 ve 0532 ... 06 numaralı telefon hatlarını sanık ... adına devrettiğine ilişkin evrakı düzenlediği ve sanık ...'in de bu belgeyi bilerek kullandığının iddia olunması karşısında, 05.05.2006 tarihinde yapılan olağanüstü genel kurul toplantısında alınan karara istinaden katılanlar ile şirket hissedarı ...'in 3 yıllığına şirketi temsil ve ilzama yetkili kılındığı ve buna ilişkin kararın 17.5.2006 günlü Ticaret Sicil Gazetesinde yayınlanmasından sonra sanık ...'in anılan şirkete ait üç adet telefon hattını 17.06.2005 tarihli imza sirkülerine istinaden 25.5.2006 tarihinde diğer sanık ...'e devretmesi biçiminde gerçekleşen eylemlerinin özel belgede sahtecilik suçunu oluşturacağı ve sanıkların bu hatların gerçekte sanık ...'e ait olduğu yönündeki savunmalarına göre TCK'nun 211. maddesinin uygulanıp uygulanmayacağının da tartışılması suretiyle hüküm kurulması gerektiği, gözetilmeden, eylem hukuki uyuşmazlık kabul edilerek sanıkların beraatlerine karar verilmesi,
+Yasaya aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.11.2012 gününde oybirliğiyle karar verildi.
