@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13124 E. , 2012/11976 K.
+
+"İçtihat Metni"Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Vezirköprü Ağır Ceza Mahkemesiyle Vezirköprü Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Vezirköprü Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vezirköprü Asliye Ceza Mahkemesinin 13/03/2012 gün ve 2011/26 E. 2012/51 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
