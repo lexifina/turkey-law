@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13271 E. , 2012/11971 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Van 2. Ağır Ceza Mahkemesiyle Gürpınar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gürpınar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 07/02/2012 gün ve 2010/287 E. 2012/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
