@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13099 E. , 2012/11947 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Bergama Ağır Ceza Mahkemesiyle Kınık Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kınık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 08/03/2012 gün ve 2012/29 E. 2012/59 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
