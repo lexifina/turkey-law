@@ -1,0 +1,18 @@
+8. Hukuk Dairesi 2012/209 E. , 2012/11166 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ile Hazine aralarındaki tapu iptali ve tescil davasının kabulüne dair Divriği Sulh Hukuk Mahkemesinden verilen 26.05.2011 gün ve 220/169 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Davacı dava dilekçesinde, 171 ada 103 parselin kadastro çalışmalarında Hazine adına kaydedildiğini, söz konusu yerin kendisine babasından kaldığını beyan ederek bu parselin tapusunun iptali ile kendi adına tescile karar verilmesi talebinde bulunmuştur.
+Davalı Hazine temsilcisi davanın reddini istemiştir.
+Mahkemece kazandırıcı zamanaşımı yolu ile iktisap koşullarının gerçekleştiğinden bahisle davanın kabulüne karar verilmiştir.
+Hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava konusu 103 parsel, kadastro çalışmasında Devletin hüküm ve tasarrufu altında bulunan ve ekonomik yarar sağlaması mümkün olan yerlen olduğu ve kimsenin mülkiyet iddiasında bulunmadığı sebebiyle, hali arazi niteliğiyle Hazine adına tespit ve tescil edilmiştir. Davacı, mirasen intikal, taksim, imar-ihya ve kazandırıcı zamanaşımı zilyetlik hukuki nedenlerine dayanarak tapu siciline tescil isteğinde bulunmuştur. Böyle bir yerin emek ve masraf sarfı suretiyle imar-ihya işlemlerinin tamamlanarak tarıma elverişli hale getirilmesini müteakip, kazanmayı sağlayacak zilyetlik süresinin geçmesi suretiyle 3402 sayılı Kadastro Kanununun 14 ve 17. maddeleri hükümlerine göre kazanılması mümkündür.
+Bir arazinin kullanım süresi ve niteliği ile üzerinde imar-ihya işlemlerinin tamamlandığı tarihi en iyi belirleme yöntemi hava fotoğraflarıdır. Hava fotoğraflarının en az iki ayrı zamana ilişkin olması gerekir. Bu konuda sağlıklı bir yargıya ulaşmak için; kadastro tespit tarihinden 20-30 yıl öncesine ait (1977-1987 arası) stereoskopik hava fotoğraflarının dosyada yer almış olması ve bu fotoğrafların stereoskopla incelenmesi gerekir. Stereoskopik çift hava fotoğrafı, bir stereoskop altında incelendiğinde arazinin üç boyutlu görülmesi, taşınmazın çekim tarihindeki sınırlarının ve niteliğinin belirlenebilmesi, bu yolla ekilemeyen bakir alanların net bir biçimde tespitinin yapılabilmesi mümkündür. Mahkemece uyuşmazlığın çözüme kavuşturulabilmesi için gerekli bulunan hava fotoğraflarından yararlanılmamıştır.
+Hal böyle olunca, mahkemece yapılacak iş; ziraat mühendisi, kadastro fen elemanı, jeodezi veya fotogrametri uzmanı harita mühendisinden oluşacak üç kişilik uzman bilirkişi kurulu aracılığıyla belirtilen tarihlerde çekilmiş stereoskopik çift hava fotoğraflarının getirtilip stereoskop aletiyle yukarıdaki açıklamalar doğrultusunda inceleme yaptırılarak; öncelikle çekişme konusu taşınmaz hava fotoğrafında gösterilmeli, daha sonra bu yerin önceki ve şimdiki niteliğinin, imar-ihyaya en erken ne zaman başlanıldığının ve tamamlandığının, arazinin ekonomik amacına uygun olarak tarımsal amaçlı zilyetliğine ne zaman başlanıldığının belirlenmesine çalışılması gerekir. Tanık ve yerel bilirkişi ifadeleri de bilimsel esaslara göre hazırlanan bu uzman bilirkişi raporlarıyla denetlenmeli, daha sonra iddia ve savunma çerçevesinde değerlendirilme yapılarak karar verilmelidir. Eksik incelemeyle karar verilemez.
+Davalı Hazine temsilcisinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile hükmün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla HUMK.nun 428. maddesi uyarınca BOZULMASINA, HUMK.nun 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna
+26.11.2012 tarihinde oybirliğiyle karar verildi.
