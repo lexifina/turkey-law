@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13176 E. , 2012/12042 K.
+
+"İçtihat Metni"Silahla kasten yaralama, korku, kaygı veya panik yaratabilecek tarzda ateş etme ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Finike Asliye Ceza Mahkemesiyle Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Finike Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 11/07/2012 gün ve 2012/137 E. 2012/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
