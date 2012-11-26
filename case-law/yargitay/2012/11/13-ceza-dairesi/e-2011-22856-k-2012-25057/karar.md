@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/22856 E. , 2012/25057 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+...
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 168. maddesinin suçun tamamlanmasından sonra gerçekleşen etkin pişmanlık durumunda uygulanabileceği, olay tarihinde sanıkların eyleminin teşebbüs aşamasında kaldığı anlaşılmakla etkin pişmanlık hükmünden yararlanamayakları gözetilmeyerek yazılı şekilde hüküm kurulması, karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Sanıklar hakkında 5237 sayılı TCK'nın 168. maddesinin uygulanması nedeniyle ceza 2 yılın altına düşmüş ve hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, 5728 sayılı Yasanın geçici madde: 1/1. fıkrası yollamasıyla, aynı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nın 231/5-14. maddesindeki hükmün açıklanmasının geri bırakılması müessesesinin uygulanabilirlik sınırları içerisine girmiş ise de; sanıkların sabit kabul edilen eyleminin asıl cezası ''1 yıl 8 ay 7 gün'' olmayıp, ''3 yıl 4 ay 15 gün'' olduğundan ve aksi hal sanıkların; önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmalarını sağlayacak, sanıklara daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacağından, hükmolunması gereken ceza miktarı itibariyle, 5271 sayılı CMK’nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına olanak bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ...,... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 26.11.2012 tarihinde oybirliği ile karar verildi.
