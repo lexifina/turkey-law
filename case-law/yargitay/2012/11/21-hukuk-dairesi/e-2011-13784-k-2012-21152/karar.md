@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2011/13784 E. , 2012/21152 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan ... vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere göre, davalı ...’ın tüm, davacı ...’in aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, 131.283,32 TL maddi tazminat ve 15.000,00 TL manevi tazminatın kaza tarihi olan 03.11.2001 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; iş kazası sonucu davacının sürekli iş göremezlik oranının % 100 olduğu ve yardıma muhtaç durumda olduğunun belirtildiği, SGK Teftiş Kurulu Başkanlığı tarafından olayın iş kazası olduğunun tespit edildiği, olayın meydana gelmesinde, davacı işçinin % 20, davalı ...’nin % 50, davalı ...’ın % 20, dava dışı işyeri şantiye şefinin % 5, dava dışı işyeri teknik elamanının% 5 oranında kusurlu bulundukları, hesap bilirkişisi tarafından düzenlenen raporda davacının maddi zararları ve bakıcı giderleri toplamının 383.034,38 TL olduğunun tespit edildiği anlaşılmaktadır.
+Mahkemece, hesap bilirkişisi tarafından tespit edilen maddi zarar ve bakıcı giderleri toplamından oluşan miktardan Borçlar Kanunu’nun 43. ve 44. maddeleri gereğince hakkaniyet indirimi yapıldıktan sonra, kurumca bağlanan gelirin en son peşin sermaye değeri ve geçici iş göremezlik ödeneği tenzil edilerek sonuca gidilmiştir.
+Davanın bu yönüyle yasal dayanağını, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanununu oluşturmaktadır. Kanunun 55. maddesinde, “ Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır. Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri ile ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez. Hesaplanan tazminat, miktar esas alınarak hakkaniyet düşüncesi ile artırılamaz veya azaltılamaz.”hükmüne yer verilmiştir. Öte yandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır”. 6098 sayılı Kanunun 55. maddesi de kamu düzenine ilişkin emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Yukarıda açıklanan ilkeler doğrultusunda, yardıma muhtaç durumda olan kazalı sigortalı için hesap edilen bakıcı giderlerinden, kazalının birinci derece yakınlarının da kendisine bakma yükümlülüğü olduğu, hayatın olağan akışına göre yaşamının bir döneminde yakınlarının yardımından faydalanacağı, bu nedenlerle bakıcı giderlerine ilişkin zarar miktarından hakkaniyet indirimi yapılabilmesi mümkün ise de, sigortalının sürekli iş göremezliği nedeniyle hesaplanan maddi zararlarından hakkaniyet indirimi yapılabilmesi mümkün değildir. Mahkemece bu maddi ve hukuki olgular dikkate alınmadan bilirkişi hesap raporunda tespit edilen maddi zarar ve bakıcı giderlerine ilişkin zararların tamamının toplamı üzerinden hakkaniyet indirimi yapılarak hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı tarafın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden davacıya iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalı ...'a yükletilmesine,
+
+26.11.2012 gününde oybirliğiyle karar verildi.
