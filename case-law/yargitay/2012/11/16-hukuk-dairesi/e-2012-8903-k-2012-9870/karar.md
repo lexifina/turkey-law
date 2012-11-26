@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8903 E. , 2012/9870 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Mehmet Akif Ersoy Mahallesi çalışma alanında bulunan dava konusu 136 ada 2 parsel sayılı 567,83 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ...'ın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi kullanımında olduğunu ancak beyanlar hanesine soyadının yanlış yazıldığını belirterek beyanlar hanesindeki ... soyadının düzeltilerek adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Yargılama sırasında Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde geçen taşınmazın kullanıcısının ... olan soyadının ...olarak düzeltilmesine ve bu şekilde taşınmazın tapu kaydına şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.11.2012 gününde oybirliği ile karar verildi.
