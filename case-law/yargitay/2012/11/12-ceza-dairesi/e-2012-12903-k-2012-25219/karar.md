@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/12903 E. , 2012/25219 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 4, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık için CMK'nın 150/3. maddesi uyarınca zorunlu müdafi olarak atanan Av. ... ve sanığın yokluğunda 19.01.2009 tarihinde verilen hüküm, sanık müdafinin sekreteri olduğu belirtilen ...isimli şahsa 04.03.2009 tarihinde tebliğ edilmiş olup, sanık müdafinin 31.08.2009 tarihli dilekçe ile infazın durdurularak kararın yeniden tebliğini talep etmiş olması üzerine, mahkemenin yaptırdığı kolluk araştırması üzerine düzenlenen tutanakta ...isimli şahsın tebliğ tarihi itibari ile sanık müdafinin yanında çalışmadığının bildirilmesi üzerine mahkemenin 02.09.2009 tarihli kararı ile tebliğin Tebliğat Kanuna aykırı olarak yapıldığının kabulu ile infazın durudurulmasına karar verilerek,dosya temyiz incelemesi için gönderilmiş ise de sanık müdafinin 07.09.2009 havale tarihli dilekçesinde 01.04.2008 tarihinden itibaren askere gittiğini, zorunlu müdafi olarak katıldığı dava dosyalarına konulmak üzere askerlik hizmeti dolayısıyla müdafiliğinin bittiğine dair dilekçeler verdiğini, bu dava dosyası için de dilekçe verdiğini ancak dosyaya konulmadığını, kendisinin duruşma tututanaklarında zorunlu müdafi olarak gösterildiğini belirtmiş olması karışısında, sanık müdafinin belirttiği bu hususun diğer dava dosyaları ve barodan araştırılılması için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26 /11/2012 tarihinde oybirliğiyle karar verildi.
