@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13193 E. , 2012/11965 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Sinop Ağır Ceza Mahkemesiyle Gerze Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sinop Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/07/2012 gün ve 2012/166 Degişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerze Asliye Ceza Mahkemesinin 12/06/2012 gün ve 2012/94 E. 2012/164 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
