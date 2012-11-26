@@ -1,0 +1,5 @@
+(Kapatılan)22. Hukuk Dairesi 2012/6225 E. , 2012/26336 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davalılardan ..... Gıda Tek. San. ve Tic. Ltd. şirketine dava dilekçesinin adresten taşınma sebebiyle tebliğ edilemediği, adresinin tespiti için Ticaret Sicil Müdürlüğüne müzekkere yazıldığı, müzekkereye cevap verilmediği halde davacı vekilinin bildirdiği adrese tebligat gönderildiği, işyerinin kapanması sebebiyle tebligatın geri döndüğü, yeniden 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebligat yapıldığı ve bu şekilde taraf teşkilin sağlandığı anlaşılmaktadır. Ayrıca gerekçeli kararında bu adrese yine 7201 sayılı Kanun'un 35. maddesine göre tebliğ edilmiş olduğu dikkate alınarak öncelikle davalı şirketin ticaret sicil müdürlüğündeki kayıtlı adresinin tespit edilerek dava dilekçesinde belirtilen adres ile aynı adres olması halinde gerekçeli kararın bu adrese 7201 sayılı Kanun'un 35. maddesine göre tebliğ edilerek tebliğ parçasının mevcut dosya arasına alınarak gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2012 günü oybirliği ile karar verildi.
