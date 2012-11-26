@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13357 E. , 2012/12007 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma ve üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kaynarca Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaynarca Asliye Ceza Mahkemesinin 19/09/2007 gün ve 2007/118 E. 2007/108 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
