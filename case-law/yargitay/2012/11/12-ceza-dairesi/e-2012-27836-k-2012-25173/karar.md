@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/27836 E. , 2012/25173 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 455/2, 59, 2918 sayılı Kanunun 118/5. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında asliye ceza mahkemesince verilen mahkumiyet kararının bozulmasından sonra 5237 sayılı TCK'nın 85/2 maddesi nedeniyle görevsizlik kararı verildiği, sanığın ağır ceza mahkemesince savunmasının alınması için yakalama kararı çıkartılarak, sanığın yakalama kararı ve görevsizlik kararına karşı Şişli 4. Sulh Ceza Mahkemesince savunmasının tespitinden sonra ağır ceza mahkemesince yeniden savunmasının alınmadığı anlaşılmış ise de, görevsizlik kararının kanun değişikliği nedeniyle verilip, daha önce asliye ceza mahkemesince savunmasının tespit edildiği, bozmanında sanık lehine olduğu anlaşılmakla bu husus bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme ile karar verildiğine, 647 sayılı Kanunun 4-6. maddelerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak;
+09.10.2001 tarihli ilk hükmün sanık müdafii tarafından temyiz edilmiş olması sebebiyle, ilk hükümden sonra yapılan yargılama giderlerinin sanığa yüklenemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan aynı maddenin verdiği yetkiye istinaden hüküm fıkrasındaki yargılama giderlerine ilişkin kısımdan, bozma sonrası yapılan yargılama gideri düşülerek “sanığın sebebiyet verdiği 101,05 TL yargılama giderinin sanıktan alınarak hazineye gelir kaydına” denilmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26.11.2012 tarihinde oybirliğiyle karar verildi.
