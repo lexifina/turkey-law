@@ -1,0 +1,19 @@
+(Kapatılan)17. Hukuk Dairesi 2012/8774 E. , 2012/13015 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı borçlu ...aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını davalı çocuklarına satışına ilişkin tasarrufun iptalini talep ve dava etmiştir.
+Davalı ... davanın reddini savunmuştur.
+Diğer davalı borçlu usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemiştir.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... ve davacı vekili tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı ....’nin ...’ın çocukları olmasına İİK'nın 278/III-1 maddesinde bu derece akrabalar arasında yapılan tasarrufların bağışlama hükmünde sayıldığının ve iptale tabi olduğunun öngörülmesine buna ilaveten davalı ..., ...’nin, babaları olan borçlu ....’ın alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket
+ettiğini bilebilecek kişilerden olması nedeniyle de tasarrufun iptali gerekeceğine (İİK. 280/II) ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin temyiz itirazlarının reddi gerekir.
+2- Davacı vekilinin temyiz itirazlarına gelince, tasarrufun iptali davalarında tarifeye göre hesaplanacak vekalet ücretinin takip konusu alacak miktarı ile tasarruf konusu taşınmazların tasarruf tarihindeki değerlerinden hangisi az ise o değer üzerinden belirlenmesi gerekir. Dava konusu olayda taşınmazların tasarruf tarihindeki değerleri alacak miktarından daha fazladır. Bu durumda karar ve ilam harcının takip konusu alacak miktarı üzerinden hesaplanması gerekirken yazılı şekilde hesap yapılması doğru görülmemiştir. Ayrıca Mahkemece yargılama sırasında konulan ihtiyati haczin hüküm kesinleşinceye kadar devamına karar verilmiş ise de tasarrufun iptali davalarında dava kabulle sonuçlandığı takdirde, alacaklı tarafından başlatılacak bir icra takibi olmayacağı, İİK'nun 281/2 maddesi uyarınca uygulanan ihtiyati haczin tasarrufun iptali davasının kabulü ile kesin hacze dönüşeceği ve davacı alacaklının verilen ilamı icra dosyasına ibrazı ile cebri icra işlemine devam edileceği gözetilmeden mahkemece ihtiyati haczin kararın kesinleştiği tarihle sınırlandırması isabetli değildir. Buna ilaveten tasarrufun iptali davalarında tarifeye göre hesaplanacak karar ve ilam harcının da takip konusu alacak miktarı ile tasarruf konusu taşınmazların tasarruf tarihindeki değerlerinden hangisi az ise o değer üzerinden belirlenmesi gerektiği halde yazılı olduğu gibi harç belirlenmesi de yanlıştır.
+Ne var ki bu hususlar yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın HKM’nın 370/2 (HUMK’nun 438/7) fıkrası uyarınca düzeltilerek onanması gerekir.
+SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının “2-Dava konusu taşınmaz üzerindeki ihtiyati haczin karar kesinleşinceye kadar devamına.” şeklindeki bendinin tamamen çıkarılmasına, 2 nolu bendinde yer alan ”1.114,60” rakamlarının çıkarılarak yerine “1.648,24” rakamlarının yazılmasına, ilaveten 4 numaralı bendinde yer alan “1.000,00”
+rakamlarının çıkarılarak yerine “3.557,00” rakamlarının yazılmasına ve hükmün bu hali ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine, 26.11.2012 gününde oybirliğiyle karar verildi.
