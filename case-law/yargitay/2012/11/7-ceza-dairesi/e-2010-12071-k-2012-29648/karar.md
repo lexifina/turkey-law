@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/12071 E. , 2012/29648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 sayılı kanuna muhalefet
+HÜKÜM : Sanık ...`nın beraatine ve Sanık ...`ın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hakkında beraat kararı verilen sanık ... 'nın temyiz itirazları, 5187 sayılı Yasanın 18/2.maddesi gereğince diğer sanık ... hakkında verilen adli para cezasının ödenmesinden müteselsilen sorumlu tutulmasına dair karara yönelik kabul edilerek, sanıkların temyizleri üzerine yapılan incelemede;
+5187 sayılı Basın Kanununun 26/1. maddesine göre, basılmış eserler yoluyla işlenen veya bu kanunda öngörülen diğer suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay içinde açılması gerekir. Anılan maddenin 2.fıkrasına göre dava açma süresinin başlangıcı, eserin Cumhuriyet Başsavcılığına teslim edildiği tarih, teslim edilmemişse öğrenildiği tarihtir. Şayet teslim edilmişse bu tarihin dava açma süresinin başlangıcına esas alınacağı, gazete nüshasının usulünce teslim edilmediğinin anlaşılması ve Cumhuriyet Başsavcılığının bu suçu daha önce öğrendiğine ilişkin bir delilin de bulunamaması halinde, suçun en geç şikayet dilekçesinin verildiği tarihte öğrenildiği ve CMK.nun 175.maddesi uyarınca kamu davasının da iddianamenin kabulüyle açılmış olacağından anılan yasada öngörülen 2 aylık hak düşürücü dava açma süresinin bu tarihe göre belirlenmesi gerekir.
+Buna göre, dava konusu düzeltme ve cevap metninin yer aldığı gazete nüshasının 29.03.2007 havale tarihli şikayet dilekçesi ekinde Cumhuriyet Başsavcılığına teslim edildiği, dava açma süresinin bu tarihten itibaren başlamasına karşın 26.12.2007 tarihli iddianame ile sanıklar hakkında kamu davasının açıldığı nazara alınıp, buna göre fiilin öğrenilmesinden itibaren iki aylık hak düşürücü sürenin geçtiği ve kovuşturma şartının gerçekleşmediği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin BOZULMASINA, 26.11.2012 gününde oybirliğiyle karar verildi.
