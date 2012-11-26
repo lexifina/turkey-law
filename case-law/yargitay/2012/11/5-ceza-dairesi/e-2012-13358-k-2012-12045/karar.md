@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13358 E. , 2012/12045 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, edimin ifasına fesat karıştırma, 2863 sayılı Yasaya muhalefet, hırsızlık, rüşvet ve genel güvenliğin kasten tehlikeye sokulması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 1. Ağır Ceza Mahkemesiyle İzmir 10. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesinin 31/03/2011 gün ve 2009/24 E. 2011/61 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
