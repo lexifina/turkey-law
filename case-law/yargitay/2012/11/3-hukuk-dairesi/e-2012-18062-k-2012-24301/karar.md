@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2012/18062 E. , 2012/24301 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 32.342,33 TL alacağın, tahsili için başlatılan takibe vaki itirazın iptali ile icra inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davacı vekili ile bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Tebligat Kanununun 35. maddesine göre; Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+Somut olayda ise; mahkeme ilamının tebliği için davalı ...’a çıkartılan tebligat, adresinden ayrıldığı ve yeni adresinin tesbit edilemediği belirtilerek bila tebliğ iade edilmiş, bunun üzerine davalının adres kayıt sisteminde yerleşim yerinin bulunup bulunmadığı araştırılmadan, eski adresine Tebligat Kanununun 35. maddesi gereğince tebligat yapılmıştır.Bundan ayrı; davalılar ... ve ...’a karşı tarafın temyiz dilekçesinin tebliğ edilmediği anlaşılmaktadır.Ayrıca; dava dosyasında bulunması gereken, mirasbırakan Bilal Savaş’a ait veraset ilamı ile yine taraflar arasında görülen ... Asliye Hukuk Mahkemesinin 2007/17 E. sayılı dosyasına rastlanılamamıştır.
+Bu nedenle;
+1- Davalı ...’ın adres kayıt sisteminde yerleşim yeri adresinin bulunup bulunmadığı araştırılarak; yeni adresinin tesbit edilmesi halinde mahkeme ilamı ile karşı tarafın temyiz dilekçesinin bu adrese tebliğ edilerek temyiz süresinin beklenilmesi, aksi halde ise durumun tutanakla belirlenerek başkaca işlem yapılmaması,
+2- Karşı tarafın temyiz dilekçesinin, davalılar ... ve ...’a tebliğ edilerek temyiz süresi beklenilmesi,
+3- Tarafların mirasbırakanı ...’a ait veraset ilamı ile ... Asliye Hukuk Mahkemesinin 2007/17 E. sayılı dava dosyasının (Dosyanın gönderilmesi imkanı yok ise onaylı suretinin) bu dosyaya konulması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2012 gününde oybirliğiyle karar verildi.
