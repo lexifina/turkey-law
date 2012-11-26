@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/4001 E. , 2012/9894 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Gökçetoprak Köyü çalışma alanında bulunan 108 ada 94, 99, 102, 104, 106, 107, 108, 109 ve 111 parsel sayılı 14946.55, 15596.42, 14624.65, 26632.73, 10326.51, 9871.78, 19248.73, 7600.20 ve 17727.49 metrekare yüzölçümündeki taşınmazlardan bir bütün halinde vergi kaydında kayıtlı bulunmaları nedeniyle Toprak Tevzi Komisyonunca 2358 ve 2359 parseller altında zilyetlerine bırakılan yerlerden oldukları belirtilerek, irsen intikal, ifraz, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle 108 ada 94, 108 sayılı parseller ..., 108 ada 99, 107 ve 109 sayılı parseller ..., 108 ada 102, 106 ve 111 sayılı parseller ... 108 ada 104 sayılı parsel ... adlarına tespit edilmiştir. Davacı Hazine, taşınmazların adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu parsellerin tespit gibi tesciline karar verilmiş; hüküm, Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.11.2012 gününde oybirliği ile karar verildi.
