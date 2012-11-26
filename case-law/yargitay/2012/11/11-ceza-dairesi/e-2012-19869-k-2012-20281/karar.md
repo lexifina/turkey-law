@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/19869 E. , 2012/20281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 sayılı TCK nun 345/1, 62, 647 sayılı kanunun 4 ve 6 . maddelerinin uygulanması ile 2.700.00 TL Adli para cezası ile cezalandırılmasına ve bu cezanın ertelenmesine dair.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan ve sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın, katılanın da kurucu ortaklarından olduğu...ve Hayvancılık AŞ'nin yönetim kurulu başkanı olduğu, 31.12.2003 tarihli şirket karar defterinin ikinci paragrafında kendisinin şirket adına her türlü sözleşmeyi imzalamaya, senet vermeye, almaya ve gayrimenkulü kiraya vermeye tek başına yetkili kılındığına dair şirket karar defterinde sahtecilik yaptığı, bu karara istinaden 13.05.2004 tarihinde Aydın 1. Noterliğinden şirket adına 08242 yevmiye numaralı imza sirküleri tanzim ettirerek 24.05.2004 tarihli ticaret sicili gazetesinde ilan ettirdiği anlaşılmakla eylemde kullanılan imza sirkülerinin Noterlik Kanunu’nun 82. maddesi hükmü gereği kanunen sahteliği ispat edilmedikçe geçerli belgelerden olması karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 342/2, 80. (5237 sayılı TCK'nun 204/1-3, 43, 53.) maddelerine uygun suçu oluşturduğu gözetilmeden, yazılı şekilde uygulama yapılarak eksik ceza tayini,
+Yasaya aykırı, katılan ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.11.2012 gününde oybirliği ile karar verildi.
