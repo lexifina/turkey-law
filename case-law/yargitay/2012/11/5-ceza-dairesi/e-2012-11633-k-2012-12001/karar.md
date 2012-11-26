@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11633 E. , 2012/12001 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Burhaniye Asliye Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye Asliye Ceza Mahkemesinin 20/03/2012 gün ve 2011/136 E. 2012/180 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
