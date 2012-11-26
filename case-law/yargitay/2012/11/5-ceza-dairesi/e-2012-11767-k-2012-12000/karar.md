@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/11767 E. , 2012/12000 K.
+
+"İçtihat Metni"Gümrük kapısı harici mal ithali suçundan sanık ...'nun yapılan yargılanması sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Hatay 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hakimler ve Savcılar Yüksek Kurulunun kararı ile kaçakçılık suçlarına bakmakla görevli Hatay 1. Ağır Ceza Mahkemesince itirazın değerlendirilerek karara bağlanmış olması nedeniyle itirazın kabulüne dair kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 16/11/2011 gün ve 2006/679 E. 2011/674 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
