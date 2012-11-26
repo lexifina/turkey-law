@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7035 E. , 2012/9919 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Bakioğlu Köyü 135 ada 1 parsel sayılı, 5.542,85 metrekare yüzölçümündeki taşınmaz davalı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar ..., ... aleyhine Sulh Hukuk Mahkemesinde açılan men'i müdahale davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda çekişmeli taşınmazın hükme dayanak yapılan fen bilirkişisi raporunda (a) harfi ile gösterilen 1.149,89 metrekare yüzölçümündeki bölümünün ..., (b) harfi ile gösterilen 2.102,78 metrekare yüzölçümündeki bölümünün 1/3'er payla ..., ..., ... ve (c) harfi ile gösterilen 2.290,17 metrekarelik bölümünün ise ... adına tesciline, men'i müdehale talebinin reddine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.11.2012 gününde oybirliği ile karar verildi.
