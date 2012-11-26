@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12422 E. , 2012/11962 K.
+
+"İçtihat Metni"Kasten yaralama, konut dokunulmazlığını ihlal, hakaret ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Denizli 2. Ağır Ceza Mahkemesiyle Denizli 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 7. Sulh Ceza Mahkemesinin 24/04/2012 gün ve 2010/1099 E. 2012/340 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
