@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11770 E. , 2012/12009 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; ... 10. Asliye Ceza Mahkemesiyle Sakarya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 29/02/2012 gün ve 2012/120 E. 2012/80 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/11/2012 tarihinde oybirliğiyle karar verildi.
