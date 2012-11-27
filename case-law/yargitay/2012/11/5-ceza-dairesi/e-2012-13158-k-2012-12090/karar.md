@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13158 E. , 2012/12090 K.
+
+"İçtihat Metni"Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçundan sanık ...'in yapılan yargılanması sırasında; Malatya 3. Sulh Ceza Mahkemesiyle Malatya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Malatya 3. Sulh Ceza Mahkemesi ile Malatya 2. Asliye Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
