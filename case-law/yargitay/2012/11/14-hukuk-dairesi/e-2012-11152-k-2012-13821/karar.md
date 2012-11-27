@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2012/11152 E. , 2012/13821 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 10.11.2008 gününde verilen dilekçe ile geçit hakkı tesisi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.03.2012 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Davacı, 361 parsel numaralı taşınmazının genel yol ile bağlantısının bulunmadığını belirterek, davalılara ait 363 ve 364 parsel numaralı taşınmazlar üzerinden geçit hakkı kurulmasını talep etmiştir.
+Mahkemece, 22.04.2010 tarihli fen bilirkişi raporunun ekindeki krokide gösterildiği şekilde 361 parsel yararına, 364 parsel numaralı taşınmaz üzerinden (C) harfi ile gösterilen 8,66 m2’lik, 363 parsel numaralı taşınmaz üzerinden de 111,63 m2’lik (A) harfi ve 46,83 m2’lik (B) harfi ile gösterilen kısımlardan geçit hakkı tesisine dair verilen karar; Dairemizce “Zorunlu geçit hakkının genel yola kadar kesintisiz kurulması şart olup, genel yol ile bağlantısı bulunmayan, paftasında dere ve sonrasında tescil harici kısma bağlantı sağlanarak davalı parsellerden geçit tesisi ile kesintisizlik ilkesi ihlal edilmiştir” gerekçesi ile bozulmuştur.
+Mahkemece bozmaya uyularak Orman İşletme Müdürlüğü'ne yazılan yazı doğrultusunda, krokide genel yola bağlantı sağlayan yolun mevcut kullanım şekli ile halk tarafından kullanılmasında bir sakınca bulunmadığı gerekçesiyle davanın kabulüne karar verilmiş, hükmü davalı ... vekili temyiz etmiştir.
+Bozma ilamımızda da belirtildiği gibi zorunlu geçit hakkının genel yola kadar kesintisiz kurulması şart olup mahkemece Dairemizin bozma ilamına aykırı olarak genel yol ile bağlantısı bulunmayan, paftasında dere ve sonrasında tescil harici kısma bağlantı sağlanarak davalı parsellerden geçit tesisi ile kesintisizlik ilkesine aykırı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 27.11.2012 gününde oybirliği ile karar verildi.
