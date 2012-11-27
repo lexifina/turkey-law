@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2422 E. , 2012/8463 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 113 ada 40 parsel sayılı 1.199,78 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak 3402 sayılı Yasa'nın 16/A maddesine göre tarla niteliği ile davalı Yünlüce Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ... ..., vergi kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 27.11.2012 gününde oybirliği ile karar verildi.
