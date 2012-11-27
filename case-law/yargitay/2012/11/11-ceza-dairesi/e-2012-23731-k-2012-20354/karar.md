@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/23731 E. , 2012/20354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet etmek
+HÜKÜM : Beraat
+
+Sanığın yokluğunda verilen 17.04.2007 gün ve 2005/71 esas, 2007/95 sayılı kararın 7201 sayılı Tebligat Kanunun 35. maddesi uyarınca 23.07.2007 tarihinde yapılan tebliğ işleminin daha önce adli mercilerce bu adrese yapılan tebligatın usulüne uygun olmaması ve bu adresin işlem tarihi itibari ile yürürlükteki hali ile 7201 sayılı Tebligat Kanunun 35/son maddesi kapsamında sayılan adreslerden bulunmaması karşısında geçersiz olduğu; mahkemenin bu kararının diğer sanık ... müdafiince temyizi üzerine dairemizce hükmün yalnız bu sanık yönünden 05.07.2010 tarihinde bozulduğu halde, sanık ... hakkında da yargılamaya devam edilerek 22.02.2011 tarih ve 2010/290 esas ve 2011/49 sayılı karar ile beraatine karar verildiği ve bu hükmün de 14.12.2006 havale tarihli dilekçe ile vekillikten istifa eden Avukat ...'ye tebliğ edilip onun tarafından temyiz edildiği anlaşılmakla, verilen bu karar hukuki değerden yoksun olup yok hükmünde olduğundan sanık müdafiinin bu karara yönelik temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 17.04.2007 günlü, ilk kararın tebliğ işlemlerinin mahallinde takdir ve ifası için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.11.2012 gününde oybirliğiyle karar verildi.
