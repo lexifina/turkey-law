@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13213 E. , 2012/12081 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'nın itirazının incelenmesi sırasında, Ankara 2. Ağır Ceza Mahkemesiyle Sincan 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Ankara 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Sincan 2. Sulh Ceza Mahkemesinin 10/10/2011 gün ve 2011/988 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
