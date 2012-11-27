@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/9202 E. , 2012/13113 K.
+
+"İçtihat Metni"Davacı ... ile davalı ..., ..., ...Sigorta A.Ş arasındaki dava hakkında ....Asliye Hukuk Mahkemesinden verilen 19.3.2010 gün ve 2003/1323 E-2010/57 K sayılı hüküm Dairenin 15.02.2011 gün ve 2010/10615-2011/1191 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili ile davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00'er TL para cezasının davacılar ve davalı Belediyeden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 5,70 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına, aşağıda dökümü yazılı 5,70 TL kalan red harcının karar düzeltme isteyen davalı ...'ndan alınmasına 27.11.2012 tarihinde oybirliğiyle karar verildi.
