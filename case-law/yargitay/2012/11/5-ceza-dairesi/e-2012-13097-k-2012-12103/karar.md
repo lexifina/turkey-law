@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13097 E. , 2012/12103 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ...'nün yapılan yargılanması sırasında; Çorlu 2. Sulh Ceza Mahkemesiyle Küçükçekmece 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 2. Sulh Ceza Mahkemesi yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 7. Sulh Ceza Mahkemesinin 14/04/2011 gün ve 2011/352 E. 2011/47 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
