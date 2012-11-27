@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/14310 E. , 2012/35183 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus yol ile icra takibine başlandığı, örnek 10 nolu ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak, takip konusu senedin kambiyo senedi vasfında olmadığını ileri sürerek takibin iptalini istediği anlaşılmıştır. Başvuru bu hali ile İİK.nun 170/a maddesine dayalı şikayet niteliğindedir.
+İİK.nun 18/3. maddesi hükmü "aksine hüküm bulunmayan hallerde icra mahkemesi şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılması uygun görüldüğü takdirde ilgilileri en yakın zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir" hükmünü içermektedir. Mahkemece, bu yasal düzenlemeye rağmen, borçlunun İİK.nun 170/a maddesi kapsamındaki şikayeti yönünden HMK.nun 150. maddesi uygulanarak "dosyanın işlemden kaldırılması" ve ikinci aşama olarak da, "davanın açılmamış sayılmasına" karar verilmesi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/11/2012 gününde oybirliğiyle karar verildi.
