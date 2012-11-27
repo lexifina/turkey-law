@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/6122 E. , 2012/10041 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Gümüşsuyu Mahallesi çalışma alanında bulunan 1854 ada 13 parsel sayılı 464,17 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki üç katlı kargir binanın 30 yıldan beri Kasım kızı ...'ın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacılar, çekişmeli parselin ortak muristen kaldığını belirterek, murisin altı mirasçısı adına zilyetlik şerhi verilmesi talebiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davacıların, davaları hakkında Mahkemenin 2010/1219 Esas sayılı dosyasında karar verildiği, davanın konusu kalmadığı anlaşıldığından hüküm kurulmasına yer olmadığına karar verilmiş; hüküm, davalı ... adına Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.11.2012 gününde oybirliği ile karar verildi.
