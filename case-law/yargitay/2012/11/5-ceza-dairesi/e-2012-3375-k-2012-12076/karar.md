@@ -1,0 +1,17 @@
+5. Ceza Dairesi 2012/3375 E. , 2012/12076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mahkemenin oluş ve kabul ile ilgili gerekçesi yeterli görülmekle tebliğnamede yer alan 2 no'lu bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 61/9. maddesinde belirtilen “adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da, hapis cezasının üst sınırından fazla olamaz.” şeklindeki düzenlemenin 19/12/2006 tarihinde 5560 sayılı Kanunla yürürlüğe girdiği, bu tarihten önceki seçimlik cezalarda temel adli para cezasının alt sınırının 5237 sayılı TCK'nın 52/1. maddesi uyarınca 5 gün olduğu gözetilmeden ve yeterli teşdit gerekçesi gösterilmeksizin temel cezanın 180 gün karşılığı adli para cezası olarak belirlenerek CMK'nın 230/1-c ve 232/6. maddelerine aykırı davranılması,
+CMK'nın 231/6. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için;
+a) Sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması,
+b) Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işleyemeyeceği hususunda kanaate varılması,
+c) Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi,
+Koşullarının öngörülmesi karşısında; yasa maddesinde belirtilen bu hususların irdelenip gerekçelendirilmesi suretiyle, hükmün açıklanmasının geri bırakılıp bırakılmayacağı konusunun takdir edilmesi gerekirken, sabıkasız olan sanığın inkarından ve nedamet göstermemiş olduğundan bahisle yetersiz ve yazılı gerekçeyle CMK'nın 231. maddesinin uygulanmaması,
+Kanuna aykırı, sanık müdafiin itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27/11/2012 tarihinde oybirliğiyle karar verildi.
