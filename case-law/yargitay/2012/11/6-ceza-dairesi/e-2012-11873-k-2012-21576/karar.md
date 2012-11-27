@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/11873 E. , 2012/21576 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi( CMK.250. maddesi ile görevli)
+SUÇ : Yağma,yağmaya teşebbüs, yaralama, suç örgütü kurmak ve yönetmek, suç örgütüne üye olmak, 6136 sayılı Yasaya muhalefet, tehdit, mala zarar verme, görevli memura hakaret ve direnme, genel güvenliğin kasten tehlikeye sokulması, kişiyi hürriyetinden yoksun kılma, suç eşyasını satın almak
+HÜKÜM : Kısmen Mahkumiyet, Kısmen Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+03.03.2008, 02.06.2008 ve 15.10.2008 günlü oturumlarda yakınanlar ..., ... , ... , ..., ... ile ...'in davaya katılan, mevcut vekaletnamelere göre Av. ...'ın ise katılanlar vekili olarak kabulüne karar verildiği, katılanlar ve vekillerinin yokluklarında verilen 11.02.2011 günlü hükmün adı geçen katılanlar vekiline tebliğine ilişkin belgeye dosyada rastlanılmadığının anlaşılması karşısında, varsa tebliğ belgesinin dosyaya eklenmesi, aksi halde belirtilen hükmün adı geçen katılanlar vekiline usulüne uygun biçimde tebliğ edilerek sunarsa temyiz dilekçesi ile bu konuda ve ayrıca sanık ha Çakıcı savunmanı sanık hakkında suç işlemek amacıyla kurulan örgüte üye olmak, yağma, yağmaya teşebbüs, tehdit, kişiyi hürriyetinden yoksun kılma, hakaret, mala zarar verme, genel güvenliği tehlikeye sokmak ve suça konu eşyayı bilerek kabul etmek suçlarından verilen hükümleri 17.02.2011 havale günlü dilekçesi ile yasal süresinde temyiz ettiği, ancak tebliğnamede sanık ... savunmanının temyizine yönelik görüş bildirmediğide anlaşıldığından, adı geçen sanık savunmanının temyizi konusunda görüş bildiren ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
