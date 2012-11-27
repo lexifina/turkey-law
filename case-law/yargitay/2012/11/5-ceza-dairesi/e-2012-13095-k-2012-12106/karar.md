@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13095 E. , 2012/12106 K.
+
+"İçtihat Metni"Bilişim sistemlerini kullanmak suretiyle hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; Antalya 10. Asliye Ceza Mahkemesiyle Balıkesir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Asliye Ceza Mahkemesinin 04/04/2012 gün ve 2012/31 E. 2012/314 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
