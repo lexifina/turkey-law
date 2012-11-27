@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13104 E. , 2012/12100 K.
+
+"İçtihat Metni"Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; Mersin 2. Çocuk Mahkemesiyle Mersin 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Çocuk Mahkemesinin 10/07/2012 gün ve 2012/466 E. 2012/472 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
