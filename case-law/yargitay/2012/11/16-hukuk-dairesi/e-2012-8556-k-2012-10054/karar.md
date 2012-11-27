@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8556 E. , 2012/10054 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Akşemsettin Mahallesi çalışma alanında bulunan 153 ada 2 parsel sayılı 348,09 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı, çekişmeli parselin vergilerini ödediğini, taşınmazın kendisine ait olduğunu iddia ederek dava açmış, çekişmeli taşınmazın zilyedi olduğundan adına tespitini talep etmiştir. Mahkemece yapılan yargılama sonunda dava konusu taşınmaz olan Akşemsettin Mah. 153 ada 2 nolu parselin tespitte olduğu gibi Hazine adına tapuya tesciline, davanın kabulü ile davalı parsel olan Akşemsettin Mah. 153 ada 2 nolu parselde kayıtlı taşınmazın tapu kaydının beyanlar hanesine ''İş bu taşınmaz bahçe olarak 2009 yılından beri Süleyman'dan olma ...'nin fiili kullanımındadır'' şeklinde şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.11.2012 gününde oybirliği ile karar verildi.
