@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13070 E. , 2012/12110 K.
+
+"İçtihat Metni"Transit rejimi kurallarına aykırılık (mülga) suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hatay 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 17/11/2011 gün ve 2011/974 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 17/10/2011 gün ve 2006/303 E. 2011/574 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
