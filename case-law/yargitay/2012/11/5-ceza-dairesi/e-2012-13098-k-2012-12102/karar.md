@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13098 E. , 2012/12102 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ...'nın yapılan yargılanması sırasında; Sincan 1. Ağır Ceza Mahkemesiyle Sincan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 1. Asliye Ceza Mahkemesinin 12/06/2012 gün ve 2012/443 E. 2012/492 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
