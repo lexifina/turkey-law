@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2012/9963 E. , 2012/13860 K.
+
+"İçtihat Metni"
+MAHKEMESİ : TUZLA 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 01/03/2012
+NUMARASI : 2010/711-2012/90
+
+Yanlar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+Dava muris muvazaası hukuksal nedenine dayalı tapu iptali isteğine ilişkindir.
+Mahkemece temlik işleminin muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Bilindiği üzere; tapu kaydına dayanılarak açılan bir iptal davasında, ayrıca tescil isteğinde bulunulmamış olması iptal davasının reddi için başlı başına bir sebep teşkil etmez. Bu durumda mahkemece yapılacak iş, iptal isteminin tescili kapsamadığı gözetilerek davacıya, ayrıca tescil davası açması için imkan tanımak ve dava açılması halinde her iki dava birleştirilerek karara bağlanmaktan ibarettir. Değişik anlatımla sadece iptal davasının kabulüne ve tapunun iptaline karar verilmesi, tapulu bir taşınmazın sicil dışı (kayıtsız) kalması sonucunu doğurur ki, böyle bir uygulama, devletin bütün taşınmazların hukuki ve geometrik durumlarını belirleyerek sicile bağlama yolunda benimsediği-dolu pafta sistemi –genel ilke ile bağdaşmaz. Ne varki, davacı iptal değil, sadece tescil isteğinde bulunmuş ise Yargıtayın yerleşmiş ve kurallaşmış uygulamalarına göre, tescil isteği tapu sicilinde mevcut eski kaydın iptali isteğini de kapsadığı gözetilerek davacının ayrıca tapu kaydının iptalini de dava etmesine gerek yoktur. (YHGK 11.11.1983 Tarih, 981/8-80 Esas, 983/1162 Sayılı Kararı.)
+Somut olayda yukarıda değinilen biçimde açılmış bir tescil davası bulunmamaktadır. O halde davacı tarafa tescil davası açması için önel verilmesi açtığı taktirde eldeki dava ile birleştirilmesi ondan sonra işin esasının incelenmesi gerekirken yazılı şekilde hüküm kurulması doğru değildir.
+Kabule göre de istek olmadığı halde pay oranında iptal ve tescil yerine tüm mirasçılar adına tescil sonucunu doğuracak biçimde hüküm kurulması doğru olmadığı gibi doğru sicil oluşturma ilkesine aykırı olarak TMK'nun 28. maddesi uyarınca ölmekle kişiliği son bulan muris adına tescil kararı verilmesi de isabetsizdir. Davalı tarafın bu yöne değinen temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 27.11.2012 tarihinde oybirliğiyle karar verildi.
