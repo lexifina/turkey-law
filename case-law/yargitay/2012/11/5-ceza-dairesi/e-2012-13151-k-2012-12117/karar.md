@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13151 E. , 2012/12117 K.
+
+"İçtihat Metni"Kaçakçılık, suç işlemek amacıyla örgüt kurma ve vergi usul kanununa muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Nevşehir 1. Asliye Ceza Mahkemesiyle Nevşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Nevşehir Ağır Ceza Mahkemesinin itiraz üzerine verdiği 03/10/2012 gün ve 2012/1443 Değişik İş sayılı Kararının zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan içelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nevşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 1. Asliye Ceza Mahkemesinin 19/09/2012 gün ve 2012/542 E. 2012/431 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
