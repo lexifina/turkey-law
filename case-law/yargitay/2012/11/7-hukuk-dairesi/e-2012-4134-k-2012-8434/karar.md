@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4134 E. , 2012/8434 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, elektrik aboneliğinin kesilmemesi yönündeki muarazanın giderilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, Müşteri Hizmetleri Yönetmeliği'nin bağlantı gücünde değişiklik yapılması başlıklı 9. maddesi'nde " mesken aboneleri dışında kalan müşterilerin, kendilerine ait tesislerdeki bağlantı gücünün yüzde yirmiden daha fazla artması halinde, tadilat projesiyle birlikte yedi iş günü içerisinde dağıtım lisansı sahibi tüzel kişiye başvurması gerektiğine" dair hüküm gözönünde bulundurulduğunda mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 27.11.2012 gününde oybirliği ile karar verildi.
