@@ -1,0 +1,17 @@
+(Kapatılan)22. Hukuk Dairesi 2012/7150 E. , 2012/26663 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, yıllık izin ücreti, asgari geçim indirimi, ücret alacağının ödetilmesine karar verilmesini istemiştir. Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ..... İnşaat ve Turizm Ltd. Şti.'ne ait iş yerinde diğer davalı ..... İş İnşaat Ticaret Ltd. Şti. işçisi olarak 10.01.2007 -05.01.2010 tarihleri arasında çalıştığını, aylık net ücretinin 2.000,00 TL olduğunu, Sosyal Güvenlik Kurumuna primlerinin gerçek ücreti üzerinden yatırılmaması sebebiyle iş sözleşmesini 4857 sayılı İş Kanunu'nun 24/II-e maddesi gereğince feshettiğini ileri sürerek, kıdem tazminatı ile bir kısım işçilik alacaklarının tahsilini istemiştir.
+Davalı ..... İnşaat ve Turizm Ltd. Şti. vekili, davacı ile müvekkili arasında iş sözleşmesi bulunmadığını, davacının diğer davalı şirketin işçisi olduğunu savunarak davanını husumet yokluğu sebebi ile reddine karar verilmesini talep etmiştir
+Davalı ...... İş İnşaat Ticaret Ltd. Şti. vekili, davacının iş sözleşmesinin devamsızlık haklı sebebine dayanılarak feshedildiğini, hak kazandığı işçilik alacaklarının eksiksiz ödendiğini savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davacının iş sözleşmesini fesihte haklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davacı ve davalılar vekilleri temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların tüm, davacının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacının hak kazandığı ücret alacağı 1.288,69 TL, yıllık izin ücret alacağı ise 466,66 TL olmasına rağmen, hatalı şeklinde her iki alacak miktarı toplanmak sureti ile 1.755,35 TL ücret alacağına hükmedilmesi ve davacının ücret alacağı yönünden 4857 sayılı Kanun'un 34. maddesi gereğince en yüksek mevduat faizi uygulanması gerekirken, bu alacağa kanuni faiz yürütülmesi hatalı olup bozma sebebi ise de bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Hüküm fıkrasının B bendinde yazılı "1.755,35 TL ücret ve 249,75 TL asgari geçim indirimi alacağının davalı .... İnşaat Ltd. Şti.'den tahsili ile davacıya verilmesine, kabul edilen miktara 14.01.2010 tarihinden itibaren yasal faiz uygulanmasına, "sözcüklerinin hükümden çıkartılarak, yerine" 1.288,69 TL ücret alacağının temerrüt tarihi olan 14.01.2010 tarihinden itibaren işleyecek mevduata uygulanan en yüksek banka faizi ile 466,66 TL yıllık izin ücret alacağının ve 249,75 TL asgari geçim indirimi alacağının temerrüt tarihi olan 14.01.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...... İnşaat Ltd. Şti.'den alınarak davacıya verilmesine" yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 27.11.2012 gününde oy birliği ile karar verildi.
