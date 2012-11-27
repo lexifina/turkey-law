@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/13801 E. , 2012/12035 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Karşıyaka 4. Asliye Ceza Mahkemesinden verilen 19.10.2007 gün ve 2007/469 Esas, 2007/865 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının müştekinin ifadesi alınmadan eksik incelemeyle hüküm kurulduğuna ilişkin temyiz istemi 1412 sayılı CMUK.nın 309. maddesi (5271 sayılı CMK.nın 290. maddesi) kapsamında kalmadığından hükmü temyize ... bulunduğu belirlenerek yapılan incelemede;
+Olayın tek görgü tanığı durumunda bulunan müştekinin tebligata elverişli adresi etkin biçimde araştırılıp saptanarak duruşmaya getirtilip tanık sıfatıyla dinlenilmesi, kanıtları sorulup varsa toplanması, bulunamaması halinde ise eski ifadesinin okunulması ile yetinilip tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 27.11.2012 tarihinde oybirliğiyle karar verildi.
