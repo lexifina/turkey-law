@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/6117 E. , 2012/10000 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Bayrambey Köyü çalışma alanında bulunan 109 ada 16 parsel sayılı 5705,87 m2 yüzölçümündeki taşınmaz tapu kaydı, bağış ve taksim nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., irsen intikale dayanarak taşınmazın miras payı oranında adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava konusu taşınmazın tespite esas alınan tapu kaydı kapsamında kaldığı, kayıt maliklerinden ... tarafından, aralarında davalı ile davacının babası...'in de bulunduğu kişilere tapu dışı yolla bağışlandığı, daha sonra taşınmaz malikleri arasında yapılan paylaşma sonucunda davacının babası...'e kaldığı, Hüseyin tarafından 1960'lı yılların sonunda davalıya satılıp zilyetliğinin devredildiği toplanıp değerlendirilen delillerle belirlenmiştir. Her ne kadar davacı 1998 yılında taşınmazı davalıdan satın aldığını ileri sürmüşse de dosya kapsamına göre bu iddiasını kanıtlayamamıştır. Hal böyle olunca Mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.11.2012 gününde oybirliğiyle karar verildi.
