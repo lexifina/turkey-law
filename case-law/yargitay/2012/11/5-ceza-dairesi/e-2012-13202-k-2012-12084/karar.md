@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/13202 E. , 2012/12084 K.
+
+"İçtihat Metni"Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Salihli 1. Asliye Ceza Mahkemesiyle Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Salihli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 03/08/2012 gün ve 2012/1137 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 1. Asliye Ceza Mahkemesinin 24/07/2012 gün ve 2012/421 E. 2012/392 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
