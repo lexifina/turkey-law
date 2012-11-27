@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13110 E. , 2012/12099 K.
+
+"İçtihat Metni"Kanun dışı yakalama veya tutuklama nedeniyle tazminat istemine ilişkin davanın yapılan yargılanması sırasında; Siverek Ağır Ceza Mahkemesiyle İstanbul 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Siverek Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. Ağır Ceza Mahkemesinin 03/04/2012 gün ve 2011/312 E. 2012/109 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
