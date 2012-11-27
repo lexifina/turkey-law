@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/17393 E. , 2012/34982 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş ve örnek 10 numaralı ödeme emri 18.05.2006 tarihinde borçluya tebliğ edilmiştir.
+Borçlu 13.02.2012 tarihinde icra mahkemesine başvurarak, takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleştiğini ileri sürmüş, mahkemece istem yerinde görülerek icranın geri bırakılmasına karar verilmiştir.
+İİK'nun 71/2. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 33/a-1. maddesi gereğince, takibin kesinleşmesinden sonraki dönemde borcun zamanaşımına uğradığının belirlenmesi halinde mahkemece icranın geri bırakılmasına karar verilir.
+T.T.K.'nun 720/2.maddesi gereğince, çekin süresinde muhatap bankaya ibraz edildiğinin, "ibraz günü de gösterilmek suretiyle" çekin üzerine yazılmış olan tarihli bir beyanla tespiti gerekir. Aksi takdirde alacaklı müracaat hakkını kaybeder. Somut olayda takip dayanağı belgede ibraz tarihi bulunmadığından, alacaklı, TTK'nun 708 ve 720. maddeleri uyarınca müracaat hakkını yitirmiştir. Bu durumda, kambiyo senedi vasfını taşımayan adi havale niteliğindeki belgeye istinaden başlatılıp kesinleşen takipte, İİK'nun 71/2. maddesi gereğince takibin kesinleşmesinden sonraki dönemde işleyecek zamanaşımı süresi TTK'nun 726. maddesine göre hesaplanamaz. Olayda uygulanması gereken Borçlar Kanunu'nun 125. maddesinde belirtilen 10 yıllık zamanaşımı süresi olup, takipte bu sürenin dolmadığı ve dolayısıyla zamanaşımının gerçekleşmediği anlaşılmaktadır.
+O halde mahkemece istemin reddi gerekirken kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/11/2012 gününde oybirliğiyle karar verildi.Başkan
