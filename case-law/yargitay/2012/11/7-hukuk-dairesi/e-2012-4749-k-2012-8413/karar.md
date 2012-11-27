@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4749 E. , 2012/8413 K.
+
+"İçtihat Metni" Temyiz istemi Yargıtay 15. Hukuk Dairesi’nin 09.03.2009 tarih 2008/1996-1304 E.K. sayılı bozma ilamı üzerine verilen hükme ilişkin olup, taraflar arasındaki uyuşmazlık kat karşılığı inşaat sözleşmesinden kaynaklanmaktadır.
+Hal böyle olunca, duruşmada belirlenen davanın niteliği, tarafların sıfatı, temyize konu hükmün kapsam ve gerekçesi dikkate alındığında 2797 sayılı Yargıtay Kanunu ve Başkanlar Kurulu kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (23).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla, temyiz inceleme yerinin belirlenmesi için dosyanın YARGITAY HUKUK DAİRELERİ BAŞKANLAR KURULU’NA SUNULMASINA, 27.11.2012 gününde oybirliği ile karar verildi.
