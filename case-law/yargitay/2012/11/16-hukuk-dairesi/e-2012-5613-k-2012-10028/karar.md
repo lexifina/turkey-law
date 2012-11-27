@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5613 E. , 2012/10028 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Hisarçandır Köyü çalışma alanında bulunan 331 ada 2 parsel sayılı 4950,70 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmazın tamamının eylemli ormana dönüştüğü şerhi verilerek, çalılık niteliği ile Hazine adına tespit edilmiştir. Davacı, çekişmeli taşınmazın, fiili kullanımında bulunduğu iddiasına dayanarak lehine zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davacının davasının kabulüne çekişmeli taşınmazın niteliğinin tarla olarak düzeltilmesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve davacının fiili kullanımında olduğu şerhi verilerek Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.11.2012 gününde oybirliği ile karar verildi.
