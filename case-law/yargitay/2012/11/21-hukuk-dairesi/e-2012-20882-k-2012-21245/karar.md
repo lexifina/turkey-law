@@ -1,0 +1,12 @@
+(Kapatılan)21. Hukuk Dairesi 2012/20882 E. , 2012/21245 K.
+
+"İçtihat Metni"
+
+Davacı, ... Vek. Av. ... ve davalı Kurum Vek. Av. ... aralarındaki tespit davası hakkında Yozgat İş Mahkemesince verilen 3.1.2012 gün ve 2011/543 E. - 2012/2 K. sayılı kararın Onanmasına ilişkin Dairemizin 17.4.2012 gün ve 2012/4823 - 6403 sayılı ilamına karşı davalı vekili tarafından süresi içinde maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+K A R A R
+
+Davalı vekili, Dairemizin 17.4.2012 gün ve 2012/4823 Esas, 2012/6403 Karar sayılı "Davacının 5.1.1988 – 22.4.2008 tarihinde kesintisiz 1479 sayılı Kanun uyarınca sigortalı olduğu hükmün infazında dikkate alınacağı" şeklindeki açıklamalı onama kararında maddi yanılgı olduğu gerekçesi ile Dairemiz kararının düzeltilmesini istemiştir.
+İş Mahkemesi kararlarına karşı karar düzeltme yoluna başvurulması mümkün bulunmamasına karşın maddi hataya dayalı kararların düzeltilmesi Dairemizin yerleşmiş uygulamalarındandır.
+Somut olayda; davacının Bağ-Kur sigortalılığına dayanak teşkil eden vergi kaydının 14.11.2008 tarihinde sona erdiği, tarım Bağ-Kur sigortalılığının 15.11.2008 tarihinde başladığı, buna göre; "davacının 5.1.1988 – 14.11.2008 tarihleri arasında 1479 sayılı Kanun uyarınca kesintisiz sigortalı olduğu hükmün infazında dikkate alınacağı" ibaresinin maddi hata sonucu "davacının 5.1.1988 – 22.4.2008 tarihinde 1479 sayılı Kanun uyarınca kesintisiz sigortalı olduğu hükmün infazında dikkate alınacağı" şeklinde yazıldığı anlaşılmış olmakla maddi hattanın giderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 17.4.2012 gün ve 2012/4823 Esas, 2012/6403 Karar sayılı onama kararının kaldırılmasına;
+Yozgat İş Mahkemesince verilen 3.1.2012 gün ve 2011/543 E. - 2012/2 K. sayılı Kararın hüküm fıkrasının; "1-DAVANIN KABULÜ İLE; davacının 01/08/1988-25/04/2000, 31/08/2000-01/05/2008 ve 14/11/2008-22/04/2011 tarihleri arasındaki sürede 1479 Sayılı Yasaya tabi Esnaf Bağ-Kur sigortalısı olduğunun TESBİTİNE, davalı kurumun sataşmasının bu şekilde giderilmesine," şeklindeki 1. bendinin tümüyle silinerek yerine; "1-DAVANIN KABULÜ İLE; davacının 5.1.1988 – 14.11.2008 tarihleri arasında 1479 sayılı Kanuna tabi Esnaf Bağ-Kur sigortalısı olduğunun TESBİTİNE, davalı kurumun sataşmasının bu şekilde giderilmesine," rakam, tarih ve sözcüklerinin eklenmesine ve hükmün bu düzeltilmiş şekliyle ONANMASINA, 27.11.2012 gününde oybirliğiyle karar verildi.
