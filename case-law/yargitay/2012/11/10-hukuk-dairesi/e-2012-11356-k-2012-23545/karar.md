@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/11356 E. , 2012/23545 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... İnşaat Müteahhitliği Tic. Ltd.Şti. adına Av. ... 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında Polatlı İş (Müstemir Yetkili) Mahkemesinden verilen 01.02.2012 günlü ve 193/14 sayılı hükmün, davacı ile davalılar SGK Başkanlığı ve ... İnşaat Müteahhitliği Tic.Ltd.Şti avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalılardan ... İnşaat Müteahhitliği Tic.Ltd.Şti vekili olarak celselere katılan, mazeret dilekçesi, süre tutum ve temyiz dilekçeleri sunan ve gerekçeli kararın tebliğ edildiği Av. ...’ın adı geçen davalı vekili olduğunu, yine davalılardan SGK Başkanlığı vekili olarak celselere katılan, mazeret ve süre tutum dilekçeleri sunan Av. ...’in adı geçen davalı Kurum vekili olduğunu gösterir vekaletnameler veya yetki belgelerinin aslı ya da onaylı örneğinin dosyada olmadığı anlaşılmakla;
+
+Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekillere vekaletname ibrazı, aksi takdirde adı geçen davalı asillere yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, ... İnşaat Müteahhitliği Tic. Ltd. Şti ve SGK Başkanlığı’na yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan SGK Başkanlığı ve davacı vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 27.11.2012 gününde oybirliğiyle karar verildi.
