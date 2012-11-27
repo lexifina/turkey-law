@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/12494 E. , 2012/13461 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, 15.05.2011 tarihli kat malikleri kurulu kararının iptali, ısıtma sistemine verilen zararın tazmini istenilmiştir. Mahkemece davacı ... yönünden davanın reddine, diğer davacılar yönünden kabulüne karar verilmiş, hüküm bir kısım davalılar vekili Av.... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Tebligat Kanunu'nun 21. ve Tüzüğün 28. maddelerine göre yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan Tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30. maddesine göre tebliğ memuru, tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip usulünce düzenlenen ihbarnameyi gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini ve imzasını alarak bildirecektir.
+Dosyanın incelenmesinden; mahkeme kararının, davalılardan ...'ye Tebligat Yasasının 21. ve Tüzüğün 28. maddelerine aykırı olarak, durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismi ve imzası alınmadan; davalılardan ...'a ise Tebligat Yasasının 21. ve Tüzüğün 28. maddelerine aykırı olarak, durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini alarak bildirilmeden tebliğ edildiği anlaşılmaktadır. Mahkemece, adı geçen davalılara mahkeme kararının yöntemince tebliğ edilip temyiz sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.11.2012 gününde oybirliğiyle karar verildi.
