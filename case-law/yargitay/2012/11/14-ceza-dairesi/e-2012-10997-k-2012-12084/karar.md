@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/10997 E. , 2012/12084 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Küçükçekmece 3. Sulh Ceza Mahkemesinden verilen 02.03.2010 gün ve 2009/1165 Esas, 2010/456 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa verilen hapis cezasının kanunî sonucu olarak 5237 sayılı TCK.nın 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmemiş ise de; bu husus infaz aşamasında nazara alınabileceğinden ve sanığın Küçükçekmece 6. Asliye Ceza Mahkemesinin 11.04.2007 gün ve 2006/744 Esas, 2007/321 sayılı Kararı ile verilip 11.05.2007 tarihinde kesinleşen 10 ay hapis ve 375 TL para cezası ile hükümlülüğüne ilişkin ilam nedeniyle hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.11.2012 tarihinde oybirliğiyle karar verildi.
