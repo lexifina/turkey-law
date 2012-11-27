@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13189 E. , 2012/12085 K.
+
+"İçtihat Metni"2499 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 12. Asliye Ceza Mahkemesiyle İstanbul 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, CMK'nın 18/2 maddesine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 12. Asliye Ceza Mahkemesinin 23/05/2011 gün ve 2010/460 E. 2011/237 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
