@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/13997 E. , 2012/19202 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada Bakırköy 2. Asliye Ticaret Mahkemesi’nce verilen 30/09/2011 gün ve 2011/663-2011/486 sayılı kararı onayan Daire’nin 02/07/2012 gün ve 2011/14487-2012/11710 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin bir kısım ticari defter ve evrakının muhasebecisi ...'da bulunmakta iken 07.08.2011 günü gerçekleşen hırsızlık olayı sonucu çalındığını, ... tarafından Bakırköy 7. Asliye Ticaret Mahkemesi'nden çalınan ticari defter ve evrakların iptalinin istendiğini ancak anılan mahkemece aktif husumet yokluğu gerekçesiyle davanın reddine karar verildiğini, 2010 ve 2011 yılına ait işletme defteri, mal alış, genel gider ve mal satış faturalarının tamamının çalındığını ileri sürerek söz konusu ticari defter ve evrakların iptalini talep ve dava etmiştir.
+Mahkemece, toplanan kanıtlara göre, davacıya ait ticari defter ve belgelerin 07.08.2011 tarihinde hırsızlık olayı sonucunda kaybolduğu, davanın TTK'nun 68/5. maddesinde öngörülen 15 günlük süreden sonra açıldığı, bu sürenin hak düşürücü süre olduğu gerekçesiyle davanın usulden reddine dair tesis edilen karar, davacı vekilinin temyizi üzerine, Dairemizce onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 27/11/2012 tarihinde oybirliğiyle karar verildi.
