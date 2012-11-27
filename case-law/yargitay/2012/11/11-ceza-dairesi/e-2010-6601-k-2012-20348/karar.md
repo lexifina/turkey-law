@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/6601 E. , 2012/20348 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43/1, 53, 63. maddeleri gereğince 2 yıl 1 ay hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk, tutuklulukta geçen sürelerin cezadan mahsubu
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-)Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 04.10.2011 gün ve 115/197 sayılı kararında açıklandığı üzere, 5237 sayılı TCK'nun 43/1. maddesinde “değişik zamanlarda” denilmesi karşısında, sanığın sahte nüfus cüzdanı ve sahte sürücü belgesi kullanmaktan ibaret eyleminde, belgelerin farklı tarihlerde yapıldığına dair kesin delil bulunmayıp fiilin aynı anda işlendiğinin kabul edilmesi gerektiği cihetle; zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı TCK.nun 204/1. maddesindeki resmi belgede sahtecilik suçunu oluşturacağı, ancak birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun aynı Kanunun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında dikkate alınabileceği gözetilmeden, yazılı şekilde teselsül eden resmi belgede sahtecilik suçundan ceza tayini yasaya aykırı bulunmasa,
+2-)Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı CMK.nun 231 ve TCK.nun 7/2. maddeleri gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 27.11.2012 gününde oybirliğiyle karar verildi.
