@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/5295 E. , 2012/20353 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkası yerine ceza infaz kurumuna veya tutukevine girmek
+HÜKÜM : Mahkumiyet
+
+Suç tarihinden önce işlediği bir başka kasıtlı suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Mükerrir olan sanık hakkında 5237 sayılı TCK'nun 58/7. maddesi gereğince “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi ile yetinilmesi gerekirken, infazda duraksamaya, karışıklığa neden olacak ve infaz yetkisini kısıtlayacak şekilde denetimli serbestlik tedbirinin süresinin ve şeklinin belirlenmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5 ve 10. fıkralarında yer alan TCK.nun 58. maddesinin uygulanmasına ilişkin bölümlerden "uygulanmasına ve hakkında 51/6. madde gereğince cezanın infazından sonra 1 yıl süreyle denetimli serbestlik tedbiri uygulanmasına, bu süre içinde sanığın bir meslek sahibi olması amacıyla bu yönde bir eğitim programına devamına, başkaca yükümlülüğe yerolmadığına" kısımlarının çıkartılarak yerlerine "ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" cümleleri yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.11.2012 gününde oybirliği ile karar verildi.
