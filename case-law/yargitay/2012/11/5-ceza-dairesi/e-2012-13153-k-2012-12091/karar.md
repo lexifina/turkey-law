@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13153 E. , 2012/12091 K.
+
+"İçtihat Metni"5411 sayılı Kanuna muhalefet ve suç işlemek amacıyla kurulan örgüte üye olmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Erciş Ağır Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 26/04/2012 gün ve 2011/30 E. 2012/62 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/11/2012 tarihinde oybirliğiyle karar verildi.
