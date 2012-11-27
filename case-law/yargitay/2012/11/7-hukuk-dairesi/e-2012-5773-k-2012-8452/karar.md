@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5773 E. , 2012/8452 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, hükmüne uyulan Yargıtay Hukuk Genel Kurulu'nun 5.10.2011 tarih, 2011/7-442 Esas ve 2011/586 Karar sayılı bozma ilamı doğrultusunda işlem yapılıp karar verilmiş olmasına, karar verilirken bozma dışında kalarak kesinleşen yönlerin de gözönünde bulundurulmasına göre davalı ...'ın yerinde görülmeyen tüm temyiz itirazlarının reddi ile Yargıtay Hukuk Genel Kurulu'nun bozma kararına uygun bulunan hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 27.11.2012 gününde oybirliği ile karar verildi.
