@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12439 E. , 2012/12223 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Baykan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Baykan Asliye Ceza Mahkemesinin 08/05/2012 gün ve 2012/3 E. 2012/43 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
