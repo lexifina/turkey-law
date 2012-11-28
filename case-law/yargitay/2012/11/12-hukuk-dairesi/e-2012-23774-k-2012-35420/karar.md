@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/23774 E. , 2012/35420 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 16.05.2012 tarih, 1149/17272 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu hakkında genel haciz yolu ile başlatılan takipte örnek 7 ödeme emri 17.12.2010 günü tebliğ edilmiş, itiraz edilmeyen takip muteriz borçlu yönünden kesinleşmiştir. Borçlunun icra mahkemesine başvurusu 11.08.2011 tarihli ibranameye dayalı itfa itirazı olup, mahkemece takibin ilamsız takip olması nedeniyle her türlü itirazın icra dairesine yapılması gerektiği gerekçesiyle reddedilmiştir.
+Takibin kesinleşmesinden sonraki dönemde İİK'nun 71/1. maddesine dayalı itfa itirazı süresiz olarak icra mahkemesinde ileri sürülebileceğinden, mahkemece işin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçeyle istemin reddi isabetsiz olup mahkeme kararının bu nedenlerle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ :Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 16.05.2012 tarih ve 2012/1149-17272 sayılı onama ilamının kaldırılmasına, ... 2.İcra Mahkemesi'nin 24.11.2011 tarih ve 2011/977-976 sayılı kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 28/11/2012 gününde oybirliğiyle karar verildi.
