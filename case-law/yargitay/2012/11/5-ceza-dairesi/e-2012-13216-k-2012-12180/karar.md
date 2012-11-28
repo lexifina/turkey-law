@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13216 E. , 2012/12180 K.
+
+"İçtihat Metni"4708 sayılı Kanuna aykırılık, sahtecilik ve imar kirliliğine neden olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Yalova 3. Asliye Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yalova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova 3. Asliye Ceza Mahkemesinin 17/04/2012 gün ve 2011/363 E. 2012/217 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
