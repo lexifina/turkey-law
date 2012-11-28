@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13185 E. , 2012/12201 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Islahiye Asliye Ceza Mahkemesiyle Kahramanmaraş 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Islahiye Asliye Ceza Mahkemesinin 02/03/2012 gün ve 2012/228 E. 2012/430 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
