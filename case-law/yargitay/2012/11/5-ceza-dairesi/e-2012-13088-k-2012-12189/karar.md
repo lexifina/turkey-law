@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13088 E. , 2012/12189 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Göle Asliye Ceza Mahkemesiyle Ardahan Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ardahan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Göle Asliye Ceza Mahkemesinin 10/05/2012 gün ve 2011/166 E. 2012/103 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
