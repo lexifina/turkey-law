@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13359 E. , 2012/12209 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, iddianameye konu eylemlerin farklı olmasına ve dosyaların onaylı örneğinin getirtilmesi olanağına göre; davaların birlikte yürütülmesinde yarar görülmediğinden Antalya 2. Ağır Ceza Mahkemesinin 2012/80 Esas sayılı dava dosyası ile Burdur Ağır Ceza Mahkemesinin 2008/135 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
