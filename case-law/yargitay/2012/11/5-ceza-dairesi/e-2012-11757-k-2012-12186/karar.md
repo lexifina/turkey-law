@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/11757 E. , 2012/12186 K.
+
+"İçtihat Metni"Yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Uşak 1. Ağır Ceza Mahkemesiyle İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 8. Ağır (CMK'nın 250. maddesi ile görevli) Ceza Mahkemesinin 23/03/2012 gün ve 2010/153 E. 2012/44 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
