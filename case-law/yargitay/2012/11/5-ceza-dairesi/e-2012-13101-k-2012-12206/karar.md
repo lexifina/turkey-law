@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13101 E. , 2012/12206 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gerede Asliye Ceza Mahkemesiyle Tortum Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tortum Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerede Asliye Ceza Mahkemesinin 15/11/2011 gün ve 2011/259 E. 2011/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
