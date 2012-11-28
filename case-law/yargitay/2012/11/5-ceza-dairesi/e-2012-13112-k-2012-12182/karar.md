@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13112 E. , 2012/12182 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; Bakırköy 15. Ağır Ceza Mahkemesiyle Bakırköy 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Bakırköy 15. Ağır Ceza Mahkemesinin görevsizlik kararına karşı şikayetçi tarafından 01/08/2012 havale tarihli dilekçeyle itiraz edilmiş olduğu bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
