@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5193 E. , 2012/8481 K.
+
+"İçtihat Metni" 1-Dava konusu muhdesatların üzerinde bulunduğu taşınmazda paydaş olan ... ...'ün nüfus kayıt örneğinin ilgili Nüfus Müdürlüğünden getirtilmesi, ölmüş ise adı geçenin mirasçılık belgesinin taraflardan temini ile dosya içerisine konulması,
+2-Dava konusu muhdesatların üzerinde bulunduğu 3932 ada 9 parsel sayılı taşınmazın güncel tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması,
+3-Gebze Sulh Hukuk Mahkemesinin 2005/690 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.11.2012 gününde oybirliği ile karar verildi.
