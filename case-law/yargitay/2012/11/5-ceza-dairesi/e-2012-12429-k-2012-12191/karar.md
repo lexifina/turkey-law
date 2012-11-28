@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12429 E. , 2012/12191 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Pendik 4. Asliye Ceza Mahkemesiyle Kartal 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 4. Asliye Ceza Mahkemesinin 20/10/2011 gün ve 2011/677 E. 2011/110 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
