@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/10976 E. , 2012/12210 K.
+
+"İçtihat Metni"Yağma ve özel hayatın gizliliğini ihlal suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle Adana 8. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesinin 07/10/2011 gün ve 2011/217 E. 2011/213 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
