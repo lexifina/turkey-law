@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13351 E. , 2012/12177 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 3. Ağır Ceza Mahkemesiyle Adana 6. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 6. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesinin 21/09/2010 gün ve 2010/49 E. 2010/290 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
