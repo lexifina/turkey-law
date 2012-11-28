@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13168 E. , 2012/12222 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; Bakırköy 13. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 7. Asliye Ceza Mahkemesinin 09/05/2012 gün ve 2011/519 E. 2012/250 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
