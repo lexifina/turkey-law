@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13106 E. , 2012/12193 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesiyle Kahramanmaraş 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin 17/07/2012 gün ve 2012/190 E. 2012/196 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
