@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/28014 E. , 2012/20502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek ve kullanmak
+HÜKÜM : 213 sayılı VUK nun 359/b-1 , 5237 sayılı TCK nun 62 ve 53 . maddelerinin uygulanması ile 15 ay hapis cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.(dört kez)
+
+Başka bir suçtan verilip kesinleşen 2 yıl 6 ay hapis cezasının infazıyla ilgili olarak Üsküdar Cumhuriyet Başsavcılığınca düzenlenen dosya içerisindeki 12.01.2012 günlü müddetname kapsamı ve UYAP sistemi üzerinden yapılan kontrole göre, yokluğunda verilen hükmün 6099 sayılı Kanun ile değişik 7201 sayılı Kanun'un 21/2. maddesi uyarınca tebliğ edildiği 09.03.2012 tarihinde ve halen sanığın Ümraniye Kapalı Cezaevinde hükümlü olarak bulunduğu ve 7201 sayılı Kanun'un 21/2. maddesine göre yapılan tebliğ işleminin geçersiz olduğu cihetle, sanığın eski hale getirme talebiyle birlikte yaptığı temyiz isteminin öğrenme tarihine göre süresinde olduğunun kabulüyle yapılan incelemede gereği görüşüldü:
+"Sahte fatura düzenlemek" ve "sahte fatura kullanmak" suçlarının birbirinden ayrı ve bağımsız suçlar olduğu, 213 sayılı Yasanın 367. maddesi uyarınca dava şartı olan defterdarlık mütalaasının "2004-2005-2006-2007 takvim yıllarında sahte fatura düzenlemek suçlarından verildiği, sahte fatura kullanmak suçundan usulüne uygun olarak verilmiş mütalaa bulunmadığı gözetilmeden, 26.11.2007 günlü iddianameyle defterdarlık mütalaası ve eki raporlara uygun bulunmayan "2004-2005-2006-2007 takvim yıllarında fatura kullanmak" suçlarından açılan davaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.11.2012 gününde oybirliğiyle karar verildi.
