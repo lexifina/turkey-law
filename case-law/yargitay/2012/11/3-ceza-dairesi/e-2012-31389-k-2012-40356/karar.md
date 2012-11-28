@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2012/31389 E. , 2012/40356 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanık savunmanı
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık savunmanının temyiz isteğinin CMUK'un 315. maddesi uyarınca reddine ilişkin kararda usul ve yasaya aykırı bir yön bulunmadığından temyiz itirazlarının reddi ile red'de ilişkin 15.05.2012 tarih ve 2011/396 Esas -2012/138 sayılı ek kararın istem gibi ONANMASINA, 28/11/2012 gününde oybirliğiyle karar verildi
+
+.
