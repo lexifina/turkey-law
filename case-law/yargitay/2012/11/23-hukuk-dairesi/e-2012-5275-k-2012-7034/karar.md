@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/5275 E. , 2012/7034 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetvelindeki sıraya şikayet sonucunda verilen hükmün onanmasına ilişkin Dairemizin 09.07.2012 gün ve 2012/2007 Esas 2012/4757 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi birleşen dosya şikayetçisi ve asıl dosyada şikayet olunan vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Şikayetçi T. Halk Bankası AŞ. vekili, borçlunun organize sanayi bölgesindeki parsel tahsis hakkı bedeline ilişkin olarak düzenlenen sıra cetvelinde aciz vesikası düzenlenmesi ve yasal süresi içinde satış avansı yatırılmaması nedeniyle, haczi hukuki değerini yitiren davalının üst sıraya alındığını, adı geçenin bu aciz vesikasına dayalı olarak beş yıl sonra giriştiği takipteki haczinin tarihinin de kendi hacizlerinden sonra olduğunu ileri sürerek sıra cetvelinin iptalini istemiştir.
+Birleşen dosyada şikayetçi Yapı ve Kredi Bankası AŞ. vekili de, satış bedelinden ipotek tutarının düşülerek bakiye 960.000,00 TL'nin sıra cetveli yapılmak üzere dosyalarına gönderildiğini, sonrasında 89.219,00 TL tahsil harcının sehven gönderildiğinden bahisle geri istendiğini, bunun üzerine sıra cetvelinin 870.781,00 TL üzerinden yapıldığını; oysa tahsil harcının davalı alacaklıdan alınması gerektiğini, davalının alacağının limiti aşamayacağını, davalı banka harçtan muafsa tahsil harcının kesilemeyeceğini bildirerek sıra cetvelinin iptaline ve geri istenen paranın iadesiyle sıra cetvelinin 960.000,00 TL üzerinden tekrar yapılmasına karar verilmesini talep etmiştir.
+İcra Mahkemesi'nce, her iki şikayetin de kabulüne ilişkin karar, birleşen dosya şikayetçisi ve asıl dosyada şikayet olunan vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, birleşen dosya şikayetçisi ve asıl dosyada şikayet olunan vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre İİK’nun 366.maddesi ve HUMK’nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, birleşen dosya şikayetçisi ve asıl dosyada şikayet olunan vekilinin karar düzeltme isteminin REDDİNE, 43,90 TL harç ve takdiren 406,00 TL(203,00x2) para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 28.11.2012 tarihinde oybirliğiyle karar verildi.
