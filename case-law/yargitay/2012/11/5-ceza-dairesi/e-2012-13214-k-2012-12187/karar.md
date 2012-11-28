@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13214 E. , 2012/12187 K.
+
+"İçtihat Metni"Sahtecilik ve kaçakçılık suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Erbaa Asliye Ceza Mahkemesiyle Tokat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erbaa Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 23/09/2010 gün ve 2010/241 E. 2010/296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
