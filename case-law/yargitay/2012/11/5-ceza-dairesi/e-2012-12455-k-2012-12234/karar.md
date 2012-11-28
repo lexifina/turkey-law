@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12455 E. , 2012/12234 K.
+
+"İçtihat Metni"Sahtecilik ve kaçakçılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 15. Ağır Ceza Mahkemesi tarafından görevsizlik kararı verildikten sonra yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Bakırköy 15. Ağır Ceza Mahkemesi tarafından Bakırköy 1. Ağır Ceza Mahkemesine yönelik görevsizlik kararı verildiği, ancak bu mahkemeye dosyanın gönderilmeden dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/ 2012 tarihinde oybirliğiyle karar verildi.
