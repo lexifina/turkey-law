@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/8855 E. , 2012/20503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 62, 53/1. maddeleri gereğince 1 yıl 8 ay hapis cezası,hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar. güvenlik tedbiri.
+
+Sanığın duruşmadaki savunmasında, 35 N 5265 plakalı aracın kayınpederi olan ... adına ruhsatlı olduğunu ve aracı ortaklaşa kullandıklarını , suça konu araç muayane işleminin kayınpederi tarafından İzmir'de bulunan Atılım Sigorta isimli firma aracılığıyla yaptırıldığını ve sahteliğinden haberdar olmadığını belirterek suçlamayı reddetmesi, mahkemece tanık sıfatıyla dinlenen ...'nin de sanığın savunmasını doğrular mahiyette beyanda bulunarak temyiz incelemesi sırasında aynı olay nedeniyle kendisi ve Atılım Sigorta isimli firma yetkilisi...hakkında açılan kamu davası sonucunda ...'nin delil yetersizliğinden beraatine, ...'nın ise resmi belgede sahtecilik suçundan mahkumiyetine dair İzmir 17. Asliye Ceza Mahkemesi'nin 06.10.2010 gün, 2010/242-700 esas- karar sayılı ilam suretini dosyaya sunması karşısında, sanığın suça konu sahte muayene işlemini yaptırdığına veya sahteliğini bilerek kullandığına dair tanık beyanıyla da desteklenen savunmasının aksini gösterir her türlü şüpheden uzak mahkumiyetine yeterli delilin bulunmadığı ve yüklenen suçtan beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.11.2012 gününde oybirliğiyle karar verildi.
