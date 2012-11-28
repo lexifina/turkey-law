@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/13679 E. , 2012/12139 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Adana 2. Çocuk Mahkemesinden verilen 03.06.2010 gün ve 2007/680 Esas, 2010/508 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin beraat kararını vekâlet ücreti yönünden temyiz ettiği anlaşıldığından, bu hususta yapılan incelemede;
+1136 sayılı Avukatlık Kanunun 164 ve 168. maddeleri ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşılmakla hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi esas alınarak 750 TL maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.11.2012 tarihinde oybirliğiyle karar verildi.
