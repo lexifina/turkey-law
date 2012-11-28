@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11924 E. , 2012/17943 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan alacağı mallara karşılık 11.11.2010 keşide tarihli 6.000 TL.bedelli çeki davalının talebi üzerine dava dışı Bizim Market-...’yi lehtar olarak gösterip, keşide ederek davalının yetkilisine verdiğini, davalının çeki aldığı halde malları teslim etmediğini, çekte davalıdan önce ciro silsilesinde yer alan dava dışı ...’nin çekteki imzanın sahibi olmadığı yönünde Cumhuriyet Savcılığı’na ifade verdiğini, davalının çeke dayalı olarak müvekkili aleyhine icra takibi yaptığını ileri sürerek icra takibinden dolayı davalıya borçlu olunmadığının tespiti, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin kambiyo senedine dayalı olarak icra takibi yaptığını belirterek davanın reddine, % 40 tazminata karar verilmesini istemiştir.
+Mahkemece, çekte ciranta olarak gözüken dava dışı ...’nin çekle ilgisinin bulunmadığını, bilgi alma tutanağından anlaşıldığını, davalının yargılama sırasında ticari ilişkiyi kabul ettiği, davalı yetkilisinin Cumhuriyet Savcılığı’na gönderdiği faksta çekin karşılığı olarak herhangi bir ürün satışının yapılmadığını açıkladığı gerekçesiyle davanın kabulüne, davacının % 40 tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davanın kabulüne karar verilmesine rağmen davalı lehine vekalet ücretine hükmedilmesi isabetsiz ise de yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 1086 sayılı HUMK.nun 438/7.maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm, davacının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının (5) nolu bendinde yer alan “davacıdan” ibaresinin “davalıdan”, “davalıya ibaresinin “davacıya” şeklinde yazılarak hükmün bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 28.11.2012 gününde oybirliğiyle karar verildi.
