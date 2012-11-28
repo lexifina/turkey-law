@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/24909 E. , 2012/20523 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Kendisine zorunlu müdafii atandığından haberi bulunmayan sanığın öğrenme üzerine vaki temyizinin süresinde olduğu kabul edilip incelenerek gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ‘dolandırıcılık’ suçu yönünden, suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde, 'resmi belgede sahtecilik' suçu yönünden ise, 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak, gerçekleşen zamanaşımı nedeniyle, sanık hakkında 'dolandırıcılık' suçundan açılan kamu davasının 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8, 'resmi belgede sahtecilik' suçundan açılan kamu davasının ise 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 28.11.2012 gününde oybirliğiyle karar verildi.
