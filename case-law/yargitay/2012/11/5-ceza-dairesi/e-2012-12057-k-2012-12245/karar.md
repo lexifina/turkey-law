@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12057 E. , 2012/12245 K.
+
+"İçtihat Metni"Yağma ve dolandırıcılık suçlarından sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 26/01/2012 gün ve 2012/62 E. 2012/27 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
