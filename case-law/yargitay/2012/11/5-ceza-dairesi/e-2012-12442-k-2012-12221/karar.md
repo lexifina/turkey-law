@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12442 E. , 2012/12221 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Karşıyaka 6. Asliye Ceza Mahkemesiyle Nazilli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 2. Asliye Ceza Mahkemesinin 05/04/2012 gün ve 2012/175 E. 2012/352 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
