@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13090 E. , 2012/12195 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Kocaeli 1. Asliye Ceza Mahkemesiyle Bolu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Asliye Ceza Mahkemesinin 22/11/2011 gün ve 2011/620 E. 2011/530 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
