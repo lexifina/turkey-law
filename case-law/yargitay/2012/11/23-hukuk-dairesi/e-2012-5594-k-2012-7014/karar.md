@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/5594 E. , 2012/7014 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin, 2001 yılında, eşi ...dan devraldığı ve senelerdir kullandığı davalı kooperatife ait 17 numaralı dükkanın, 45 m² olarak 135.000,00 TL bedelle satılmış olmasına rağmen, gerçekte 35 m² olması nedeniyle zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu dükkanın, kooperatif inşaatlarının bitmesinden sonra 2001 yılında ortaklara teslim edilirken davacı ve davacının dükkanı devraldığı eşinin herhangi bir itirazi kayıt ileri sürmeksizin teslim aldıklarını, dükkanı 11 yıl kullandıktan sonra olması gerektiğinden küçük olduğu iddiasının zamanaşımına uğradığını savunarak, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma, tüm dosya kapsamı ve bilirkişi raporuna göre, dava konusu dükkanın kooperatif yönetim kurulunun 20.09.1993 günlü 16 sayılı kararla 45 m² olarak 135.000,00 TL bedelle davacının eşi...'a satıldığı ve yine yönetim kurulunun 25.01.2001 tarihli kararı ile dükkanın, davacının eşi ve aynı zamanda kooperatif yönetim kurulu başkanı ...'dan davacıya devrinin onaylandığı, belediyece verilen inşaat ruhsatında 55 m² olarak görülen dükkanın, kooperatifin tadilat başvurusu üzerine 35 m² olarak tadilat ruhsatı düzenlendiği, davacının dükkanı 2001 yılından beri bu şekilde kullandığı, davanın BK'nun 126/son maddesi gereği 5 yıllık zamanaşımına tabi olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere 28.11.2012 tarihinde oybirliğiyle karar verildi.
