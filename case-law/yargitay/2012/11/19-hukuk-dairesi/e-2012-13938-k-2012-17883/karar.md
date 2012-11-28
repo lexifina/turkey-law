@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2012/13938 E. , 2012/17883 K.
+
+"İçtihat Metni"Davacı SGK Başkanlığı vek.Av.... ile davalı T.C.Ziraat Bankası A.Ş.vek.Av.... aralarındaki itirazın iptali davası hakkında Ankara 14. Asliye Hukuk Mahkemesinden verilen 08.05.2012 gün ve 6-213 sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Mahkemece, davanın kabulüne ancak davalı T.C. Ziraat Bankası harçtan muaf olduğundan yatırılan harcın davacıya iadesine hükmedilmiştir. 4603 sayılı T.C. Ziraat Bankası, T. Halk Bankası A.Ş. ve T. Emlak Bankası A.Ş. hakkında Kanunda , bu bankalar aleyhine açılan davalar bakımından harç muafiyeti getirildiğine ilişkin yasal bir düzenleme bulunmadığı, 4603 sayılı Kanunun 4684 sayılı kanunla değişik geçici 4. maddesinin 2. fıkrasında getirilen harç muafiyetinin adı geçen bankalarca kredi alacaklarının tahsili amacıyla yeniden yapılandırma süreci içinde açılmış veya açılacak dava veya takiplerle ilgili olup davalı Ziraat Bankasının sözü geçen yasa hükmündeki muafiyetten yararlanacağından somut olayda uyuşmazlık haksız fiilden doğmakta olup davada davalı banka yargılama harcından muaf değildir. Bu durumda temyiz incelemesi yapılabilmesi için temyiz harcının yatırılması gerektiği nazara alınarak mahkemece temyiz başvuru ve temyiz harcının yatırılması konusunda HUMK434/3 maddesi uyarınca işlem yapılmasından sonra yeniden gönderilmek üzere dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 28.11.2012 gününde oybirliğiyle karar verildi.
