@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13089 E. , 2012/12194 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Gebze 4. Asliye Ceza Mahkemesiyle Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 4. Asliye Ceza Mahkemesinin 09/07/2012 gün ve 2012/700 E. 2012/1132 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
