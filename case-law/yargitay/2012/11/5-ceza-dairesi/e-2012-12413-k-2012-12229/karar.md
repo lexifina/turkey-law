@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/12413 E. , 2012/12229 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Mersin 5. Asliye Ceza Mahkemesiyle Karşıyaka 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 4. Asliye Ceza Mahkemesinin 21/02/2012 gün ve 2012/86 E. 2012/92 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
