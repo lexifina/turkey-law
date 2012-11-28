@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2010/7415 E. , 2012/20479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 53/1. maddeleri gereğince 2 yıl hapis cezası, güvenlik tedbiri.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesinde yer alan “lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenir” hükmü karşısında, suç tarihinde yürürlükte olan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun ilgili bütün hükümlerinin olaya uygulanıp, leh ve aleyhteki hükümleri ayrı ayrı ele alınarak, ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın tespiti gerekirken bu ilkelere uyulmadan ve uygulamalı karşılaştırma yapılmadan denetime olanak vermeyecek şekilde hüküm kurulması,
+2-Kabule göre de;
+a-Suça konu çek hakkında bir karar verilmemesi, yasaya aykırı,
+b-Sanığın adli sicil kaydında geçen 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetlerine ilişkin eylemlerinin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı çek kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü, keza adli sicil kaydında yer alan 3167 sayılı Kanunun 13/1. maddesinde düzenlenen çek defterini geri vermeme fiilinden mahkumiyetine ilişkin eyleminin ise 20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu ile suç olmaktan çıkarılmış olduğu cihetle, hükümden önce 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince, sanık hakkında "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceği hususunun yeniden tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan "resmi belgede sahtecilik" suçundan kurulan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.11.2012 gününde oybirliği ile karar verildi.
