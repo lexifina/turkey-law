@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13191 E. , 2012/12198 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Kütahya 2. Asliye Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 27/03/2009 gün ve 2009/23 E. 2009/79 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
