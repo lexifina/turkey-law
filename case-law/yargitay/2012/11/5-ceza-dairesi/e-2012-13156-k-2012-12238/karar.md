@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13156 E. , 2012/12238 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Güroymak Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Göroymak Asliye Ceza Mahkemesinin 07/07/2009 gün ve 2008/466 E. 2009/234 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
