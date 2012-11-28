@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13200 E. , 2012/12248 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; Menemen 2. Asliye Ceza Mahkemesiyle İstanbul 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Menemen 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 29. Asliye Ceza Mahkemesinin 06/04/2012 gün ve 2012/1511 E. 2012/672 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2012 tarihinde oybirliğiyle karar verildi.
