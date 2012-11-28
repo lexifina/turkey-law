@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2012/3686 E. , 2012/8798 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+1-6136 sayılı Yasaya aykırılık suçu yönünden;
+Katılanların, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan açılan davaya katılma ve hükmü temyize yetkisi bulunmadığından, katılanlar vekilinin bu suça yönelik temyiz taleplerinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2-Mağdur ...'i kasten yaralama suçu yönünden;
+CMK.nun 231/12. maddesi uyarınca kurulan, hükmün açıklanmasının gerı bırakılmasına ilişkin karar temyizi kabil olmayıp, itiraz yasa yoluna tabi bulunduğundan, mahallince değerlendirme yapılmak üzere temyiz incelemesi dışı bırakılmıştır.
+3-Sanık hakkında maktule yönelik kurulan hüküm yönünden;
+a)Oluşa, dosya kapsamına ve açıklanan gerekçeye göre; sanığın sahibi olduğu işyeri önünde araç park etme yeri yüzünden çıkan tartışmada maktulün, sanığın yanında çalışan Nihat' a hakaret ederek işyerinden ayrılırken yine sanığın çalışanı olan Savaş'a tabanca çekerek hakaret edip eliyle etkili eylemde bulunduğu, maktulün
+sanığın yanında çalışan görevlilere yönelik saldırgan tavrına karşılık sanık ve yanında çalışanlarının maktulün babasının işyerinde çalışan Mevlüt'ün aracının yanına giderek camı açması ve diğer araçtakilerin kim olduklarını söylemesi konusunda zorladıkları, Mevlüt'ün maktulü arayıp haber verdiği, olay yerine dönen maktulün aracından indiğinde kalabalık olan sanık ve yanındakilerin maktule yöneldiği, sanığın üzerindeki tabancasını çekmeye çalıştığını gören Levent'in sanığa engel olmak amacıyla üzerine atıldığı, bu sırada maktulün tabancayla yere doğru ateş ettiği, daha sonra Levent'in müdahalesinden kurtulan sanığın ise maktulü hedef alarak ateş ettiği olayda, meşru savunma koşullarının oluşmadığını kabul eden mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+b)Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmada meşru savunmaya, meşru savunma sınırının aşıldığına vesaireye, katılan vekilinin suç vasfına, tahrike ve takdire vesaireye, Cumhuriyet Savcısının meşru savunma koşullarının oluştuğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre sanığın tahliye talebinin reddine, 28/11/2012 gününde oybirliği ile karar verildi.
+
+28/11/2012 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafiileri avukatlar ..., ... ile M.Nedim ...'in yokluklarında 29/11/2012 gününde usulen ve açık olarak anlatıldı.
