@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2012/13119 E. , 2012/12252 K.
+
+"İçtihat Metni"Yağmaya teşebbüs suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi ve İzmir 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 11. Ağır Ceza Mahkemesinin 29/06/2011 gün ve 2011/261 E. 2011/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/ 2012 tarihinde oybirliğiyle karar verildi.
