@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8428 E. , 2012/8643 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 14.06.2012 gün ve 2012/1328-4614 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, gereği görüşüldü:
+Uyuşmazlığın bozma kararında da değinildiği üzere taraflar arasında görülen Sapanca Asliye Hukuk Mahkemesinin 2010/304 Esas sayılı davasında öncelikle çözümleneceği gözetildiğinde dairemiz bozma kararında bir isabetsizlik bulunmayıp, karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle,yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacı ...'ten alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 29.11.2012 gününde oybirliği ile karar verildi.
