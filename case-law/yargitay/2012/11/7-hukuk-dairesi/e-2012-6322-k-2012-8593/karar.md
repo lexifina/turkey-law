@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6322 E. , 2012/8593 K.
+
+"İçtihat Metni" 1-Davacının tutunduğu 13.10.1976 tarih 19 sayılı tapu kaydı ile tüm tedavüllerinin varsa haritaları ile birlikte Tapu Kadastro Genel Müdürlüğünden,
+2-Dava konusu 168 ada 7 parsel sayılı taşınmaza komşu 4, 5, 6, 8, 9 ve 10 parsel sayılı taşınmazların onaylı kadastro tespit tutanak örnekleri ile kesinleşmişse kadastroca oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.11.2012 gününde oybirliğiyle karar verildi.
