@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/13233 E. , 2012/15802 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra takibine itiraz
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili ve tahliye istemi ile yapılan icra takibe yönelik itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece itirazın kısmen kaldırılmasına, kiralanan tahliye edildiğinden konusuz kalan tahliye isteminin reddine karar verilmiş, karar davacı vekili tarafından yargılama masraflarına ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Mahkemenin 07.10.2010 tarihli kararı davalının temyizi üzerine Dairemizin 06.12.2011 tarihli 2011/9610 Esas -2011/13849 sayılı Kararı ile kiralanının anahtarının yargılama sırasında 22.03.2010 tarihinde teslim edildiği, tahliye tarihine kadar ödendiği kanıtlanamayan kira alacağı yönünden itirazın kaldırılması, tahliye tarihinden sonraki döneme ait kira alacağı yönünden istemin reddine karar verilmesi gerektiğinden bahisle bozulmuş, Mahkemece bozma ilamına uyularak tahliyeye kadar olan kira alacağı yönünden itirazın kaldırılmasına, tahliye tarihinden sonraki döneme ilişkin kira alacağı yönünden istemin reddine karar verilmiştir.Dava tarihi itibariyle davacının takip yapmakta ve dava açmakta haklı olduğu, ancak davalının taşınmazı davadan sonra tahliye etmesi nedeniyle itirazın kaldırılması talebinin kısmen kabulüne karar verildiği anlaşıldığına göre yargılama giderlerinin tamamının davalıdan alınması ve davacı taraf aleyhine vekalet ücretine hükmedilmemesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 29.11.2012 tarihinde oybirliğiyle karar verildi.
