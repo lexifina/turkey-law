@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3072 E. , 2012/8627 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, kaçak elektrikten kaynaklanan fatura bedeli kadar borçlu olmadığının tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere bilirkişi kurulu raporunda işyerindeki kurulu gücün abonelik sözleşmesi uyarınca 60 kw. olarak doğru belirlenip, hesaplamanın bu miktar üzerinden yapılmış olmasına göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 29.11.2012 gününde oybirliği ile karar verildi.
