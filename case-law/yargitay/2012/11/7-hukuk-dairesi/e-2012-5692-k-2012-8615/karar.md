@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5692 E. , 2012/8615 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekilince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, kanal katılım payı ve şebeke hisse bedelinden borçlu olunmadığının tespiti istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı davalı vekili temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve karara dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına 29.11.2012 gününde oybirliği ile karar verildi.
