@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/7728 E. , 2012/12208 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetlerine dair Vezirköprü Asliye Ceza Mahkemesinden verilen 17.06.2008 gün ve 2008/52 Esas, 2008/207 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesi uyarınca sanıklar hakkında hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun tartışılmaması kanuna aykırı ise de, adli sicil kayıtlarına göre sanıkların daha önce kasıtlı bir suçtan mahkûm oldukları, bu nedenle CMK.nın 231/5. maddesinin uygulanma koşullarının bulunmadığı anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıkların eleştiri dışındaki yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 29.11.2012 tarihinde oybirliğiyle karar verildi.
