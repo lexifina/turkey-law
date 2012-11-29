@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/1713 E. , 2012/8598 K.
+
+"İçtihat Metni" Davacı tarafın tutunduğu 29.07.1982 tarih 23 sayılı sicilden gelen Kangal Asliye Hukuk Mahkemesi'nin 1981/156-1982/23 E.K. Ve aynı mahkemenin 1982/144-1982/105 E.K. sayılı tavzihe ilişkin ilamıyla oluşan tapu kaydının tesisine esas ilamlar ile haritalarının Tapu Sicil Müdürlüğünden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.11.2012 gününde oybirliğiyle karar verildi.
