@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/11007 E. , 2012/20598 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Alacaklıyı zarara uğratmak kastıyla mevcudu eksiltmek
+HÜKÜM : Düşme
+
+Avukatlık Kanunu'nun 26. maddesindeki "Stajyerler, avukat yanında staja başladıktan sonra, avukatın yazılı muvafakati ile ve onun gözetim ve sorumluluğu altında, sulh hukuk mahkemeleri, sulh ceza mahkemeleri ile icra tetkik merciilerinde avukatın takip ettiği dava ve işlerle ilgili duruşmalara girebilir ve icra müdürlüklerindeki işleri yürütebilirler. Bu yetki, staj bitim belgesinin verilmesi veya staj listesinden silinme ile sona erer." hükmü ve 2004 sayılı İİK'nun geçici 6. maddesindeki "Bu kanunda yer alan "icra tetkik mercii", "tetkik mercii" ve "mercii" ibareleri "icra mahkemesi"; "icra mercii hâkimi" ve "mercii hâkimi" ibareleri "icra hâkimi" olarak değiştirildiği, icra tetkik mercii ve hâkimine yapılmış bulunan atıflar icra mahkemesi ve hâkimine yapılmış sayılır" hükmü ile aynı Kanunun 346. maddesindeki "Bu Bapta yer alan suçlarla ilgili davalara, icra mahkemesinde bakılır" şeklindeki düzenlemeler gözönüne alındığında, stajyer Avukat Ayşenaz Kır'ın hazır bulunduğu 14.12.2010 tarihli celsede duruşmaya devamla davanın esası hakkında olumlu veya olumsuz bir karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 29.11.2012 gününde oybirliğiyle karar verildi.
