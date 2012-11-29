@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/23003 E. , 2012/20652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Sanık ... hakkında; beraat
+Sanık ... hakkında; mahkumiyet
+
+I-Katılan vekilinin sanık ... hakkında 2005 takvim yılında (12.07.2005 tarihine kadar) “sahte fatura düzenlemek” suçundan kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Katılan vekilinin sanık ... hakkında 2004 takvim yılında “sahte fatura düzenlemek” suçundan kurulan beraat ve sanık ... müdafiinin sanık hakkında 2005 takvim yılında “sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanık ...’ya yüklenen 2004 takvim yılında “sahte fatura düzenlemek” ve sanık ...’e yüklenen 2005 takvim yılında “sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği sanık ... yönünden 31.12.2004, sanık ... yönünden 15.03.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçlardan açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.11.2012 gününde oybirliğiyle karar verildi.
