@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/12853 E. , 2012/15737 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere ve yargılama sırasında ileri sürülmeyen hususların temyiz aşamasında ileri sürülemeyeceğine göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak 29/12/2009 tarihli ve 2009/15725 sayılı Bakanlar Kurulu Kararı ile 1/1/2010 tarihinden itibaren yürürlüğe girmek üzere, 492 sayılı Kanuna bağlı tarifelerde yer alan nispi harç oranları ile yeniden değerleme oranı dahil olmak üzere maktu harçlar (maktu ve nispî harçların asgarî ve azami miktarlarını belirleyen hadler dahil) %10 oranında artırılmıştır. Buna göre taşınmazların satış bedeli üzerinden (binde 9,9) nisbi karar harcı alınması gerekeceği göz önünde tutulmaksızın (binde 9) harç alınması doğru değilse de bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasındaki harç kısmının çıkartılarak yerine satış bedeli üzerinden (binde 9,9) harcın payları oranında paydaşlardan alınarak hazineye irat kaydına ibaresinin eklenerek 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3/2.madde hükmü gözetilerek HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 29/11/2012 tarihinde oybirliğiyle karar verildi.
