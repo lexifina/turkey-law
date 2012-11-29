@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/13666 E. , 2012/13578 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü, 111 ada 126 parsel sayılı 3582,02 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle çayırlık niteliğiyle davalılar adına tesbit edilmiştir. Davacı Hazine, davalılar yararına imar, ihya ve zilyetlikle taşınmaz edinme koşullarının oluşmadığını iddia ederek, tesbitin iptali ile taşınmazın Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın KISMEN KABULÜNE ve KISMEN REDDİNE, çekişmeli taşınmazın kadastro tesbitinin iptaliyle teknik bilirkişi rapor ve krokisinde (A) harfiyle işaretli 654,62 m²’lik bölümün orman niteliğiyle Hazine, (B) harfiyle işaretli 2927,40 m²’lik bölümün davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın (B) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve ölü ... mirasçıları yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ne var ki; kadastro hâkimi itirazlı parsellere ilişkin olarak düzenli sicil oluşturmak ve kararın hüküm fıkrasında adına tescil kararı verilen kişilerin açık kimlikleri ve pay oranlarını belirtmek zorundadır. Mahkemece, ölü ... mirasçıları tesbit edilip, gerekirse 3402 sayılı Kadastro Kanunu'nun 25/1. maddesi nazara alınarak veraset ilâmı düzenleyip, buna göre tescil kararı verilmesi gerekirken, çekişmeli taşınmazın krokide (B) ile gösterilen bölümünün davada birden fazla dahili davalı bulunmakta iken, kim olduğu belirtilmeden sadece davalı adına tesciline karar verilmiş olması isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, 29/11/2012 günü oy birliği ile karar verildi.
