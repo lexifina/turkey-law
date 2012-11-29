@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/6902 E. , 2012/12181 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Kayseri 1. Asliye Ceza Mahkemesinden verilen 02.04.2009 gün ve 2009/228 Esas, 2009/306 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazların reddine,
+Ancak;
+Sanıklar hakkında hapis cezalarına mahkûmiyetlerinin kanunî sonucu olarak 5237 sayılı TCK.nın 53/1-c madde ve bendinde yer alan velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun uygulanmasına karar verilmemesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hükümler fıkrasına “TCK.nın 53/1-c madde ve bendinde yer alan kendi alt soyları üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeye kadar alt soyları haricindekiler yönünden ise bu hak yoksunluğunun hapis cezalarının infazı tamamlanıncaya kadar uygulanmasına” ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 29.11.2012 tarihinde oybirliğiyle karar verildi.
