@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/14909 E. , 2012/19480 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3. Asliye Ticaret Mahkemesi’nce verilen 08/07/2010 gün ve 2006/416-2010/394 sayılı kararı bozan Daire’nin 02/07/2012 gün ve 2011/4223-2012/11591 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin basın yolu ile verdiği ilanlarda müvekkilini kötüleyici ifadeler kullandığını, müvekkile ait olan Yeni Rakı’yı kötülediğini, ilanlarda davalı tarafından üretilip pazarlanan rakının Türkiye’nin ilk özel sektör rakısı olduğunun bildirildiğini, bu ilandaki bilgilerin gerçek dışı olduğunu, ayrıca “Kim derdi ki bir gün kırk yıllık rakımız sofradaki yerini başka bir rakıya bırakacak, bu arada o rakı da bizim olmaktan çıkacak” ibarelerini kullandığını ileri sürerek, davalının haksız rekabet oluşturan ilanların durdurulmasına, haksız rekabetin tespitine, önlenmesine, düzeltilmesine ve 100.000 TL maddi, 200.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, aldatıcı reklam olduğu iddia edilen ibarelerin toplanan tüm delillere göre hukuka aykırı olmadığı ve haksız rekabet şartlarının oluşmadığı, ayrıca davacı şirketin kar kaybına uğradığı ve pazar payının azaldığının da kanıtlanamadığı gerekçesiyle davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 02.07.2012 günlü ilamında açıklanan nedenlerle davacı yararına bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29/11/2012 tarihinde oybirliğiyle karar verildi.
