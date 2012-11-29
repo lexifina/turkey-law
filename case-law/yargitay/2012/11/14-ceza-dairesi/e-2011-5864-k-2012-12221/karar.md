@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/5864 E. , 2012/12221 K.
+
+"İçtihat Metni"
+Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'un yapılan yargılamaları sonunda: atılı suçtan mahkûmiyetlerine dair Niğde 1. Asliye Ceza Mahkemesinden verilen 24.01.2008 gün ve 2007/619 Esas, 2008/17 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında TCK.nın 53/1. maddesi uygulanmamış ise de; kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olarak güvenlik tedbiri mahiyetinde olan ve kazanılmış hakka konu olmayan bu hususun infaz aşamasında nazara alınması mümkün bulunduğundan bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafileri ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.11.2012 tarihinde oybirliğiyle karar verildi.
