@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/5625 E. , 2012/8544 K.
+
+"İçtihat Metni" Dava konusu 353 ada 58 parsel sayılı taşınmaza ait tespit tutanak aslı ile varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden,davalı ise dava dosyasının ilgili Mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.11.2012 gününde oybirliği ile karar verildi.
