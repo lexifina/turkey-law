@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7161 E. , 2012/10121 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Akşemsettin Mahallesi çalışma alanında bulunan 164 ada 2 parsel sayılı 1276,85 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve bahçe olarak 1990 yılından beri ...'ün fiili kullanımında olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmış; yargılama sırasında talebinin taşınmazın 354 metrekarelik bölümüne yönelik olduğunu bildirmiştir. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki şerhin, uzman fen bilirkişisinin raporuna ekli krokide (A) harfi ile sarı renkle işaretli bulunan 288,94 metrekarelik bölümünün 1990 yılından beri davacı ...'ın fiili kullanımında olduğu şeklinde düzeltilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.11.2012 gününde oybirliği ile karar verildi.
