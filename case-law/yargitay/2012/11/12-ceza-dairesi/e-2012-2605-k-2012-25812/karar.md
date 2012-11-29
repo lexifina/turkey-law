@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/2605 E. , 2012/25812 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3- 7- 8, 53/1-2-3. maddeleri uyarınca; erteli mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında sanık müdafinin gösterilmemesi, sanığın savunmasının alındığı 28.04.2008 tarihli duruşma tutanağının ilk sayfasının zabıt katibi, 20.05.2008 tarihli keşif zaptının ilk sayfasının hakim tarafından imzalanmaması, mahallinde tamamlanabilir eksiklik olarak kabul edildiğinden ve ayrıca; 28.05.2008 tarihli bilirkişi raporunu düzenleyen Makine Mühendisi İbrahim Nuri İyier'in 20.05.2008 tarihli keşif tutanağında yemini yaptırılmaması ise; kararın gerekçe kısmında Adli Tıp Kurumu Başkanlığı Trafik İhtisas Dairesi raporunun hükme esas alındığının belirtilmesinin yanı sıra, adı geçen bilirkişinin 2008 yılı itibariyle il adli yargı adalet komisyonu resmi bilirkişi listesinde bulunduğu, 5271 sayılı CMK'nın 64/5. maddesi uyarınca listelere kaydedilen bilirkişilerin il adli yargı adalet komisyonu huzurunda yemin etmeleri yeterli olup görevlendirildiği her işte yeniden yemin verilmesi gerekmemesi nedeniyle tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1-2. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden, anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanmasına ilişkin paragrafın hüküm fıkrasından çıkarılmasına, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.11.2012 tarihinde oybirliğiyle karar verildi.
