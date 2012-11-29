@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14055 E. , 2012/12217 K.
+
+"İçtihat Metni"
+Görevi yaptırmamak için direnme, hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan kurulan hükümlerin açıklanmasının geri bırakılmasına dair İstanbul 5. Asliye Ceza Mahkemesinden verilen 29.12.2009 gün ve 2008/145 Esas, 2009/1381 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında, görevi yaptırmamak için direnme, hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından dolayı, CMK.nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararların, 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kabil nitelikte olması ve itiraz merciince bir karar verilmiş olması nedeniyle dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.11.2012 tarihinde oybirliğiyle karar verildi.
