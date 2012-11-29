@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/7339 E. , 2012/8630 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 19.04.2012 gün ve 2012/400-2012/2864 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle,dosyadaki belgeler okundu. Gereği görüşüldü:
+Davacının taşınmazda paydaş olmadığı, dava konusu muhdesatın kadastro tespitinden sonra meydana getirildiği, muhdesat aidiyeti tespiti davaları yönünden eda davası açılması mümkün olan hallerde bu davanın öncüsü niteliğindeki tespit davasının açılmasında hukuki yarar bulunmadığı gözetildiğinde, dairemiz onama kararında bir isabetsizlik bulunmamaktadır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 29.11.2012 gününde oybirliği ile karar verildi.
