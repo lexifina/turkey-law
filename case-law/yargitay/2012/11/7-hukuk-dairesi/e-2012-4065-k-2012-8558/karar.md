@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4065 E. , 2012/8558 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, geçici abonelik tesisi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere ve "mahkemenin dava tarihindeki duruma göre de değerlendirme yapmış olmasına, yargılama sonrasında İmar Kanununun geçici 11.maddesi koşullarının oluşması halinde davacının davalı idareye yeniden başvuru hakkının bulunmasına ve bu kapsamda başvurunun davalı yanca değerlendirilmesinin mümkün olmasına göre" davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 4077 sayılı Tüketicinin Korunması Hakkında Kanununun 23/2.maddesi uyarınca harç alınmasına yer olmadığına, 29.11.2012 gününde oybirliği ile karar verildi.
