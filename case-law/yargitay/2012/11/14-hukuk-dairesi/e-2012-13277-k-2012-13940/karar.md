@@ -1,0 +1,24 @@
+14. Hukuk Dairesi 2012/13277 E. , 2012/13940 K.
+TAPUDA KAYIT DÜZELTİLMESİ
+"ÇOĞUN İÇİNDE AZ DA VARDIR" KURALI
+TESPİT KARARI
+
+TÜRK MEDENİ KANUNU (TMK) (4721) Madde 702
+
+"İçtihat Metni"Davacı, dava konusu taşınmazın tapu kaydında "A... oğlu O.. Ö.." şeklinde yazılan kimlik bilgileriyle tapu müdürlüğünün işlem yapmadığı gerekçesiyle doğum tarihinin düzeltilmesini ve TC kimlik numarasının eklenmesini talep etmiştir.
+Davalı idare vekili, idari işlem ile düzeltilebileceğini belirterek davanın reddini savunmuştur.
+Mahkemece, tapu kaydında bulunması zorunlu olmayan bilgilerin ilavesi veya düzeltilmesinin mümkün olmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu tür davalarda kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+Tapuda kayıt düzeltilmesi davasını, tapu maliki ile mirasçıları açabilir. Bunun yanı sıra 01.01.2002 tarihinde yürürlüğe giren Türk Medeni Kanununun 702. maddesinin son fıkrası gereğince ortaklardan her birinin topluluğa giren hakların korunmasını sağlayabileceği ve bu korumadan bütün ortakların yararlanabileceği öngörüldüğünden elbirliği mülkiyetinde, ortaklardan her hangi biri de tek başına tapuda murisin kimlik bilgileri ilgili olarak düzeltme isteyebilir. Ayrıca bu davaların, bir başka dava nedeniyle verilen yetkiye dayanılarak açılması da mümkündür. Böyle bir yetki verildiğinde yetkiye dayanarak dava açan kişinin aktif dava ehliyeti vardır.
+Tapu Müdürlüğüne husumet yöneltilerek açılması gereken kayıt düzeltme davalarında, mahkemece sağlıklı bir inceleme yapılmalı, kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır. Bu saptama yapılırken de aşağıda açıklanan yöntem izlenmelidir.
+1-Kimlik bilgilerinde düzeltme yapılması istenen dava konusu taşınmazların tapu kayıtları (ilk tesis ve tedavülleriyle) ve kadastro tutanakları (tespit ve tescile esas alınan tüm dayanak belgeleriyle) ayrıca taşınmazlar kadastrodan sonra edinilmişse buna ilişkin tüm belgeler ile birlikte getirtilmelidir.
+2-Nüfus Müdürlüğünden, dava konusu taşınmazların tapu kayıtlarında malik olarak görünen kişi ile aynı kimlik bilgilerine sahip bir başka kişi veya kişilerin nüfus kayıtlarının bulunup bulunmadığı araştırılmalı, mevcut ise bu kişi veya kişiler duruşmaya çağrılarak dava konusu taşınmazlarda mülkiyet hakkı iddiaları bulunup bulunmadığı kendilerinden sorulmalı, kaydı düzeltilecek kişilerin nüfus kayıtları, tapu kayıtları ve dayanakları ile bağlantı kurulacak şekilde incelenmelidir.
+3-Taşınmazın bulunduğu yerleşim yerinde zabıta aracılığı ile kayıt maliki ile aynı ismi taşıyan başka kişi veya kişilerin bulunup bulunmadığı da araştırılmalıdır.
+4-İstem konusunda tanıklar dinlenmelidir.
+5-Tüm bu araştırmalar sonucu hala kesin bir kanaat oluşmamış ise mahallinde keşif yapılarak; tanıklar ve varsa tespit bilirkişileri taşınmaz başında dinlenmelidir.
+Açıklanan bu hususlar çerçevesinde yapılacak inceleme ve araştırma sonucu, tapu ve nüfus bilgileri arasında bağlantı ve tutarlılık sağlandığında davanın kabulü yoluna gidilmelidir.
+Bu ilkeler ışığında somut olaya bakıldığında;tapu kütüğüne malikin adı ve soyadı, baba adı ile edinme nedeni, tarih ve yevmiye numarası dışındaki nüfus bilgilerinin ilavesi veya düzeltilmesi mümkün değil ise de idari yoldan tapu kaydında tasarrufta bulunulamadığından zorunlu olarak dava açılan bu gibi durumlarda tapu malikinin davacı ile aynı kişi olduğunun ispatlanması halinde “çoğun içerisinde az da vardır” kuralı gereğince bu yönde bir “tespit kararı” verilmelidir.
+Mahkemece, Dairemizin yukarıda açıklanan ilkeleri doğrultusunda gerekli araştırma ve incelemeler yapılarak, tapu kayıt maliki "A... oğlu O.. Ö.." ile davacının aynı kişi olduğunun ispatlanması halinde çoğun için de az da vardır kuralı gereğince dava konusu 109 ada 3 parsel sayılı taşınmazın tapu kayıt maliki A... oğlu O.. Ö.. ile 08.05.1967 doğumlu ... TC. kimlik numaralı davacı A... Ö...'in aynı kişi olduğuna ilişkin bir tespit kararı verilmesi gerekir.
+Davacının, böyle bir talepte bulunmakta hukuki yararı bulunduğu halde mahkemece eksik inceleme ile ve tapu kaydında bulunması zorunlu olmayan bilgilerin ilavesi veya düzeltilmesi mümkün olmadığından söz edilerek davanın reddine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 29.11.2012 tarihinde oybirliği ile karar verildi.
