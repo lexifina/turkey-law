@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7842 E. , 2012/8638 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın ONANMASINA ilişkin 14.06.2012 gün ve 2012/1270-4650 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/III-I maddesi hükmünce miktar ya da değeri Yargıtay kararının verildiği gün itibariyle karar düzeltmeye esas parasal sınır olan 10.300,00 TL'den az olan davalarla ilgili onama ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer (8.025,00 TL) bu miktarın altındadır. Bu nedenle davacı ...'nın karar düzeltme isteminin REDDİNE, peşin alınan harcın istek halinde davacı ...'ya iadesine, 29.11.2012 gününde oybirliği ile karar verildi.
