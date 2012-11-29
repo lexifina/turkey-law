@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5418 E. , 2012/8629 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün kısmen BOZULMASINA ilişkin olarak daireden verilen 23.02.2012 gün ve 2011/6074-2012/1099 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacılar Ruşen Soplu ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Dava konusu muhdesatın bodrum hariç dört kattan oluştuğu, davacı tarafın 03.10.2006 tarihli cevaba cevap dilekçesi ile davanın esasına ve tanık ifadelerine karşı beyanları içeren 12.05.2008 günlü dilekçe içeriği gözetildiğinde, Dairemiz bozma kararında bir isabetsizlik bulunmamaktadır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 203,00 TL para cezasının karar düzeltme isteğinde bulunan davalılardan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 29.11.2012 gününde oybirliği ile karar verildi.
