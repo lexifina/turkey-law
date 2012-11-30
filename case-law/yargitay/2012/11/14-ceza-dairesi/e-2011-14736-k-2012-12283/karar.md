@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14736 E. , 2012/12283 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 18.02.2009 gün ve 2008/240 Esas, 2009/33 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanunun 14. maddesine göre Yargıtay 6. Ceza Dairesinin 10.11.2008 gün ve 2007/21363, 2008/20238 sayılı Kararı ile hükmün esasına ilişkin bozma kararı verilmiş olması nedeni ile temyiz incelenmesi yapma görevi, daha önce esasa girerek inceleme görevini yapmış bulunan Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.11.2012 tarihinde oybirliğiyle karar verildi.
