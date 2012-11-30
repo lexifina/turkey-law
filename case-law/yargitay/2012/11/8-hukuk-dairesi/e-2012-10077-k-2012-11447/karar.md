@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/10077 E. , 2012/11447 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+
+Borçlu vekili şikayetinde; icra müdürlüğünce yapılan dosya hesabında faize faiz yürütüldüğünü, icra tahsil harcının yanlış hesaplandığını icra müdürlüğünün 20/12/2011 tarihli kararının iptal edilerek bakiye borcun mahkemece tespitini talep etmiştir.
+Ankara 14.Asliye Hukuk Mahkemesinin 29.12.2004 tarih 2001/4 esas 2001/717 karar sayılı ilamında 14.863,44 TL destek tazminatına hükmedilmiş, karar 4.Hukuk Dairesinin 02.11.2004 gün 2006/10424 esas 2006/11552 karar sayılı kararı ile bozulduktan sonra mahkemece verilen 11.03.2008 gün 2007/19 esas 2008/88 karar sayılı ilamda destek konusundaki maddi tazminatın 11.641,57 TL olmasına karar verilmiştir. Her iki ilamda aynı alacak hükme bağlanmış miktarı değişmiştir. Bir başka anlatımla bozma ilamında Bağ-Kur tarafından destekten yoksun kalanlara aylık bağlandığı bu nedenle rücu davası açıldığı, Bağ-Kur tarafından bağlanan gelirler rücuya tabi olacağından hesaplanacak tazminattan peşin sermaye değerinin belirlenerek indirilmesi gerektiği belirtildiğinden mahkemece bu doğrultuda bilirkişi raporu alınmış ve ilk ilamdaki 14.863,44 TL destek tazminatı bozma ilamında belirtilen indirim yapılarak 11.641,57 TL destek tazminatı olarak kabul edilmiştir. Artık hesaplamamın en son hükme bağlanan 11.641,57 TL üzerinden yapılması gerekir. Mahkemece bilirkişinin aksi yöndeki değerlendirmesi ile yaptığı hesaplama kabul edilerek sonuca gidilmesi isabetsizdir.
+Borçlu vekilinin temyiz isteminin kabulü ile mahkeme kararının yukarıda açıklanan nedenle İİK.nun 366 ve HMK.nun 371. maddesi gereğince BOZULMASINA, HUMK.nun 388/4. (HMK.nun 297/4) maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 16.11.2012 tarihinde oybirliğiyle karar verildi.
