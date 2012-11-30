@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2012/12502 E. , 2012/13978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.05.2008 gününde verilen dilekçe ile 4342 Sayılı Mera Kanununun geçici 3. maddesi gereğince tapu iptali ve tescil ya da tazminat istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 08.05.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanununun 13/j maddesi gereğince Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.11.2012 tarihinde oybirliği ile karar verildi.
