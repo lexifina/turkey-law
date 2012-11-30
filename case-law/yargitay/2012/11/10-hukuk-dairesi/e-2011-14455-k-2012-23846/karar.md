@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/14455 E. , 2012/23846 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1-... İsviçre Sigorta A.Ş. 2-... arasındaki dava hakkında Gaziantep 1. İş Mahkemesinden verilen 19.07.2011 günlü ve 638/330 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, kararın açıklandığı tarihte yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, davalılardan ...’a tebliğ de edilmediği anlaşıldığından, gerekçeli kararın anılan davalıya tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 30.11.2012 gününde oybirliğiyle karar verildi.
