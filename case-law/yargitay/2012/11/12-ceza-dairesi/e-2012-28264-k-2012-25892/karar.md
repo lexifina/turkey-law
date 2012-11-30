@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/28264 E. , 2012/25892 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 63, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar ..., ... ve ... vekili, Sanık ... müdafii, katılanlar ... ve ..., katılanlar ..., .r ve ... vekili tarafından temyiz edilmekle hükmolunan cezanın süresi itibariyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince duruşmalı inceleme sonunda gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz dilekçesi ve duruşmalı inceleme sırasında ileri sürdüğü, eksik inceleme ile karar verildiğine ve kusur oranlarına yönelik temyiz itirazlarının reddiyle,
+Sanığın olay günü gece vakti kiralamış olduğu aracıyla şehir içinde çift yönlü kullanıma açık yolda, alt geçitten çıkarken şerit ihlali yaparak karşı yönden şeridinden gelen araca önden çarpması sonucu 3 kişinin hayatını kaybetmesi şeklinde gerçekleşen olayda, dosya içinde yer alan olay yerini gösterir fotoğraflar ve bilirkişi raporlarından yolun iki yönlü kullanıma açık olduğuna dair levhanın bulunduğu, tanık beyanları ve kaza yeri raporlarından, sanığın karşıdan gelen araçları göremeyeceği taşıt alt geçidine aşırı hızlı bir şekilde kontrolsüzce girerek şerit ihlali yapması sonucu meydana gelen kazada, bilinçli taksirin unsurlarının oluşmasına rağmen hatalı gerekçeler ile bilinçli taksir hükümlerinin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, katılanlar vekillerin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA 30.11.2012 tarihinde oybirliği ile karar verildi
