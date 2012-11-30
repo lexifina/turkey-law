@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7596 E. , 2012/13644 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar ..., ..., ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü, 112 ada 5 parsel sayılı 6367,64 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına fındıklık vasfıyla tesbit edilmiştir. Davacı ... Yönetimi, çekişmeli taşınmazın orman olduğu iddiasıyla dava açmış ,yargılama sırasında Hazine nizalı taşınmazın orman olduğu iddiasıyla davaya katılmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin kadastro tesbit tutanağının iptali ile davaya konu taşınmazın orman vasfı ile Hazine adına tesbit ve tapuya tesciline karar verilmiş, hüküm davalılar ..., ..., ... tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede, orman kadastrosu sonuçlandırılmadan Orman Genel Müdürlüğünün 12.06.2009 tarih 684 sayılı emri ile iptal edildiği,bu sebeple yörede kesinleşmiş orman kadastrosu bulunmamaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 112 ada 5 parsel sayılı taşınmazın orman sayılan yerlerden olduğu anlaşıldığına göre, mahkemece, davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, mahkemece, taşınmazın kadastro tesbitinin iptaline karar verilmesi gerekirken “tutanağının iptaline” karar verilmiş olması doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasının 1. bendinin ikinci paragrafında yer alan “Tesbit tutanağının” kelimeleri hükümden çıkartılarak, bunun yerine “tesbitinin” kelimesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalılardan onama harcı alınmasına yer olmadığına ve yatırdıkları peşin temyiz harcının istek halinde iadesine 30/11/2012 günü oybirliği ile karar verildi.
