@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/14702 E. , 2012/12364 K.
+
+"İçtihat Metni"KARAR
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Karadeniz Ereğli 1. Asliye Ceza Mahkemesinden verilen 02.10.2006 gün ve 2006/312 Esas, 2006/532 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkla ilgili olarak TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin 53/1-c madde ve bendinde sayılan velâyet ..., vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun sadece kendi alt soyu yönünden koşullu salıverilme tarihine kadar süreceği, alt soyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi, kanuna aykırı olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın 53. maddesinin uygulanması ile ilgili bölüm hükümden çıkartılarak, yerine “sanık hakkında TCK.nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03.12.2012 tarihinde oybirliğiyle karar verildi.
