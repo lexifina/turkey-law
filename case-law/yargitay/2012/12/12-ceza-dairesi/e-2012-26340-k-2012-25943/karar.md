@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/26340 E. , 2012/25943 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/2-son, 72; 647 sayılı Kanunun 4-5; 2918 sayılı Kanunun 118. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm Mahalli Cumhuriyet savcısı ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında hesap hatası sonucu ilk karardaki ceza miktarı ile aynı olacak şekilde eksik cezaya hükmedilmesi, ilk kararın sanık müdafii tarafından temyiz edildiği ve aleyhe temyiz olmadığı dikkate alındığında kazanılmış hak teşkil ettiğinden, TCK'nın 62. maddesinin uygulanıp uygulanmayacağının tartışılmaması ise sanık aleyhine ilk hükümden farklı başka ve daha ağır bir hüküm kurulmadığı, hesap hatası yapılarak ilk kararda uygulandığı üzere takdiri indirim uygulanmış gibi eksik sonuç cezaya hükmedildiği, takdiri indirim uygulanması sonuca etkili olmayacağından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre Mahalli Cumhuriyet savcısının hesap hatası sonucu eksik ceza verildiğine, TCK'nın 62. maddesinin uygulanıp uygulanmayacağının tartışılmadığına, hükümde yasa yolu, mercii ve süresinin gösterilmediğine, sanık müdafinin verilen kararın haksız ve Kanuna aykırı olduğuna, şüpheden uzak kati deliller bulunmadığına, müştekilerin şikayetlerinin olmayıp hükmün ertelenmesi veya açıklanmasının geri bırakılması gerektiğine, suçun kanuni unsurlarının oluşmadığına, beraat kararı verilmesi gerektiğine, lehe olan hükümlerin tatbik edilmediğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 03.12.2012 tarihinde oybirliğiyle karar verildi.
