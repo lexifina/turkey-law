@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2012/23306 E. , 2012/23975 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 405-889
+
+Dava; 07.12.2006 – 20.09.2007 dönemine yönelik resen tahakkuk ettirilen prim ve ferilerinin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde görevsizlik nedeniyle dava dilekçesinin reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Yasanın 79. maddesinde (Ek fıkra: 29/07/2003 - 4958 S.K./37. md.) Sigorta müfettişi tarafından, Kuruma bildirilmediği tespit edilen asgari işçilik tutarı üzerinden Kurumca resen tahakkuk ettirilen sigorta primleri bu Kanunun 80 inci maddesi de nazara alınarak işverene tebliğ olunur. İşveren, tebliğ edilen prim borcuna karşı tebliğ tarihinden itibaren bir ay içinde Kuruma itiraz edebilir. İtiraz takibi durdurur. Kurumca itirazın reddi halinde, işveren, kararın tebliğ tarihinden itibaren bir ay içinde yetkili iş mahkemesine başvurabilir. Mahkemeye başvurulması prim borcunun takip ve tahsilini durdurmaz.” şeklinde düzenlenme yapılmış olup, anılan yasa 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Yasanın 106. maddesi yürürlükten kaldırılmıştır.
+5510 sayılı Yasanın konu ile ilgili benzer düzenlemeyi öngören 85. maddesinde; “Bu maddenin birinci ve ikinci fıkrasında belirtilen usûllerle Kuruma bildirilmediği tespit edilen asgarî işçilik tutarı üzerinden Kurumca re'sen tahakkuk ettirilen sigorta primleri, 88 inci ve 89 uncu maddeler dikkate alınarak işverene tebliğ edilir. İşveren, tebliğ edilen prim borcuna karşı tebliğ tarihinden itibaren bir ay içinde Kuruma itiraz edebilir. İtiraz takibi durdurur. Kurumca itirazın reddi halinde işveren, kararın tebliğ tarihinden itibaren bir ay içinde yetkili iş mahkemesine başvurabilir. Mahkemeye başvurulması, prim borcunun takip ve tahsilini durdurmaz.” hükmü yer almaktadır.
+Davanın hukuki nitelikçe, Kuruma bildirilmediği tespit edilen aylık kazanç tutarı üzerinden Kurumca re'sen tahakkuk ettirilen sigorta primleri ve gecikme zammına ilişkin işlemin iptaline ilişkin olmasına ve bu konuda ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceğine ilişkin yasal düzenleme gözetildiğinde, uyuşmazlığın esasına girilerek, uyuşmazlık hakkında yapılacak incelemeyle hasıl olacak sonuca göre karar verilmesi gereğinin gözetilmemiş olması isabetsiz bulunmuştur.
+Kabule göre de; görevsizlik kararının, sadece aynı yargı yoluna tabi mahkemeler bakımından söz konusu olacağı gözetilerek, yargı yolu yanlışlığı nedeniyle dava dilekçesinin reddine karar verilmesi gereği gözetilmeksizin, yazılı biçimde karar verilmiş olması, isabetsizdir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 03.12.2012 gününde oybirliği ile karar verildi
