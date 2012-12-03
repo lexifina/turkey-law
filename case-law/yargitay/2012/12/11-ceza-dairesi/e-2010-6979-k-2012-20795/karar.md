@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/6979 E. , 2012/20795 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Suç tarihinde, Gaziantep 25 Aralık Devlet Hastanesi'nde doktor olarak görev yapan sanığın, hasta ... için düzenlediği 26.12.2005 tarihli raporda, raporun başlangıç tarihini 10.11.2005 olarak göstermesi nedeniyle, sanık hakkında görevi kötüye kullanmak suçundan Asliye Ceza Mahkemesine kamu davası açıldığı, Asliye Ceza Mahkemesince sanığın eyleminin resmi belgede sahtecilik suçunu oluşturduğundan bahisle Ağır Ceza Mahkemesine görevsizlik kararı verildiği 4483 sayılı yasa gereği yapılan ön inceleme aşamasında dosyasına ibraz edilen belge içeriklerinden; sanık tarafından aynı hasta için ve suça konu rapordan önce düzenlenen 21.11.2005 ve 02.12.2005 tarihli raporların onaylı örneklerinin mevcut olduğu, 2005 yılı Kasım ayında hastanın aynı hastanede muayenelerine ilişkin ilaç ve hizmet bedeli adı altında tahakkuk ettirilmiş ücretlere ilişkin makbuzların bulunduğu yine ön inceleme raporunda, hastanın ilgili hastaneye ilk müracaat tarihinin 07.11.2005 tarihi olduğunun belirtilmesi karşısında, tebliğnamedeki hasta olan ...'ın sanığın savunmasında bildirdiği tarihlerde hastaneye müracatının bulunup bulunmadığının araştırılmasına ilişkin bozma görüşüne iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin suçun sabit olduğuna, sanığın cezalandırılması gerektiğine ilişen yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 03.12.2012 gününde oybirliğiyle karar verildi.
