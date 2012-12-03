@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/7867 E. , 2012/10229 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Yargıtay bozma ilamında özetle "yetersiz inceleme sonucu verilen hükmün isabetsiz olduğu belirtilerek, davacı tarafın tutunduğu iskan yoluyla oluşan tapu kayıtlarının tesisinden itibaren tüm tedavülleri, varsa haritaları ile tahsis ve temlike ilişkin kayıt ve belgeler getirtilmek suretiyle taşınmazların başında yeniden keşif yapılması, 3402 sayılı Kadastro Kanununun 20. maddesi hükmü uyarınca dayanılan tapu kayıtları ayrı ayrı yerlerine uygulanarak dava konusu taşınmazların dayanılan tapu kayıtlarının kapsamında kalıp kalmadığının duraksamasız saptanması; taşınmazların tümü ya da bir bölümünün dayanılan tapu kayıtlarının kapsamı dışında kaldığı saptandığı takdirde kayıt kapsamı dışında kalan taşınmaz ya da taşınmaz bölümlerinin kaçak ve yitik kişilerden Hazineye kalan taşınmazlardan olup olmadığının belirlenmesi ve toplanan delillerin sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın kabulüne çekişmeli taşınmazların Kamil Yaşar mirasçıları adına verasete iştirak şeklinde tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 03.12.2012 gününde oybirliği ile karar verildi.
