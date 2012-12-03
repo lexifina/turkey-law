@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9006 E. , 2012/10205 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 220 parsel sayılı 3314,05 metrekare yüzölçümündeki taşınmaz, vasiyet ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacılar ..., ... ve ... miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece yapılan yargılama sonunda davacılar ... ve ... yönünden davanın reddine, davacı ... yönünden davanın kabulü ile tespitin iptaline ve taşınmazın davacı ... adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve bir an için çekişmeli taşınmazın davacı ...'nın miras bırakanı İsmail Dağ'dan kaldığı kabul edilse bile lehine tescil kararı verilen ...'nın miras bırakanı... terekeye göre 3. kişi durumunda olup tespit gününe kadar lehine 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.12.2012 gününde oybirliği ile karar verildi.
