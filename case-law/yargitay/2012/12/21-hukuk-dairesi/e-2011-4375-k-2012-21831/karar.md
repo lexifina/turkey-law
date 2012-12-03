@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2011/4375 E. , 2012/21831 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+Davacı, 20/09/1991-03/11/1991 tarihleri arasında 1479 sayılı Kanuna tabi olarak vergi borçlanmasının geçerli olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, davacının 20.09.1991-03.11.1991 tarihleri arasındaki vergi borçlanma süresinin geçerliolduğunun (bu tarihler arasında 1479 sayılı Yasaya tabi zorunlu ... sigortalısı olduğunun) tesbiti istemine ilişkindir.
+Mahkemece istemin kabulüne karar verilmişse de varılan sonuç doğru olmamıştır.
+1.4.1972 tarihinde yürürlüğe giren 1479 sayılı Yasa'nın 24. maddesinde zorunlu ... sigortalılığı için esnaf sicili veya kanunla kurulu meslek kuruluşu kaydı aranırken 20.4.1982 tarihinde yürürlüğe giren 2654 sayılı Yasa ile 1479 sayılı Yasa'nın 24. maddesi değiştirilerek zorunlu ... sigortalılığı için gelir vergisi mükellefi olması şartı getirilmiş ancak gelir vergisinden muaf olanlar için meslek kuruluşuna kayıtlı olma yeterli görülmüş, 22.3.1985 tarihinde yürürlüğe giren 3165 sayılı Yasa ile 24. madde değiştirilerek zorunlu ... sigortalılığı için vergi kaydı veya esnaf sicil kaydı veya oda kaydının bulunması yeterli görülmüş, 2.8.2003 tarihinde yürürlüğe giren 4956 sayılı Yasa ile 24. madde değiştirilerek zorunlu ... sigortalılığı için gelir vergisi mükellefi olma şartı getirilmiş ancak gelir vergisinden muaf olanlar için esnaf sicil kaydı ve oda kaydının bir arada bulunması yeterli görülmüştür.
+Dosyadaki kayıt ve belgelerden davacının 27.8.2003 tarihinde kayda alınan giriş bildirgesi ile 20.9.1991 tarihinde başlayan vergi kaydına istinaden 30.8.2001 tarihi itibarı ile 1479 sayılı Yasa'ya tabi zorunlu sigortalı olarak kayıt ve tescilinin yapıldığı, daha sonra giriş tarihinin 4.10.2000 olarak düzeltildiği, 20.9.1991-3.11.1991 ve 25.8.2001-30.11.2001 tarihleri arasında vergi kaydının bulunduğu, Kurumdan gönderilen yazılı belgede davacının 24.07.2003 tarihli 4956 sayılı Yasa'nın 47.maddesi ile 1479 sayılı Yasa'ya eklenen Geçici 18.maddesinde belirtilen sürelerde vergi kaydının bulunduğu süreleri borçlanma talebinde bulunmadığı anlaşılmaktadır.
+1479 sayılı ... Kanununda dava tarihinde yürürlükte olan 506 sayılı Yasa'nın 79/10.maddesine koşut geçmiş günlerin tesbitine olanak sağlayan yasal düzenleme mevcut değildir. Başka bir anlatımla ... Kanununda açık bir hüküm olmadığından geçmiş
+hizmetlerin tesbitine olanak yoktur. Davacının uyuşmazlık konusu dönemde 20.9.1991-3.11.1991 tarihleri arasında vergi kaydı bulunmakta ise de 1479 sayılı Yasa’nın Ek 18. maddesindeki koşullar gerçekleşmemiştir. Davacının uyuşmazlık konusu dönemde sigortalı olarak kabul edilmesi mümkün değildir. HGK’nun 03.11.2004 tarihli 2004/10-524 Esas, 2004/581 Karar nolu kararı da bu yöndedir.
+Mahkemece istemin reddine karar verilmesi gerekirken bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 03.12.2012 gününde oybirliğiyle karar verildi.
