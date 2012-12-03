@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2012/8913 E. , 2012/44575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+1-)Konut dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+5271 Sayılı CMK'un 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasını geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12.maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 Sayılı CMK'un 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması mümkün görülmüştür.
+2-)Mala zarar verme ve hırsızlık suçlarından kurulan hükümlerin incelenmesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın olay günü bilinmeyen saatte İlköğretim okuluna açık bulunan sınıf penceresinden girerek, müdür yardımcısı odasının kapısını kırıp masanın çekmecesinden 400,00 TL aldığı, müdür odası kapısını açmak için de zorladığı, iddiasıyla açılan davada; sanığın eylemlerinin mala zarar verme ve hırsızlık suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik bulunmamaktadır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafin yerinde görülmeyen temyiz itirazlarının reddiyle, mahkumiyet hükümlerinin ONANMASINA, 03/12/2012 tarihinde oybirliğiyle karar verildi.
