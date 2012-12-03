@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/12316 E. , 2012/18323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalılar ... vd. aleyhine 25/07/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/03/2012 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılardan ... ile ... vekili duruşmasız olarak da davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne her bir davacı yararına hükmedilen manevi tazminat miktarına göre duruşma isteminin miktar itibariyle reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacılara 1.307,00 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 03/12/2012 gününde oybirliğiyle karar verildi.
