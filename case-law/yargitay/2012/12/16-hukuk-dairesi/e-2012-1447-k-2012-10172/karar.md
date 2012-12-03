@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/1447 E. , 2012/10172 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+3402 sayılı Yasa'nın 41. maddesi uyarınca yapılan düzeltme işleminin iptali istemi ile açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Selimpaşa Köyü çalışma alanında bulunan 1657 parsel sayılı 187 metrekare yüzölçümündeki taşınmaz ... adına tescil edilmiştir. Davacı ... Türkmen 1657 sayılı parselin 1 metrekarelik bölümünün yola kaydırıldığının ortaya çıktığını belirterek ve komşu 1658 sayılı parsel maliki ile arasındaki müdahalenin men'i davası sırasında kendisine ait teknik hatanın düzeltilmesi istemi ile 3402 sayılı Yasa'nın 41. maddesine göre Kadastro Müdürlüğüne yaptığı başvurunun zimmi olarak reddedildiğini ileri sürmek suretiyle evvelce yapılan kadastro ölçüm sonucu düzenlenen 15.10.1992 tarih ve 70 sayılı aplikasyon kroki belgesinin geçerli sayılmasını talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.12.2012 gününde oybirliği ile karar verildi.
