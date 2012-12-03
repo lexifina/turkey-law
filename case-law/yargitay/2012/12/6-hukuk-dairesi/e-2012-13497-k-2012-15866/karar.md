@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/13497 E. , 2012/15866 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacaklı tarafından borçlu ortağın borcundan dolayı açılan, 9 adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece, ortaklığının satılarak giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Borçlu ortağın alacaklısı İcra Hakimliğinden İ.İ.K.nun 121.maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Bunun için icra hakiminden yetki belgesi alması zorunludur. İcra hakiminden yetki belgesi almadan doğrudan doğruya veya yetkisi olmayan İcra Müdürünün verdiği yetki belgesine dayanılarak dava açılması halinde dava hemen reddedilmeyip, icra hakiminden yetki belgesi almak üzere önel verilmelidir.
+Bu şekilde açılacak davada borçlu ortak dahil tüm ortakların davaya dahil edilmeleri zorunludur.
+Borçlu ortağın alacaklısı tarafından açılan davada birden fazla taşınmaz dava konusu edilmiş ise icra takibine konu borç miktarına göre dava tarihi itibariyle taşınmazlardan borçlu ortağın payına düşecek değerin tespit edilerek borca yetecek miktarda taşınmazın ortaklığının giderilmesine karar verilmesi, fazlaya ilişkin istemin reddedilmesi gerekir.
+Olayımıza gelince; davacı vekili, dava konusu edilen taşınmazların maliki ... mirasçıları ... ve ...’ın borcundan ötürü elbirliği mülkiyetine tabi dokuz adet taşınmazın ortaklığının giderilmesini istemiştir. Mahkemece her ne kadar dava konusu dokuz adet taşınmazın tümünün satış suretiyle ortaklığının giderilmesine karar verilmiş ise de, esasen yukarıda açıklandığı şekilde, en son borç miktarının belirlenmesi ve borçlu hissesi de nazara alınarak borca yeter miktarda taşınmazın satışına karar verilmesi ile yetinilmesi gerekirken, bu yön üzerinde durulmadan taşınmazların tamamının satışı suretiyle ortaklığın giderilmesine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 03.12.2012 tarihinde oybirliğiyle karar verildi.
