@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/7049 E. , 2012/20767 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı Yasanın 204/2, 62, 53/1. maddeleri gereğince 2 yıl 6 ay hapis cezası, güvenlik tedbiri.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya münderecatına göre Cumhuriyet savcısının ve sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak,
+Posta dağıtıcısı olarak görev yapan sanığın Salihli 2. Sulh Ceza Mahkemesinin 2007/73 Talimat sayılı dosyasının mağduru olan ...adına müşteki sıfatıyla çıkartılan tebligatı, 06.03.2007 günü muhatabın bizzat kendisine tebliğ edildiği şeklinde tebligat arkasına şerh vererek imzalayıp, tebligat parçasını da ikametin kapısı altından bırakmak şeklinde gerçekleşen eyleminin, aşamalarda istikrar gösteren savunmalarında, tebligat adresine daha önce üç kez gittiğini fakat evde kimsenin bulunmaması nedeniyle tebligatı yapamadığını, suç tarihinde ise adrese yeniden giitiğinde aynı şekilde kimsenin bulunmadığını, komşuların evde oturanların akşam geç geldiklerini söylemeleri nedeniyle tebligatın muhatabının eline ulaşacağı düşüncesiyle kendisine verilmiş gibi yaptığını savunmasına, ve tüm dosya kapsamı içeriğine göre sanığın sahtecilik kastıyla hareket etmediği, eylemin 5237 sayılı Kanun'un 257. maddesi kapsamında görevi kötüye kullanma suçunu oluşturduğu gözetilmeden, yazılı şekilde memurun resmi belgede sahteciliği suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ile sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.12.2012 gününde oybirliğiyle karar verildi.
