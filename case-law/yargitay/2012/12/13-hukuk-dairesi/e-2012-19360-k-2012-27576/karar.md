@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/19360 E. , 2012/27576 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... ile Konut kredisi sözleşmesi yaptığını, diğer davalıların ise müşterek borçlu müteselsil kefil olduklarını, borcun taksitlerinin vadelerinde ödenmediğini ileri sürerek 48.437,00 Euronun tahsiline karar verilmesini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davacının HMK'un 114-115-120/2 maddeleri uyarınca gerekli giderleri kesin sürede yatırmaması nedeniyle HMK'un 114/g fıkrası uyarınca dava şartı yokluğundan davanın usulden reddine karar verilmiş,hüküm davacı tarafından temyiz edilmiştir.
+Davacı, davalılar le imzalanan konut keridisi kapsamında, borcun vadelerinde ödenmediğinden bahisle alacağının tahsili istemi ile eldeki davayı açmıştır. Mahkemece 02.11.2012 tarihli celsede, HMK'un 114-115-120/2 maddesi uyarınca bu aşamadan sonra yapılacak işlem ve tebligatlar için 200,00 TL gider avansını yatırması için 2 hafta kesin süre verilerek aksi halde davanın 114/g fıkrası uyarınca dava şartı yokluğundan reddedileceği ihtaratı yapılmıştır.Davacı vekili tarafından gerekli giderlerin kesin süreden bir gün sonra yatırılması nedeniyle davanın dava şartı yokluğundan reddine karar verilmiştir. 1.10.2011
+2012/19360-27576
+tarihinde yürülüğe giren HMK'nun DAVA ŞARTLARININ İNCELENMESİ başlıklı 115.maddesinde”(1) Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. (2) Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder. (3) Dava şartı noksanlığı, mahkemece, davanın esasına girilmesinden önce fark edilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmişse, başlangıçtaki dava şartı noksanlığından ötürü, dava usulden reddedilemez.” şeklinde düzenleme yapılmıştır. Dolayısı ile davacı tarafa yüklenen vazife tamamlama avansı niteliğinde olup bu tür avanslar için dava şartı sözkonusu olamaz. Kaldıki masraf karardan önceki tarihte davacı tarafça yatırılmıştır. Ayrıca, mahkemece dava şartı olarak belirlediği gider avansına yönelik ara kararında gider avansını oluşturan harç, tebligat gibi gider gerektiren işlemleri kalem kalem açıklamalı, her kalemin miktarını ayrı ayrı göstermeli, dava şartına yönelik gider avansı ilgili olarak verilen kesin sürede yatırılmamasının sonuçlarını da duruşma zaptına açıkca yazmalıdır. Mahkemece bu hususunda açıkca belirtilmediği anlaşılmaktadır.Öyle olunca Mahkemece taraf delillerinin toplanarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA, 3.12.2012 gününde oybirliğiyle karar verildi.
