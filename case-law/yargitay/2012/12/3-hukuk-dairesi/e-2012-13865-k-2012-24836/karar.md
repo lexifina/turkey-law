@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/13865 E. , 2012/24836 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 24.780 TL (Islah ile 46.218 TL ye artırılan) ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın 25.065 TL lik bölümünün kabulüne dair verilen hüküm taraf vekillerince temyiz edilmiştir. Hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vekili Av. ... ile temyiz eden davalı vekili Av. ... geldi. Gelen taraf vekillerinin sözlü açıklamaları dinlenildikten sonra işin karara bağlanması için belirlenen güne dosyanın bırakılması uygun görüldü.Belirli gün ve saatte dosyadaki bütün kâğıtlar okunarak, Tetkik Hâkiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece harcın tashih kararı ile düzeltilmiş olmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında her iki taraf da vekille temsil edildiğinden; duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 900 TL vekâlet ücretinin davalı taraftan alınıp davacı tarafa, 900 TL vekâlet ücretinin ise davacı taraftan alınıp davalı tarafa verilmesine, 1.115,85 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 03.12.2012, gününde oybirliğiyle karar verildi.
