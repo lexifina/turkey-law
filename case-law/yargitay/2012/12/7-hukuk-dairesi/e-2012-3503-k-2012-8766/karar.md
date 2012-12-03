@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3503 E. , 2012/8766 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosya içeriğinden ...'ın Av. ...'a "... C-1 Blok yöneticiliğini temsilen" Bakırköy 19. Noterliği'nin 03/04/2002 tarihli ... yevmiye numaralı vekaletname verdiği ve bu vekaletname ile dava açıldığı anlaşılmıştır. Davacı ... tarafından Av....'a verilmiş usulüne uygun vekaletnamesi bulunmamaktadır. Vekaletname varsa baro pulu yapıştırılmış aslının ya da harçlandırılmış onaylı örneğinin getirtilerek dosyaya konulması, aksi takdirde, kısmen aleyhine olan, mahkeme kararının davacı ...'a 7201 sayılı Tebligat Kanunu uyarınca tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03/12/2012 gününde oybiriliği ile karar verildi.
