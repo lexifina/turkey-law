@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2012/3630 E. , 2012/8892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Olası kastla yaralama, kasten yaralamaya teşebbüs, 6136 sayılı Yasaya aykırılık.
+HÜKÜM : 5237 sayılı TCK.nun 86/1-3-e,87/1-d-son, 21/2, 62/1, 53.maddeleri 2 yıl 6 ay hapis cezası; 5237 sayılı TCK.nun 86/2-3-e, 35/2, 62/1, 53.maddeleri uyarınca 7 ay 15 gün hapis cezası; 5237 sayılı TCK.nun 86/2-3-e, 35/2, 62/1,53.maddeleri uyarınca 7 ay 15 gün hapis cezası; 5237 sayılı TCK.nun 86/2-3-e, 35/2, 62/1, 53.maddeleri uyarınca 7 ay 15 gün hapis cezası; 6136 sayılı Kanunun 13/1, 5237 sayılı TCK.nun 62/1, 54/1.maddeleri uyarınca 10 ay hapis, 375.TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...'un, mağdurlar ..., ... ve ...'yı silahla yaralama suçuna teşebbüsten, mağdur ...'i olası kastla yaralama ve 6136 sayılı Yasaya aykırılık suçlarından mahkumiyetine dair kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın mağdurlara karşı eylemleri ile 6136 sayılı Yasaya aykırılık suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde 6136 sayılı Yasaya aykırılık suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+1- Sanık ...'un, 6136 sayılı Yasaya aykırılık suçundan mahkumiyetine dair kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+2- Sanık ...'un, mağdurlar ..., ... ve ...'yı silahla yaralama suçuna teşebbüsten, mağdur ...'i olası kastla yaralama suçundan mahkumiyetine dair kurulan hükümler yönünden;
+Olay gün ve saatine karşılık gelen günlerin ve olay sırasındaki hava koşullarının Boğaziçi Üniversitesi Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü Müdürlüğü ile Devlet Meteoroloji İşleri Genel Müdürlüğünden sorulması, bildirilen gün ve saatte mağdurlar ..., ..., ... ve ... ile olay yeri inceleme raporunu düzenleyen kolluk görevlileri de hazır edilerek, uzman bilirkişi marifetiyle, denetime olanak verecek biçimde temsili ve tatbiki keşif yapılarak, mağdurların bulunduğu konum, işyerinin giriş kapısının metal dış kaplamasında bulunan iki adet delik ve atış mesafesi değerlendirilmek suretiyle, atış sırasında sanık ...'un mağdurları görüp teşhis etme olanağının bulunup bulunmadığı da belirlenerek, sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği düşünülmeden, eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık ... müdafii ve Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülerek hükümlerin CMUK'nun 321. maddesi uyarınca tebliğnamedeki düşünce gibi BOZULMASINA, 03 / 12 / 2012 gününde oybirliği ile karar verildi.
