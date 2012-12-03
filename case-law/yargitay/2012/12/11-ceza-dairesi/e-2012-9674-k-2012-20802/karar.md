@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9674 E. , 2012/20802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mükerrer dava nedeniyle davanın reddi
+
+Sanık hakkında verilen, Kartal 5. Asliye Ceza Mahkemesi' nin, 28/12/2008 gün ve 2007/733 Esas ve 2008/885 Karar sayılı ilamının konusunun muhteviyatı itibariyle sahte fatura kullanmak dava konusu olan suçların ise Kartal Cumhuriyet Başsavcılığının 17.12.2008 tarihli iddianemesinden de anlaşılacağı üzere sahte fatura düzenlemek suçları olduğu dolayısıyla her iki suçun farklı olması nedeniyle kamu davalarının mükerrer olmadığı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak sanığa yüklenen '2002 ve 2003 takvim yıllarında sahte fatura düzenlemek' suçlarının yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihleri olan 31.12.2002 ve 31.12.2003 tarihlerinden itibaren temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.12.2012 gününde oybirliğiyle karar verildi.
