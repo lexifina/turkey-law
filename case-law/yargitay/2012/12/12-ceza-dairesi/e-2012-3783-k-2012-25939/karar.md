@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/3783 E. , 2012/25939 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/3-6-7, 52/4. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hükmolunan adli para cezasının 5083 sayılı Kanunun 1. maddesi ile hükümden sonra 01/01/2009 tarihinde yürürlüğe giren Bakanlar Kurulu’nun 04/04/2007 tarih ve 2007/11963 sayılı kararının 1. maddesi uyarınca Türk Lirası( TL ) olarak belirlenmesinde zorunluluk bulunması karşısında bunların “YTL” olarak belirlenmesi, TCK'nın 52/3. maddesine aykırı olarak hapis cezası yerine adli para cezası belirlenmesinde esas alınan tam gün sayısının gösterilmemesi, paraya çevirmede uygulanan kanun maddesinin yanlış gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükümdeki “YTL” ibarelerinin “TL” olarak değiştirilmesi, hükmün adli para cezası belirlenmesine ilişkin 5. bendindeki “hapis cezasının 5237 sayılı TCK'nın 50/3. maddesi uyarınca seçenek yaptırım olarak” ibaresinin karardan çıkartılarak yerine “hapis cezası yerine TCK'nın 50/4, 50/1-a maddeleri gereğince seçenek yaptırım olarak belirlenen 605 tam gün karşılığı adli para cezasının” ibaresinin yazılmak, “diğer hallerine göre” ibaresinden sonra “TCK'nın 52/2. maddesi gereğince” ibaresinin yazılmak suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.12.2012 tarihinde oybirliğiyle karar verildi.
