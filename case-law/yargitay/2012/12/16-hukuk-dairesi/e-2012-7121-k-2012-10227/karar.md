@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7121 E. , 2012/10227 K.
+
+"İçtihat Metni"MAHKEMESİ : İSKENDERUN KADASTRO MAHKEMESİ
+TARİHİ : 30/11/2011
+NUMARASI : 1988/41-2011/1
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 624 parsel sayılı 13.000 metrekare yüzölçümündeki taşınmaz, vergi kaydı nedeniyle ... adına, 625 parsel sayılı 27.320 ve 892 parsel sayılı 4.760 metrekare yüzölçümündeki taşınmazlar ise, vergi kaydı miktar fazlası olarak Hazine adına tespit edilmiştir. İtirazı kadastro komisyonunca red edilen davacı Remzi Kader çekişmeli taşınmazların 1945 tarihinde babası tarafından davalıdan satın alındığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli parsellerin davacı adına tesciline karar verilmiş; hüküm, Hazine ve davalılar tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... mirasçılarının 624 parsel sayılı taşınmaza yönelik, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,
+2- 625 ve 892 parsel sayılı taşınmazlar yönünden Hazinenin temyiz itirazlarına gelince; dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine temsilcisinin sair temyiz itirazları yerinde değildir. Ancak; belgesiz zilyetlik yolu ile aynı çalışma alanı içerisinde kuru arazide en çok 100 dönüm, sulu arazide ise 40 dönüm yer edinilebileceği halde, davacı Remzi Kader yönünden mahkemece 3402 sayılı Kadastro Kanunu'nun 14. maddesinde yazılı miktar sınırlamaları hususunda yöntemince araştırma yapılmamış olması isabetsiz olup, Hazinenin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 03.12.2012 gününde oybirliğiyle karar verildi.
