@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4517 E. , 2012/8787 K.
+
+"İçtihat Metni"
+Davalı ... tarafından Av....’e verilmiş şahsi vekaletname dosyada bulunmamaktadır. Anılan vekaletname mevcut ise baro pulu eklenmiş aslının veya harçlandırılmış şekilde onaylı örneğinin getirtilerek dosyaya konulması, davalı tarafından adı geçen avukata verilmiş şahsi vekaletnamenin bulunmadığının belirlenmesi halinde aleyhindeki hükmün davalı ...’e 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun biçimde tebliği ile temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.12.2012 gününde oybirliği ile karar verildi.
