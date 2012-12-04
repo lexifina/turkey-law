@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/8941 E. , 2012/20919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : CMK.nun 223/2-e maddesi gereğince sanığın beraatine ilişkin
+
+Hakkında başka bir suçtan yapılan soruşturma sırasında sanıkta yakalanan çalıntı kaydı bulunan araçta takılı plakaların ve bu plakaya düzenlenmiş motorlu araç trafik ve tescil belgeleri ile sigorta poliçesinin sahte olduğu iddiasıyla açılan kamu davasında; sanığın soruşturma sırasında bu aracı Mersin ilinde Soylu Otomotiv isimli galeride bir müşteriden, yargılama sırasında ise Mersin ilinde Sabancı Lisesi karşısındaki galericilerden birinde ... isimli kişiden oto satış sözleşmesi ile satın aldığını beyan ettiği, hakkında beraat hükmü kurulan diğer sanık ...'ın savunmasında; sanık ...'in araca ait oto satış sözleşmesini Ankara 7. Ağır Ceza Mahkemesinin 2006/218 esas sayılı dosyasına sunduğunu beyan etmesi üzerine ilgili mahkeme ile yapılan yazışma sonucunda, bildirilen dosyada herhangi bir oto satış sözleşmesi bulunmadığının tespit edildiği görülmekle; Soylu Otomotiv isimli galeri ve ... hakkında sanığın da ayrıntılı beyanları alınarak savunması doğrultusunda araştırma yapılması, anılan isimlerde bir galeri, satıcı ve yapılmış bir oto satış sözleşmesi bulunup bulunmadığının tespit edilmesinden sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.12.2012 gününde oybirliğiyle karar verildi.
