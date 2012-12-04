@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/15319 E. , 2012/19829 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13/10/2010 gün ve 2010/9-2010/432 sayılı kararı onayan Daire’nin 31/05/2012 gün ve 2011/2357-2012/9525 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin 2008/14391 başvuru numarası ile “BEYCO” ibaresini 11, 19,35 sınıflar için marka olarak tescil başvurusunda bulunduğunu, müvekkilinin başvuruya yaptığı itirazın TPE YİDK tarafından nihai olarak kısmen reddedildiğini, oysa başvurunun tescili halinde müvekkiline ait "BEKO" ibareli markalar ile karışıklığa yol açacağını, ayrıca müvekkiline ait "BEKO" markalarının tanınmış olduğunu, markanın başka sınıflarda tescili halinde bile müvekkiline ait markanın itibarından haksız olarak yararlanacağını ve markanın itibarını zedeleyeceğini ileri sürerek, TPE YİDK’nun 09.11.2009 tarih ve 2009-M-4781 sayılı kararın iptaline, başvurunun marka olarak tescil edilmiş olması halinde hükümsüzlüğünün tespiti ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, davanın reddini savunmuştur.
+Davalı şirket vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 04/12/2012 tarihinde oybirliğiyle karar verildi.
