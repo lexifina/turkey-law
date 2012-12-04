@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/13271 E. , 2012/18508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl. vekili Avukat ... tarafından, davalı ... aleyhine 13/10/2005-15/05/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 07/06/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili duruşmasız olarak da davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 04/12/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi. Karşı taraftan davalı ... gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA
+ve aşağıda yazılı onama harcının 21,15 TL'sinin davacılara, 5.014,00 TL'sinin de temyiz eden davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 04/12/2012 gününde oybirliğiyle karar verildi.
