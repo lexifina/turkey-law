@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/25526 E. , 2012/20951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 sayılı TCK 345, 80, 59, 647 sayılı yasa 4. maddeleri gereğince 4200 TL a.p.c
+
+Nur Medikal Ltd. Şti. nin muhasebe işlemlerini yürüten sanığın bu işyerinde çalışmayan ... ve ... adına işyerinde çalışıyor gibi 19.11.2004 ve 14.03.2005 tarihlerinde işe giriş bildirgesi düzenleyip Sosyal Güvenlik Kurumu'na verdiğinin iddia ve kabul olunmasına göre sanığın bu eyleminin 3568 sayılı Serbest Muhasebecilik, Serbest Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’nun 2-A maddesinde belirtilen "Muhasebecilik ve Mali Müşavirlik mesleğinin konusu" kapsamındaki işlerden olup olmadığı araştırılıp, bu kapsamda olduğunun kabulü halinde aynı Yasanın 47. maddesi aracılığıyla 765 sayılı TCK.nun 339/1. (5237 sayılı TCK.nun 204/2.) maddesine uyan suçu oluşturacağı nazara alınıp; suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 339/1. maddesindeki (5237 sayılı TCK.nun 204/2. maddesi) suça uygun resmi belgede sahtecilik suçunu oluşturup oluşturmadığına ilişkin delilleri taktir ve değerlendirmenin üst dereceli ağır ceza mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde özel belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle sanığın kazanılmış hakkının saklı tutulmasına, 04.12.2012 gününde oybirliği ile karar verildi.
