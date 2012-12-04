@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/240 E. , 2012/13878 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında Taşlıca Köyü, Şekerci Mevkii, 214 ada 4 parsel sayıl 16117 m2 yüzölçmündeki taşınmaz, tarla niteliğiyle, Ocak 1941 tarih 59 sıra numaralı tapu kaydı ile ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceği, tesbitinin iptali ve Hazine adına tapuya tescli istemiyle dava açmıştır. Mahkemece davanın REDDİNE, çekişmeli parselin tesbit gibi payları oranında davalılar ... ve arkadaşları adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1966 yılında yapılıp 11.10.1968 tarihinde ilân edilen ve 11.01.1969 tarihinde kesinleşen orman tahditi, 1981 yılında yapılıp 13.05.1982 tarihinde ilân edilerek itirazsız yerlerde 13.05.1983, itirazlı yerlerde ise 30.07.1982 tarihinde ilân edilip, 30.07.1983 tarihinde kesinleşmiş, sınırlandırması yapılan ormanların aplikasyonu, orman kadastrosu ve 6831 sayılı Yasanın, 1744 sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında 3302 sayılı Yasa hükümlerine göre yapılan aplikasyon ve 6831 sayılı Yasanın 2/B madde uygulaması mevcuttur.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve orman kadastro tutanakları, orman kadastro haritaları ile resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucu verilen bilirkişi raporlarıyla çekişmeli parselin, orman tahditi sınrıları dışında bırakıldığı, tarla niteliğiyle kullanılan tarım alanı olduğu, davalılar yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gibi, 1941 yılında isakanen oluşan, Ocak 1941 tarih 59 sıra numaralı tapu kaydı kapsamında kaldığı belirlenerek davanın reddine karar verlimesinde isabetsizlik bulunmadığna göre, Hazinenin temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 04/12/2012 günü oybirliği ile karar verildi.
