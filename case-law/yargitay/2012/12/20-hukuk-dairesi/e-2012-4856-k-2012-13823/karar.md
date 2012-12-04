@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/4856 E. , 2012/13823 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, dava dilekçesi ile; Yağmurlar Köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, Yağmurlar Köyü sınırları içinde bulunan, dilekçeye ekli paftada 6 nolu kırmızı ile işaretli alanın orman sayılan yerlerden olduğu halde, orman sınırları dışında bırakıldığını ileri sürerek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmaz, kadastro müdürlüğünce tesbit edilerek tutanağı davalı olarak mahkemeye gönderildikten sonra yapılan yargılama sonunda, mahkemece; Hazine ve köy tüzel kişiliği aleyhine açılan davanın reddine, bu davalılar yönünden yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, Hazine yasal hasım olduğundan lehine vekâlet ücreti taktirine yer olmadığına, çekişmeli 110 ada 2 nolu taşınmazın orman sayılan yerlerden olduğu gerekçesiyle orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davalı Hazine tarafından vekâlet ücreti ve resen tesbit olunacak hususlara yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkemece hüküm yerinde tesbitin iptali yerine, tutanağın iptali denilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükmün (B) bendinin 1. fıkrasında yer alan “tesbit tutanaklarının” ibaresinin kaldırılarak, bunun yerine, “tesbitlerinin” ibaresinin yazılması suretiyle düzeltilmesine ve 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 04/12/2012 günü oybirliğiyle karar verildi.
