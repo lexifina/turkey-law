@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2011/6704 E. , 2012/31115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya aykırılık
+HÜKÜM : Beraatlerine, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 31.1.2006 günlü olay yeri tespit ve numune alma tutanaklarında, suça konu işyerinde 55 K 0679 plakalı tankerden, 52 K 9504 plakalı tankere benzin aktarımı yapıldığının, yine işyerinde bulunan iki adet motorin tankında 29 ton mazot bulunduğunun tespit edildiği ve 2 adet tankerden ve tanklardan 3 ayrı numune alınarak analiz için gönderildiği belirtilmiş ise de; iddianame metninde işyerinde bulunan tankerde motorin olduğu yönünde anlatımda bulunularak, sevk maddelerinde de gösterildiği anlaşılmakla dava konusu yapılan bu husus hakkında da bir değerlendirme yapılmasının gerekmesi,
+2- 31.1.2006 günü saat 15.00'de gelen ihbar üzerine, saat 15.30'da olay yerine gelindiği ve suça konu eylemin tespit edildiği tespit tutanaklarından anlaşılmakla; suç tarihinden bir gün sonra ibraz olunan 31.1.2006 gün 200599 sayılı irsaliyeli fatura saat 14.45'te düzenlendiğinden; suça konu benzinin satıldığı yani faturanın düzenlendiği yer ile aktarım yapılırken yakalanılan olay yeri arasındaki mesafenin tespiti ile bu süre içerisinde tespit edilen mesafenin alınıp alınmayacağının tespitinin zorunlu olması,
+3- Dosyadaki analiz sonuçları ve 17.2.2006 günlü TÜBİTAK MAM üst yazısı da dikkate alındığında; dosyanın tarafsız bilirkişiye tevdii ile suça konu benzin için sunulan 31.1.2006 gün ve 200599 sayılı irsaliyeli faturayı düzenleyen ... Petrol ve Ticaret A.Ş. yönünden de faturanın dava konusu eşyayı temsil edip etmediğinin tespiti açısından ithale kadar menşei araştırılmasının yapılmasının gerekmesi,
+4- İddianamede ... Petroldeki tanktan alınan motorin de dava konusu edilmiş olup, bu petrol hakkında TÜBİTAK MAM raporuna göre anılan işyerindeki motorinin sınır değerlere uygun olmadığı anlaşıldığı halde bu petrolün satın alındığı belirtilen ... Petrol ve Ticaret A.Ş. Dolum tesisindeki depodan alınan motorinin sınır değerlere uygun bulunduğunun tespiti karşısında bu hususun araştırılarak sonucuna göre hukuki durumunun tayininin gerekmesi,
+Yasaya aykırı, sanık ... müdafii, katılan vekili ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, 04/12/2012 günü oybirliğiyle karar verildi.
