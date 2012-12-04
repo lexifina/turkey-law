@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/15035 E. , 2012/24591 K.
+
+"İçtihat Metni"
+... adına Av.Murat ... ve Sosyal Güvenlik Kurumu Başkanlığı adına Av.... arasındaki dava hakkında Adana 2. İş Mahkemesinden verilen 12.07.2011 günlü ve 856/598 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Hükmün tefhiminin, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunun 432. maddesindeki prosedür işletildikten ve dosya içeriğinde yer alan Sosyal Güvenlik Kurumu tarafından gönderilen “2010/4032 takip ödeme emrinin” davacıya hangi tarihte tebliğ edildiği ve iş bu davanın süresinde açılıp açılmadığı denetlenemediğinden, dava konusu 2010/4032sayılı ödeme emrinin tebligat suretlerinin ve Kurum alacağına dayanak tüm belgelerin getirtilip dava dosyasına eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.12.2012 gününde oybirliğiyle karar verildi.
