@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2012/37039 E. , 2012/40588 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Yargıtay Başkanlar Kurulu'nun 09.02.2012 günlü kararı ile 3417, 4853 ve 5568 sayılı Kanunlar uyarınca işçi tarafından tasarrufu teşvik ve nema alacağı ile ilgili işveren, Sosyal Güvenlik Kurumu ve Hazine aleyhine açılan davalar sonucunda verilen hüküm ve kararların temyiz incelemesi Yargıtay 21. Hukuk Dairesi'ne verilmiştir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın tasarrufu teşvik ve nema alacağından kaynaklanması ve Yargıtay Başkanlar Kurulu'nun anılan kararına göre dosyanın Yargıtay 21. Hukuk Dairesi'ne GÖNDERİLMESİNE, 04.12.2012 gününde oybirliği ile karar verildi.
