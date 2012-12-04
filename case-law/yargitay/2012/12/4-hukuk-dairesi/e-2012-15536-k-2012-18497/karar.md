@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/15536 E. , 2012/18497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+BİRLEŞEN MAHKEMENİN 2005/124 ESAS NOLU DOSYASI
+BİRLEŞEN MAHKEMENİN 2003/865 ESAS NOLU DOSYASI
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 09/07/2003-21/11/2003-23/03/2005 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 26/06/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar ... ve ... vekili, duruşmasız olarak incelenmesi de davacılar ..., ..., ... (kendisine asaleten ...'e vasi olarak) vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 04/12/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... ile karşı taraftan davacılar vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre tarafların yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve davacılar yararına takdir olunan 900,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 4.136,00 TL'sinin davalılara, 21.15 TL'sinin de temyiz eden davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 04/12/2012 gününde oybirliğiyle karar verildi.
