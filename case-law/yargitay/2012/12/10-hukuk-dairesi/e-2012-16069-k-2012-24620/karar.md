@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/16069 E. , 2012/24620 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1-... adına Av...., 2- ... Tekstil San. ve Tic. A.Ş arasındaki dava hakkında Kartal 3. İş Mahkemesinden verilen 31.05.2012 günlü ve 2010/96E-2012/427K sayılı hükmün, davalı Kurumun avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hüküm, aleyhine hüküm kurulan davalı işveren şirkete “E-5 Karayolu ... Cd. ... No.3 Kartal/İstanbul" adresinde 7201 sayılı Yasanın 35.maddesine göre tebliğ edilmiş ise de, yapılan bu tebligat, anılan davalıya işbu dosyada daha önce bu adreste usulüne uygun tebliğ yapılmadığından geçersizdir.
+Şu halde yapılması gereken iş; davalı şirketin Ticaret Sicil kayıtlarındaki en son adresi sorularak, bildirilecek adresinden gıyabi hükmün tebliği için gönderilmesine, tebliğ edilemediği takdirde bu adreste Tebligat Kanununun 35. maddesine göre tebliğin yapılması ve temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.12.2012 gününde oybirliğiyle karar verildi.
