@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/6392 E. , 2012/8868 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, davacı tarafın paydaşı bulunduğu tapuda kayıtlı taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespitine ilişkindir.
+İncelenen dava dosyası kapsamı, duruşma tutanaklarına yansıyan bilgi ve belgelere göre taraflar arasında görülen Akhisar Sulh Hukuk Mahkemesinin 2005/872 Esas 2009/1463 Karar sayılı ortaklığın giderilmesine ilişkin davanın sonuçlandığı, Yargıtay 6.hukuk Dairesince onanarak 22.06.2010 tarihinde kesinleştiği anlaşılmaktadır. Saptanan bu hukuksal olgu karşısında somut olayda usulün 567.maddesi hükmünde sözü edilen ön mesele sorununun da ortadan kalktığı belirlenmiştir.
+Öğretide ve uygulamada benimsenen yerleşik görüşe göre eda davasının açılmasının mümkün bulunduğu hallerde alacak davalarında kısmen tespit istemi hariç olmak üzere tespit davası açılmasına olanak bulunmamaktadır. Kural olarak hukuki yarar dava koşuludur. Az yukarıda saptanan hukuksal olgular dikkkate alındığında somut olayda dava koşulu gerçekleşmemiştir. Mahkemece bu hukuksal olgular dikkate alınarak davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 05.12.2012 gününde oybirliği ile karar verildi.
