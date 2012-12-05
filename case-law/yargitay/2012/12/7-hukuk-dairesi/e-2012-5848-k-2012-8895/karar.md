@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5848 E. , 2012/8895 K.
+
+"İçtihat Metni"
+Davalılardan ... tarafından Avukat ...'a verilen vekaletnamenin aslı ya da onaylı örneği dosyada bulunmamaktadır. Adı geçen vekilin vekaletnamesi varsa aslının ya da baro pulu eklenmiş ve harçlandırılmış şekilde onaylı örneğinin getirtilerek dosyaya konulması, aksi halde aleyhdeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca bizzat davalı ...'a yöntemine uygun şekilde tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.12.2012 gününde oybirliği ile karar verildi.
