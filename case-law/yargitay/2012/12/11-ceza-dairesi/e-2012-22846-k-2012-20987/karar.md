@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/22846 E. , 2012/20987 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında hatalı gösterilen suç tarihlerinin, sahte faturaların kurumlar vergisinde kullanılması nedeniyle; 2003 takvim yılında sahte fatura kullanmak suçu yönünden 16.04.2004, 2004 takvim yılında sahte fatura kullanmak suçu yönünden ise 16.04.2005 olarak mahkemesince düzeltilmesi olanaklı görülmüştür.
+1- Katılan vekili ve Cumhuriyet savcısının temyizinin incelenmesinde:
+Cumhuriyet savcısı ve katılan vekilinin 20.04.2011 tarihinde usulüne uygun tefhim olunan hükmü, yasal süresinden sonra katılan vekilince 06.09.2011, Cumhuriyet savcısı tarafından 03.06.2011 tarihinde temyiz edildiği anlaşıldığından, vaki temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca istem gibi REDDİNE,
+2- Sanık müdafiinin temyizinin incelenmesine gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2003 ve 2004 takvim yıllarında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, sahte faturaların kurumlar vergisinde kullanılması nedeniyle; suçların işlendiği 2003 takvim yılında sahte fatura kullanmak suçu yönünden 16.04.2004, 2004 takvim yılında sahte fatura kullanmak suçu yönünden ise 16.04.2005 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki “2003 ve 2004 takvim yıllarında sahte fatura kullanmak” suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 05.12.2012 gününde oybirliğiyle karar verildi.
