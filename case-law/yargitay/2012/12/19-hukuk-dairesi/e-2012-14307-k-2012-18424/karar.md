@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/14307 E. , 2012/18424 K.
+
+"İçtihat Metni"Davacı ...Ş. vek. Av. ... ile davalı .Tekstil San. ve Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 25.05.2011 gün ve 386-161 sayılı hükmün onanmasına ilişkin Dairemizin 30.04.2012 gün ve 15294-7248 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre ve özellikle takip talebinde istenen asıl alacak miktarına ve talepname ekindeki alacağın dökümüne ilişkin açıklamalara göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 203,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 05.12.2012 gününde oybirliğiyle karar verildi.
