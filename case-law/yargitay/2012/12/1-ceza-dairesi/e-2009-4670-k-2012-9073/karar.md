@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2009/4670 E. , 2012/9073 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten öldürmeye azmettirme
+HÜKÜM :1-...: TCK.nun 81, 35/2, 29, 62/1,53/1-2-3, 63, 54 maddeleri uyarınca 6 yıl 8 ay hapis cezası.
+2-...'ın kasten öldürmeye azmettirme suçundan beraatine.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... müdafiinin, sanık ... hakkında öldürmeye teşebbüs suçuna azmettirmeden verilen beraat kararına ilişkin gerekçeye yönelik olmayan temyizinde hukuki bir yararı bulunmadığından, bu suçtan kurulan beraat kararına yönelik temyiz isteminin reddine karar verilmiştir.
+2-Oluş ve dosya içeriğine göre;
+Mağdurun; hakkında beraat kararı verilen sanık ...'in kuzeni; hakkında mahkumiyet hükmü kurulan sanık ...'in ise yeğeni olduğu, olay öncesinde sanık ...'in, eşini telefon ile taciz ettiğini öğrenen ve bu duruma sinirlenerek sanık ...'e telefonda küfredip, tehditte bulunan mağdurun, ...'da yaşayan sanık ...'i, olay günü ... il merkezinde görerek; yakalayıp darp etmek amacıyla, araç ile takibe başladığı, bu sırada yanında tanık ...'ın da bulunduğu, takip edildiğini anlayan sanık ...'in, sanık ...'e ait evin önünde aracını durdurarak aşağı inmesi ile, mağdurun da tanık ... ile birlikte ellerinde sopalarla araçtan indikleri ve sanık ...'i darp etmeye çalıştıkları ve sanık ...'e ait evin avlusuna sanık ...'in peşinden girdikleri, saldırıdan kurtulamayacağını anlayan sanık ...'in, dayısı olan sanık ...'e, "Tüfeği getirin, dayı!" şeklinde seslenmesi üzerine; sanık ...'in mağdur ...'i hedef alarak av tüfeği ile ateşi etmesi sonucu, mağdurun, sağ omuz ve sağ klavikula bölgesinden isabetle; akciğerde yaşamsal tehlikeye yol açacak şekilde kontüzyona, sağ kolda hayati fonksiyonları ağır (5.) derecede etkileyen parçalı humerus kırığına ve buna bağlı olarak sağ kolda krepitasyon ve anormal hareket ile sağ el bileği ve parmak ekstansiyonlarında zayıflığa sebebiyet verdiği olayda,
+A-Sanık ... hakkında; tehlike ve zararın ağırlığı dikkate alındığında, 5237 sayılı Yasanın 9-15 yıl arasında ceza öngören 35. maddesinin uygulanması sırasında cezanın üst sınıra yakın tayini yerine, 12 yıl olarak eksik ceza belirlenmesi;
+B-Mağdurdan kaynaklanan ve sanık ...'e yönelen konut dokunulmazlığının ihlalinden ibaret haksız eylem nedeniyle; sanık hakkında hükmedilen temel ceza üzerinden 3/4 ile 1/4 arasında indirim öngören TCK.nun 29. maddesi uyarınca asgari oranda indirim uygulanması gerektiği halde; yazılı şekilde 1/3 oranında indirim yapılarak eksik ceza tayin edilmesi;
+Aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+3-Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'e karşı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişen cezayı azaltıcı nedenlerin niteliği ve derecesi takdir kılınmış, sanık savunması inandırıcı gerekçelerle kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin sübuta, vasfa, yasal savunmaya, sanık lehine hükümlerin uygulanması gerektiğine vesair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 05/12/2012 gününde oybirliği ile karar verildi.
