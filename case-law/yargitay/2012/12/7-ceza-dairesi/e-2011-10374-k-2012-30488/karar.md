@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/10374 E. , 2012/30488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Müdahil vekilinin temyiz isteminin sanık ... hakkında kurulan beraat hükmüne yönelik olduğu anlaşılmakla yapılan incelemede;
+Dava konusu 1498 adet eşarp ve 16 çift bayan çizmesinin faturasız olarak sanık ...' e ait olan ata yüklenmiş vaziyette ele geçirildiği, sanığın soruşturma ve yargılama aşamasında anılan eşyanın faturalı ve yerli üretim olduğuna ilişkin savunmaları ve olaydan beş gün sonra Cumhuriyet Başsavcılığına ibraz ettiği kendisi adına tanzim edilmiş 01.12.2007 tarih 014120 sıra numaralı ... Ayakkabı San. ve Tic. Ltd. Şti. tarafından düzenlenen fatura ile 05.11.2007 tarih 0210099 sıra numaralı ... Tekstil Tic. San. A.Ş. tarafından düzenlenen faturaları ibraz ettiği cihetle, faturaları düzenleyen şirketlerin yetkilileri dinlenerek suça konu eşyayı sattıklarını kabul etmeleri halinde anılan firmanın defter ve belgeleri üzerinde inceleme yapılmak suretiyle gerekirse ithale kadar zincirleme menşe araştırmasının tamamlanması ve halen saklanmış olması halinde ilgili gümrük idarelerinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, beyannamelerin temin edilememesi halinde dava konusu eşarplar, çizmeler ve dosyadaki tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşe ve sair özellikleri itibariyle ayniyet tesbiti yaptırılması ve sonucuna göre bir hüküm kurulması gerektiği gözetilmeden, sadece ... Tekstil Tic. San. A.Ş.'nin yetkilisinin dinlenmesi ve bu şirkete ait fatura incelenmesiyle yetinilerek sanık hakkında eksik inceleme sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, müdahil vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün istem gibi BOZULMASINA, 05.12.2012 gününde oybirliğiyle karar verildi.
