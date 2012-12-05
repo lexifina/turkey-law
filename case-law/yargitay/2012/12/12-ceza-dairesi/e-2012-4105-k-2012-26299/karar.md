@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/4105 E. , 2012/26299 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1-2-b, 53/6, 51/1-3.
+maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış, takdiri indirim nedenleri ise örnekleme yoluyla sayılmış, ancak bu hallerin sınırlı olmadığı, tamamının sayılmasının da mümkün olmayacağı nazara alınarak benzer durumların da bu kapsamda değerlendirilebileceği "gibi" şeklinde ifade edilmiş; 765 sayılı TCK'nın 59. maddesinden farklı olarak, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca takdiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise fiili takdirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili takdirin uygulanan diğer müesseler karşısında hukuka aykırılık oluşturduğu ya da dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. İncelenen dosyada mahkemenin fiili takdirinde dosya kapsamı itibariyle bir isabetsizlik bulunmadığı anlaşıldığından ve yine temyiz incelemesi safhasında UYAP ortamından sanığa ait sürücü belgesi bilgileri alınarak dosya kapsamına konulduğu görüldüğünden, tebliğnamedeki bozma düşüncelerine iştirak edilmemiş;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin kararın usul ve yasaya aykırı olduğuna, sanığın beraatine karar verilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 05.12.2012 tarihinde oybirliği ile karar verildi.
