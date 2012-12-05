@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/10656 E. , 2012/21035 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İkametgah belgesinde sahtecilik
+HÜKÜM : Beraat
+
+I- Mahalle muhtarı olan sanık ...’ın 28.03.2004 tarihinde yapılan mahalli seçimlerde kendisine oy vereceklerine inandığı diğer sanıklara adreslerinde oturmadıkları halde seçmen kaydı için ikamet belgesi düzenleyip vermesi diğer sanıkların da bu sahte ikametgah belgelerini bilerek kullanmaları iddiasıyla açılan davada, anılan seçimlerde aday olup seçilemeyen şikayetçinin, suçtan doğrudan doğruya zarar görmediğinden davaya katılma hakkı bulunmadığı, hukuka aykırı olarak verilen katılma kararının hükmü temyiz etme hak ve yetkisi vermeyeceği cihetle vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Cumhuriyet savcısının temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "ikametgah belgesinde sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 05.12.2012 gününde oybirliğiyle karar verildi.
