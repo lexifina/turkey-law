@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8388 E. , 2012/10311 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Necip Fazıl Mahallesi çalışma alanında bulunan 261 ada 13 parsel sayılı 290,33 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, bahçe olarak kullanıcısı tespit edilemediği şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın kendi zilyetliğinde olduğunu ileri sürerek, lehine zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, 261 ada 13 nolu parselde kayıtlı taşınmazın tapu kaydının beyanlar hanesine ''İş bu taşınmaz bahçe olarak 2001 yılından beri ...'tan olma ...'in fiili kullanımındadır.'' şeklinde şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.12.2012 gününde oybirliği ile karar verildi.
