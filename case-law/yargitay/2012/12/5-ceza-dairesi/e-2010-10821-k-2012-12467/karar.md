@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2010/10821 E. , 2012/12467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, sahtecilik
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında zimmet ve sahtecilik suçlarından iddianame ile kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazine ile ilgili kamu kurum ve kuruluşlarının zimmet suçunun mağduru olduğu, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile ilgili kamu kurum ve kuruluşunun duruşmadan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği, ancak dosyada Hazinenin ve ilgili kamu kurum ve kuruluşunun duruşmadan haberdar edildiğine, ayrıca Hazine ve ilgili kurumunun kanun yoluna başvurma haklarının bulunduğu nazara alınarak, yokluklarında verilen hükmün tebliğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Hazine ve ilgili kuruma haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/12/2012 tarihinde oybirliğiyle karar verildi.
