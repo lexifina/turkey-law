@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2012/7808 E. , 2012/13601 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi dışında davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 Sayılı HMK'nun geçici 3/1 maddesine göre; Bölge Adliye Mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2.maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur. Buna göre 1086 sayılı HUMK'nun geçici 2.maddesi atfıyla aynı kanunun 437.maddesi uyarınca sulh mahkemesi kararlarına karşı temyizi süresi, kararın tebliğinden itibaren sekiz gündür.
+Mahkeme hükmü davalı vekiline, 16.4.2012 tarihinde tebliğ edilmiş, temyiz dilekçesi, HUMK'nun 437.maddesinde öngörülen 8 günlük yasal süre geçirildikten sonra 30.4.2012 tarihinde temyiz defterine kaydedilmiş ve aynı gün harcı yatırılmıştır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay'ca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin süre yönünden REDDİNE ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 5.12.2012 gününde oybirliğiyle karar verildi.
