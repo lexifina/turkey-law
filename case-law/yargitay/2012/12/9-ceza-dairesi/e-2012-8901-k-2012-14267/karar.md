@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2012/8901 E. , 2012/14267 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlünün kaçması
+Hüküm : TCK'nın 292/1, 293, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 58. maddesinin uygulanması sırasında adli sicil kaydındaki hangi ilamın hükme esas alındığının karar yerinde gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 5. bendinde yer alan "Sanık hakkında" ibaresinden sonra gelmek üzere "adli sicil kaydındaki tekerrüre esas Kütahya 2. Asliye Ceza Mahkemesinin, 06.03.2007 tarih ve 2006/440 esas, 2007/79 karar sayılı ilamı nedeniyle" cümlesinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.12.2012 tarihinde oybirliğiyle karar verildi.
