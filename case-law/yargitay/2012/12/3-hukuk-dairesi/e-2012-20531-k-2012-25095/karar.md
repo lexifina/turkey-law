@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/20531 E. , 2012/25095 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Davacı ... köyü tüzel kişiliğince davalılar ... ve diğerlerine karşı açılan davada suya Elatmanın önlenmesi istenilmiş, davacı Hazine tarafından davalılar ... aleyhine açılan birleşen davada davalı adına kayıtlı olan 109 Ada 311 Parsel sayılı taşınmazın tapu kaydının iptali ile davacı Hazine adına tescili talep ve dava edilmiştir. Mahkemece birleşen tapu iptal tescil davasının reddine, suya el atmanın önlenmesi davasının kabulüne karar verilmiş, hüküm taraf vekillerince tapu iptal tescil ve suya elatmanın önlenmesi yönünden temyiz edilmiştir. Dosya içerisinde bulunan aynı yerlere ilişkin tapu iptal tescil ve suya el atmanın önlenmesine ilişkin Karacasu Asliye Hukuk Mahkemesinin 1997/59 E.- 1999/109 K.sayılı ilamın temyiz incemesi Yargıtay 8.Hukuk Dairesince yapılmış olup, uyuşmazlığın bu hali ile temyiz incelemesi ile görevli daire Yargıtay 8.Hukuk Dairesidir.
+Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Yargıtay Birinci Başkanlığına gönderilmesine, 05/12/2012 gününde oybirliğiyle karar verildi.
