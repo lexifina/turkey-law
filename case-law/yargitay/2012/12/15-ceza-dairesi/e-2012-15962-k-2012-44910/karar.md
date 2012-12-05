@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/15962 E. , 2012/44910 K.
+
+"İçtihat Metni"
+
+Sanık ...'ın resmi belgede sahtecilik ve dolandırıcılık suçlarından mahkumiyetine dair ... 2. Ağır Ceza Mahkemesince verilen 18.04.2007 tarih ve 2006/80 esas, 2007/178 karar sayılı karar aleyhine vaki temyiz istemi üzerine, onama ve bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02.11.2009 gün ve 2007/205162 sayılı tebliğnamesiyle Dairemize gönderilmiş, Dairemizin 19.09.2012 gün ve 2011/15720 esas 2012/41723 sayılı kararıyla hükümlerin düzelterek onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan Kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 19/09/2012 gün ve 2011/15720 esas, 2012/41723 sayılı kararının sanık ... açısından KALDIRILMASINA,
+UYAP sisteminden alınan 05.12.2012 tarihli nüfus kayıt örneğine göre sanığın hüküm tarihinden sonra 24.01.2011 tarihinde öldüğü anlaşılmakla; hakkındaki kamu davalarının 5237 sayılı TCK'nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak; bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davalarının 5237 sayılı TCK'nun 64. ve CMK'nun 223/8. maddeleri gereğince DÜŞMESİNE, 05/12/2012 gününde oybirliğiyle karar verildi.
