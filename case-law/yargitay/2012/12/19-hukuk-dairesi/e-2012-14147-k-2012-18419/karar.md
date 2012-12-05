@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/14147 E. , 2012/18419 K.
+
+"İçtihat Metni"Davacı ...Ş vek. Av. ... ile davalı ... Elekt. Dağt. A.Ş Müess. Müd. (.) vek. Av. ... İhbar Olunan: Kültür ve Turz. Bakanlığı Hazine Müsteşarlığı vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 30.12.2011 gün ve 414-539 sayılı hükmün onanmasına ilişkin Dairemizin 30.05.2012 gün ve 2813-9157 sayılı ilamına karşı ihbar olunan vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Karar düzeltme talebinde bulunan hazine vekili hükmü davalı yanında davalı ile birlikte temyiz ettiğinden temiz incelemesi yapılmış ise de davalı karar düzeltme talebinde bulunmadığından ve ihbar olunan durumundaki Hazine Müsteşarlığı ile ... davanın tarafı olmadıklarından ve tek başına karar düzeltme talebinde bulunamayacaklarından Hazine vekilinin karar düzeltme talebinin bu nedenlerle REDDİNE, 05.12.2012 gününde oybirliğiyle karar verildi.
