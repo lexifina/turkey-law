@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/5132 E. , 2012/7181 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, dava dışı borçlu...'nin kullandığı konut kredisi nedeniyle şikayet edilen bankaya rehinli olan taşınmazın banka tarafından rehnin paraya çevrilmesi yoluyla yapılan icra takibi sonucunda satıldığını, İcra Müdürlüğü'nün şikayetçi bankanın dava dışı borçlunun kefil olduğu başka bir kredi sözleşmesi dolayısıyla ipotekli taşınmaza dayanarak borçlu aleyhine başlattığı diğer takip dosyasını da satışın yapıldığı dosyayla birleştirerek satış parasının tamamının şikayet olunan bankaya ödenmesine karar verdiğini, ancak birleşen dosyadaki alacağın ipotek kapsamına dahil olmadığını ileri sürerek, sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili, ipotek belgesi ve resmi senedin birinci maddesinde, satılan taşınmazın dava dışı borçlu...'nin veya kefillerinin bankaya ve bankanın diğer şubelerine karşı asaleten veya kefaleten doğmuş ve doğacak tüm borçlarının teminatı olduğunun açıkça yazılı olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayet olunan ile borçlu arasında teminat ipoteği tesis edildiği, resmi ipotek belgesine göre borçlu ...nin hem kendisinin asaleten ve kefaleten doğmuş ve doğacak borçlarını, hem de kefillerin asaleten ve kefaleten doğmuş ve doğacak tüm borçlarının teminat kapsamında olduğu, bu kapsamdaki alacaklar için farklı zamanlarda olabilecek şekilde borçlar muaccel oldukça limit tutarına ulaşıncaya kadar ipotek dahiline alınmasının mümkün bulunduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366. Maddesi uyarınca ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 05.12. 2012 tarihinde oybirliğiyle karar verildi.
