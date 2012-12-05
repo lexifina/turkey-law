@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/17554 E. , 2012/44843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önceden kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CYY’nın 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Zilyedinin rızası olmadan başkasına ait taşınır bir malı, kendisine veya başkasına bir yarar sağlamak maksadıyla bulunduğu yerden almak, hırsızlık suçunun temel şeklidir. Taşınır malın alınmasının suç oluşturabilmesi için, zilyedinin rızasının bulunmaması gerekir. Güveni kötüye kullanma suçunda ise, başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyetliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, cezalandırılmaktadır. Zilyetlik rızayla faile devredilmelidir.
+Somut olayda; sanığın,müştekiye ait aracın anahtarını bulunduğu yerden alarak, bu anahtar ile aracı çalıştırmak suretiyle götürmesi şeklinde iddia ve kabul olunan eylemi 5237 Sayılı TCK'nun 142/2-d.maddesinde müeyyideye bağlanan hırsızlık suçunu oluşturduğu gözetilmeden yazılı şekilde güveni kötüye kullanmak suçundan hüküm kurulması
+Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayııl CMUK.nun 321.maddesi uyarınca BOZULMASINA, 05.12.2012 tarihinde oybirliğiyle karar verildi.
