@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2011/1038 E. , 2012/40956 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı, ücret, ikramiye ile ilave tediye alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davaya konu istekler toplu iş sözleşmesinin süresinin sona erdiği ve dava tarihine göre henüz yeni toplu iş sözleşmesinin imzalanmadığı dönemi ilgilendirdiğinden 31.12.2004 tarihinden sonraya ait istekler bakımından en yüksek işletme kredisi faizine karar verilmesi hatalıdır. Ücret ve ikramiye istekleri yönünden 4857 sayılı İş Kanunu’nun 34. Maddesi gereğince faiz uygulanmalıdır. Hükmün bu yönden bozulması gerekmişse de sözü edilen durum yeniden yargılamayı gerektirmediğinden HMK geçici 3. maddesi yollamasıyla HUMK 438/7. maddesi uyarınca hükmün aşağıdaki gibi düzeltilerek onanmasına karar verilmiştir.
+Sonuç: Temyiz olunan kararın, hüküm fıkrasında yazılı olan, “Ücret fark alacağının 31,00-TL'lik bölümüne 23/01/2005 tarihinden 62,00-TL'lik bölümüne 23/02/2005 tarihinden itibaren, 57,00-TL'lik bölümüne 23/03/2005 tarihinden, 64,00-TL'lik bölümüne 23/04/2005 tarihinden, 62,00-TL'lik bölümüne 23/05/2005 tarihinden, 64,00-TL'lik bölümüne 23/06/2005 tarihinden ve 33,00-TL'lik bölümüne 23/07/2005 temerrüt tarihinden itibaren en yüksek işletme kredi faiz oranının uygulanmasına,
+İkramiye fark alacağı için temerrüt tarihi olan 01/07/2007 tarihinden itibaren bankalarca işletme kredisine uygulanan en yüksek faiz oranının uygulanmasına” bölümünün çıkarılarak yerine, “Ücret fark alacağının 31,00-TL'lik bölümüne 23/01/2005 tarihinden 62,00-TL'lik bölümüne 23/02/2005 tarihinden itibaren, 57,00-TL'lik bölümüne 23/03/2005 tarihinden, 64,00-TL'lik bölümüne 23/04/2005 tarihinden, 62,00-TL'lik bölümüne 23/05/2005 tarihinden, 64,00-TL'lik bölümüne 23/06/2005 tarihinden ve 33,00-TL'lik bölümüne 23/07/2005 temerrüt tarihinden itibaren bankalarca mevduata uygulanan en yüksek faiz oranının uygulanmasına,
+İkramiye fark alacağı için temerrüt tarihi olan 01/07/2007 tarihinden itibaren bankalarca mevduata uygulanan en yüksek faiz oranının uygulanmasına,” yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA” 05.12.2012 tarihinde oybirliğiyle karar verildi.
