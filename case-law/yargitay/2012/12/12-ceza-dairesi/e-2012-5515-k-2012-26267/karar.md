@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/5515 E. , 2012/26267 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 51/1-3-7-8, 53/6. maddeleri uyarınca mahkumiyet, erteleme, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+24/07/2008 tarihinde saat 15:00 sıralarında, katılan ...'ın idaresindeki oto ile, 7 m. genişliğindeki, refüjle bölünmüş, düz, eğimsiz, görüşü açık yolda seyrederken, sağdaki köy yolu ayrımı kavşağına geldiklerinde; sanığın bölünmüş yolun diğer bölümünden karşı yönden gelip bu köy yoluna devam etmek üzere, yönetimindeki traktörle kavşağa girip, sola 90 derecelik açıyla dönüş yapan ve ilk geçiş hakkını sağından gelmekte olan katılan...'ın yönetimindeki otoya vermeyerek ana yoldan tali yola kontrolsüz şekilde geçiş yaparak, katılan ... yönetimindeki otonun, traktörünün arkasındaki saman balya makinasına çarpmasına ve sonucunda katılan ...' ın vücudunda kemik kırığı oluşacak şekilde, ...'ın ise etkisi basit tıbbi müdahale ile giderilebilir şekilde yaralanmalarına neden olması şeklinde gerçekleşen olayda, sanığın oluşla uyumlu trafik kaza tesbit tutanağı ve bilirkişi raporunda da belirtildiği üzere asli kusurlu oluşu karşısında, TCK'nın 61. maddesindeki ölçütler dikkate alınarak sanığın kusur durumu ve eylem sonucu meydana gelen zararın ağırlığı gözetilerek temel cezanın tayininde alt sınırdan uzaklaşılması gerektiği düşünülmeyerek, takdiren denilmek suretiyle temel cezanın alt sınırdan belirlenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 05/12/2012 tarihinde oybirliğiyle karar verildi.
