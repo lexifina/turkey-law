@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/14077 E. , 2012/18609 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... Telekomünikasyon A.Ş.vekili Avukat ... tarafından, davalı ... aleyhine 23/05/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/03/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı ... tarafından yol çalışması amacıyla başlatılan kazı çalışması sırasında yer altı kablolarının kopartılması nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem kısmen kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+11/02/1959 gün ve 17/5 sayılı Yargıtay İçtihadı Birleştirme Kararının 1. bendinde belirtildiği üzere, bir kamu kurumunun görevlerinden olan bir işi yapmayı kararlaştırması idari bir karar olduğu gibi bu kararı yerine getirmek üzere plan ve proje yapıp o plan ve projeler gereğince iş görmesi de idari kararın sonucu olan idari eylemdir. O halde bu davaya konu edilen iddialar nedeniyle açılacak davaya bakma görevi idari yargı yerine aittir.
+Yerel mahkemece açıklanan yön gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddedilmesi gerekirken, işin esası incelenerek, istemin kabulüne karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/12/2012 gününde oybirliğiyle karar verildi.
