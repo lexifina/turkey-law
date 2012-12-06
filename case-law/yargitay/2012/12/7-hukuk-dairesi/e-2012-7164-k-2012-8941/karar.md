@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7164 E. , 2012/8941 K.
+
+"İçtihat Metni"
+1-Dava konusu 111 ada 107 parsel sayılı taşınmaza komşu 111 ada 30, 31, 110, 17, 106 ve 32 parsel sayılı taşınmazların onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması,
+2-Dava dışı 111 ada 31 parsele revizyon gören 27.4.1959 tarih 26 sayılı tapu kaydının bilgisayar çıktısı olarak tedavülleri ile birlikte Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması,
+3-3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörüldüğü şekilde davacının miras bırakanı ... ... ve mirasçıları yararına kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başka taşınmaz mal tespit ya da tescil edilip edilmediğinin, Kadastro, Tapu Sicil ve Hukuk Mahkemeleri Yazı işleri Müdürlüklerinden ayrı ayrı sorulup saptanarak, tespit edilen taşınmazlar varsa sözü edilen taşınmazların tespit tutanakları ve varsa dayanakları kayıtların, davalı iseler dava dosyalarının getirtilerek dosya içerisine alınması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2012 tarihinde oybirliği ile karar verildi.
