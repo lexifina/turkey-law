@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/11050 E. , 2012/45082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklardan ...'ın taşkınlık çıkarmaması için görevli polis memurlarınca ... Adliyesi'nden uzaklaştırılmak istenirken “ben askerim lan siz kimsiniz, bırakın beni, şerefsizler, ananızı avradınızı sinkaf ederim”, dediği, şikayetçi polis memurlarını, itekleyip, yumruk ve tekmeler ile görevli memurlara direndiği, “kafanızı koparırım, sizin gibi itleri ben çok gördüm” dediği, icra mahkemeleri ilan panosuna kafa atarak camını kırdığı, bu olayları gören diğer sanık ...'in de “ağabeyimi bırakın lan, ananızı avradınızı sinkaf ederim” dediği olayda zincirleme olarak kamu görevlilerine görevleri nedeni ile alenen hakaret, kamu malına zarar verme, görevi yaptırmamak için direnme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Görevi yaptırmamak için direnme suçunun birden fazla polis memuruna karşı direnilerek hukuksal anlamda tek bir fiil ile gerçekleştirilmesi nedeniyle aynı nev'inde fikri içtimanın koşulları gerçekleşmiş bulunduğundan, sanık hakkında anılan suçtan tayin olunan cezanın TCK'nın 43/2.maddesi ile arttırılması gerektiği gözetilmeden eksik ceza tayini ile sanığın adli sicil kaydında tekerrüre esas mahkumiyeti bulunduğu halde 5237 sayılı TCK.nun 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 06.12.2012 tarihinde oybirliğiyle karar verildi.
