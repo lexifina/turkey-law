@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/27570 E. , 2012/30719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5411 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+01.11.2005 gün ve 25983 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5411 sayılı Bankacılık Kanununun 164. maddesi, "Bu Kanunda tanımlanan düzeltici, iyileştirici ve kısıtlayıcı önlemleri almamak, işlemlerin kayıt dışı bırakılması ve gerçeğe aykırı muhasebeleştirme ve zimmet suçları ile sistemi engelleme, bozma, verileri yok etme veya değiştirme, bankacılık ve müşteri sırlarının açıklanması, bankacılık faaliyeti çerçevesinde işlenen nitelikli dolandırıcılık, bu suçların işlenmesi amacına yönelik olarak örgüt kurmak, yönetmek veya örgüte üye olmak veya bu suçlarla bağlantılı olup da ağır ceza mahkemesinin görev alanına giren suçlara ait davalar, fiilin işlendiği yerin bağlı olduğu ilin adıyla anılan (1) numaralı ağır ceza mahkemelerinde görülür. Gerekli görülen yerlerde Adalet Bakanlığı'nın teklifi üzerine Hakimler ve Savcılar Yüksek Kurulunca bu tür suçlara bakmak üzere o yerlerdeki diğer ağır ceza mahkemeleri de görevlendirilebilir veya yeni ağır ceza mahkemesi de kurulabilir." amir hükmü, aynı kanunun 159. maddesinde düzenlenen sırların açıklanması suçuna ilişkin özel yetki kuralı getirdiğinden görevsizlik kararı verilerek dosyanın Adana 2. Ağır Ceza Mahkemesine gönderilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, 06.12.2012 günü oybirliğiyle karar verildi.
