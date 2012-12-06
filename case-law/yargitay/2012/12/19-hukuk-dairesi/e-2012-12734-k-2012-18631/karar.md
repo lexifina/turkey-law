@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2012/12734 E. , 2012/18631 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine vaki itiraz üzerine açılan itirazın iptali ve icra inkar tazminatının tahsili istemine ilişkindir. Davalı, davaya cevap vermemiştir. Mahkemece iddia, savunma, toplanan delillere ve bilirkişi raporuna göre davacının, davalıdan takip tarihi itibariyle toplam 13.205,86 TL alacaklı olup, ihtarnameye rağmen teminat mektubunun iade edilmeyip, komisyon borcu da ödenmediğinden 658,86 TL teminat mektubunun deposu talebinin yerinde olduğu, alacağın likit bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir. Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.12.2012 gününde oybirliğiyle karar verildi.
