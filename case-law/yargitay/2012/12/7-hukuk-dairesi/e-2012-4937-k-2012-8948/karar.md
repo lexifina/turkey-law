@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4937 E. , 2012/8948 K.
+
+"İçtihat Metni"
+Dava dışı Hatip ... adına tespit edilen 109 ada 19,43,115 ada 23,76,119 ada 1,140 ada 2,142 ada 1, dava dışı ... ... adına tespit edilen 144 ada 11,dava dışı ... eşi ... ... adına tespit edilen 109 ada 43,143 ada 1 parsel sayılı taşınmazlara ait tutanak örneklerinin ve varsa dayanakları tapu kayıtlarının Tapu Müdürlüğünden, vergi kayıtlarının İlçe Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2012 tarihinde oybirliğiyle karar verildi.
