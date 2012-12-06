@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/13976 E. , 2012/18607 K.
+
+"İçtihat Metni"Davacı ... Mal. Taah. Tic. San. Ltd. Şti. vek.Av.... ile davalılar 1. Hazır Beton İnş. San. Tic. Ltd. Şti. vek.Av.. 2-. Hizm. A.Ş. vek.Av.... arasında görülen dava hakkında ... 3.Asliye Ticaret Mahkemesinden verilen 09.07.2009 gün ve 90/194 sayılı hükmün bozulmasına ilişkin Dairemizin 15.02.2012 gün ve 7769/2243 sayılı ilamına karşı davalı ... AŞ. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle hükümden sonra davacı borçlu ile davalı ... arasında düzenlendiği bildirilen ve bir örneği dosyaya sunulan "Borç Tasfiye Protokolü"nün mahkemece bozmaya uyulması halinde yeniden yapılacak yargılama sırasında değerlendirilebileceğinin tabi bulunmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı ... AŞ. vekilinin karar düzeltme isteminin REDDİNE, takdiren 203.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 06.12.2012 gününde oybirliğiyle karar verildi.
