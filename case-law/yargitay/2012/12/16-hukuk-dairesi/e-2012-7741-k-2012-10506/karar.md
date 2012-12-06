@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/7741 E. , 2012/10506 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Zerzavatçı Köyü çalışma alanında bulunan 126 ada 8 parsel sayılı 287,34 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın 15 yıldan beri ...'nün kullanımında olduğu ve parsel üzerindeki deponun ... ait olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazın, davacı ...'nun zilyetliğinde olduğunun tespitine ve beyanlar hanesindeki mevcut zilyetlik şerhin kaldırılmasına, taşınmazın davacı ...'nun kullanımında olduğunun şerhedilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.12.2012 gününde oybirliği ile karar verildi.
