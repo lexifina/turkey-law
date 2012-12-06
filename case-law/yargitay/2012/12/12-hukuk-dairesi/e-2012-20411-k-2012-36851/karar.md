@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/20411 E. , 2012/36851 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 2. İcra Hukuk Mahkemesi
+TARİHİ : 01/02/2012
+NUMARASI : 2011/379-2012/258
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Genel haciz yoluyla yapılan takipte borçlu Sağlık Bakanlığı'na izafeten Taksim Eğitim ve Araştırma Hastanesine örnek (7) ödeme emrinin gönderildiği ve borçlu bakanlık vekili yasal sürede şikayet yoluyla, takibin husumet ehliyeti olmayan hastane hakkında yapılması nedeniyle takibin iptalini ve döner sermaye hesabı üzerine konulan haczin kaldırılmasını istemiş, mahkemece husumet ehliyeti yokluğu sebebiyle takibin iptaline karar verilmiş ise de takip "bakanlığa izafeten" yapıldığından bakanlığın da tüzel kişiliğinin bulunması nedeniyle taraf ehliyetine sahiptir. Bu nedenle takibin husumet ehliyeti yokluğu sebebiyle iptal edilmesi doğru değildir.O halde ehliyete yönelik şikayetin reddiyle borçlunun sair şikayet nedenlerinin incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile iptal kararı verilmesi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/12/2012 gününde oybirliğiyle karar verildi.
