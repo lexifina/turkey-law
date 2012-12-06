@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/12507 E. , 2012/14035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, davacı ...'ın ... ve... çocuğu olan nüfus kaydının iptali ile gerçek babası ... ve... kızı olarak düzeltilmesini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili, dava dilekçesinde, davacının ... ile...'nın kızı olduğunu, davacı nüfusa kaydedilmeden henüz küçükken babası ...'in ölmesi üzerine annesi...'nın köyü terkettiğini ve bir daha haber alınamadığını, davacının amcası davacıyı ... ve eşi... ... kızı olarak nüfuslarına yazdırdığını, yanlış nüfus kaydı nedeni ile davacının kızı...'nin eşi ... ile dayı yeğen göründüklerini ve bu nedenle evliliklerinin iptali için dava açıldığını bildirerek, davacı ...'ın ... kızı ve anne adı da... olarak nüfus kaydının düzeltilmesi istenilmiş, mahkemece, kanıtlanamayan davanın reddine karar verilmiştir.
+Nüfus kaydının düzeltilmesi davaları kamu düzeni ile yakından ilgili olup hakim, dosyada mevcut kanıtlarla ve bilgilerle yetinmeyip kendiliğinden yapacağı araştırma ile elde edeceği bulguları da dikkate alarak hiç bir kuşkuya yer bırakmayacak şekilde doğru sicil oluşturmalıdır. Bu bağlamda baba olduğu iddia edilen ... ile anne...'nın (...'nın nüfus kaydı da bulunarak) sağ olup olmadıkları tespit edilip sağ ise kendileri, ölü ise mirasçıları davaya dahil edilerek ve dava ile ilgili tespit edilecek tüm kanıtlar ve varsa tarafların gösterecekleri yeni kanıtları toplanıp sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.12.2012 gününde oybirliğiyle karar verildi.
