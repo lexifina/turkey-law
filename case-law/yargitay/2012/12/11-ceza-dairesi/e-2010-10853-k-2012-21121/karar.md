@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/10853 E. , 2012/21121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK.nun 204/1, 43/1, 62/1, 53/1, 63. maddeleri uyarınca 2 yıl 1 ay hp, hak yoksunluğu, tutukluluğun mahsubu
+
+Mahkemece TCK'nun 53/1-c maddesinde yazılı hak yoksunluğuna şartla tahliye tarihine kadar hükmedilmiş olması karşısında, tebliğnamedeki hükümde bu hususun gözetilmediğinden bahisle bozma isteyen düşünceye iştirak edilmemiştir.
+1-Belgelerde yapılan sahteciliğin aldatma yeteneği bulunup bulunmadığının takdir ve tayini mahkemeye ait olduğu cihetle; öncelikle sahte olduğu iddia edilen nüfus cüzdanı ve pasaport asıllarının duruşmaya getirtilip incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra iğfal kabiliyetlerinin bulunup bulunmadığı yöntemince araştırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Kabule göre de;
+2-5237 sayılı TCK'nun 43. maddesine göre 'Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi' durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, sanığın, Hamza Küçük isimli şahıs adına düzenlenmiş ancak, üzerinde kendi fotoğrafı bulunan sahte pasaport ve nüfus cüzdanı ile 17.03.2008 günü yurt dışına çıkmak isterken yakalandığı olayda, belgelerin farklı zamanlarda yapıldıklarına ilişkin kesin delil bulunmadığı cihetle, tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği ve birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.12.2012 gününde oybirliğiyle karar verildi.
