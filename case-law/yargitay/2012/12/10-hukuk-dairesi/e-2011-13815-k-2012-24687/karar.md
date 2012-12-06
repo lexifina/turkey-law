@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/13815 E. , 2012/24687 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :548-402
+
+1-) Temyiz eden davalılar ... ve ... vekillerinin nispi harç yerine maktu harç yatırmak suretiyle eksik harç yatırmış oldukları anlaşılmaktadır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen kanun ve içtihadı birleştirme kararı hükmüne aykırı olarak, temyiz yoluna başvuran davalılar ... ve ... vekilleri tarafından temyiz dilekçelerinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca, Hukuk Usulü Muhakemeleri Kanunu'nun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçelerinin reddi yönüne gidilirse davalılar ... ve ... vekillerine tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere,
+2-) Şişli 2. Asliye Hukuk Mahkemesi'nin 2010/138 Esas sayılı dosyasının veya onaylı suretinin mahkemesinden celbedilerek, eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.12.2012 gününde oybirliğiyle karar verildi.
