@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/7913 E. , 2012/21179 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43, 62. maddeleri gereğince 2 yıl 1 ay hapis cezası ile cezalandırılması, 53/1-a-b-c-d-e maddesinin uygulanması
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın, suça konu yeşilkart sağlık karnelerindeki vize işlemlerini sahte olarak yaptırdığının iddia ve kabul olunması, 14.04.2008 tarihli temyiz dilekçesinde “yeşil kartların vize işlemlerini Hazro'nun Varınca köyünde ikamet eden ... adında tanıdığına yaptırdığını” açıklaması karşısında, sahte vize işlemlerinin farklı tarihlerde yapıldığına dair kesin delil bulunmayıp, TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerektiği ve zincirleme suç hükümlerinin uygulanamayacağı, eylemin bütün halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı, sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayini gerektiği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 06/12/2012 gününde oybirliğiyle karar verildi.
