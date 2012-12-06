@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/7854 E. , 2012/21196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : Düşme
+
+Sanıklara yüklenen "resmi belgede sahtecilik" suçunun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarına göre, aynı Kanunun 66/1-e, 67/4. maddelerinde öngörülen asli zamanaşımına tabi bulunduğu, sanık ...'ın 28.09.2004 tarihinde yapılan sorgusunun 5237 sayılı TCK'nun 67/2-a. maddesi uyarınca tüm sanıklar hakkındaki dava zamanaşımını kestiği ve aynı maddenin 3. fıkrası uyarınca zamanaşımının o tarihten itibaren yeniden işlemeye başladığı, bu nedenle hüküm tarihinde dava zamanaşımı süresinin gerçekleşmediği gözetilmeden, kamu davasının düşürülmesine karar verilmesi yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak 5237 sayılı TCK’nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 16.11.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 06.12.2012 günü oybirliğiyle karar verildi.
