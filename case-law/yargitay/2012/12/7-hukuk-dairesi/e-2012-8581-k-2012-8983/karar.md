@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8581 E. , 2012/8983 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 27.11.2012 günü belirlenen saatte temyiz edenler ... vekili Av.... ve ... vekili Av.... ... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü;
+Dava, haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75'er TL harcın taraflardan ayrı ayrı alınmasına, Yargıtay duruşmasında kendilerini vekille temsil ettiren taraflar yararına ayrı ayrı takdir ve tespit olunan 900,00'er TL vekalet ücretinin taraflardan alınarak karşı tarafa verilmesine, 06.12.2012 gününde oybirliği ile karar verildi.
