@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/6967 E. , 2012/8940 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 379 ada 1 parsel sayılı 149228.70 m2 yüzölçümündeki taşınmaz ham toprak niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 379 ada 1 parsel sayılı taşınmaz üzerinde tespit gününde davacı yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, davacının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 06.12.2012 gününde oybirliği ile karar verildi.
