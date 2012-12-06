@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/3471 E. , 2012/21188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : TCK'nun 204/1, 43/1, 62/1, 53/1-2-3. maddeleri uyarınca 2 yıl 6 ay hapis cezası
+
+1- Hükme esas alınan ve Bursa Kriminal Polis Laboratuvarınca düzenlenen 04.10.2006 tarihli raporda, suça konu sertifikaların tümden sahte oluşturulduğunun, bahse konu belgelerin orijinal örneklerinin taraflarına gönderilmemiş olduğundan daha ileri bir derecede kanaat sunulamadığının belirtilmesi karşısında, sahtecilik suçlarında aldatıcılık özelliğinin tespitinin hakime ait olduğu, suça konu belgeler ile mukayeseye elverişli orijinal örnekleri getirtilerek duruşmada incelenip özelliklerinin duruşma tutanağına yazıldıktan sonra aldatma kabiliyetlerinin bulunup bulunmadığının gerekçede tartışılması, lüzumu halinde uzman bilirkişiden görüş alınması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2- Sanığın kendi adına düzenlenmiş 03.02.2002 tarihli 10 adet eğitim belgesini 12.09.2006 tarihinde Erdek Liman Başkanlığına ibraz ederek aynı anda kullanmasından ibaret eylemde; suça konu sahte belgelerin farklı tarihlerde düzenlendiklerine ilişkin dosyada bir delil bulunmaması karşısında Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer bir çok kararında açıklandığı üzere, 5237 sayılı TCK'nun 43/1. maddesinde “değişik zamanlarda” ibaresi bulunması nedeniyle, aynı anda birden fazla sahte belgenin kullanılması halinde zincirleme suç hükümlerinin uygulanamayacağı ancak birden çok sahte belgenin kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 06.12.2012 gününde oybirliğiyle karar verildi.
