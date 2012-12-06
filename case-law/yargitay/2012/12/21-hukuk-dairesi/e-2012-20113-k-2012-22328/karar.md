@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2012/20113 E. , 2012/22328 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Davacının uyuşmazlık konusu 01/01/1991 ile 01/01/1992 tarihleri arasında kalan dönemlerde sigortalılığının iptal edildiğinin, 16/05/2001 tarihli Kurum yazısı ile davacıya bildirildiği dosya içerisindeki bilgi ve belgelerden anlaşıldığından, Kurumun iptal işlemi öncesindeki prim ödemelerinin uyuşmazlık konusu dönemi kapsayıp kapsamadığının, davalı Kurum'dan sorularak alınacak cevapla birlikte gönderilmesi için dosyanın geri çevrilmesine rağmen, davacının prim ödemelerine ilişkin bir listenin eklenerek dosyanın temyiz incelemesine gönderildiği anlaşılmıştır. Kurum yazısına ekli listedeki ödemeler ile ödeme tarihleri dosya içerisinde zaten bulunmaktadır. Ancak 16/05/2001 iptal işlem tarihi öncesindeki ödemelerin uyuşmazlık konusu 01/01/1991-01/01/1992 tarihleri arasını kapsayıp kapsamadığı dosyadaki bilgi ve belgelerden anlaşılamadığı gibi uyuşmazlık konusu dönemi de kapsar biçimde tahsis talep tarihinde tüm prim borçlarının ödenip ödenmediği de belli değildir. Açıklanan nedenle, davalı Kurumdan; davacının 16/05/2001 iptal işlem tarihi öncesindeki prim ödemelerinin uyuşmazlık konusu 01/01/1991-01/01/1992 tarihleri arasını kapsayıp kapsamadığının ve davacının uyuşmazlık konusu dönemlerde tarım Bağ-Kur sigortalısı kabul edilmesi halinde tahsis talep tarihinde prim borcunun bulunup bulunmadığının sorularak alınacak cevabın eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06/12/2012 gününde oybirliğiyle karar verildi.
