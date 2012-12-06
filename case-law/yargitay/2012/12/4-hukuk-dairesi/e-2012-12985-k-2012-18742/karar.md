@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/12985 E. , 2012/18742 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... aleyhine 01/07/2010 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/06/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı Belediye tarafından asfalt bakım onarım amacıyla başlatılan kazı çalışması sırasında yer altında bulunan davacı kuruma ait kabloların kopartılması nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+11/02/1959 gün ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararının I. bendinde belirtildiği üzere, bir kamu kurumunun görevlerinden olan bir işi yapmayı kararlaştırması idari bir karar olduğu gibi bu kararı yerine getirmek üzere plan ve proje yapıp o plân ve projeler gereğince iş görmesi de idari kararın sonucu olan idari eylemdir. O halde bu davaya konu edilen iddialar nedeniyle açılacak davaya bakma görevi idari yargı yerine aittir.
+Mahkemece açıklanan yön gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddedilmesi gerekirken, işin esası incelenerek, istemin kısmen kabulüne karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 06/12/2012 gününde oybirliğiyle karar verildi.
