@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2011/17510 E. , 2012/45055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+... ilçesinde emlakçılık yapan sanıkların, kendisini katılanın almak istediği tarla sahibi ... olarak tanıtan ve O'nun kimlik bilgilerini kullanan sahıştan aldıkları vekaletnameye istinaden ...'e ait tarlayı katılana sattıklarının iddia olunması, sanık ... müdafiinin 17.11.2009 havale tarihli temyiz dilekçesinde ise;kendisi ... olarak tanıtan şahsın ... Turan olduğunun tespit edilerek hakkında ... C.Başsavcılığının 2009/26 soruşturma sayılı evrakı ile suç işlemek için kurulan örgüte üye olmak, dolandırıcılık ve sahtecilik suçlarından kamu davası açıldığının bildirilerek ilgili evrakın sunulması karşısında; adı geçen ... hakkında iddiaya konu eyleminden dolayı kamu davası açılıp açılmadığının araştırılması, kamu davası açılmış ise sanıkların eylemleri arasında fiili ve hukuki irtibat bulunduğu dikkate alınarak tüm delillerin birlikte değerlendirilmesi bakımından davaların birleştirilmesine karar verilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 06.12 .2012 gününde oybirliğiyle karar verildi.
