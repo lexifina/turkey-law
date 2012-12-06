@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5306 E. , 2012/10331 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Köşekahya Köyü çalışma alanında bulunan 384, 385 ve 386 parsel sayılı 5.574, 8.722, 13.581 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesi'nde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davasında ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmış, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle dava Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davacı ve müdahilin davasının reddine ve çekişmeli parsellerin eşit paylarla davalı ... ve ... mirasçıları adına tesciline karar verilmiş; hüküm, müdahil mirasçısı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.12.2012 gününde oybirliği ile karar verildi.
