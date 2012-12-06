@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/15241 E. , 2012/18698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/10/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumet nedeni ile reddine dair verilen 25/06/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırı nedeni ile manevi tazminat ödetilmesi istemine ilişkindir. Mahkemece istem husumet nedeni ile reddedilmiş; karar davacı tarafından temyiz olunmuştur.
+Davacı, ... Üniversitesi Kardiyoloji Bölüm başkanı olduğunu, davalının da aynı bölümde öğretim üyesi olduğunu, hakkında üniversite tarafından yapılan idari tahkikat sırasında davalının dinlendiğini, davalının beyanlarının kendisine yönelik hakaret ve iftira niteliğinde bulunduğunu iddia ederek uğradığı manevi zararın ödetilmesini istemiştir.
+Davalı, davanın haksız ve hukuka aykırı olduğunu savunarak reddedilmesini istemiştir.
+Mahkemece, Anayasamızın 129/5. maddesi, 657 sayılı yasanın 13. maddeleri uyarınca kamu görevlisine karşı dava açılamayacağı gerekçesi ile istem husumet nedeni ile reddedilmiştir.
+Dosya arasındaki bilgi ve belgelerden, tarafların ... Üniversitesi Kardiyoloji Bölümünde öğretim üyesi oldukları, davacı hakkındaki şikayetler nedeni ile Üniversite tarafından açılan idari tahkikat sırasında davalının ifadesine başvuruldu, davanın da bu ifadede yer alan beyanların davacının kişilik haklarına saldırı oluşturduğu iddiasına dayalı olarak açıldığı anlaşılmaktadır.
+Davacının istemi, davalı kamu görevlisinin yetkisini kullanırken veya görevini yerine getirirken meydana gelen bir zarardan dolayı tazminat istemine ilişkin olmayıp, davalının idari tahkikat sırasındaki ifadesinde kullandığı cümlelerin davacının kişilik haklarına saldırı oluşturmasından dolayı tazminat istemine ilişkin olması nedeni ile işin esası incelenerek varılacak sonuca uygun bir karar verilmesi gerekirken davanın husumet nedeni ile reddi isabetli olmayıp kararın bozulması gerekmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 06/12/2012 gününde oybirliğiyle karar verildi.
