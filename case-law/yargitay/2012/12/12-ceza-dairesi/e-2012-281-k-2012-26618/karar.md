@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/281 E. , 2012/26618 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 51, 2918 sayılı Kanunun 119. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sevk ve idaresindeki aracıyla, gündüz, otoyolda seyir halindeyken, önünde aynı yönde seyir halinde olan katılan idaresindeki araca çarpması ile 4 kişinin yaralanmasına neden olduğu kazada, kaza tespit tutanağındaki araçların hasar durumuna ilişkin tespitler incelendiğinde, sanığın savunması ile araçlardaki hasar durumunun birbiriyle örtüşmediği ve tutanakta kazaya karışan 3. bir araca ait fren ya da sürtünme izi tespit edilmediği hususları hep birlikte değerlendirildiğinde, sanığın, katılanın aracına plakasını alamadığı bir tırın çarpması sonucu katılan sürücünün de kendi aracına çarptığı şeklindeki savunmasına itibar edilmeyerek, yazılı şekilde mahkumiyetine karar verilmesinde isabetsizlik bulunmadığından tebliğnamedeki (1) numaralı, hazırlıkta beyanı alınan tanık...'ın katılanlarla aynı mahiyette beyanda bulunduğu anlaşıldığından (2) numaralı bozma öneren düşüncelere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında sürücü belgesinin geri alınmasına karar verilirken uygulama maddesinin 5237 sayılı TCK'nın 53/6 maddesi ile birlikte 2918 sayılı Kanunun 119. maddesinin de uygulanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden 2918 sayılı Kanunun 119. maddesinin uygulanmasına ilişkin kısmın hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 07.12.2012 tarihinde oybirliğiyle karar verildi.
