@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/13026 E. , 2012/24902 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...Hafriyat Nakliyat İşl. Ticaret San. Ltd. Şti. arasındaki dava hakkında Samsun 2. İş Mahkemesinden verilen 09.06.2011 günlü ve 1121/296 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+6100 sayılı Hukuk Muhakemeleri Kanununun 74. maddesi uyarınca; vekilin davayı kabul etmesi için vekaletnamesinde özel yetki bulunması gerektiğinden, davalı vekili Av ... ...'dan Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, davayı kabul etme yetkisini içeren vekaletname ibrazı, aksi takdirde adı geçen davalı şirkete yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, ... Hafriyat Nakliyat İşl Ticaret San Ltd şirketine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere; dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.12.2012 gününde oybirliğiyle karar verildi.
