@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2011/12437 E. , 2012/24913 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :401-160
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatı ve davalılardan ... tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 10. ve 26. maddeleri uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında; sigortalının hak sahiplerine yapılan sosyal sigorta yardımı nedeniyle; peşin değerli gelir yönünden 8.709,25 TL peşin değerli gelire davalılar kusuruna sigortalının müterafik kusurunun % 50si eklenmek suretiyle bulunan kusur oranının tatbiki sonucu 7.620,59 peşin değerli gelir ve 1000, 61 TL tedavi gideri alacağı olmak üzere toplam 8.621,19 TL Kurum alacağına hükmedilmesi gerekirken, peşin değerli gelir yönünden taleple bağlılık ilkesinin miktar itibariyle ele alınması gereği gözetilmeksizin eksik rücu alacağına hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının 3. paragrafında yer alan “4.354,63” rakamlarının silinerek, yerine, “ 7.620,59 ” rakamlarının yazılmasına, harca ilişkin 6. paragrafında yer alan “318,10 ” rakamlarının silinerek, yerine, “512,09” rakamlarının yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'den alınmasına, 07.12.2012 günü oybirliği ile karar verildi.
