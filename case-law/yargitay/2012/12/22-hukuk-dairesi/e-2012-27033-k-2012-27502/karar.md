@@ -1,0 +1,22 @@
+(Kapatılan)22. Hukuk Dairesi 2012/27033 E. , 2012/27502 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA : Davacı, aylık ücret ve diğer haklar alacağı, işe başlatmama tazminatı, kıdem, ihbar tazminatı, yıllık izin ücretinin ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, işe başlatmama tazminatı farkı, boşta geçen dört aylık süre ücreti farkı, kıdem ve ihbar tazminatı ile yıllık izin ücreti istemiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, kısmen kabulüne karar verilmiştir.
+Kararı davalı temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Taraflar arasındaki uyuşmazlık, işe başlatmama tazminatından gelir vergisi kesilip kesilmeyeceği noktasında toplanmaktadır.
+16.....2009 tarihinde yürürlüğe giren 5904 sayılı Kanun ile 193 sayılı Gelir Vergisi Kanunu'nda değişiklik yapılmış ve işe başlatmama tazminatı gelir vergisi istisnaları arasında gösterilmiştir. Buna göre işe başlatmama tazminatından gelir vergisi kesilmemeli, sadece damga vergisi kesilmesiyle yetinilmelidir. Aynı yasa ile 193 sayılı Gelir Vergisi Kanunu'na eklenen geçici 77. maddede ise, “bu maddenin yürürlüğe girdiği tarihten önceki dönemlerle ilgili olarak 22.05.2003 tarihli ve 4857 sayılı ... Kanunu'nun 21. maddesi uyarınca işverenlerce işçiye ödenen işe başlatmama tazminatları, damga vergisi hariç herhangi bir vergiye tabi tutulmaz. Anılan dönemlere ilişkin işe başlatmama tazminatı gelir vergisi tevkifatına tabi tutulan mükelleflerin; tarha yetkili vergi dairelerine başvurmaları ve dava
+açmamaları, açılmış davalardan vazgeçmeleri şartıyla 213 sayılı Vergi Usul Kanunu'nun düzeltmeye ilişkin hükümleri uyarınca tahsil edilen gelir vergisinin red ve iade işlemleri yapılır” şeklinde kurala yer verilerek daha önce kesilen gelir vergisi ile ilgili iade esasları belirlenmiştir. Anılan düzenlemeye göre daha önce kesilen gelir vergisi tutarları vergi yükümlüsüne iade edilmelidir. Vergi yükümlüsü işçi olup, işçinin fazla ödenen vergiyi ilgili vergi dairesinden talep etme ... vardır. Kanunda, vergi sorumlusu olan işverene iadeye dair bir düzenlemeye yer verilmemiştir. İşçi haksız yere kesilen gelir vergisini ilgili vergi dairesinden talep edebileceğine göre, işverenin aynı tutardan sorumluluğuna dair karar verilmesi mükerrer sorumluluğuna yol açacaktır. Bu nedenle işverence işe başlatmama tazminatından kesilerek vergi dairesine yatırılan gelir vergisi yönünden işverenin sorumlu tutulması doğru olmaz.
+Dosya içeriğinden kesinleşen işe iade kararı sonrası davalı işverenin davacıyı işe başlatmaması üzerine işe başlatmama tazminatını ödediği konusunda uyuşmazlık yoktur. Davalı tarafından dosyaya sunulan ödeme emri belgesine göre işe başlatmama tazminatından gelir vergisi kesintisi yapılarak ödeme yapıldığı anlaşılmaktadır. Hükme esas alınan bilirkişi raporunda işe başlatmama tazminatında ödenmesi gereken nihai miktar belirlenirken işverenin vergi dairesine ödediğini iddia ettiği gelir vergisi düşülmeden hesaplama yapıldığı görülmüştür.
+Mahkemece, gelir vergisinin vergi dairesine yatırıldığına dair kayıtlar getirtilip denetlemeden karar vermesi yerinde değildir. İşverenin vergi dairesine kesilen miktarları yatırıldığının anlaşılması durumunda vergi yükümlüsü davacının işe başlatmama tazminatından kesilip vergi dairesine ödenen gelir vergisi miktarını bizzat davacının vergi dairesine başvurarak talep etmesi gerekeceği ve davalı işverenin mükerrer ödeme durumunda bırakacak şekilde karar verilmemesi gözönüne alınarak sonuca gidilmesi gerekir.
+3-Öte yandan, kıdem tazminatı için faiz başlangıcı, işçinin işe başlatmama yoluyla gerçekleşen fesih tarihi olmalıdır. Geçersiz sayılan fesih tarihinden faiz yürütülmesi doğru olmaz. Mahkemece, hüküm altına alınan kıdem tazminatına sözleşmenin fesih tarihinden itibaren faiz işletilmesine karar verilmiş olmasına rağmen, infazda tereddüt yaratacak şekilde hangi fesih tarihi olduğunun açıkça belirtilmemesi de hatalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 07.12.2012 gününde oybirliğiyle karar verildi.
