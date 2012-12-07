@@ -1,0 +1,30 @@
+(Kapatılan)22. Hukuk Dairesi 2012/6374 E. , 2012/27592 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA : Davacı, bakiye ücreti, hafta tatili ücreti, ulusal ... genel tatili ücreti, fazla mesai ücretinin ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı işçi davalı şirketin ...'daki işyerinde çalıştırılmak üzere belirli süreli hizmet sözleşmesi ile yurt dışına götürüldüğünü, bir süre silindir operatörü olarak çalıştığını, aylık ücretinin net 1.300,00 ... doları olduğunu, ayrıca yemek ve barındırma yardımı yapıldığını, hizmet sözleşmesinin süre dolmadan işveren tarafından haksız ve bildirimsiz olarak fesh edilip yurda gönderildiğini iddia ederek; ... sözleşmesinin haklı bir neden olmaksızın feshedildiğini ileri sürerek, bakiye ücret, fazla mesai, hafta tatili, genel tatil ücret alacağının ödetilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının davalı şirkete ait ... şantiyesinde 04.02.2008 tarihinde çalışmaya başladığını, işe başlamadan önce kabul ettiği maaş üzerine henüz bir yıllık çalışması dolmadan zam uygulanmasını talep ettiğini, bu talebinin kabul edilmemesi üzerine devamsızlık yapmaya başladığını, bu nedenle ... sözleşmesinin haklı nedenle feshedildiğini savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının ... sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine karar verilmiştir.
+2- Taraflar arasındaki uyuşmazlık davacının fazla mesai ücreti alacağına hak kazanıp kazanmadığı noktasında toplanmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Fazla çalışma yönünden diğer bir yasal sınırlama da, 4857 sayılı ... Kanunu'nun 41. maddesindeki, fazla çalışma süresinin toplamının bir yılda ikiyüzyetmiş saatten fazla olamayacağı şeklindeki hükümdür. Ancak bu sınırlamaya rağmen işçinin daha fazla çalıştırılması halinde, bu çalışmalarının karşılığı olan fazla mesai ücretinin de ödenmesi gerektiği açıktır. Yasadaki sınırlama esasen işçiyi korumaya yöneliktir.
+Fazla çalışmanın belirlenmesinde, 4857 sayılı Kanun'un 68. maddesi uyarınca ara dinlenme sürelerinin de dikkate alınması gerekir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır.
+Somut olayda; davacının finisher operatörü olarak çalıştığı tartışmasızdır. Davalı tanık beyanlarına göre ... Hükümeti ile yapılan sözleşmelerde günlük ortalama 1.500 ton asfalt dökülmesi gerekirken, asfalt ithalındaki sıkıntılar ve benzer nedenlerden dolayı sınırın altında asfalt döktüklerini, işçilerin günlük çalışması gereken süre kadar dahi çalışma yapmadıklarını bildirmişlerdir. ...'daki iklim koşullarına göre hergün 07.30-21.30 saatleri arasında kesintisiz olarak çalışmanın mümkün olup olmadığı, finisher operatörü olarak çalışan davacının yaz aylarındaki çalışması ile kış aylarındaki çalışmanın aynı olup olupmadığı belirlenmeli, Dairemizce incelenen 2012/ 7080 esas- 2012/ 7081 esas sayılı dosyalarda genel olarak ... şantiyelerinde çalışan işçilerin firmalar tarafından ihale makamlarına çalışma yapılmayan günlere ilişkin bildirimlerde bulunulduğu bu tarihlerde işçilerin fazla çalışma yapmadığı kabul edildiğinden, davalı şirketin ihale makamına çalışma yapmadığı ya da yapamadığına ilişkin her hangi bir bildirimde bulunup bulunmadığı, işyeri ile ile ilgili bilgi ve belgeler getirtilerek, varsa bu belgeler davacıya gösterilip diyecekleri ve tanıklardan da bu belgelerdeki sürelerde çalışma olup olmadığı sorularak tüm bu bilgi ve belgeler toplandıktan sonra deliller birlikte değerlendirmeye tabi tutularak oluşacak sonuca göre karar verilmelidir.
+Mahkemece, bu yönler gözetilmeden eksik inceleme ile verilen karar hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 07.12.2012 tarihinde oybirliğiyle karar verildi.
