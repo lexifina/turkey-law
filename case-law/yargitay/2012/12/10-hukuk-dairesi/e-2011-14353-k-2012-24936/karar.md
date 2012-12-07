@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/14353 E. , 2012/24936 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1... Elektrik Dağ. A.Ş. (...) adına Av. ... 2-... arasındaki dava hakkında Elazığ İş Mahkemesinden verilen 15.06.2011 günlü ve 2011/284-2011/556 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki belgelerden, davaya konu iş kazası sonucu ölen sigortalının hak sahiplerinden 1988 yılında doğmuş olan kızı ...’a daha düşük (19.308,21 TL) ilk peşin değerli gelir bağlandığı yazılı olduğu halde, doğum yılının 1984 olduğu yazılı kızı ...’e ise 118.368,79 TL ilk peşin değerli gelir bağlandığı yazılı olup; bunun nedeni Kurum’a açıklatılarak, varsa maddi hataların düzeltilmesi istenilmeli; ayrıca, tüm hak sahipleri için bağlanan gelirin ilk peşin değerleri ile, gelirden çıkılmış olunması durumunda yapılan fiili ödemeler davacı Kurum’dan sorulup, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 07.12.2012 gününde oybirliğiyle karar verildi.
