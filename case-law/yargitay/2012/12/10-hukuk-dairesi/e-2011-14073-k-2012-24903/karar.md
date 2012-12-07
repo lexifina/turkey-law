@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/14073 E. , 2012/24903 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Finansal Kiralama A.Ş. adına Av. ... 2-... aralarındaki dava hakkında Manisa 1. İş Mahkemesinden verilen 12.04.2011 günlü ve 2009/978 E. 2011/284 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dava dilekçesinin, davalı ... adına “ Laleli Mah Belkonut sitesi A Blok No:12/6” adresinde “birlikte mukim eşine” tebliğ edildiği, gıyabi hükmün ise Tebligat Kanununun 35. maddesine göre “... Mah ... sitesi A Blok No:12/5” adresinde tebliğ edildiği anlaşılmakta olup, gıyabi hükmün anılan şahıs adına daha önce tebligat yapılan “... Mah ... sitesi A Blok No:12/6” adresinde yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip, dosya geldikten sonra incelenmesine, 07.12.2012 gününde oybirliğiyle karar verildi.
