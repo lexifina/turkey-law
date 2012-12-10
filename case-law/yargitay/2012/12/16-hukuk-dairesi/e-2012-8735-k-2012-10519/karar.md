@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8735 E. , 2012/10519 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Aydınlar Köyü çalışma alanında bulunan 176 ada 46 parsel sayılı 2698.31 metrekare yüzölçümünde, tarla vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Taşınmaz ... kızı ... ve ... oğlu ...'un kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde müstakil olarak adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yargılama sonunda davanın kabulüne, çekişmeli 176 ada 46 parsel sayılı taşınmazın tespit gibi Hazine adına tesciline ve beyanlar hanesinde yer alan "taşınmaz ... kızı ... ve ... oğlu ...'un kullanımındadır" şeklindeki şerhin iptali ile yerine "taşınmaz ... oğlu ...'un kullanımındadır" şeklinde şerh düşülmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.12.2012 gününde oybirliği ile karar verildi.
