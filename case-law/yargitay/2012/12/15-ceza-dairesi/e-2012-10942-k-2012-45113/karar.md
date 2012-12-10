@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2012/10942 E. , 2012/45113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nun 231/11.maddesinde denetim süresi içinde kasten yeni bir suç işlenmesi halinde, mahkemenin hükmü açıklayacağının belirtildiği, somut olayda sanığın denetim süresi içinde Sincan 1. Sulh Ceza Mahkemesinin 03/02/2010 tarih 2009/710 Esas 2010/62 Karar sayılı dosyasına konu tehdit ve hakaret suçlarını işlediğinden bahisle hükmün açıklanmasına karar verilmiş ise de, işlendiği belirtilen suçlar için de mahkemece hükmün açıklanmasının geri bırakılmasına karar verildiği, ayrıntıları Yargıtay Ceza Genel Kurulunun 19.02.2008 gün ve 346-25 sayılı kararında vurgulandığı üzere, kurulan mahkumiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumu, davayı sonuçlandıran ve uyuşmazlığı çözen bir ‘hüküm’ niteliğinde olmadığı, dolayısıyla denetim süresi içinde sanığın kasten suç işlediğine dair kesinleşmiş mahkumiyet kararının bulunmadığı gözetilmeksizin yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 10.12.2012 gününde oybirliğiyle karar verildi.
