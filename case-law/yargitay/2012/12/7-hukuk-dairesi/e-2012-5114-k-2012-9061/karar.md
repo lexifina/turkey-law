@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5114 E. , 2012/9061 K.
+
+"İçtihat Metni"
+1-Tarafların ortak miras bırakanı ... İncebacak mirasçıları davacı ... ve davalı ... ile dava dışı mirasçıları ..., ..., ... ve ... adına tespit gören dava dışı başka taşınmazların bulunup bulunmadığı, varsa sözü edilen taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin Kadastro ve Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması,
+2-Dava konusu 132 ada 94 parsel sayılı taşınmaza ilişkin dava dışı 130 ada 10, 11, 12 ve 14 parsel sayılı taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin Kadastro ve Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.12.2012 gününde oybirliği ile karar verildi.
