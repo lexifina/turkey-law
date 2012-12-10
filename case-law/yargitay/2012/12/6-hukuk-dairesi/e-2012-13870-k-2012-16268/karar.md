@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/13870 E. , 2012/16268 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Yasasının 12 ve 13, Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 20. ve 21. maddeleri tüzel kişilere yapılacak tebligat hususunu düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin yetkili temsilcilerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir.
+Davalı şirkete hükmün tebliğine dair belgede, adreste sakin daimi işçisi ...’a tebliğ edildiği belirtilmiş ise de tüzel kişilere yapılacak tebligatın yukarda açıklanan esaslara göre tüzel kişinin yetkili temsilcilerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde durumun tebligata şerh düşülmesi ve ondan sonra tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir. Davalı tüzel kişiye yapılan tebligatta yetkili temsilcisinin hangi nedenle tebligat alamayacak durumda olduğu yazılmadığından yapılan bu tebligatın Tebligat Yasasının 12. ve 13., Yönetmeliğin 20. ve 21. maddelerine göre usulüne uygun olduğu söylenemez,
+Açıklanan nedenle hükmün davalı tüzel kişiye yöntemine uygun bir şekilde tebliği ile temyiz süresinin beklenmesi, ondan sonra dosyanın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.12.2012 tarihinde oybirliğiyle karar verildi.
