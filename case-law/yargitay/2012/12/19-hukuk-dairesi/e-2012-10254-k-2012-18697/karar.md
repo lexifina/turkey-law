@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/10254 E. , 2012/18697 K.
+
+"İçtihat Metni"Temlik eden . Otom. Top. Pet. Ürün. Tur. Teks. San. ve Tic. Ltd. Şti. davacı. Ltd. Şti. vek.Av.... ile davalı .Otomobilleri Satış Sonrası ve Dağ. Hizm. Ltd. Şti. vek.Av.... Temlik alan:. Ltd. Şti. vek.Av.... arasında görülen dava hakkında ... 3.Asliye Ticaret Mahkemesinden verilen 20.12.2010 gün ve 453/763 sayılı hükmün onanmasına ilişkin Dairemizin 19.09.2011 gün ve 6660/11018 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Temlik eden . Otomotiv Taşımacılık Petrol Ürün. Tur. Teks. San. ve Tic. Ltd. Şti.’nin dosya içeriğinden alacağını . Ltd. Şti.’ne devrettiği ve bu aşamadan sonra temlik eden tarafın davada sıfatı kalmadığı anlaşılmakla karar düzeltme talebinde bulunan temlik eden .Otomotiv Taşımacılık Petrol Ürün. Tur. Teks. San. ve Tic. Ltd. Şti.’nin karar düzeltme talebinde bulunamayacağından karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 10.12.2012 gününde oybirliğiyle karar verildi.
