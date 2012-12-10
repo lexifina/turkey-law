@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/1353 E. , 2012/23198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın adli sicil kaydındaki cezaların infaz edilip edilmediği, yerine getirilmiş ise, infaz tarihi araştırılıp, denetime olanak sağlanması bakımından bu ilamın onaylı örneği dosyaya getirtilerek sonucuna göre; 765 sayılı yasanın 81. maddesinin değerlendirilmesi gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine,kararın dayandığı gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün isteme aykırı olarak ONANMASINA, 10.12.2012 tarihinde oybirliğiyle karar verildi.
