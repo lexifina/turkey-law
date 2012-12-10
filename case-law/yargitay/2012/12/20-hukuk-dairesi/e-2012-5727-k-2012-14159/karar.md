@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/5727 E. , 2012/14159 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi dava dilekçesi ile; ... Köyünde 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, ... Köyü sınırları içinde bulunan, dilekçeye ekli paftada 42 nolu kırmızı ile işaretli alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını ileri sürerek, bu alanın orman niteliğiyle Hazine adına tescilini istemiyle kadastro mahkemesine dava açmıştır.
+Kadastro Mahkemesince, dava dilekçesine ekli paftada 42 numara ile gösterilen bölüm içinde yer alan birçok taşınmaz hakkındaki dosyalar birbirinden ayrıldıktan sonra, harita mühendisi bilirkişinin 20.10.2011 havale tarihli raporuna ekli krokide (D) harfi ile gösterilen bölümün kadastro sırasında yol olarak bırakıldığı ve bu bölüm hakkında kadastro tutanağı düzenlenmediği gerekçesiyle mahkemenin görevsizliğine karar verilmiştir. Görevsizlik kararının kesinleşmesinden sonra davacı ... Yönetiminin talebiyle dosya Salihli 1. Asliye Hukuk mahkemesine gönderilmiştir.
+Mahkemece, dava konusu taşınmazın yol olarak kullanıldığı, hiç işlenmeyen ham toprak niteliğinde, orman sayılmayan yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 3402 sayılı Yasanın 5304 sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmaz, paftasında yol olarak gösterilerek orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 10/12/2012 gününde oy birliği ile karar verildi.
