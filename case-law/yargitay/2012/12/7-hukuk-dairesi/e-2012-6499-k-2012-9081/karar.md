@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/6499 E. , 2012/9081 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 17.220 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 10.12.2012 gününde oybirliği ile karar verildi.
