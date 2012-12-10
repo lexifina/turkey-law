@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8740 E. , 2012/10522 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Dağlı Köyü çalışma alanında bulunan 149 ada 4 parsel sayılı 5663,55 metrekare yüzölçümündeki, tarla vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Bu taşınmaz ... kızı ...'ın kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde adına zilyetlik şerh verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne ve çekişmeli 149 ada 4 parsel sayılı taşınmazın tespit gibi Hazine adına tesciline, tutanağın beyanlar hanesinde geçen "taşınmaz ... kızı ... kullanımındadır." şeklinde geçen ibarenin iptali ile yerine "taşınmaz ... kızları ..., ... ve ... kullanımındadır" şeklindeki ibarenin kütüğün beyanlar hanesine şerh düşülmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.12.2012 gününde oybirliği ile karar verildi.
