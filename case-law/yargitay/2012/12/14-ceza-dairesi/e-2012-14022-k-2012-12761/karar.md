@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/14022 E. , 2012/12761 K.
+
+"İçtihat Metni"KARAR
+
+Aile hukukundan kaynaklanan yükümlülüğün ihlâli suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Körfez Sulh Ceza Mahkemesinden verilen 22.04.2010 gün ve 2009/256 Esas, 2010/287 Karar sayılı hüküm ile vaki temyiz isteminin reddine ilişkin 09.06.2010 tarihli Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, 07.10.2009 tarih ve 27369 sayılı Resmî Gazete'de yayımlanan 23.07.2009 gün ve 2006/65 Esas, 2009/114 sayılı, iki bin liraya kadar (iki bin dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK.nın 305. maddesinin 3842 ve 5219 sayılı Kanunlar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07.10.2010 tarihi itibarıyla yürürlüğe girmiş olmakla birlikte, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21.06.2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki düzenlemenin dikkate alınması gerektiği bu itibarla, hüküm tarihinde yürürlükte bulunan CMUK.nın 305/1. maddesi gereğince sanık hakkında aile hukukundan doğan yükümlülüğün ihlâli suçundan kurulan 1500 TL adli para cezasının tür ve miktarına göre kesin nitelikte olup hükmün temyizi kabil olmadığından, sanığın temyiz itirazlarının reddiyle 09.06.2010 tarihli Ek Kararın ONANMASINA, 10.12.2012 tarihinde oybirliğiyle karar verildi.
+
+...
