@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9062 E. , 2012/10531 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Yavuzselim Köyü çalışma alanında bulunan 1776 ada 15 parsel sayılı 608,24 metrekare yüzölçümündeki, bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe ve üzerindeki kargir ev 15 yıldan beri Hülya Yıldız'ın kullanımındadır." şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde soyisminin yanlış yazıldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1776 ada 15 parsel sayılı taşınmazın beyanlar hanesindeki "iş bu taşınmaz bahçe üzerindeki kargir ev 15 yıldan beri...'ın kullanımındadır." şeklindeki ibarenin kaldırılarak dava konusu taşınmazın beyanlar hanesine "İş bu taşınmaz bahçe üzerindeki kargir ev 15 yıldan beri ... kızı, ...'ın fiili kullanımındadır" ibaresinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.12.2012 gününde oybirliği ile karar verildi.
