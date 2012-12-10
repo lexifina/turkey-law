@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/9956 E. , 2012/18971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Sigorta AŞ. ve diğeri aleyhine 03/03/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/02/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle davacının tedavi giderlerine yönelik bilirkişi raporu alınmamış ise de davacının maddi tazminat isteminin tamamen hüküm altına alınması dikkate alındığında sonuca etkili görülmemesine göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21.15 TL'sinin davacıya, 357.00 TL'sinin de temyiz eden davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 10/12/2012 gününde oybirliğiyle karar verildi.
