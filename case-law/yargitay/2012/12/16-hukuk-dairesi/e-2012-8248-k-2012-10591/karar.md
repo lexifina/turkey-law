@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/8248 E. , 2012/10591 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+... Mahallesi çalışma alanında bulunan dava konusu 119 ada 7, 13, 122 ada 5, 124 ada 27, 61, 148 ada 4 parsel sayılı 101.93, 305.28, 956.81, 8570, 6775 ve 10186.21 metrekare yüzölçümündeki taşınmazlar miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve paydaşları adına tespit ve 7/11/1990 ile 20/6/1992 tarihlerinde tescil edilmiştir. Davacı ..., 13/8/2008 tarihli dilekçesi ile miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, 3402 sayılı Yasa'nın 12/3. maddesinde öngörülen hak düşürücü süre geçtikten sonra açılmış olması nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.12.2012 gününde oybirliği ile karar verildi.
