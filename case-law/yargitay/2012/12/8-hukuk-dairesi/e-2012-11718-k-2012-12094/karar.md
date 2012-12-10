@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/11718 E. , 2012/12094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+KARAR
+
+Temyiz incelemesine esas olmak üzere;
+1-Dairenin geri çevirme yazıları üzerine gelen ... Kadastro Müdürlüğünün 28.09.2012 havale tarihli 150.99/3370 ... karşılık yazılarında; “yapılan inceleme sonucunda dava konusu yerin toplulaştırma çalışmaları kapsamında olduğu ve dava dosyasında bulunan krokide A, B, C harfleriyle gösterilen yerlerin kadastro paftasına çakıştırılması sonucunda A ve C harfleriyle gösterilen yerlerin tapuda tescil edilen 1347 nolu parsel içerisinde, B harfi ile gösterilen yerin ise 1343 nolu parsel içerisinde kaldığı…” açıklandığından 1343 ve 1347 ... parsellerin tapuya tesciline esas alınan toplulaştırma belgeleriyle diğer tüm belge ve krokilerin onaylı örneklerinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya eklenmesi,
+2-Dairenin 19.12.2011 tarih ve 2011/5986 Esas, 2011/7269 Karar ... geri çevirme yazılarının 2, 4 ve 5 nolu bentlerinde yazılı eksiklikler mahkemece yerine getirilmediği ve istenen bilgi ve belgelerin gönderilmediği anlaşıldığından sözü edilen bentlerin gereklerinin mahkemece yerine getirilmesi, eksikliklerin olup olmadığının mahkeme hakimince denetlenmesi, tüm eksikliklerin yerine getirildiği belirlendikten sonra dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye İADESİNE, 10.12.2012 tarihinde oybirliğiyle karar verildi.
