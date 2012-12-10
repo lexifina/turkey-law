@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/461 E. , 2012/21333 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanı ve sürücü belgesinde sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen 25.04.2006 tarih, 2004/1170 esas, 2006/314 karar sayılı mahkumiyet hükmünün aynı konutta abisi ...'ya tebliğ edildiğinin belirtilmesine rağmen dosya içersinde bulunan nüfus kayıtlarına göre bu isimde bir kardeşi olmadığının anlaşılması karşısında; yapılan tebligat geçersiz olduğundan, temyizin öğrenme tarihine nazaran yasal süresi içinde olduğu kabul edilerek; temyiz isteminin reddine ilişkin 17.06.2008 günlü ek karar kaldırılarak yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “nüfus cüzdanı ve sürücü belgesinde sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 18.11.2004 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.12.2012 gününde oybirliği ile karar verildi.
