@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6864 E. , 2012/12775 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 24.01.2008 gün ve 2007/452 Esas, 2008/41 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'in eylemine iştirak eden diğer sanıklar ... ve ...'in mağdureyi cinsel amaçla kaçırdıkları anlaşıldığı halde, TCK.nın 109/5. maddesininin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.12.2012 tarihinde oybirliğiyle karar verildi.
