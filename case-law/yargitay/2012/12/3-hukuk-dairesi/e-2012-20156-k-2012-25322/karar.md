@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2012/20156 E. , 2012/25322 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 5.559,62 TL+226,58 Euro alacağın hasar tarihinden itibaren faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacı vekili, davalının elemanlarının kazı yaparken şebeke hattına zarar verdiğini, tutanak düzenlendiğini, belirterek 5.559,62 TL ve 226.58 Euro’nun hasar tarihinden itibaren avans faizi ile tahsiline karar verilmesini talep etmiştir.Davalı vekili, zarardan dava dışı şirket ... Limited’in sorumlu olduğunu belirterek davanın reddini talep etmiştir.Mahkemece; davanın kabulüne karar verilmiş, mahkeme kararı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, mahkemece hükme dayanak alınan bilirkişi raporunda; 18.01.2007 tarihinde oluşan hasar maliyetinin 3.479,76 TL+226,58 Euro; 19.01.2007 tarihinde oluşan hasar maliyetinin 599,48 TL; 23.05.2007 tarihinde oluşan hasar maliyetinin 1.480,38 TL olduğu hesaplanıldığı halde; hüküm fıkrasında hasar tarihleri ile hasar bedellerinin karıştırılmış olduğu anlaşılmaktadır.
+Ancak; bu konunun düzeltilmesi yeniden yargılamayı gerektirmediğinden ve HMK'nun 370/2.maddesine göre; “…hakimin takdir yetkisi kapsamında…” kalmadığından hükmün 1.fıkrasındaki "18.01.2007 tarihli hasar için 3.894,76 TL, 19.01.2007 tarihli hasar için 1.480,38 TL ve 23.05.2007 tarihli hasar için 599,48 TL olmak üzere" ifadesinin çıkarılarak yerine “18.01.2007 tarihli hasar için 3.894,76 TL, 19.01.2007 tarihli hasar için 599,48 TL, 23.05.2007 tarihli hasar için 1.480,38 TL olmak üzere” ifadelerinin yazılması sureti ile hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 265.90.TL bakiye temyiz harcının temyiz edene yükletilmesine, 10.12.2012 tarihinde oybirliği ile karar verildi.
