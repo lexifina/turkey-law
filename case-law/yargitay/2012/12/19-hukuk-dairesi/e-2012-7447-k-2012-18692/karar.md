@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7447 E. , 2012/18692 K.
+
+"İçtihat Metni"Davacı ....vek.Av.. ile davalılar 1-... Gemicilik ve Tic.Ltd.Şti.2-... vek.Av.. 3-... birleşen davada davalı 1-. vek.Av.. 2-... 3-... . 4. vek.Av.... arasında görülen dava hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 15.07.1999 gün ve 1000/768 sayılı hükmün onanmasına ilişkin Dairemizin 21.05.2009 gün ve 3430/4723 sayılı ilamına karşı davalı ... ve ... (kendi adına asaleten ... adına vekaleten) vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ... ve ... (kendi adına asaleten ... adına vekaleten) vekilinin karar düzeltme isteminin REDDİNE, 8.40 TL harç ve takdiren 203.00 TL. para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 10.12.2012 gününde oybirliğiyle karar verildi.
