@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/13541 E. , 2012/16242 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, onbir adet taşınmazda paydaşlığın giderilmesi istemine ilişkindir. Mahkemece, taşınmazların satış suretiyle paydaşlığın giderilmesine karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davalının hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak paydaşlığın giderilmesi davalarının çift taraflı olma özelliği gözönünde bulundurularak, kendisini vekil ile temsil ettiren davacı yararına takdir olunan vekalet ücretinin, payları oranında davalılardan tahsiline karar verilmesi gerekirken, vekalet ücretinin davalıdan tahsili ile davacıya verilmesi şeklinde karar verilmesi doğru değil ise de, bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasının 7 nolu bendindeki "davalıdan tahsili ile davacıya verilmesine" ibaresinin kaldırılarak yerine "payları oranında davalılardan alınarak davacıya verilmesine" ibaresinin eklenmek suretiyle hükmün düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 10.12.2012 tarihinde oybirliğiyle karar verildi.
