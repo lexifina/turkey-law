@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/9565 E. , 2012/18924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 10/04/2012 gün ve 2011/3595-2012/6053 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalılardan ... ile ... Heybet Nak. Tic. Ltd. Şti. Tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan tarafların karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 43.90 TL.sinin karar düzeltme isteyen davalılardan ...'ye, 43.90 TL.sinin de davalı ... Nak. Tic. Ltd. Şti.'ne yükletilmesine peşin alınan harcın bundan mahsubuna 10/12/2012 gününde oybirliğiyle karar verildi.
