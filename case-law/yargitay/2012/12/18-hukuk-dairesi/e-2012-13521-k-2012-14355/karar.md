@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/13521 E. , 2012/14355 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Dava dilekçesinde, ortak alana yapılan müdahalenin men'i ve eski hale getirme istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Karar gereğinin yerine getirilmesi için davalı tarafa 634 Sayılı Kat Mülkiyeti Yasasının 33.maddesi gereğince uygun bir süre verilmesi gerektiğinin düşünülmemesi ve yine Kat Mülkiyeti Kanunu'ndan kaynaklanan ve konusu doğrudan para alacağı olmayan davaların harç ve avukatlık ücreti yönünden maktu tarifelere tabi olduğu düşünülmeden nisbi harç ve nisbi avukatlık ücretine hükmedilmesi doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının birinci bendinin sonuna gelmek üzere "karar gereğinin yerine getirilmesi için davalıya 30 gün süre verilmesine" cümlesi yazılması ve hüküm fıkrasının beşinci bendinde yer alan “840,00 TL maktu vekalet ücretinin davacıdan alınıp davalıya verilmesine” yerine “600,00 TL maktu vekalet ücretinin davalıdan alınıp davacıya verilmesine” yazılması ile ikinci bendin metinden çıkartılıp yerine “Alınması gereken 21,15 TL harcın peşin alınan 103,95 TL harçtan mahsubu ile fazla alınan harcın istem halinde ilgilisine iadesine” cümlesi yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 10.12.2012 gününde oybirliğiyle karar verildi.
