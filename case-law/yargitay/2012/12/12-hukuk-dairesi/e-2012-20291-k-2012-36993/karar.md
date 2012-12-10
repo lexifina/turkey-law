@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2012/20291 E. , 2012/36993 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Pendik 1. İcra Hukuk Mahkemesi
+TARİHİ : 01/02/2012
+NUMARASI : 2011/749-2012/148
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :2942 Sayılı Kamulaştırma Kanunu'na 5999 sayılı Yasa ile eklenen geçici 6.maddenin son fıkrasında kamulaştırma ve kamulaştırmasız el atmadan kaynaklanan alacakların tahsilinde idarelerin mal, hak ve alacaklarının haczedilemeyeceği belirtilmiş, aynı maddenin 8.fıkrasının 2.cümlesinde bu madde hükümlerinin evvelce açılmış davalar hakkında uygulanmayacağı öngörülmüştür. 25.02.2011 günü yürürlüğe giren 6111 Sayılı Yasa'nın geçici 2.maddesinde geçici 6.maddenin yürürlük tarihi 04.11.1983 olarak belirtilmiş ise de, geçici 6.maddenin 8.fıkrasının 2. cümlesini yürürlükten kaldırmadığı gibi yasanın bu düzenlemesi kamulaştırmasız el koymaya yönelik olduğundan icra takip işlemlerine uygulanamayacaktır. Bu durumda haciz yasağının 5999 Sayılı Yasanın yürürlük tarihi olan 30.06.2010 gününden önce açılan davalar sonunda verilen kararların infazını kapsamadığının kabulü gerekir.
+Somut olayda, takip dayanağı Tuzla 2. Asliye Hukuk Mahkemesi'nin 2010/438 Esas 2011/47 sayılı kararı 08.02.2011 tarihli olduğundan 2942 Sayılı Kanun'a eklenen geçici 6.madde kapsamında borçlu idarenin mal ve haklarının haczi mümkün değildir.Bu durumda şikayetin kabulü yerine reddine karar verilmesi isabetsizdirSONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/12/2012 gününde oybirliğiyle karar verildi.
