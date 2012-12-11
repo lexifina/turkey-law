@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/14096 E. , 2012/18805 K.
+
+"İçtihat Metni"İhtiyati Hacze itirazın eden: . Mühendislik İnş. Elkt. San. ve Tic. Ltd. Şti. vek. Av. ... ile İhtiyati Haciz Talep eden: ... vek. Av. . aralarındaki ihtiyati haciz itiraz davası hakkında ... Asliye Hukuk Mahkemesinden verilen 04.05.2012 gün ve 26-26 D.... sayılı hükmün ihtiyati hacize itiraz eden vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+492 Sayılı Harçlar Kanununda değişiklik yapan ve 06/06/2008 tarihinde yürürlüğe giren 5766 sayılı Kanunun 11. maddesinin d. bendi uyarınca Yargıtay temyiz başvurularında temyiz başvuru harcı alınması gerektiği, ancak ihtiyati hacze itiraz eden vekili tarafından sadece maktu temyiz harcı yatırıldığı, temyiz başvuru harcı ödenmedikçe müteakip işlem olan temyiz incelemesine başlanamayacağından HUMK'un 434/3. maddesi gereği işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2012 gününde oybirliğiyle karar verildi.
