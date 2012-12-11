@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/22498 E. , 2012/37306 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 8. İcra Hukuk Mahkemesi
+TARİHİ : 02/11/2011
+NUMARASI : 2011/324-2011/983
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 14.06.2012 tarih, 4045/20696 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Borçlunun şikayeti, ödeme emri tebliğ tarihinin düzeltilmesi ve takip kesinleşmeden yapılan işlemlerin iptaline ilişkindir. Alacaklı tarafından icra müdürlüğüne tebligatın usulsüz olduğunun beyan edilmiş olması, şikayeti konusuz hale getirmez. Bu durumda mahkemece borçluya yapılan ödeme emri tebliğ işleminin usulüne uygun olup olmadığı yöntemince incelenerek usulsüz olduğunun anlaşılması halinde 7201 Sayılı Tebligat Kanunu'nun 32.maddesine göre öğrenme tarihinin tebliğ tarihi olarak düzeltilmesine, takip kesinleşmeden yapılan işlemlerin iptaline karar vermek gerekirken uyuşmazlığa çözüm getirmeyecek ve infazı mümkün olmayacak şekilde, yazılı şekilde sonuca gidilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşıldığından borçlunun karar düzeltme isteminin kabulü gerekmiştir.SONUÇ :Borçluların karar düzeltme isteminin kabulü ile Dairemizin 14.06.2012 tarih ve 2012/4045 - 20696 sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 11/12/2012 gününde oybirliğiyle karar verildi.
