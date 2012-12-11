@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9182 E. , 2012/10631 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 06.06.2012 tarihli geri çevirme kararı ile tarafların dayandığı 25.7.1972 tarih 69 sıra numaralı tapu kaydı ve bu tapu kaydının ilk tesisine ilişkin 1289 tarih no: 2009.18 cilt 2 sayfa:169 numaralı tapu kaydının tedavülleri olan Haziran 1958 sı:135, 10.06.1970 sı:89, Ağustos 1958 sı:115, Mayıs 1930 sı:61, Ocak 1957 sı:80, 28.03.1963 sı:279 ve Haziran 1927 sı:12 numaralı tapu kayıtlarının kadastro sırasında hangi parsellere revizyon gördüklerinin Kadastro Müdürlüğünden sorularak belirlenmesi, varsa revizyon gördükleri parsellerin kadastro tespit tutanakları ile tespitlerin kesinleşmiş olması halinde kadastroca oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının getirtilip dosyaya konulması istenildiği halde bu hususlar yerine getirilmemiştir. Bu nedenle yukarıda değinilen geri çevirme kararı gereğinin, bir daha geri çevirmeye meydan vermeyecek şekilde tam olarak yerine getirilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2012 gününde oybirliği ile karar verildi.
