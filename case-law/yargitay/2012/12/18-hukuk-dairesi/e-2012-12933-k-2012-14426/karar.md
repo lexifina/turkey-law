@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/12933 E. , 2012/14426 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 53.070,30 TL alacağın ve 90.172,37 TL işlemiş faizin asıl alacağa 04.08.2007 tarihinden itibaren işleyecek faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın davalı ... yönünden kısmen kabulüne, diğer davalılar yönünden reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalılardan ...'nın Deniz Üsteğmen olarak görev yapmakta iken mecburi hizmetini tamamlamadan Yüksek Askeri Şura kararıyla Türk Silahlı Kuvvetlerinden ilişiğinin kesildiğini belirterek 53.070,30 TL alacağın ve 90.172,37 TL işlemiş faizin asıl alacağa 04.08.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini istemiş, mahkemece; davanın davalı ... yönünden kısmen kabulüne, diğer davalılar yönünden reddine karar verilmiştir.
+Dava, 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'ndan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın, “6000 Sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun”, “6191 Sayılı Sözleşmeli Erbaş ve Er Kanunu’nun 10. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu’na eklenen Geçici 32. madde hükmü” ile “6318 Sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik” çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 11.12.2012 gününde oybirliğiyle karar verildi.
