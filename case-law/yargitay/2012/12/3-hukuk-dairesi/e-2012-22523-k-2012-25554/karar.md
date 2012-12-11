@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2012/22523 E. , 2012/25554 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki itirazın iptali davasına dair ... 2.Sulh Hukuk Mahkemesinden verilen 18/02/2010 günlü ve 2008/1196 E.- 2010/171 K. sayılı hükmün Onanması hakkında dairece verilen 04/10/2012 günlü ve 2012/14539 E. - 2012/20777 K. sayılı ilama karşı davacı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, itirazın iptali istemine ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir.
+HUMK’ nun 440/III-2.maddesi uyarınca; Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8. maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine 11/12/2012 gününde oybirliğiyle karar verildi.
