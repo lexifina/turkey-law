@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/17516 E. , 2012/45289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK un 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; Yibitaş Beton fabrikasında 55 K 5563 plakalı araçta şoför olarak çalışan sanığın şoförlüğünü yaptığı araç için kendisine teslim edilen motorini araçtan alıp başka amçlarla kullanması ve satması şeklinde gerçekleşen olayda, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna dair mahkeme kabulünde isabetsizlik görülmemiş, sanık tarafından, 5237 sayılı TCK 'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla kanunun aynı hükmünün birden fazla ihlal edilmesi suretiyle, çeşitli tarihlerde ayrı ayrı birden fazla kez menfaat temin edilmesi karşısında, zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhte temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.12.2012 gününde oybirliğiyle karar verildi.
