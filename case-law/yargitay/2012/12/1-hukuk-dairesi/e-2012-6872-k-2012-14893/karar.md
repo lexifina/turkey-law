@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2012/6872 E. , 2012/14893 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada;
+Davacı, aslında dava dışı ağabeyine ait olan ancak kendisi adına kaydedilen 26353 ada 1 parsel 3. kat 15 nolu bağımsız bölümün, ağabeyinin talimatıyla vekil olarak tayin ettiği ... tarafından 20.05.2009 tarihinde ve satış suretiyle davalıya temlik edildiğini, ne varki, ağabeyinin uzun süredir birlikte yaşadığı davalının, vekille iş ve elbirliği içerisinde haber vermeksizin işlemi gerçekleştirdiğini, kendisine bedel ödenmediğini, vekalet görevinin kötüye kullanıldığını ileri sürerek tapu iptali ve tescil isteğinde bulunmuştur.
+Davalı, iddiaların doğru olmadığını, çekişmeli taşınmazın kendisine satışı hususunda vekaletname düzenlendiğine göre, davacının satış işleminden haberdar olmadığının düşünülemeyeceğini, çekişmeli taşınmazı bedelini ödemek suretiyle satın aldığını belirterek, davanın reddini savunmuştur.
+Mahkemece, çekişme konusu taşınmazın temliki işleminin davacının zararına el ve işbirliği içerisinde yapıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, taraflarca süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 11.12.2012 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat ... ile diğer temyiz eden vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; tarafların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.12.2011 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden taraf vekilleri için 900.00.'er -TL. duruşma avukatlık parasının karşılıklı olarak alınıp birbirlerine verilmesine ve aşağıda yazılı 11.138,00.-TL bakiye onama harcının temyiz eden davalıdan alınmasına, 11.12.2012 tarihinde oybirliğiyle karar verildi.
