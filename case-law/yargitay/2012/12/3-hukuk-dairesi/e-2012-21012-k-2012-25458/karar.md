@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/21012 E. , 2012/25458 K.
+
+"İçtihat Metni"MAHKEMESİ:TÜKETİCİ MAHKEMESİ
+
+Dava dilekçesinde 75.600 TL alacağın yasal faiz ve masraflarla birlikte faiz ve masraflarla birlikte davalılardan müştereken ve müteselsilen tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 3.367,95 TL bakiye temyiz harcının temyiz edene yükletilmesine, 12/12/2012 günü oybirliğiyle karar verildi.
