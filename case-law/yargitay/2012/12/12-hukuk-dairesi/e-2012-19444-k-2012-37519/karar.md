@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/19444 E. , 2012/37519 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kuşadası İcra Hukuk Mahkemesi
+TARİHİ : 09/04/2012
+NUMARASI : 2012/39-2012/165
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:Mahkemece, 03.02.2012 tarihli tensip zaptı ile toplamda 110 TL gider avansının yatırılması için borçluya süre verildiği, tebliğe rağmen verilen kesin süre içinde gider avansı yatırılmadığı gerekçesiyle dava şartı noksanlığından davanın usulden reddedildiği anlaşılmıştır. Her ne kadar gider avansının PTT kanalı ile gönderilmiş olması, mahkemece HMK'nun 120. maddesi gereğince verilmiş olan kesin süreyi kesmese de; somut olayda belirtilen gider avansının verilen kesin süre içinde borçlu tarafından PTT Müdürlüğü Isparta Merkez Şubesi aracılığı ile gönderildiği anlaşıldığından, bahsi geçen gider avansının kesin süre içinde mahkemeye ulaşıp ulaşmadığı araştırılarak ulaşmış ise işin esası yöntemince incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçeyle davanın usulden reddi isabetsizdir. SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/12/2012 gününde oybirliğiyle karar verildi.
