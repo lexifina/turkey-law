@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/10969 E. , 2012/45257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların kiraladıkları tarlanın ... isimli şahsa ait olduğu ve taraflar arasında noterde yapılan kira sözleşmesine göre kiralananda bulunan sera tertibatının demir baş olarak gösterildiği, dosyada mevcut tapu kütüğü üzerinde muhtesatın malik dışında üçüncü bir kişiye ait olduğunun kayıtlı olmadığı, tapuda kayıtlı malikten taşınmazı kiralayan sanıkların da taşınmaz üzerinde bulunan kullanılır nitelikteki olmadığı anlaşılan seraların, malik dışında başka bir kişiye ait olduğunu bilerek mala zarar verme suçunu işledikleri hususunun sabit olmadığına ve sanıkların söz konusu eylemi suç kastı olmaksızın gerçekleştirdiklerine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,11.12.2012 gününde oybirliğiyle karar verildi.
