@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/6012 E. , 2012/9153 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 121 ada 31 parsel sayılı 4.001,77 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ... adına tespit edilmiştir. Davacı ... ile davacılar ... ve ... ... tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ve birleşen dava dosyası davacılarının davasının reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacı ...'ın tutunduğu 5.5.1987 tarih 6 sayılı tapu kaydının dava konusu 121 ada 31 parsel sayılı taşınmazı kapsamadığı, ayrıca davacının tespit gününde kendi yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen zilyetlikle taşınmaz edinme koşullarının gerçekleştiğini kanıtlayamadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 11.12.2012 gününde oybirliği ile karar verildi.
