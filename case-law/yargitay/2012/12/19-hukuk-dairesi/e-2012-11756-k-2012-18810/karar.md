@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/11756 E. , 2012/18810 K.
+
+"İçtihat Metni"Davacı ...vek. Av. ... ile davalılar 1- . Telekom Elek San. Tic. Ltd. Şit. 2- . Elektrik Telekom . San ve Tic. Ltd. Şti. 3- . Elektronik Telekom San. ve Tic. A.Ş 4- ... 5- . 6- ... 7- . vek. Av. . aralarında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 08.12.2010 gün ve 118-544 sayılı hükmün onanmasına ilişkin Dairemizin 20.02.2012 gün ve 6281- 2508 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Karar düzeltme talebinde bulunan davacı banka vekilinin karar düzeltme dilekçesinde bahsettiği ... 1. Asliye Ticaret Mahkemesinin 18.11.2009 tarih 2009/130 Esas 2009/552 K. sayılı kararına konu dava dosyasının kesinleşmiş ise kesinleşme şerhi ile birlikte ve ... 10. İcra Müdürlüğü'nün 2009/1903 sayılı takip dosyasının tüm ekleri ile birlikte aslı ya da onaylı örneklerinin eklenerek Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2012 gününde oybirliğiyle karar verildi.
