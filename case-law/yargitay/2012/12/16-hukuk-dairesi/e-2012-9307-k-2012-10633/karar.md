@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9307 E. , 2012/10633 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu ... Köyü çalışma alanında bulunan 103 ada 88 parsel sayılı 938,05 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit ve tescil edilmiştir. Davacı ... adına tespit ve tescil edilen 103 ada 87 parsel sayılı taşınmaza dahil olan 2,5 metrekare yüzölçümündeki bölümün 103 ada 88 parsel sayılı taşınmaz içinde tespit ve tescil edildiği iddiası ve belirtilen bölümün tapu kaydının iptali ile 103 ada 87 parsel sayılı taşınmaza eklenmesi ve belirtilen bölüm üzerindeki inşaatın yıkılarak kaldırılması istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.12.2012 gününde oybirliği ile karar verildi.
