@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9036 E. , 2012/10643 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Yargıtay bozma ilamında özetle; "3402 sayılı Kadastro Kanunu'nun 20/A maddesine göre harita ve krokiye dayanan kayıt kapsamlarının harita ve krokisine göre belirlenmesi zorunlu olduğu belirtilerek, mahkemece davacının tapu kaydının dayanağı haritası varsa, getirtilmek suretiyle mahallinde yapılacak keşifte yöntemine uygun şekilde uygulanarak tapu kaydının kapsamının belirlenmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, davacıya ait taşınmazın sınırında bulunan yolun fen bilirkişinin (A) harfiyle gösterdiği 21,04 metrekarelik bölümünün ifrazı ile davacıya ait 110 ada 58 parsel sayılı taşınmaza eklenmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 11.12.2012 gününde oybirliği ile karar verildi.
