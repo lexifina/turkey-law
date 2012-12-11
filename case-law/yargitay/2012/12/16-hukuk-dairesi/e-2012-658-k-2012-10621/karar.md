@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/658 E. , 2012/10621 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile ... Köyü çalışma alanında bulunan 121 ada 26 parsel sayılı 7311,42 metrekare yüzölçümündeki taşınmaz davalı ..., 121 ada 59 parsel sayılı 2159,57 metrekare yüzölçümündeki taşınmaz ölü olduğu tutanağın beyanlar hanesine şerh verilerek ..., 121 ada 90 parsel sayılı 10540,52 metrekare yüzölçümündeki taşınmaz eşit paylarla ... ve müşterekleri, 126 ada 10 parsel sayılı 1437,09 metrekare yüzölçümündeki taşınmaz ise ... adlarına tespit edilmiştir. Davacı ... taşınmazların murisinden kaldığı ve taksim edilmediğini ileri sürerek ...'ın mirasçıları adlarına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.12.2012 gününde oybirliği ile karar verildi.
