@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2011/3659 E. , 2012/12816 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, resmi belgede sahtecilik
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Hükmolunan ceza tutarı itibariyle sanık müdafiin duruşma isteminin CMUK'nın 318. maddesi uyarınca reddi ile incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+TCK'nın 53/1. maddesi uyarınca hapis cezasına mahkümiyetin sonucu olarak hak yoksunluğuna hükmedilmemesi, Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 28/04/2009 gün 2008/5-202 Esas, 2009/102 sayılı Kararında da belirtildiği üzere bu hususun mahkümiyetin yasal sonucu olması nedeniyle kazanılmış hakka konu olamayacağı ve infaz sırasında nazara alınması mümkün görüldüğünden dosya içeriğinden sanığın, ilçede öğretmen olarak çalışmayan kızı Pınar Koçak adına ücret tahakkuk ettirdiği ve bu ücretleri mal edindiği anlaşılmakla, sanığın bu eylemlerinin zimmet suçundan ayrı olarak kamu kurumu aleyhine dolandırıcılık suçunu da oluşturduğunun gözetilmemesi ve sanığın birden çok resmi belgeyi ise sahte olarak düzenlemesine rağmen bu suç ile ilgili olarak TCK'nın 43. maddesinin uygulanmaması ise karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suçların 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesi nedeniyle sanık hakkında 53/5. madde gereğince cezasının infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiği gözetilmeden, 53/1. maddede yer alan diğer bendlerdeki hakların da kullanılmasının yasaklanmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak hükümlerde yer alan 53/5. maddenin uygulanmasına ilişkin bölümlerin çıkarılıp, mahkemenin takdiri de gözetilerek yerlerine "Suçun 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesi nedeniyle sanık hakkında 53/5. madde gereğince cezasının infazından sonra işlemek üzere, hükmolunan cezanın yarısı kadar süreyle bu hak ve yetkinin kullanılmasının yasaklanmasına" denilmek suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 11/12/2012 tarihinde oybirliğiyle karar verildi.
