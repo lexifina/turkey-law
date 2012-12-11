@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/28722 E. , 2012/28268 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dava, tacirler arası satış sözleşmesi nedeniyle menfi tespit istemine ilişkin olup, kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanununun 14.maddesi uyarınca 11.Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 11.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 11.12.2012 gününde oybirliğiyle karar verildi.
