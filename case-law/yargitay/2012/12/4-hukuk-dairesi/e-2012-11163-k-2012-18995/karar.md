@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/11163 E. , 2012/18995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki baz istasyonunun kaldırılması davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 03/04/2012 gün ve 2012/2231-2012/5581 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde ... Telekom AŞ, Avea İletişim Hizmetleri AŞ ve davacılar vekilleri tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında tarafların Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 203,00'er TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı red karar harcının 43,90 TL.sinin karar düzeltme isteyen davacılara, 43.90 TL.sinin de davalı ... AŞ'ye, 43,90 TL.sinin de ... İletişim Hizmetleri AŞ'ne yükletilmesine, peşin alınan harcların bundan mahsubuna 11/12/2012 gününde oybirliğiyle karar verildi.
