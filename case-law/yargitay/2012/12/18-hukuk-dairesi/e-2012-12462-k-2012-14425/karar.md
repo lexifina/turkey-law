@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/12462 E. , 2012/14425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 85.605,68 TL borcun 6.500 TL'sinden borçlu olmadığının tespiti, birleşen dava dilekçesinde ise eğitim ve öğretim giderlerinden kaynaklanan 60.457,28 TL alacağın sarf tarihinden itibaren faiziyle davalı taraftan tahsili istenilmiştir. Mahkemece asıl davanın kabulüne, birleşen davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacının Kara Harp Okulu öğrencisi iken okulla ilişiğinin kesildiğini, bu eğitimden dolayı 85.605,68 TL borç tahakkuk ettirildiğini, bu borcun 6.500,00 TL’sinden sorumlu olmadığının tespitini istemiş; birleşen dava dilekçesinde ise, davacı vekili 60.457,28 TL alacağın sarf tarihinden itibaren faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş; mahkemece, asıl davanın kabulüne, birleşen davanın kısmen kabulüne karar verilmiştir.
+Asıl dava ve birleşen dava, 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'nun 115. maddesinden kaynaklanan eğitim ve öğretim borcunun tahsili ve bir kısmından borçlu olunmadığının tespiti istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 12.07.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6353 sayılı Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi ile yapılan düzenleme çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 11.12.2012 gününde oybirliğiyle karar verildi.
