@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/9065 E. , 2012/18822 K.
+
+"İçtihat Metni"Davacı ... San. Tic. A.Ş. vek. Av. ... ile davalılar 1- . Gıda San. ve Tic. A.Ş. vek. Av. ... 2- . Gıda San. ve Tic. A.Ş. vek. Av. ... aralarındaki alacak davası hakkında . 2. Asliye Hukuk Mahkemesinden verilen 06.03.2012 gün ve 222-102 sayılı hükmün davalılardan . Gıda A.Ş vekili tarafından duruşmalı olarak temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dava dosyasının incelenmesinden, mahkeme kararının davalı ... ve Tic AŞ vekili tarafından murafaalı olarak temyiz edildiği ve taraflara murafaa gününün tebliğ edilmesi için gerekli olan pulların dava dosyası içinden çıkmadığı anlaşılmış ise de, davalı vekilinin temyiz tarihi olan 13/04/2012 tarihli, tahsilat makbuzu ile 105,00 TL gider avansı açıklaması altında mahkeme kasasına temyiz giderlerini yatırdığı görülmekle, duruşma posta pullarının ikmal edilerek, dava dosyasının temyiz incelemesine gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2012 gününde oybirliğiyle karar verildi.
