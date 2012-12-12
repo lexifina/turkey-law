@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4827 E. , 2012/9204 K.
+
+"İçtihat Metni"
+1-Davacının kendisine ait olduğunu bildirdiği 119 ada 9 parsel sayılı taşınmazın, Deriner Barajı ve Hidroelektrik Santrali Rezarvuar sahasında kaldığı gerekçesiyle kamulaştırılarak Hazine adına tescil edildiği dosya içeriğiyle anlaşılmıştır. O halde adı geçen kamulaştırma işlemine ait kayıt ve belgeleri ile haritasının getirtilerek dosyaya konulması,
+2-Dosyanın gelen belgelerle birlikte hükme esas alınan uzman bilirkişi ... ...'a tevdi edilerek, kadastro paftası ve kamulaştırma haritasının usulüne uygun şekilde çakıştırılarak dava konusu edilen 111 ada 10 parsel sayılı taşınmazın kamulaştırma haritası kapsamında kalıp kalmadığı yönünde ek rapor alınması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.12.2012 gününde oybirliği ile karar verildi.
