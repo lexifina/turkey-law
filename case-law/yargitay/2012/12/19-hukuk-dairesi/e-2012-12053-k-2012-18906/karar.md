@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2012/12053 E. , 2012/18906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili aleyhine yaptığı icra takibinde dayandığı 30.06.2008 vade tarihli 15.000 TL bedelli senetteki kefil imzasının müvekkiline ait olmadığını ileri sürerek senetten dolayı davalıya borçlu olunmadığının tespitine, %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin iyi niyetli hamil olduğunu, senedin davacının eşi ve kayınbiraderi tarafından kendisine verildiğini belirterek davanın reddine, %40 tazminata karar verilmesini istemiştir.
+Mahkemece, Cumhuriyet Savcılığı'nca alınan raporda senetteki kefil imzalarının davacının eli ürünü olmadığının belirlendiği, gerekçesiyle senetten dolayı davacının davalıya borçlu olmadığının, tespitine, takip konusu bedel üzerinden %40 kötü niyet tazminatının davalıdan alınıp davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davalının temyizi kötü niyet tazminatına yöneliktir. Menfi tespit davasında davacı borçlu lehine tazminata hükmedilebilmesi için borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olması gerekir. Davalı takibinde haksız ise de çeki ciro yoluyla devralmış olup kötü niyetli olduğu ispatlanmadığı sürece avalist imzasının davacıya ait olup olmadığını bilmeyeceğinden kötü niyetli kabul edilemez. Davacı tarafından davalı hamilin kötü niyetli olduğuna ilişkin delil sunulmadığından tazminat talebinin reddi gerekirken kabulü isabetsiz ise de yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 1086 sayılı HUMK'nun 438/7 maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün (3) nolu fıkrasının hükümden çıkarılarak yerine "koşulları oluşmadığından kötüniyet tazminatı talebinin reddine" sözcük dizisinin yazılması suretiyle kararın düzeltilmiş bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 12.12.2012 gününde oybirliğiyle karar verildi.
