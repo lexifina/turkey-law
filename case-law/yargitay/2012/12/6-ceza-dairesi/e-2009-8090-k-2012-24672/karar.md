@@ -1,0 +1,20 @@
+6. Ceza Dairesi 2009/8090 E. , 2012/24672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında mağdur ...'a yönelik mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA,
+II-Sanık hakkında mağdur ...'a yönelik hırsızlık suçundan kurulan hükmün incelenmesinde;
+Sanık hakkında 5237 sayılı Yasa uyarınca, kalkışma hükümleri uygulanırken, uygulama maddesinin yazılmaması; yerinde ilavesi mümkün görülmekle yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK’nın 493/1, 81/2. maddeleri ile uygulama yapıldığında, 5237 sayılı Yasa hükümlerinin sonuçta sanık lehine olduğunun anlaşıldığı ve bu nedenle belirtilen hususların karar yerinde değerlendirilmemesinin sonuca etkili olmadığı anlaşıldığından, tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.04.2008 gün ve 2008/1-157 Esas, 2008/74 Karar sayılı ilamında açıklandığı üzere, tekerrür uygulamasına esas alınacak hükümlülüklerin ve sonraki suç tarihinin 01.06.2005 tarihinden önce olması halinde, 5237 sayılı TCK.nın lehe kabulü ile yapılan uygulamalarda aynı Kanunun 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki cezanın 5237 sayılı Yasanın 58/6. maddesine göre mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin bölümün karardan çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+III-Sanık hakkında katılan ...'e yönelik kurulan hükmün incelenmesine gelince;
+a-) 5237 sayılı Yasanın 7/2 ve 5252 sayılı Yasanın 9/3. maddeleri uyarınca, sanık yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılıp, 765 ve 5237 sayılı TCK'ları uyarınca sanığa verilmesi gerekli ceza miktarı, uygulanacak yasa maddeleri, artırım ve indirim oranlarıyla birlikte denetime olanak verecek biçimde gösterilmek suretiyle bulunacağından; dosya içeriğine göre sanığın eylemine uyan 765 sayılı TCK’nın 493/1, 81/2. maddeleriyle 5237 sayılı TCK 142/1-b, 143, 53/1-2-3, 151/1. maddeleri uyarınca uygulama yapılıp, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenerek uygulama yapılması gerekirken, 1412 sayılı CMUK'nın 326/son maddesine yanlış anlam verilerek, yazılı şekilde eksik ve denetime olanak vermeyecek biçimde hüküm kurulması,
+b-)5237 sayılı TCY’nın 7/3. maddesinin açık hükmü karşısında, 01.06.2005 tarihinden önce işlenen suçlar nedeniyle aynı Yasanın 6. ve 7. fıkralarında düzenlenen mükerrirlere ilişkin infaz hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 12.12.2012 tarihinde oybirliğiyle karar verildi.
