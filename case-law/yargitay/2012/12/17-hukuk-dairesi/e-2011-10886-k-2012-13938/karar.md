@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2011/10886 E. , 2012/13938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün, süresi içinde davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ...'in işleteni, diğer davalı ...'nin murisi ...'nin sürücüsü olduğu ve olay tarihinde geçerli bir ... poliçesi bulunmayan araç sürücüsünün tam kusuruyla meydana gelen kaza nedeniyle, asıl dava yönünden ölen ...'in mirasçılarına ödenen 116.167 TL.nin, birleşen davada da aynı kazada ölen ...'nın mirasçılarına ödenen 10.314 TL.nin tahsili için başlatılan icra takiplerine borçluların itiraz etiğini ve takiplerin durduğunu belirterek her iki takibe yapılan itirazın iptali ile takiplerin devamına, %40'tan aşağı olmamak üzere icra inkar tazminatının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ..., aracı kaza tarihinden önce araç sürücüsü ...'ye haricen sattığını ve kaza nedeniyle sorumluluğu bulunmadığını belirterek davanın reddini savunmuştur.
+Davalı ... ise, usulüne uygun davetiye tebliğine rağmen davaya cevap vermemiştir.
+Mahkemece; toplanan delillere ve alınan bilirkişi raporuna göre, davalı araç sürücünün %100 kusuruna dayanarak birleşen her iki davanın kabulü ile, davalılar ... ile ...'nin Hatay 1. İcra müdürlüğü'nün 2009/1829 e. sayılı dosyasına yapmış oldukları itirazın iptali ile, takibin toplam 117.198,18 TL.lik alacak yönünden devamına, asıl alacağa icra takip tarihinden itibaren yasal faiz yürütülme-
+sine; davalı ...'in Hatay 1. İcra Müdürlüğü'nün 2010/2442 E. sayılı dosyasına yapmış olduğu itirazın iptali ile, takibin toplam 10.336,89 TL.lik alacak yönünden devamın, asıl alacağa icra takip tarihinden itibaren yasal faiz yürütülmesine, davacının birleşen her iki davadaki icra inkar tazminatı taleplerinin reddine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava, trafik kazası nedeniyle ödenen tazminatın rücuen tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, 2918 sayılı Karayolları Trafik Kanununu 20/d fıkrasına göre harici satışların işleten sıfatını değiştirmemesine göre, davalı ...'in yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.700,08 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 12.12.2012 gününde oybirliğiyle karar verildi.
