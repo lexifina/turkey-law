@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2012/7885 E. , 2012/13955 K.
+
+"İçtihat Metni"MAHKEMESİ : Şanlıurfa Asliye 3. Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davalı sürücü yönünden davanın reddine, işleten yönünden kabulüne dair verilen hükmün süresi içinde davalı işleten Şanlıurfa İl Özel İdaresi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalıların maliki ve sürücüsü olduğu aracın müvekkili tarafından kasko sigorta poliçesi ile sigortalanan araca çarpması sonucu hasarlandığını, hasar bedelinin sigortalıya ödendiğini ileri sürerek davalının trafik sigortacısından tahsil edilemeyen bakiye 19.749,00.-TL'nin davalılardan ödeme tarihi olan 13.11.2009 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... İdaresi ve ... vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalı araç sürücüsünün lastik patlaması sonucu oluşan kazada kusurunun bulunmadığı gerekçesi ile sözkonusu davalı yönünden davanın reddine, davalı işletenin meydana gelen kazada teknik arıza sonucu patlayan lastiğin kazaya sebebiyet vermesi nedeni ile işletenin kusursuz sorumluluğunun bulunduğu gerekçesi ile işleten yönünden davanın kabulü ile 19.749,00.-TL hasar bedelinin ödeme tarihi olan 13.11.2009 tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiş; hüküm, davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve davalının işleteni olduğu aracın lastiğinin patlaması sonucu kazanın oluşumunda mücbir sebepten değil ancak umulmayan halin varlığından sözedilebileceği ve bu durumun işletenin tehlike sorumluluğunu ortadan kaldırmayacağına göre, davalı ... İdaresinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 879,09 TL kalan onama harcının temyiz eden davalı ... İdaresinden alınmasına 12.12.2012 gününde oybirliğiyle karar verildi.
