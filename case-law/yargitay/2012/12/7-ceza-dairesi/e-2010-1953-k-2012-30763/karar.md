@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/1953 E. , 2012/30763 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay günü güvenlik güçlerince Sürat Kargo firmasına ait araçta yapılan aramada ele geçirilip sanığa ait olduğu tespit edilen 194 kg çayın dayanağı olduğu iddia edilen sanık adına düzenlenmiş 04.07.2007 tarih 134566 numaralı fatura ile .... adına düzenlenmiş 25.07.2007 tarih 134635 numaralı faturayı düzenleyen ... Ticaret isimli firmanın yetkilileri mahkemece dinlenerek suça konu eşyayı sattıklarını kabul etmeleri halinde anılan firmanın defter ve belgeleri üzerinde inceleme yapılmak suretiyle ithale kadar zincirleme menşe araştırmasının tamamlanması ve halen saklanmış olması halinde ilgili gümrük idarelerinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, beyannamelerin temin edilememesi halinde dava konusu çay ve dosyadaki tüm belgeler, konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşe ve sair özellikleri itibariyle ayniyet tesbiti yaptırılması, 07.01.2008 tarihli bilirkişi raporunda yer alan ... Ticaret isimli firmanın yetkilisi olduğu belirtilen Süleyman Yıldırım'ın beyanında da ismi geçen Hayrettin Dündar'ın dinlenilmesi ve sonucuna göre bir hüküm kurulması gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, o yer Cumhuriyet Savcısının ve müdahil vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1. Maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 12.12.2012 gününde oybirliğiyle karar verildi.
