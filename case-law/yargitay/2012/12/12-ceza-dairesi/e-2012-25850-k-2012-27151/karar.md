@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/25850 E. , 2012/27151 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle tazminat
+Hüküm : 4.233,93 TL maddi, 4.140 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ceza dava dosyasında davacının avukata ödediği 4000 TL'den ceza davasında davacı lehine hükmedilen 1.250 TL vekalet ücretinin mahsup edilmesiyle ortaya çıkacak meblağın maddi tazminata dahil edilmesi gerektiğinin gözetilmemesi, asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması, manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen manevi tazminat miktarının bu ölçülere uymayıp eksik olması temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Davacının 207 gün tutuklu kalmasına rağmen maddi tazminat miktarının 257 gün üzerinden hesap edilmesi ve davacı için faiz talep edilmediği halde dava tarihinden itibaren faize hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasındaki maddi tazminatın 3.395,63 TL'ye indirilmesi ve hüküm fıkrasından faize ilişkin kısımların çıkartılması suretiyle sair yönleri doğru olan hükmün DÜZELTİLEREK ONANMASINA, 12.12.2012 tarihinde oybirliğiyle karar verildi
