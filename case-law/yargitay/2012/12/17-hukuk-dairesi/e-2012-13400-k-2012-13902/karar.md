@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2012/13400 E. , 2012/13902 K.
+
+"İçtihat Metni"Davacı ... Tavukçuluk ve Tarım Ürünleri San ve Tic. A.Ş. ile davalılar ... Tavukçuluk ve San Tic. Ltd. Şti, ... Gıda San ve Tic. Ltd. Şti aralarındaki dava hakkında ... 1.Asliye Ticaret Mahkemesinden verilen 15.4.2011 gün ve 2009/137 Esas ve 2011/165 Karar (birleştirilen dava 2009/437 Esas-2010/186 Karar )sayılı hüküm Dairemizin 10.4.2012 gün, 2011/7973 Esas ve 2012/4349 sayılı Kararı ile bozulmasına karar verilmişti. Süresi içersinde davacı-birleşen davanın davalısı ... Tavukçuluk ve Tarım Ürünleri San ve Tic. A.Ş. vekili ile davalı-birleşen davanın davacısı ... Gıda San ve Tic. Ltd. Şti tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00'şer TL para cezasının davacı-birleşen davanın davalısı ... Tavukçuluk ve Tarım Ürünleri San ve Tic. A.Ş. vekili ile davalı-birleşen davanın davacısı ... Gıda San ve Tic. Ltd. Şti'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna, aşağıda yazılı 43,90 TL karar düzeltme harcın temyiz eden Davacı Birleştirilen davanın davalısı ...
