@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6026 E. , 2012/9194 K.
+
+"İçtihat Metni"
+Dava konusu muhdesatın üzerinde bulunduğu 440 ada 11 parsel sayılı taşınmazda paydaş olan ... oğlu ..., ... ..., ... ..., ... ..., ... ... ve ... ... ile ... ..., ... ... ve ... ...'nun nüfus kayıt örneklerinin, ölmüş iseler adı geçenlerin mirasçılık belgelerinin taraflardan temini veya tüm mirasçılarını gösterir nüfus kayıtlarının ilgili Nüfus Müdürlüğünden temini ile dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.12.2012 gününde oybirliği ile karar verildi.
