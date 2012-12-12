@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/14677 E. , 2012/12924 K.
+
+"İçtihat Metni"KARAR
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Akhisar 2. Asliye Ceza Mahkemesinden verilen 03.04.2008 gün ve 2007/174 Esas, 2008/126 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ... ile ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın daha önce işlemiş olduğu başka bir suç nedeniyle Akhisar 1. Asliye Ceza Mahkemesince verilen 21.05.2002 gün ve 2002/255-351 sayılı tecilli ilamın 11.06.2002 tarihinde kesinleşmesinin ardından Yargıtay Ceza Genel Kurulunun Dairemizcede benimsenen 14.06.2011 günlü, 2/60-126 sayılı Kararında da belirtildiği gibi 765 sayılı TCK.nın 95/2. maddesinde düzenlenen 5 yıllık süre dolmadan önce 07.01.2007 tarihinde ikinci suçun işlendiği dosya içeriğinden anlaşıldığından tebliğnamedeki bozma isteyen düşünceye katılınmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar ...,... ve sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.12.2012 tarihinde oybirliğiyle karar verildi.
