@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/16259 E. , 2012/19096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... ve Avukat ... tarafından, davalı ... ve diğerleri aleyhine 24/10/2000 gününde verilen dilekçe ile haksız eyleme dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/06/2012 günlü kararın Yargıtay’ca incelenmesi davalılardan ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eyleme dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Mahkeme kararının gerekçesinde birleşen Konya 1 Asliye Hukuk Mahkemesinin 2001/368 E sayılı dosyası ile ilgili olarak HUMK'nun 409/5 maddesi uyarınca açılmamış sayılmasına karar verildiği belrtilmiştir. Yine, birleşen dosyaya ilişkin hüküm bölümünün 2 nolu bendinde de aynı şekilde açılmamış sayılmasına karar verdiği yazılıdır. Bu duruma rağmen hüküm fıkrasının 4 numaralı bendinde birleşen dosya davacısı ... yararına maddi tazminata hükmedildiği görülmektedir. Şu durumda, mahkemenin gerekçesi ile hüküm bölümü ve hüküm bölümü de kendi arasında çelişkilidir. Bu yön, usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/12/2012 gününde oybirliğiyle karar verildi.
