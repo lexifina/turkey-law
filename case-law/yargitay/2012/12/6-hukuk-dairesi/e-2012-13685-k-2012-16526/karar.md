@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/13685 E. , 2012/16526 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı, tarafından kira alacağının tahsili istemiyle, Demokrat Parti İlçe Başkanlığı adına imzalanan kira sözleşmesine istinaden, 2881 Sayılı Yasanın 71. maddesi gereğince, Davalı ... Başkanlığına karşı dava açılmış ve davalı tarafından, kira sözleşmesi yapılması konusunda kimseye yetki verilmediği ve yapılan kira sözleşmesine muvafakatın olmadığı belirtilmiş ise de, bu konuda verilmiş olan bir yetki veya onay varsa kira sözleşmesini parti adına imzalayan kişide ve Parti İlçe Başkanlığında bulunabileceğinden, davaya konu ilk kira sözleşmesini imzalayan şahıstan ve İlçe Başkanlığından, kira sözleşmesi imzalanması konusunda, kendilerine Parti Genel Başkanlığından bir yetki verilip verilmediği, yetki verilmemiş ise yapılan kira sözleşmesinin Parti Genel Başkanlığı tarafından onaylanıp onaylanmadığı sorularak, kira sözleşmesinin genel merkezin bilgisi dahilinde yapıldığına ilişkin yetki belgesi veya onaya ilişkin belge varsa ibrazı sağlanarak bundan sonra gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 12.12.2012 tarihinde oybirliğiyle karar verildi.
