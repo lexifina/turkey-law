@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2012/5173 E. , 2012/18878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalının faturadan kaynaklanan borcunu ödememesi üzerine alacağın tahsili için başlatılan icra takibine itiraz ettiğini belirterek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacının ortaklarından satın aldığı malın bedelini bu kişilere ödediğini, bu kişilerin davacı üzerinden bu malzemeleri davalıya fatura ettiklerini, davacının faturalar nedeniyle alacağının bulunmadığını bildirerek davanın reddini istemiştir.
+Mahkemece, yapılan bilirkişi incelemesi ile her iki tarafın ticari defterlerindeki kayıtlara göre takip tarihi itibariyle davacının davalıdan 52.149,93 TL. alacaklı olduğunun belirlendiği, alacağın likit olduğu gerekçesiyle davanın kabulüne, davalının takibe itirazının iptaline, asıl alacağın %40’ı oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.12.2012 gününde oybirliğiyle karar verildi.
