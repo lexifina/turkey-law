@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/11359 E. , 2012/21564 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı yasaya aykırılık(mülga), Resmi belgede sahtecilik
+HÜKÜM : Sanık ...'nin, kaçakçılık suçundan beraatine,
+Sanık ...'un, kaçakçılık suçundan, 4926 sayılı Kanunun 4/a-2, 4/3, 4/4. maddeleri gereğince 626.879.YTL adli para cezası, sahtecilik suçundan, 765 sayılı TCK.nun 342/1, 59. maddeleri gereğince 1 yıl 8 ay hapis.
+
+I-5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "kaçakçılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kaçakçılık suçundan açılan kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+II-Sanık ... müdafiinin "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyizine gelince:
+Suça konu sahte teslim ve tesellüm tutanağıyla ilgili bilirkişi raporu alınmadığı gibi sahtecilik suçlarında aldatıcılık özelliğinin tespitinin hakime ait olduğu cihetle, suça konu belgenin getirtilerek duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra aldatma yeteneğinin bulunup bulunmadığı tespit edilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.12.2012 gününde oybirliğiyle karar verildi.
