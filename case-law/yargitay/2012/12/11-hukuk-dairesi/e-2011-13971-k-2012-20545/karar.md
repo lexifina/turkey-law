@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/13971 E. , 2012/20545 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İZMİR FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 23.06.2011 tarih ve 2011/12-2011/125 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkili Raffles International Limited firmasının otelcilik alanında uzun yıllardır ''Swısotel'' ismiyle faaliyette bulunduğunu, otellerin restoranlarında ''EQUINOX'' ibaresinin kullanıldığını, aynı zamanda bu ibarenin 2001 yılından beri davacı adına yurt dışında tescilli olduğunu, 2007-2008 yıllarından itibaren yurt içinde de kullanılmaya başlandığını, diğer davacının müvekkilinin izni ile İzmir Swısotel’in işletme hakkını ve bu bağlamda ''EQUINOX'' ibaresini kullanma hakkını elde ettiğini, davalının ise aynı ibareyi marka olarak tescil ettirdiğini, kötü niyetli olduğunu ileri sürerek, davalı markasının hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, markayı müvekkilinin tanınır hale getirdiğini, başvurularının kötü niyetli olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, davacıların EQUINOX ibaresini yurt içinde davalı başvurusundan önce kullandıkları, davalının seçenek özgürlüğü bulunmasına rağmen daha önceleri otel zincirince restoran markası olarak kullanılan ibareyi marka olarak tescil ettirmesinin tesadüfi olarak nitelendirilemeyeceği, davacıların davalarını ispatladıkları gerekçesiyle, davanın kabulüne, markanın hükümsüzlüğüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,75 TL temyiz ilam harcının temyiz edenden alınmasına, 12.12.2012 tarihinde oybirliğiyle karar verildi.
