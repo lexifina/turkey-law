@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2011/14063 E. , 2012/19081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 13/07/2009 gününde verilen dilekçe ile haksız şikayet ve yalan tanıklığa dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 07/06/2011 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, haksız şikayet ve yalan tanıklık iddialarına dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 10. maddesinde manevi tazminat talepleri için vekalet ücretinin ne şekilde takdir ve tayin edileceği düzenlenmiştir. Mahkemece yasaya aykırı olarak, manevi tazminat talebine ilişkin davanın reddine karar verildiğine göre, tarifenin 10/3 maddesi uyarınca maktu vekalet ücretine hükmedilmesi gerekirken nispi vekalet ücreti hesaplanması doğru değildir. Ancak bu durum yeniden yargılamayı gerektirmediğinden hükmün HMUK'nın 438/son maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle hüküm fıkrasının vekalet ücretine ilişkin 4. paragrafında yer alan “8.670,00" sayısının çıkarılarak "1.200,00" sayısının yazılmasına, diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle, kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/12/2012 gününde oybirliğiyle karar verildi.
