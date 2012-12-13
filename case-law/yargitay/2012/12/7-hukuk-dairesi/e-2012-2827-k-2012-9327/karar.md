@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/2827 E. , 2012/9327 K.
+
+"İçtihat Metni"
+1-Davacının tutunduğu 6.Kanunu 1945 tarih 147 sayılı tapu kayıt maliki ... oğlu ... ... ve ... ... kızı ..., ... ve diğer evlatları ... ve ... ve ... ve ..., karısı ... ... ve evlatları ... ve ... ve ... ve ... karısı ... kızı ...'nin nüfus aile kayıt tablosunun tüm mirasçılarını gösterecek şekilde Nüfus Müdürlüğünden,
+2-Dava konusu 121 ada 16 parsel sayılı taşınmazın komşu taşınmazları olan 13, 14, 15, 69, 49, 43 ve 18 parsel sayılı taşınmazların kesinleşme şerhlerini gösterir onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği ile karar verildi.
