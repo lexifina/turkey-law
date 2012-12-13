@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/18730 E. , 2012/25786 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+
+Uyuşmazlık, davacı(tüketici) ile davalı (yüklenici) arasında imzalanmış bulunan konut satışına ilişkin sözleşme gereğince verilen satış bedelinin iadesi istemine ilişkin olup Yargıtay 13.Hukuk Dairesinin 29/09/2011 tarih 2011/4686 E.- 2011/13345 K.sayılı bozma ilamında taraflar arasındaki ilişkinin 4077 sayılı Yasa kapsamında kaldığı ve uyuşmazlığa Tüketici Mahkemesine bakılması gerektiği belirtilmiştir. Yargıtay Büyük Genel Kurulu'nun 09/02/2012 tarih ve 2012/1 sayılı kararı gereğince istisnası olmaksızın 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kalan ve Tüketici Mahkemelerince verilen hüküm ve kararlara Yargıtayın 13.Hukuk Dairesince bakılacağı düzenlenmiştir.Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Daireleri Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanını Yargıtay Birinci Başkanlığına gönderilmesine, 13/12/2012 gününde oybirliğiyle karar verildi.
