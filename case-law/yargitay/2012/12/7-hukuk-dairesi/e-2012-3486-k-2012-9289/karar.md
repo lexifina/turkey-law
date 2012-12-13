@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3486 E. , 2012/9289 K.
+
+"İçtihat Metni"
+Elmalı İcra Müdürlüğünün 2005/571 Esas sayılı dosyasının bu dosya içerisinde olmadığı anlaşılmakla, ilgili dosya aslının yada onaylı bir örneğinin dosya içerisine konulması dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği karar verildi.
