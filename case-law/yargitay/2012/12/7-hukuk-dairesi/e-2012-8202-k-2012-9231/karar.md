@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/8202 E. , 2012/9231 K.
+
+"İçtihat Metni"
+Mahkemece adlarına tescil kararı verilen davacılar ..., ..., ... ile ... (...) ile babaları ... oğlu 30.3.1937 doğumlu ... ..., anneleri ... kızı 5.1.1932 doğumlu ... ... adlarına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmazların kadastro tespit tutanak örnekleri ile tapu kayıtlarının Tapu Müdürlüğünden, davalı ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği ile karar verildi.
