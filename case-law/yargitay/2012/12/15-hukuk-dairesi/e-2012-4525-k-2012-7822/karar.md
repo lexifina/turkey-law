@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2012/4525 E. , 2012/7822 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı ... Genel Müdürlüğü vekili ile diğer davacı ... vekili gelmedi. Davalı asil ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı asil dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+
+Asıl ve birleşen dava, sözleşmenin haklı feshi nedeniyle tazminat istemine ilişkin olup, davalı reddini savunmuş, birleşen davasında maddi ve manevi tazminatın tahsiline karar verilmesini istemiş, mahkemenin asıl davanın kısmen kabulüne, birleşen davanın reddine, davalının açtığı diğer birleşen davanın ise işlemden kaldırılmasına dair kararı, davalı ve birleşen davanın davacısı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları reddedilmelidir.
+2-Mahkemenin iş sahibi davacı tarafından açılan asıl ve birleşen davadaki tazminat isteminin kabulüne dair kararı, sözleşmenin feshinde tarafların ortak kusurlu oldukları anlaşıldığından istenemeyeceği gerekçesi ile Dairemizce bozulmuştur. Mahkemece bozma ilâmına uyulduğu halde asıl davada tazminat isteminin kısmen kabulüne karar verilmiştir. Bozma ilâmına uyulmakla, ilâm gereği yerine getirilmelidir (09.05.1960 gün ve 21/9 Sayılı İBK.). Mahkemece bozma uyarınca kesinleşen kazanılmış hak bir tarafa bırakılarak kısmen kabul kararı verilmesi usul ve yasaya aykırı olmuş, kararın bozulması uygun bulunmuştur (23.10.1972 gün ve 2/12 Sayılı İBK.)
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2. bent gereğince kabulü ile hükmün davalı yararına BOZULMASINA, Yargıtay duruşmasında vekille temsil olunmadığından davalı lehine vekâlet ücreti takdirine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 13.12.2012 gününde oybirliğiyle karar verildi.
