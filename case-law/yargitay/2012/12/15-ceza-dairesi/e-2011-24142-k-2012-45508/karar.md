@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2011/24142 E. , 2012/45508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, aşamalardaki değişmez anlatımlarında, katılan şirkete ait suça konu aracın "ağır hasar" nedeniyle kendisine bırakıldıktan ve sigorta şirketinin 09.06.2004 tarihli yazısı içeriğine göre "..." işlemi işlemi yapıldıktan sonra "hurda" olarak pazarlık suretiyle katılan şirket yetkilisi ... n'den satın aldığını savunması karşısında; suç kastının da belirlenmesi amacına yönelik olarak adı geçenin savunma çerçevesinde beyanının tespiti ile ... Asliye Hukuk Mahkemesinin 2008/526 E, 14.09.2010 havale tarihli ek temyiz dilekçesinde belirtilen ... Asliye Ceza Mahkemesinin 2009/584 E sayılı dava dosyalarının akıbetlerinin araştırılması, getirtilerek incelenmesi,ayrıntılı özetlerinin tutanağa gecirilmesi, bu davayı ilgilendiren bilgi-belgelerin intikalinin sağlanması, gerekçeli karar başlığında suç tarihinin "2004-2005 yılları arası" şeklinde soyut yazılması gerekçesinin denetime olanak verecek biçimde karar yerinde gösterilmesi gerekirken, eksik soruşturmayla yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi uyarınca hükmün BOZULMASINA, 13.12.2012 tarihinde oybirliğiyle karar verildi.
