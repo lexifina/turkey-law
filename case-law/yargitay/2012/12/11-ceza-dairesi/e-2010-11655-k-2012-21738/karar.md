@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2010/11655 E. , 2012/21738 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 43, 62, 53/1-2 maddeleri uyarınca 2 yıl 1 ay hapis.
+
+1-Belgede sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu göz önüne alınıp, adli emanette kayıtlı suça konu sahte olduğu iddia edilen senet asıllarının duruşmaya getirtilip incelenmek suretiyle, özellikleri tutanağa geçirilerek iğfal kabiliyetlerinin bulunup bulunmadığı yöntemince araştırılıp tartışılmadan ve denetime olanak verecek şekilde dosya içinde bulundurulması gerektiği gözetilmeden yazılı şekilde uygulama yapılması,
+2- Kabule göre;
+a-Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer bir çok kararında açıklandığı üzere, 5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın suça konu iki adet bonoyu aynı anda icraya koyduğu ve dosya kapsamına göre de bu çeklerin farklı zamanlarda yapıldığına dair kesin delil bulunmadığı, TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında, zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı cihetle, birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+b-5237 sayılı Yasanın 53. maddesinin 1. fıkrasının a bendindeki hak yoksunluğuyla ilgili karar verilip, maddede belirtilen hakların tamamından yoksun kılınmanın hükümlülüğün kanuni sonucu olup takdire bağlı bulunmadığı gözetilmeden aynı maddenin b, c, d, e bentlerindeki hak yoksunluklarıyla ilgili karar verilmemesi,
+c- Emanette kayıtlı suça konu 2 adet bononun akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.12.2012 gününde oybirliğiyle karar verildi.
