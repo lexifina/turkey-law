@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/8968 E. , 2012/9319 K.
+
+"İçtihat Metni"
+Birleşen 2008/22-2008/19 E.K. Sayılı dosyanın davacısı ölü ... mirasçısı ... ve ... kızı 10.06.1941 doğumlu ... ...'a aleyhindeki hükmün tebliğine dair tebliğ belgesi dosyada bulunmamaktadır. Adı geçene mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması aksi halde adı geçene 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği ile karar verildi.
