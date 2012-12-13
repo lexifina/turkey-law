@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/29267 E. , 2012/30995 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 556 sayılı KHK'na muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.12.2012 gününde oybirliğiyle karar verildi.
