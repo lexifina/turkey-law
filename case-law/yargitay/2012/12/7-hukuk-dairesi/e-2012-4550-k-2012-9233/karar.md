@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4550 E. , 2012/9233 K.
+
+"İçtihat Metni"
+Davada Hazine taraf olup taşınmazların 3 tarafında orman bulunmaktadır.Davacı Hazine'nin tapu kaydına dayanması taşınmazların zilyetlikle iktisap edilebilen yerlerden olma özelliğini ortadan kaldırmamaktadır. Kaldı ki, mahkemece zilyetliğe değer verilmiştir. Bu nedenle davada orman araştırması yapılması zorunludur.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (20). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 13.12.2012 tarihinde oybirliğiyle karar verildi.
