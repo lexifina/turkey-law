@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/2440 E. , 2012/9292 K.
+
+"İçtihat Metni"
+Davalı şirketin 6111 Sayılı Kanununun 17.maddesinde belirtilen dava dışı TEDAŞ hissedarı olup olmadığına ilişkin ana sözleşmesi, yapılandırması istenilen davacı borçlarının doğuş tarihlerini gösteren hesap ekstreleri ve söz konusu davacı borçlarının takibinin TEDAŞ’a mı yoksa davalı şirkete mi ait olduğu hususunu açıklığa kavuşturan özelleştirme belgelerinin heyetçe incelenmesi gerekli görüldüğünden sözü edilen eksikliklerin ilgililerinden getirtilip dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği ile karar verildi.
