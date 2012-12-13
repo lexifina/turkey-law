@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/24058 E. , 2012/25593 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :500-798
+
+Dava, işe giriş bildirgesine istinaden sigorta başlangıç tarihinin 26.12.1983 olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne, karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesinde “bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dâhil edilir” hükmü öngörülmüştür. Maddedeki “malullük, yaşlılık ve ölüm sigortalarına tâbi olanlar” sözcüklerinin, sigortalılar yararına bir yorumla, tâbi olması gerekenleri de kapsadığının kabulü gerekir. Öte yandan davacının, aynı Kanunun geçici 54’üncü maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmadığı da belirgindir. Bu nedenle, dosya kapsamına göre 15.08.1968 doğumlu olduğu kabul gören davacı yönünden sigortalılık başlangıç tarihinin anılan maddeler uyarınca 18 yaşın doldurulduğu 15.08.1986 olarak kabulü gerektiği hususunun hükümde gözetilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç: Hüküm fıkrasının "1" numaralı bendinin tümüyle silinmesine ve yerine, “Davanın kabulü ile 26.12.1983 başlangıç tarihli işe giriş bildirgesinin davacıya ait olduğu, 15.08.1968 doğum tarihi kabul edilerek sigorta başlangıç tarihinin 18 yaşını ikmal ettiği 15.08.1986 tarihi olduğunun ve davacının 1 gün süreyle çalıştığı 26.12.1983 tarihi yönünden ödenecek sigorta priminin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine” yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 13.12.2012 gününde oybirliğiyle karar verildi.
