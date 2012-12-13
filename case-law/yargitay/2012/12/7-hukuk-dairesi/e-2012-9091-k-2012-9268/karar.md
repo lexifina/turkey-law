@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9091 E. , 2012/9268 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca duruşmalı olarak incelenmesi istenilmekle Yargıtay 4.Hukuk Dairesi tarafından duruşma için tebliğ edilen 09.10.2012 günü belirlenen saatte temyiz edenler ... vekili Av.... ve ... vekili Av.... ... geldiler, gelenlerin huzuru ile 4.Hukuk Dairesinde duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 2,75'er TL harcın taraflardan ayrı ayrı alınmasına, Yargıtay duruşmasında kendilerine vekille temsil ettiren taraflar yararına ayrı ayrı takdir ve tespit olunan 900,00'er TL vekalet ücretinin taraflardan alınarak karşı tarafa verilmesine, 13.12.2012 gününde oybirliği ile karar verildi.
