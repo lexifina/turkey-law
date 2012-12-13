@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2012/18887 E. , 2012/37847 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Balıkesir 1. İcra Hukuk Mahkemesi
+TARİHİ : 14/05/2012
+NUMARASI : 2012/85-2012/124
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Alacaklı tarafından, çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun İİK. nun 168/5.maddesinde öngörülen yasal sürede icra mahkemesine yaptığı başvuruda, borca kısmen itiraz ettiği anlaşılmıştır.Yargılama sırasında alacaklı ve borçlu vekilinin dosyaya müşterek imza ile ibraz ettiği 09.05.2012 tarihli dilekçede alacaklı vekilinin vekâletnamesindeki özel yetkiye dayanarak açılan davayı kabul ettiği görülmüştür. Alacaklı vekilinin bu beyanı 6100 sayılı HMK.nun 308.maddesi kapsamında davanın kabulü olup, aynı kanunun 311. Maddesine göre kabul kesin hüküm gibi hukuki sonuç doğurur.O halde mahkemece alacaklı vekilinin kabul beyanı doğrultusunda borca itirazın kabulüne karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir. SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/12/2012 gününde oybirliğiyle karar verildi.
