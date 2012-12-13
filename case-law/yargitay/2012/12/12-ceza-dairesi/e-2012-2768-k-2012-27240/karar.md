@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/2768 E. , 2012/27240 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Her üç sanık hakkında; 5237 sayılı TCK'nın 89/1, 89/3-b, 62/1, 51/1-3. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mahkemece yapılan 26.09.2008 tarihli keşif tutanağının 1. sayfasının zabıt katibi tarafından imzalanmadığı görülmüş ise de, tutanağın ikinci sayfası Hakim, zabıt katibi ile huzurda bulunanlar tarafından imzalanmış olup belgenin sahteliği konusunda bir iddiada bulunulmadığından; mahkemece, sanıkların neden oldukları yargılama giderleri ayrı ayrı hesap edilerek tahsiline karar verildiğinden tebliğnamedeki bu konularda bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanıklar müdafinin, katılanın tam kusurlu olduğuna, sanıkların hiçbir kusurunun bulunmadığına, eksik inceleme ile hüküm kurulduğuna, hukuk mahkemesindeki davanın sonucunun beklenilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Katılan lehine takdir edilen vekalet ücretinin sanıklardan eşit olarak tahsili gerekirken, Kanunda yazılı olmadığı şekilde müteselsilen tahsiline karar verilerek 5271 sayılı CMK'nın 326. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının vekalet ücretinin tahsiline ilişkin bendinden “müteselsilen” ibaresinin çıkarılarak “eşit oranda” ibaresinin eklenmesi suretiyle hükmün düzeltilmesine, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 13.12.2012 tarihinde oybirliğiyle karar verildi.
