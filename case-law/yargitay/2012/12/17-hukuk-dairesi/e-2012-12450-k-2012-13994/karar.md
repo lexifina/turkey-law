@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2012/12450 E. , 2012/13994 K.
+
+"İçtihat Metni"Davacı ... Varlık Yönetim A.Ş. ile davalılar ... Grup Tabilot Yemek Üretim Hizmetleri Gıda Ürünleri Pazarlama Tic. ve San. A.Ş., ... Gıda İnş. Tur. San. ve Tic. Ltd. Şti. ve ... Ekmek Gıda ve İhtiyaç Maddeleri Akaryakıt İnş. Oto. San. ve Tic. A.Ş. aralarındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 15.11.2011 gün ve 2010/145 - 2011/459 sayılı hüküm dairemizin 05.06.2012 gün ve 2012/1613 – 2012/7302 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Gıda İnş. Tur. San. ve Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00 TL para cezasının davalı ... Gıda İnş. Tur. San. ve Tic. Ltd. Şti.den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90 TL peşin harcın karar düzeltme harcına mahsubuna 13.12.2012 tarihinde oybirliğiyle karar verildi.
