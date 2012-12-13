@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8805 E. , 2012/10770 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Akköy Köyü 118 ada 17 parsel sayılı 2014,86 metrekare yüzölçümündeki taşınmaz fındık bahçesi niteliği ile satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. İtirazı kadastro komisyonunca reddedilen davacı ..., adına tespit edilen 15 parsel sayılı taşınmaz ile davalı adına tespit gören 17 parsel sayılı taşınmazda ortak sınırın hatalı tespit edildiği, 17 parselde harman olarak kullanılan kısmın kendisine ait olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile 118 ada 17 parsel sayılı taşınmazdan fen bilirkişi raporunda (B) harfi ile gösterilen 65.52 m2'lik kısmın çıkarılmasına, taşınmazın 1949,34 m2 yüzölçümünde davalı ... adına, 118 ada 15 parsel sayılı taşınmaza fen bilirkişi raporunda (B) harfi ile gösterilen 65.52 m2'lik kısmın eklenmesine, taşınmazın 2712,58 m2 yüzölçümünde davacı ... adına tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.12.2012 gününde oybirliği ile karar verildi.
