@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5442 E. , 2012/9320 K.
+
+"İçtihat Metni"
+1-Davacı tarafın tutunduğu 31.1.1934 tarih 3 ve 5 sıralı sicillerden gelen 21.03.1969 tarih 75 ve 77 sıralı tapu kayıtları iskanen oluştuğuna göre tapu kayıtlarının dayanağı olan iskan kayıtları ile haritalarının onaylı örneğinin İl Özel İdare Müdürlüğünden, ayrıca bu tapu kayıtları ile tüm tedavüllerinin okunaklı örneklerinin Tapu Sicil ve Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması,
+2-Davalı tarafın tutunduğu ve tespite esas alınan 12 K. Evvel 1944 tarih 599 sayılı tapu kaydı 4753 ve 5618 Sayılı Kanun gereği oluştuğuna göre tapu kaydının haritası ile toprak tevzi komisyonu tarafından düzenlenen onaylı belirtmelik tutanak örneğinin İl Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2012 gününde oybirliği ile karar verildi.
