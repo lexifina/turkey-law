@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/16968 E. , 2012/16605 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan ...'a hüküm Tebligat Yasasının 35.maddesine göre tebliğ edilmiş ise de, Tebligat Yasasında bazı değişiklikler yapılmıştır. 6099 sayılı Yasanın 9.maddesi ile değiştirilen 7201 sayılı Tebligat Kanununun 35/2 fıkrası uyarınca "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." Ancak, dosya arasında mevcut davalı ...'a ait nüfus kaydında yerleşim yeri adresi olarak “.../ALMANYA” adresinin yazılı olduğu,Türkiye'de bir yerleşim yeri adresi gösterilmediği anlaşılmıştır. Bu durumda öncelikle davalı ...'ın yurtdışındaki (Almanyadaki) yerleşim yeri adresi araştırılarak tespiti halinde hükmün Tebligat Yasasının 25 ve 25/a maddeleri gereğince yurtdışındaki adresine tebliği, adres tebliğ edilemez ise Tebligat Yasasının 35/2 maddesine göre işlem yapılması ve yasal 8 günlük temyiz süresi beklenildikten sonra tebligat parçasının evraka eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.12.2012 tarihinde oybirliğiyle karar verildi.
