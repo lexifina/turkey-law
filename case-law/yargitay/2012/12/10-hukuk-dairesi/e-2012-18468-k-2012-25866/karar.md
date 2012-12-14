@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/18468 E. , 2012/25866 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 55-121
+
+Dava hizmet tespiti istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı olan 506 sayılı Kanunun 79/10. maddesi hükmüne göre; Kuruma bildirilmeyen hizmetlerin sigortalı hizmet olarak değerlendirilmesine ilişkin davanın, tespiti istenen hizmetin geçtiği yılın sonundan başlayarak 5 yıl içinde açılması gerekir. Bu yönde, anılan madde hükmünde yer alan hak düşürücü süre; yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalışmaları Kurumca tespit edilemeyen sigortalılar için geçerlidir. Bir başka anlatımla; sigortalıya ilişkin olarak işe giriş bildirgesi, dönem bordrosu gibi yönetmelikte belirtilen belgelerin Kuruma verilmesi yada çalışmaların Kurumca tespit edilmesi halinde; Kurumca öğrenilen ve sonrasında kesintisiz biçimde devam eden çalışmalar bakımından hak düşürücü sürenin geçtiğinden söz edilemez.
+Somut olayda; davacı, 15.4.2000-21.11.2002 tarihleri arasında davalı şirkete ait işyerindeki çalışmalarının tespitini talep etmiş, davacının hizmet döküm cetvelinde 22.11.2002-31.10.2003 ile 8.3.2004-25.5.2010 arasında davalı şirkete ait işyerinden sürekli bildirimleri olduğu anlaşılmıştır.
+Şu halde, mahkemece; hak düşürücü sürenin irdelenmesi amacıyla davacı isticvap edilip, 15.04.2000-21.11.2002 sonrasında davalı işyerindeki çalışmasına ara verip vermediği sorulmalı, kabul edilen bu tarihten sonraki çalışmaların sürekli olup olmadığı araştırılmalı, şayet davacının çalışmaları kesintili ise dava tarihi dikkate alınarak hak düşürücü süre irdelenmeli, çalışmalar kesintisiz ise hak düşürücü süreden bahsedilemeyeceği dikkate alınmak suretiyle yapılacak değerlendirme sonucuna göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA , 14.12.2012 gününde oybirliğiyle karar verildi.
