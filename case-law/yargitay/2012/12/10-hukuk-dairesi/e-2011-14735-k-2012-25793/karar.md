@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/14735 E. , 2012/25793 K.
+
+"İçtihat Metni"
+... adına Av.... ile... Gıda İnş. İç ve Dış Tic.Ltd.Şti. adına Av. ... arasındaki dava hakkında Ankara 3. İş Mahkemesinden verilen 01.06.2011 günlü ve 811/276 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, kararın açıklandığı tarihte yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, davalı vekiline tebliğ de edilmediği anlaşıldığından; gerekçeli kararın davalı vekiline tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 14.12.2012 gününde oybirliğiyle karar verildi.
