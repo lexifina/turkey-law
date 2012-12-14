@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/5769 E. , 2012/27368 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 51/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK'nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasındaki hükmün erteli cezanın infazına ilişkin 4 numaralı bölümünün “1 yıllık denetim süresi belirlenmesine” ibaresinden sonraki kısmının "5237 sayılı TCK'nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa bildirilmesine, denetim süresinin iyi halli olarak geçirildiği takdirde cezanın infaz edilmiş sayılacağına" şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.12.2012 tarihinde oybirliğiyle karar verildi.
