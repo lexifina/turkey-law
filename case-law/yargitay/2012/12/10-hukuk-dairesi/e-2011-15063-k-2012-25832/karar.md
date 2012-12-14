@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2011/15063 E. , 2012/25832 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :196-468
+
+Dava hizmet tespiti istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesinin “Bu Kanunun yürürlük tarihine kadar 17.07.1964 tarihli ve 506 sayılı, 02.09.1971 tarihli ve 1479 sayılı, 17.10.1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17.10.1983 tarihli ve 2926 sayılı, 08.06.1949 tarihli ve 5434 sayılı Kanunlar ile 17.07.1964 tarihli ve 506 sayılı Kanunun geçici 20'nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” hükmü ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında, davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde, re'sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Eldeki dava dosyasına konu olayda; mahkemece, yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir.
+Mahkemece, öncelikle davacının kızlık soyadı yazılmak suretiyle okul durumuna ilişkin belgeler ilgili Milli Eğitim Müdürlüğünden celbedilerek, ilköğretimin zorunlu olduğu da gözetilerek davacının hangi tarihte eğitimini bıraktığı hususu açıklıkla belirlenmelidir.
+Diğer taraftan, 506 sayılı Kanunun 60/G maddesindeki “bu maddenin uygulamasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dâhil edilir” hükmü gereği 18 yaşından önceki çalışmalarının sadece prim ödeme gün sayısına dâhil edileceği hususuna hüküm gerekçesinde yer verilmişse de, hüküm fıkrasında bu hususun belirtilmemiş olması da usul ve yasaya aykırı olup, bozma sebebidir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Teks.San.Tic.Ltd.Şti.'ne iadesine, 14.12.2012 gününde oybirliğiyle karar verildi.
