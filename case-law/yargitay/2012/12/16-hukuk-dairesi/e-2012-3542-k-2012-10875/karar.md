@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3542 E. , 2012/10875 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Şehitlioğlu Köyü çalışma alanında ve ... ve ... adına tapuda kayıtlı bulunan eski 783 parsel sayılı 13800 metrekare yüzölçümündeki taşınmaz 159 ada 10 parsel numarasıyla ve 15975.39 metrekare olarak tespit edilmiştir. Davacı Hazine, 22/a madde uygulaması ile devletin hüküm ve tasarrufu altında bulunan tescil harici taşınmaza kayma yapılarak 2175.39 metrekarelik bölümünün 159 ada 10 sayılı parsele katılıp, yüzölçümünün artırıldığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişme konusu 159 ada 10 sayılı parselin uygulama tutanağının iptaline ve fen bilirkişilerin raporunda (A) harfi ile gösterilen 1838.75 metrekarelik bölümünün taşınmazdan çıkartılarak taşınmazın yüzölçümünün 14136.64 metrekare olarak tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
