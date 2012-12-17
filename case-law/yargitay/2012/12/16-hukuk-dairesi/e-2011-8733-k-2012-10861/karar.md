@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8733 E. , 2012/10861 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında tapuda... Vakfı adına kayıtlı ... Mahallesi çalışma alanında bulunan eski 491 parsel sayılı 5350 metrekare yüzölçümündeki taşınmaz, 5861 ada 17 parsel numarasıyla ve 5136.51 metrekare, tapuda ... ve müşterekleri adına kayıtlı eski 480 parsel sayılı 17000 metrekare yüzölçümündeki taşınmaz 5861 ada 23 parsel numarasıyla ve 17080.46 metrekare olarak tespit edilmiştir. Davacı ... İdaresi, 5861 ada 23 sayılı parselin yüzölçümünün haklı bir nedene dayanılmaksızın eksiltildiği, komşu parselin ise artırıldığı iddiasıyla ölçüm hatasının düzeltilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 5861 ada 17 ve 23 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
