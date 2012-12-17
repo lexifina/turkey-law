@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14735 E. , 2012/13128 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Üsküdar 2. Asliye Ceza Mahkemesinden verilen 18.05.2007 gün ve 2006/193 Esas, 2007/332 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Eylemin birden fazla kişi ile işlendiğinden bahisle, sanıkların cezaları arttırılırken uygulanan kanun maddesi olarak 109/3-b maddesi yerine, 108/3-b maddesi yazılması mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
