@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/8875 E. , 2012/9417 K.
+
+"İçtihat Metni"
+Hükmü temyiz eden davacı ...'nun 16.10.2012 hakim havaleli temyiz dilekçesinin Kayseri Kadastro Mahkemesinin temyiz defteri sırasına kaydı yapıldığı halde temyiz karar harcı ile temyiz yoluna başvurma harcının alındığına dair dosyada herhangi bir bilgi ve belge bulunmadığından kayıtların araştırılarak varsa temyiz harcı alındı belgesinin yoksa davacı tarafa harcın tamamlattırılması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.12.2012 gününde oybirliği ile karar verildi.
