@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7654 E. , 2012/13173 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Muş Ağır Ceza Mahkemesinden verilen 24.06.2008 gün ve 2008/142 Esas, 2008/144 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre, katılanların ifadeleri talimat yoluyla alındığı fakat dosya içerisinde katılanlara ait talimat ifadelerinin aslı veya onaylı bir suretinin bulunmadığı anlaşılmakla, gerekli araştırmanın yapılarak katılanlara ait talimat ifadelerinin dosyaya eklenmesinden sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2012 tarihinde oybirliğiyle karar verildi.
