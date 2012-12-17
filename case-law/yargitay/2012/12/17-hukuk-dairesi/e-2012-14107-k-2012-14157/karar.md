@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/14107 E. , 2012/14157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nüfus kaydında isim değiştirilmesi istemine ilişkin davada Gaziosmanpaşa 1. Sulh Hukuk Mahkemesi ve Gaziosmanpaşa 1. Asliye Hukuk Mahkemesince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, davacıların çocuğu olan ...'un isminin ... olarak değiştirilmesi istemine ilişkindir.
+Gaziosmanpaşa 1. Sulh Hukuk Mahkemesi, 5490 sayılı Nüfus Hizmetleri Kanunun 36/1-a maddesi gereğince nüfus kayıtlarına ilişkin düzeltme davalarının asliye hukuk mahkemesinde görülmesi gerektiği gerekçesi ile görevsizlik yönünde hüküm kurmuştur.
+Gaziosmanpaşa 1. Asliye Hukuk Mahkemesi ise, 6100 sayılı HMK.nun 382/2-a.2 ve 383. maddeleri gereğince çekişmesiz yargı işi niteliğindeki uyuşmazlığa sulh hukuk mahkemesinde bakılacağından bahisle görevsizlik kararı vermiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesine göre; "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olarak belirlenmiş, bu üç ölçütle çekişmesiz yargının genel çerçevesi belirlenerek mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir.
+Ad değiştirilmesi davası 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 382. maddesinde belirtilen çekişmesiz yargı işlerinden sayılmalıdır. Kaldı ki, 382. maddenin 2-a.2.maddesinde “ad ve soyadın değiştirilmesi” çekişmesiz yargı işi sayılmış olup aynı yasanın 383. maddesinde de çekişmesiz yargı işlerinde görevli mahkemenin aksine bir düzenleme bulunmadığı sürece Sulh Hukuk Mahkemesi olacağı hükmüne yer verilmiştir.
+Ad değiştirilmesi isteğine ilişkin uyuşmazlık, çekişmesiz yargı işi niteliğinde olup Gaziosmanpaşa 1. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nun 21. ve 22. maddeleri gereğince Gaziosmanpaşa 1. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 17/12/2012 tarihinde oybirliğiyle karar verildi.
