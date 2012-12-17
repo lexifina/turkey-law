@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/24192 E. , 2012/27550 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 9.189,26 TL maddi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacı vekili tarafından davaya dayanak gösterilen Başkale 2. Asliye Ceza Mahkemesinin 06/05/2008 tarih 2008/275 esas, 2009/75 sayılı kararının sanık müdafiinin yüzüne verildiği ve sanık (davacı ) yönünden kararın 05/06/2009 tarihinde kesinleştirildiği ve dosyada kesinleşen kararın davacıya tebliğ edildiğine ilişkin bir bilginin bulunmadığının anlaşılması karşısında, 5271 sayılı CMK'nın 142/1. maddesinde karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her hâlde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabilir'' şeklindeki düzenleme nedeniyle beraat kararının kesinleşmesi yeterli olmayıp, hükmün kesinleştiğini belirten meşruhatla birlikte bizzat sanığa bildirilmesi gerekli olup, tazminat istemine esas ceza dava dosyasında bu yönde yapılmış bir tebliğin bulunmaması nedeniyle davacının vekili aracılığı ile 12/05/2010 tarihinde dava dilekçesini vererek beraat kararının kesinleşme tarihinden itibaren yasal bir yıllık sürede dava açtığının anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
