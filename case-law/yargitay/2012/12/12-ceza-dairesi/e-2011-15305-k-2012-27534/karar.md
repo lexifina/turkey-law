@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2011/15305 E. , 2012/27534 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 27/1, 62, 51/1-3, 54/1. maddeleri uyarınca
+mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık, sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Koşulları bulunmadığından, katılanlar vekillerinin duruşmalı inceleme isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318/1 ve CMK'nın 299. maddeleri gereğince REDDİNE,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık, sanık müdafii ve katılanlar vekillerinin sair temyiz itirazlarının reddine, ancak;
+Kasten adam öldürme suçundan hakkında yakalama kararı bulunan maktül ...'ın daha önce yazıhanesinde çalışan Bahar Taş isimli bayanla buluşacağını öğrenen kolluk görevlileri olan sanık ... ile mağdur ...'nın bu bayanı takip ettikleri, kolluk görevlilerinin maktülü gördüklerinde ilk olarak kendisine "Jandarma Dur" diyerek uyarı da bulundukları, görevlileri gören maktülün üzerinde taşıdığı tabancayı çekerek kolluk görevlilerine doğrultması üzerine; sanık ...'in de görev icabı taşıdığı tabancasını çekdiği ve mağdur ... ile birlikte maktulün sağına ve soluna girmek suretiyle müdahale ederek bu şahsı etkisiz hale getirip yakalamaya çalıştıkları, maktulün elinde silah ile kendisini yakalamaya çalışan kolluk görevlileri ile boğuştuğu sırada bir anda gelen silah sesiyle birlikte mağdur ...'nın kendisini yere bırakıp "vuruldum" diyerek acı içinde bağırmaya başladığı, sanık ...'in yanıbaşında yere düşmüş olan görev arkadaşı ...'nın kafasından kan geldiğini ve kelime-i şehadet getirdiğini gördüğü, bu sırada maktulün de sanığın elinden kurtularak karşısına geçtiği ve tek dizi üstünde çökmüş halde bulunan sanığa yaklaşık 5 metre mesafeden elindeki silahı tekrar doğrulttuğu, bunun üzerine sanığın da elindeki silahı maktule doğrultarak peş peşe ateş etmek suretiyle ...'ın ölümüne sebebiyet verdiği olayda sanığın hukuki durumunun TCK'nın 81/1, 25, 27/2. maddeleri kapsamında değerlendirilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık, müdafii ve katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 17/12/2012 tarihinde oybirliğiyle karar verildi.
