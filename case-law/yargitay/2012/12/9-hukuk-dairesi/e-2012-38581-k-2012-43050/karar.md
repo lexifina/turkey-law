@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2012/38581 E. , 2012/43050 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı vekili, davacı işçinin harcırahının davalıdan tahsiline karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 09.04.2012 gün ve 2010/1416 Esas, 2012/11849 Karar sayılı kararı ile “harcırah alacağının iş sözleşmesinden kaynaklandığı, ücret niteliğinden alacak olması nedeni ile beş yıllık zamanaşımına tabi olduğu, davalının zamanaşımı itirazında bulunduğu, mahkemece harcırah kanununda özel düzenleme olmaması nedeni ile alacağın 10 yıllık zamanaşımına tabi olduğu gerekçesi ile davanın kabulüne karar verilmesinin hatalı olduğu, davanın reddi gerektiği” gerekçesi ile bozulmasına karar verilmiştir.
+Mahkemece bozma sonrası yapılan yargılama sonunda, “her ne kadar zamanaşımının 10 yıl olduğu konusundaki görüşünde ısrarlı ise de dosya kapsamına, daha önce idari yargıda dava açılmasına ve yargı yolu uyuşmazlığı sonucu davanın geldiği idari yargıda açılan dava tarihine göre beş yıllık zamanaşımının da dolmadığı” gerekçesi ile bozmaya karşı direnilmiştir.
+Direnme kararının süresi içinde davalı vekili tarafından temyiz edilmiş olup, Dairemizin 6352 sayılı kanunun 40. maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin “harcırah alacağının iş sözleşmesinden kaynaklandığı, ücret niteliğinden alacak olması nedeni ile beş yıllık zamanaşımına tabi olduğu, davalının zamanaşımı itirazında bulunduğu, mahkemece harcırah kanununda özel düzenleme olmaması nedeni ile alacağın 10 yıllık zamanaşımına tabi olduğu gerekçesi ile davanın kabulüne karar verilmesinin hatalı olduğu, davanın reddi gerektiği” gerekçesi ile verdiği bozma kararı sonrası kısmen direnme ile “her ne kadar zamanaşımının 10 yıl olduğu konusundaki görüşünde ısrarlı ise de dosya kapsamına, daha önce idari yargıda dava açılmasına ve yargı yolu uyuşmazlığı sonucu davanın geldiği idari yargıda açılan dava tarihine göre beş yıllık zamanaşımının da dolmadığı” şeklinde yeni bir gerekçe ile karar verildiği görülmüştür.
+Bu şekilde verilen kararın yeni hüküm olup olmadığının değerlendirilmesi ile temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 17.12.2012 tarihinde oy birliği ile karar verildi.
