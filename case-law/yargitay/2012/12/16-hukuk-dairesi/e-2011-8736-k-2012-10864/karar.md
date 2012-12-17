@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8736 E. , 2012/10864 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanun'un 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında tapuda ... Köyü Cami Vakfı adına kayıtlı Karahöyük Köyü çalışma alanında bulunan eski 328 parsel sayılı 18500 metrekare yüzölçümündeki taşınmaz, 5840 ada 67 parsel numarasıyla ve 15495,55 metrekare, tapuda mera vasfıyla kayıtlı eski 329 parsel sayılı 320431.86 metrekare yüzölçümündeki taşınmaz 5840 ada 71 parsel numarasıyla ve 320588.51 metrekare olarak tespit edilmiştir. Davacı ... İdaresi, 5840 ada 67 sayılı parselin yüzölçümünün haklı bir nedene dayanılmaksızın eksiltildiği, komşu parselin ise artırıldığı iddiasıyla ölçüm hatasının düzeltilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 5840 ada 67 ve 71 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... İdaresi ve Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
