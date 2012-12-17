@@ -1,0 +1,11 @@
+(Kapatılan)22. Hukuk Dairesi 2012/29214 E. , 2012/28461 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi(Müstemir Yetkili)
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay Büyük Genel Kurulunun dairelerin ... bölümüne ilişkin 09.02.2012 tarihli ve 2012/1 sayılı kararı, 18.02.2012 tarihli ve 28208 sayılı Resmî Gazete’de yayınlanarak yürürlüğe girmiştir. ... bölümünde belirtilen hüküm ve kararların temyiz incelemesinin, Yargıtay 9. ve 22. Hukuk Daireleri arasında eşit olarak paylaşılmak suretiyle yapılacağı belirtilmiştir.
+Yargıtay 9. Hukuk Dairesinin 05.09.2012 tarih, 2012/27708 esas, 2012/27672 karar sayılı kararı ile, 02.11.2011 tarihli celsede alınan beyanlarda işe başlama ve sigortalılık tarihinin 12.07.2010 olarak tespitinin atiye bırakıldığına dair bir ifade bulunmadığı için davanın hizmet tespiti ile ilgili kısmının dava konusu olarak devam ettiği ve bu durumda da temyiz merciinin 21.Hukuk Dairesi ait oldğuğunu, Yargıtay Başkanlar Kurulu'nun 09.02.2012 tarihli ve 2012/1 sayılı kararı gerekçe olarak belirtilerek dosyanın Yargıtay 21. Hukuk Dairesi'ne gönderilmesine karar verilmiştir.
+Yargıtay 21. Hukuk Dairesi'nin 07.11.2012 tarihli 2012/18966 esas, 2012/18973 karar sayılı kararı ile, davacı tarafından işe iade ve işçilik alacağı dışındaki istemlerin atiye bırakılması nedeniyle davacının talepleri itibariyle temyiz incelemesinin işe iade ve işçilik alacağı istemine münhasıran yapılması gerektiği belirtilerek dosya Dairemize gönderilmiştir.
+Temyiz incelemesine konu olan kararda, uyuşmazlığın mahkemece yapılan niteliğine ve Yargıtay Büyük Genel Kurulunun, Dairelerin ... bölümüne ilişkin 09.02.2012 tarihli ve 2012/1 sayılı kararında belirtilen hüküm ve kararların temyiz incelemesini Dairemizle eşit olarak paylaşan Yargıtay 9. Hukuk Dairesince dosyanın, Yargıtay 21. Hukuk Dairesine gönderilmesinden sonra bu kez Yargıtay 21. Hukuk Dairesince Dairemize gönderilmesiyle oluşan görev uyuşmazlığının giderilmesi için dosyanın Başkanlar Kuruluna gönderilmesi gerekmiştir.
+SONUÇ: Yargıtay 9. Hukuk Dairesince dosyanın, Yargıtay 21. Hukuk Dairesine gönderilmesinden sonra bu kez Yargıtay 21. Hukuk Dairesince Dairemize gönderilmesiyle oluşan görev uyuşmazlığının giderilmesi için dosyanın Başkanlar Kuruluna sunulmak üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 17.12.2012 gününde oybirliği ile karar verildi.
