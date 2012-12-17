@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/8731 E. , 2012/10859 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında tapuda Kethudeoğlu ... Vakfı adına kayıtlı ... Mahallesi çalışma alanında bulunan eski 234 parsel sayılı 4850 metrekare yüzölçümündeki taşınmaz, 5889 ada 24 parsel numarasıyla ve 3907.16 metrekare, tapuda ... ... adına kayıtlı eski 333 parsel sayılı 10800 metrekare yüzölçümündeki taşınmaz 5889 ada 5 parsel numarasıyla ve 11233.15 metrekare olarak tespit edilmiştir. Davacı ... İdaresi, 5889 ada 24 sayılı parselin yüzölçümünün haklı bir nedene dayanılmaksızın eksiltildiğini ileri sürerek ölçüm hatasının düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 5889 ada 5 ve 24 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
