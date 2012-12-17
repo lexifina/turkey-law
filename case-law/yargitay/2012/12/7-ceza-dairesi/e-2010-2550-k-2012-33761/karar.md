@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2010/2550 E. , 2012/33761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların beraatlerine, iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kozanlı köyündeki akaryakıt istasyonuna kaçak akaryakıt getirileceği ihbarı üzerine Tire-Ödemiş ilçeleri yolunda tertibat alan görevlilerin sanık ... idaresinde bulunan tanker kamyonda yaptıkları kontrol neticesinde, tankerin iki ayrı bölmesinde motorin, iki ayrı bölmesinde ise gümrük idaresinin yazısına göre selülozik tiner olduğu belirtilen petrol ürünlerinin tespit edilmesi üzerine sanık ... ile araçta bulunan sanık ... ve ayrı bir araç ile el konulan tankeri takip eden sanık ...'ın olay yerine gelmesi üzerine yakalandıkları ve sanıkların ele geçen petrol ürünlerine ilişkin olarak yasal bir belge ibraz edemeyeceklerini beyan ettikleri nazara alınıp, sanık ...'in hazırlık soruşturması sırasında alınan ve duruşmada inkar etmediği ifadesinde, işvereni olan sanık ...'in telefonla bildirmesi üzerine Torbalı ilçesi ... beldesindeki sanık ...'ın petrol istasyonuna gittiğini ve orada sanık ...'in tankerine başka bir tankerden akaryakıt aktarıldığını gördüğünü beyan etmesi karşısında, dava konusu motorine ilişkin olarak ibraz edilen faturanın eşyayı temsil etmeyeceği de gözetilerek,
+Tüpraş analiz raporunun okunaklı bir örneği dosya kapsamında yer almadığından raporun bir örneğinin getirtilip incelenmesi ve sanık ...'in, ele geçen selülozik tiner olduğu belirtilen ürünün firmaları tarafından üretildiğini ileri sürdüğü cihetle, ürünün yerli üretim olup olmadığının suç tarihi itibariyle firmanın üretim ve stok miktarı da incelenerek saptanması, yerli üretim olmadığının anlaşılması halinde kaçak kabul edilerek sonucuna göre bir karar verilmesi gerekirken, eksik soruşturma ve inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, 17.12.2012 gününde oybirliğiyle karar verildi.
