@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/18327 E. , 2012/16767 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, 12. Hukuk Dairesinin 26.06.2012 gün ve 18259-22678 sayılı ilamı ile dilekçenin reddine karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahalli mahkemece, Dairemizin 12.12.2011 günlü 2011/9577 esas-2011/14322 karar sayılı bozma ilamına uyularak verilen 19.04.2012 gün 2012/292 esas-2012/445 karar sayılı ilamın temyiz incelemesi davalı vekili tarafından istenilmiş ise de, dosyanın mahallinden zuhulen Yargıtay 12. Hukuk Dairesine gönderilmesi üzerine, adı geçen Dairenin temyiz incelemesi neticesinde 26.06.2012 gün, 2012/18259 esas-2012/22678 karar sayılı ilamı ile hükmün temyiz kabiliyeti bulunmadığından dolayı temyiz dilekçesinin reddine karar verilmiştir. Davalı tarafından bu defa karar düzeltme talebi ile dosya hükmü inceleyen Yargıtay 12. Hukuk Dairesine gönderilmiş ve Dairece 28.11.2012 gününde, temyiz incelemesinin Dairemizin görevine girdiğinden bahisle dosya Dairemize gönderilmiştir.
+Bu durumda, davalı tarafından yapılan temyiz incelemesinin hataen görevli olmayan Yargıtay 12. Hukuk Dairesince yapıldığından, 26.06.2012 günlü 2012/18259 esas-2012/22678 karar sayılı ilamının, 12. Hukuk Dairesinin emsal 19.11.2012 gün ve 2012/17229-35795 karar sayılı ilamında açıklandığı gibi, Daire kararının kaldırılması kararı verilmesinden sonra dosyanın Dairemize iadesi için Yargıtay 12. Hukuk Dairesi Başkanlığı'na gönderilmesine, 17.12.2012 tarihinde oybirliğiyle karar verildi.
