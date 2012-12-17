@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/6176 E. , 2012/10899 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Darısekizi Köyü çalışma alanında bulunan 891, 892, 894 parsel sayılı 8406.42, 2285.25, 699.85 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesinde “6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... 891 sayı parsele, davacı ... 891, 892 ve 894 sayılı parsellere fiilen zilyet bulundukları iddiası ile ayrı ayrı dava açmışlardır. Yargılama sırasında davacı ... murisi ... mirasçılarını davaya dahil etmiştir. Mahkemece yapılan yargılama sonunda davaya dahil edilen ... ve diğerleri yönünden davanın husumetten reddine, davacıların davasının reddine ve çekişme konusu 891, 892 ve 894 sayılı parsellerin Hazine adına tesciline karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
