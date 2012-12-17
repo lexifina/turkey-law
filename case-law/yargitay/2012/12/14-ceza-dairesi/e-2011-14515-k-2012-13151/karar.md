@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14515 E. , 2012/13151 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve 6136 sayılı kanuna muhalefet suçundan sanıklar ... ve ... ile kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... 7. Asliye Ceza Mahkemesinden verilen 06.12.2006 gün ve 2006/545 Esas, 2006/357 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek;
+Hükmedilen ceza miktarları nazara alınarak sanık ... müdafiin duruşmalı inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi gereğince reddiyle, incelemenin duruşmasız yapılmasına karar verilmekle gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
