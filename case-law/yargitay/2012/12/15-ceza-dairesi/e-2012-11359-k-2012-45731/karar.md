@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/11359 E. , 2012/45731 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, kalmakta olduğu Maltepe Çocuk Cezaevinin A-4 koğuşunun alt 2 nolu odasındaki duvara kalemle yazı yazarak kirlettiği iddia edilen eylemde 28/09/2009 tarihli tutanağı düzenleyen cezaevi görevlileri ile soruşturma aşamasında dinlenen tanıklar Erkan Aksıva ve Gökhan İnceyol dinlenmeden tutanak içeriğini ve soruşturma aşamasında ki beyanlarını kabul etmeyen kovuşturma aşamasındaki beyanı ile yetinilerek eksik araştırma ile beraat kararı verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 17/12/2012 tarihinde oybirliğiyle karar verildi.
