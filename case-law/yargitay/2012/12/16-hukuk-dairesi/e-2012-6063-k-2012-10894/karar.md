@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/6063 E. , 2012/10894 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1591 ada 75 parsel sayılı 414.45 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde "6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki iki katlı kargir binanın 15 yıldan beri ... oğlu ...'in kullanımında olduğu" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., beyanlar hanesinde "..." olduğu halde yanlışlıkla "..." yazılan baba adının düzeltilerek zilyetlik şerhi verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 1591 ada 75 sayılı parselin tespit gibi Hazine adına tesciline ve tutanağın beyanlar hanesindeki "... oğlu ..." ibaresinin "... oğlu ..." olarak düzeltilmesine, beyanlar hanesinin diğer kısımlarının aynen bırakılmasına karar verilmiş; hüküm, davalı Hazine ve Kadastro Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
