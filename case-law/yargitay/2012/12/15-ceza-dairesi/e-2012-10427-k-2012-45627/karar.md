@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/10427 E. , 2012/45627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Üst C. Savcısı temyizinin süresinde olup, temyiz dilekçesi içeriğinden ve 6136 Sayılı Yasaya muhalefetten kurulan hükmün temyize konu olmadığının anlaşılması ile mala zarar verme, yaralama suçlarından kurulan hükümlerle sınırlı olarak yapılan incelemede,
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; olay günü önceden aralarında husumet bulunan sanığın ele geçmeyen silahla müştekinin aracına doğru ateş ettiği, çıkan merminin araç camlarının kırılması ve cam kırıklarının isabet etmesinden dolayı da müştekinin yaralanmasına neden olduğu iddiasıyla açılan davada, sanığın atılı suçu işlediğinin sabit bulunmadığından her iki suçtan beraatine dair mahkemenin kabulünde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, Üst C. Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, beraat hükümlerinin ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
