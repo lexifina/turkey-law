@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/8866 E. , 2012/10840 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu 113 ada 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 116 ada 4, 5, 6, 7, 9, 10, 11, 121 parsel sayılı muhtelif yüzölçümlü taşınmazlar davalılar adına tespit ve 28.06.1993 tarihinde tapuya tescil edilmiştir. Davacı ... 09.02.2006 ve 22.01.2008 tarihli dilekçeleri ile tapu kaydına dayanarak ve Hazine adına tespit edilen 113 ada 37 ve 63 parsel sayılı taşınmazların yüzölçümünün eksik tespit edildiğini ileri sürerek, eksik olan 13.145 metrekarelik bölümün davalı parsellerden ifrazen Hazine adına tescili talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın, 3402 sayılı Yasanın 12/3. maddesinde öngörülen 10 yıllık hak düşürücü sürenin geçmesi nedeniyle reddine karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, Hazinenin tapu kaydına ve özel mülkiyet iddiasına dayanarak dava açmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliğiyle karar verildi.
