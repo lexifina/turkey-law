@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14965 E. , 2012/13171 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Elbistan 1. Sulh Ceza Mahkemesinden verilen 21.01.2010 gün ve 2009/512 Esas, 2010/58 Karar sayılı hüküm ve 15.03.2010 gün ve aynı sayılı temyiz isteminin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen, tayin edilen sonuç para cezasının miktarı itibarıyla, kararın kesin olduğu gerekçesiyle temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
