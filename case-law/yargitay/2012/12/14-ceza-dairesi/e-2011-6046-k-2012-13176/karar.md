@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6046 E. , 2012/13176 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ... Maytar'ın yapılan yargılaması sonunda; reşit mağdureyi zorla kaçırıp alıkoymaya eksik teşebbüs suçundan mahkûmiyetine dair Afyonkarahisar 1. Ağır Ceza Mahkemesinden verilen 31.01.2008 tarihli ve 2005/558 Esas, 2008/8 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın daha önceden kasıtlı suçtan mahkûmiyetinin bulunduğunun anlaşılması karşısında, CMK.nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunda değerlendirme yapılması gerekmediğinden, tebliğnamedeki bu hususta bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.12.2012 tarihinde oybirliğiyle karar verildi.
