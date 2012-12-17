@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3543 E. , 2012/10876 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Şehitlioğlu Köyü çalışma alanında bulunan eski 661 parsel sayılı 35200 metrekare yüzölçümündeki taşınmaz 139 ada 84 parsel numarasıyla ve 39709.42 metrekare olarak tespit edilmiştir. Davacı Hazine, 22/a madde uygulaması ile devletin hüküm ve tasarrufu altında bulunan tescil harici bölüme kayma yapılarak 4509.42 metrekarelik bölümünün 139 ada 84 sayılı parsele katıldığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişme konusu yeni 139 ada 84 sayılı parselin uygulama tutanağının iptaline, fen bilirkişileri tarafından düzenlenen rapor ve krokide (B) harfi ile gösterilen 311.38 metrekarelik ve (C) harfi ile gösterilen 952.69 metrekarelik bölümünün taşınmazdan çıkartılarak taşınmazın yüzölçümünün 38445.35 metrekare olarak tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2012 gününde oybirliği ile karar verildi.
