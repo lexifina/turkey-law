@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/8777 E. , 2012/9475 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve katılan davacı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 166 ada 4 parsel sayılı 1017.99 m2 yüzölçümündeki taşınmaz davacı ...'in iktisap sağlayan süreye ulaşan zilyetliği doldurmadığı gerekçesiyle tarla niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. ... ... ise taşınmaz üzerinde bulunan ağaçların ve su kuyusunun tapunun beyanlar hanesinde gösterilmesi için davaya katılmıştır.
+Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... ve katılan davacı ... ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde yaylak olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Öte yandan bu gibi taşınmazlar üzerinde muhtesat meydana getirmek suç sayıldığından, muhdesatlar tapu kütüğünün beyanlar hanesinde gösterilemez. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ... ve katılan davacı ... ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 17.12.2012 gününde oybirliği ile karar verildi.
