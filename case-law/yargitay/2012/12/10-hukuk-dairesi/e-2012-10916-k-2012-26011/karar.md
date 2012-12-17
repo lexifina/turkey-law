@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/10916 E. , 2012/26011 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- ... Yapı İnş. Ticaret A.Ş. adına Av. ..., 3- ... Yapı San. Ltd. Şti. arasındaki dava hakkında Antalya 2.İş Mahkemesinden verilen 15.11.2011 günlü ve 2005/727 E 2011/455K. sayılı hükmün, davalılardan SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece, aleyhine dava açılarak hüküm kurulan davalılardan ... Yapı San Ltd. Şti.'ne gıyabi karar usulünce tebliğ edilemediği anlaşıldığından; davalıya gıyabi hükmün; 7201 sayılı kanun 28. maddesinde belirtilen usule göre tespit edilecek adresine yöntemince tebliğ edilerek, adresi tespit edilemediği takdirde, anılan Yasanın 35. maddesine 6099 sayılı Yasanın 9. maddesi ile eklenen “daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” hükmü nazara alınarak, Ticaret Sicil Memurluğu ve sair resmi kurumlardaki tescilli adresi sorularak belirlenecek adrese tebliğ edilmesi, tescilli adres bulunamadığı takdirde ise, anılan Yasanın 28 ve devamı maddelerinde düzenlenen ilanen tebligat yoluyla tebliğ edilmesini müteakip, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.12.2012 gününde oybirliğiyle karar verildi.
