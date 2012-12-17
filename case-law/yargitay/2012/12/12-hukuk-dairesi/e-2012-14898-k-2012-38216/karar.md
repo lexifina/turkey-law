@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/14898 E. , 2012/38216 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Nazilli İcra Hukuk Mahkemesi
+TARİHİ : 17/04/2012
+NUMARASI : 2011/306-2012/141
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nın 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı, adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra mahkemesince, borçlunun, sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir. Borçlunun ekonomik ve sosyal durumunun iyi olması meskeniyet şikayetinde bulunmasına engel olmadığı gibi, birden fazla konutunun olması da bir tanesi yönünden meskeniyet iddiasında bulunmasına mani değildir. Haciz tarihinde ipotek konusu borcun ödenmiş olması halinde de taşınmaz hakkında meskeniyet şikayetinde bulunulabilir.
+Somut olayda ; mahkemece mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda taşınmazın 50.825TL edeceği ve borçlunun sosyal ekonomik durumu gözönüne alındığında haline uygun başka bir evi 60.000 TL ye alabileceği bildirilmiştir.Bu durumda , mahkemece şikayetin kabulüne karar verilmesi gerekirken, eksik inceleme ve yanlış değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.12.2012 gününde oybirliğiyle karar verildi.
