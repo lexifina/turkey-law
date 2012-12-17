@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/17795 E. , 2012/45628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında koşulları bulunduğu halde TCK”nın 58. maddesinin uygulanmaması aleyhte temyiz bulunmadığından bozma nedeni sayılmamış olup, sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK un 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasınına karar verilemeyeceği belirlenerek yapılan incelemede,
+Dolandırıcılık suçunun oluşabilmesi için;failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği, mağdurun durumu, fiille olan ilişkisi,kullanılan hilenin şekli,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın olay günü hastanede refakatçi olarak bulunduğu sırada, müştekiden beş dakikalığına bir yeri arayıp vereceğim diyerek cep telefonunu isteyip aldıktan
+sonra telefonu iade etmeyerek ortadan kaybolması olayında,müşteki tarafından cep telefonunun zilyetliğinin belirli bir süre için sanığa devredilmiş olması nedeniyle, Yargıtay Ceza Genel Kurulunun 12/06/2012 tarih, 2011/15-440 esas, 2012/229 karar sayılı kararında da belirtildiği üzere sanığın kullandıktan sonra iade etmek üzere aldığı cep telefonunu geri vermemekten ibaret eyleminin hırsızlık suçunu oluşturacağı gözetilmeksizin suç vasfında yanılgıya düşülerek yazılı şekilde dolandırıcılık suçundan hüküm kurulması,
+Kabule göre de, hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, 17/12/2012 gününde oybirliğiyle karar verildi.
