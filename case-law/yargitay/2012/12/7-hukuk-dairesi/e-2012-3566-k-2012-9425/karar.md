@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3566 E. , 2012/9425 K.
+
+"İçtihat Metni"
+1-Dava konusu 202 ada 4 parsel sayılı taşınmaza komşu aynı ada 1, 2, 3, 6 ve 7 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, getirtilerek dosyaya konulması,
+2-Dava konusu 202 ada 4 parsel sayılı taşınmaz ile ilgili mahkemenizin 2008/32 E.sayılı dava dosyasının dosyaya konulması,
+3-Davalı tarafın tutunduğu 14.06.1939 tarih ve sayısı belirtilmeyen tapu kaydının dava dışı başka taşınmazlara revizyon görüp görmediğinin Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden sorularak revizyon görmüş ise dava konusu taşınmaz ile revizyon gördüğü dava dışı taşınmazlara komşu taşınmazları da bir arada gösterecek şekilde geniş kapsamlı birleşik harita ile komşu taşınmazların tespit tutanakları ve varsa dayanakları kayıtlarının Kadastro Müdürlüğü ve Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.12.2012 gününde oybirliği ile karar verildi.
