@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/15167 E. , 2012/21104 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 14. Asliye Ticaret Mahkemesi’nce verilen 27.12.2010 gün ve 2008/329-2010/832 sayılı kararı onayan Daire’nin 06.06.2012 gün ve 2011/4740-2012/9846 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkillerinin murisi olan ...'in 01.10.2007 tarihinde dava dışı Akbank Teşvikiye Şubesi'nden 25.000 TL kredi çektiği ve banka şubesinin talep etmesi üzerine bu kredinin bir nevi teminatı olarak şube vasıtasıyla o zamanki ismi ile Ak Emeklilik'ten kendisine Uzun Süreli Kredi Hayat Sigortası yapıldığı ve peşin olarak priminin tahsil edildiği, müteveffa ...'in 22.12.2007 tarihinde kalbine yenik düşerek vefat ettiği ve geriye mirasçı olarak davacıları bıraktığı, bunun üzerine davacıların davalı sigorta şirketine ve acentesi konumundaki banka şubesine başvuruda bulunmalarına rağmen davacılara vefat eden ...'in kalp hastalığının kendilerinden gizlendiği ve bu nedenle sözleşmeden cayıldığı bildirilerek ödeme yapılmadığını ileri sürerek, davalı şirkete başvuru tarihi olan 29.12.2007 tarihinden itibaren işleyecek avans faizi ile birlikte 10.000 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacılar vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacılar vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 18.12.2012 tarihinde oybirliğiyle karar verildi.
