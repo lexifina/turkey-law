@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/15285 E. , 2012/19558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 13/07/2007 ve 03/03/2011 gününde verilen dilekçelerle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 20/09/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, daha önceden belirlenen 18/12/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat ... geldi, karşı taraftan davacılar adına gelen olmadı. Açık duruşmaya başlandı. Hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosya içindeki belgelerden; yerel mahkemece gerekçeli karar, davalılardan ... vekiline Tebligat Kanunu 21. maddesine göre tebliğ edildiği anlaşılmıştır. Ancak tebligat belgesindeki bilgiler incelendiğinde Tebligat Yasası'nın 21. maddesine uygun olmadığı görülmektedir. Yerel mahkemece davalı ... vekiline dava dilekçesinin bilinen adresine usulüne uygun olarak tebliğ edilmesi ve temyiz süresi beklendikten sonra dosyanın yeniden gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiştir.
+SONUÇ: Dosyanın gösterilen nedenlerle ve yukarıda bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 18/12/2012 gününde oybirliğiyle karar verildi.
