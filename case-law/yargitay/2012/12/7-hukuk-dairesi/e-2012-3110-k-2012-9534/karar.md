@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3110 E. , 2012/9534 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 85 parsel sayılı 4.779,37 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Kadastro Komisyonuna yaptıkları itirazları reddedilen davacılar ... ve ... miras yoluyla gelen hakka dayanarak ve paylaşım yapılmadığını öne sürerek dava açmışlardır. Yargılama sırasında davalı ..., satın almaya dayanmıştır. Mahkemece davanın reddine, davaya konu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 18.12.2012 gününde oybirliği ile karar verildi.
