@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9077 E. , 2012/11015 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Resuller Köyü çalışma alanında bulunan 150 ada 5 parsel sayılı 676.22 metrekare yüzölçümünde, tarla vasıflı taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Bu parsel 1967 doğumlu Mehmet oğlu ...'ın kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı Resuller Köyü Tüzel Kişiliği adına ..., çekişmeli taşınmaz üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davacının davasının kabulüne ve 150 ada 5 parsel sayılı taşınmazın beyanlar hanesindeki kullanıcı şerhinin iptali ile beyanlar hanesine "Bu parsel Resuller Köyü Köy Tüzel Kişiliği kullanımındadır." şerhinin düşülmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.12.2012 gününde oybirliği ile karar verildi.
