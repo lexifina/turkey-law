@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14556 E. , 2012/13272 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamıyacağı ile ilgili olarak Alanya 1. Ağır Ceza Mahkemesinden verilen 18.01.2011 gün ve 2010/202 Esas, 2011/8 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, 765 sayılı TCK.nın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine yer olmadığına dair karar usul ve kanuna uygun olduğundan, sanık müdafiin temyiz itirazlarının reddiyle kararın ONANMASINA, 18.12.2012 tarihinde oybirliğiyle karar verildi.
