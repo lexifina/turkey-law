@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2012/21567 E. , 2012/26050 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :1481-668
+
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın davalılardan ... İnş. A.Ş. yönünden reddine, diğer davalılar yönlerinden kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılar ... İnş. San. ve Tic. A.Ş., ... Mad. Ltd. Şti ve ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar ... İnş. San. ve Tic. A.Ş., ... Mad. Ltd. Şti ve ... vekillerinin tüm, davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2- Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, buna ilişkin mahkemenin kabul gerekçesinde bir isabetsizlik yoksa da;
+Açıldığı tarihteki mevzuat hükümlerine uygun olan davanın, yasal dayanağını oluşturan düzenlemenin, yargılama sürecindeki yasa değişikliğiyle ortadan kalkması nedeniyle kısmen reddinde, tarafların sorumluluğu bulunmadığı halde; her davanın açıldığı tarihteki koşullara göre değerlendirileceği yönündeki usul kuralından hareketle davacı Kurumun, davada haksız çıkan taraf olarak nitelenip vekalet ücretiyle sorumluluğuna hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 8. paragrafında yer alan “davalı vekillerine tarife gereği takdir olunan 1.954,64 TL vekalet ücretinin davacıdan alınıp davalılara verilmesine” ibaresinin hüküm fıkrasından silinmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... İnş. San. ve Tic. A.ş., ... Mad. Ltd. Şti. ve ...'dan alınmasına, 18.12.2012 gününde oybirliği ile karar verildi.
