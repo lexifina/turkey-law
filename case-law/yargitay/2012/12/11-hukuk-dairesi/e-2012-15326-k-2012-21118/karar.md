@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2012/15326 E. , 2012/21118 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 20.10.2010 gün ve 2009/127-2010/447 sayılı kararı onayan Daire’nin 04.07.2012 gün ve 2010/16492-2012/11934 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+HUMK.nun 5219 sayılı Kanun ile değişik 427/2. maddesi uyarınca 01.01.2012 tarihinden sonra karar düzeltme sınırı 10.300 TL'na yükseltilmiştir. 04.07.2012 tarihinde temyiz incelemesi yapılan davada davacı 8.147.43 TL alacağın tahsiline yönelik icra takibine itirazın iptaline karar verilmesini istemiştir. Mahkemece davanın kabulüne dair tesis edilen karar, davalı vekilinin temyizi üzerine Dairemizce onanmıştır. O halde, karar düzeltme istemine konu miktar itibariyle davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, alınması gereken 43,90 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 203,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 18.12.2012 tarihinde oybirliğiyle karar verildi.
