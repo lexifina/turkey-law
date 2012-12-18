@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2012/6017 E. , 2012/7489 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Şikayetçi vekili, müvekkilinin dava dışı borçlu aleyhine başlattığı icra takibi nedeniyle borçlunun üçüncü kişi ... Süpermarketleri Tic. A.Ş.'den olan alacağına haciz konulduğunu, ilk haczin müvekkilince konulması nedeniyle sıra cetvelinin müvekkilinin alacaklı olduğu dosyadan yapılması gerekirken, ... 6. İcra Müdürlüğü'nün 2011/11653 Esas sayılı dosyasında yapıldığı ve paylaşıma konu paradan müvekkiline pay ayrılmadığını ileri sürerek, öncelikle sıra cetvelinin yetkisiz icra müdürlüğünce yapılması nedeniyle iptaline, bu husus kabul görmediği takdirde yapılan sıra cetvelinde müvekkiline birinci sıranın verilmesi için sıra cetvelinin iptalini talep etmiştir.
+Şikayet olunan ... vekili, şikayetin haksız ve kötüniyetli olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayete konu sıra cetvelinin tanzim edildiği ... 6. İcra Müdürlüğü'nün 2011/11653 Esas sayılı takip dosyasında haczin, şikayetçinin alacaklı olduğu 2011/8358 Esas sayılı dosyadan evvel konulduğu, sıra cetvelinin yasaya uygun olduğu gerekçesiyle davanın kabulüne karar verilmiş, şikayetçi vekilinin temyizi üzerine Dairemizin 2012/722 Esas, 1834 Karar sayılı ilamıyla, hukuki durumu etkilenebilecek olan ... 6. İcra Müdürlüğü'nün 2012/11653 Esas ve ... İcra Müdürlüğü'nün 2011/1988 Esas sayılı dosya alacaklılarına husumetin yönetilmesi gerektiği, eksik hasımla karar verilmesinin doğru olmadığı gerekçesiyle bozulmuş, mahkemece uyulan bozma ilamı doğrultusunda taraf teşkili sağlanmıştır.
+Şikayet olunanlar vekilleri, haksız ve mesnetsiz olan şikayetin reddini istemişlerdir.
+Mahkemece, bu kez, uyulan bozma ilamı ve dosya kapsamına göre, şikayet olunan ...'in alacaklı olduğu 2011/11653 Esas sayılı takibin şikayetçinin alacaklı olduğu 2011/8358 Esas sayılı takipten önceki tarihli olduğu ve haczin de yine daha evvel konulduğu, bu nedenle ilk haciz konulan 2011/11653 Esas sayılı dosyada sıra cetvelinin yapılmasında ve yapılan sıra cetvelinde usulsüzlük olmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, İcra Mahkemesince uyulan bozma ilamı doğrultusunda inceleme yapılıp karar verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 18.12.2012 tarihinde oybirliğiyle karar verildi.
