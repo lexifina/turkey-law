@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/10883 E. , 2012/26189 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... Ekmek ve Unlu Mam. Gıda San. ve Marketçilik Tic. Ltd. Şti 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında Bursa 3. İş Mahkemesinden verilen 22.02.2012 günlü ve 603/63 sayılı hükmün, davalılardan SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ... vekili olarak olarak dava dilekçesi, duruşmalara katılan Av. ...'nın adı geçen davacı vekili olduğunu gösterir vekaletname veya yetki belgesinin aslı ya da onaylı örneğinin olmadığı anlaşılmakla;
+Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekile vekaletname ibrazı, aksi takdirde adı geçen davacı asile yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, davacı ...'e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan SGK Başkanlığı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.12.2012 gününde oybirliğiyle karar verildi.
