@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/4924 E. , 2012/9495 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 11.12.2012 günü belirlenen saatte temyiz eden davacı ... vekili Av.... geldi, karşı taraftan gelen olmadı, gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, elektrik aboneliği sözleşmesinden kaynaklanan ve istenen miktarda borçlu olmadığının tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, davacı taraftan harç peşin alındığından yeniden harç alınmasına yer olmadığına, peşin alınan harcın mahsubu ile geriye kalan 1.602,41 TL harcın davalı BEDAŞ'dan alınmasına, 18.12.2012 gününde oybirliği ile karar verildi.
