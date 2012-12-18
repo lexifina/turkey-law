@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12762 E. , 2012/21912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Sanığın suç tarihinde; (Garanti Bankası A.Ş. tarafından gönderilen 19.10.2006 tarihli yazı içeriğine göre) sahte olduğu anlaşılan “Aysun Kazan” adına düzenlenmiş kredi kartını, şikayetçinin işyerinden cep telefonu almak için kullanması, bu amaçla kartın işyeri sahibince pos cihazından geçirilmesi ve sanık tarafından alışveriş slibinin imzalanması sonrasında, ibraz edilen kimlik bilgileri ile kredi kartındaki bilgilerin uyuşmaması nedeniyle işyeri sahibinin cep telefonunu sanığa teslim etmemesinden ibaret olayda; sanığın henüz kendisine bir yarar sağlanamamış olması da gözetilerek TCK.nun 245/3, 35. maddeleri ile hüküm kurulması gerekirken uygulama yeri bulmayan TCK'nun 245/1, 35. maddelerinden hüküm kurularak eksik ceza tayini ve tekerrüre esas sabıkası bulunan sanık hakkında TCK'nun 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama gerekçeleri gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, TCK'nun 50, 51 ve 62. maddelerinin uygulanmama gerekçelerine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 18.12.2012 gününde oybirliği ile karar verildi.
