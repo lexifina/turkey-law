@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8626 E. , 2012/14614 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yörede yapılan genel arazi kadastrosu sırasında, ... Köyü, 104 ada 2 parsel sayılı 12.537,97 m2 yüzölçümündeki taşınmaz tarla niteliğiyle ... adına tesbit edilmiştir. Bilgilendirme ilânı sırasında, Oman İşletme Şefliği taşınmazın orman sayılan yerlerden olabileceği iddiasıyla tutanağa itiraz etmiş ve kadastro komisyonunun 15.01.2008 tarihli kararıyla taşınmaz orman sayılan yerlerden olabileceğinden malik ve cinsi kadastro mahkemesince belirlenmek üzere, 3402 sayılı Kanunun 10. maddesi gereğince tutanak ve ekleri kadastro mahkemesine gönderilmiştir. Mahkemece, davanın kabulüyle 104 ada 2 parsel sayılı taşınmazın orman vasfıyla Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli 101 ada 6 parsele ait kadastro tesbit tutanağı orman işletme şefliğinin taşınmazın orman sayılan yerlerden olduğu konusundaki itirazı üzerine, kadastro komisyonunun 15.01.2008 tarihli kararıyla taşınmaz orman sayılan yerlerden olabileceğinden, malik ve cinsi kadastro mahkemesince belirlenmek üzere 3402 sayılı Kanunun 10. maddesi gereğince tutanak ve ekleri kadastro mahkemesine gönderilmiş olduğundan, davada Kadastro Müdürlüğünün davacı sıfatı bulunmamakta ise de; incelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığından ve kadastro müdürlüğüne davacı sıfatı verilmiş olması sonuca etkili olmadığından, davalı Hazinenin temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18/12/2012 günü oy birliği ile karar verildi.
