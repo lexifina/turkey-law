@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/661 E. , 2012/19516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Organizasyon Tanıtım Oto Kiralama Hizmetleri AŞ. vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 01/07/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/06/2011 günlü kararın Yargıtay’ca incelenmesi davalılar ... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/12/2012 gününde oyçokluğuyla karar verildi.
+(M)
+KARŞI OY YAZISI
+Basın Hukukunun en temel ilkesine göre "Basın özgürdür." Modern ve demokratik dünyada basın özgürlüğü devletlerin ve toplumların en benimsenmiş ve en vazgeçilmez kurallarından biridir. Bunun böyle olmasının asıl nedeni basının kamusal hizmet görmesidir. Basının kamusal hizmeti özellikle kamusal tasarruflar, devlet yönetimi ve her türlü güncel olayların toplum yararına takip edilmesi, diğer ifadeyle toplumsal denetimin (sivil denetimin) basın vasıtasıyla gerçekleştiriliyor olmasıdır. Bu anlamda basının işlevi haber verme hak ve görevi, eleştiri ve değerlendirme hakkından ibarettir. Basın fiziki, sosyal ve duygusal kişilik değerleri, özel hayatın gizlilik bölümüne saldırı olmaması kaydıyla, güncel olayları toplumun genel menfaatine ve saydığımız kişilik değerlerine hukuk sınırları içinde kalan ifadelerle eleştirel olarak yaklaşmalıdır. Basının sınır ihlali ise kişilik hakkının ağır veya hafif zedelenmesi şeklinde gerçekleşebilir. Bazen ihlaller olmasına rağmen toplumun menfaati açısından hukuka uygunluk da söz konusu olabilir. Böyle hallerde de saldırı gerçekleşmez.
+Somut olay İstanbul kültür başkenti projeleri kapsamında günceldir ve haber niteliği mevcuttur. Yazıda saldırı yoktur, eleştiridir.
+Bu nedenle çoğunluk görüşüne katılmıyorum.18/12/2012
