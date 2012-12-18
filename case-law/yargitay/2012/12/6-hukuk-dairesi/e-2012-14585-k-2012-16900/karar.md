@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/14585 E. , 2012/16900 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece istemin kabulü ile taşınmazın satılarak ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Davaya konu 148 No’lu parsel paydaşı davalı ...’ın hükümden önce 28.08.2011 tarihinde öldüğü dosya içine bulunan 15.08.2012 tarihli nüfus kayıt örneğinden anlaşılmıştır. Hüküm tarihi itibariyle hayatta olmayan davalının mirasçıları davaya dahil edilmeksizin yokluklarında karar verilmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27.maddesi hükmüne göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Mahkemece duruşma gününden haberdar edilmek suretiyle bu hakkın ilgililere tanınması gerekir. Bu durumda ölü olduğu anlaşılan davalı ...’ın mirasçılarının usulüne uygun şekilde davaya dahil edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken hüküm tebliği ile yetinilerek yazılı şekilde karar verilmesi hatalı olmuştur.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre diğer temyiz nedenlerinin incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.12.2012 tarihinde oybirliğiyle karar verildi.
