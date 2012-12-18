@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/14744 E. , 2012/19543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/04/2012 gün ve 2012/2755-2012/6619 sayılı ilamıyla bozulmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; davalı ...'a Yargıtay Bozma ilamı tebliğinin 7201 sayılı Tebligat Kanunu 35. madde hükümlerine göre yapıldığı ancak bu tebligatın usulüne uygun olmadığı anlaşılmaktadır. Belirtilen yasa maddesi 2.fıkrasında 11.01.2011 tarih 6099 sayılı yasa 9.madde ile "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." hükmü getirilmiştir. Bu durumda, eldeki dosyada Tebligat Kanunu 35. maddesine göre savunma hakkını kısıtlar mahiyette, doğrudan davalının eski adresine tebligat yapılması doğru bulunmamıştır. Belirtilen yasa değişikliği de dikkate alınarak, davalı ...'ın adres kayıt sistemindeki adresi tespit edilip, kendisine usulüne uygun şekilde Yargıtay bozma ilamı tebliğ edilmesi gerekmektedir.
+SONUÇ: Dosyanın gösterilen nedenlerle GERİ ÇEVRİLMESİNE 18/12/2012 gününde oybirliğiyle karar verildi.
