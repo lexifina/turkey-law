@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2012/12123 E. , 2012/27110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesi uyarınca kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekilince de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 18.12.2012 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda, duruşmaya başlanarak davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmaz üzerindeki yapıların değeri tespit edilirken Çevre ve Şehircilik Bakanlığının değerlendirme yılına ait Yapı Yaklaşık Birim Maliyet Fiyatlarına göre bulunan m2 bedellerinin bir sonraki yıl m2 birim fiyatlarını geçmeyecek şekilde değerlendirme tarihine eskale edilmesi gerekir. Dava konusu yapılardan 3.sınıf A grubu niteliğindeki binanın özelliklerine uygun olan yapı sınıfının 2012 yılı için belirlenen 475,00-TL birim fiyatının, 2011 yılından daha düşük olması nedeniyle bina değeri eskale edilmeden hüküm kurulması gerekirken, yazılı şekilde fazla bedele hükmedilmesi,
+2-Davacıya ait ağaçların yaş, cins ve verim durumlarına göre maktu değerlerini gösterir resmi veriler İl Tarım Müdürlüğünden getirtilip, buna göre değer biçilmesi gerekirken, bu yönteme uymadan hesaplama yapan bilirkişi kurulu raporuna göre karar verilmesi,
+3-Taşınmaza fiilen el atılmadığı anlaşıldığından, tespit edilen ağaç bedelinden Kamulaştırma Kanununun 25.maddesi gereğince enkaz bedeli düşülmeyeceği gibi, taşıma bedeli düşülmesi de hatalı olduğundan, bu şekilde indirim yapmak suretiyle bedel tespiti,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 900,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 18.12.2012 gününde oybirliğiyle karar verildi.
