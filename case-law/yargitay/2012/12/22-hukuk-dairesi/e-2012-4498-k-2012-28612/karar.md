@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2012/4498 E. , 2012/28612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA : Taraflar arasındaki, kıdem,ihbar tazminatı, fazla çalışma, hafta tatili, yıllık izin, ulusal ... ve genel tatil alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18.12.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı işveren tarafından davacıya hakaret edildiği tam olarak ispatlanmamış olmasına rağmen ... sözleşmesinin 4857 sayılı Kanun'un 4857 sayılı ... Kanunu'nun 24. maddesinin (II) numaralı bendinin (b) alt bendi gereğince haklı sebebe dayılı olarak feshedildiğine ilişkin mahkeme kabulü hatalı ise de; tanık anlatımları ile davacıya ... yerinde amiri konumunda bulunan diğer bir çalışan tarafından olumsuz davranışlarda bulunulduğu ve fazla çalışma yaptığı sabit olan davacı işçiye bu çalışma karşılığı ücretlerinin ödenmediği, ... sözleşmesinin davacı işçi tarafından 4857 sayılı Kanun'un 24. maddesinde (II) bendinin (f) alt bendi gereğince haklı sebeple sonlandırıldığı anlaşıldığından, davalının temyiz itirazlarının reddiyle sonucu itibariyle doğru olan kararın bu gerekçeyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 18.12.2012 gününde oy birliğiyle karar verilmiştir.
