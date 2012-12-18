@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/15212 E. , 2012/16829 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalılardan Fiskomar A.Ş. Genel Müdürlüğü tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, imar amaçlı esaslı tadilat nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece Fındık Tarım Satış Kooperatifi hakkındaki davanın husumet yokluğu nedeniyle reddine, davalı .... hakkındaki davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, taktirde de bir isabetsizlik bulunmamasına göre davalılar vekilinin hükmün esasına yönelik temyiz itirazları yerinde değildir.
+2-Davalılar vekilinin Fındık Tarım Satış Kooperatifi hakkındaki vekalet ücretine yönelik temyiz itirazlarına gelince;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/2.maddesinde davanın husumet nedeniyle reddine karar verilmesi halinde, davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmedileceği bildirilmiştir. Davalı Fındık Tarım Satış Kooperatifi hakkındaki davanın husumet nedeniyle reddine karar verildiğine göre mahkemece anılan hüküm gereğince davada kendisini vekille temsil ettiren davalı kooperatif yararına vekalet ücretine hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmemesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda (2) No'lu bentte yazılı nedenlerle davalılar vekilinin vekalet ücretine yönelik temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün vekalet ücretine hasren BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18/12/2012 tarihinde oybirliğiyle karar verildi.
