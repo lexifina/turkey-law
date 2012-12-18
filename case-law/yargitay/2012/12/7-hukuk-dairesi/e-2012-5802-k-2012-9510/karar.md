@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5802 E. , 2012/9510 K.
+
+"İçtihat Metni"
+1-Adına tescil hükmü kurulan davalı ... ile miras bırakanı ... ..., miras bırakan ... ... ölmüş ise varsa dava dışı mirasçılarının onaylı nüfus kayıt örnekleri ilgili Nüfus Müdürlüğü'nden getirtilerek kimlikleri bu yolla sağlıklı biçimde belirlenip ilgililer adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle başkaca taşınmaz mal tesbit ya da tescil edilip edilmediğinin Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup alınacak cevabi yazıların dosyaya konulması,
+2-Dava konusu taşınmazlara komşu olan taşınmazların davalı oldukları mahkemenin 2007/144, 173 ve 186 Esas sayılı dava dosyalarının mahkemesinden getirtilerek dosya içine konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.12.2012 gününde oybirliği ile karar verildi.
