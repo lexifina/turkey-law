@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2012/12110 E. , 2012/27108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin tespiti ve tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacı idare ve davalı ... vd. vekilleri ile davalı ... tarafından verilen dilekçeler ile istenilmiş, davalı ... tarafından da temyiz dilekçesinde duruşma isteminde bulunmuş olmakla duruşma için belirlenen 18.12.2012 günü temyiz eden davalı ... vd. vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden temyiz eden davacı idare vekili ve diğer davalılar ... vekili ile davalı ...'in yokluklarında duruşmaya başlanarak davalı ... vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+1) Davalılardan ... vd. vekilinin temyiz dilekçesinin temyiz defterine kaydedilip kaydedilmediği, kaydedilmiş ise, kaydedilirken Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 25.01.1985 gün ve 1984/5 esas 1985/1 sayılı kararı uyarınca temyiz harcının hesaplanarak temyiz edenden istenip istenmediği araştırılarak harç istenmiş ve yatırılmış ise, bu konuda mahkeme kalemince tanzim edilen belge varsa bu belgenin dosya içine konularak birlikte gönderilmesi için,
+Mahkeme kalemince belge tanzim edilmemiş ise HUMK'nun 2494 sayılı Kanunla değişik 434/3 maddesi uyarınca temyiz harcının süresinde yatırılması için muhtıra tepliğ edilip, harcın yatırılmaması durumunda 434/son maddesi uyarınca işlem yapılarak,
+2) Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan emsal taşınmazların, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtlarının Tapu Sicil Müdürlüğü’nden getirtilerek,
+3) Değerlendirme tarihi olan 2011 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılarak,
+Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.12.2012 gününde oybirliğiyle karar verildi.
