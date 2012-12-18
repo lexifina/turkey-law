@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/23351 E. , 2012/31162 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'ın ... Ltd Şti.nin ortağı, diğer sanığın ise gümrük müşaviri olduğu, olay tarihinde "elektronik oyun" ithal etmek için serbest dolaşıma giriş beyannameleri verdikleri, yapılan araştırmada 27.11.2008 tarihli beyannamelerin ekinde bulunan 01.10.2008 günlü fatura ile tır karnesine ekli faturadaki eşyanın değerlerinin farklı olmasından bahisle sanıklar hakkında kaçakçılık ve sahtecilik suçundan dava açıldığı cihetle, emsal ithalatları yapan kuruluşlardan yeterli derecede ve konuya ışık tutacak nitelikte fiyat listeleri ve bu konuda yapılan ithallerle ilgili orijinal fatura örnekleri ve sair ithal belgelerine ait örnekler istenilerek, bu kuruluşlardan seçilecek uzman bilirkişilere yeniden inceleme yaptırılmak suretiyle suç konusu eşyanın emsal ithalatlara kıyasla gerçek değerinin tespit ettirilmesi ve ithal eşyasının gümrük kıymetinin eşyanın satış bedeli olan yani ithal karşılığı gerçekte ödenen veya ödenecek fiyat olduğu hususu da gözetilerek, ithalatı gerçekleştiren sanıkların, suç konusu eşya ile ilgili olarak gerekirse satıcı firmadan mal bedeli olarak yaptıkları ödeme tutarı ve belgeler de araştırılıp, sonucuna göre delillerin takdiriyle sanıkların hukuki durumlarının tayini gerekirken, eksik araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 18.12.2012 günü oybirliği ile karar verildi.
