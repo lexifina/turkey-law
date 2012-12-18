@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14917 E. , 2012/13197 K.
+
+"İçtihat Metni"Evi terk eden çocuğu ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Balıkesir 1. Sulh Ceza Mahkemesinden verilen 23.12.2010 gün ve 2010/325 Esas, 2010/1088 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı yargı çevresi içerisindeki cezaevinde başka bir suçtan hükümlü bulunan ve “duruşmalarda hazır bulunmaktan bağışık tutulması” hususunda talebi olmayan ve bu hususta karar da verilmemiş olan sanığın CMK.nın 196. maddesine aykırı olarak hükmün verildiği celsede hazır bulundurulmaması suretiyle savunma hakkının kısıtlanması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, esası incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 18.12.2012 tarihinde oybirliğiyle karar verildi.
