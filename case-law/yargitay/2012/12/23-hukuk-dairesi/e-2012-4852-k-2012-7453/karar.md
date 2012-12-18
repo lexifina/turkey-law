@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2012/4852 E. , 2012/7453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 21.03.2012 gün ve 2011/3869 Esas 2012/2182 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl ve birleşen davadaki davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+
+- KARAR -
+
+Davacılar vekili asıl ve birleşen davalarda, davalı kooperatifin yönetim kurulu kararı ile müvekkillerinin üyeliğe kabul edilerek, davaya konu dükkanların tahsis edildiğini, bu kararın genel kurul tarafından da benimsendiğini, ancak dükkanların tapularının davalı kooperatif ve birleşen dava davalıları adına tescil edildiğini ileri sürerek, davaya konu dükkanların davalılar adına olan tapularının iptali ile müvekkilleri adına tesciline karar verilmesini talep ve dava etmiştir.
+Davalı kooperatif vekili, dükkanların tahsis iddiasına ilişkin yönetim kurulu kararının genel kurul tarafından yetki verilmeden alındığını, bu nedenle yok hükmünde olduğunu savunarak, davaların reddine karar verilmesini istemiştir.
+Bir kısım birleşen dava davalıları vekili, dükkanların tahsis iddiasına ilişkin yönetim kurulu kararının genel kurul tarafından yetki verilmeden alındığını, söz konusu kararın sahte olduğunu, genel kurul tarafından verilen bir icazetin olmadığını, dava devam ederken 2008 tarihli genel kurulda söz konusu yönetim kurulu kararının iptal edildiğini, davacıların üye olmadıklarını savunarak, davanın reddine karar verilmesini istemiştir.
+Birleşen dava davalısı ..., davacı ...’ın talebine konu dükkanın kendisi de dahil olmak üzere on iki üye adına tescili işleminin hatalı olduğunu, dükkanın adı geçen davacıya tahsis edildiğini belirtmiştir.
+Diğer davalılar ... ve ... davaya cevap vermemişlerdir.
+Mahkemece, davaya konu dükkanların yönetim kurulu kararı ile davacılara tahsis edildiği, sonrasında yapılan genel kurullarda söz konusu tahsisle ilgili işlemlerin yapılması için yönetim kuruluna yetki verildiği, tahsise konu yönetim kurulu kararında her hangi bir sahtelik olmadığının asliye ceza mahkemesinden verilmiş kesinleşen beraat kararı ile tespit edildiği, dava devam ederken alınmış olan genel kurul kararı ile ilgili yönetim kurulu kararlarının iptal edilmesinin dikkate alınamayacağı, asıl davada davacı ...’ın talebine konu dükkanın kooperatif adına kayıtlı olmayıp birleşen dava davalıları adına kayıtlı olduğu gerekçesiyle, asıl davada davacı ...’ın talebinin ve birleşen davaların kabulü ile, dükkanların davalılar adına olan tapularının iptali ile davacılar adına tesciline, asıl davada davacı ...’ın davalı kooperatif hakkındaki davasının pasif husumet nedeniyle reddine, diğer davalılar hakkındaki davasının kabulüne dair verilen karar davalı kooperatif vekili ve birleşen dava davalıları... ve arkadaşları vekilinin temyiz istemi üzerine Dairemizin 21.03.2012 tarih 2011/3869 Esas ve 2012/2128 Karar sayılı ilamıyla bozulmuştur.
+Bu kez, asıl ve birleşen davadaki davacılar vekil karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davadaki davacılar vekilinin karar düzeltme isteminin REDDİNE, 131,70TL harç ve takdiren 203,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 18.12.2012 tarihinde oybirliğiyle karar verildi.
