@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9038 E. , 2012/11062 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “davacı dayanağı tapu kaydının kapsamının 3402 sayılı Kadastro Kanununun 20/A maddesine göre belirlenerek kaydın kapsamının davacı taraf adına tesciline, kaydın kapsamı dışında kalan bölümün ise Hazine adına tesciline karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 43.200,00 metrekare yüzölçümündeki bölümünün payları oranında davacı ... ile ... ... mirasçıları adına, (B) harfi ile gösterilen 11.063,88 metrekare yüzölçümündeki bölümünün ise davalı Hazine adına tesciline karar verilmiş; hüküm, davacılar vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 18.12.2012 gününde oybirliği ile karar verildi.
