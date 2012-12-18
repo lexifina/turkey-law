@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/5225 E. , 2012/9496 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 11.12.2012 günü belirlenen saatte temyiz eden davalı ... vekili Av.... ile karşı taraftan davacı ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 629,62 TL harcın davalıdan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davacı yararına takdir ve tespit olunan 900,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, 18.12.2012 gününde oybirliği ile karar verildi.
