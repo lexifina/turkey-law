@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/14891 E. , 2012/16820 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılması isteminin kısmen kabulüne karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davacı vekilinin alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davacı vekilinin tahliyeye yönelik temyiz itirazlarına gelince;
+Takibe dayanak yapılan ve karara esas alınan 01/09/2009 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacının ödenmeyen kira bedeli toplamı 11.447,76.-TL'nın tahsili amacıyla anılan sözleşmeye dayanarak 28/04/2011 tarihinde başlatmış olduğu icra takibinin takip talepnamesinde tahliye isteğinin bulunmasına, ödeme emrinde belirtilen yasal otuz günlük ödeme süresinden sonra davanın açılmasına ve dava dilekçesinde itirazın kaldırılması ve kiralananın tahliyesi talep edilmesine rağmen mahkemece davacının tahliye talebi ile ilgili olumlu-olumsuz bir karar verilmemesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda (1) No'lu bentte yazılı nedenlerle alacağa ilişkin karar kısmının ONANMASINA, (2) No'lu bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın tahliyeye yönelik olarak BOZULMASINA, onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 18/12/2012 tarihinde oybirliğiyle karar verildi.
