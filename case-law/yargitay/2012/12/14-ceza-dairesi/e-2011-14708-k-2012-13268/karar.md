@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14708 E. , 2012/13268 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Vize Asliye Ceza Mahkemesinden verilen 07.11.2007 gün ve 2007/14 Esas, 2007/145 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında uygulama yapılırken TCK.nın 35. maddesinin aynı Kanunun 109/2, 3-b, 5. fıkralarından sonra uygulanması gerekirken yazılı şekilde uygulama yapılması, sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, Üst Cumhuriyet Savcısı ve sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.12.2012 tarihinde oybirliğiyle karar verildi.
