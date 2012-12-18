@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/10103 E. , 2012/27636 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna muhalefet
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 51/1-3, 53/1 maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 14/12/1994 tarihli kararı ile 1. derece doğal sit alanı olarak tescil edilen, tapuda maliye hazinesi adına kayıtlı, Didim ilçesi, Balat Köyü, 1014 numaralı parsel üzerindeki taşınmazda, çalı temizliği yapıp 300 adet, 4 yaşlarında zeytin ağacı diktiği, çalı temizliği ve ağaçlandırmanın sit alanın bitki örtüsünü ve siluetini bozan fiziki bir müdahale olduğu, yapılan uygulamaların 2863 sayılı Kanunun 9. maddesine aykırılık oluşturduğu, Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu'nun 05/11/1999 tarih ve 659 sayılı “doğal sitler koruma ve kullanma koşullarına” ilişkin ilke kararı ile 1. derece doğal sit alanlarında bitki örtüsü, topografya, silüet etkisini bozacak tahribata yönelik hiçbir eylemde bulunulamayacağına, ilgili Kurul'dan izin alınmaksızın ağaçlandırmaya gidilemeyeceğine karar verildiği, suça konu taşınmazın tapu kaydının beyanlar hanesinde 1. derece doğal sit alanı içerisinde bulunduğuna dair şerhin mevcut olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suça konu yerin sit alanı olduğunu bilmediğine, atılı suçu işlemediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 18/12/2012 tarihinde oybirliğiyle karar verildi.
