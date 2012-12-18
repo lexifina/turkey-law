@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2012/23038 E. , 2012/32871 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Davanın görüldüğü yer mahkemesinin yargı çevresi dışında başka bir suçtan cezası infaz edilmekte olan sanığın duruşmadan vareste tutulmak isteyip istemediği sorularak , bozma ilamından haberdar edilmesi ve diyeceklerini bildirme olanağının sağlanması gerekirken, bu usulî zorunluluğa uyulmadan, yargılamaya devamla savunma hakkı kısıtlanmak suretiyle yokluğunda karar verilmek suretiyle CYUY’nın 326/2 ve 308/8. maddelerine aykırı davranılması,
+2-Soruşturma evresinde, 4926 sayılı yasanın 34.maddesi uyarınca, sanığa 28.02.2006 tarihinde tebliğ edilen ödeme önerisi üzerine anılan maddedeki 30 günlük süre beklenmeden dava açılmış olup, yasa ile konulmuş sürenin değiştirilemeyeceği gözetilerek ve 4926 sayılı yasanın 34.maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir" düzenlemesindeki "gümrük idaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğundan, dava konusu eşya konusunda uzman bilirkişi tarafından tespit edilen CİF değer üzerinden belirlenen gümrüklenmiş değere göre ödeme önerisi tebliğ edilerek sonucuna göre bir karar verilmesinin gözetilmemesi,
+3-Dava konusu eşyanın suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanununun 4/4 maddesi yerine aynı yasanın 4/10 maddesi uyarınca müsaderesine karar verilmesi,
+4-Suça konu kaçak eşyanın gümrüklenmiş değerinin pek hafif olması nedeniyle yapılan indirimin 4926 sayılı yasanın 4/3 maddesi yerine aynı yasanın 4/10 maddesi uyarınca yapılması,
+Yasaya aykırı, sanıklar ve katılan vekilinin temyiz itirazları bu itibarla bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK`nun 321.maddesi uyarınca hükmün BOZULMASINA, 18.12.2012 günü oybirliğiyle karar verildi.
