@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14580 E. , 2012/13292 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bandırma 2. Asliye Ceza Mahkemesinden verilen 13.03.2007 gün ve 2006/241 Esas, 2007/72 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanık ...'nin mağdureyi evlenmek için cinsel amaçla kaçırdığının anlaşılması karşısında, TCK.nın 109/5. maddesi gereğince suçu, TCK.nın 37. maddesinde öngörülen biçimde birlikte işleyen sanıkların cezasından arttırım yapılmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.12.2012 tarihinde oybirliğiyle karar verildi.
