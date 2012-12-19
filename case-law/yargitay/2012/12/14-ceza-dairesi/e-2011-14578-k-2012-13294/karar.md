@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14578 E. , 2012/13294 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'un yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Antalya 1. Ağır Ceza Mahkemesinden verilen 13.12.2006 gün ve 2006/244 Esas, 2006/683 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.12.2012 tarihinde oybirliğiyle karar verildi.
