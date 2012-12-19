@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/15520 E. , 2012/19576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 15/05/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen kararı davalı ... vekili tarafından temyiz edilmiş, davalı ...'nun temyiz isteminin süre yönünden reddine dair verilen 09/07/2012 günlü ek kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 19/12/2012 gününde oybirliğiyle karar verildi.
