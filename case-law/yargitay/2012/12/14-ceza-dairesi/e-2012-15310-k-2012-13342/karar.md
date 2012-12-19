@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15310 E. , 2012/13342 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...'in yapılan yargılaması sonunda; sanığın atılı suçtan beraatine dair Adana 3. Sulh Ceza Mahkemesinden verilen 04.02.2011 gün ve 2010/999 Esas, 2011/211 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 04.02.2011 tarihinde verilen hükmü, 1412 sayılı CMUK.nın 310. maddesinde öngörülen bir aylık kanuni süreden sonra 08.03.2011 havale tarihli dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 19.12.2012 tarihinde oybirliğiyle karar verildi.
