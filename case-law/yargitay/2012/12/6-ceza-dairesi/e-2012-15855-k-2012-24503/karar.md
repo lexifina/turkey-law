@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2012/15855 E. , 2012/24503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 20/07/2012 tarihli kenar yazısı ile Daireye gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Dairemizin 09.12.2010 tarih ve 2010/4188-2010/20193 sayılı kararı ile sanık ...’ya Kayseri 3. Asliye Ceza Mahkemesi’nin 16.07.2009 tarih ve 2009/892-2009/863 sayılı kararının başvurulacak yasa yolu, süresi, mercii ve şeklini gösterir açıklamalı tebligat ile usulüne uygun olarak tebliğ edilmesi için dosyanın iade edilmesinden sonra tutuklu olan sanığa çıkarılan tebliğin “... Mah. .... Cad. Koru Sok. No:... Kayseri” adresine çıkarıldığı, 7201 sayılı Tebligat Kanununun 19.maddesi gereğince kararın cezaevinde tutuklu bulunan ...’ya bizzat tebliği gerektiğinden, mahkeme kararının sanığın cezaevi adresinde kendisine tebliğ edilerek, sunarsa temyiz dilekçesi ve bu konuda ek tebliğname de düzenlendikten sonra incelenmek üzere iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine 17.10.2011 tarihinde karar verildikten sonra söz konusu kararın cezaevinde bulunan sanığa 19.11.2011 tarihinde tebliğ edildiği ancak sanık ... tarafından temyiz dilekçesi verilmemesi üzerine Dairemizin 19.04.2012 tarih ve 2012/5359-2012/8097 sayılı kararı ile diğer sanıklar ... ve ...'ın vaki temyiz talepleri üzerine 5237 sayılı TCK'nın 168/1.maddesi ve 53.maddelerinin değerlendirilme gerekliliğinden kararın bozulduğu, bozulan kararın 1412 sayılı CMUK’un 325. maddesi uyarınca bozmanın hükmü temyiz etmeyen sanık ...’ya da sirayetine karar verildiğinin anlaşılması karşısında, Kayseri 3. Asliye Ceza Mahkemesi’nin 16.07.2009 tarih ve 2009/892-2009/863 esas karar sayılı
+hükmün sanık ... tarafından yön ve yöntemine uygun olarak temyiz başvurusuna konu edilebilecek şekilde talebi bulunmadığı anlaşılmakla dosyanın incelenmeksizin mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 19.12.2012 tarihinde oybirliği ile karar verildi.
