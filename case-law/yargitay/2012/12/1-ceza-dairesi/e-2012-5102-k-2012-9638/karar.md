@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/5102 E. , 2012/9638 K.
+
+"İçtihat Metni"
+
+TÜRK MİLLETİ ADINA
+Sanıklar ... ve ... hakkında kasten öldürme ve kişiyi hürriyetinden yoksun kılma suçlarından yapılan yargılama sonunda; mahkumiyetlerine dair ... 9.Ağır Ceza Mahkemesinden verilen 31.05.2011 gün ve 346/162 sayılı hükmün sanıklar müdafiilerinin ve müdahil vekilinin temyizi üzerine, Dairemizin 20.06.2012 gün ve 2012/1605 esas, 2012/5091 karar sayılı ilamı ile bu sanıklar yönünden hükmün oyçokluğu ile onanmasına karar verildiği, Dairemizin onama yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığınca "sanıklar ... ve ... yönünden kasten öldürme suçundan beraat kararı verilmesi gerektiğinden bahisle" itirazda bulunulduğu; 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara ilişkin Dava ve Cezaların Ertelenmesi Hakkında" Yasanın 99.maddesiyle, 5271 sayılı Yasanın 308.maddesinde yapılan değişiklik uyarınca itiraz hakkında karar verilmek üzere dosyanın Dairemize gönderildiği anlaşılmakla, 5271 sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+Dairemizce oyçokluğu ile verilen onama kararı usul ve yasaya uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, Üyeler ... ve ...'nın itirazın kabulü yönündeki karşı oyu ile 19/12/2012 gününde oyçokluğu ile karar verildi.
+(M) (M)
