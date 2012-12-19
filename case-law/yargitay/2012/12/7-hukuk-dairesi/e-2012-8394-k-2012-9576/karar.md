@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8394 E. , 2012/9576 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 324 ada 17 parsel sayılı 3249.29 m2 yüzölçümündeki taşınmaz davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın kanunları uyarınca Hazineye kalan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 324 ada 17 parsel sayılı taşınmazın kanunları uyarınca Hazineye kalan yerlerden olmadığı, taşınmaz üzerinde tespit tarihinde davalı ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.12.2012 gününde oybirliği ile karar verildi.
