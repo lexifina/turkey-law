@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/10829 E. , 2012/19598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 19/04/2012 gün ve 2012/3329-2012/6794 sayılı ilamıyla karar düzeltme isteminin kabulü ile mahkeme kararının onanmasına karar verilmiştir. Davalılardan ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Yasası'nın 442. maddesi uyarınca aynı karar aleyhine bir defadan fazla karar düzeltme yoluna gidilemeyeceği gibi Yargıtay’ca verilmiş karar düzeltme isteminin reddine ya da kabulüne ilişkin kararlara karşı da karar düzeltme yoluna gidilemez.
+Somut olayda, mahkemece verilen asıl davanın kabulüne, birleşen davanın reddine ilişkin karar hakkında davacı ile davalılardan ... tarafından temyiz yoluna başvurulmuş, Dairemizin 12/12/2011 gün ve 2010/8027-2011/13271 sayılı kararı ile mahkeme kararının bozulmasına karar verilmiştir. Davacının bozma kararına karşı karar düzeltme yoluna başvurması üzerine Dairemizin 19/04/2012 gün ve 2012/3329-6794 sayılı kararı ile bozma ilamının kaldırılmasına ve mahkeme kararının onanmasına karar verilmiştir.
+Dairemizin, karar düzeltme isteminin kabulüne ilişkin kararında maddi hata da bulunmayıp davalılardan ...'ın ikinci kez karar düzeltme istediği anlaşıldığından, yukarıda açıklanan gerekçeyle ikinci karar düzeltme istemine ilişkin dilekçenin reddine ve peşin alınan harcın istek halinde geri verilmesine 19/12/2012 gününde oybirliğiyle karar verildi.
