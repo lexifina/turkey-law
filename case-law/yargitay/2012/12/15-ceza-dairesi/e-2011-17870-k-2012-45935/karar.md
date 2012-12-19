@@ -1,0 +1,18 @@
+(Kapatılan)15. Ceza Dairesi 2011/17870 E. , 2012/45935 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın, elinde kontrol kalemi ve pense olduğu halde müştekinin evine gelerek kendisini elektrik teknisyeni olarak tanıttığı, elektrik sayaçlarında arıza olduğunu, değiştirilmediği takdirde akşama kadar elektriklerinin kesileceğini söylemesi üzerine müşteki ile sanığın birlikte elektrik sayacı bakmak için evden ayrıldıkları, müştekinin bankadan çektiği 450 TL' yi sayaç alması için sanığa verdiği ve sanığın parayı alarak ortadan kaybolduğu şeklindeki eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK'nın 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Ceza Genel Kurulunun 19.06.2007 gün ve 2007/20-108, 2007/152 sayılı kararın açıkladığı üzere, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal ve dosya içeriği ile örtüşmesi gerekmektedir.
+Hükmolunan hapis cezası alt sınırdan tayin olunmasına rağmen, aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye düşülmesi,
+2-Sanığın müştekiden aldığı paranın 200 TL'sini müştekinin kızı olan tanık ...'na soruşturma aşamasında iade ettiğinin anlaşılması karşısında müştekinin öldüğü de gözetilerek, mirasçılarından 5237 sayılı TCK’nın 168/4.maddesi kapsamında kısmi ödemeye rızası olup olmadığının sorulup sonucuna göre sanık hakkında aynı yasanın 168/1.maddesinin uygulanıp uygulanmayacağının belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+3-Gerekçeli karar başlığında 5271 sayılı CMK'nın 232/2-c maddesi gereğince suç yerinin gösterilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, 19.12.2012 tarihinde oy birliğiyle karar verildi.
