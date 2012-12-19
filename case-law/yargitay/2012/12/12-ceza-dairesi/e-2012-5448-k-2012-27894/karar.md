@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/5448 E. , 2012/27894 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 51/1-3-7. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Olay günü idaresindeki araçla gündüz vakti yerleşim yeri içerisinde ilerlerken aracının sağıyla yolun içindeki yayaya çarparak ölümüne sebeb olması şeklinde gerçekleşen eylemde, sanığın sürücü belgesi olmamasına rağmen araba kullanabildiğine dair ailesinin ve kendi beyanı, ölenin yol içine hangi yönden girdiğinin ve sanığın aracına ait fren izinin bulunup bulunulmadığının tespit edilemediği, 2918 Sayılı Karayolları Trafik Kanunu'nun 68. maddesi ve 2918 Sayılı Karayolları Trafik Kanunu ile ilgili yönetmeliğin 138/b maddesi uyarınca yayaların geçiş esnasında taşıt yoluna girmeden yolu kontrol ederek güvenle duramayacak kadar yaklaşmış araçlar varsa ilk geçiş hakkını onlara vermeleri ve en kısa sürede geçmeleri gerektiği şeklinde düzenleme ile olayın oluş şekli bir arada değerlendirildiğinde sanığın tali kusurlu olacağı bu itibarla cezanın asgari hadden tayininin oluşa uygun değerlendirildiği kabul edilmekle, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre mahalli Cumhuriyet savcısının kusur durumuna ve ceza uygulamasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 19.12.2012 tarihinde oybirliği ile karar verildi.
