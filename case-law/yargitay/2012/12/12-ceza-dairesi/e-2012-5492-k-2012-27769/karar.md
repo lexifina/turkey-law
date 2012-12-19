@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/5492 E. , 2012/27769 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62, 50/1-a,52/2-4, 53/6, 63. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Müşteki ...'nun katılmasına karar verilmesine karşın gerekçeli kararda müşteki sıfatıyla gösterilmesi mahallinde giderilebilir yazım hatası olarak görülmüştür.
+Sanığa 09.04.2009 tarihli duruşma günü ve iddianamenin 05.02.2009 tarihinde usulüne uygun olarak tebliğ edilmesine ve 09.04.2009 tarihli oturumda müdafisiyle birlikte hazır bulunan sanığa 5271 sayılı CMK'nın 147. maddesi uyarınca hakları hatırlatıldıktan sonra sanığın haklarını anladığını, yüklenen suç hakkında kendi iradesi ile hiçbir baskı altında kalmadan açıklamada bulunacağını, savunmasını yapacağını beyan edip savunmasına başlamasına göre, sanığın hakkında düzenlenen iddianame ve içeriğinden haberdar olarak savunma yaptığı ve savunma hakkının kısıtlanmadığı anlaşılmakla, tebliğnamedeki “iddianame okunmadan sanığın sorgusunun yapılması suretiyle CMK'nın 191. maddesine aykırı davranılması” düşüncesiyle bozma öneren (2) nolu görüşe, olay tarihinde iki yönlü yolda seyreden sanığın, manevra kurallarına aykırı ve asli kusurlu olarak önüne çıkan mağdurun aracına çarpması sonucunda bir kişinin öldüğü ikisi nitelikli üç kişinin de yaralandığı olayda sanık hakkında takdir edilen ceza miktarında bir isabetsizlik bulunmadığından tebliğnamedeki buna ilişkin bozma öneren (1) nolu görüşe de iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin kusur durumuna ve teşdide, katılanlar vekilinin ise kusur durumuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 19.12.2012 tarihinde oybirliğiyle karar verildi.
