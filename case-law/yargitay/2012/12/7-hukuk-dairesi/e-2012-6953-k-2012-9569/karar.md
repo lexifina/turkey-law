@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/6953 E. , 2012/9569 K.
+
+"İçtihat Metni"
+Davalılar ..., ... ve ...'a aleyhlerindeki gerekçeli kararın aralarında menfaat çatışması bulunan davacı ...'a tebliğ edildiği anlaşılmakla yapılan tebligatlar usulüne uygun değildir. Adı geçenlere 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebligat zarfına "aralarında menfaat çatışması bulunan ...'a tebliğ edilmemesi" hususunun da şerh olarak yazılarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.12.2012 gününde oybirliği ile karar verildi.
