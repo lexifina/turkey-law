@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/14786 E. , 2012/21218 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+BİRLEŞEN DAVALAR : GELİBOLU ASLİYE HUKUK MAHKEMESİ'NİN 2004/291 E, 2004/97 E, 2006/55 E, 2006/363 E, 2006/435 E, 2006/246 E, 2004/446 E, 2004/405 E, 2005/311 E, DOSYASI İLE BAĞLANTILI
+
+Taraflar arasında görülen davada Gelibolu Asliye Hukuk Mahkemesi’nce verilen 14/07/2011 tarih ve 2007/278-2011/191 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, asıl ve birleşen davalarda, ..., ...e ... 2 isimli tekneleriyle yolcu ve yük taşıyan davalının, 2003-2006 yılları arasında muhtelif tarihlerde işletme hakkı müvekkiline ait bulunan iskeleyi kullandığını, davacının anılan dönemler için davalıdan iskele ve palamar ücreti alacağı bulunduğunu ileri sürerek, toplam 655.440 TL' nın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı şirket vekili, iskelenin işletme hakkının davacıya ait olmadığını, istenen ücretlerin belli olmadığını, davacıdan herhangi bir hizmet alınmadığını, davanın zamanaşımına uğradığını savunmuştur.
+Asli müdahil ... vekili, 1988/12883 sayılı ve 1985/10221 sayılı Bakanlar Kurulu Kararları gereğince söz konusu iskelenin işletme hakkının müvekkiline ait olduğunu, iskeleyi işletme hakkı olmayan ve herhangi bir hizmet de sunmayan davacının aktif husumet ehliyeti bulunmadığını belirterek, iskelenin işletme hakkının müvekkili belediyeye ait olduğunun tespiti ile davacının davasının reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, ihtilaf konusu iskelenin işletme hakkının ...'na ait olduğu, burayı kullanan gemi ve yolculara her türlü hizmetin anılan belediye tarafından verildiği, davacının aktif husumet ehliyeti bulunmadığı gerekçesiyle, asıl ve birleşen davaların reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, istek halinde aşağıda yazılı 193,10 TL harcın temyiz edene iadesine, 19.12.2012 tarihinde oybirliğiyle karar verildi.
