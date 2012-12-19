@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/7171 E. , 2012/13288 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Nurdağı Asliye Ceza Mahkemesinden verilen 01.03.2007 gün ve 2005/221 Esas, 2007/67 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.12.2012 tarihinde oybirliğiyle karar verildi.
