@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2012/15470 E. , 2012/24413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 16/08/2012 tarihli kenar yazısı ile Daireye gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Adli sicil kaydına göre kasıtlı suçtan hükümlülüğü bulunan sanık hakkında, 5271 sayılı CMK’nın 231/5-14.maddesinin uygulama olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5237 sayılı TCK.nun 145.maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği de gözetilmek suretiyle daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden bu maddeye düzenleniş amacının dışında yorumlar getirilerek anılan madde uyarınca cezadan indirim yapılması, 5 Ay 27 Gün olarak verilmesi gereken cezanın hesap hatası sonucu yazılı şekilde eksik olarak tayini, 5237 sayılı TCK'nın 43.maddesi ile uygulama yapılırken 1/4 ile 3/4 arasında belirlenmesi gereken artırım oranının uygulama yeri bulunmayan şekilde 1/6 olarak belirlenmesi suretiyle eksik cezaya hükmedilmesi, karşı temyiz bulunmadığından; Sanık hakkında hırsızlık suçundan hüküm kurulurken 5237 sayılı TCK’nın 143. maddesinin, 43. maddesinden sonra uygulanması suretiyle aynı yasanın 61/5. maddesine aykırı davranılması sonuç cezaya etkili olmadığından bozma nedeni yapılmamıştır.
+
+Sanık hakkında 5237 sayılı Yasanın 53. maddesindeki haklardan yoksun bırakılmasına karar verilmemiş ise de, hükümlülüğün yasal sonucu olarak infaz aşamasında dikkate alınması olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 19.12.2012 tarihinde oybirliği ile karar verildi.
