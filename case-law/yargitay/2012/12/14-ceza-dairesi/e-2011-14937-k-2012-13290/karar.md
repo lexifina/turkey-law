@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14937 E. , 2012/13290 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; kasten yaralama suçundan mahkûmiyetine dair İzmir 6. Ağır Ceza Mahkemesinden verilen 29.09.2006 gün ve 2006/156 Esas, 2006/358 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 gün ve 25529 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı kanun ile değişik CMUK.nın 305. maddesi uyarınca verilen ceza miktarı ile kesin olan hükmün temyizi kabil olmadığından sanığın temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 19.12.2012 tarihinde oybirliğiyle karar verildi.
