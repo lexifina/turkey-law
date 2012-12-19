@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14828 E. , 2012/13345 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Rize 2. Asliye Ceza Mahkemesinden verilen 08.04.2008 gün ve 2007/447 Esas, 2008/161 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların mağdureyi cinsel amaçla kaçırdıklarının anlaşılması karşısında, sanıklar hakkında 5237 sayılı TCK.nın 109/5. maddesinin uygulanmaması suretiyle eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.12.2012 tarihinde oybirliğiyle karar verildi.
