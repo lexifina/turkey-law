@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2012/38071 E. , 2012/44552 K.
+
+"İçtihat Metni"
+
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 86/2, 86/3-e ve 62/1. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, Gaziantep 2. Asliye Ceza Mahkemesinin 22/12/2006 tarihli ve 2006/824 Esas, 2006/1686 Karar sayılı ilâmına konu 800,00 Türk lirası adlî para cezası sebebiyle cezasının aynı Kanunun 58/7. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine dair Erzurum 2. Sulh Ceza Mahkemesinin 14/09/2010 tarihli ve 2010/671 esas, 2010/750 sayılı kararına karşı Adalet Bakanlığının 30.10.2012 tarih ve 2012/16305-60975 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19.11.2012 tarih ve 2012/282344 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığın tekerrüre esas alınan Gaziantep 2. Asliye Ceza Mahkemesinin 22/12/2006 tarihli ve 2006/824 Esas, 2006/1686 Karar sayılı ilâmına konu 800,00 Türk lirası adlî para cezasının, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu 305/1-son maddesi uyarınca kesin olması karşısında, sanık hakkında tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ileri sürülen düşünceler yerinde görüldüğünden; 5237 sayılı TCK'nin 86/2. maddesinde öngörülen seçimlik ceza da dikkate alınarak, Erzurum 2. Sulh Ceza Mahkemesinin 14.09.2010 ... ve 2010/671-2010/750 sayılı CMK'nin 309/4 maddesinin (a) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2012 gününde oybirliğiyle karar verildi.
