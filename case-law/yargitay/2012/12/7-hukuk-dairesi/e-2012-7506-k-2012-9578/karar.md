@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2012/7506 E. , 2012/9578 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, önceki günlü mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+Mahkemece davanın görev nedeni ile reddine, dosyanın görevli Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Davanın açıldığı tarihte yürürlükte bulunan 6100 sayılı HMK'nun 1.maddesine göre mahkemelerin görevi kanunla belirlenir. 2.maddesine göre dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesidir. Aynı Kanunun 4/1-ç maddesinde ise Sulh Hukuk Mahkemesi veya Sulh Hukuk Hakiminin bu kanun ile diğer kanunların Sulh Hukuk Mahkemesini görevlendirdiği davaları göreceği açıklanmıştır.
+Diğer yandan aynı kanunun 383.maddesinde çekişmesiz yargı işlerinde görevli mahkemenin aksine bir düzenleme olmadığı sürece Sulh Hukuk Mahkemesinin olduğu belirtilmiş, 382/2-c bendinde miras hukukundaki çekişmesiz yargı işleri belirtilirken mirasçılık belgesinin verilmesi istemine ilişkin davalar da bu kapsamda sayılmış ne var ki; mirasçılık belgesinin iptali istemiyle açılan davalar hakkında düzenleme yapılmamıştır.
+Mirasçılık belgesinin iptali davalarının hasımlı olarak açıldığı, sonucunun tarafları açısından kesin hüküm oluşturduğu dikkate alındığında çekişmeli yargı kapsamında kalan davalardan olduğunun kabulü gerekir.
+O halde; 6100 sayılı HMK'nun yürürlüğe girdiği 01.10.2011 gününden sonra mirasçılık belgesinin iptali istemiyle açılan davalara bakmakla görevli mahkemenin de Asliye Hukuk Mahkemesi olduğunun kabulü gerektiği kuşkusuzdur. Görev kamu düzenine ilişkin olduğundan taraflarca öne sürülmese bile mahkemelerce kendiliğinden dikkate alınması gerekir.
+Hal böyle olunca; açıklanan bu olgular karşısında mahkemenin görevsizliğine, dosyanın görevli Asliye Hukuk Mahkemesine gönderilmesine karar verilmesinde bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 19.12.2012 gününde oybirliği ile karar verildi.
