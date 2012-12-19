@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/14900 E. , 2012/16995 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kira alacağının tahsili ve tahliye amaçlı takibe vaki itirazın kaldırılması istemine ilişkindir. Davacı tarafından 900.- USD asıl alacak ve 2.25.- USD işlemiş faiz olmak üzere toplam 902,25.- USD (1344,35.-TL) üzerinden yapılan takipte, davalının borca itiraz etmesine rağmen 30 günlük yasal süresi içerisinde asıl alacak miktarını ödemesine rağmen, faiz ve masrafların ödenmediğini, ödemenin öncelikle alacağın fer'ilerine mahsup edilmesi gerektiğini, bu durumda asıl alacağın tam olarak ödenmediğini belirterek itirazın kaldırılmasını ve kiralananın tahliyesini talep etmiştir.
+Mahkemece tahliye isteminin reddine, itirazın kaldırılması talebinin kabulü ile davalı tarafından davacının hesabına ödenen meblağın icra dairesince dosya borcu hesabında nazara alınmasına karar verilmiş, karar alacağa yönelik olarak davalı tarafından temyiz edilmiştir.
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle (4.870.-TL’yi) geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.12.2012 tarihinde oybirliğiyle karar verildi.
