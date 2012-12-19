@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2012/15306 E. , 2012/14432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kadastro tespitine itiraza ilişkin davada Derik Kadastro ve Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, kadastro tespitinin iptali istemine ilişkindir.
+Kadastro Mahkemesince; davaya konu taşınmazın askı ilanının 04.10.1999 tarihinde yapıldığı, daha sonra her nasılsa aynı taşınmaza ilişkin olarak 18.09.2006 tarihinde yeniden askı ilanı yapıldığı, asıl olanın 04.10.1999 tarihli tutanak olduğu ve buna göre de 30 günlük itiraz süresinin bitiminden sonra açılan davanın genel mahkemelerde görülmesi gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
+Asliye Hukuk Mahkemesi ise, davaya konu taşınmaza ilişkin askı ilan cetvellerine göre ilan tarihinin 18.09.2006, dava tarihinin ise 21.09.2006 olduğu, buna göre uyuşmazlığın 3402 Sayılı Yasanın 11, 26/b maddeleri uyarınca kadastro mahkemesinde çözümlenmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Somut olayda davacı, kadastro çalışmaları sonucunda aslında Hazineye ait olan taşınmazın davalılar adına tespit edildiğini ileri sürerek tespitin iptali ile taşınmazın Hazine adına kayıt ve tescilini talep etmiştir.
+Dosyanın incelenmesinde, davaya konu taşınmazla ilgili kadastro çalışmaları sonucu askı ilanının 04.10.1999 tarihinde yapıldığı, bu tarihte yapılan ilana davacının itiraz ettiğine dair iddia ve delilin bulunmadığı, daha sonra aynı taşınmaza ilişkin olarak 18.09.2006 tarihinde yeniden askı ilanının yapıldığı ve bu ilanın 04.10.1999 tarihli ilanla aynı olduğu, davacının 21.09.2006 tarihinde eldeki davayı açtığı anlaşılmıştır.
+Davaya konu taşınmazla ilgili asıl yapılan ilanın 04.10.1999 tarihli olduğu, bu tarihte yapılan ilana davacının itiraz etmemesi nedeniyle tespitin davacı yönünden kesinleştiği, bu tarihten sonra davacı tarafından ancak genel mahkemelerde tapu iptali ve tescil davası açılabileceği anlaşılmakla, 21.09.2006 dava tarihli uyuşmazlığın Derik Asliye Hukuk Mahkemesinde görülerek sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.nın 21. ve 22. maddeleri gereğince Derik Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 19.12.2012 gününde oybirliğiyle karar verildi.
