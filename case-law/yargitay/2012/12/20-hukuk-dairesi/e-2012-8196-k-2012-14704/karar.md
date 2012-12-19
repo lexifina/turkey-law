@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8196 E. , 2012/14704 K.
+
+"İçtihat Metni"MAHKEMESİ
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Maliye Hazinesi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... İlçesi, ... Mahallesi 1735 ada 28 parsel sayılı 0862.15 m² yüzölçümündeki taşınmaz, bahçe niteliği ile 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, taşınmaz üzerinde 3 katlı kagir evin 20 yıldan beri ... oğlu ...'ın kullanımında olduğu belirtilerek, Hazine adına tesbit edilmiştir.
+Davacı ... Yönetimi, dava konusu taşınmaz üzerinde bulunan ve orman sınırları içindeki yapıların tesbit tutanağının beyanlar hanesinde belirtilmesini, davacı ...'da taşınmazın kendi kullanımında olduğunu, ancak; kadastro sırasında miktarın az yazıldığını belirterek düzeltilmesine karar verilmesini talep etmiş, mahkemece; dava dosyaları arasında hukukî ve fiilî irtibat bulunduğu açıklanarak mahkemenin 2010/1475 E. sayılı dosyasının 17.02.2011 tarih ve 2011/164 sayılı kararı ile 2010/169 E sayılı bu dosya ile birleştirilmesine karar verilerek yapılan yargılama sonucu davacı ...'ın davası yönünden mahkemenin görevsizliğine, görevli mahkemelerin ... Asliye Hukuk Mahkemesi olduğuna, dosyanın kesinleştiğinde ve istem halinde ... Asliye Hukuk mahkemesine gönderilmesine, davacı ... Yönetiminin davasının kabulü ile dava konusu 1735 ada 28 parselin tesbit gibi 2/B vasfı ile Maliye Hazinesi adına tapuya tesbit ve tesciline, beyanlar hanesinin aynen bırakılmasına, ayrıca; beyanlar hanesine parsel üzerinde bulunan teknik bilirkişi ...'ın 19.08.2011 günlü krokili raporunda (B) ile gösterdiği 3 katlı binanın 43.26 m² gelen bölümünün orman tahdit hattı içinde kaldığı hususunun dercine, dosyanın kesinleştiğinde dosya aslının tapu sicil müdürlüğüne devrine, dosyanın bir örneğininde ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm Maliye Hazinesi tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itirazdır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19/12/2012
+gününde oy birliği ile karar verildi.
