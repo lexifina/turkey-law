@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2012/34657 E. , 2012/44542 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanununun 86/2, 86/3-a, 29, 62 ve 52/2. maddeleri gereğince 740,00 Türk lirası adlî para cezası ile cezalandırılmasına dair İhsaniye Sulh Ceza Mahkemesinin 10/01/2012 tarihli ve 2009/87 Esas, 2012/12 sayılı Kararına karşı Adalet Bakanlığının 25.09.2012 tarih ve 2012/15086 - 54499 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.10.2012 tarih ve 2012/261476 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanık ... aslında olayın mağduru olduğu halde, İhsaniye Cumhuriyet Başsavcılığının 23/07/2009 tarihli ve 2009/482 soruşturma, 2009/93 Esas, 2009/39 sayılı iddianamesinin başlık kısmında şüpheli olarak gösterilmesi sonucu, ... hakkında yargılama yapılarak yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ileri sürülen düşünceler yerinde görüldüğünden İhsaniye Sulh Ceza Mahkemesinin 10.01.2012 ... ve 2009/87 Esas, 2012/12 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesinin (a) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine,dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.12.2012 gününde oybirliğiyle karar verildi.
