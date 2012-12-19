@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/4360 E. , 2012/9704 K.
+
+"İçtihat Metni"
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten öldürmeye teşebbüs suçundan yapılan yargılama sonunda;sanığın silahla kasten yaralama suçundan mahkumiyetine dair Bergama Ağır Ceza Mahkemesinden verilen 08/06/2007 gün ve 9-98 sayılı hükmün sanık müdafii ve katılan vekili tarafından temyizi üzerine, Dairemizin 03/02/2012 gün, 2008/3825 esas, 2012/436 karar sayılı ilamı ile hükmün onanmasına karar verildiği, Dairemizin kararına karşı Yargıtay Cumhuriyet Başsavcılığının 29/02/2012 gün ve 2008/005454 sayılı yazısı ile "sanığın ölümü nedeniyle daire kararının bozulması, bu husus yeniden yargılamayı gerektirmediğinden düşme kararı verilmesi" istemiyle itirazda bulunulduğu; 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında" Yasanın 99.maddesiyle, 5271 Sayılı Yasanın 308.maddesinde yapılan değişiklik ve 101. maddesiyle, 5320 Sayılı Yasaya eklenen Geçici 5.madde uyarınca itiraz hakkında karar verilmek üzere dosyanın dairemize
+gönderildiği anlaşılmakla, 5271 Sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 Sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığı itirazının KISMEN KABULÜNE KISMEN REDDİNE, Dairemizce kasten yaralama suçuna ilişkin olarak verilen 03/02/2012 gün, 2008/3825 esas ve 2012/436 karar sayılı onama kararının KALDIRILMASINA
+karar verildikten sonra gereği düşünüldü:
+Sanığın 13/03/2011 tarihinde öldüğ nüfus kayıt örneğinden anlaşılmakla, sanık hakkında açılan kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşmesine karar verilmesi zorunluluğu bozmayı gerektirmekle hükmün (BOZULMASINA), düşme kararı verilmediğinden bu konuda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 19/12/2012 gününde oybirliği ile karar verildi.
