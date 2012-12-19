@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/6823 E. , 2012/9573 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre davalı ...'ın sair temyiz itirazları yerinde değildir.
+Ne var ki; mahkemece dava konusu 1157 parsel sayılı taşınmaz üzerinde bulunan derinkuyu pompası, santrüfüj pompa ve elektrik panosunun da davacıya ait olduğunun tespitine karar verilmiş ise de, varılan sonuç dosya içeriğine ve yasal düzenlemelere uygun düşmemiştir.
+Öğretide ve uygulamada kararlılık kazanan yerleşik görüşlere göre, aidiyetinin tespiti istenen derinkuyu pompası, santrüfüj pompa ve elektrik panosunun bütünleyici parça niteliğinde olmayıp her zaman için sökülüp götürülebilen ve taşınmazdan ayrılması mümkün olan eşya (teferruat) niteliğinde oldukları kuşkusuzdur. Bu nitelikteki eşyalar yönünden muhtesat aidiyeti davası açılamayacağı dikkate alınarak davanın kısmen kabulüne karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz olduğu gibi davacıya ait olduğu kabul edilen ağaçların sayısının ve yaşlarının hüküm yerinde gösterilmeyerek infazda tereddüt yaratılması dahi isabetsiz olup davalı ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde davalı ...'a iadesine, 19.12.2012 gününde oybirliği ile karar verildi.
