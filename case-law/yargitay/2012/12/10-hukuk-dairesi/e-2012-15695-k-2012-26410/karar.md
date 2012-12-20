@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/15695 E. , 2012/26410 K.
+
+"İçtihat Metni"... adına ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Turizm Gıda ve Hizm. İşl. Tic. Ltd. Şti. 3-Muris ... mirası 1. zümre mirasçılar tarafından reddedildiğinden, muris ...’nun 2. zümre mirasçıları ve yine muris...’nda mirasçıları ..., ..., ..., ..., ... arasındaki dava hakkında, İstanbul 10. İş Mahkemesi tarafından verilen 08.12.2011 günlü ve 526/882 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Mahkemece gerekçeli kararın ... mirasını reddeden ..., ... ve ... ile bu murisin mirasının reddinden dolayı 2. zümre mirasçıları ve yine muris...’nda mirasçıları ..., ..., ..., ..., ...’na tebliğ edilmesi, dosya kapsamında bulunmayan muris...’na ait veraset ilamının temini, tebliğ mazbataları ve veraset ilamı da iş bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.12.2012 gününde oybirliğiyle karar verildi.
