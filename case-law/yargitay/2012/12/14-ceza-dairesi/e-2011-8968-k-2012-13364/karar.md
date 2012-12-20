@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/8968 E. , 2012/13364 K.
+
+"İçtihat Metni"Çocukların kullanıldığı müstehcen görüntüleri depolama suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sarıyer 2. Asliye Ceza Mahkemesinden verilen 21.06.2007 gün ve 2006/777 Esas, 2007/403 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
