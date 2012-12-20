@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2012/13855 E. , 2012/15518 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL, MÜMKÜN OLMADIĞI TAKDİRDE TAZMİNAT
+
+Taraflar arasında görülen davada;
+Davacı vekili, Hazineye ait 885 (46) nolu kök parselin içinde bulunduğu alanda ... Belediyesi ile ... Büyükşehir Belediyesi tarafından yapılan imar düzenlemelerinin idari yargı yerinde iptal edildiğini ileri sürerek, kadastral parselin ihyası ile ... adına tesciline, mümkün olmadığı takdirde tazminata karar verilmesini istemiştir.
+Davalılar ile dahili davalı, davanın reddini savunmuşlardır.
+Mahkemece, çekişmeli yerin idari tasarrufla ... Belediyesi sınırlarından ... Belediyesine dahil edildiği gerekçesiyle ... Belediyesi yönünden karar verilmesine yer olmadığına, diğer davalılar yönünden ise ... Belediyesi'nin yapmış olduğu dayanak imar uygulamasının ayakta olduğu gerekçesi ile davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Asıl ve birleşen dava, imar işleminin iptali sebebiyle kadastral mülkiyet durumunun ihyası, mümkün olmadığı takdirde bedel isteğine ilişkin olup, mahkemece, yapılan inceleme, araştırma ve özellikle uygulama neticesinde, çekişmeli taşınmazın ... Belediyesi'nin 38 nolu imar düzenleme bölgesinde kaldığı ve buna dair idari işlemin hukuki varlığını koruduğu gözetildiğinde, işin esası bakımından yazılı olduğu üzere karar verilmiş olmasında bir isabetsizlik yoktur. Davacı vekilinin bu yöne değinen temyiz itirazları yerinde değildir. Reddine.
+Ancak, taraflar arasında mülkiyet ihtilafı bulunmayıp, davadaki istek kamusal tasarruftan kaynaklanan sicil kaydının düzeltilmesine ilişkin bulunduğundan hüküm altına alınması gerekli avukatlık ücreti maktu olması gerekirken nispi olarak tayin edilmiş olması doğru değildir.
+Ne var ki; anılan bu husus yeniden yargılamayı gerektirmediğinden, hükmün 6. maddesindeki " Davalılar kendilerini vekille temsil ettirmiş bulunduklarından Avukatlık Asgari Ücret Tarifesi uyarınca davacı Hazinenin harçtan muaf olması nedeniyle taşınmazın keşif esnasında belirlenen imar parsel arsa değeri üzerinden hesaplanan 14.917,00 TL nispi vekalet ücretinin davacı Hazineden alınarak vekili bulunan davalılara verilmesine '' ibaresinin hüküm fıkrasından çıkartılarak yerine; " Davalı ... ile dahili davalı ... kendilerini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 1.100.-TL maktu vekalet ücretinin davacıdan alınarak ... ile dahili davalı ... Başkanlığına verilmesine, '' ibaresinin eklenmesine, hükmün bu şekliyle düzeltilmesine, 6100 sayılı H.M.K.'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 436/2. (6100 sayılı HMK'nun 370/2. md.) maddesi uyarınca kararın DÜZELTİLEREK ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
