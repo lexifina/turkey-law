@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2012/22028 E. , 2012/26384 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Dava, davacı ... şirketinin kendi sigortalısı olan şahsın tedavisi için davalı hastaneye ödediği maddi tazminatın Sağlık Bakanlığı Genelgesi'ne göre istirdatına ilişkindir. Dava dilekçesinde, mahkeme hükmüne ve temyizin kapsamına göre davada sebepsiz zenginleşmeden kaynaklanan bir alacak istemi bulunmamaktadır. Dairemizin 25.04.2012 gün ve 2012/7107- 2012/11204 K.sayılı ilamıyla dosyanın temyiz incelemesinin yapılması için Yargıtay 17.Hukuk Dairesine gönderilmesine karar verilmiştir. 17.Hukuk Dairesinin 25.09.2012 tarih, 2012/5895-2012/10009 K.sayılı ilamıyla dosya sehven yeniden Dairemize gönderilmiştir.Davanın niteliğine göre inceleme görevi Yargıtay 17.Hukuk Dairesinindir.Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Yargıtay Birinci Başkanlığına gönderilmesine, 20.12.2012 gününde oybirliğiyle karar verildi.
