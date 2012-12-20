@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14550 E. , 2012/13429 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ereğli (...) 1. Asliye Ceza Mahkemesinden verilen 11.12.2006 gün ve 2006/253 Esas, 2006/665 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafileri ve Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümleri Üst Cumhuriyet Savcısının da temyiz ettiği, ancak bu hususta tebliğname içeriğinde herhangi bir görüş bildirilmediği anlaşıldığından, ek tebliğname düzenlenerek bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2012 tarihinde oybirliğiyle karar verildi.
