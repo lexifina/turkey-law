@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2011/14685 E. , 2012/26367 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :2008/43-2011/360
+
+Dava rücuen tazminat istemine ilişkindir.
+Mahkeme, ilamında yazılı şekilde davanın kabulüne karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelir ve yapılan sosyal sigorta yardımları nedeniyle uğranılan Kurum zararının 506 Sayılı Yasa'nın 26. Maddesi uyarınca tahsili istemine ilişkin olup, Mahkemece, hükme esas alınan ve davalı işverenin % 60 ve sigortalının ise % 40 kusurlu olduğunu saptayan bilirkişi raporu oluşa ve iş güvenliği mevzuatına uygun ise de, davacının 13.05.2011 tarihli ıslah dilekçesinin gözetilmediği anlaşılmaktadır.Sigortalıya bağlanan ilk peşin değerli gelirin % 60 kusur karşılığı 11.942,55 TL olup, gelirler yönünden bu miktarla sınırlı karar vermek gerekirken eksik rücu alacağının hüküm altına alınması usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyize dair hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hükmün fıkrasının silinerek yerine “Davanın KISMEN KABULÜ ile 1-)11.942,55 TL gelirin onay tarihinden itibaren, 6.103,14 TL geçici iş göremezlik ödemesinin ödeme tarihlerinden itibaren Yasal faiziyle davalıdan alınarak davacıya verilmesine,fazlaya ilişkin talebin reddine,2-)Kendisini vekille temsil ettiren davacı lehine 2.265,48 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,3-)Harçlar Kanunu uyarınca alınması gerekli 1.071,91 TL karar ve ilam harcının davalıdan tahsili ile hazineye irat kaydına, 4-)Bu dava nedeniyle yapılan 375 TL yargılama giderinin davalıdan alınarak davacıya verilmesine” yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
