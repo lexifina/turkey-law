@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14366 E. , 2012/13454 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bakırköy 2. Sulh Ceza Mahkemesinden verilen 16.12.2009 gün ve 2009/874 Esas, 2009/989 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların başkalarının görmesine müsait bir ortam olan boş arazide, ağaçların arasında alenen cinsel ilişkiye girdikleri esnada yapılan ihbar üzerine ele geçtikleri anlaşıldığından, suç yerinde aleniyet tespiti için keşif yapılması gerektiği yönündeki tebliğnamedeki görüşe iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
