@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14731 E. , 2012/13453 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kütahya 2. Asliye Ceza Mahkemesinden verilen 08.06.2007 gün ve 2006/711 Esas, 2007/317 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın mağdureyi saçlarından sürükleyerek hürriyetinden yoksun kıldığının oluşa uygun olarak mahkemece kabulü karşısında sanığın cezasının 5237 sayılı TCK.nın 110. maddesiyle indirilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin uunsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
