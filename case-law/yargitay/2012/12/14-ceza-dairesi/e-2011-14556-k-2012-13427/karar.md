@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14556 E. , 2012/13427 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Ardeşen Asliye Ceza Mahkemesinden verilen 13.03.2007 gün ve 2006/165 Esas, 2007/53 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 31.07.2008 gün ve 281 sayılı Kararı ile Ardeşen Adliyesi kapatıldığından, dosyanın yargı çevresinin bağlandığı Pazar Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2012 tarihinde oybirliğiyle karar verildi.
