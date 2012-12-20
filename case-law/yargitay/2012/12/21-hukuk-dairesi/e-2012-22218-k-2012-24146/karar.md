@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2012/22218 E. , 2012/24146 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+Davacılar, murisinin ... kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, 06/12/2012 Resmi Gazete yayin tarihli 6360 sayılı Yasa'nın 3/2. Maddesinde belirtilen; "... Mevzuatla il özel idarelerine yapılan atıflar, bu Kanun kapsamında tüzel kişiliği kaldırılan il özel idareleri için ilgisine göre Bakanlıklara, Bakanlıkların bağlı veya ilgili kuruluşları ile bunların taşra teşkilatına, Hazineye, Valiliklere, Büyükşehir Belediyesine ve bağlı kuruluşlarına veya ilçe belediyelerine yapılmış sayılır. Tüzel kişiliği kaldırılan il özel iadelerine 22/02/2005 tarihli ve 5302 sayılı İl Özel İdaresi Kanunu ve diğer mevzuatla verilmiş olan yetki, görev ve sorumluluklar ilgisine göre, bu kurum ve kuruluşlar tarafından kullanılır ve yerine getirilir.Söz konusu il özel idarelerinin mahkemelerde süren davaları ile il özel idaresi olarak faaliyet gösterdikleri dönem ve yapılan işlemlere ilişkin olarak açılacak davalarda muhatap, devir işleminin yapıldığı ilgili kurum ve kuruluştur."düzenlemenin infaz aşamasında dikkate alınmasının mümkün bulunmasına göre, taraf vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 20/12/2012 gününde oybirliğiyle karar verildi.
