@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7467 E. , 2012/11150 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 101 ada 11 parsel sayılı 3478,39 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın 20 yıldan beri ...'ın kullanımında olduğu şerhi verilerek davalı ... adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın 750 metrekarelik bölümünü satın alma yoluyla zilyetliğinde bulundurduğu iddiasıyla, beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki, taşınmazın 20 yıldan beri ...'ın kullanımında olduğu şerhi kaldırılarak, taşınmazın uzman fen bilirkişisinin raporuna ekli krokide (A) harfi ile sarı renkle boyalı olarak gösterilen 753.79 metrekarelik bölümün davacı ...'ın ve geriye kalan 2724.60 metrekarelik bölümün davalı, ... 'ın kullanımında olduğunun şerh edilmesine karar verilmiş, hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.12.2012 gününde oybirliği ile karar verildi.
