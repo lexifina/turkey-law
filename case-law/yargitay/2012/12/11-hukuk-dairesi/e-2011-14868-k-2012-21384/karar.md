@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/14868 E. , 2012/21384 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 6. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 31/05/2011 tarih ve 2011/203-2011/227 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı Banka'nın internet bankacılığı hizmetinden yararlandığını, müvekkilinin davalı Banka nezdindeki hesabından bilgisi dışında 13.850,00 TL tutarındaki paranın müvekkilinin tanımadığı bir kişilere aktarıldığını, davalı Banka'ya başvurulmasına rağmen müvekkiline ödeme yapılmadığını, davalı Banka'nın objektif özen yükümlülüğünü yerine getirmemesinden dolayı müvekkilinin uğradığı zarardan sorumlu olduğunu ileri sürerek, 13.850,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zararın davacı tarafından gerekli güvenlik önlemlerinin alınmamasından dolayı oluştuğunu, bu nedenle müvekkili bankanın sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak yapılan yargılama sonucunda, davalı Banka'nın meydana gelen zarardan sorumlu olduğu gerekçesiyle, davanın kabulü ile 13.850,00 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmişlerdir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 02,75 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 616,95 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 20.12.2012 oybirliğiyle karar verildi.
