@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2011/5160 E. , 2012/24046 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+Davacı, Kurum kayıtlarında hatalı girilen doğum tarihinin 25/01/1954 olarak düzeltilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Davacı, ilk işe giriş tarihinden sonra yapılan yaş tashihine göre gerçek doğum tarihi olan 25.01.1954 tarihinin SGK kayıtlarında da esas alınmasını istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; ... oğlu 25.01.1960 ... doğumlu ...'nın 23.03.1969 tarihinde işe girdiğini gösterir işe giriş bildirgesinin bulunduğu, Aile Nüfus Kayıt tablosuna göre ... ve ... oğlu 25.01.1960 doğumlu ...'nın, 19.02.1968 tarihinde işlediği müessir fiil suçu nedeniyle ... C.Başsavcılığı'nca 04.04.1969 tarihinde kamu davası olarak yaş tashihi davası açıldığı, ... Asliye Hukuk Mahkemesi'nin 27.04.1970 tarih 1969/141 Esas ve 1970/144Karar sayılı kararı ile ...'nın 25.01.1960 olan doğum tarihinin 25.01.1954 olarak düzeltildiği görülmektedir.
+506 sayılı Sosyal Sigortalar Kanunun 120/2 maddesi, (... Yasanının 66. maddesi) bazı kötü uygulamaları önlemek amacı ile özel bir düzenleme getirmiş ve belli sigorta kollarında, hangi doğum tarihinin esas alınacağını açıkça belirlemiştir. Gerçekten anılan Yasa'nın 120/2. maddesi (66. maddesi) çok açık olarak "malüllük, yaşlılık ve ölüm sigortasına ilişkin yaş ile ilgili hükümlerin uygulanmasında "sigortalıların ilk defa çalışmaya başladığı tarihte nüfus kütüğünde kayıtlı bulunan doğum tarihleri .... esas tutulur. " hükmünü içermektedir. Hiçbir yoruma yer vermeyecek şekilde yapılan bu düzenleme karşısında sigortaya ilk tescil tarihinden sonra yapılan yaş tashihinin yaşlılık aylığı bağlanmasında nazara alınamayacağı açıktır. Nitekim ... Yasasının 66. maddesi Sosyal Sigortalar Yasasının 120/2. maddesi ve Emekli Sandığı Yasasında da anılan maddeye paralel hükümler getirilmiştir. Hukuk Genel Kurulunun 9.10.2002 gün ve 2002/21-761 Esas; 14.04.2010 gün ve 2010/21-194 Esas 2010/219 Karar sayılı kararları da bu yöndedir.Bu özel düzenleme dışında ki kesinleşmiş bir yargı kararının uygulamalarda geçerliliğini koruyacağı tartışmasızdır.
+Somut olayda; mahkemece 23.03.1969 tarihli giriş bildirgesine göre, davacının Sosyal Sigortalar Kurumuna ilk defa 23.03.1969 tarihinde tescil edilmiş olacağı, bu tarihte 25.01.1960 olan doğum tarihinin 27.04.1970 tarihli yaş tashihi kararı ile 25.01.1954 olarak düzeltilmesine karar verildiğinden. 506 sayılı yasanın 120/2 maddesi dikkate alındığında, yaş tashihinin açılan kamu davası sonunda yapılmış olması sonuca etkili olmayıp, ilk tescil tarihinden sonra yapılan bu yaş tashihinin, sigorta işlemlerinde dikkate alınamayacağı ortadadır.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 11.10.2012 gününde oybirliğiyle karar verildi.
