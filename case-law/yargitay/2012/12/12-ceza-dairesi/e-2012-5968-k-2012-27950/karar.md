@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/5968 E. , 2012/27950 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, d, e, 89/3-b, 62, 51/1-3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve katılanın sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Meydana gelen olayda 22/10/2008 tarihli rapora göre mağdurun sağ gözünde 6. kafa çiftinde paralizi durumunun ve görme sekelinin duyularından veya organlarından birinin işlevinin kaybına neden olduğunun tespit edilmesi karşısında sanığa 5237 sayılı TCK'nın 89/1. maddesi gereğince verilen 3 ay hapis cezasından aynı kanun 89/3-b maddesi gereğince 1 kat oranında artırım yapılması gerekirken, ½ oranında artırım yapılarak, sanık hakkında eksik ceza tayini,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün (2) ve (3) numaralı bentlerinin hüküm fıkrasından çıkarılarak hükmün 1 numaralı bendinden sonra gelmek üzere, ''(2) Sanığın eylemi neticesinde katılanın duyularından veya organlarından birinin işlevinin yitirilmesine neden olduğundan cezasının 5237 sayılı TCK'nın 89/3-b, maddesi gereğince 1 kat oranında artırılarak 6 ay hapis cezası ile cezalandırılmasına, (3) Sanığın cezasından 5237 sayılı TCK'nın 62/1. maddesi gereğince takdiren 1/6 oranında indirim yapılarak 5 ay hapis cezası ile cezalandırılmasına'' bentlerinin eklenmesi, diğer bentlerin aynen bırakılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
