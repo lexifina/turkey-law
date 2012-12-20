@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/8485 E. , 2012/9631 K.
+
+"İçtihat Metni"
+1-Cide Sulh Hukuk Mahkemesinin 2010/177-2010/243 E-K sayılı dava dosyasının mahkemesinden,
+2-Davalı tarafın miras bırakanı ... kızı ...’ün ana, baba ve kardeşlerini, ayrıca eş ve çocuklarını da gösterir şekilde nüfus aile kayıt tablosunun ilgili Nüfus Müdürlüğünden,
+3-Davalı tarafın yargılama sırasında tutunduğu Nisan 1946 tarih ve 110, 10.9.1956 tarih ve 35 sayılı tapu kayıtları ile davacı tarafın tutunduğu 15.8.1946 tarih ve 46 ve 47 sayılı tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte açıkta pay kalmayacak şekilde varsa haritaları ile birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilmesi, ayrıca revizyon görüp görmediklerinin Tapu Sicil Müdürlüğünden sorularak, revizyon görmüş ise revizyon gördüğü dava dışı taşınmazların kadastro tutanak örneklerinin Tapu Sicil Müdürlüğünden,
+4-Dava konusu taşınmazlara komşu 124 ada 3 parsel sayılı taşınmaza uygulanan 21.4.1994 tarih ve 5 sayılı, 129 ada 15 parsel sayılı taşınmaza uygulanan 10.2.1983 tarih ve 73 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.12.2012 gününde oybirliğiyle karar verildi.
