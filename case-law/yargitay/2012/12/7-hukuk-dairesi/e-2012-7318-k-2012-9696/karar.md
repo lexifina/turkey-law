@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7318 E. , 2012/9696 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davanın haksız fiilden kaynaklandığı ve davacı tarafın tüzel kişi tacir olduğu, basiretli tacir olarak hasar tespit tutanağı ile haberdar olduğu zararı nedeniyle zarar veren hakkında zamanaşımı süresi içerisinde icra takibine girişmesi veya dava açması gerektiği, tacir olanlar için dava açma konusunda emir vermeye yetkili makamın olur tarihinin zamanaşımı süresinin başlangıcı için esas alınmasının doğru olmadığı, zira tacirler basiretli davranmak, işletmeleri ile ilgili zararların takibinde gerekli özeni göstermek durumunda oldukları gözetildiğinde mahkemece davanın zamanaşımı nedeniyle reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin ödendiğinden yeniden harç alınmasına yer olmadığına, 20.12.2012 gününde oybirliği ile karar verildi.
