@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/15523 E. , 2012/17102 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı kayyımı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı kayyım vekili tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir. Davada davalı kayım kendisini vekille temsil ettirmiş olmasına rağmen davalı lehine vekalet ücretine hükmedilmemiş olması doğru değil ise de; bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasına “Davalı kayyımı kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 900,00 TL maktu vekalet ücretinin taraflardan tapu kaydındaki payları oranında alınarak davalıya verilmesine, davalı payının üzerinde bırakılmasına” ibaresi eklenmek suretiyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi gereğince hükmün düzeltilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
