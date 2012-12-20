@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/5740 E. , 2012/28010 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kazadan yaklaşık 6 saat sonra yapılan ölçümde 1,65 promil alkollü olduğu tespit edilen sanığın şerit tecavüzünde bulunarak, tam kusurlu hareketi ile kazaya neden olduğunun anlaşılması karşısında, sanık hakkında bilinçli taksir hükümleri uygulanıp cezası, 5237 sayılı TCK'nın 22/3. maddesi gereğince artırılması gerekirken, yazılı şekilde ceza tayini aleyhe temyiz olmadığından bozma nedeni nedeni yapılmamıştır.
+Oluşa ve dosya içeriğine göre; kazadan önce alkol alan sanığın bu halde trafiğe çıktığı, kaza mahalline geldiğinde şerit tecavüzünde bulunarak, tam kusurlu hareketi ile, katılanların üzerinde bulunduğu, karşı yönden gelen motosiklete çarpıp olay yerinden kaçtığı, kaza nedeniyle katılanlardan birinin basit tıbbi müdahale ile iyileşecek şekilde, diğerinin ise ağır (6.) derecede kemik kırığı oluşacak şekilde yaralandıkları, kazadan yaklaşık 6 saat sonra yapılan kontrolde sanığın 1,65 promil alkollü olduğunun tespit edildiği, sanığın alınan savunmasında kazadan önce Sarayköy yolu üzerinde alkol aldığı sırada jandarma tarafından görülüp uzaklaştırılmasından sonra meydana gelen kazayı hatırlamadığını beyan ettiği olayda, mahkemece, sanığa tayin edilen cezanın dosya kapsamına ve oluşa uygun olduğu ve cezanın miktarında isabetsizlik görülmediğinden tebliğnamedeki, sanığa tayin edilen cezanın fazla olduğuna ilişkin bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanığın, fazla ceza verildiğine, cezanın ertelenmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
