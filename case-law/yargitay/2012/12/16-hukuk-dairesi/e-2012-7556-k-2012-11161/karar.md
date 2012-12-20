@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7556 E. , 2012/11161 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... ... Mahallesi çalışma alanında bulunan 130 ada 2 parsel sayılı 173,68 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmazın bahçe ve bina olarak 20 yıldan beri ... oğlu ...'ün kullanımında olduğu şerhi verilerek, bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı idare vekili, taşınmaz üzerinde bulunan yapının bir bölümünün orman sınırları içerisinde kaldığının beyanlar hanesinde gösterilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın kabulüne, taşınmazın Hazine adına tapuya kayıt ve tesciline, taşınmazın kadastro tutanağının beyanlar hanesine "Taşınmaz üzerindeki 1 katlı binanın, bilirkişi raporunda (A) harfi ile gösterilen 96,99 metrekarelik kısmı orman sınırları içinde kalmaktadır." şeklinde şerh verilmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.12.2012 gününde oybirliği ile karar verildi.
