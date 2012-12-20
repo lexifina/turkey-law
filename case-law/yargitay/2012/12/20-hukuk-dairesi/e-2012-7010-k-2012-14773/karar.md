@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/7010 E. , 2012/14773 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... Köyü 453 parsel sayılı, 22460 m² yüzölçümlü taşınmazın, davalılar adına tapuda kayıtlı olduğunu, yörede 12.02.2006 tarihinde ilk kez yapılan 21.04.2008 - 21.10.2008 tarihleri arasında ilân edilen orman kadastrosu sırasında öncesi tamamen orman olan taşınmazın kadastro komisyonu tarafından orman sayılmayarak orman alanı dışında bırakıldığını, işlemin iptali ile taşınmazın tamamının orman alanı içine alınmasını istemiştir. Mahkemece davanın kısmen kabulüne, krokide (A2) işaretli 5397,05 m² ve (A3) işaretli 775,52 m² yüzölçümlü bölümlerin orman tahdidi içine alınmasına, tapu iptali ve tescil yönünden mahkemenin görevsizliğine, karar kesinleştiğinde dosyanın ... Asliye Hukuk Mahkemesine gönderilmesine, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (B) işaretli bölümünün orman sayılmayan yerlerden olduğu, (A1) işaretli bölümün ise, 31.12.1981 tarihinden önce bilim ve ... bakımından orman niteliğini yitirdiği ve 2/B madde koşullarını taşıyan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 20.12.2012 gününde oy birliği ile karar verildi.
