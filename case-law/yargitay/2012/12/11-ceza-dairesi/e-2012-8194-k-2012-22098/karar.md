@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8194 E. , 2012/22098 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 29/02/2012 gün ve 2011/3456/12753 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 12/03/2012 gün ve KYB.2012/67287 sayılı ihbarnamesiyle;
+Ödeme şartını ihlâl suçundan sanık ... ...'ın, 2004 sayılı İcra ve İflas Kanunu'nun 340. maddesi uyarınca 3 aya kadar tazyik hapsi cezası ile cezalandırılmasına dair Soma İcra Ceza Mahkemesinin 01/04/2011 tarihli ve 2011/75 esas, 2011/292 sayılı kararını kapsayan dosyanın incelenmesinde;
+Soma İcra Müdürlüğünün 2010/2882 sayılı dosyasında alacaklı sıfatı bulunmayan ... T.A.Ş. adına sanık ... hakkındaki şikayet üzerine, icra dosyası ile ilgisi olmayan ve müşteki sıfatı bulunmayan ... T.A.Ş.'nin müşteki olarak gösterilmek sureti ile sanığın mahkumiyetine dair yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Soma İcra Ceza Mahkemesi'nin 01/04/2011 tarih ve 2011/75 esas, 2011/292 sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, bozma üzerine 5271 sayılı CMK'nun 309/4-d maddesi gereğince yeniden uygulama yapılması gerektiğinden; sanık ... Çalışlar'a, ödeme şartını ihlal eyleminden dolayı verilen tazyik hapsi cezasının çektirilmemesine, dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20.12.2012 gününde oybirliği ile karar verildi.
