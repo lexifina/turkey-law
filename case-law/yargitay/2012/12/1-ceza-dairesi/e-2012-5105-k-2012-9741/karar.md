@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2012/5105 E. , 2012/9741 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Silahla kasten yaralama
+HÜKÜM : 5237 sayılı TCK.nun 86/1-3-e, 87/1-d-son, 29, 62/1, 53/1-3, 86/2-3-e, 29, 62/1, 52/1-4, 54. maddeleri uyarınca; 2 yıl 6 ay hapis cezası, 1.800 YTL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında kasten yaralama suçlarından yapılan yargılama sonunda; sanığın mahkumiyetine dair ... 3. Ağır Ceza Mahkemesinden verilen 21.10.2008 gün ve 2007/280-2008/200 Esas-Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine, Dairemizin 13.09.2012 gün, 2010/2877 esas, 2012/6485 karar sayılı ilamı ile sanığın mağdur ...'e yönelik eylemi bakımından temyiz isteminin reddine, mağdur ...'e yönelik eylemi bakımından verilen hükmün bozulmasına karar verildiği, Dairemizin kararına karşı Yargıtay Cumhuriyet Başsavcılığının 28.09.2012 gün ve 2009/10766 sayılı yazısı ile "sanığın ölümü nedeniyle daire kararının kaldırılması, bu husus yeniden yargılamayı gerektirmediğinden düşme kararı verilmesi" istemiyle itirazda bulunulduğu;
+05.07.2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında" Yasanın 99. maddesiyle, 5271 sayılı Yasanın 308. maddesinde yapılan değişiklik ve 101. maddesiyle, 5320 sayılı Yasaya eklenen geçici 5. madde uyarınca itiraz hakkında karar verilmek üzere dosya dairemize gönderilmiş olduğu anlaşılmakkla, 5271 Sayılı Ceza Muhakemesi Kanununun 308. maddesinin, 6352 sayılı Yasanın 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığı itirazının KISMEN KABULÜNE kısmen reddine, Dairemizce mağdur ...'i kasten yaralama suçundan verilen 13/09/2012 gün, 2010/2877 esas ve 2012/6485 karar sayılı bozma kararının KALDIRILMASINA karar verildikten sonra gereği düşünüldü:
+Sanığın 24.04.2009 tarihinde öldüğü nüfus kayıt örneğinden anlaşılmakla, sanık hakkında açılan kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşmesine karar verilmesi zorunluluğu bozmayı gerektirmekle, ...'i yaralamadan kurulan hükmün (BOZULMASINA), ancak düşme kararı verilmediğinden, bu konudaki itirazla ilgili olarak bir karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 20/12/2012 gününde oybirliği ile karar verildi.
