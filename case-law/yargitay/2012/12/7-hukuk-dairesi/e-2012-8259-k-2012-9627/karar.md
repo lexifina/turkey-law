@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8259 E. , 2012/9627 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre HUMK.'nun 3156 sayılı Kanunla değişik 432/1. maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Hükmü temyiz eden davalı ... (Hazine) temsilcisine hükmün tebliğ edildiği, 17.4.2012 günü ile temyiz dilekçesinin mahkemeye verildiği, 7.5.2012 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davalı Hazine'nin temyiz isteminin HUMK.'nun 432/4. bendine göre süre yönünden reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.12.2012 gününde oybirliği ile karar verildi.
