@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/9373 E. , 2012/9628 K.
+
+"İçtihat Metni"
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+Her ne kadar mahkemece verilen önceki günlü hükmün temyiz incelemesi dairemizce yapılmış ve hüküm bozulmuş ise de,
+Başkanlar Kurulunun 26.1.2009 gün ve 1 sayılı kararı ile “orman kadastrosu kesinleşmiş olsun olmasın, orman kadastrosu ve orman rejimi dışına çıkarma ile ilgili tutanak ve haritaların uygulanmasını veya orman araştırması yapılmasını gerekli kılan, Hazine ve orman yönetiminin taraf olduğu kadastro tesbitine itiraz, tescil yada tapu iptali-tescil, tapu kayıtları üzerindeki orman ve 2-B madde şerhleri ile bu alanlardaki muhtesat ve zilyetlik şerhlerinin kaldırılması veya konulması, el atmanın önlenmesi istekleri ile ilgili olarak: kadastro, asliye ve sulh hukuk mahkemelerince verilen kararların temyiz incelemesinin 2.2.2009 tarihinden itibaren 20.Hukuk Dairesince yapılmasına” karar verilmiştir.
+Dava konusu taşınmazlardan 144 ada 22 parsel sayılı taşınmazın sınırında orman bulunduğundan ve davada Hazine de taraf olduğundan davada orman araştırması yapılması gerekmektedir.
+Davanın açıklanan bu niteliğine göre, verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (20).Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 20.12.2012 tarihinde oybirliğiyle karar verildi.
