@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7664 E. , 2012/11169 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanı içerisinde bulunan 33 ada 140 parsel sayılı 5889,60 metrekare yüzölçümündeki tarla niteliğindeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki bahçenin ... oğlu ...'ın kullanımında olduğu şerhi verilerek davalı ... adına tespit ve tescil edilmiştir. Davacı ..., beyanlar hanesindeki şerhte "..." olan isminin "..." olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde mevcut bulunan zilyetlik şerhinin iptali ile, beyanlar hanesinin bu bölümüne taşınmaz ve üzerindeki bahçenin Veli oğlu ...'ın kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.12.2012 gününde oybirliği ile karar verildi.
