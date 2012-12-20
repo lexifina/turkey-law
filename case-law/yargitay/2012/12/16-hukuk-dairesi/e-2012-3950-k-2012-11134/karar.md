@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/3950 E. , 2012/11134 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı tarafın dayanağı olan 05.07.1960 tarih 1 sıra numaralı tapu kaydı ve tespit dayanağı olan T.Sani 315 Yoklama 55 sıra numaralı tapu kayıtlarının iktisap sebebi belirtilerek, tesisinden itibaren tüm tedavüllerinin, birbirini takip eder ve okunaklı şekilde mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından getirtilerek,
+2- Bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediği araştırılarak, revizyon görmüş ise revizyon gördüğü parsellere ait tutanakların onaylı örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+3- Çekişmeli taşınmaza komşu olan 101 ada 4, 6, 17, 18 ve 108 ada 74, 80 parsel sayılı taşınmazlar ile 108 ada 80 parsel sayılı taşınmazın kuzeyinde bulunan 5 ve 7 parsel sayılı taşınmazların ada numaralarının belirlenerek bu taşınmazlara ait kadastro tutanaklarının onaylı örneklerinin, var ise tespit dayanakları olan belgelerin, dava konusu iseler düzenlenerek dosya inceleme tutanaklarının, kadastro tespiti ile oluşan tapu kayıtlarının, hükmen kesinleşmiş iseler mahkeme ilamlarının çıkartılarak dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.12.2012 gününde oybirliği ile karar verildi.
