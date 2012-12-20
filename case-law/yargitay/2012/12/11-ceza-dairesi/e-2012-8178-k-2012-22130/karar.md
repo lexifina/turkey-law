@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8178 E. , 2012/22130 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21/03/2012 gün ve 2012/4584/17141 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 03/04/2012 gün ve KYB.2012/93678 sayılı ihbarnamesiyle;
+Özel belgede sahtecilik suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda Antalya Cumhuriyet Başsavcılığınca verilen 13/05/2011 tarihli ve 2010/64687 soruşturma, 2011/16207 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine dair Manavgat Ağır Ceza Mahkemesinin 26/12/2011 tarihli ve 2011/2120 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Sahteliği iddia edilen suç konusu 01/04/1995 tarihli belge üzerindeki imzaların kime ait olduğuna dair inceleme, belge fotokopisi üzerinden yaptırılmış ise de, belge aslının Antalya 5. Asliye Hukuk Mahkemesinin 2006/518 esas sayılı dosyası içerisinde olduğu anlaşılmakla, söz konusu belge aslının mahkemesinden getirtilerek, bilirkişi incelemesi yaptırılması gerektiği gözetilmeden, itirazın bu yönden kabulü yerine, yazılı şekilde reddine kararverilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Manavgat Ağır Ceza Mahkemesinin 26/12/2011 tarihli ve 2011/2120 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, sair işlemlerin mahallinde yerine getirilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2012 gününde oybirliğiyle karar verildi.
