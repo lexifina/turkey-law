@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/6203 E. , 2012/28087 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/2, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın tek yönlü sokakta ters yönde seyredip, ters yönden kavşağa girerek kavşakta solundan gelen ve mağdurların içinde bulunduğu ticari taksi ile kavşak içinde çarpışması sonucu iki mağdurun yaralanması ile sonuçlanan olayda, bilinçli taksirin unsurlarının oluştuğunun ve cezasının 5237 sayılı TCK'nın 22/3. maddesi uyarınca artırılması gerektiğinin gözetilmemesi ve hükme esas alınan bilirkişi raporunda asli kusurlu olduğu belirtilen sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, yaralanmaların nitelikleri de nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği nazara alınmadan, tam kusurlu olarak meydana gelen kazada iki kişinin basit tıbbi müdahale ile giderilebilecek şekilde yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde alt sınırdan ceza tayini aleyhe temyiz olmadığında bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 21.12.2012 tarihinde oybirliğiyle karar verildi.
