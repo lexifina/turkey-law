@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2012/6062 E. , 2012/7574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif yönetim kurulu kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalı kooperatifin yönetim kurulu üyesi olduğunu, kefil olduğu üçüncü bir kişinin borcunu ödememesi nedeniyle, kooperatif tarafından bu borçla ilgili herhangi bir takibat yapılmadan ve kendisine de bir ihtarda bulunulmadan yönetim kurulu üyeliğinin sona erdirildiğini ileri sürerek, üyeliğinin sona erdirilmesine ilişkin kooperatif yönetim kurulu kararının iptalini talep ve dava etmiştir.
+Davalı vekili, davacının kefil olduğu borcun zamanında ödenmemesi nedeniyle kooperatifin davacıyı takibe aldığı tarihten itibaren 30 gün içerisinde borç ödenmediğinden davacının yönetim kurulu üyeliğinin sona erdirildiğini, buradaki takipten maksadın icra takibi olmayıp kooperatif bünyesinde başlatılan takip olduğunu, esas itibariyle davacının yönetim kurulu üyesi olması nedeniyle borcun ödenmediği hususunda da bilgi sahibi olduğunu, öte yandan yönetim kurulunun ancak üyelikten ihraç kararlarının iptalinin mümkün olduğunu, yönetim kurulunun bunun dışındaki kararlarının iptaline olanak sağlayan bir hüküm bulunmadığını, kooperatif genel kurulu yapılarak yeni yönetim kurulu üyelerinin de seçildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve dosya kapsamına göre, davalı kooperatif tarafından davacı hakkında icra takibi başlatılmadığı gibi kefil olduğu bu borcu ödemesi konusunda herhangi bir ihtar da yapılmadığı gerekçesiyle, davanın kabulü ile davacının, yönetim kurulu üyeliğinin sona erdirilmesine ilişkin davalı kooperatif yönetim kurulu kararının iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 21.12.2012 tarihinde oybirliğiyle karar verildi.
