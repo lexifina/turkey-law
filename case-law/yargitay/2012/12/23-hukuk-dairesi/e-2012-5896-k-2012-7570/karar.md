@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2012/5896 E. , 2012/7570 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili kooperatifin üyesi olan davalının, 225,00 TL aidat ve aylık %7 oranı üzerinden hesaplanan 4.104,33 TL işlemiş faiz olmak üzere toplam 4.329,33 TL borcunu ödememesi üzerine, bu meblağın tahsili amacıyla aleyhinde başlatılan icra takibine haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalıya, dava dilekçesi tebliğ edilmemiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre, yargılama esnasında, icra takibine konu asıl alacak ve işlemiş faiz borcu ödendiğinden davanın konusuz kaldığı gerekçesiyle, davanın kabulü ile itiraz hakkında karar verilmesine yer olmadığına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava, kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Ülkemizin de tarafı olduğu ve Anayasa'nın 90'ncı maddesi gereği iç hukukun bir parçası olan Avrupa İnsan Hakları Sözleşmesi'nin 6'ncı, 1982 Anayasası'nın 36'ncı maddesinde adil yargılanma hakkına yer verilmiştir. Dava tarihinde yürürlükte bulunan 1086 sayılı HUMK'nın 73'ncü maddesi "Kanunun gösterdiği istisnalar haricinde hakim her iki tarafı istima veyahut iddia ve müdafaalarını beyan etmeleri için kanuni şekillere tevfikan davet etmedikçe hükmünü veremez" yasal kuralı içermektedir. 6100 sayılı HMK'nın 27'nci maddesinde ise adil yargılanma hakkının en önemli unsuru olarak hukuki dinlenilme hakkı düzenlenmiş olup, bu hak yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini, kararların somut, açık olarak gerekçelendirilmesini içermektedir.
+Mahkemece, davalının icra takip dosyasındaki vekiline çıkarılan tebligatın, vekil tarafından bu dosya için vekaleti bulunmadığı gerekçesiyle iade edilmesinden sonra davalı asıla tebligat yapılmadan, varsa delilleri toplanıp, savunması değerlendirilmeden yokluğunda duruşma yapılarak hüküm tesisi, anılan düzenlemelerin öngördüğü adil yargılanma ve savunma hakkının kısıtlanması sonucunu doğurduğundan, doğru görülmemiştir.
+2- Bozma nedenine göre, davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 21.12.2012 tarihinde oybirliğiyle karar verildi.
