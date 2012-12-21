@@ -1,0 +1,19 @@
+9. Hukuk Dairesi 2012/8976 E. , 2012/43610 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı, ücret alacağı, ikramiye alacağı ile ilave tediye fark alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, davalı bakanlık emrinde çalıştığını, 11. 12. 13. ve 14. dönem Toplu İş Sözleşmelerinin tarafı olan Türkiye Orman İşçileri Sendikası üyesi olduğunu 31.12.2004 tarihinde sona eren toplu iş sözleşmesinin ardından yeni bir sözleşme imzalanmadığını, anılan sözleşmelerde ücret artışı hükümlerinin ücretine tam yansıtılmadığını, 31.12.2004 tarihinden sonraki dönemde ise ücret artışının geç ve eksik uygulandığını beyanla, ücret, ilave tediye ve ikramiye fark alacaklarının tahsilini talep etmiştir.
+Davalı işveren, alacakların zamanaşımına uğradığını toplu iş sözleşmelerinin 40. maddesine uygun olarak yevmiye tespitlerinin yapılarak ücretlerine yansıtıldığını belirterek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, istek konusu dönemde eksik ödeme yapıldığının bilirkişi raporu ile belirlendiği gerekçesiyle davaya konu taleplerin kabulüne karar verilmiştir.
+Kararı yasal süresi içinde davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Hükme esas alınan bilirkişi hesap raporunda 31.12.2004 tarihinde toplu iş sözleşmesinin süresinin sona ediği ve yenisinin imzalanmadığı belirtilmiş olup, çerçeve protokollerine göre hesaplama yapıldığı açıklanmıştır.
+Davacının üyesi bulunduğu sendikanın yetkisine dair sorunlar sebebiyle toplu iş sözleşmesinin imzalanmasının gecikmesine bağlı olarak işçilerin daha fazla mağdur olmaması için işverence idari nitelikte genelgeler çıkarılmış ve Kamu Toplu İş Sözleşmeleri Çerçeve Protokollerinin ileriye dönük olarak uygulanmasına dair kararlar verilmiştir. Bu şekilde ilerde imzalanabilecek olan toplu iş sözleşmesi bakımından kazanılmış hak oluşturmamak üzere genelgelerde belirtilen tarihlerden itibaren Kamu Toplu İş Sözleşmeleri Çerçeve Protokollerinin uygulanması yoluna gidilmiştir. Konu, temyize gelen aynı mahiyetteki dosyalar sebebiyle Dairemizce daha önce de incelenmiş ve çerçeve protokollerinin, işverence çıkarılan genelgelerde belirlendiği üzere ileriye dönük olarak uygulanması esası benimsenmiştir ( Yargıtay 9.HD. 6.10.2009 gün 2009 9135 E, 2009/ 25976 K ve Yargıtay 9.HD. 18.5.2010 gün 2010/ 17087 E, 2010/ 13864 K). Hükme esas alınan bilirkişi raporunda 2005 yılı çerçeve protokollünün 01.01.2005 ve 2007 yılı çerçeve protokolünün de 01.01.2007 tarihlerinden itibaren uygulandığı izlenimi edinilmektedir. Zira 01.01.2005 ve 01.01.2007 tarihlerinde % 10 oranında ücret artışlarına gidilmiştir. Mahkemece bilirkişiden denetime elverişli hesap raporu alınmalı ve çerçeve protokolleri ileriye dönük olarak uygulanmak suretiyle sonucuna göre bir karar verilmelidir.
+3- Mahkemece hüküm fıkrasında infazda tereddüt oluşturacak şekilde kabul edilen alacakların faiz başlangıçlarının açıkça gösterilmemesi, bilirkişi raporunda belirtilen tarihlerden söz edilerek infaza elverişsiz şekilde karar verilmesi de hatalıdır. Ayrıca 31.12.2004 sonrasında doğan ve toplu iş sözleşmesine dayanamayan alacaklar bakımından en yüksek işletme kredisi faizine karar verilmesi de doğru değildir. 31.12.2004 tarihinden sonra doğan ücret ve ikramiye alacakları bakımından 4857 sayılı İş Kanunu’nun 34. maddesi gereği bankalarca mevduata uygulanan en yüksek faize karar verilmelidir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, 21.12.2012 tarihinde oybirliğiyle karar verildi.
