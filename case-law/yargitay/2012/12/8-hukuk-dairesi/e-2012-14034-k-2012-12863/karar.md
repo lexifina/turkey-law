@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2012/14034 E. , 2012/12863 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+
+Davalı ... vekili, vekil edeninin uzun süreden beri ... ... İlçesinde yaşadığını ve ikamet ettiğini, davacı kardeşi ... tarafından bu durumun bilindiğini, dava dilekçesinin Bahçedere Köyü / ... adresine tebliğ edildiğini, tebligatın vekil edenine yapılmadığını, onun adına köy azasına yapıldığını, usulsüz olduğunu, savunma hakkının kısıtlandığını, geçici olarak ...’e geldiğinde durumu ağabeyinden öğrendiğini, mahkemeye gittiğini ve mahkeme kaleminde kararın vekil edenine tebliğ edildiğini açıklayarak hükmün temyizen bozulmasını istemiştir.
+Dairemizce 24.05.2010 tarih 2010/294 Esas - 2734 Karar ... ilam ile “Açıklanan bu durum karşısında davalı ...’in hangi tarihten itibaren ...’de ikamet ettiği, daimi veya geçici olarak ikamet edip etmediği konusunda bağlı olduğu mahalle muhtarından alınacak buna ilişkin belgenin dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemesine GÖNDERİLMESİNE” karar verildiği halde davalının ikamet adresi olduğunu bildirdiği Osman Kaya Bulvarı No:238 Yeni Mah. ... adresindeki bağlı olduğu mahalle muhtarlığından belge alınmadan geri çevirme kararının gereği yerine getirilmeyip, sadece bildirilen adrese gidilerek, komşudan davalının bu adreste oturup oturmadığına dair araştırma yapılıp, mahalle bekçisi ve polis memuru tarafından 02.11.2012 tarihli tutanak tutulmak suretiyle dosyanın temyiz incelemesi için geri gönderildiği anlaşılmakla; bu kez Dairenin yukarıda açıklanan geri çevirme kararının gereğinin yerine getirilip, bahse konu belgenin dosya arasına konulması, bu durumun yerel mahkeme hakimi nezaretinde denetlenmesi ve ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemesine İADESİNE, 21.12.2012 tarihinde oybirliğiyle karar verildi.
