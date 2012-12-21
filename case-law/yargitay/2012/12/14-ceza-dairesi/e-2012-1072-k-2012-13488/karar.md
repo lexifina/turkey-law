@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1072 E. , 2012/13488 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmadan evlenmenin dinsel tören yapma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Mutki Sulh Ceza Mahkemesinden verilen 10.02.2009 gün ve 2008/71 Esas, 2009/14 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında hükmolunan cezanın miktarı ve türüne göre, 5219 sayılı Kanunun 3-B madde ile değişik 1412 sayılı CMUK.nın 305/1. maddesi gereğince temyizi mümkün olmadığından, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 21.12.2012 tarihinde oybirliğiyle karar verildi.
