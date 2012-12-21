@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14984 E. , 2012/13502 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 9. Asliye Ceza Mahkemesinden verilen 06.03.2008 gün ve 2008/134 Esas, 2008/205 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Temyiz dilekçesinin içeriğine göre sadece mahkûmiyet kararının temyiz edilmesine, iddianamedeki sevke, hükmün içeriğine ve Yargıtay Kanunun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2012 tarihinde oybirliğiyle karar verildi.
