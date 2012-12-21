@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12436 E. , 2012/22191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın, Rusya Federasyonundan verilmiş görünen sahte sürücü belgesini Çorum Trafik Tescil Şube Müdürlüğü'ne ibraz ederek Türkiye Cumhuriyeti sürücü belgesi alması şeklinde gerçekleşen olayda, sanığın aşamalarda Rusya'da bulunduğu dönem içerisinde çalıştığı yerdeki Rus işçilerin kendisinden gerekli belgeleri alarak bir müddet sonra suça konu ehliyeti verdiklerini, belgenin sahte olduğunu bilmediğini savunması; emniyet görevlilerince bu şekilde yoğun talep gelmesi üzerine durumdan şüphelenilerek İçişleri Bakanlığı'nın 16.12.2004 tarih ve 155 sayılı genelgesi uyarınca belgenin teyit amaçlı Moskova Büyükelçiliği'ne sorulduğunda ibraz edilen sürücü belgesinin sahte olduğunun tespit edilmesi ve bu belgeye dayanılarak verilen Türkiye Cumhuriyeti sürücü belgesinin de sahte olduğunun anlaşılması karşısında; sürücü belgesinin verildiği tarihte bu tür belgelerin mutaden mi yoksa şüphe üzerine mi ilgili yerlerden araştırıldığı hususu sorulduktan sonra, mutad olduğunun belirlenmesi halinde aldatma yeteneğinin bulunmayacağı, mutad olmaması halinde ise tüm unsurları itibariyle oluşan suçtan mahkumiyetine karar verilmesi gerektiği gözetilmeden sanığın hayatın olağan akışına uygun düşmeyen savunmasına itibar edilerek yasal ve yeterli olmayan gerekçeyle beraat hükmü kurulması,
+Yasaya aykırı katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 21.12.2012 gününde oybirliği ile karar verildi.
