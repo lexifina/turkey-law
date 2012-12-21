@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/14908 E. , 2012/26560 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Metal Plastik San.Tic.Ltd.Şti. adına Av. ... arasındaki dava hakkında Bakırköy 1. İş Mahkemesinden verilen 30.06.2011 günlü ve 3/530 sayılı hükmün, tarafların avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu sigorta yardımlarının yapıldığı sigortalıya ilişkin gelir bağlama kararı dosyada bulunamamış olup; Mahkemece, gelir bağlama kararı davacı Kurum’dan celbedilip, dosya içine konulduktan; kontrol kaydının bulunduğunun anlaşılması durumunda, kontrol sonucu sorulmalı; kontrol sonucu çalışma gücü kaybı oranında değişiklik olduğunun görülmesi durumunda, sigortalıya bağlanan gelirin ilk peşin değeri, çalışma gücü kaybı oranındaki değişikliğin azalma-artma- başlangıçtan itibaren değişme durumlarına göre bildirilmesi Kurum’dan istenilerek, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 21.12.2012 gününde oybirliğiyle karar verildi.
