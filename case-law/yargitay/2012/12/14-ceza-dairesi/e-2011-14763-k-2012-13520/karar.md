@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14763 E. , 2012/13520 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan beraatine dair Dinar Asliye Ceza Mahkemesinden verilen 15.02.2007 gün ve 2006/719 Esas, 2007/76 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre sanığın atılı suçu işlediğine dair yasal ve yeterli delil bulunmadığı gözetilerek CMK.nın 223/2-e maddesi uyarınca beraat kararı verilmesi gerekirken, mahkemece sanığın eyleminde hukuka uygunluk nedenlerinin bulunduğu gerekçesiyle CMK.nın 223/2-d maddesi uyarınca beraat kararı verilmiş ise de, netice itibarıyla sonuca etkili olmadığından katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
