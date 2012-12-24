@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/4921 E. , 2012/28242 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin bir nedene dayanmayan, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu da nazara alınarak, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeksizin, kaza tespit tutanağı ve bilirkişi raporlarına göre, olay sırasında dikkatsizliği, tedbirsizliği ve kurallara aykırı hareketi ile tali kusurlu olduğu tespit edilen sanık hakkında adalet ve hakkaniyet kuralları uyarınca makul bir cezaya hükmedilmesi gerektiği gözetilmeden 5237 sayılı TCK'nın 61. maddesine aykırı olarak alt sınırdan uzaklaşılarak temel cezanın tayini,
+Kabule göre de;
+5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ile suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; tali kusurlu sanığın, sabıkasının bulunmadığı, duruşmadaki iyi hali lehine değerlendirilerek cezasından 5237 sayılı TCK'nın 62. maddesi gereğince indirim yapıldığı halde, ehliyetsiz araç kullanması ve zararı gidermediği şeklinde yasal olmayan gerekçe ile sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmemesine karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
