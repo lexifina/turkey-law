@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/13473 E. , 2012/46180 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+HÜKÜM : Ortadan kaldırma, beraat, mahkumiyet, karar verilmesine yer olmadığına
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında dolandırıcılık ve özel belgede sahtecilik suçlarından kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında dolandırıcılık ve özel belgede sahtecilik suçlarından zamanaşımı nedeniyle kamu davasının düşürülmesine karar verilmesi gerekirken yazılı şekilde ortadan kaldırılmasına karar verilmesi bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak; bu aykırılığın aynı kanunun 322.maddesi gereğince düzeltilmesi mümkün bulunduğundan, aynı yasanın CMUK 322.maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından "ortadan kaldırılmasına" bölümünün çıkarılıp yerine " 5271 sayılı CMK' nın 223/8 maddesi gereğince DÜŞMESİNE" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkında bilişim sistemini kullanarak menfaat temin etmek suçundan, sanıklar ..., ..., ..., ... Ildır, ..., ..., ... hakkında dolandırıcılık, özel belgede sahtecilik ve bilişim sistemini kullanarak menfaat temin etmek suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+2004 yılı olan suç tarihlerinden temyiz inceleme gününe kadar 765 sayılı TCK’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’ un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’un 223/8. maddesi gereğince sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 24.12.2012 tarihinde oybirliğiyle karar verildi
