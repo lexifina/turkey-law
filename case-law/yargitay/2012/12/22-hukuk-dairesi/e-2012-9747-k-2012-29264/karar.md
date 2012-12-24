@@ -1,0 +1,22 @@
+(Kapatılan)22. Hukuk Dairesi 2012/9747 E. , 2012/29264 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA : Davacı, bakiye, kıdem, ihbar tazminatı, fazla çalışma, ulusal ... ve genel tatil, hafta tatili ile yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, taraflar arasındaki ... sözleşmesinin davalı işverence geçerli sebebe dayanmaksızın feshedildiğini belirterek bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, ... sözleşmesinin ihbar süresi tanınmak suretiyle geçerli sebeple feshedildiğini ve davacının tüm hak ettiği alacaklarının kendisine ödendiğini beyanla davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık davacının aldığı ücret noktasında toplanmaktadır.
+Hak edilen alacakların hesabında işçinin gerçek ücretin tespiti gereklidir. İşçinin kıdemi, meslek unvanı, fiilen yaptığı ..., işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı ... bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davacı vekili davacının 2.600,00 TL ücretle çalıştığını, bu ücretin 1.700,00 TL'sinin davacının hesabına, 900,00 TL'sinin ise davacının eski eşinin hesabına yatırıldığını iddia etmiştir. Davalı taraf davacının ücretinin 1.271,00 TL olduğunu savunmuştur. Karara esas alınan bilirkişi raporunda davacı hakkında düzenlenen bordrolar ve
+düzenli olarak davacının eski eşinin hesabına ödenen tutar birlikte değerlendirilerek davacının 2.600,00 TL ücretle çalıştığı kabul edilerek alacak kalemleri hesaplanmıştır. Dosya kapsamına göre ücretin tespitinde davacının eski eşinin hesabına yatırılan tutarların ücretin tespitinde esas alınması gerekip gerekmediği hususunda tereddüt oluşmaktadır. Özellikle davacının eski eşinin hesabına ücret yatıran şahsın davalı üniversite ile ilgisi bulunup bulunmadığı, ödemenin ne amaçla yapıldığı, davalı üniversite vakıf üniversitesi olmakla vakıfça anılan işleme ve davacının ücret ödemesine dair alınmış bir karar olup olmadığı anlaşılamamaktadır. Bu sebeple sıralanan noktalardaki çelişkilerin giderilmesi bakımından gerekli araştırmalar yapılmalı, eğer gerekirse söz konusu ödemeyi gerçekleştiren şahsın beyanı alınmalı ve sonuca göre davacının aldığı ücret çekişmeye yer vermeyecek şekilde tespit edilmeli iken eksik inceleme ile karar verilmesi isabetsizdir.
+3-Davacıya fesih öncesi kanunda öngörülen ihbar süresinin tanınıp tanınmadığı çekişme konusudur.
+Mahkemece ihbar süresine uyularak sözleşmenin feshedilmesi sebebiyle davacının ihbar tazminatına hak kazanamayacağı değerlendirilmiştir. Dosya kapsamnına göre 02.09.2010 tarihinde tebliğe çıkartılan fesih bildiriminde sözleşmenin 28.10.2010 tarihinde feshedileceğinin bildirilmiş olduğu, bildirimle ilgili tebligatın ....09.2010 tarihinde davacının adreste tanınmadığından bahisle iade edildiği anlaşılmaktadır. Bu tespitlere göre davacının eğer işverene yeni adresini bildirmediği kabul edilse dahi davacının en erken fesih bildirminden ....09.2010 tarihinde haberdar olması söz konusu olabilecektir. Davacının kıdemine göre ihbar süresi sekiz hafta olup ....09.2010 tarihi ile sözleşmesinin feshedileceğinin bildirildiği 28.10.2010 tarihleri arasındaki zaman aralığı sekiz haftalık ihbar süresinin karşılamamaktadır. Davacının ihbar tazminatı isteğinin reddine karar verilmesi de hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 24.12.2012 tarihinde oybirliğiyle karar verildi.
