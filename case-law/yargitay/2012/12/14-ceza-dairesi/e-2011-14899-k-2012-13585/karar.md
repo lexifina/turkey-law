@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/14899 E. , 2012/13585 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... ile kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçundan sanık ...'ın yapılan yargılamaları sonunda; sanık ...'ın 02.04.2006 tarihinde ölmesi nedeni ile davanın düşmesine ve sanık ...'ın cebir suçundan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 05.12.2006 gün ve 2005/324 Esas, 2006/418 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesine gelince;
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305 ve 5237 sayılı TCK.nın 50/5. maddeleri gereğince sanık hakkında tayin olunan 120 TL adlî para cezası türü, miktarı ve verildiği tarihe göre, kesin nitelikte olup temyizi mümkün bulunmadığından, sanık müdafii ve katılan vekilinin temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE,
+Sanık Öner hakkında kurulan düşme hükmünün incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen düşme hükmü usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
