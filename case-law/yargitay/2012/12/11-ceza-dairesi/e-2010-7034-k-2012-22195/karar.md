@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/7034 E. , 2012/22195 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 62, 53/1-a,b,d,e maddeleri gereğince; 1 yıl 8 ay hapis cezası ve yasada sayılı haklardan yoksun bırakılmasına, hükmolunan cezanın mükerrirlere özgü infaz rjimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına.
+
+Samsun Kriminal Laboratuarı tarafından düzenlenen ekspertiz raporunda; suça konu nüfus cüzdanının iğfal kabiliyetinin olduğunun belirtilmesi yine heyetimizce yapılan gözlemde dosyada aslı bulunan nüfus cüzdanının aldatma yeteneğinin bulunduğunun tespit edilmesi karşısında tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Daha önce kasıtlı suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan Delice Sulh Ceza Mahkemesi' nin 2006/26 Esas 2007/6 Karar sayılı ilamının suç tarihinde sonra 12.04.2007 tarihinde kesinleşmesi, Çorum 1. Sulh Ceza Mahkemesi' nin 2006/816 Esas ve 2007/261 Karar sayılı ilamında ise doğrudan hükmedilen 1.000 TL adli para cezasının 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 305/1-son maddesi uyarınca kesin olması karşısında, sanık hakkında tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.12.2012 gününde oybirliğiyle karar verildi.
