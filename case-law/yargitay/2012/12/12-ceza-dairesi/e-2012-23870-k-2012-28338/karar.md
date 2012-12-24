@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/23870 E. , 2012/28338 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın Reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacı vekili tarafından davaya dayanak gösterilen Batman Ağır Ceza Mahkemesinin 10/08/2010 tarih 2010/183 esas, 2010/212 sayılı kararının sanık müdafinin yüzüne karşı verildiği, davacı yönünden kararın 08/09/2010 tarihinde kesinleştirildiği ve dosyada kesinleşen kararın davacıya tebliğ edildiğine ilişkin bir bilginin bulunmadığının anlaşılması karşısında, 5271 sayılı CMK'nın 142/1. maddesinde karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her hâlde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabilir'' şeklindeki düzenleme nedeniyle beraat kararının kesinleşmesi yeterli olmayıp, hükmün kesinleştiğini belirten meşruhatla birlikte bizzat sanığa bildirilmesi gerekli olup, tazminat istemine esas ceza dava dosyasında bu yönde yapılmış bir tebliğin bulunmaması nedeniyle davacı vekili tarafından 19.01.2011 tarihinde dava dilekçesi verilerek beraat kararının kesinleşme tarihinden itibaren yasal bir yıllık sürede dava açtığının anlaşılması karşısında, yargılamaya devamla 5271 sayılı CMK'nın 141/1 ve devamı maddelerinde öngörülen diğer şartların varlığı halinde davanın kabulü yerine yazılı gerekçe ile reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
