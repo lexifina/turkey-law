@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/7036 E. , 2012/22197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 43, 62, 53/1-a,b,d,e maddeleri gereğince; 2 yıl 1 ay hapis cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+Suça konu sürücü belgesinin delil olarak dosyada saklanmasına.
+
+1-Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğundan, suça konu sürücü belgesi ve ticari taşıt kullanma belgelerinin celp edilerek incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde asıllarının dosya içine konulması gerektiği gözetilmeden ve iğfal kabiliyetinin ne şekilde oluştuğu da kararda tartışılıp değerlendirilmeden yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, suça konu sahte sürücü belgesi ve ticari taşıt kullanma belgesinin ele geçirilmesi eyleminde, belgelerin farklı tarihlerde yapıldığına dair kesin delil bulunmayıp, TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı ancak belge sayısının 5237 sayılı TCK.nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, yazılı şekilde suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK.nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 24.12.2012 gününde oybirliğiyle karar verildi.
