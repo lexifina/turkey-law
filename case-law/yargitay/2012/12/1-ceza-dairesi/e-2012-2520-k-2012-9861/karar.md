@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/2520 E. , 2012/9861 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, 6136 sayılı Yasaya aykırılık.
+HÜKÜM : TCY.nın 81, 35, 53.maddeleri uyarıca 7 yıl 6 ay hapis cezası; TCY.nın 86/2, 86/3-e, 62, 53. maddeleri uyarınca 5 ay hapis cezası; 6136 sayılı Yasanın 13/1, TCY.nın 62, 52, 53. maddeleri uyarınca 10 ay hapis ve 500.TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...'nin, mağdur ...'ı tabanca ile altı yerinden yaralayarak yaşamını tehlikeye düşürdüğü olayda, 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35. maddesi ile uygulama yapılırken, meydana gelen tehlike ve zararın ağırlığı birlikte dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayini yerine 9 yıl hapis cezası verilerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'nin mağdur ...'ı kasten öldürmeye teşebbüs, mağdur ...'yi kasten yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin nitelıği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme ve eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, CMUK.nun 322 maddesinin tanıdığı yetkiye dayanılarak; sanık hakkında mağdur ...'ı öldürmeye teşebbüs suçundan verilen hükümde takdiri indirim nedeniyle cezada indirim yapılması sırasında uygulama maddesi belirtilmediğinden, "5237 sayılı TCK.nun 62. maddesi uyarınca" ibaresinin ilgili bölüme eklenmesine karar verilmek suretiyle DÜZELTİLEN bu hüküm ile diğer hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanığa verilen ceza miktarları ile tutuklu kaldığı süre dikkate alınarak sanık ve müdafiinin tahliye taleplerinin reddine, 24/12/2012 gününde oybirliği ile karar verildi.
