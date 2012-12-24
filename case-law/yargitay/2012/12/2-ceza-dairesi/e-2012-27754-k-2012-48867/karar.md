@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/27754 E. , 2012/48867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına, verilen cezanın tüm sonuçlarıyla ortadan kaldırılmasına
+
+Dosya incelenerek gereği düşünüldü:
+Sanığa atılı elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev'i itibariyle 765 Sayılı TCK'nın 102/4. ve 104/2 maddelerine göre 7 yıl 6 aylık kesintili zamanaşımı süresine tabi olduğu, suç tarihi olan 05.10.2004 tarihinde başlayan zamanaşımı süresinin sanık hakkında hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 12.06.2012 tarihinde durduğu, Mahkemenin “02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanun uyarınca hükümlü hakkında yeniden değerlendirme yapılması gerektiğinden bahisle dosyayı resen ele aldığı 20.09.2012 tarihinde zamanaşımı süresinin yeniden işlemeye başladığı, böylelikle sanığa atılı elektrik enerjisi hırsızlığı suçunun gerektirdiği cezanın miktar ve nev'i itibariyle tabi olduğu 765 Sayılı TCK'nın 102/4 ve 104/2 maddelerine göre hesaplanan 7 yıl 6 aylık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 Sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 sayılı CYY'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 24.12.2012 tarihinde oybirliğiyle karar verildi.
