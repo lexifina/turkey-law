@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2012/17291 E. , 2012/19878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Vd. aleyhine 19/01/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/04/2012 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalı ... Holding A.Ş. vekili duruşmasız olarak incelenmesi de davalı ... ile davacı vekilleri tarafından istenilmekle süresinde olduğu anlaşılan davalıların temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davacının temyizi yönünden, davacı HUMK'nun 432/1. maddesinde yazılı onbeş günlük ve 427/4. ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra kararı temyiz ettiğine göre temyiz dilekçesi reddedilmelidir.
+2-Davalıların temyizi yönündün, dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekir.
+SONUÇ : Yukarıda (1) sayılı bentte gösterilen nedenlerle davacının temyiz dilekçesinin reddine; (2) sayılı bentte gösterilen nedenlerle davalıların temyiz itirazlarının reddiyle kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 24/12/2012 gününde oybirliğiyle karar verildi.
