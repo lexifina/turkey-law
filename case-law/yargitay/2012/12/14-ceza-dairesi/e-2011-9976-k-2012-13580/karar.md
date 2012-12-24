@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/9976 E. , 2012/13580 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Ulubey (Ordu) Asliye Ceza Mahkemesinden verilen 26.02.2009 gün ve 2007/33 Esas 2009/11 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 2011/6671 Esas sayılı dosyasının mağduru aynı olup her iki dosya arasında hukuki, şahsi ve fiili bağlantı olduğundan dosyalar 24.12.2012 tarihinde birlikte incelenerek karara bağlanmıştır.
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanunuygun olduğundan, yerinde görülmeyen katılan vekili ve O Yer Cumhuriyet Savcısının temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
