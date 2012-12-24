@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14682 E. , 2012/13518 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'nın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Kastamonu Ağır Ceza Mahkemesinden verilen 07.10.2008 gün ve 2007/54 Esas, 2008/287 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.12.2012 tarihinde oybirliğiyle karar verildi.
