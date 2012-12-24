@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14832 E. , 2012/13573 K.
+
+"İçtihat Metni"Evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutmak suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Gerede Sulh Ceza Mahkemesinden verilen 18.04.2011 gün ve 2010/73 Esas, 2011/80 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısı, CMUK.nın 310. maddesinin 3. fıkrasında öngörülen ve tefhimden başlayan bir aylık süreden sonra 27.06.2011 havale tarihli dilekçeyle hükümleri temyiz ettiğinden, süresi içinde yapılmayan temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 24.12.2012 tarihinde oybirliğiyle karar verildi.
