@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/26743 E. , 2012/48955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+Dosya incelenerek gereği düşünüldü:
+Hükümlü hakkında elektrik enerjisi hırsızlığı suçundan kurulan 25.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına dair karardan sonra,hükümlünün deneme süresi içinde yeniden suç işlediğinden bahisle Tokat 1. Sulh Ceza Mahkemesinin ihbarı üzerine mahkemece dosya üzerinden verilen 26.07.2012 tarihli kararın katılan vekili tarafından temyiz edildiği belirlenerek yapılan incelemede;
+29/06/2007 günlü mahkumiyet kararı sanık müdafii tarafından temyiz edilmesi ve verilen kararın kesin olması nedeniyle temyiz isteminin reddine karar verildi, bu itibarla ayrıntısı Yargıtay Ceza Genel Kurulu'nun 17.05.2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01 Haziran 2005 tarihinden sonra gerçekleştirilen yasa değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Yasanın 9. maddesine göre değil, 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun' un 98 ilâ 101. maddelerine göre belirlenmesi gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise 5275 sayılı Yasanın 101/3. fıkrası uyarınca itiraz yasa yolu olduğu, bu kararların temyizi mümkün olmadığından, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, katılan vekilinin dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 24/12/2012 tarihinde oybirliğiyle karar verildi.
