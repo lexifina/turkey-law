@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7865 E. , 2012/11329 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında ... (...) Mahallesi çalışma alanında ve ... Köyü Cami Vakfı adına tapuda kayıtlı bulunan eski 590 parsel sayılı 3930 metrekare yüzölçümündeki taşınmaz, 6927 ada 14 parsel numarasıyla ve 3627.66 metrekare, orta malı vasfıyla sınırlandırılan eski 589 parsel sayılı 118200 metrekare yüzölçümündeki taşınmaz, 6927 ada 11 parsel numarasıyla ve 121792.57 metrekare olarak tespit edilmiştir. Davacı ... İdaresi, 6927 ada 14 sayılı parseldeki yüzölçümündeki azalmanın komşu 6927 ada 11 sayılı parsel kaynaklandığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 6927 ada 11 ve 14 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.12.2012 gününde oybirliği ile karar verildi.
