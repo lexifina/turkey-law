@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/13014 E. , 2012/22216 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 53/1-3. maddeleri uyarınca 2 Yıl Hapis Cezası
+
+Sanık müdafiinin yasal şartları oluşmayan duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Suç tarihinden önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle hakkında 5271 sayılı CMK'nun 231/5. maddesinin uygulanma koşulları bulunmayan sanık hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Suça konu senedin dosya içerisinde bulunan fotokopisine göre, Türk Ticaret Kanununun 688/6. maddesi hükmü uyarınca, senette bulunması zorunlu olan 'tanzim yeri'ni ihtiva etmediği, borçlu isminin altında yazılı olan 'Fuzuli Cad. Coşkun Ap. Kat 2/4' ibarelerinin, tanzim yerini gösterecek nitelik ve açıklıkta olmadığı, bu itibarla suça konu senedin özel belge niteliğinde olduğu ve sanığa yüklenen eylemin 'özel belgede sahtecilik' suçuna uyduğu gözetilmeden suç vasfının tayininde hataya düşülerek yazılı şekilde 'resmi belgede sahtecilik' suçundan hüküm kurulması,
+2-Sahte özel belgenin kullanılması eyleminin 'özel belgede sahtecilik' suçunun unsuru olduğu ve belgenin kullanılmasıyla suçun oluşacağı cihetle, somut olayda senedin icra takibine konulduğu tarihin suç tarihi olduğu ve bu tarihe göre dava zamanaşımının gerçekleşip gerçekleşmediği hususunda yapılacak denetime olanak sağlaması bakımından, ilgili icra dairesinden suça konu senedin hangi tarihte icra takibine konulduğu hususunun sorularak suç tarihinin tespiti ile sonucuna göre hukuki durumun belirlenmesi gerektiğinin düşünülmemesi,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 24.12.2012 gününde oybirliğiyle karar verildi.
