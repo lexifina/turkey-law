@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2012/6933 E. , 2012/8026 K.
+
+"İçtihat Metni"Davacı ... Soysal Yardımlaşma ve Dayanışma Genel Müdürlüğü ile davalılar ... vs. arasındaki davadan dolayı ... Sulh Hukuk Hakimliğince verilen 08.02.2011 gün ve 2009/221-2011/166 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Mahkeme kararı birleşen davanın davalısı ...’ün işyeri adresi olan “... ve İskân Müdürlüğü Merkez/...” adresine gönderilmiş, adı geçenin emeklilik nedeniyle kurumdan ayrılması üzerine bu defa tespit edilen yeni adresi “... Mahallesi ... Sokak Alp Apartmanı Daire:7 ...” adresine sevk edilmiş, bu adreste eşi ... “Adı geçen kişi eşim olup buradan ayrıldı, yeni adresini bilmiyorum” şeklindeki imzasız beyanı, mahalle muhtarı ...’nın da “Muhatap mahallemizden naklini almadan ayrılmıştır” şeklindeki kaşeli-imzalı beyanı üzerine tebliğ edilmeksizin merciine iade edilmiştir.
+Bu defa gerekçeli karar ile davacı vekilinin temyiz dilekçesi 7201 Sayılı Tebligat Kanunu’nun 35. maddesine göre tebligat yapılmak üzere adı geçen davalının işyeri adresi olan “... ve İskân Müdürlüğü Merkez/...” adresine gönderilmiş, 13.06.2012 tarihinde bu adreste anılan Kanun’un 35. maddesine göre tebliğ edilmiştir.
+Gösterilen bir adreste 7201 Sayılı Tebligat Kanunu’nun 35. maddesine göre tebligat yapılabilmesi için daha önce bu adreste usulüne uygun şekilde bir tebliğ yapılmış olması, değişen yeni adresin bildirilmemiş olması, adres kayıt sisteminde de yerleşim yeri adresinin tespit edilememesi gerekir.
+Dosya kapsamından birleşen dosya davalısı ...’e daha önce “... ve İskân Müdürlüğü Merkez/...” adresinde usulüne uygun bir tebligat yapılmadığı gibi adı geçenin adres kayıt sistemindeki yerleşim yeri adresinin tespit edilemediği de belirlenmemiştir. Bu nedenle adı geçen davalıya Tebligat Kanunu’nun 35. maddesine göre yapılan tebligat usulsüz ve geçersizdir.
+O halde mahkemece;
+1-Adı geçen davalının adres kayıt sistemindeki yerleşim yeri araştırılarak mahkeme kararı ve davacı vekilinin temyiz dilekçesinin bu adreste usulüne uygun olarak tebliğ edilmesi,
+2-Adres kayıt sistemindeki adresin tespit edilememesi veya tespit edilen adreste usulüne uygun tebliğ yapılamaması halinde ise; daha önce dava dilekçesi ve duruşma gününün tebliğ edildiği “... Mahallesi ... Sokak Alp Apartmanı Daire:7 ...” adresinde 7201 Sayılı Tebligat Kanunu’nun 35. maddesine göre tebligat yapılması,
+Yasal temyiz süresi beklendikten ve temyiz edilirse gerekli işlemler yapıldıktan sonra Dairemiz’e gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.12.2012 gününde oybirliğiyle karar verildi.
