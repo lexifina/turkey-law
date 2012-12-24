@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2012/15259 E. , 2012/14672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+Dairenin 16.06.2012 tarihli geri çevirme kararı ile davalı ...’a gerekçeli kararın tebliği ile davalı ... Genel Sigorta A.Ş.’nin yapmış olduğu ödemeye ilişkin ödeme tarihini gösterir belgenin bulunduğu yerden getirtilerek dosya arasına konulması için dosya mahalline geri çevrilmiş ise de davacı vekilinin daha önce de dosya arasında var olan 16.01.2012 günlü dilekçesi tekrar dosyaya konularak yerel mahkemece bir işlem yapılmadan dosyanın geri gönderildiği anlaşılmıştır.
+Buna göre, mahkemelerin davayı mümkün olduğunca çabuk ve düzenli bir biçimde sonuçlandırmakla yükümlü kılındığı T.C.Anayasası'nın 141/IV ve HUMK.nun 77.maddesindeki usul ekonomisi ilkesi doğrultusunda, gereken titizlik gösterilmek suretiyle, 16.06.2012 tarihli geri çevirme kararında belirtildiği üzere, yerel mahkeme hükmünün davalı ...’a tebliğine dair belgeye dosyada rastlanılamadığından, adı geçene hüküm tebliğ edilmişse tebliğ belgesinin dosyaya konulması, ya da kayıtlar üzerinde inceleme yapılarak tebliğ tarihinin saptanıp bildirilmesi, aksi halde hükmün davalıya usulen tebliği ile temyiz süresi beklendikten ve davalı ... Genel Sigorta A.Ş.’nin yapmış olduğu ödemeye ilişkin ödeme tarihini gösterir belgenin bulunduğu yerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 24.12.2012 gününde oybirliğiyle karar verildi.
