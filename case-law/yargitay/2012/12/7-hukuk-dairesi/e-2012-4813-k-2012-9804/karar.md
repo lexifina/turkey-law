@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/4813 E. , 2012/9804 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 131 ada 9 parsel sayılı 1534,64 m² yüzölçümündeki taşınmaz tapu kaydına, bağışa ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. İtirazı komisyonca reddedilen davacı ... miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 131 ada 9 parsel sayılı taşınmazın tespitte uygulanan ve davalı tarafın tutunduğu 17.09.1962 tarih 70 sayılı tapu kaydı kapsamında kaldığı, taraflar arasında mirasçılık ilişkisinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle saptanmıştır. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik görülmediğinden davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 24.12.2012 gününde oybirliği ile karar verildi.
