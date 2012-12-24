@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/6960 E. , 2012/11313 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında ... Köyü çalışma alanında ve ... oğlu ... Vakfı adına tapuda kayıtlı bulunan eski 233 parsel sayılı 19250 metrekare yüzölçümündeki taşınmaz, 5783 ada 56 parsel numarasıyla ve 19197,61 metrekare, ... adına tapuda kayıtlı bulunan eski 234 parsel sayılı 8437 metrekare yüzölçümündeki taşınmaz, 5783 ada 53 parsel numarasıyla ve 9185,61 metrekare olarak tespit edilmiştir. Davacı ... İdaresi, 5783 ada 56 sayılı parseldeki yüzölçümündeki azalmanın komşu 5783 ada 53 sayılı parselden kaynaklandığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 5783 ada 53 ve 56 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.12.2012 gününde oybirliği ile karar verildi.
