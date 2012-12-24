@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/28414 E. , 2012/28256 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında beraat.
+2-Sanık ... hakkında 5237 sayılı TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanık ...’in beraatına ve katılan/sanık ...’ın mahkûmiyetine ilişkin hüküm katılan/sanık ile katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan/sanık ...’ın saat 09:30 sıralarında minibüsü ile seyir halinde iken seyrettiği tarafta flama sallayan askeri de fark etmeksizin Kartaltepe’den Topkule kışlasına gitmek üzere hareket edip yol güvenliğinden sorumlu Bşçv....’ın talimatı üzerine anayola çıkmış bulunan sanık ...’in idaresindeki paletli obüse çarparak yolcularından ...’nın ölümüne ve kendisinden şikayetçi olmayan ...’ın 5 gün, ...’nın 3 gün, ...’in 5 gün, ...’nın 3 gün,...’nın 3 gün, ...’nın 3 gün, ...’in 7 gün iş güç kaybı oluşacak derecede ve ..., İlknur Kara ve ...’nın vücutlarında kemik kırığı oluşacak derecede yaralanmalarına asli kusurla neden olduğunun anlaşılması karşısında; iki sınır arasında temel ceza belirlenirken hakkaniyet kurallarına bağlı kalınması, takdirde yanılgıya düşülmemesi, adalet, hakkaniyet kurallarına uygun makul bir cezaya hükmedilmesi, bu itibarla asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden temel cezanın 2 yıl 6 ay olarak belirlenmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak sanık ... hakkında yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık ... hakkında yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan/sanığın kusurlu olmadığına ilişkin ve katılanlar vekilinin bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 24/12/2012 tarihinde oybirliğiyle karar verildi.
