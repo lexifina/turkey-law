@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/11467 E. , 2012/19825 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalılar ... Genel Müdürlüğü vdl. aleyhine 17/06/2011 gününde verilen dilekçe ile ölümlü trafik kazası nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... A.Ş. yönünden davanın feragat nedeniyle reddine, diğer davalılar yönünden davanın kısmen kabulüne dair verilen 24/04/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı ... Genel Müdürlüğü vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacılara, 2.673,00 TL davalılardan ... Genel Müdürlüğü'ne yükletilmesine, peşin alınan harçların bundan mahsubuna 24/12/2012 gününde oybirliğiyle karar verildi.
