@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9668 E. , 2012/11251 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 17/9/2012 tarihli geri çevirme kararı ile istenildiği halde dosyada bulunmayan tutanak aslı gönderilmemiştir. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle çekişmeli 125 ada 16 sayılı parsele ait tutanak aslının ve bu taşınmazın davalı olduğu ... Mahkemesinin 2006/139 Esas sayılı dosyası ile 2006/75 Esas sayılı dava dosyaları birleştirildikten sonra 27/5/2009 tarihli kararla 125 ada 16 parselin bu davadan tefrikine karar verildiği anlaşılmasına göre, tefrik edilip yeniden esasa kayıt yapılan dava dosyasının getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilerek yerine getirilmesi, geri çevirme kararının yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.12.2012 gününde oybirliğiyle karar verildi.
