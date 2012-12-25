@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/2576 E. , 2012/9912 K.
+
+"İçtihat Metni"
+
+1- Mahkemece 27.06.2007 tarihli ara kararı ile dava konusu olduğu belirtilen 197 ada 2 parsel sayılı taşınmazın kadastro tutanak aslının istenilmesine karar verilmiş Tapu Sicil Müdürlüğü'nün 06.07.2007 tarih 2952 sayılı yazısı ekinde tutanak örneğinin gönderildiği bildirilmiştir. Dosyada taşınmazın tutanak aslına rastlanmamış olup dava konusu olduğu belirtilen 197 ada 2 parsel sayılı taşınmaza ait kadastro tutanak aslı ile dayanağı belgelerin Kadastro Mahkemesi'nin 2006/458 Esas sayılı dosyasında davalı olduğu şerhi verdirilerek Tapu Sicil Müdürlüğü'nden getirtilmesi,
+2- Davacı ...,davalı ...,dahili davalı ... ile ...'ın diğer mirasçıları adına tespit edilen taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğü'nden ,taşınmazların tespitlerine vergi kaydı esas alınmış ise vergi kayıtlarının İlçe Özel İdare Müdürlüğü'nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, gerektiğinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.12.2012 gününde oybirliği ile karar verildi.
