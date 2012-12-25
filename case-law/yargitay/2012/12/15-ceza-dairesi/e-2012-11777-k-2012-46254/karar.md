@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2012/11777 E. , 2012/46254 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, kamuya ait eşya hakkında hırsızlığa teşebbüs
+
+Dosya incelenerek gereği düşünüldü;
+Türk Telekom Yayladağı işletmesi tarafından yer altına telefon kabloları döşeme çalışmalarının yapıldığı, mesai bitimi nedeniyle kabloların üzerinin kapatılmadan bırakıldığı, sanık ve kimliği meçhul arkadaşlarının, yaklaşık olarak 300 metre uzunluğundaki kabloları kestikleri, kablonun demir kısmını yaktıkları, ortaya çıkan dumanı gören köylülerin olay yerine geldikleri, sanık ve arkadaşlarının herhangi bir şey alamadan olay yerinden kaçtıkları, tanıklar sanığı kesin olarak olay yerinde görmeseler de, sanığa ait motorsikletin olay yeri yakınında görüldüğü, olaydan sonra yakalanan sanığın üzerinin is, duman ve yağ lekeleriyle kirlendiğinin tespit edildiği, motorsikletin arıza yapması nedeniyle olay yerinde bırakıldığı belirtilmiş ise de, çalıştığının belirlendiği, böylece sanığın, kabloları keserek kamu malına zarar verme suçunu, hırsızlık amacıyla kabloları kesip bakıra dönüştürmek için yaktığı, götüremeden yakalanması eylemi için de kamuya ait eşya hakkında hırsızlığa teşebbüs suçunu işlediğinin iddia edildiği,
+1-Kamuya ait eşya hakkında hırsızlığa teşebbüs suçundan verilen hükme ilişkin temyiz incelemesinde;
+Suçun işlendiğine dair mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Kamu malına zarar verme suçundan verilen hükme ilişkin temyiz incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca
+taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık tarafından katılan kuruma ait telefon kablolarının çalınmak istenmesi sırasında zorunlu olarak kesilmesi ve yakılması suretiyle çalınmak istenen malın aynına da zarar verildiği anlaşılan olayda, hırsızlığa teşebbüs suçu dışında ayrıca kamu malına zarar verme suçunun unsurlarının oluşmayacağı gözetilmeden, sanık hakkında ayrıca kamu malına zarar verme suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, 25/12/2012 tarihinde oybirliğiyle karar verildi.
