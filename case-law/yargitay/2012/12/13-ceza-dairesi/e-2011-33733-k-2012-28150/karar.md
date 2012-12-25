@@ -1,0 +1,22 @@
+(Kapatılan)13. Ceza Dairesi 2011/33733 E. , 2012/28150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'nın Kovancılar Asliye Ceza Mahkemesi'nde 26.12.2008 tarihinde savunmasını yaptığı sırada duruşmalardan bağışık tutulmak istediğini bildirmesi karşısında tebliğnamedeki bu yönde bozma isteyen düşünce benimsenmemiştir.
+Sanıklar hakkında mala zarar verme suçundan zaman aşımı süresi içerisinde işlem yapılması olanaklı görülmüştür.
+1- 2709 sayılı Türkiye Cumhuriyeti Anayasasının 141/3. maddesinde; “Bütün mahkemelerin her türlü kararları gerekçeli yazılır.” Buna paralel hüküm içeren 01.06.2005 tarihinde yürürlüğe giren 5271 sayılı CMK.nun 34. maddesinde de “hakim ve mahkemelerin her türlü kararı, karşı oy dahil gerekçeli yazılır.” hükümleri yer almaktadır.
+Gerekçe; hükmün dayanaklarının akla, hukuka ve maddi olaya uygun açıklamasıdır. Gerekçenin dosyadaki bilgi ve belgelerin yerinde değerlendirildiğini gösterir biçimde; geçerli, yasal ve yeterli olması gerekir. Yasal, yeterli ve geçerli bir gerekçeye dayanılmadan karar verilmesi yasa koyucunun amacına uygun düşmez ve uygulamada keyfiliğe yol açar.
+Mahkumiyet hükmünün gerekçesinde gösterilmesi gereken noktalar ise 5271 sayılı CYY.nın 230. maddesinde düzenlenmiştir. Buna göre sırayla; a)İddia ve savunma, bunların dayandırıldığı ve mahkemece toplanan kanıtların neler olduğu, b)Kanıtların tartışılması, değerlendirilmesi ve reddedilen veya kanıtlama yönünden üstün tutulan ve kabul edilen kanıtlar ve nedenleri, c) Tüm bunların ışığında ulaşılan kanı; sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi, d) Cezayı ağırlatan ve hafifleten yasal ve değerlendirmeye bağlı nedenlerle cezayı kaldıran yasal nedenlerin bulunup bulunmadığı, bunlara ilişkin istemlerin kabul veya reddiyle temel
+
+cezanın belirlenmesine ilişkin nedenler, e) Cezanın ertelenmesine, tedbirlerden birine çevrilmesine veya ek güvenlik tedbirinin uygulanmasına yönelik veya bu konulardaki istemlerin kabul veya reddine ilişkin dayanaklar gösterilecektir. Açıklanan bu usul kuralları buyurucu nitelikte olup, uyulmaması 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CYUY.nın 308/7 (5271 sayılı CYY.nın 289/1-e) maddesi uyarınca kesin bozma nedenini oluşturur.
+Yukarıdaki açıklamalar ışığında;
+Anayasanın 141, 5271 sayılı CMK’nun 34, 230, 232 ve 289.maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eylemlerinin ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak, yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2- Sanık ...'ın usulüne uygun olarak sorgusu yapılmadan , suçun niteliğine göre görevsiz bulunan, yakalama müzekkeresi doğrultusunda yakalandıktan sonra çıkarıldığı mahkeme olan Pendik 2. Sulh Ceza Mahkemesi'nce yapılan sorguyla yetinilerek hüküm kurulması suretiyle 5271 sayılı CMK'nın 147 ve 191. maddelerine aykırı davranılması,
+3-Sanık ...'nın tekerrüre esas alınan Antalya 5.Asliye Ceza Mahkemesinin 2002/492-2004/818 Esas-Karar sayılı hükümlülük kararında 765 sayılı TCK'nın 55/3. maddesinin uygulanması karşısında; 5237 sayılı TCK'nın 58/5. maddesi gözetildiğinde sanık hakkında 58. maddenin uygulanamayacağının gözetilmemesi,
+4- 5271 sayılı CMK’nın 326/2. maddesine göre iştirak halinde suç işleyen sanıkların neden oldukları yargılama giderlerinden ayrı ayrı sorumlu tutulmaları gerektiğini gözetilmemesi,
+5-İş yeri dokunulmazlığını ihlal suçundan dolayı aynı suça katılan sanık sayısına göre, sanıklar hakkında TCK'nın 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ..., müdafii ile sanıklar ..., ..., ... ve ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 326/son maddesi uyarınca hükmolunan cezanın süresi bakımından kazanılmış hakkın korunmasına 25/12/2012 gününde oybirliğiyle karar verildi.
