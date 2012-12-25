@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12091 E. , 2012/22311 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz kalmış senedi tahsile koymak
+HÜKÜM : TCK'nun 156, 62, 51. maddelerine 5 ay hapis ve 4 gün adli para cezası, hapis cezası tecil,
+
+Katılanların, hissedarı oldukları bir gayrimenkulün sanıklara satılması konusunda anlaşmaya varıldığı, ancak diğer hissedarların muvafakati alınıncaya kadar sanıkların kendilerine ait otomobili katılanlara bıraktığı, karşılığında da katılan ...'nın borçlu, diğer katılan ...'nın kefil olduğu imzalı boş bir senedin verildiği, taşınmaz satışı gerçekleşmeyince sanıkların katılanlardaki arabayı geri aldıkları, kendilerinde bulunan senedi de tanıklar huzurunda yırttığını söyleyerek bir kağıdı yırttıkları, ancak yırtılan kağıdın gerçekte senet olmayıp bir başka kağıt parçası olduğu, zira baba oğul olan sanıkların sonradan, imzalı boş senedi doldurup, Niğde İcra Müdürlüğünün 2007/1421 sayılı dosyasında takibe koydukları iddiasından ibaret olayda; sübutu halinde sanıkların eylemlerinin, suç tarihinde yürürlükte bulunan 5237 sayılı TCK.nun 209/2 maddesi delaletiyle 204/1. maddesindeki suçu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Asliye Ceza Mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca istem gibi BOZULMASINA, sonuç ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 25.12.2012 gününde oybirliğiyle karar verildi.
