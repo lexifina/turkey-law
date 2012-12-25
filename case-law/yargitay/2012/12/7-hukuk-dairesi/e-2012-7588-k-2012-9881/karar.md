@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/7588 E. , 2012/9881 K.
+
+"İçtihat Metni"
+1-Kadastro tespitine itiraz davasının yapılan yargılamasında adına tescil kararı verilen davalı ... ... ve ... ... mirasçıları adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanması, tespit edilen taşınmazlar varsa sözü edilen taşınmazların tespit tutanakları ve dayanak kayıtları, davalı iseler dava dosyalarının getirtilerek dosyaya konulması;
+2-Davalı tarafın tutunduğu 1937 tarih 390 tahrir sayılı vergi kaydının başka taşınmazlara revizyon görüp görmediği revizyon görmüş ise hangi parsellere revizyon gördüğünün İlçe Özel İdare Müdürlüğü'nden sorulup saptanarak cevabi yazının dosyaya konulması;
+3-Dava konusu taşınmaza komşu 218 parsel sayılı taşınmazın hükmen tescil sonucu oluşan tapu kaydının ve dayanağı belgelerin İlçe Tapu Müdürlüğü'nden getirtilerek dosyaya konulması;
+4-Dava konusu taşınmaza komşu 212 parsel sayılı taşınmazın tespitine esas alınan 1937 tarih ve 393 tahrir sayılı vergi kaydının İlçe Özel İdare Müdürlüğü'nden getirtilerek dosyaya konulması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.12.2012 gününde oybirliği ile karar verildi.
