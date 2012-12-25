@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14840 E. , 2012/13671 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'in yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Denizli 1. Ağır Ceza Mahkemesinden bozma üzerine verilen 19.04.2007 gün ve 2007/45 Esas, 2007/165 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususu mahkemece değerlendirilmiş olduğundan, tebliğnamedeki bu hususta bozma isteyen görüşe bu nedenle iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.12.2012 tarihinde oybirliğiyle karar verildi.
