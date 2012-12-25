@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9212 E. , 2012/9877 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Genel Müdürlüğüne İzafeten ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 155 ada 20 parsel sayılı 264,22 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak imam evi niteliği ile davalı ...adına tespit edilmiştir. Davacı ... Genel Müdürlüğüne izafeten ... dava konusu taşınmazın Ömer Bey Bini Osman Bey Vakfına ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 155 ada 20 parsel sayılı taşınmazın tespit gibi davalı Köy Tüzel Kişiliği adına tapuya tesciline karar verilmiş; hüküm, davacı ... Genel Müdürlüğüne İzafeten ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Genel Müdürlüğüne izafeten ...'nün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 25.12.2012 gününde oybirliği ile karar verildi.
