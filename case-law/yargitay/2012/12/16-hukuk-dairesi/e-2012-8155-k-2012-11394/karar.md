@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/8155 E. , 2012/11394 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu 275 ada 6 parsel sayılı 12.066,07, 276 ada 5 parsel sayılı 43.800,95 ve 278 ada 3 parsel sayılı 7647,39 metrekare yüzölçümündeki taşınmazlar, miras yolu ile gelen hak, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit ve tescil edilmiştir. Davacı ..., miras yolu ile gelen hak ve tapu kaydına dayanarak çekişmeli taşınmazlarda 1/14 payın eşi Şükrü'ye ait olduğunu belirterek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazların tapu kayıtlarının iptaline, 1/14 payın veraset ilamında belirtilen paylar oranında... mirasçıları adına tesciline, geri kalan payın ise davalı üzerinde bırakılmasına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.12.2012 gününde oybirliği ile karar verildi.
