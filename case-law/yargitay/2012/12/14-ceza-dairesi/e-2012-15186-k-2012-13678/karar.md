@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15186 E. , 2012/13678 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Sinanpaşa Sulh Ceza Mahkemesinden verilen 12.09.2012 gün ve 2012/17 Esas, 2012/47 Karar sayılı hüküm ile 12.09.2012 tarihli temyiz talebinin reddine ilişkin Ek Kararın süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz talebinin reddine ilişkin Ek Karar usul ve kanuna uygun bulunduğundan, katılanlar vekilinin temyiz itirazının reddiyle Ek Kararın ONANMASINA, 25.12.2012 tarihinde oybirliğiyle karar verildi.
