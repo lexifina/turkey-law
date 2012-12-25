@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7725 E. , 2012/11419 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı ... vekili Avukat ... ile aleyhine temyiz istenilen davalı ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "Davacının dayandığı tapu kaydı çekişmeli taşınmaza uymakla birlikte, çekişmeli taşınmazın davacının babası tarafından 20 yıl kadar önce davalının babasına haricen satılıp zilyetliğinin devredilmesi ve çekişmeli taşınmaza o tarihten beri davalı tarafça zilyet edilmesi karşısında; davalı taraf yararına 3402 sayılı Kadastro Kanunu'nun 13/B-b maddesi uyarınca edinme koşullarının oluştuğu gözetilerek davanın reddine karar verilmesi gereğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 900.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, 25.12.2012 gününde oybirliği ile karar verildi.
