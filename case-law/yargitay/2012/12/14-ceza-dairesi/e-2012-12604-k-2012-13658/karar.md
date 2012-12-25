@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12604 E. , 2012/13658 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 3. Sulh Ceza Mahkemesinden verilen 12.05.2010 gün ve 2010/113 Esas, 2010/1126 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkındaki hapis cezasından TCK.nın 62. maddesi uyarınca indirim yapılırken hesap hatası sonucu 2 ay 15 gün yerine, 2 ay 10 gün hapis cezasına hükmolunması suretiyle eksik ceza tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.12.2012 tarihinde oybirliğiyle karar verildi.
