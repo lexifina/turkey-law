@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/7425 E. , 2012/11417 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... oğlu, .... ... vs. vekili Avukat ..., ... ... vekili Avukat ... ile aleyhine temyiz istenilen ... Kardeşler İnşaat ve Taahhüt T.A.Ş. vekili Avukat ... ..., Hazine vekili Avukat ... ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyaya sunulmuş uzman fen bilirkişi raporuna göre çekişmeli taşınmazın kısmen sınırları içinde kaldığı bildirilen kullanım kadastrosu öncesi 694, 889, 1439, 1440, 1441, 1442, 1443, 1444, 1445 ve 1446 parsel sayılı taşınmazların ilk tescilleri ile sonraki tescil ve ifraz sonrası tescillerinin dayanaklarını oluşturan ilgili ilam örnekleri ve diğer belgelerin onaylı örneklerinin getirtilerek dosya içine konulması,
+2- Çekişmeli taşınmazın bulunduğu bölgede 6831 sayılı Orman Kanunu’nun 2/B maddesi uyarınca yapılan çalışmaların kesinleşip kesinleşmediği araştırılarak, alınacak cevabın dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.12.2012 gününde oybirliğiyle karar verildi.
