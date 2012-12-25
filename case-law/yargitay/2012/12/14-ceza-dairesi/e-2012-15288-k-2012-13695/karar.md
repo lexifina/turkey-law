@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15288 E. , 2012/13695 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan beraatine dair kurulan hükme karşı sanık müdafiin vâki temyiz talebinin reddine dair Konya 6. Sulh Ceza Mahkemesinden verilen 06.08.2012 gün ve 2010/1922 Esas, 2012/612 Karar sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 25.12.2012 tarihinde oybirliğiyle karar verildi.
