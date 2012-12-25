@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2012/18182 E. , 2012/28194 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; hırsızlık suçundan TCK’nın 141/1. maddesinden mahkumiyetine ilişkin ... 4. Asliye Mahkemesince verilen 15.03.2007 tarih 2007/19 ve 2007/142 sayılı hükmün sanığın temyizi üzerine, Dairemizin 29.05.2012 tarih ve 2011/20949-2012/12641 sayılı ilamı ile sanığın eyleminin TCK’nın 142/1-e maddesine uyduğu halde aynı Yasanın 141/1 maddesi ile uygulama yapılması ve sabıkasız olan sanık hakkında CMK.nın 231. maddesinin tartışılmaması sebebiyle Bozma yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 13.08.2012 tarih ve 2008/1071 sayılı yazısı ile sanığın eyleminin TCK’nın 142/1-e.maddesine uyması dolayısıyla verilen kararın Bozulması yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay C.Başsavcılığının 13.08.2012 tarih ve 2008/1071 sayılı sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 29.05.2012 tarih ve 2011/20949-2012/12641 sayılı Bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 25.12.2012 gününde oybirliğiyle karar verildi.
