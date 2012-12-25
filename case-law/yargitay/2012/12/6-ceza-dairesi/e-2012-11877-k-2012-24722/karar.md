@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/11877 E. , 2012/24722 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Suç işlemek amacıyla örgüt kurmak, suç örgütüne üye olmak, Suç örgütünün ismini kullanarak tehditte bulunmak, Suç örgütüne yarar sağlamak maksadıyla yağma yapmak, Nitelikli yağma ve bu suça iştirak, Tefecilik, Silah ile tehdit, Kişiyi hürriyetinden yoksun kılmak, Konut dokunulmazlığını ihlal etmek, 6136 sayılı Yasa'ya aykırılık, Mala zarar vermek, Genel güvenliği kasten tehlikeye sokmak, Suç delillerini yok etmek, Gizlemek veya değiştirmek, Evrakta sahtecilik, Kamu araçlarını suçta kullanmak
+HÜKÜM : Kısmen Beraat, Kısmen Mahkumiyet
+TEMYİZ EDENLER : Sanıklar ... , ... , ..., ..., ... , ..., ..., ..., , ..., ..., ..., ..., ... savunmanları, Sanıklar ... ..., ..., ..., ..., ... ile savunmanları,
+TEMYİZ EDENLER : Sanıklar ..., ..., ... ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ve Katılanlar ... vekili, ... ve ... vekili, ... vekili
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+16.01.2009 günlü oturumda yakınanlar ..., ... ve ...'un davaya katılan olarak kabulüne karar verildiği, adı geçen katılanlar ile vekilleri Av. ...'in yokluklarında verilen 09.06.2011 günlü hükmün katılanlar vekiline tebliğine ilişkin belgeye dosyada rastlanmadığından varsa tebliğ belgesinin dosyaya eklenmesi, aksi halde belirtilen hükmün adı geçen katılanlar vekiline usulüne uygun biçimde tebliğ edilerek, sunarsa temyiz dilekçesi ile bu konuda ayrıca yakınan ... vekili Av. ...'ın tebliğnamenin düzenlenmesinden sonra 03.04.2012 havale tarihli dilekçesiyle temyiz isteminde bulunduğu anlaşıldığından yakınan ... vekilinin temyizi konusunda da görüş bildiren ek tebliğname düzenlendikten sonra incelenmek üzere dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 25.12.2012 tarihinde oybirliğiyle karar verildi.
