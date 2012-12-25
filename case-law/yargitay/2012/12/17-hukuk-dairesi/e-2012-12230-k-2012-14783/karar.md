@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2012/12230 E. , 2012/14783 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ... ile davalılar ... Genel Müdürlüğü, ... Sigorta A.Ş,...arasındaki dava hakkında ... 9. Asliye Hukuk Mahkemesinden verilen 30.12.2010 gün ve 2008/192 E,2010/492 K sayılı hüküm Dairenin 5.4.2012 gün ve 2011/4475-2012/4186 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili ile davalı ... Genel Müdürlüğü vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3.maddesinin 2.fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 203,00'er TL para cezasının davacılar vekili ile davalı ... Genel Müdürlüğün'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 43,90'er TL peşin harcın karar düzeltme harçlarına mahsubuna 25.12.2012 tarihinde oybirliğiyle karar verildi.
