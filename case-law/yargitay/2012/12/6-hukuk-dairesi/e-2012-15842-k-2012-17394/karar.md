@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/15842 E. , 2012/17394 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlular hakkında kira alacağının tahsili amacıyla başlatılan icra takibine vaki itiraz üzerine davacı icra mahkemesinden itirazın kaldırılması ve %40 icra inkar tazminatı isteminde bulunmuştur. Mahkemece uyuşmazlığın yargılamayı gerektirdiğinden bahisle istemin reddine karar verilmiş, karar davacı alacaklı vekili tarafından temyiz edilmiştir.
+Takibe ve karara esas alınan 01/03/211 başlangıç tarihli bir yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parasının 1.800 TL olduğu her ayın 1-5 arasında peşin ödeneceği kararlaştırılmıştır. Davacı kiraya veren 18/10/2011 tarihinde başlatmış olduğu icra takibi ile ödenmeyen 3 aylık kira parası toplamı olan 5.400 TL'nin tahsilini istemiştir. Davalı borçlular ödeme emrine yasal süresinde davacıya borçları bulunmadığını, ödeme emrinde 3 aylık kira denildiğini ancak hangi aylara ait kira bedeli olduğunun belirtilmediğini belirterek itiraz etmişlerdir. Davalı kiracılar kira akdinin varlığına karşı çıkmamışlardır. İ....nun 62. maddesi gereğince itiraz ettikleri kısmın cihet ve miktarını da itiraz dilekçesinde açıkça göstermediklerinden bu durumda takip talepnamesinde belirtilen kira miktarının kesinleştiğinin kabulü gerekir. Dava dilekçesinde ve yargılama sırasında davacı hangi aylara ait kira alacağının istenildiğini açıklamıştır. Bu nedenle mahkemece işin esasının incelenerek esas hakkında bir karar verilmesi gerekirken yazılı gerekçe ile uyuşmazlığın yargılamayı gerektirdiğinden bahisle davanın reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.12.2012 tarihinde oybirliğiyle karar verildi.
