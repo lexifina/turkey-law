@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/25416 E. , 2012/28468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bina içerisinde muhfaza altına alınan eşya hakkında hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+
+Olayda katılanlara ait çantayı aldığı tespit edilen 05.03.1995 doğumlu ...n ile sanığın annesi... ve kardeşi...'in başka bir hırsızlık suçu nedeniyle birlikte yakalanarak karakola getirildikleri sırada sanığın da suça konu çantanın saklandığı yeri kolluğa gösteren... ile birlikte karakola giderek yakalanan kişilerin akrabaları olduğunu ve birlikte Kocaeli ilinden geldiklerini beyan etmesi ve sanığın savcılık beyanında sanıklarla birlikte geldiğini ve atılı suçu inkar etmekle birlikte annesi....'i arayarak çarşıda karşılaştığını doğrulaması karşısında, hırsızlık anını kaydeden güvenlik kamerası görüntülerinin bilirkişi aracılığıyla incelenerek katılanlara ait çantayı alan ...'ı suça azmettiren veya kendisi ile birlikte suça iştirak eden kişiler olup olmadığının tespit edilmesi, ele geçen suça konu çanta üzerinde parmak izi incelemesi yapılıp yapılmadığının araştırılması, suç tarihinde 12 yaşından küçük olan... ile ...'in esaslı bir şekilde araştırılarak olayla ilgili olarak bilgilerinin sorulması, diğer sanıklar ... ve ...hakkında kamu davası açılıp açılmadığı araştırılarak açıldığının tespiti halinde dava dosyasının getirilerek incelenmesi, sanığın annesini aradığını iddia ettiği telefon numarası tespit edilerek olay anında hangi baz istasyonlarından sinyal aldığının ve bu numara ile diğer sanıklarla görüşme yapılıp yapılmadığının araştırılması telefonla yapılan görüşmelerin tespiti halinde aranan ve arayan numaralardan sanığın diğer sanıklarla birlikte hareket edip etmediğinin belirlenmesi ve kanıtların bir bütün halinde değerlendirilerek sonucuna göre sanığın hukuki durumunun takdiri gerekirken, eksik incelemeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılanlar ... ve ...'un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 26.12.2012 tarihinde oybirliğiyle karar verildi.
