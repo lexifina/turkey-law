@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2012/24651 E. , 2012/27313 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :377-984
+
+Dava, davacının davalı işyerinde 01.10.2002 ila 30.12.2006 tarihleri arasında asgari ücretle çalıştığının ve sigortalılık başlangıç tarihinin 01.10.2002 olduğunun tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kısmen kabulü ile 30.08.1985 doğumlu davacının davalı işyerinde 13.06.2003-30.12.2006 tarihleri arasında sürekli kesintisiz çalıştığının, bu sürede 1.278 prim gününde toplam 24.928,19 TL prime esas gelir elde ettiğinin, sigorta başlangıç tarihinin 13.06.2003 tarihi olduğunun tespitine, fazlaya ilişkin istemin reddine, karar vermiştir.
+Hükmün, davalı Kurum ile davalı Şirket vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun geçici 7/1. maddesi uyarınca, anılan Kanunun yürürlük tarihine kadar 506, 1479, 2925, 2926, 5434 sayılı Kanunlar ile 506 sayılı Kanunun geçici 20. maddesine göre oluşturulan sandıklara tâbi sigortalılık başlangıçları ile hizmet sürelerinin tabi oldukları Kanun hükümlerine göre değerlendirileceği ve genel olarak Kanunların geriye yürümemesi kuralı karşısında, davanın yasal dayanağının 506 sayılı Kanun olduğu kabul edilmelidir.
+Davacının 30.08.1985 olan doğum tarihi karşısında, davacı hakkında, “18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir.” şeklindeki 506 sayılı Yasanın 60/G maddesi hükmünün gözetilmemiş olması, usul ve yasaya aykırı olup, bozma sebebidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. paragrafında yer alan “ sigorta başlangıç tarihinin 13.06.2003 tarihi olduğunun tespitine” sözcüklerinin silinmesine, bunun yerine gelmek üzere; “davacının sigorta başlangıç tarihinin 18 yaşını doldurduğu 13.08.2003 olduğunun tesbiti ile bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayılarının hesabına dahil edilmesi gerektiğinin tesbitine,” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 26.12.2012 günü oybirliği ile karar verildi.
