@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14054 E. , 2012/13697 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kuşadası 1. Sulh Ceza Mahkemesinden verilen 25.02.2010 gün ve 2009/79 Esas, 2010/56 Karar sayılı hükmün Yargıtayca incelenmesi sanık ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmü O Yer Cumhuriyet Savcısının da 02.04.2010 günlü dilekçe ile temyiz ettiği halde, tebliğnamede bu temyiz hakkında bir görüş bildirilmediği anlaşıldığından, ek tebliğnağme düzenlenerek bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başvavcılığına TEVDİİNE, 26.12.2012 tarihinde oybirliğiyle karar verildi.
