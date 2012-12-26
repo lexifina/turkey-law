@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/3582 E. , 2012/32360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 554 sayılı KHK'ya muhalefet
+HÜKÜM : Beraatine ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 556 sayılı KHK'nın 61/A-c maddesi uyarınca cezalandırılması için kamu davası açılmıştır. Bu maddenin atıf yaptığı 61.maddede ise kararname hükmüyle suç tanımları düzenlenmiştir. 5252 sayılı yasanın geçici 1.maddesinde "Diğer kanunların, 5237 sayılı Türk Ceza Kanununun Birinci Kitabında yer alan düzenlemelere aykırı hükümleri, ilgili kanunlarda gerekli değişiklikler yapılıncaya ve en geç 31 Aralık 2008 tarihine kadar uygulanır." 5237 sayılı TCK.nun 01.01.2009 tarihinde yürürlüğe giren 5/1.maddesinde "Bu Kanunun genel hükümleri, özel ceza kanunları ve ceza içeren kanunlardaki suçlar hakkında da uygulanır" ve aynı kanunun genel hükümleri arasında bulunan 2.maddesinin birinci fıkrasında ise "Kanunun açıkça suç saymadığı bir fiil için kimseye ceza verilemez ve güvenlik tedbiri uygulanmaz..." hükümleri yer almaktadır. Bu durum karşısında, 5252 sayılı Kanun'un geçici 1.maddesi ile TCK.nun 2.maddesi ve 01.01.2009 tarihinde yürürlüğe giren 5.maddesi birlikte değerlendirildiğinde; 556 sayılı KHK'nın suç tanımlayan hükümlerinin tümüyle zımni olarak ilga edildiğini (örtülü olarak yürürlükten kaldırıldığını) anlaşıldığından, sanık hakkında beraat kararı verilmesi, anılan gerekçeler ile yasaya uygun bulunduğu, bu nedenle katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.12.2012 günü oybirliğiyle karar verildi.
