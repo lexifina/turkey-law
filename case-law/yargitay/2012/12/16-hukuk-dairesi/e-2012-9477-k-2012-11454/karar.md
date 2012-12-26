@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9477 E. , 2012/11454 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 139 ada 107 parsel sayılı 1009.51 metrekare yüzölçümünde, bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz 10 yıldan beri ... kızı ...'un kullanımındadır. Taşınmazın 281.10 metrekare kısmı eylemli orman alanında kalmaktadır" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesindeki 281,10 metrekarenin eylemli olarak orman alanında kaldığına ilişkin şerhin kaldırılması istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve dava konusu 139 ada 107 parsel sayılı taşınmazın tespit gibi 2/B vasfı ile Hazine adına tesciline, beyanlar hanesinin aynen bırakılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.12.2012 gününde oybirliğiyle karar verildi.
