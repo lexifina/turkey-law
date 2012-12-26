@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/8571 E. , 2012/28536 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 51/1-3-7-8, 53/6, 63. maddeleri gereğince mahkûmiyet, erteleme
+
+Taksirle öldürme suçundan, sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre; UYAP işletim sisteminden temin edilen ve dosya içine konulan, sanığa ait sürücü belgesinin, suç tarihi itibariyle ve halen geçerli olduğu anlaşıldığından, sürücü belgesinin onaylı örneği getirtilmeden geri alma kararı verilmesi bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanık hakkında tayin olunan cezada kusur oranına göre indirim yapılması gerektiğine, takdiri indirim hükmünün uygulanmamasına, sürücü belgesinin geri alınmasına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" kıstası uygulanamayacağından, temel cezanın belirlenmesinde gerekçe gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. paragrafında yer alan failin güttüğü amaç ve saik” ibarelerinin hükümden çıkarılarak, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.12.2012 tarihinde oybirliğiyle karar verildi.
