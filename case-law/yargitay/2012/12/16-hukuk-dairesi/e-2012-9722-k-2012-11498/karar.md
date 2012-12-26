@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9722 E. , 2012/11498 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucunda Atlıdere Köyü çalışma alanında bulunan 182 ada 1 parsel sayılı 19707.37 metrekare yüzölçümündeki tarla vasıflı taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Bu taşınmaz ... oğlu ...'nın zilyetliğindedir" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yargılama sonunda davanın kısmen kabulüne, çekişmeli 182 ada 1 parsel sayılı taşınmazın kadastro tespitinin iptaline, çekişmeli taşınmazın fen bilirkişi raporunda, (A) harfi ile gösterilen bölümünün Hazine adına tesciline, beyanlar hanesine davacının kullanımında olduğunun şerh verilmesine, (B) harfi ile gösterilen bölümünün ise Hazine adına tesciline, beyanlar hanesine davalı mirasçılarının kullanımında olduğunun şerh verilmesine karar verilmiş, hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.12.2012 gününde oybirliği ile karar verildi.
