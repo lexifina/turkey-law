@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9611 E. , 2012/11479 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 195 ada 4 parsel sayılı 401.96 metrekare yüzölçümündeki taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe vasfı ile 18 yıldan beri ... evladı ... ... ve ... evladı ... 'ın fiili kullanımmdadır." şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın müstakilen zilyetliğinde olduğunu, beyanlar hanesine adının yanlış yazıldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 195 ada 4 parsel sayılı taşınmazın tamamının Musa oğlu ...'in tasarrufunda olduğunun tespitine, tutanağının ve tapu kaydının şerhler hanesinin bu şekilde düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.12.2012 gününde oybirliği ile karar verildi.
