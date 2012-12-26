@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/7351 E. , 2012/10012 K.
+
+"İçtihat Metni"
+1-Dava konusu 285 parsel sayılı taşınmaza ait tutanak aslının (dosyanın daha önce birleştirilip tefrik edildiği 1981/34 Esas sayılı dosyadan bulunabileceği de düşünülmeli) ilgili yerden getirtilerek dosyaya konulması,tutanak aslı geldiğinde tespit maliklerine ait verasete esas nüfus aile kayıt tablolarının ilgili Nüfus Müdürlüğünden temin edilerek karar tebliği yapılmayan mirasçılara hükmün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi
+2-Dava konusu taşınmazı ve çevresini gösterir birleşik haritanın Kadastro Müdürlüğünden, komşu parsellerine ait taşınmazların onaylı tutanak örneklerinin varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden,vergi kayıtlarının Özel İdare Müdürlüğünden dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE,27.12.2012 gününde oybirliği ile karar verildi.
