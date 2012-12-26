@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18958 E. , 2012/28577 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-2. cümle, 5237 sayılı TCK'nın 62/1, 50/1-a, 52/2-3-4, 63, 54/1 maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar müdafii ile sanıklar ... ve ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Milas Kaçakçılık ve Organize Suçlarla Mücadele Grup Amirliği'nin yapmış olduğu istihbari çalışmalar ile Çaltılık mevkii, Çöplük yolu üzerinde dağlık bir alanda dört-beş kişinin kazı yaptığı bilgilerine ulaşılması üzerine, suç tarihinde saat 16:00 sıralarında emniyet görevlilerince söz konusu yere gelindiğinde, sanık ...'ın elinde dedektörle araştırma yaptığı, diğer sanıkların da, adli emanette kayıtlı kazma küreklerle kazı yaptıkları esnada yakalandıkları, söz konusu yerin incelenmesinde, 1 metre derinliğinde 2 metre genişliğinde çukurun kazılmış olduğunun tespit edildiği, dosya içerisinde mevcut, Milas Müze Müdürlüğü'nün 02.04.2008 tarihli yazısı ve ekleri ile söz konusu yerin 2863 sayılı Kanun kapsamına giren yerlerden olmadığı ve herhangi bir sit kararı bulunmadığının bildirildiği, yine dosya içerisinde mevcut arkeolog bilirkişinin raporuna göre, suça konu yer hakkında, tescil edilmiş sit kararı bulunmadığı, arazinin fundalık olup, kültür varlığı emaresi taşıyan bir bulguya rastlanılmadığının belirtildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin lehe olan hükümlerin uygulanmadığına, sanıklar ... ile ...'ün suçu işlemediklerine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26.12.2012 tarihinde oybirliğiyle karar verildi.
