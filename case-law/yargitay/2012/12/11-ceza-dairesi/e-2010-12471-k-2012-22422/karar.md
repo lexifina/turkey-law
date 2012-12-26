@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2010/12471 E. , 2012/22422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik, 6136 sayılı yasaya aykırılık, görevli memura direnme
+HÜKÜM : Mahkumiyet
+
+1- Sanık müdafiinin, 6136 sayılı Kanuna muhalefet ve görevli memura direnme suçları ile ilgili hükümlere yönelen temyizinin incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nın 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi durumunda ertelenen cezanın tamamen infaz kurumunda çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “denetim süresi içinde kasıtlı bir suç işlemesi durumunda ertelenen cezanın tamamen infaz kurumunda çektirilmesine” bölümünün çıkarılıp yerine “denetim süresine tabi tutulmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2- Sanık müdafiinin, resmi belgede sahtecilik suçu ile ilgili hükme yönelen temyizinin incelenmesine gelince;
+a) Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hâkime ait olduğu cihetle, suça konu belge aslı celp edilerek incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde aslının dosya içine konulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+b) Kabule göre de 5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi durumunda ertelenen cezanın tamamen infaz kurumunda çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca istem gibi BOZULMASINA, 26.12.2012 gününde oybirliği ile karar verildi.
