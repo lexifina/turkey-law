@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/11534 E. , 2012/22483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 53. maddeleri gereğince 2 yıl hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk
+
+Sanığın tüm aşamalarda suça konu bononun alacağına karşılık şikayetçinin annesi tarafından verildiğini savunması, mağdur .......’nın 12.03.2007 günlü celse ile 08.03.2007 havale tarihli dilekçedeki suça konu senet altındaki imzanın kendisine ait olduğuna ve sanığa borçlandığına dair anlatımları ile tanık...’nın beyanları, soruşturma aşamasında alınan EGM İzmir Kriminal Polis Laboratuvarı'nın 28.03.2006 tarihli raporunda, yargılamaya konu belgede borçlu ...’ya atfedilen imzanın adı geçen şahsın eli mahsulü olmayıp, şahsın hakiki imzalarına benzetilme gayreti içerisinde atılmış sahte imzalar olduğunun belirtilmesine rağmen kovuşturma aşamasında alınan Adli Tıp Kurumu Fizik İhtisas Dairesi'nin 01.11.2007 günlü raporunda suça konu belge altındaki imzanın basit tersimli olması nedeniyle mağdur ya da sanığın eli ürünü olup olmadığının tespit edilemediğinin belirtilmesi karşısında, raporlar arasındaki bu çelişki giderilmeden ve eylemin bir hukuki ilişkiye dayanan alacağın ispatı veya gerçek bir durumun belgelenmesi amacıyla işlenip işlenmediği de tartışılmadan eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.12.2012 gününde oybirliğiyle karar verildi.
