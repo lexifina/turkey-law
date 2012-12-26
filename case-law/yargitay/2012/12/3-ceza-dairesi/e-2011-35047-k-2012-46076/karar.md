@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/35047 E. , 2012/46076 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+''Hükmün açıklanmasının geri bırakılması'' kararlarına karşı başvurulacak yasa yolu 5271 sayılı CMK'nin 231/12 maddesinde ''itiraz'' olduğu, 5271 sayılı CMK'nin 264/1 maddesinde belirtilen kanun yolu ve merciince yanılmanın başvuru hakkını ortadan kaldırmayacağına dair hükmü nazara alındığında, sanığın dilekçesinin itiraz niteliğinde olduğu kabul edilerek temyizen incelenmeyen dosyanın itiraz merciince incelenmesi için mahalli mahkemesine İADESİNE, 26.12.2012 gününde oybirliğiyle karar verildi.
+
+.
