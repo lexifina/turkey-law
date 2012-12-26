@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9656 E. , 2012/11488 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 1366 ada 16 parsel sayılı 847.56 metrekare yüzölçümünde, bahçe vasıflı taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe olarak 21 yıldan beri ... oğlu ...'nin kullanımındadır. İş bu taşınmaz üzerinde 1 katlı bina ... oğlu ...'nin kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın yüzölçümünün eksik tespit edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın feragat nedeniyle reddine ve dava konusu 1366 ada 16 parsel sayılı taşınmazın Hazine adına tesciline, beyanlar hanesinin aynen bırakılmasına karar verilmiş; hüküm, davalı ... vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.12.2012 gününde oybirliği ile karar verildi.
