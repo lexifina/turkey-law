@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/32215 E. , 2012/40040 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Pendik 1. İcra Hukuk Mahkemesi
+TARİHİ : 10/10/2012
+NUMARASI : 2012/342-2012/1031
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan kamulaştırmasız el atma nedeniyle tazminata ilişkin ilamlı takibe karşı borçlunun, 2942 Sayılı Kanunu'nun geçici 6.maddesi gereğince; uygulanan hacizlerin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, 6111 Sayılı Kanun'un geçici 2.maddesinde belirtilen hususların yerine getirildiğine ilişkin dosyaya hukuken geçerli bir yazılı belge sunmadan haciz işlemlerinin ve takibin iptalini talep etmelerinin TMK.nun 2. maddesinde belirtilen hakkın kötüye kullanılması yasağı kapsamında kaldığı, bununda hukuk tarafından korunamayacağı belirtilerek şikayetin reddine karar verilmiştir.
+2942 Sayılı Kamulaştırma Kanunu'nun geçici altıncı maddesinde ve 6111 Sayılı Kanunu'nun geçici ikinci maddesi ile getirilen değişiklikte, kamulaştırmasız el atma nedeniyle verilen tazminata ilişkin ilamların kesinleşmeden veya kesinleştikten sonra takibe konulmasına engel bir hüküm bulunmamaktadır. 2942 Sayılı Kamulaştırma Kanunu'nun geçici 6.maddesinin son fıkrasında yer alan haczedilmezliğe ilişkin düzenleme, anılan maddenin yürürlük tarihinden sonra ve bu maddeye göre uzlaşma prosedürü uygulanması sonucunda uzlaşma tutanağı ile ya da mahkeme ilamı ile tazminat ödenmesine karar verilmesi durumunda, anılan tazminatın tahsili için yapılacak icra takiplerine ilişkindir. Maddenin yürürlük tarihi olan 30.06.2010 tarihinden önce hüküm altına alınmış kamulaştırmasız el atma nedeniyle tazminat alacakları ise anılan madde kapsamında bulunmadığından, böyle bir alacağın tahsili amacıyla yapılan icra takipleri nedeniyle bu maddenin son fıkrasında yer alan haczedilmezliğe ilişkin hükmün uygulanması mümkün değildir.
+Yukarıda belirtilen nedenlerle borçlu idarenin şikayetinin kabulüne karar vermek gerekirken reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/12/2012 gününde oybirliğiyle karar verildi.
