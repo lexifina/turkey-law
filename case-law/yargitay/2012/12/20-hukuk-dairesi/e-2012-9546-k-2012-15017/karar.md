@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/9546 E. , 2012/15017 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava konusu taşınmazın bulunduğu Çandağı Köyünde, 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan çalışmalar ile orman parselleri sınırlandırılarak itirazı olanların 05.12.2008 tarihinden itibaren 30 günlük sürede dava açmaları gereği ile ilân edilmiştir. Davacı ... Yönetimi, F34b - 02 - d sayılı pafta ve orman niteliği ile tesbite edilen 101 ada 1 parsel sayılı taşınmazda idarece çizilen (C) ve (D) noktalarının doğusunda kalan ormanlık alanın davalıların ya da dava aşamasında belirlenecek maliklerinin adına yapılmış mevcut tesbitinin iptali ile orman sınırları içine alınarak Maliye Hazinesi adına orman vasfı ile tapuya kayıt ve tesciline karar verilmesini talep etmiştir. Mahkemece, davanın kısmen kabulüne, kısmen reddine, 157 ada 4 parselle ilgili yapılan tesbitin iptali ile 15.12.2011 havale tarihli ... bilirkişi raporunda (A) harfi ile gösterilen 0317.46 m²'lik alanın orman vasfı ile Hazine adına tapuya kayıt ve tesciline, (B) harfi ile gösterilen 0798.82 m²'lik alanın ... ve ...'den olma 01.07.1939 doğumlu ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından taşınmazın (B) ile gösterilen kısmına yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada taşınmazın temyize konu (B) harfiyle işaretli bölümün orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz eden Orman Yönetimine yükletilmesine 26/12/2012 gününde oy birliği ile karar verildi.
