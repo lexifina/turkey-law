@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/5095 E. , 2012/22449 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat, 765 sayılı TCY'nın 102/4 ve 104/2. maddeleri uyarınca zamanaşımı nedeniyle kamu davasının düşürülmesi,
+213 sayılı VUK'nun 359/b-1,80, 59/2, 647 sayılı Yasanın 6. maddesi uyarınca 17 ay 15 gün hapis cezasının, ertelenmesi.
+
+I-”2001 takvim yılında sahte fatura düzenlemek” suçuna yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2001 takvim yılında sahte fatura düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürülmesine karar verilmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün istem gibi ONANMASINA,
+II- "2002, 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek" suçlarına yönelen temyiz itirazlarının incelenmesine gelince;
+Sanığa ait vergi mükellefiyetinin 31.03.2005 tarihinde resen terkin edildiği ve bu tarihten sonra sahte belge düzenlediğine ilişkin bir delil ve iddia bulunmadığı gözetildiğinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4, 104/2. maddelerindeki dava zamanaşımının suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 26.12.2012 gününde oybirliği ile karar verildi.
