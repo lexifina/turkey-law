@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/5621 E. , 2012/33764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4208 sayılı Kanuna aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Müdahil vekilinin, sanıklar, ..., ..., ..., ... ve ... haklarındaki kamu davasının ortadan kaldırılması ile sanıklar Sema Becerikli ve ...'in beraatlarına dair karara yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre müdahil vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, adı geçen sanıklar haklarındaki hükmün ONANMASINA,
+2- Müdahil vekilinin sanıklar ... ve ... haklarındaki temyizine gelince;
+Sanıklara atılı suçun, dava zamanaşımı süresinin suç tarihi itibariyle 10 yıl olduğuna dair 4208 sayılı yasanın 8.maddesindeki düzenleme, 18/10/2006 tarihinde yürürlüğe giren 5549 sayılı kanunun 26.maddesi uyarınca yürürlükten kaldırılmış olup, bu tarihte yürürlükte olan, 5252 sayılı yasanın 12/b maddesi ile de, 765 sayılı Türk Ceza Kanunu, 01.06.2005 tarihinde yürürlükten kaldırılıp, yerine anılan tarihinden itibaren 5237 sayılı TCK.nun yürürlüğe girdiği cihetle, incelemeye konu kamu davası, sanıklar yararına olan 5237 sayılı TCK.nun 66/1-e ve 67/4 maddelerinde öngörülen 8 yıllık asli ve 12 yıllık eklemeli dava zamanaşımına tabi olmuştur.
+Buna göre, sanıkların suçtan elde edilen parayla satın alınan dava konusu ticari taksileri, adlarına tescil ettirdikleri 13.06.2000 ve 15.06.2000 günleri olan suç tarihleri itibariyle, temyiz inceleme gününde, 5237 sayılı yasanın, 66/1-e ve 67/4.maddelerinde öngörülen 12 yıllık eklemeli dava zamanaşımı süresi tahakkuk etmiş bulunduğundan, hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunulan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca, sanıklar ... ve ... hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, sanık ...'e ait 34 TBK ... ve sanık ...'ye ait 34 THY ... plakalı araçlar ile bu araçlar için yatırılmış olan TEMİNATLARIN hak sahiplerine İADESİNE VE ARAÇLAR ÜZERİNE KONAN TEDBİR KARARLARININ DA KALDIRILMASINA, 26/12/2012 günü oybirliğiyle karar verildi.
