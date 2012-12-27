@@ -1,0 +1,16 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/10990 E. , 2012/17628 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece davalının itirazının iptaline, takibin devamına ve asıl alacağın % 40'ı tutarında 1675,60 TL icra inkarı tazminatı ödenmesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Davacı alacaklı 23/03/2010 tarihinde başlattığı icra takibi ile takibine dayanak yaptığı 14/04/2009 başlangıç tarihli ve 53 gün süreli oto kiralama sözleşmesi gereğince ödenmeyen 30.09.2009 tarihli ve 562 TL bedelli, 31.10.2009 tarihli ve 1298 TL bedelli, 30.11.2009 tarihli ve 1180 TL bedelli, 31.12.2009 tarihli ve 1449 TL bedelli faturalar nedeniyle toplam 4189 TL'nin davalıdan tahsilini istemiştir.
+Davalı, takibe konu faturaların kapalı fatura olduğunu, bunun borcun ödendiğine dair karine olduğunu, fatura karşılığı kira bedelinin nakit olarak ödendiğini savunmuştur.
+Öğretide ve Yargıtay içtihatlarında;Fatura, satılan emtia veya yapılan iş karşılığında, müşterinin borçlandığı tutarı göstermek üzere, emtiayı satan veya iş yapan tacir tarafından müşteriye verilen bir ticari vesika olarak tarif edilmektedir.
+Ticari bir işletmesi gereği bir mal satmış veya imal etmiş yahut bir iş görmüş veyahut bir yarar sağlamış tacirden, diğer taraf kendisine bir fatura verilmesini ve bu faturanın bedeli ödenmişse, bunun da faturada gösterilmesini isteyebilir.
+Ticari örf ve adete (teamüle) göre, faturanın kapalı olarak düzenlenmiş olması, o fatura bedelinin ödendiğine karine teşkil eder. Bu fatura üzerine ayrıca bedeli alınmıştır sözcüklerinin yazılması gerekli değildir. Faturayı düzenleyenin bu karinenin aksini geçerli delillerle kanıtlaması gerekir.
+Olayımıza gelince; Taraflar arasında imzalanan sözleşmenin özel şartlar bölümünün 4-a maddesinde, kira bedelinin takip eden ayın 10. iş günü makbuz veya fatura karşılığı ödeneceği kararlaştırılmıştır. Bu şart geçerli olup tarafları bağlar.
+Davacı kapalı faturalara dayalı olarak takip başlatmıştır. Davacının takibine dayanak yaptığı faturaların kapalı fatura niteliğinde olmasına ve bunun fatura bedelinin ödendiğine karine teşkil etmesine, davacının bu karinenin aksini geçerli delillerle kanıtlayamamış olmasına ve ticari defterlerini inceleme talebinde bulunmadığı gibi, mahkemece mevcut bilirkişi raporu üzerine, davacı defterlerinin incelenmesine karar verildiği halde, verilen kesin sürede bilirkişi ücreti karşılamadığından davacı defterlerinin incelenemediğinin anlaşılmasına göre, davanın reddine karar verilmesi gerekirken, yazılı şekilde istemin kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.12.2012 tarihinde oybirliğiyle karar verildi.
