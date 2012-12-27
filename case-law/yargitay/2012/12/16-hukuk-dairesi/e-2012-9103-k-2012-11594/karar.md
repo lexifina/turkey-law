@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9103 E. , 2012/11594 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Çekişmeli taşınmaz hakkında 4274 sayılı Yasa'nın 28. maddesi gereği kamulaştırma işlemi yapılmıştır. Aynı Yasa'nın 28/2. maddesi gereği kamulaştırma bedeli köy sandığından ödenmesi gerekmekte olup bu işlemlerin valiliklerce yapılması gerekmektedir. Dosya içerisinde kamulaştırma işlemlerine ilişkin bir takım evraklar mevcut ise de, kamulaştırma bedeline ilişkin belgeler bulunmamaktadır. Bu nedenle kamulaştırma işlemine ilişkin tebliğatlar ile kamulaştırma bedelinin ödenip ödenmediğine ilişkin belge ve eklerinin öncelikle valilikten istenmesi, daha sonra köy karar defterinin 1944 ve 1945 yıllarına ilişkin kayıtları incelenerek, yukarıda ifade edilen işlemlerin yapılıp yapılmadığının sorulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.12.2012 gününde oy birliği ile karar verildi.
