@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4586 E. , 2012/10085 K.
+
+"İçtihat Metni"
+Davacının, dava konusu olayın meydana geldiği meskeninde kullandığı elektrik konusunda davalı ile aralarında yapılmış bir abonelik elektrik satış sözleşmesi olup olmadığına dair dosyada herhangi bir bilgi ve belge bulunmamaktadır. Somut olayın çözümü bakımından incelenmesi gerektiğinden davacının olayın meydana geldiği meskeninde kullandığı elektrik konusunda davalı ile araralarında bir sözleşme olup olmadığının sorularak varsa incelenmesi için dosya içine konulmasının sağlanması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.12.2012 gününde oybirliği ile karar verildi.
