@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23592 E. , 2012/22615 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 03/08/2012 gün ve 2012/12893/45881 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 17/08/2012 gün ve KYB.2012/218541 sayılı ihbarnamesiyle;
+Borçlunun ödeme şartını ihlâli suçundan sanıklar ... ve ... haklarında yapılan yargılama sonucunda beraatlerine dair Acıpayam İcra Ceza Mahkemesinin 22/05/2012 tarihli ve 2012/97 esas, 2012/141 sayılı kararına yönelik itirazın kabulü ile beraat kararının kaldırılmasına ilişkin Acıpayam Asliye Ceza Mahkemesinin 01/06/2012 tarihli ve 2012/91değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Acıpayam İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın, icra müdürünün maddi hatasının taahhüdü geçersiz kılmayacağından bahisle kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Acıpayam Asliye Ceza Mahkemesinin 01/06/2012 tarihli ve 2012/91 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.12.2012 gününde oybirliğiyle karar verildi.
