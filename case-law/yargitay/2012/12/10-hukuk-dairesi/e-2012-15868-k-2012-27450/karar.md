@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/15868 E. , 2012/27450 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... İnş. Tur. Enerji San. ve Tic. A.Ş. 2-... İnş. ve Tes. A.Ş. 3-... İnş. San. Turz. A.Ş. adlarına Av. ... 4-... arasındaki dava hakkında Nizip Asliye Hukuk(İş) Mahkemesinden verilen 10.12.2009 günlü ve 428/867 sayılı hükmün, taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Tebligat Kanununun 11. maddesinde öngörülen, vekil ile takip edilen dava ve işlerde tebligatın vekile yapılacağı hükmüne aykırı olarak, temyiz itirazının reddine ilişkin 20.03.2012 tarihli ek kararın, davalılardan ...’ün çekilme dilekçesi vermeyen vekili yerine kendisine tebliği usulsüz olup; anılan davalının çekilme dilekçesi vermeyen vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 27.12.2012 gününde oybirliğiyle karar verildi.
