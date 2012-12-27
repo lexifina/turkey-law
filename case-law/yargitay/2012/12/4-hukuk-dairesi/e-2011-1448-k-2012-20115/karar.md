@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/1448 E. , 2012/20115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-k.davalı ... vekili Avukat ... tarafından, davalı-k.davacı ... vd. aleyhine 16/02/2007 gününde verilen dilekçe ve 15/03/2007 günlü karşı dava dilekçesi ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen 26/10/2010 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalı-k.davacılar vekili ile duruşmasız olarak da davacı-k.davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne tebligat gideri eksikliğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 21,15 TL'sinin davacı-k.davalıya 111,15 TL'sinin de temyiz eden davalı-k.davacılara sorumlulukları oranında yükletilmesine, peşin alınan harçların bundan mahsubuna 27/12/2012 gününde oybirliğiyle karar verildi.
