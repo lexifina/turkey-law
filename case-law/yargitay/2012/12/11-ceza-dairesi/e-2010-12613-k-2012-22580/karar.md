@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/12613 E. , 2012/22580 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın ... kimlik bilgileriyle 07.02.2003 tarihinde mahalle muhtarından aldığı nüfus cüzdanı talep belgesi ile nüfus idaresinden sahte kimlik temin ettikten sonra 17.09.2004 tarihinde yakalanması şeklindeki olayda, suça konu belgelerin 765 sayılı TCK'nun 350 ve 355. maddeleri kapsamında olup suç ve iddianame tarihinde davaya bakma görevinin Asliye Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı ise de:5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.12.2012 gününde oybirliğiyle karar verildi.
