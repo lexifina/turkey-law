@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/919 E. , 2012/13826 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Antalya 1. Sulh Ceza Mahkemesinden verilen 06.01.2010 gün ve 2008/406 Esas, 2010/14 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.11.2006 tarihli kollukça tutulan tutanak, müştekilerin soruşturma aşamasında alınan samimi beyanları ve dosya içeriğine göre sanığın doğrudan hedef gözetmeksizin alenen cinsel organını teşhir ettiği anlaşıldığından, atılı suçtan mahkûmiyetine karar verilmesi gerektiği halde yerinde olmayan gerekçe ile beraatine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 27.12.2012 tarihinde oybirliğiyle karar verildi.
