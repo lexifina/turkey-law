@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15282 E. , 2012/13808 K.
+
+"İçtihat Metni" Aralarında evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'in yapılan yargılaması sonunda; kamu davasının düşürülmesine dair Darende Sulh Ceza Mahkemesinden verilen 25.02.2010 gün ve 2009/171 Esas, 2010/47 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, 25.02.2010 günlü hükmü CMUK.nın 310. maddesinde öngörülen 1 aylık kanunî süreden sonra 31.03.2010 tarihinde temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 27.12.2012 tarihinde oybirliğiyle karar verildi.
