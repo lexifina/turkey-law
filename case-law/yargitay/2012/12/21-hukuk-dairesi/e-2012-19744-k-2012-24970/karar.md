@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2012/19744 E. , 2012/24970 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+K A R A R
+Dairemizin 08.03.2012 gün ve 2011/1142 E., 2012/3331 K. Sayılı kararı ile dosyanın eksiklikler tamamlanarak gönderilmesi için mahalline geri çevrilmesine karar verilmiş ise de karar gereği tam olarak yerine getirilmeden dosya temyiz incelemesi için Dairemize gönderilmiştir.
+Davalı Kurum Genel Müdürlüğünden, davacının açık kimliği ve şahsi sicil numarası bildirilerek; davacının, satın aldığı basamak intibakı ile 31/12/2009 tarihinde 20.basamakta bulunduğunun kabul edilmesi halinde tahsis tarihi itibarı ile bağlanabilecek (a) ve (b) aylıklarını gösterecek şekilde toplam aylığının hesaplanması, ayrıca, dava tarihi olan 03/04/2009 tarihine kadar Kurumca ödenen aylıklar ile basamak intibakı ile hesaplanacak aylıkları arasındaki farkları ayrıntılı olarak belirlemesi nin istenmesi için mahalline geri çevrilmişse de; kurumun 4956 sayılı Kanunun geçici 2. maddesine görei basamak satın alan sigortalıların aylıkları 1479 sayılı Yasanın 11. maddesine göre tahsis talep tarihinden itibaren yeniden hesaplanarak oluşacak aylık farkları sigortalıya ödeneceğıinden aylık hesaplaması yapılmadığı gerekçesi ile cevap verilmediği anlaşılmakla;
+Davalı Kurumdan sigortalının aylık farklarını ödeyip ödemediği, ödediyse yaptığı ödeme miktarının ne olduğunun, herhangi bir ödeme yapılmadıysa bir önceki geri çevirme kararı doğrultusunda Kurumca ödenen aylıklar ile basamak intibakı ile hesaplanacak aylıkları arasındaki farkları ayrıntılı olarak belirlemesi istenerek alınacak yazı cevabı eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/12/2012 gününde oybirliğiyle karar verildi.
