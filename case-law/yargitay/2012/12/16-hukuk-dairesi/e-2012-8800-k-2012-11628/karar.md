@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8800 E. , 2012/11628 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 191 ada 5 parsel sayılı 308.93 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ..., 191 ada 6 parsel sayılı 372.45 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar Alaettin ve ..., 191 ada 8 parsel sayılı 598,16 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ..., ... ve ... adına tespit edilmiştir. 919 ada 7 parsel sayılı taşınmazın tespit maliklerinden olan davacı ..., adına tespit gören taşınmazın eksik tespit edildiği ve eksik kısmın davalılar adına tespit gören çekişmeli taşınmazlarda kaldığı iddiası ile tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.12.2012 gününde oybirliği ile karar verildi.
