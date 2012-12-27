@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/28229 E. , 2012/28505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık ve mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında Gaziantep 11. Asliye Ceza Mahkemesi'nin 01.05.2008 tarihli 2007/233 Esas - 2008/324 Karar sayılı 5237 sayılı TCK'nın 142/1-b maddesi gereğince verilen ve 17.07.2009 tarihinde kesinleştiği anlaşılan 2 yıl 6 ay hapis cezasına ilişkin ilamın 5237 sayılı TCK'nın 58. maddesi uygulamasında esas alınması yerine; 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 191. maddesi ile denetimli serbestlik tedbiri yaptırımı öngörülen ve bu nedenle 5237 sayılı TCK’nın 58. maddesinin uygulanmasında esas olmayan uyuşturucu madde kullanmak suçuna ilişkin Gaziantep 5. Asliye Ceza Mahkemesi'nin 29.05.2006 tarih ve 2004/433 Esas, 2006/497 Karar sayılı 5237 sayılı TCK’nın 191/1-2-3-4-5, 62. maddeleri gereğince verilen 10 ay hapis cezasına ilişkin ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘ 58. maddenin uygulanmasına ” ilişkin bölüm çıkarılarak, yerine ‘‘5237 sayılı TCK’nın 58/6-7. maddesi gereğince, sanık hakkında hükmolunan cezanın, Gaziantep 11. Asliye Ceza Mahkemesi'nin 01.05.2008 tarihli 2007/233 Esas - 2008/324 Karar sayılı 5237 sayılı TCK'nın 142/1-b maddesi gereğince verilen ve
+17.07.2009 tarihinde kesinleştiği anlaşılan 2 yıl 6 ay hapis cezasına ilişkin önceki hükümlülüğü nedeni ile mükerrirlere özgü infaz rejimine göre çektirilmesine, infaz aşamasında koşullu salıvermede ilave edilecek süre yönünden kazanılmış hakkın gözetilmesine, infazdan sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına” cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2012 gününde oy birliğiyle karar verildi.
