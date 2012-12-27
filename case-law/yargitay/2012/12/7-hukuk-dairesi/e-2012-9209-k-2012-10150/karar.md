@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9209 E. , 2012/10150 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Genel Müdürlüğü'ne izafeten ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 136 ada 14 parsel sayılı 993,19 m2 yüzölçümündeki taşınmaz zilyedinin taşınmazı terk etmesi nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ... Genel Müdürlüğüne izafeten ... dava konusu taşınmazın Ömer Bey Bini Osman Bey Vakfına ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 136 ada 14 parsel sayılı taşınmazın tespit gibi davalı Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı ... Genel Müdürlüğüne izafeten ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Genel Müdürlüğüne izafeten Malatya Vakıflar Bölge Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 27.12.2012 gününde oybirliği ile karar verildi.
