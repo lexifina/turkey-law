@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9207 E. , 2012/10148 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi Vakıflar Genel Müdürlüğüne İzafeten ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 131 ada 4 ve 8 parsel sayılı sırasıyla 399,37 m² ve 673,32 m² yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... Genel Müdürlüğüne izafeten ... dava konusu taşınmazların Ömer Bey Bini Osman Bey Vakfına ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 131 ada 4 ve 8 parsel sayılı taşınmazların tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... Genel Müdürlüğüne izafeten ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Genel Müdürlüğüne izafeten ...'nün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacı taraf harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.12.2012 tarihinde oybirliği ile karar verildi.
