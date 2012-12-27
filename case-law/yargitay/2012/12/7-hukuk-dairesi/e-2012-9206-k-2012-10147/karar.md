@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9206 E. , 2012/10147 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Genel Müdürlüğüne izafeten ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 106 ada 153 parsel sayılı 1421,55 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... Genel Müdürlüğüne izafeten ... dava konusu taşınmazın Ömer Bey Bini Osman Bey Vakfına ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 106 ada 153 parsel sayılı taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... Genel Müdürlüğüne izafeten ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Genel Müdürlüğüne izafeten ...'nün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 27.12.2012 tarihinde oybirliği ile karar verildi.
