@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15274 E. , 2012/13857 K.
+
+"İçtihat Metni"Hırsızlık ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Nevşehir 2. Asliye Ceza Mahkemesinden verilen 16.12.2009 gün ve 2008/53 Esas, 2009/466 Karar sayılı hükümlerin ve temyiz talebinin reddine dair aynı Mahkemenin 19.03.2010 gün ve aynı sayılı Ek Kararının Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa 05.04.2010 tarihinde tebliğ olunan temyizin reddine dair Ek Kararı, 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 14.04.2010 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 27.12.2012 tarihinde oybirliğiyle karar verildi.
