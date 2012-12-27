@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/6845 E. , 2012/10139 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 18.12.2012 günü belirlenen saatte temyiz eden davalı ... mirasçıları ... vd. vekili Av.... ... ... ile karşı taraftan davacı ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, adi ortaklıktan kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği içeriği ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8.857,55 TL harcın davalı taraftan alınmasına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davacı taraf yararına takdir ve tespit olunan 900,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, 27.12.2012 gününde oybirliği ile karar verildi.
