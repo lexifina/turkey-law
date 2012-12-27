@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7056 E. , 2012/10146 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 2473 parsel sayılı 6325 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davacı ... murisi ... ... adına tespit edilmiştir. Davacı ... dava konusu parsele ilişkin tutanak itiraz edilmeksizin kesinleştiği halde tapu kütüğüne tescil edilmediğini öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu 2473 parsel sayılı taşınmazın tespit gibi ... ... adına tapuya tesciline, yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmiş; hüküm, davalı Hazine tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava konusu 2473 parsel sayılı taşınmazın davacı murisi ... ... adına tapuya tesciline ve yargılama giderlerinin davacı üzerinde bırakılmasına karar verildiği, mahkemece davalı Hazine aleyhine vekalet ücretine hükmedilmediği, buna göre davalı Hazine aleyhine herhangi bir hüküm de oluşturulmadığı dikkate alındığında Hazine'nin temyizde hukuki yararı bulunmamaktadır. Bu nedenlerle davalı Hazine'nin temyiz inceleme isteğinin REDDİNE, 27.12.2012 gününde oybirliği ile karar verildi.
