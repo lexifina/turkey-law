@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/19176 E. , 2012/28481 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan şüpheliler Yusuf Sel, ... ve ... haklarında yapılan soruşturma evresi sonucunda, Ödemiş Cumhuriyet Başsavcılığınca düzenlenen 17/10/2011 tarihli ve 2011/67 soruşturma, 2011/2010 karar sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın süresinde yapılmadığından bahisle reddine ilişkin mercii Salihli Ağır Ceza Mahkemesinin 18/01/2012 tarihli ve 2012/29 değişik iş sayılı kararına karşı Adalet Bakanlığının 30.07.2012 tarih ve 2012/12502/44804 sayılı Kanun Yararına bozma isteminde bulunulduğundan bu işe ait dava dosyasının Yargıtay Cumhuriyet Başsavcılığının16.08.2012 tarih ve 2012/18573 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Ödemiş Cumhuriyet Başsavcılığınca verilen 08/05/2010 tarihli kovuşturmaya yer olmadığına dair kararın 7201 sayılı Tebligat Kanunu'na göre 04/11/2011 tarihinde müştekiye tebliğini müteakip, müştekinin 11/11/2011 tarihinde Ödemiş M Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığıyla gönderdiği dilekçeyle anılan karara itiraz etmiş olması karşısında, itirazın 5271 sayılı Ceza Muhakemesi Kanunu'nun 173/3. maddesinde öngörülen 15 günlük yasal süre içerisinde yapıldığı gözetilmeden yazılı şekilde itirazın süre yönünden reddine karar verilmesinde, isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile Salihli Ağır Ceza Mahkemesinin18.01.2012 tarih ve 2012/29 D. iş sayılı kararının 5271 sayılı CMK’nın 309. maddesi gereğince BOZULMASINA, aynı Yasanın 309/4-a madde ve fıkrası uyarınca sonraki işlemlerin yerinde yapılmasına 27/12/2012 tarihinde oybirliğiyle karar verildi.
