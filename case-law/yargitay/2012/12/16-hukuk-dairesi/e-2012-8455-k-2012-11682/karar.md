@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/8455 E. , 2012/11682 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucunda ... Köyü çalışma alanında bulunan 798 ve 799 parsel sayılı, sırasıyla tarla niteliğinde 362,11 ve çalılık niteliğinde 15897,61 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldıkları ve 798 parsel sayılı taşınmazın 1960 yılından beri ...'ın kullanımında olduğu, 799 parsel sayılı taşınmazın Maliye Hazinesinin kullanımında olduğu ve tamamının eylemli orman haline dönüştüğü şerhleri verilerek davalı Hazine adına tespit edilmiştir. Davacı ..., zilyetliği altında bulunan taşınmazın bir bölümünün 799 parsel sayılı taşınmaz içerisinde tespit edildiğini iddia ederek, bu bölümün annesinden intikalen zilyetliğinde bulunan 798 parsel sayılı taşınmaza eklenmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine, karar verilmiş; hüküm, davacı Münever Aldın vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.12.2012 gününde oybirliği ile karar verildi.
