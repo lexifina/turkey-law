@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2012/21809 E. , 2012/46619 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanıklar ... ve ... hakklarında yapılan yargılama sonunda ... 1.Asliye Ceza Mahkemesinin 2007/454 Esas, 2007/724 sayılı kararı ile gelen dosya Dairemizin 11.10.2012 gün ve 2011/17113 Esas, 2012/43285 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2012/298680 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 11.10.2012 gün ve 2011/17113 esas, 2012/43285 karar sayılı ilamının 1.nolu bendin son paragrafında "1.fıkrada yazılı diğer haklardan ise hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" yazılması" şeklinde cümle eksik yazılmakla maddi hatanın yapıldığı anlaşılmakla, 5560 Sayılı Yasanın 29. maddesi ile değişik 5320 sayılı Yasanın 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın l nolu bendin son paragrafında "1.fıkrada yazılı diğer haklardan ise hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 27/12/2012 tarihinde oybirliğiyle karar verildi.
