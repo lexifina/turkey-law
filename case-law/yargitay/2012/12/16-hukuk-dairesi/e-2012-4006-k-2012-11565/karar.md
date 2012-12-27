@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4006 E. , 2012/11565 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Tespit dayanağı olan Eylül 1927 tarih 55, Eylül 1927 tarih 54, T.Sani 1939 tarih 48, Mart 1957 tarih 8, Ağustos 1958 tarih 7, Ağustos 1958 tarih 8, Ağustos 1960 tarih 26, Ağustos 1960 tarih 27, Kasım 1968 tarih 61, Aralık 1971 tarih 63, , Mayıs 1977 tarih 26, Temmuz 1978 tarih 15, Temmuz 1978 tarih 19, Kasım 1980 tarih 14, Mart 1993 tarih 1, Ekim 1993 tarih 1, Mart 1997 tarih 9, Mart 1997 tarih 11, Ekim 1993 tarih 2 numaralı tapu kayıtlarının, iktisap sebepleri belirtilerek, tesisinden itibaren tüm tedavüllerinin, birbirini takip eder ve okunaklı şekilde mahalli Tapu Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından getirtilerek dosyasına konulması,
+2- Bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediği araştırılarak, revizyon görmüş ise revizyon gördüğü parsellere ait kadastro tutanaklarının onaylı örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.12.2012 gününde oybirliğiyle karar verildi.
