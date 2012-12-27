@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/15491 E. , 2012/17514 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye-İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılardan ... Enerji Turz.Elek.Rad.Cih.Nak.Loj.Hiz.Müh.İnş.Taah.Tic.ve San.A.Ş. tarafından, süresi içinde alacağa ilişkin olarak temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle 4.870,00.-TL’yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27/12/2012 tarihinde oybirliğiyle karar verildi.
