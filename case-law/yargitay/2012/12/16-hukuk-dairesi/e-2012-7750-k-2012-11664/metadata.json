@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Hukuk Dairesi",
+  "chamber_as_listed": "16. Hukuk Dairesi",
+  "esas_no": "2012/7750",
+  "karar_no": "2012/11664",
+  "decision_date": "2012-12-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=787222900",
+  "source_id": "787222900",
+  "source_sha256": "550359b48370b25c3f9761c77e1ffc698fe036d25a78a153db8813bf1a3df214",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:787222900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
