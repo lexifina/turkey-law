@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/11382 E. , 2012/46575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli Kamu Malına Zarar Verme, Kasten Yangın Çıkarma
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın ... E tipi kapalı ceza infaz kurumu C-2 koğuşunda diğer sanıklarla birlikte tutuklu olarak kaldığı, cezaevi kantininden daha önceden aldıkları semaveri değiştirmek istedikleri, fakat bu isteklerinin kabul edilmediği, bunun üzerine sanık ... ile birlikte infaz koruma memurları ile tartışarak koğuşta bulunan yatak ve battaniyeleri ateşe vererek yakmak, ayrıca cezaevi yemekhanesinin camını kırmaktan ibaret olan eylemlerinin TCK'nın 44.maddesi uyarınca aynı yasanın 152/2-a maddesinde düzenlenen yakarak mala zarar verme suçunu oluşturacağı gözetilmeden, yazılı şekilde her iki suçtan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, CMUK'nun 325.maddesi uyarınca bozmanın hükmü temyiz etmeyen sanık ...'a da sirayetine, 27.12.2012 gününde oybirliği ile karar verildi.
