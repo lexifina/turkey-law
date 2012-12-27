@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2012/22257 E. , 2012/30189 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı banka davalıların murisi ...'ın 6.8.2008 tarihinde tüketici kredisi çektiğini, geri ödeme süresi içinde 20.1.2010 tarihinde vefat ettiğini, bakiye borçların ihtara rağmen mirasçıları tarafından ödenmediğinden takip başlattıklarını bildirerek itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalılar davanın reddini dilemişlerdir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta, davacı ile davalı işletme sahibi arasında 4077 sayılı kanunda belirtilen şekilde hizmet ve satış sözleşmesi bulunmaktadır. Somut olayda tüketici kredisi kullanan Abdullah'ın vefatı üzerine mirasçıları olan davalılardan bakiye borcun tahsili için eldeki dava açıldığından, tüketici sıfatı olan Abdullah'ın halefi olan davalılara karşı açılacak davanın da temel ilişkiye bağlı olarak tüketici mahkemesinde görülmesi gerekir.
+4077 sayılı yasanın 23. maddesi bu kanunu uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde mahkemece ayrı bir Tüketici mahkemesi varsa dava dilekçesinin görev yönünden reddine karar verilmesi, yok ise ara kararı verilerek davaya Tüketici Mahkemesi Sıfatıyla bakılması gerekirken, yazılı şekilde işin esasına girilerek karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın temyiz eden davalılar yararına BOZULMASINA, 2. bentte gösterilen nedenle davalıların diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27.12.2012 gününde oybirliğiyle karar verildi.
