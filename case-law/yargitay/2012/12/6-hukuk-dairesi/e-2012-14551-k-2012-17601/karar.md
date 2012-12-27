@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/14551 E. , 2012/17601 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, borçlu ortağın, alacaklısı tarafından açılmış, ortaklığın giderilmesi istemine ilişkindir.. Dosya içerisinde bulunan ... İcra Hukuk Mahkemesinin 2008/6 Esas, 2008/3 Karar sayılı kararı ile ... Köyü ..., ..., ..., ..., ..., ... parsel, ... Köyü ..., ..., ..., ..., ... parsel, ... Köyü ..., ..., ..., ... parsel sayılı taşınmazlarda alacaklı tarafa ortaklığın giderilmesi davası açmak üzere İİK.'nun 121/2 maddesi gereğince yetki verilmesine karar verilmiştir. Ancak dava konusu edilen ve mahkemece satışına karar verilen ... parsel sayılı taşınmaza ilişkin İcra Mahkemesince ortaklığın giderilmesi davası açılması için verilmiş bir yetki belgesi bulunmamaktadır. Alacaklıya dava konusu ... parsel sayılı taşınmaz yönünden de dava açılması konusunda İİK.'nun 121. maddesi gereğince İcra Mahkemesi tarafından verilmiş yetki belgesi ibraz ettirilerek, dosya içerisine alınması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.12.2012 tarihinde oybirliğiyle karar verildi.
