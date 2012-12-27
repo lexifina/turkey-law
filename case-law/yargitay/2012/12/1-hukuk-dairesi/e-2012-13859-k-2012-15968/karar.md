@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2012/13859 E. , 2012/15968 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında birleştirilerek görülen davada;
+Davacı vekili, kapanan yollardan ihdas edilen çekişme konusu 1015 (43) nolu parselin içinde bulunduğu alanda ... Belediyesi ile ... Büyükşehir Belediyesi tarafından yapılan imar düzenlemelerinin idari yargı yerinde iptal edildiğini, öte yandan kapanan yollardan ihdas edilen taşınmazların kamu alanları dışında kullanılamaycağını ve özel mülkiyete konu olamayacağını ileri sürerek, anılan parselin ihyası sureti ile kök parsele dönülmesine karar verilmesini istemiştir.
+Bir kısım davalılar ile dahili davalı, davanın reddini savunmuşlardır.
+Mahkemece, çekişme konusu yerin idari tasarrufla ... Belediyesi sınırlarından çıkarılıp ... Belediyesine dahil edildiği gerekçesiyle ... Belediyesi yönünden hüküm kurulmasına yer olmadığına, diğer davalılar yönünden açılan davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+
+Davacı ..., idare tarafından yapılan imar işlemlerinin idari yargı yerinde iptal edilerek kesinleştiğini, böylece idari karara dayalı olarak oluşan sicil kayıtlarının TMK'nın 1025. maddesi hükmü uyarınca yolsuz tescil durumuna düştüğünü ileri sürerek iptal ve ihyaya karar verilmesini istemiş olup, mahkemece davanın reddine karar verilmiştir.
+Gerçekten de; idari işlemin iptal edilerek kesinleştiği ve sicilinde yolsuz tescil durumuna düştüğü sabit ise de; ...'nin davasının kabul edilebilmesi bakımından taşınmazda imar öncesinde ...'nin mülkiyetten kaynaklanan bir hakkının var olması gerekir. Oysa çekişmeli yerin öncesinde Hazinenin mülkiyetten kaynaklanan bir hakkının bulunmadığı, kapanmış yolların Tapu Kanunu'nun 21. maddesi, 3194 Sayılı İmar Yasası'nın 11. maddesi hükmü uyarınca içinde bulunduğu tüzel kişilik adına tescil edileceğinden mahkemece işin esası bakımından yazılı olduğu üzere karar verilmiş olmasında bir isabetsizlik yoktur. Davacı vekilinin bu yöne değinen temyiz itirazları yerinde değildir. Reddine.
+Ancak, taraflar arasında mülkiyet ihtilafı bulunmayıp, davadaki istek kamusal tasarruftan kaynaklanan sicil kaydının düzeltilmesine ilişkin bulunduğundan hüküm altına alınması gerekli avukatlık ücreti maktu olması gerekirken nispi olarak tayin edilmiş olması doğru değildir.
+Ne var ki; anılan bu husus yeniden yargılamayı gerektirmediğinden, hükmün 6. maddesindeki " Davalılar kendilerini vekille temsil ettirmiş bulunduklarından Avukatlık Asgari Ücret Tarifesi uyarınca davacı Hazinenin harçtan muaf olması nedeniyle taşınmazın keşif esnasında belirlenen imar parsel arsa değeri olan 30.520,00 TL üzerinden hesaplanan 3.557,00 TL nispi vekalet ücretinin davacı Hazineden alınarak vekili bulunan davalılara verilmesine '' ibaresinin hüküm fıkrasından çıkartılarak yerine; " Bir kısım davalılar kendilerini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 1.000.-TL maktu vekalet ücretinin davacıdan alınarak, ... Belediyesi dışında vekili bulunan davalılar ile dahili davalı ... Başkanlığına verilmesine, '' ibaresinin eklenmesine, hükmün bu şekliyle düzeltilmesine, 6100 sayılı H.M.K.'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 436/2. (6100 sayılı HMK'nun 370/2. md.) maddesi uyarınca kararın DÜZELTİLEREK ONANMASINA, 27.12.2012 tarihinde oybirliğiyle karar verildi.
