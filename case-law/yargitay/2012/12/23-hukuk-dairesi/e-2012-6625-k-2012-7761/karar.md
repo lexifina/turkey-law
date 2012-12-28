@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2012/6625 E. , 2012/7761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı Karadeniz Vergi Dairesi Müdürlüğü vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, borçluya ait taşınmazın 30.04.2010 günü satıldığını ve düzenlenen sıra cetvelinde müvekkili ile davalı Vergi Dairesi’nin garameye dahil edildiğini, oysa adı geçen davalının 12.905,38 TL’lik tek kalem alacağı varken, İcra Müdürlüğü'ne gönderilen yazının yanlış yorumlanması nedeniyle daha yüksek bir miktarın hesaplamaya esas alındığını, İİK’nın 206. maddesi uyarınca alacaklarının öncelikli olması nedeniyle Vergi Dairesi’nin garameye alınamayacağını, alınsa bile, alacağının hatalı hesaplandığını ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı Vergi Dairesi vekili, 10.6.2010 tarihi itibariyle alacağın 13.071,04 TL olduğunu, İcra Müdürü'nün hesap hatasından kaynaklanan işlem nedeniyle kusurlarının bulunmadığını, iddiaların kabulü mümkün olsa bile masraf ve vekalet ücretinden sorumlu tutulamayacaklarını savunarak, davanın reddini istemiştir.
+Diğer davalılar, davaya cevap vermemiştir.
+Mahkemece, Dairemizin kısa karar ve gerekçeli karar arasında çelişki bulunduğuna işaret eden uyulan bozma ilamı ve dosya kapsamına göre, İcra Müdürü'nün vergi alacağı hesabını yanlış yaptığı, 08.06.2010 itibariyle vergi alacağının 13.071,04 TL olduğu ve garame hesabında bu tutarın dikkate alınması gerektiğinden bahisle davanın kabulüne, davalıların dava açılmasına sebebiyet vermedikleri gerekçesiyle yargılama giderlerinden sorumlu tutulmamalarına karar verilmiştir.
+Kararı, davalı ... Vergi Dairesi Müdürlüğü vekili temyiz etmiştir.
+Dava, haciz sıra cetveline itiraza ilişkindir.
+Borçluya ait mahcuz satış bedelinin bütün alacaklıların alacağını karşılamaması halinde düzenlenecek sıra cetveline itiraz, alacağın esas ve miktarına yönelikse dava yoluyla genel mahkemede ( İİK’nın mad.142/1), itiraz sadece sıraya yönelikse şikayet yoluyla icra mahkemesinde (İİK’nın mad. 142/son) ileri sürülmelidir.
+Davacı vekili, davalı Vergi Dairesi'nin 12.905,38 TL’lik tek kalem alacağı varken, İcra Müdürlüğü'ne gönderilen yazının yanlış yorumlanması nedeniyle daha yüksek bir miktarın hesaplamaya esas alındığını, İİK’nın 206. maddesi uyarınca alacaklarının öncelikli olması nedeniyle Vergi Dairesi’nin garameye alınamayacağını, alınsa bile, alacağının hatalı hesaplandığını ileri sürerek, sıra cetveline itiraz etmiştir.
+Davacının itirazı, davalı Vergi Dairesi alacağının doğumuna, miktarına ve esasına ilişkin bulunmadığından, sıraya ilişkin şikayet niteliğinde olan bu itirazı incelemekle İİK'nın 142/ son maddesi uyarınca icra mahkemesi görevlidir.
+Bu durumda, mahkemece, icra mahkemesinin görevli olduğu dikkate alınarak görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esasına girilerek hüküm kurulması doğru görülmemiştir
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Vergi Dairesi Müdürlüğü vekilinin temyiz itirazlarının kabulü ile, hükmün davalı .... Vergi Dairesi Müdürlüğü yararına BOZULMASINA, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28.12.2012 tarihinde oybirliğiyle karar verildi.
