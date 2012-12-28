@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9319 E. , 2012/11793 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Aksu İlçesi, Çamköy Köyü 13281 ada 22 parsel sayılı 196 m2 yüzölçümündeki taşınmaz, çalılık niteliğiyle, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı beyanlar hanesine yazılarak Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendisinin kullanımında olduğunun beyanlar hanesine yazılması istemiyle dava açmıştır. Mahkemece davanın kabulüne, çekişmeli Çamköy Köyü 13281 ada 22 sayılı parselin çalılık niteliğinin iptaline, tarla niteliği ile 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığının tespitine, ... adına tapuya tesciline, taşınmazın Ali oğlu 1978 doğumlu ... kullanımında olduğunun tespitine bu hususun tapu kütüğünün beyanlar hanesinde gösterilmesine, karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2012 gününde oybirliği ile karar verildi.
