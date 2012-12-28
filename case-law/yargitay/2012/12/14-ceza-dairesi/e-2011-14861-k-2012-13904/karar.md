@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14861 E. , 2012/13904 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çorum 4. Asliye Ceza Mahkemesinden verilen 22.10.2007 gün ve 2007/113 Esas, 2007/284 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında mağdureye yönelik eylemi nedeniyle TCK.nın 109/1 ve 109/3-f maddelerine göre verilen 2 yıl hapis cezası, TCK.nın 109/5. maddesiyle artırılırken yanlış hesap sonucu 3 yıl yerine, 2 yıl 6 ay olarak ve TCK.nın 62. maddesiyle yapılan indirim sonucu da 2 yıl 6 ay yerine 2 yıl 1 ay olarak eksik cezaya hükmolunması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.12.2012 tarihinde oybirliğiyle karar verildi.
