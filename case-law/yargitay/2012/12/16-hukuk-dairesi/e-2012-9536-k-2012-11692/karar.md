@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9536 E. , 2012/11692 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sonucunda ... Köyü çalışma alanında bulunan 116 ada 983 ve 984 parsel sayılı 2290.47 ve 1173.52 metrekare yüzölçümünde tarla vasıflı taşınmazlar, beyanlar hanelerine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. ... oğlu ...'ın 2004 yılından beri kulllanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde adlarına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve dava konusu 116 ada 983 ve 984 parsel sayılı taşınmazların beyanlar hanesinde yazılı bulunan "... oğlu ...'ın 2004 yılından beri kullanımındadır" ibaresinin, " ... oğlu 1959 doğumlu ...'ın 2004 yılından beri kullanımındadır" şeklinde düzeltilmesine, taşınmazların bu hali ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2012 gününde oybirliği ile karar verildi.
