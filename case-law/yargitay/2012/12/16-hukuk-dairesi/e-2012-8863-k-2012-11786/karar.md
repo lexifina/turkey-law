@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8863 E. , 2012/11786 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Dava konusu Kuşdili Mahallesi (Eski) 165 ada 12 parsel (yeni 2437 ada 1 parsel 2438 ada 1 parsel, 2439 ada 1 parsel) sayılı 8.274 metrekare yüzölçümündeki taşınmaz, tarla niteliğiyle 22.02.1977 tarihinde encümen kararıyla Kırşehir Belediyesi adına tapuya tescil edilmiş, imar uygulaması sonucu 1.107 metrekaresi 2437 ada 1 parsele, 4.421 metrekaresi 2438 ada 1 parsele, 333 metrekaresi 2439 ada 1 parsele ve 2.413 metrekaresi de düzenleme ortaklık payına gitmiş ve bu şekilde tapuya tescil edilmiştir. Davacı Hazine çekişmeli taşınmazın düzenleme ortaklık payının yanlış hesaplandığı iddiasıyla 24.71 metrekarelik bölümün adına tescili talebiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2012 gününde oybirliği ile karar verildi.
