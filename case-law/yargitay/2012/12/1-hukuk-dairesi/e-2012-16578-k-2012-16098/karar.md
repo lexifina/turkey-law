@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2012/16578 E. , 2012/16098 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı... 1. Asliye Hukuk Hakimliğinden verilen 03.05.2011 gün ve 2008/193 esas 2011/278 sayılı hükmün onanmasına ilişkin olan 2.7.2012 gün ve 6909-8305 sayılı kararın düzeltilmesi süresinde davalı ... vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK.'nun 440.maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3.maddesi yollamasıyla karar düzeltme isteğinin REDDİNE, davalı ...'den usulün 442/3. maddesi ve 4421 sayılı Yasa gereğince takdiren 203.00.-TL para cezası ile 41.00.-TL red harcının alınarak Hazineye gelir kaydına, 28.12.2012 tarihinde oybirliğiyle karar verildi.
