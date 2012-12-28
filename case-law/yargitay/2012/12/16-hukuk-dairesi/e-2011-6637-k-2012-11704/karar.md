@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2011/6637 E. , 2012/11704 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosya içinde bulunan ... Asliye Hukuk Mahkemesi'nin 1989/291-1996/124 sayılı karar örneğinde Kara ... mirasçısı olarak gösterilen ve kendilerine karar tebliğ edilen..., ...kızı ... ve...ile bu listede ismi olmayıp karar tebliğ edilenler haricindeki Kara ... mirasçılarına ve davacı... mirasçısı...e kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik dikkate alınarak usulüne uygun biçimde tebliği ve temyiz süresinin beklenilmesi,
+2- 281 parsel sayılı taşınmazın tespit maliki Kara ... mirasçılarını gösterir ... Sulh Hukuk Mahkemesi'nin 28.04.1993 tarih ve 1992/275-1993/50 sayılı karar örneğinin,
+3- Belirtilen veraset ilamına ait dosyadaki nüfus kayıtları da dikkate alınarak tüm Kara ... mirasçılarının verasete esas ait nüfus kayıt örneklerinin,
+4- Çekişmeli 282 parsel sayılı taşınmaza uygulanan tapu kaydının geldisi olan ... ilçesi ... Köyü, Şubat 1338 tarih 2 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavülleri ve varsa harita, plan veya krokisi ile, kadastro sırasında revizyon görüp görmediği mahalli Tapu Sicil Müdürlüğü ile Kadastro Müdürlüğünden sorularak, revizyon görmüşse revizyon gördüğü taşınmaza ait kadastro tutanak örneklerinin (kesinleşip kesinleşmediği belirtilir şekilde),
+5- Çekişmeli 281 parsel sayılı taşınmaza komşu 291 parsel sayılı taşınmazın kesinleşme durumunu da gösterir şekilde onaylı tutanak örneği ile varsa dayanak belgelerinin, tutanağı kesinleşmiş ise kadastro sonucu oluşan tapu kaydının, şayet davalı ise düzenlenecek dosya inceleme tutanağının, temyiz incelemesi için Yargıtay'a gönderilmiş ise onaylı karar örneğinin,
+6- Çekişmeli taşınmazlara komşu 286 287 ve 288 parsel sayılı taşınmazlarla ilgili ... Kadastro Mahkemesinin 1997/7-2001/19 sayılı dosyasının, dosyanın bulunamaması halinde ise karar örneğinin kesinleşme durumunu gösterir şekilde getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.12.2012 gününde oybirliği ile karar verildi.
