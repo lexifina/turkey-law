@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/9539 E. , 2012/11694 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 170 ada 136 parsel sayılı 8474,90 metrekare yüzölçümünde, tarla vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. ... oğlu 1933 doğumlu ... ...nun Hazinenin kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde kullanıcı olarak babasının gösterildiğini, ancak babasının soyadının yanlış yazıldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve dava konusu 170 ada 136 parsel sayılı taşınmazın beyanlar hanesinde yazılı bulunan "... ...'nun 1995 yılından beri kullanımındadır" ibaresinin "... ... ...'nun 1995 yılından beri kullanımındadır" şeklinde düzeltilmesine ve bu hali ile Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2012 gününde oybirliği ile karar verildi.
