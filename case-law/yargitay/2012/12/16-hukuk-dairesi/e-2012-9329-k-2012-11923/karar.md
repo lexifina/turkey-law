@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9329 E. , 2012/11923 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Hacı Mustafa Köyü çalışma alanında bulunan eski 509 parsel sayılı 48725 metrekare yüzölçümündeki taşınmaz, 114 ada 1 parsel numarasıyla ve 47594,30 metrekare olarak tespit edilmiştir. Davacılar, kendilerine ait 114 ada 1 sayılı parsele kuzeyden komşu bulunan 247 sayılı parselden ifrazen oluşan 923, 924 ve 925 sayılı parseller uygulama kadastrosu çalışmalarına dahil edilmemiş ise de, komşu parsellerin kendi parsellerine tecavüzlü olması nedeniyle bu parsellerin de uygulamaya dahil edilerek sınırın düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda Mahkemenin görevsizliğine, dosyanın görevli ve yetkili K.Maraş Asliye Hukuk Mahkemesine gönderilmesine, 114 ada 1 sayılı parselin tutanak asıllarının Kadastro Müdürlüğüne iadesine karar verilmiş; hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.12.2012 gününde oybirliğiyle karar verildi.
