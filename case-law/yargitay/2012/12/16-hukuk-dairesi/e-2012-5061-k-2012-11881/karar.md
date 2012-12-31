@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5061 E. , 2012/11881 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+3402 sayılı Yasa'nın 41. maddesi uyarınca yapılan düzeltme işleminin iptali istemi ile açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro Müdürlüğünce 3402 sayılı Yasa'nın 41. maddesine göre ...'ın başvurusu ile yapılan düzeltme işlemi sonucu verilen kararla Değirmen Çayı Köyü çalışma alanında ve ... adına tapuda kayıtlı bulunan 2755 parsel sayılı 1727 metrekare yüzölçümündeki taşınmazın yüzölçümü 2576.05 metrekare, ... adına tapuda kayıtlı bulunan 2754 parsel sayılı 3060 metrekare yüzölçümündeki taşınmazın yüzölçümü 2565.60 metrekare, ... adına tapuda kayıtlı bulunan 2758 parsel sayılı 3900 metrekare yüzölçümündeki taşınmazın yüzölçümü 3545.35 metrekare olarak düzeltilmiştir. Davacı ..., yapılan düzeltme işleminin hatalı olduğu iddiasına dayanarak iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.12.2012 gününde oybirliği ile karar verildi.
