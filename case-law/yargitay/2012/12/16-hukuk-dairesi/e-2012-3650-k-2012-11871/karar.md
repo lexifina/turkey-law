@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/3650 E. , 2012/11871 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+3402 sayılı Yasa'nın 41. maddesi uyarınca yapılan düzeltme işleminin iptali istemi ile açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro Müdürlüğünce 3402 sayılı Yasa'nın 41. maddesine göre re'sen yapılan düzeltme işlemi sonucu verilen kararla Meşrutiyet Mahallesi çalışma alanında ve Hazine adına tapuda kayıtlı bulunan 358 ada 3 parsel sayılı 3633 metrekare yüzölçümündeki taşınmazın yüzölçümü 3422.59 metrekare, 357 ada 46 parsel sayılı 4793 metrekare yüzölçümündeki taşınmazın yüzölçümü 4132.55 metrekare, ... adına tapuda kayıtlı bulunan 358 ada 1 parsel sayılı 3647 metrekare yüzölçümündeki taşınmazın yüzölçümü 36828.40 metrekare olarak düzeltilmiştir. Davacı Hazine, yasal süresi içinde yapılan düzeltme işleminin hatalı olduğu iddiasına dayanarak iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili ve davalı İdare vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.12.2012 gününde oybirliği ile karar verildi.
