@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/18897 E. , 2013/24 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı TCK.nun 52/4. madde ve fıkrasının "adli para cezasının ödenmesi için, hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verilebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verilebileceği" hükmü karşısında, bunlardan ancak birinin uygulanabileceğinin gözetil- memesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün (ONANMASINA), 03.01.2013 gününde oybirliğiyle karar verildi.
