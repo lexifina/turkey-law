@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2012/17893 E. , 2013/39 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+... olarak görülen davada ... Sulh Hukuk Mahkemesi’nce verilen 03/09/2012 tarih ve 2012/921-2012/990 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili bankanın müşterisi bulunan dava dışı ...'a kargo aracılığı ile gönderilen 4 adet farklı bedel ve tarihlerdeki bononun kargo şirketinde kaybolduğunu ileri sürerek bonoların iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia ve dosya kapsamına göre, 6762 sayılı Türk Ticaret Kanunu'nun 4. maddesine göre Türk Ticaret Kanunu'nda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayılacağı, yine aynı Yasanın 5/2. maddesi uyarınca bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve TTK.’nun 4. maddesinde ticari sayılan davalara ticaret mahkemesinde bakılacağı, bu nedenle TTK.’nun 669 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda HMK.’nun 383. maddesinde öngörülen aksine düzenleme bulunduğundan sulh hukuk mahkemeleri değil asliye hukuk (ticaret) mahkemelerinin görevli olduğu gerekçesiyle mahkemenin görevsizliğine, dosyanın ... Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,15 TL temyiz ilam harcının temyiz edenden alınmasına, 04/01/2013 tarihinde oybirliğiyle karar verildi.
