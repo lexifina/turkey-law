@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/9379 E. , 2013/67 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların, 5237 sayılı Yasanın 204/1, 43, 62/1 ve 53. maddelerine göre 2 yıl 1 ay hapis cezası ile cezalandırılmalarına.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanık ... müdafii ile sanık ...'nun yerinde görülmeyen sair temyiz itirazlarının reddine: ancak;
+5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanıkların, sanık ...'in katılan ...'ya olan borcuna karşılık olmak üzere suça konu çekleri cirosu bulunan ... vasıtasıyla aynı anda katılanın vekiline verdiklerinin anlaşılması ve TCK’nun 43/1. maddesi uyarınca fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı cihetle sanıkların güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayini gerektiği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık ... müdafii ile sanık ...'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına 07.01.2013 gününde oybirliğiyle karar verildi.
