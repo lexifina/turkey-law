@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/19172 E. , 2013/51 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Haksız olarak yakalanıp bir süre tutuklu kalan davacının, tazminat istemine dayanak gösterediği Diyarbakır 3 nolu Devlet Güvenlik Mahkemesinin 02/05/2000 gün ve 1998/163 esas, 2000/63 sayılı beraat kararının mahalli Cumhuriyet Savcısı tarafından temyizi üzerine, Yargıtay 9. Ceza Dairesinin 18/01/2001 gün ve 2000/2469 esas, 2001/93 sayılı ilamı ile davacı da dahil olmak üzere bir kısım sanıklar yönünden hükümden sonra yürürlüğe giren 4616 sayılı Yasa kapsamında yeniden değerlendirme yapılmak üzere bozulmasına karar verilmesi üzerine, aynı mahkemece yapılan yargılama sonucu 13/02/2001 tarih ve 2001/46 esas, 2001/58 sayılı kararı ile davacı yönünden açılmış bulunanan kamu davasının 4616 sayılı Kanun 1. maddesinin 1. fıkrasının 4. bendi gereğince kesin hükme bağlanmasının ertelenmesine karar verildiğinin anlaşılması ve davacının temyiz istemi yönünden uygulanması gereken 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanunun 1. maddesinin 6. fıkrasında hangi hallerde tazminat istenebileceğinin tahdidi şekilde sıralandığı ve belirtilen şartların davacı yönünden oluşmadığının anlaşılması karşısında, yerel mahkemece aynı yönde yapılan değerlendirme sonucu gerekçeleri gösterilerek davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07.01.2013 tarihinde oybirliğiyle karar verildi.
