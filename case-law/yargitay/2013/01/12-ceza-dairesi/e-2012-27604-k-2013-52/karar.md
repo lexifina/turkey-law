@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/27604 E. , 2013/52 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat
+Hüküm : Davanın kısmen kabulü ile 207,33 TL maddi, 1.500 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı ve davacı vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı ve davacı vekillerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması,
+2- Davacı vekilinin dava dilekçesinde tarih belirtmeden faiz talep etmesi karşısında, dava tarihinden itibaren faize hükmedilmesi gerekirken, hükmolunan maddi tazminat yönünden ''14/11/2003'' tarihinden beraat ettiği ''23/12/2003'' tarihleri arasında işleyecek faizi ile şeklinde yasal faize karar verilmesi ve hükmolunan manevi tazminat yönünden ise yasal faize hükmedilmemesi,
+Kanuna aykırı olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında tespit edilen maddi tazminat miktarına ilişkin bölümde yasal faize ilişkin kısımda yer alan ''14/11/2003'' tarihinden beraat ettiği ''23/12/2003'' tarihleri arasında işleyecek faizi''ile ibaresinin çıkartılarak yerine ''dava tarihinden işleyecek yasal faizi'' ile ibaresinin yazılması ve manevi tazminat miktarına ilişkin kısmın son bölümüne aynı şekilde ''dava tarihinden işleyecek yasal faizi ile'' ibaresinin yazılması ve asgari ücret üzerinden
+maddi tazminata hükmedilmiş olması nedeniyle hesaplamada dikkate alınmayan hafta sonu, dini ve milli bayram tatillerine ilişkin sürelerin de maddi tazminat miktarına ilavesi sonucu hüküm fıkrasında maddi tazminatın ''296,18'' TL' ye yükseltilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.01.2013 tarihinde oybirliğiyle karar verildi.
