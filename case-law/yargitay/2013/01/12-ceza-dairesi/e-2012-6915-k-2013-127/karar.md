@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/6915 E. , 2013/127 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 2-b, 52/2-4, 53/6. maddeleri gereğince mahkumiyet .
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay tarihinde sanığın idaresindeki çekici ile Kocaeli istikametinden Yalova istikametine seyir halinde iken Halıdere Beldesi girişinde bulunan olay yerine geldiğinde, yol çalışması yapılması nedeni çift yönlü olan yolda sol şeritte iken, solundan yola giren 2001 doğumlu mağdura aracının sol ön tampon kısmı ile çarparak yaralanmasına neden olduğu olayda, tanık ...'nin beyanına göre yolun sol tarafında beklemekte olan mağdur ve diğer yayaları, yolun sağından soluna geçtikleri sırada gördüğünü beyan eden sanığın dikkatini yola vermemesi, takoğraf hız göstergesine göre çarpma anında 78 km/s hızla seyir ederek meskun mahalde bulunan, yol çalışması yapılan alana girerken hızını azaltmaması ve aracının çekici olması nedeni ile yolun sağ şeridini kullanması gerekirken sol şeridi kullanmış olması nedeni şerit izleme kurallarına uymadığından olayda kusurlu olduğu 10.11.2008 ve 21.05.2009 tarihli bilirkişi raporlarının oluşa uygun olduğu dikkate alındığında mahkemenin kabulunde bir isabetsizlik görülmediğinden, tebliğnamdeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın, hükmün açıklanmasının geri bırakılması gerektiğine, kusurunun bulunmadığına, eksik incelemeye, ehliyetinin geri alınmasına ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 07/01/2013 tarihinde oybirliğiyle karar verildi.
