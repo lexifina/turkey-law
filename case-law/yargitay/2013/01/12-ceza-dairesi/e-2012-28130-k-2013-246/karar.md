@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/28130 E. , 2013/246 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın REDDİ
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Tazminat istemine dayanak olan İzmir 8. Ağır Ceza Mahkemesinin 2004/135 Esas - 2009/153 Karar sayılı beraat kararının davacı aleyhine temyiz edilip edilmediği, temyiz edilmediyse hangi tarihte kesinleştiği ve kesinleşme şerhli örneğinin davacıya tebliğ edilip edilmediği ile davanın süresinde açılıp açılmadığının tespit edilmesinden sonra sonucuna göre bir karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.01.2013 tarihinde oy birliğiyle karar verildi.
