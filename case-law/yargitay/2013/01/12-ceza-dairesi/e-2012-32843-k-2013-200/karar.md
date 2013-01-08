@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2012/32843 E. , 2013/200 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeyle karar verildiğine, hükmolunan hapis cezasının adli para cezasına çevrilmemesine, erteleme hükümlerinin uygulanmamasına ilişkin yerinde görülmeyen tüm; katılanlar vekilinin sanığa üst sınırdan ceza tayin edilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- Mağdur ...'ün anlatımı da dikkate alındığında; oluşa ve dosya içeriğine göre; sarı renkli devamlı iki şerit çizgisini dikkate almadan, iki platformlu yolun karşı bölümünde seyrederek, karşı istikamette kendi şeridinde ilerleyen ... yönetimindeki motosikletle çarpışıp, tam kusurlu olarak kazaya sebebiyet veren otomobil sürücüsü sanığın eyleminde bilinçli taksir koşullarının oluştuğu, tayin olunan cezasında bu nedenle 5237 sayılı TCK'nın 22/3. maddesi uyarınca arttırım yapılması gerektiği gözetilmeden, bu konuda olumlu ya da olumsuz bir karar verilmeksizin, yazılı şekilde hüküm tesisi,
+2- Kabule göre de;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, tam kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölümüne, bir kişinin yaşamını tehlikeye sokacak ve ağır (5) derece
+kemik kırığı oluşacak şekilde yaralanmasına sebebiyet veren sanık hakkında, 2 yıl ile 15 yıl arasında hapis cezası tayin ve takdir etmek durumunda olan yerel mahkemece, temel cezanın 3 yıl hapis cezası olarak belirlenmesi suretiyle adalet ve hakkaniyete uygun olmayacak şekilde sanığa az ceza tayini,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.01.2013 tarihinde oybirliğiyle karar verildi.
