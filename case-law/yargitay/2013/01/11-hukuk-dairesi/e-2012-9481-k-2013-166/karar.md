@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/9481 E. , 2013/166 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 04.10.2011 tarih ve 2010/1065-2011/994 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline nakliyat abonman sigorta poliçesi ile sigortalı bulunan muhtelif market ürünlerinin taşımasının davalı tarafından yapıldığını, davalının kaza yapması nedeniyle ürünlerin hasarlandığını, hasar tutarı 29.131.15 TL'nın sigortalısına ödendiğini, taşıyıcının teslim aldığı yükün hasarlanmasından sorumlu olduğunu, bu nedenle davalı hakkında yapılan icra takibine haksız itiraz ettiğini ileri sürerek, davalının itirazını iptalini, %40 inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, kazanın meydana geldiği yolun kar yağışı sonucu trafik kazasına sebebiyet verecek şekilde olmasından müvekkilinin sorumlu tutulamayacağını, gerçek zararın tespitinin gerekeceğini savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm kanıtlara göre, meydana gelen kazada davalının %100 kusurlu bulunduğu ve bilirkişilerce hasar tutarının 29.131.15 TL olarak belirlendiği, sigorta şirketinin sigortalının haklarına halef olmakla dava açmakta hukuki yararının olduğu gerekçesiyle, davalının itirazının iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.597,00 TL temyiz ilam harcının temyiz edenden alınmasına, 08.01.2012 tarihinde oybirliğiyle karar verildi.
