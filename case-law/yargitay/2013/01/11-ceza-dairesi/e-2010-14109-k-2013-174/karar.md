@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14109 E. , 2013/174 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1. maddeleri uyarınca 2'şer yıl 6 'şar ay hp, vekalet ücreti
+
+Sanıklar ve müdahillerin gerçek borç miktarına ilişkin farklı beyanlarda bulunmaları ve hükme dayanak yapılan bilirkişi raporunda, suça konu bonodaki miktar hanesinin sonradan mevcut haline dönüştürüldüğü yolunda bir tespitde bulunmadığının anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, senette üzerinden mükerrer olarak gidilmek suretiyle oluşturulduğu bildirilen miktara ilişkin yazı ve rakamlarda sonradan ilave yapıldığını gösterir herhangi bir tahrifat bulunup bulunmadığı konusunda Üniversitelerin Güzel Sanatlar Fakültesi'nden seçilecek grafoloji ve sahtecilik konusunda uzman bilirkişiler aracılığıyla yeniden rapor aldırılıp, belgelerde sahtecilik suçlarında aldatma yeteneği bulunup bulunmadığının takdirinin mahkemeye ait olduğu da nazara alınarak, suça konu bononun celbi sağlanıp incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, aldatma yeteneğinin kabulünü gerektiren hususların kararda gösterilmesi ve ayrıca denetime olanak verecek şekilde dosya içine konulması gerektiği gözetilmeden, eksik soruşturma ve yetersiz gerekçeyle yazılı şekilde mahkûmiyet kararı verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 08.01.2013 gününde oybirliğiyle karar verildi.
