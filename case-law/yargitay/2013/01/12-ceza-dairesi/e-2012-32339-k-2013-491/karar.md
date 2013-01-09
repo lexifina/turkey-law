@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/32339 E. , 2013/491 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1- ... için 2805,27 TL maddi, 5500 TLmanevi,
+2- ... için 2805,27 TL maddi, 5000 TL manevi tazminatın davalıdan alınarak davacılara verilmesi
+
+Davacıların tazminat taleplerinin kısmen kabulüne ilişkin hükümler, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacılar için hükmedilen 5000 ve 5500 TL manevi tazminatın belirtilen ölçütlere uymayıp az olduğunun gözetilmemesi veayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere: haksız tutuklamadan kaynaklanan tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceği, davanın kısmen kabulü halinde ise davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi ve maddi ve manevi tazminat üzerinden ayrı ayrı hesaplanmak suretiyle davalıya iki kez vekalet ücreti tayini temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Hükmolunan tazminat toplamı üzerinden tek avukatlık ücreti verilmesi yerine maddi ve manevi tazminat miktarları üzerinden ayrı ayrı hesaplanmak suretiyle davacılara iki kez vekalet ücreti tayini,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu cihetin yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki davacılar lehine vekalet ücreti tayinini düzenleyen bentlerin çıkartılarak yerine 2000 TL vekalet ücretinin davalıdan alınarak ayrı ayrı davacılara verilmesine ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09.01.2013 tarihinde oybirliğiyle karar verildi
