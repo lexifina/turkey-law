@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/15364 E. , 2013/226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 43, 53. maddelerine göre 5 yıl hapis cezası, hak yoksunluğu
+
+Adli sicil kaydında tekerrüre esas sabıkası bulunduğu anlaşılan sanık hakkında tekerrür hükümlerinin uygulanmaması isabetsizliği aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Asker kaçağı olup geçmiş sabıkaları bulunan sanığın, yakalanmamak ve askerlikten kurtulmak amacıyla 31.05.2004 tarihinde Torbalı İlçesi Torbalı Mahallesi Muhtarlığı'ndan aldığı akrabası...'nün kimlik bilgilerine göre düzenlenmiş sahte nüfus cüzdanı talep belgesi ile Torbalı Nüfus Müdürlüğü'ne müracaat ederek, üzerinde kendi fotoğrafı olan ancak...'nün kimlik bilgilerini kapsayan sahte nüfus cüzdanını aldığı, bu belgeyi kaybedince bu kez 07.07.2005 tarihinde aynı işlemi Tepeköy Mahalle Muhtarlığı'na giderek tekrarladığı ve yine Torbalı Nüfus Müdürlüğü'nden 07.07.2005 tarihinde...ismiyle sahte nüfus cüzdanı aldığının anlaşılmasına göre; sanığın 31.05.2004 tarihinde gerçekleştirdiği eyleminin suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 350/1-3 ve 80. maddelerine uygun teselsül eden bir suçu, 07.07.2005 tarihinde yenilenen kasıtla gerçekleştirdiği eylemlerinin ise suç tarihi itibariyle yürürlükte bulunan 5237 sayılı TCK'nun 204/1 ve 43/1. maddelerine uygun kendi içerisinde teselsül eden ayrı bir sahtecilik suçunu oluşturduğunun gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmı hakkın saklı tutulmasına, 09.01.2013 gününde oybirliği ile karar verildi.
