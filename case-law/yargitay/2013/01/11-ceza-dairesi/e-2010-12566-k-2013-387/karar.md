@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12566 E. , 2013/387 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 342/1, 80, 59/2. maddeleri gereğince; 1 yıl 11 ay 10 gün hapis.
+
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına karar verilen sanık ...'a, beraat eden diğer sanıklarla birlikte sahte sürücü adayı sağlık raporu ve sürücü sertifikası düzenleyerek anılan kişinin gerçeğe aykırı sürücü belgesi almasını sağladığından bahisle resmi belgede sahtecilik suçundan açılan kamu davasında; Uşak Cumhuriyet Başsavcılığının 23.06.2004 tarih ve 2004/2637 Hazırlık ve 2004/110 sayılı iddianame ile tüm sanıklar hakkında sahte sürücü belgesi düzenlemek için teşekkül oluşturduklarından bahisle kamu davası açıldığının belirtilmesi ve anılan dosya ile ilgili Uşak İl Emniyet Müdürlüğünün 01.05.2007 tarihli yazısı ve düzenlenen mühürleme tutanağına göre ...'ın da aralarında bulunduğu 118 adet sürücü belgesine el konulduğunun anlaşılması karşısında; sanık hakkında mükerrer dava olup olmadığının belirlenmesi bakımından; belirtilen soruşturma dosyası ile açılan kamu davasının akıbeti araştırılıp eldeki dava ile birleştirilmesi aksi halde özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin dava dosyasına intikal ettirilmesi, toplanan tüm belgeler birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.01.2013 gününde oybirliğiyle karar verildi.
