@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/6177 E. , 2013/740 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, sanık müdafii ve müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+17.01.2008 tarihli duruşmada şikayetçi olduğunu beyan etmesine rağmen katılma hakkı kendisine hatırlatılmayan müşteki-sanık ...'un, 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçta zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, şikayetçinin eşi ...'un ölmesi nedeniyle suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan şikayetçi ...'un 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan ... vekilinin sanığın kusurlu olduğuna ve cezalandırılması gerektiğine ilişkin, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Beraat eden ve kendisini vekille temsil ettiren sanık lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/son maddesi uyarınca maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, yeniden yargılama gerektirmeyen bu hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 1. fıkrasındaki “beraatine” ibaresinden sonra gelmek üzere “Beraat eden sanık ... davada kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/son maddesi uyarınca 1.250 TL maktu vekalet ücretinin Hazineden tahsili ile sanığa verilmesine,” bendinin eklenerek, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 10.01.2013 tarihinde oybirliğiyle karar verildi.
