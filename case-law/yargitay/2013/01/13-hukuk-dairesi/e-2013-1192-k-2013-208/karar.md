@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2013/1192 E. , 2013/208 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+KARAR
+
+Taraflar arasında hizmet ilişkisi yoktur. Davacı davalı idarede atama tasarrufu ile çalışmaktadırlar. Davacı davalı idarenin haksız eylemine dayandığından temyiz incelemesi görevi Yargıtay Yüksek 4.Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 4.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 11.1.2013 gününde oybirliğiyle karar verildi.
