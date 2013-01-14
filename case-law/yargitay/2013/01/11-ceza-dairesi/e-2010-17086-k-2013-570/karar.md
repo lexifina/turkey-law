@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/17086 E. , 2013/570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın yakalamalı ve hacizli olan...plakalı araca, 34 DT 8097 sayılı sahte plakaları takıp bu plakaya düzenlenmiş sahte trafik ve tescil belgesi kullandığının iddia edilmesi, sanığın aracı 2005 Mayıs ve Haziran aylarında 18.000 TL'ye ... Kantekin'den satın aldığını, 18000 TL'lik senet verdiğini ve bedelini ödedikten sonra senedi geri aldığını savunarak, senet fotokopisini dosyaya ibraz etmesi, ...'in 12.12.2007'de vefat etmesi nedeniyle tanık olarak dinlenen eşi ... ve kızı ...'in suça konu aracın kendilerinde hiçbir zaman bulunmadığını, ... tarafından sanığa satılmadığını beyan etmeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi için, ... Kantekin'in 2005 Mayıs ayından önce ele geçirilen aracı kullanıp kullanmadığı, alım satımına aracılık edip etmediği araştırılıp tespit edildikten sonra aracın gerçek sahibi YNS İnşaat Harfiyat Nakliyat İnşaat Malzemeleri ve Orman Ürünleri Ticaret ve Limited Şirketi yetkilileri tanık olarak dinlenerek aracın ne surette ellerinden çıktığı, sanık ve ... Kantekin'i tanıyıp tanımadıkları sorulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.01.2013 gününde oybirliği ile karar verildi.
