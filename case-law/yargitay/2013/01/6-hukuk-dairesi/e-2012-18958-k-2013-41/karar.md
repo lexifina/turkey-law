@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2012/18958 E. , 2013/41 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye ve alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye ve alacak davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, temerrüt nedeni ile kiralananın tahliyesi ve kira alacağının tahsili istemine ilişkindir. Mahkemece kiralananın tahliyesine, kira alacağının 10.900 TL'lik kısmı yönünden dava konusuz kaldığından karar verilmesine yer olmadığına, 1.000 TL kira alacağının davalıdan tahsiline karar vermiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçeye göre davalı vekilinin sair temyiz itirazları yerinde değildir.
+Ancak; Mahkemece kira alacağının 10.900 TL'lik kısmı yönünden dava konusuz kaldığından karar verilmesine yer olmadığına dair karar verildiğinden, bu sebeple işin esası hakkında bir karar verilmediği anlaşıldığından, 10.900 TL'lik kısım yönünden davalının maktu karar ve ilam harcı ile sorumlu tutulması gerekirken, davalıdan nispi harç alınmasına karar verilmesi doğru değil ise de, bu sebeple hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm fıkrasının 3 nolu bendinde yazılı olan “...alacak davası yönünden tayin olunan 706,86 TL olmak üzere toplam 2.488,86 TL karar ve ilam harcından peşin alınan 445,55 TL harcın mahsubu ile bakiye 2.043,31 TL harcın..” ibaresinin hüküm fıkrasından çıkarılarak yerine “…alacak davası yönünden tayin olunan 80,55 TL olmak üzere toplam 1862,55 TL karar ve ilam harcından peşin alınan 445,55 TL harcın mahsubu ile bakiye 1.417 TL harcın…” ibaresi eklenmek suretiyle hükmün değiştirilerek ve DÜZELTİLEREK ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 14.01.2013 tarihinde oybirliğiyle karar verildi.
