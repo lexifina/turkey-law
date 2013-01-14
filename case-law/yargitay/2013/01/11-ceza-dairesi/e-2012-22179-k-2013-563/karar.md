@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/22179 E. , 2013/563 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vasıf değişikliği nedeniyle özel belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : -... hakkında sahtecilik (iki kez); 5237 sayılı TCK.nun 7/2. maddesi gözetilerek 5237 sayılı TCK.nun 207/1, 53. maddeleri uyarınca 1 yıl 6 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve suça konu çeklerin delil olarak dosyada saklanmasına ilişkin.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... müdafii ve sanık ...'in yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Çekte bulunması gerekli zorunlu unsurların düzenlendiği Türk Ticaret Kanunu'nun 692. maddesinde "vergi kimlik numarasının” çeklere yazılması zorunlu unsur olarak gösterilmediği gibi ayrıntıları Hukuk Genel Kurulu'nun 08.06.2005 gün ve 2005/12-357 esas ve 2005/363 karar sayılı ilamında da belirtildiği üzere, 4814 sayılı Yasa ile değişik 3167 sayılı Çek Hamillerinin Korunması ve Çekle Ödemelerin Düzenlenmesi Hakkındaki Yasa'nın 3. maddesinin 2. fıkrasında yapılan değişikliğin TTK.nun 692. maddesini değiştirir mahiyette olmaması nedeniyle, zorunlu unsurları taşıyan suça konu çeklerin resmi belge niteliğinde olduğu, bu nedenle de sanık ...'nun eyleminin resmi belgede sahtecilik, sanık ...'ın eylemlerinin ise nitelikli dolandırıcılık suçu yanında resmi belgede sahtecilik suçunu da oluşturacağı gözetilmeden çeklerde vergi numarası bulunmadığından bahisle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ile sanık ...'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, sanıkların kazanılmış hakkının saklı tutulmasına 14.01.2013 gününde oybirliğiyle karar verildi.
