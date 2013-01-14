@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/19615 E. , 2013/594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sair temyiz itirazları yerinde değilse de;
+Kısa süreli hapis cezasından çevrilen adli para cezasının taksitle tahsiline karar verilirken, 5237 sayılı TCK.nun 52/4.maddesi hükmüne aykırı olarak ve infazda tereddüt oluşturacak şekilde taksit aralığının karar yerinde gösterilmemesi,
+Yasaya aykırı, sanığın temyiz itirizları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hükümde gösterilen taksitlendirmeye ilişkin bendin "sanık hakkında tayin olunan hapisten çevrili adli para cezasının birer ay ara ile 6 eşit taksitle tahsili " suretiyle hükmün DÜZELTİLEREK ONANMASINA, sair kısımların aynen bırakılmasına 14.01.2013 gününde oybirliğiyle karar verildi.
