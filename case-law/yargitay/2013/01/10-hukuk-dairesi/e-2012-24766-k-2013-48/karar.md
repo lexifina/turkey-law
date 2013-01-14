@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2012/24766 E. , 2013/48 K.
+
+"İçtihat Metni"....
+
+Dava, ödeme emrininin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği gibi davanın reddine karar verilmiştir.
+Hüküm, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü, aşağıdaki karar tespit edildi:
+Davalı ... Başkanlığı tarafından; asıl borçlusu .... olan prim ve gecikme zammı borcunun ödenmemesi nedeniyle, kulüp yönetim kurulu üyesi olan davacı aleyhine .... sayılı takip dosyasından, 2007/7 ilâ 2008/1'inci aylarına ait prim ve gecikme zammı alacakları talebiyle ödeme emri tebliğ edilmiştir. Davacı tarafından (7) günlük hak düşürücü süre içinde zamanaşımı ve sorumluluk koşullarının oluşmadığı ileri sürülerek, ödeme emrinin iptali isteğiyle dava açılmıştır. Mahkemece, kulüp yönetim kurulu asil üyesi olduğu ve üst düzey yöneticisi olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Türk sosyal sigortalar sistemi, ağırlıklı olarak primli rejime dayanır. Kurumun sosyal sigorta yardımlarını sağlaması; önemli gelir kaynağı olan sigorta primlerinin zamanında ve eksiksiz ödenmesine bağlıdır. 506 sayılı Sosyal Sigortalar Kanun m.80 hükmü, primlerin zamanında ve düzenli olarak tahsilini sağlamaya yöneliktir. Anılan maddenin birinci fıkrası hükmüne göre, işveren, bir ay içinde çalıştırdığı sigortalıların primlerine esas tutulacak kazançlar toplamı üzerinden bu Kanun gereğince hesaplanacak prim tutarlarını ücretlerinden kesmeye ve kendisine ait prim tutarlarını da bu miktara ekleyerek en geç ertesi ayın sonuna kadar Kuruma ödemeye mecburdur. Süresinde ödenmeyen prim ve diğer kamu alacakları 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uyarınca Kurumca tahsil edilecektir. Aynı maddenin onikinci fıkrasına göre de; sigorta primlerini haklı sebepleri olmaksızın, birinci fıkrada belirtilen süre içerisinde tahakkuk ve tediye etmeyen kamu kurum ve kuruluşlarının tahakkuk ve tediye ile görevli kamu görevlileri mesul muhasip, sayman ile tüzel kişiliği haiz diğer işverenlerin üst düzeydeki yönetici veya yetkilileri kuruma karşı, işverenleri ile birlikte müştereken ve müteselsilen sorumludurlar. Anılan yasal düzenlemeye göre, prim
+./..
+-2-
+
+borçlusu, primlerin ödenmesi gereken son gün itibariyle de olsa, üst düzey yönetici oldukları dönemlerde ödenmesi gereken ve tahakkuk eden primlerden sorumlu tutulmalıdırlar. ... 18.02.2009 gün ve .... sayılı kararında da bu ilkeler belirtilmiştir.
+Yukardaki düzenlemelerden anlaşılacağı üzere; prim alacağının tahakkuk ettiği ve ödenmesi gereken dönemde, işveren ile birlikte müteselsilen sorumluluk koşullarının oluşması için; işveren kamu kurum ve kuruluşu ise, kamu görevlilerinin tahakkuk ve tediye ile görevli olması; tüzel kişiliğe haiz diğer işyerlerinde ise üst düzey yönetici ya da yetkilisi ve kanuni temsilci sıfatıyla işveren tüzel kişiliği temsil ve ilzama yetkili bulunması gereklidir.
+Somut olayda; davacıdan talep edilen Yeni .... ait prim ve gecikme zammı alacağının tahakkuk ettiği tarihte davacının kulüp yönetim kurulu asil üyesi olduğu tespit edilmişse de, davacının kulüp adına temsil ve ilzam yetkisinin bulunup bulunmadığı belirlenmiş değildir. Bu nedenle, mahkemece, yapılması gereken iş, davacının ..... Klübü adına temsil ve ilzam yetkisinin bulunup bulunmadığını araştırmak ve sonucuna göre karar vermekten ibarettir. Belirtildiği şekilde araştırma yapılmaksızın davacının sorumluluk koşullarının oluştuğu belirtilerek davanın reddine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O Halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 14.01.2013 gününde oybirliği ile karar verildi.
+
+....
