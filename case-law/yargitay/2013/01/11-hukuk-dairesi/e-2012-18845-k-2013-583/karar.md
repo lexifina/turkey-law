@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/18845 E. , 2013/583 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 06/04/2012 tarih ve 2012/61-2012/99 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkete nakliyat rizikolarına karşı sigortalı muhtelif tekstil malzemelerinin davalı tarafından .../... plakalı vasıta ile 20/01/2011 tarihinde nakliyesi sırasında çalındığını, bu durumun 24/01/2011 tarihinde ihbar edildiğini, sigortalı emtianın TTK gereğince alıcısına tam ve eksiksiz teslim edilmesi gerekirken çalınması sonucu sigortalıya 166.469 TL ödendiğini, müvekkilinin sigortalının haklarına halef olarak iş bu davayı açmaya hak kazandıklarını ileri sürerek 166.469TL'nin ödeme tarihi olan 06/05/2011 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, açılan davanın ticari dava, tarafların da tacir olduğunu, bu nedenle iş bölümü ilk itirazında bulunduklarını beyan etmiş, esasa ilişkin olarak da davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, gönderme kararının tebliğinden itibaren HMK'nın 20. ve TTK'nın 5/son maddeleri uyarınca, iki haftalık süre içerisinde dosyanın görevli mahkemeye gönderilmesi için başvurulmadığı gerekçesiyle davanın açılmamış sayılmasına karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 14.01.2013 tarihinde oybirliğiyle karar verildi.
