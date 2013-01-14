@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/24557 E. , 2013/61 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Hatay İcra Hukuk Mahkemesi
+TARİHİ : 28/06/2012
+NUMARASI : 2012/105-2012/321
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 50.maddesi 1.fıkrası; "Para veya teminat borcu için takip hususunda Hukuk Usulü Muhakemeleri Kanunu'nun yetkiye dair hükümleri kıyas yolu ile tatbik olunur. Şu kadar ki, takibe esas olan akdin yapıldığı icra dairesi de takibe selahiyetlidir" hükmünü amirdir. İİK.nun 50.maddesinin göndermesi ile icra takiplerinde de uygulanan 1086 Sayılı HUMK.nun 12.maddesinde yazılı ihtiyati haciz kararı veren mahkemenin bulunduğu yer mahkemelerinin (icra dairelerinin) yetkili olduğuna ilişkin düzenlemeye, 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'da yer verilmemiştir. Ancak ihtiyati haciz kararının icrasını düzenleyen İİK.nun 261.maddesi halen yürürlüktedir; anılan maddenin birinci fıkrasına göre alacaklı ihtiyati haciz kararının verildiği tarihten itibaren 10 gün içinde haciz kararını veren mahkemenin yargı çevresi içerisindeki icra dairesinden kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar. Bu hüküm kendi içinde yetki kuralını da barındırmakta olup, ihtiyati haciz kararını veren yer icra müdürlüğünün de yetkili olduğunun kabulü zorunludur.
+Somut olayda, borçlu tarafından yapılan itiraz üzerine Hatay 3.Asliye Hukuk Mahkemesi'nin 13.04.2012 tarihli, 2012/21 D.iş sayılı ek kararıyla, borçlunun itirazının kabulü ile ihtiyati haciz kararının kaldırılmasına karar verildiği anlaşılmıştır. Böylece takip dayanağı ihtiyati haciz kararı kaldırıldığından buna ilişkin yetki kuralına dayanılma olanağı kalmamıştır (Hukuk Genel Kurulu'nun 05.05.2004 tarih ve 2004/12-260 Esas, 2004/249 Karar sayılı kararı).
+Bu durumda, takip dayanağı çekin keşide yerinin Antalya, muhatap banka şubesinin bulunduğu yerin yine Antalya olduğuna ve borçlunun adresinin de Antalya olduğu dikkate alındığında Hatay İcra Dairelerinin yetkisiz olduğu anlaşılmaktadır.
+O halde Mahkemece; yetki itirazının kabulüne karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2013 gününde oybirliğiyle karar verildi.
