@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2013/14 E. , 2013/134 K.
+
+"İçtihat Metni"Hırsızlık suçundan hükümlüler ... ve ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Denizli 2. Asliye Ceza Mahkemesince verilen 27.03.2007 tarih 418-160 sayılı hükümlerin hükümlüler müdafiinin temyizi üzerine Dairemizin 16.10.2012 tarih ve 19223-21803 sayılı ilamı ile Onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 05.01.2013 tarih ve 225511 sayılı yazısı ile verilen kararın Ortadan Kaldırılması yönünde itiraz talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay C.Başsavcılığının 05.01.2013 tarih ve 225511 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 16.10.2012 tarih ve 19223-21803 sayılı kararları hükümlü ... yönünden kaldırılarak yeniden yapılan incelemede;
+Dosyada mevcut 28.11.2012 tarihli nüfus kayıt örneğine göre hükümlünün hükümden sonra 17.05.2008 tarihinde öldüğünün anlaşılması,
+Bozmayı gerektirmiş, hükümlü ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle itiraz gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 64/2. maddesi uyarınca ölümünden dolayı hükümlü hakkındaki hapis cezasının ORTADAN KALDIRILMASINA, 14.01.2013 tarihinde oybirliğiyle karar verildi.
