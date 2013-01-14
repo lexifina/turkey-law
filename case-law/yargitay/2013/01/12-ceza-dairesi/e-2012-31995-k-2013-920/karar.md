@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/31995 E. , 2013/920 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 53/6, 63.maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan ve şikayetçi vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Vekili aracılığıyla verdiği dilekçe ile katılma isteminde bulunmasına rağmen, bu konuda herhangi bir karar verilmeyen şikayetçinin, 5271 sayılı CMK'nın 260. maddesi uyarınca katılma istemi hakkında karar verilmeyenler sıfatıyla hükmü temyiz hakkının bulunduğu, annesi ...'in ölmesi nedeniyle suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan şikayetçinin 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına, karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik araştırma ile karar verildiğine, katılan ve şikayetçi vekilinin az ceza verildiğine ilişkin yerinde görülmeyen diğer itirazlarının reddine, ancak;
+Kendilerini ayrı vekille temsil eden her bir grup katılan lehine ayrı vekalet ücreti tayini gerektiğinin gözetilmeden her bir katılana ayrı vekalet ücretine hükmedilmesi keza Katılan ... ve ... yararına vekalet ücretine hükmedilmesi geektiğinin özetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının vekalet ücreti ile ilgili 3. bendinin hükümden tümüyle çıkartılarak “...'un mirasçıları olan ... ve ..., ...'un mirasçıları ...ve ..., ...'in mirasçıları ... ile ... 3 ayrı grup katılan olarak kabulü ile karar tarihindeki Avukatlık Asgari ücret tarifesine göre 2400 er TL vekalet ücretinin bu 3 grup katılana ayrı ayrı eşit olarak verilmesine” ibaresinin eklenmesi ve diğer hususların aynen bırakılması suretiyle, usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA,14.01.2013 tarihinde oybirliğiyle karar verildi.
