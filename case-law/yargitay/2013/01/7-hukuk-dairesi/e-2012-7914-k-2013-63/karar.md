@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/7914 E. , 2013/63 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen itirazın iptali davası sonucu mahkemece verilen karar davacı tarafından temyiz edilmiş ise de, aleyhine hüküm kurulan davalıya mahkeme kararının Tebligat Kanununun 21. maddesine göre tebliğ edildiği, ancak haber bırakılan komşunun isim ve kapı numarasının tebligat evrakına yazılmadığı, bu nedenle tebligatın usulüne uygun olmadığı anlaşılmaktadır. Mahkemece kararın davalının adresine usulüne uygun olarak tebliği, yasal temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.01.2013 gününde oybirliğiyle karar verildi
