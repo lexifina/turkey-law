@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2012/14094 E. , 2013/27 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırma Yasasının 4650 sayılı Yasayla değişik .... maddesinin .... fıkrasında, kamulaştırması yapılan taşınmaz tahsis edildiği kamu hizmeti itibarıyla sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verileceği; ayrıca ........2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı ...'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici .... maddenin .... paragrafında ...'nin mülkiyetinde iken 5018 sayılı Kanunun geçici .... maddesi gereğince Hazineye devredilen ve ... faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde ... adına re'sen tescil edileceği tescil işlemi nedeniyle hiçbir bedel ve harç alınmayacağı hükme bağlandığından; kamulaştırılan taşınmazın davacı ... adına tesciline karar verilmesi gerekirken terkinine karar verilmesi doğru değil ise de, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden; gerekçeli kararın (...) numaralı hüküm fıkrasındaki "MK'nun 999 uncu maddesi gereğince iptaline, 3402 sayılı Kadastro Kanunu'nun .../c maddesi uyarınca Tapudan Terkinine" sözcüklerinin metinden çıkartılarak yerine "iptali ile ... adına tapuya tesciline" ibaresinin eklenmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, ....01.2013 gününde oybirliğiyle karar verildi.
