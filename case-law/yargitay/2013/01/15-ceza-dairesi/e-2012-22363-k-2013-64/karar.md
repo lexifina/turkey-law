@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/22363 E. , 2013/64 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ...'in Türk Ceza Kanunu'nun 157/1 maddesi gereğince 1 yıl hapis ve 250,00. YTL adli para cezası ile cezalandırılmasına dair ... 3. Asliye Ceza Mahkemesi'nin 13.11.2007 tarihli ve 2006/591 esas, 2007/650 sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 21.02.2010 gün ve 2008-52736 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 03.12.2012 gün ve 2011/17631 Esas 2012/44696 sayılı kararıyla hükmün Onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 03.12.2012 gün ve 2011/17631 esas 2012/44696 sayılı kararının KALDIRILMASINA,
+Uyap ortamında Mernis'ten alınan 18.12.2012 tarihli nüfus kayıt örneğine göre sanığın hüküm tarihinden sonra 08.04.2010 tarihinde öldüğü anlaşılmakla; hakkındaki kamu davasının 5237 Sayılı TCK'un 64.maddesi uyarınca düşürülmesinde zorunluluk bulunduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA, ancak; bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davasının 5237 Sayılı TCK.nun 64 ve 223/8.maddeleri gereğince DÜŞMESİNE, 14.01.2013 tarihinde oybirliğiyle karar verildi.
