@@ -1,0 +1,16 @@
+6. Hukuk Dairesi 2012/18438 E. , 2013/89 K.
+TAHLİYE
+MECURUN AÇIKTAN KÖTÜ KULLANILMASI
+KİRACININ ÖZENLE KULLANMA VE KOMŞULARA SAYGI GÖSTERME BORCU
+
+BORÇLAR KANUNU(MÜLGA) (818) Madde 256
+
+TÜRK BORÇLAR KANUNU (6098) Madde 316
+
+"İçtihat Metni"Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde özetle; müvekkilinin dava konusu olan .. İlçesi .. mah. 166 pafta 148 ada ve 108 parselde bulunan üç katlı kargir binanın alt katındaki ekmek fırını olarak işletilen dükkanı davalıya 2008 yılında 10 yıllığına kiraladığını, 2011 yılı Ekim ayı sonunda kiraya verdiği fırına gelen ana şebeke boru hattının patladığını ve neticesinde fırının bodrum katının suyla dolduğunu, bu durumun kendisine telefon ile bildirildiğini, fırına gittiğinde suyun dış hattan geldiğini söylediğini, davalı Recep'in itfaiyeyi çağırıp binanın zarar görmemesini söylediklerini, bunun üzerine oradan ayrıldığını, 2 gün sonra tekrardan binanın durumuna bakmak için gittiğinde bodrum katın suyla dolu olduğunu gördüğünü, itfaiyeye neden çektirmediklerini sorduğunu, kendisine hitaben mecbur değilim lan diyerek bağırdıklarını, davalının küçük oğlu eşi ve davalının kendisine hakaretler ettiğini, şerefsiz diyerek ve ellerindeki sopa ile üzerine geldiğini, olay devam ederken davalının büyük oğlu olan Savaş'ın da geldiğini, hem davalının hemde oğlu olan Savaş'ın kendisine hitaben kelleni alırım, kelleni almadan gitmem Bolvadin'den, seni öldürürüz diyerek üzerine yürüdüğünü, davalı, eşi ve küçük oğlunun ellerinde sopa olduğunu, değişik yerlerine sopa ile vurduklarını, olay yerinden aracına binerek uzaklaştığını, olaydan sonra kendisine ait olan fırına ve fırının üzerinde bulunan 2 dairesine de gidip bakamadığını belirttiğini, durumu savcılığa bildirdiklerini, B.K.'nun 256/2. maddesinde de belirttiği üzere açıktan fena kullanım nedeniyle davalının kiralanandan tahliyesini istemiştir.
+Davalı vekili davanın reddini talep etmiştir. Mahkemece, davacı iddiaları ispatlanamadığı, davalı tanık beyanlarının tutarlı olması ve davacının küfür etmesi nedeni ile davalının eşinin küfür ettiğinin sabit olduğu gerekçesi ile dava reddedilmiştir.
+Geri çevirme konusu yapılan Bolvadin Cumhuriyet Başsavcılığının 2011/1705 Soruşturma sayılı dosyasının incelenmesinden; karşılıklı olarak hakeret, yaralama ve tehdit suçlarından taraflar hakkında kamu davası açıldığı anlaşılmıştır. Mahkemece dinlenen davacı tanıkları ve davalı tanıkları tarafların karşılıklı olarak hakaret ettiğini doğrulamıştır. Bu durumda açıktan fena kullanım koşulları oluştuğundan tahliyeye karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.01.2013 tarihinde oybirliğiyle karar verildi.
