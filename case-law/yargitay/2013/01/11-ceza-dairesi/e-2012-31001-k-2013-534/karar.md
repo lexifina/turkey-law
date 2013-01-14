@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2012/31001 E. , 2013/534 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... Büyükdere hakkında yapılan yargılama sonucunda; kamu davasının zamanaşımı nedeniyle düşürülmesine ve suça konu senedin dosyada delil olarak saklanmasına ilişkin İzmir 4. Ağır Ceza Mahkemesince verilen 29.03.2010 gün 2010/20 Esas, 2010/147 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Dairemizin 12.11.2012 gün 2012/7461-19142 Esas-Karar sayılı senedin dosyada delil olarak saklanmasına ilişkin kararının temyizinin mümkün bulunmadığı itiraza tabi kararlardan olduğu cihetle, sanık müdafiinin vaki temyiz talebinin reddine dair kararına karşı Yargıtay Cumhuriyet Başsavcılığının yerel mahkemenin ilgili kararının temyize tabi olup hükmün onanması gerektiğine yönelik vaki itirazı üzerine dosya dairemize gönderilmekle gereği görüşüldü:
+Dosya içeriği ve dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmesine, 14.01.2013 gününde oybirliği ile karar verildi.
