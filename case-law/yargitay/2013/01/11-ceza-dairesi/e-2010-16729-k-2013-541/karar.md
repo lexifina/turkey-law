@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2010/16729 E. , 2013/541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sahtecilik suçundan dolayı: 5237 sayılı TCK.nun 204/1, 62. maddeleri gereğince 1 Yıl 8 Ay Hapis Cezası ile cezalandırılması, 53/1-a-b-c-d-e maddesinin uygulanması,
+
+1- Katılan vekilinin sanık hakkında ''nitelikli dolandırıcılık'' suçundan kurulan beraat hükmüne yönelik temyiz itirazlarının incelemesinde;
+Yüklenen suçun yasal unsurlarının oluşmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Müdafiinin sanık hakkında ''resmi belgede sahtecilik'' suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre, yerinde görülmeyen sair temyiz itirazlarına reddine, ancak;
+a) Yargıtay İçtihadı Birleştirme Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurları taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. Türk Ticaret Kanununun 688/6 ve 689/4. maddeleri uyarınca bonoda tanzim yerinin yazılı bulunması zorunludur, tanzim edildiği yer gösterilmeyen bir bono tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılır. Düzenleme (keşide) yerinin hiçbir duraksamaya yer vermeyecek ve başka yerleşim yerlerini çağrıştırmayacak biçimde açık, net ve herkes tarafından anlaşılabilir şekilde gösterilmesi gerekir. Dosya içerisinde örneği bulunan suça konu bonoda açıkça düzenleme yeri belirtilmemiş, senedi düzenleyen ismi yanında "Mürsel Uluç Mah. 9.Cad. No:69/6 Dikmen" şeklinde bir adres gösterilmiştir. Bu adres hiçbir kuşku ve duraksamaya yer vermeyecek biçimde anlaşılabilir bir idari birim adını ifade etmemekte olup suça konu senedin bono vasfını taşıdığının kabulü mümkün olmadığı cihetle, özel belge niteliğinde
+bulunduğu gözetilmeden yazılı şekilde ''resmi belgede sahtecilik'' suçundan hüküm kurulması,
+b) Gerekçeli karar başlığında suç tarihinin suça konu senedin bankaya verildiği 18.08.2005 olduğunun gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.01.2013 gününde oybirliğiyle karar verildi.
