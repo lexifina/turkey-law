@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/17377 E. , 2013/679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Dosyada mevcut ekspertiz raporuna göre; davaya konu gaz tabancasının namlusu içerisinde bulunan gaz ayırıcı parçasının daire şeklinde delikli yapıda olduğunun tespit edildiği, bu haliyle özel şekil ve nitelikteki fişeklerin ucunda bulunan ve mermi çekirdeği özelliği taşıyan saçma ve benzeri tanelerinin geçebileceği kadar bir boşluk sağladığının belirtilmesi ve sanıktan ele geçen fişeklerin ses-gaz fişeği olduğunun anlaşılması karşısında davaya konu gaz tabancasının marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim izin ve şeması getirtilip, üretim şeması bulunmaması halinde ise; suça konu silahın gaz ayırıcı parçasını da gösterir fotoğraflar, kriminal raporda eklenerek üretici firmadan silahın mevcut hali ile üretilip üretilmediği, gaz ayırıcı parça üzerinde üretim sonrası tadilat yapılıp yapılmadığı sorulup; dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline göre saçma tanelerinin geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik soruşturma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uy- gulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 14.01.2013 gününde oybirliğiyle karar verildi.
