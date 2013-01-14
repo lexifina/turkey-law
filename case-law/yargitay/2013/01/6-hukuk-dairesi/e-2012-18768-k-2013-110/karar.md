@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2012/18768 E. , 2013/110 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tevdii mahalli tayini
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tevdi mahalli tayini davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiracı tarafından açılan kira parasının ödeneceği tevdi yerinin belirlenmesi istemine ilişkindir. Mahkemece konutta ödemeli kira parası gönderimi yapılmadığından tevdi yeri tayini istemin reddine karar verilmiş, hüküm talep eden vekili tarafından temyiz edilmiştir.
+Talep eden vekili, müvekkilinin uzun yıllardır ... adresindeki taşınmazda kiracı olduğunu, önceleri taşınmaz paydaşlarından ... ile sözleşme düzenlenmişken ...'ın vefatı nedeniyle taşınmazın diğer paydaşı ...'ın talebi üzerine muhtelif tarihli kira sözleşmeleri düzenlendiğini, ancak çeşitli tarihlerdeki taleplerine rağmen ...'a ait mirasçılık belgesi ibraz edilmediği ve mirasçı sıfatıyla müracaat eden ve talepte bulunan olmadığını, mirasçılardan ... tarafından ... Noterliğinin 09/02/2012 tarih 2273 yevmiye nolu ihtarname ile veraset ilamı uyarınca kendisine kira ödemesinde bulunulmasını talep ettiğini, yine mirasçılardan ... tarafından ... Noterliğinin 12/03/2012 tarih ve 1576 yevmiye nolu ihtarname ile kira bedellerinin ... Şubesindeki hesaba yatırılmasını istediğini bu nedenle müvekkilinin kira bedellerini yatırabileceği bir ödeme yeri belirlenmesini, son kira sözleşmesine göre kira bedeli yatırdığı hesabın bulunduğu ... Şubesi nezdinde veya ...'da uygun görülecek bir banka hesabının tevdi yeri olarak belirlenmesini istemiştir.
+Uyuşmazlık HMK 362/ç maddesinde yazılı çekişmesiz yargı işlerinden kaynaklanan tevdi yeri tayini istemine ilişkin olması nedeni ile kararın temyiz kabiliyeti yoktur.
+SONUÇ: Yukarıda açıklanan nedenlerle talep eden vekilinin temyiz isteminin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.01.2013 tarihinde oybirliğiyle karar verildi.
