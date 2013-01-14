@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2013/402 E. , 2013/393 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlık iflasın ertelenmesine ilişkin olup, dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 23. Hukuk Dairesi Başkanlığına gönderilmesine, 14.01.2013 gününde oybirliğiyle karar verildi.
