@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/16431 E. , 2013/171 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlu tarafından itiraz edilmesi üzerine, davacı alacaklı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere ve temyiz olunan kararda yazılı gerekçeye göre davacı vekilinin tahliyeye yönelik temyiz itirazları yerinde değildir.
+2-Davacı vekilinin alacağa yönelik temyiz itirazlarına gelince;
+İcra takibinde dayanılan ve karara esas alınan 01.05.2010 başlangıç tarihli ve altı ay süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesini ... kiraya veren sıfatıyla imzalamış olup, sözleşmede 100.000 TL olarak kararlaştırılan kira bedelinin kiraya verenlere hangi oranlarda ödeneceğine ilişkin bir düzenleme bulunmamaktadır. Bu durumda kira bedelinin kiraya verenlere eşit olarak ödeneceğinin kabulü gerekir. Davacı alacaklının 21.02.2012 tarihinde başlatmış olduğu icra takibinde sözleşmede kararlaştırılan kira bedelinin 1/5'ine isabet eden 20.000 TL'nin davalıdan tahsilini istemesinde bir usulsüzlük bulunmamaktadır. Mahkemece işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle kararın tahliyeye ilişkin kısmının ONANMASINA, 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın alacağa ilişkin olarak BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 15.01.2013 tarihinde oybirliğiyle karar verildi.
