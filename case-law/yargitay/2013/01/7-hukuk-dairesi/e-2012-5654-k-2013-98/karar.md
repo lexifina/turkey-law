@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5654 E. , 2013/98 K.
+
+"İçtihat Metni"
+Mahkeme hükmünün davalı ... mirasçılarından ...'a tebliğ edildiğine ilişkin tebligat parçasına dosya içerisinde rastlanmamıştır. Adı geçen kişiye mahkeme kararının tebliğini gösterir tebligat parçasının dosyaya konulması, hükmün adı geçene tebliğ edilmediğinin anlaşılması halinde durum belgelendirilerek 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.01.2013 gününde oybirliği karar verildi.
