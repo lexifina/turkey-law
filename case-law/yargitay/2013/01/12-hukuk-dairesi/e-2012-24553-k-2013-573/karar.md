@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/24553 E. , 2013/573 K.
+
+"İçtihat Metni"
+MAHKEMESİ: Hatay İcra Hukuk Mahkemesi
+TARİHİ : 19/04/2012
+NUMARASI : 2011/549-2012/200
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle, borçlunun İİK.nun 71 ve 33-a maddeleri uyarınca icranın geri bırakılması istemiyle icra mahkemesine başvurduğu görülmektedir.
+Takip dayanağı belge kambiyo senedi niteliğinde bono olduğundan olayda TTK.nun 690. maddesi göndermesi ile aynı Kanunu'un 661, 662 ve 663. maddelerinin uygulanması gerekir. Borçlar Kanunu’nun 133.maddesine nazaran daha özel nitelikte bulunan TTK.nun 662. maddesinde zamanaşımını kesen sebepler “dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi” şeklinde sınırlı olarak sayılmıştır. Öte yandan, alacaklı tarafından takibin devamını sağlamaya yönelik olarak yapılan icra takip işlemleri de zamanaşımını keser. TTK.nun 663/2.maddesine göre ise, zamanaşımının kesilmesi ile kesildiği tarihten itibaren yeni bir zamanaşımı süresi işlemeye başlar.
+Somut olaya bakıldığında, takibin kesinleşmesinden sonraki devrede alacaklının 30.04.2008 tarihinde taşınmazların son duruma göre tapu kayıtlarının celbi ile satış talebinde bulunduktan sonra dosyayı işlemsiz bıraktığı, 12.12.2009 tarihinde icra müdürlüğünce dosyanın işlemden kaldırıldığı ve şikayet tarihi olan 08.12.2011 tarihine kadar da alacaklı tarafından takip dosyasında zamanaşımını kesen herhangi bir işlem yapılmadığı anlaşılmıştır.
+Bu durumda, olayda TTK'nun 690. maddesinin yollamasıyla bonolar hakkında da uygulanan aynı Kanun'un 661. maddesi uyarınca, 30.04.2008 tarihinden şikayet tarihi olan 08.12.2011 tarihine kadar 3 yıllık zamanaşımı süresi gerçekleşmiş olup mahkemece İİK'nun 71.maddesinin göndermesiyle aynı kanunun 33/a.maddesi uyarınca icranın geri bırakılmasına karar verilmesi gerekirken yazılı gerekçeyle istemin reddine dair hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.01.2013 gününde oybirliğiyle karar verildi.
