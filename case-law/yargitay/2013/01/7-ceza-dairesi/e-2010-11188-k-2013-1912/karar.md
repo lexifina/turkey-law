@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/11188 E. , 2013/1912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-5237 sayılı TCK.nun 51. maddesinin 1. fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla, adli sicil kaydına göre sanığın sabıkasına konu ilamın sadece adli para cezası olduğu gibi silinme koşulları da oluştuğu cihetle, ertelemeye engel sabıkası olmayan sanığın suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşup oluşmamasına göre hapis cezanın ertelenmesine karar verilip verilmeyeceğinin tartışılması gerektiği gözetilmeden, "sanığın geçmiş sabıkası ve suç işleme eğilimi" biçimindeki yasal olmayan ve yetersiz gerekçe ile ertelemeye yer olmadığına karar verilmesi,
+2-Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008-250 Esas - 2009/13 Karar sayılı ilamında açıklandığı üzere adli sicilden silinme koşulları oluşan mahkumiyetin hükmün açıklanmasının geri bırakılması uygulamasında yasal engel oluşturmayacağı gözetilmeksizin "sanığın geçmiş sabıkası ve suç işleme eğilimi" biçimindeki yasal olmayan ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığı yönünde karar verilmesi suretiyle hüküm tesisi,
+3-Kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK.nun 53/1. maddesinde öngörülen hak yoksunluklarına hükmolunması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 15.01.2013 günü oybirliğiyle karar verildi.
