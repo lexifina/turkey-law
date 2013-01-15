@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/53 E. , 2013/101 K.
+
+"İçtihat Metni"
+1-Davacı ... mirasçılarından ...., ...., ...., ..., ...... ve ... adlarına çıkarılan tebligatlar Tebligat Kanununun 21. maddesine göre tebliğ edilmiş ise de muhatapların adreste neden bulunamadığını bilebilecek komşusundan sorularak bu husus tebligata geçirilmediği gibi haber verilen komşunun imzasının tebligat mazbatasında bulunmadığı, bu nedenle adı geçen tebligatların usulsüz olduğu anlaşılmaktadır. Mahkemece adı geçen davalılara mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi;
+2- Davalı ...... dışındaki tarafların ortak miras bırakanları olan ..... ve ...(......)'a ait tüm mirasçıları gösterir nüfus aile kayıt tablosunun getirtilerek dosyaya konulması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.01.2013 gününde oybirliği ile karar verildi.
