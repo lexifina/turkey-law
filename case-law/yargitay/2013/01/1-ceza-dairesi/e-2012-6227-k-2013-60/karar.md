@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/6227 E. , 2013/60 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Babasını öldürme
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında üst soyunu kasten öldürme suçundan yapılan yargılama sonunda; mahkumiyetine dair ... Ağır Ceza Mahkemesinden verilen 18.06.2010 gün ve 132/289 sayılı olup, re'sen de temyize tabi olan hükmün sanık müdafii tarafından da temyizi üzerine, Dairemizin 21.11.2012 gün ve 2012/4795 Esas-2012/8560 Karar sayılı ilamı ile "maktülün uyku halinde olması nedeni ile beden ve ruh bakımından kendini savunamayacak durumda bulunduğundan sanığın eyleminin ayrıca TCK.nun 82/1-e maddesi kapsamında değerlendirilmesi gerektiğinin gözetilmemesi" gerekçesi ile bozulmasına karar verildiği, Dairemizin bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığınca "maktü1ün uyku halinde olduğunun iddianamede belirtilmemesi, uyku halinin TCK.nun 82/1-e maddesindeki hallere uymadığı ve hüküm hakkında aleyhe temyiz bulunmadığından bozma kararı verilerneyeceği " gerekçesi ile itirazda bulunulduğu anlaşılmakla; 5271 sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, ceza miktarına ve tutuklulukta geçen süreye göre sanığın tahliye isteminin reddine, 15/01/2013 gününde oybirliği ile karar verildi.
