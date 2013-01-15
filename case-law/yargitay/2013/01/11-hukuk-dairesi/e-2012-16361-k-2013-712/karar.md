@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/16361 E. , 2013/712 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 19/07/2010 gün ve 2007/401-2010/404 sayılı kararı bozan Daire’nin 05/06/2012 gün ve 2011/1384-2012/9741 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasında imzalanan 07.05.2001 tarihli oda tahsis grup sözleşmesi ile müvekkilince işletilen otelde davalı adına 50 adet odanın tahsis edildiğini, sözleşmenin oda rezervasyon iptal ücreti başlıklı maddesine göre, otelde konaklayacakların varış tarihi olan 24.06.2001 tarihinden en az 29 gün öncesinden iptal edilen rezervasyonların bedellerinin tümünün ödenmesi gerektiğini, davalı yanın 19 adet oda rezervasyonunu 30.05.2001 tarihinde iptal ettiğini, bu iptalin münferit iptal niteliğinde olmadığını, ancak, davalının sözleşme gereğince iptal ettiği rezervasyon konusu oda bedellerini ödemediğini ileri sürerek, 68.253 USD ve dava tarihine kadar işlemiş faizi olan 3.071 TL olmak üzere toplam 71.324 USD'nin, USD'ne ödenen en yüksek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne, 40.064 USD'nin davalıdan tahsili ile davacıya verilmesine dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce davacı yararına bozulmuştur.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 15/01/2013 tarihinde oybirliğiyle karar verildi.
