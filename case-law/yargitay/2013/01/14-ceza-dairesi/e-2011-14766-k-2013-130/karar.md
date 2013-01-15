@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2011/14766 E. , 2013/130 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanık ...'ün yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Güroymak Asliye Ceza Mahkemesinden verilen 11.09.2007 gün ve 2006/147 Esas, 2007/129 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmün o sırada evde bulunmayan sanık yerine, aynı konutta birlikte oturduğu belirtilerek eşi olan mağdure Fadime Arıtürk'e tebliğ edildiği, hükme konu olay nedeniyle sanık ile mağdure arasında husumet bulunması karşısında, sanık adına eşine yapılan söz konusu tebliğatın usulüne uygun bulunmadığı anlaşıldığından, sanığa gerekçeli karar usulünce tebliğ edilmişse buna ilişkin tebligat parçasının eklenmesi, aksi halde yokluğunda verilen kararın sanığa usulünce tebliği ile tebellüğ belgelerinin ve verildiği taktirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2013 tarihinde oybirliğiyle karar verildi.
