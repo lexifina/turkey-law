@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2011/14799 E. , 2013/169 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Beypazarı Asliye Ceza Mahkemesinden verilen 06.11.2007 gün ve 2006/344 Esas, 2007/299 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki beyanlarına, sanığın savunmalarına ve tüm dosya içeriğine göre, sanığın eşi olan mağdureyle tartışması sonucu darp eyleminde bulunmasından sonra müşterek evden ayrılmak isteyen mağdureye hiçbir yere gitmemesini söylediği, sanığın uyumakta olan kızı tanık ...’u uyandırıp annenin yüzü kanıyor git bak dediği ve akabinde saat 02.00 sıralarında yatıp uyuduğu, mağdurenin de ertesi gün gündüz vakti saat:14.00 sıralarında evden ayrılarak karakola müracaat ettiği anlaşılmış bulunması karşısında, olayda sanığın geceleyin mağdurenin hürriyetinden yoksun kılma eyleminin unsurlarının bulunmadığı gözetilerek, sanığın kişiyi hürriyetinden yoksun kılma suçundan beraatine karar verilmesi gerekirken yerine mahkûmiyetine hükmedilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 15.01.2013 tarihinde oybirliğiyle karar verildi.
