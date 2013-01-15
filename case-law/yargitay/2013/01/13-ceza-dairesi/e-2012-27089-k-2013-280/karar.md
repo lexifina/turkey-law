@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2012/27089 E. , 2013/280 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; sanığın TCK’nın 142/1-b maddesinden mahkumiyetine ilişkin Kocaeli 1. Asliye Mahkemesince verilen 16.09.2012 tarih 2010/79 ve 2010/467 sayılı hükmün sanığın temyizi üzerine Dairemizin 13.11.2012 tarih ve 2011/28994-2012/23754 sayılı ilamı ile sanık hakkında 5237 sayılı TCK'nın 43/1. maddesi arttırım yapılmaması ve sanık hakkında Körfez 1. Asliye Ceza Mahkemesi'nin 2007/17 - 2008/310 sayılı ilamı ile hükmolunan 400 YTL para cezası ile Körfez Sulh Ceza Mahkemesinin 2008/115 - 2008/454 sayılı ilamı ile hükmolunan 3.000 YTL adli para cezasının birlikte tekerrüre esas alınması sebebi ile bozulması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 25.12.2012 tarih ve 6- 2011/99602 sayılı yazısı ile sanık hakkında iki ayrı müştekiye karşı işlediği hırsızlık sebebiyle iki defa cezalandırılması ve Körfez 1. Asliye Ceza Mahkemesi'nin 2007/17 - 2008/310 sayılı ilamındaki suçu işleyen sanık hakkında TCK'nın 31/2. maddesinin tatbiki nedeniyle tekerrüre
+esas alınamayacağı dolayısıyla verilen kararın Bozulması yönünde itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 25.12.2012 tarih ve 6- 2011/99602 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 13.11.2012 tarih ve 2011/28994-2012/23754 sayılı Bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 15.01.2012 gününde oybirliğiyle karar verildi.
