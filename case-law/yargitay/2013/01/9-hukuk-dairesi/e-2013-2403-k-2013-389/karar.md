@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2013/2403 E. , 2013/389 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Uyuşmazlık 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanunu (Sosyal Güvenlik Kurumunun süresi içinde ödenmeyen prim ve diğer alacaklarının tahsiline ilişkin olarak) uyarınca yapılan takiplerden kaynaklanan tüm davalar (ödeme emrine itiraz, menfi tespit, haczin kaldırılması, haczedilemezlik) babından istihkak talebine ilişkin olup kararın temyizen incelenmesi Yargıtay 10. Hukuk Dairesi'nin görev alanı içerisine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın Yargıtay 10. Hukuk Dairesi'ne GÖNDERİLMESİNE, 15.01.2013 tarihinde oybirliğiyle karar verildi.
