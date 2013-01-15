@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/6363 E. , 2013/96 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun, dava konusu 110 ada 70 parsel sayılı taşınmazın mera tahsis haritası dışında kaldığının ve taşınmaz üzerinde tespit gününde davalılar yararına zilyetlikle kazanım koşullarının oluştuğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.1.2013 gününde oybirliği ile karar verildi.
