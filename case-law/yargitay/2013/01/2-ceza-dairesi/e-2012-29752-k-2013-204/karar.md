@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2012/29752 E. , 2013/204 K.
+
+"İçtihat Metni"
+
+Elektrik enerjisi hırsızılığı suçundan sanık hakkında ceza verilmesine yer olmadığına ilişkin Gaziantep 7. Asliye Ceza Mahkemesinin 18.07.2012 tarih 330-328 sayılı kararının, katılan vekili tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 13.11.2012 gün, 25785-45741 sayılı ilam ile “sanık hakkında 24.05.2011 tarihli karar ile verilen beraat hükmünün katılan vekili tarafından temyizi üzerine Yargıtay'a gönderilen dava dosyasının Yargıtay Cumhuriyet Başsavcılığı'nca 05.07.2012 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6352 sayılı Yasının Geçici 2/2. maddesi uyarınca işlem yapılmak üzere mahkemesine gönderilmesi nedeniyle, duruşma yapılarak karar verilmesi gerekirken evrak üzerinden yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi” gerekçesiyle hükmün bozulmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 11.12.2012 gün, 2012/251929 sayılı itirazı üzerine dosya dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308. maddesinin, 6352 sayılı Yasanın 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+Dosya incelenerek gereği düşünüldü:
+Katılan kurumun zararını ödemiş olan sanık hakkında 6352 sayılı Yasanın Geçici 2/2 ve 5271 sayılı CMK'nın 223/4-(a) maddesi uyarınca ceza verilmesine yer olmadığına karar verilmesi karşısında, duruşma açılmamasının sonuca etkili olmadığına ilişkin Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 13.11.2012 gün ve 2012/25785 esas, 2012/45741 karar sayılı bozma kararının KALDIRILMASINA karar verilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle Gaziantep 7. Asliye Ceza Mahkemesinin 18.07.2012 gün ve 2010/330 esas sayılı ek kararının istem gibi ONANMASINA, 15/01/2013 gününde oybirliğiyle karar verildi.
