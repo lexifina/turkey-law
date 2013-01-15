@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/8580 E. , 2013/225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ile ... ve müşterekleri aralarındaki tapu iptali ve tescil davasının kabulüne dair... Asliye Hukuk Mahkemesi'nden verilen 13.06.2011 gün ve 120/207 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalılardan ... vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15.01.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı ... ve vekili gelmedi. Karşı taraftan davacı ... vekili Avukat ...geldi. Başka kimse gelmedi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek, dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 990,00 TL avukatlık ücreti'nin davalıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine ve aşağıda dökümü yazılı 18,40 TL peşin harcın onama harcına mahsubu ile kalan 1.183,85 TL'nin temyiz eden davalı ...'dan alınmasına 15.01.2013 tarihinde oybirliğiyle karar verildi.
