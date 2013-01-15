@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/7134 E. , 2013/1059 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 52/2-4, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında, güvenlik tedbiri niteliğindeki sürücü belgesinin süreli olarak geri alınmasına karar verilmiş olması karşısında, hükmün temyiz edilebilir olduğu kabul edilerek yapılan incelemede:
+Sanık hakkında karar tarihi itibariyle yürürlükte bulunan 5560 sayılı Kanunun 23. maddesi ile değişik 5271 sayılı CMK'nın 231/5. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması”na ilişkin hükmün uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de, dosya içeriğine göre, taraflar arasında uzlaşmanın gerçekleşmemesi, mağdur tarafın sanığa yönelik şikayetinin devam etmesi ve zararlarının giderilmemesi karşısında, 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (c) bendinde düzenlenen tazmin koşulunun gerçekleşmemesi sebebiyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşılmakla, bu husus bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, erteleme hükümlerinin uygulanmamasına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan ceza taksitlendirildikten sonra, TCK'nın 52/4 maddesi uyarınca ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafının sonuna “ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine” ibaresinin ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.01.2013 tarihinde oybirliğiyle karar verildi.
