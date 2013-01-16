@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2011/14938 E. , 2013/233 K.
+
+"İçtihat Metni"
+
+Kamu malına zarar verme, genel güvenliği kasten tehlikeye sokma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 22.01.2009 gün ve 2008/104 Esas, 2009/12 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kamu malına zarar verme suçundan kurulan mahkûmiyet hükmünün yapılan incelemesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık hakkında genel güvenliği kasten tehlikeye sokma suçundan kurulan mahkûmiyet hükmünün yapılan incelemesinde;
+Sanığın kaldığı koğuştaki cezaevine ait yastığı ve kendisine ait eşyaları yaktığı anlaşılmakla, 5237 sayılı TCK.nın 170/1-a maddesinde düzenlenen yangın çıkarma suçunun, anılan Kanunun 152/1-a, 2-a maddesinde düzenlenen yakarak mala zarar verme suçunun unsuru olması sebebiyle, sanık hakkında 5237 sayılı TCK.nın 42. maddesinde öngörüldüğü şekilde bileşik suç olarak tek fiil biçimindeki eyleminin yakarak mala zarar verme suçunu oluşturduğunun kabulü gerekirken yazılı şekilde genel güvenliği kasten tehlikeye sokma suçundan da ayrıca cezalandırılmasına karar verilmesi,
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün yapılan incelenmesinde:
+Sanığın kaldığı koğuştaki cezaevine ait yastığı ve kendisine ait eşyaları yaktığı ve koğuşun üst katında bulunan mağdurların aşağıya inmek istemeleri üzerine kendisine zarar verebileceklerini düşünerek “aşağı inmeyin” şekilde bağırarak elinde bulunan bardağı merdivenlere fırlatması şeklinde sabit olan olayda, sanığın kişiyi hürriyetinden yoksun kılma kastı ile hareket etmediği anlaşıldığından kişiyi hürriyetinden yoksun kılma suçundan beraati yerine yazılı gerekçeyle mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
