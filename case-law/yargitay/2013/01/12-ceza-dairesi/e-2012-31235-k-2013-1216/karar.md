@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/31235 E. , 2013/1216 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle tazminat
+Hüküm : 2330,95 TL maddi, 4500 TL manevi tazminatındavalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Asgari ücret üzerinden hesaplanan maddî tazminat miktarından dinî ve millî bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen 4500 TL'nin belirtilen ölçütlere uymayıp az olduğunun, davacının tutuklu kaldığı ceza yargılaması sırasında kendisini vekil ile temsil ettirdiğinin anlaşılması karşısında, beraat kararının verildiği tarihteki avukatlık asgari ücret tarifesinde belirlenen maktu vekalet ücretinin maddi tazminat olarak verilmesi gerektiğinin gözetilmemesi ve davacı yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken dilekçe yazım ücretine karar verilmesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
