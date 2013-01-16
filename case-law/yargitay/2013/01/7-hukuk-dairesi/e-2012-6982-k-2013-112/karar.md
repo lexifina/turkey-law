@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/6982 E. , 2013/112 K.
+
+"İçtihat Metni"
+1- ...... Sulh Hukuk Mahkemesinin 10.05.1996 tarih 1996/90-73 E.K. Sayılı dava dosyası ile 1997/31-96 E.K. Sayılı mirasçılık belgesi istemli dava dosyalarının aslı ya da onaylı örneklerinin getirtilerek dosya içerisine konulması,
+2- Birleştirilmesine karar verilen ancak dosya içerisinde rastlanmayan ...... Sulh Hukuk Mahkemesi’nin 2000/155 Esas ve 2005/263 Esas sayılı dava dosyalarının getirtilerek dosya içerisine konulması,
+3-Davalılardan ......... hakkındaki mahkeme hükmünün tebliğini içeren belge dosyada bulunmamaktadır. İlgiliye mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması, aksi halde adı geçene aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi,
+4- Diyarbakır ili, ..... İlçesi, .... Köyü Cilt-...., H-.....’da nüfusa kayıtlı .....’ın vukuatlı nüfus aile kayıt tablosunun Nüfus Müdürlüğünden getirtilerek dosya içerisine konulması,
+5- Davalı-birleşen dosyada davacı ... ve arkadaşlarının miras bırakanı .... oğlu .......’nin (kayıtlı ise üst soyu ile birlikte) tüm mirasçılarını gösteren nüfus kayıtlarının ilgili Nüfus Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hâkimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.01.2013 gününde oybirliği ile karar verildi.
