@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16241 E. , 2013/697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın eylemin 5237 sayılı TCK'nun 204/1 (765 sayılı TCK'nun 342/1). maddesinde öngörülen suçu oluşturduğu ve delilleri takdir ve değerlendirme görevinin iddianamenin düzenlendiği 15.06.2007 tarihi itibariyle asliye ceza mahkemesine ait olduğunun anlaşılması karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, iddianamedeki anlatıma göre " LES Giriş Sınavı Sonuç Belgesi"nin ibraz edilmesi suretiyle suçun işlendiği 17.02.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanık müdafii ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.01.2013 gününde oybirliğiyle karar verildi.
