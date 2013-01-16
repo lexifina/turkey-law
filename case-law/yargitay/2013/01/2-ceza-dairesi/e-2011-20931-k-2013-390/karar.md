@@ -1,0 +1,25 @@
+2. Ceza Dairesi 2011/20931 E. , 2013/390 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kişilerin huzur ve sükununu bozma, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1)Sanık hakkında kişilerin huzur ve sükununu bozma suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Kişilerin huzur ve sükununu bozma suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nun 305.maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmadığından sanığın temyiz isteğinin aynı kanunun 317.maddesi gereğince istem gibi REDDİNE,
+2)Sanık hakkında kasten yaralama suçundan verilen mahkumiyet hükmünün incelenmesine gelince;
+Sanığın nüfus kaydının dosya içinde mevcut olduğu görülmekle bu yöndeki bozma düşüncesine iştirak edilmemiş,
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulu'nun 03/02/2009 tarih ve 2008/11-250 esas, 2009/13 karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, olayda katılanın bir tazminat talebi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen kasten yaralama suçundan ... herhangi bir maddi zararın da
+./..
+
+T.C.
+YARGITAY
+2. Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+Y A R G I T A Y İ L A M I
+
+-2-
+bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında, 5271 sayılı CMK'nun 231.maddesinin 6.fıkrasının (b) bendinde belirtilen "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" koşulunun oluşup oluşmadığı değerlendirilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, "maddi ve manevi zararların karşılanmadığı" biçimindeki gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
