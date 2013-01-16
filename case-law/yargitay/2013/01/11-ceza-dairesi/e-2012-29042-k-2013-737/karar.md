@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/29042 E. , 2013/737 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların ayrı ayrı: TCK'nun 204/1, 43, 62, 53. maddeleri gereğince 2 yıl 1 ay hapis cezası
+
+Yokluğunda verilen 18.02.2010 tarih ve 2009/452 esas, 2010/67 sayılı kararın, Tebligat Kanunu’nun 35. maddesi uyarınca sanık ...'e 07.09.2010 tarihinde yapılan tebliğ işlemi, belirtilen adreste daha önce sanığa tebligat yapılmamış olması nedeniyle usulsüz olup hükmün henüz kesinleşmediği belirlenerek, sanık müdafiinin 27.10.2010 tarihinde öğrenme ile yapmış olduğu eski hale getirme ve temyiz talebi süresinde kabul edilip, sanık ...'ın temyiz talebi ile birlikte yapılan incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, sanığın, sahte araç trafik ve tescil belgesi ile plaka kullanmak şeklinde gerçekleşen eylemlerinde, sahte belgeler ve plakanın farklı tarihlerde yapıldığına dair kesin delil bulunmayıp, suçun aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı cihetle sanıkların güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliğinin temel cezanın belirlenmesinde dikkate alınabileceği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 16.01.2013 gününde oybirliği ile karar verildi.
