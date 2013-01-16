@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/12905 E. , 2013/765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 765 sayılı TCK'nun 339, 80, 59. maddeleri uyarınca hükmolunan 2 yıl 11 ay hapis cezasının, kazanılmış hak nedeniyle 11 ay 20 gün hapis cezası olarak infaz edileceğine karar verilmiş ise de, asıl mahkumiyetinin 2 yıl 11 ay hapis cezası olması ve ayrıntıları Yargıtay Ceza Genel Kurulunun 16.06.2009 gün, 114/161 sayılı kararında belirtildiği üzere bir atıfetten iki kez istifade edilemeyeceği nedeniyle hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231. maddesinden yararlanamayacağı anlaşılmakla tebliğnamedeki bozma isteyen düşünceye iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı, azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.01.2013 gününde oybirliği ile karar verildi.
