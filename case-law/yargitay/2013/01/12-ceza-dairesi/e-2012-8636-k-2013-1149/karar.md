@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/8636 E. , 2013/1149 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4, 50/1-a, 52/2-3-4, 53/6. maddeleri gereğincemahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 17.02.2009 gün, 2009/9-7 Esas ve 2009/24 Karar sayılı kararında da vurgulandığı üzere, CMK'nın 231/5. maddesi uyarınca, sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan cezanın, iki yıl veya daha az süreli hapis veya adlî para cezası olduğu hallerde, maddede belirtilen diğer şartların da varlığı halinde uygulama olanağı bulan hükmün açıklanması geri bırakılması kurumunun, taksirli suçlarda hükmolunan iki yıldan fazla süreli hapis cezalarının adli para cezasına çevrilmesi durumunda, sonuç cezanın adli para cezası olduğundan bahisle uygulanmasının mümkün olmaması karşısında; sanık hakkında hükmolunan hapis cezası süresinin iki yıldan fazla olması nedeniyle, hükmün açıklanmasının geri bırakılmasına yasal olanak bulunmadığı halde bu kurumun uygulanmama gerekçesi olarak suçun işleniş özellikleri ve sanığın yeniden suç işlemeyeceği yönünde olumlu kanaatin oluşmamasının gösterilmesi fazlalık olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, üst sınırdan ceza verilmesi gerektiğine, lehe hükümlerin uygulanmaması gerektiğine, sanık müdafiinin, eksik incelemeye, kusur oranına, lehe hükümlerin uygulanmamasına ve ceza uygulamasına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
