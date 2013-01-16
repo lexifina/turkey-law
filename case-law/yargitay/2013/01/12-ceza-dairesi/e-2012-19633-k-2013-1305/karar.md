@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/19633 E. , 2013/1305 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili ile Mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun, 12.02.1972 tarih, ve 839 sayılı kararı ile, kültür varlığı olarak tescilli bulunan parsellerde bulunan, İstanbul İli, Bakırköy İlçesi, Yeşilköy Mahallesi, 43 pafta, 375 ada, 1-2 parselde, kaçak kazı yapıldığına dair, müşteki ...'un şikayetçi olması nedeniyle soruşturma başlatıldığı, yapılan yargılama sonucunda, kazıldığı iddia edilen çukurun yeni olup olmadığına dair dosya içerisinde bir tespit yapılamadığı, mahkemece mahallinde inşaat mühendisi ile yapılan keşifte, sanığa ait gecekondunun yıkıldığı, kuyunun kapatılmış olduğu, söz konusu yere mıcır serildiği ve halen otopark olarak kullanıldığının görüldüğü, dosya içerisinde mevcut bilirkişi raporuna göre, dava konusu parselde yapılan keşifte herhangi bir kazı ve inşai faaliyet olmadığının bildirildiği, sanığın, “söz konusu taşınmazda var olan eski su kuyusunu temizlediğine, kesinlikle yeni bir kazı yapmadığına” ilişkin aksi ispatlanamayan savunması karşısında, üzerine atılı suçu işlediğine dair dosya kapsamında bir delil bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğine dair mahkumiyetine yeterli kesin delil elde edilemediği, sanığın üzerine atılı suçu işlediğine dair delil bulunmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılan vekili ile Mahalli Cumhuriyet savcısının sanığın cezalandırılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
