@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/30492 E. , 2013/1214 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1.090,79 TL maddi, 2.000 TL manevi tazminatındavalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizce benimsenen görüşe göre, tutuklandığı tarihte öğrenci olan davacının maddi kaybı ile ilgili itibar edilecek belge ibraz edilmesi halinde bu husus nazara alınarak maddi zararının belirlenmesi, belge ibraz edememesi halinde ise tazminat istemine konu işlem tarihindeki yaş durumu dikkate alınarak, bu yaş grubu için belirlenen net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak verilmesi gerektiğinden tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş, asgari ücret üzerinden hesaplanan maddî tazminat miktarından hafta sonu, dinî ve millî bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumları, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen 2000 TL'nin belirtilen ölçütlere uymayıp az olduğunun gözetilmemesi temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
