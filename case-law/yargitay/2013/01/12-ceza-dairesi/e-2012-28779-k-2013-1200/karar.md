@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/28779 E. , 2013/1200 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Maddi tazminat red, 2.000 TL manevi tazminatındavalıdan alınarak davacıya verilmesi
+
+Davacıların tazminat taleplerinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında dava tarihinin 20.03.2006 yerine 14.03.2006 olarak yazılması mahallinde düzeltilebilir yazım yanlışlığı kabul edilmiş, duruşmalı inceleme yapılarak davalı vekiline CMK'nın 142/7. maddesi gereğince dava dilekçesi ile duruşma gününü bildirir davetiye de tebliğ edilmiş olması ayrıca 21.08.2007 tarihinde yokluğunda karar verileceğine ilişkin ihtaratlı davetiye tebliğ edilmiş olması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiş, emekli olan davacıya net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak verilmesi gerektiği gözetilmeksizin, maddi tazminata ilişkin talebin reddine karar verilmesi ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumları, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen 2000 TL'nin belirtilen ölçütlere uymayıp az olduğunun gözetilmemesi temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi.
