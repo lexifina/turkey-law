@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/5784 E. , 2013/804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tazmini para cezalarında takdiri indirim nedenlerinin uygulanamayacağının gözetilmemesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 31.01.2012 gün ve 2011/7-465 Esas, 2012/11 Karar sayılı ilamında da belirtildiği üzere, suç tarihinde yürürlükte bulunan 4926 sayılı yasanın 5/son maddesinde belirtilen toplu kaçakçılık suçunun oluşabilmesi için eylemin iki veya daha fazla kişi tarafından gerçekleştirilmesinin yeterli olduğunun belirtilmiş olması karşısında; tüm dosya kapsamına göre, isnat edilen eylemin toplu kaçakçılık olarak değerlendirilmesi ve hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı kararı ile, mülga 4926 sayılı Kaçakçılıkla Mücadele Kanununun 34.maddesinin son fıkrasında yer alan, "..gümrük idaresince.." ibaresi, Anayasa'ya aykırı görülerek iptal edildiğinden, dava konusu eşyanın CİF değerinin konusunda uzman bilirkişiye tesbit ettirilmesi ve bu değer üzerinden gümrük idaresine hesaplattırılacak gümrüklenmiş değerin 4.5 katı üzerinden müteselsilen sorumlu olmak üzere sanığa ön ödeme önerisinde bulunulup sonucuna göre hukuki durumlarının takdir ve değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, mahkumiyeti halinde ceza miktarı yönüyle cezada kazanılmış hakkının saklı tutulmasına, bozmanın niteliğine göre CMUK.nun 325.maddesi uyarınca sanık ...`a sirayetine, 16.01.2013 gününde oybirliğiyle karar verildi.
