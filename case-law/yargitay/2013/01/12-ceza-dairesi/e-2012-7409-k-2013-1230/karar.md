@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/7409 E. , 2013/1230 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Uygulama : 5237 sayılı TCK'nın 85/2, 62, 53/6. maddeleri uyarıncamahkumiyet
+Tebliğname Düşünce : Onama
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kazadan yaklaşık 25 dakika sonraki ölçümde 92 promil alkollü olduğu tespit edilen sanığın sevk ve idaresindeki araçla meskun mahal dışında iki yönlü 6,30 metre genişlikteki hafif virajlı yolda direksiyon hakimiyetini kaybetmesi sonucunda aracıyla şarampole düşmesi ve araçta yolcu olarak bulunan kardeşi ve amcasının oğlunun ölümüne neden olduğu olayda, gerçekleşen netice öngörülebilir ise de, fail tarafından öngörülmüş olduğuna ve buna rağmen failin şansına veya başka etkenlere güvenerek hareketini sürdürdüğüne ilişkin herhangi bir bilgi ve belirleme bulunmadığı gibi sürücünün tesiri altında bulunduğu alkol seviyesinde ... kullanması halinde, güvenli sürüş yeteneğini kaybedip etmediği, bireyin o andaki sürüş ehliyetini belirleyebilecek dikkat, algı, denge, refleks, psikomotor ve nöromotor koordinasyon gibi nörolojik, nistagmus, akomadasyon, görme gibi oftalmolojik ve genel durumunun tespitine yönelik detaylı dahili muayenesine yönelik tıbbi verilerin değerlendirilmesi ile mümkün olabileceği, ancak böyle bir tespit yapılmamış olsa bile bireysel farklılıkları da elimine edebilecek şekilde 100 promilden yüksek olarak saptanan alkol düzeyinin, güvenli sürüş yeteneğini kaybettireceğinin kabul edildiği nazara alındığında, kandaki alkol oranına göre sanığın eylemi bilinçli taksirle işlemediğinin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının bilinçli taksirin unsurlarının oluştuğuna, sanık müdafinin de bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16.01.2013 tarihinde oybirliğiyle karar verildi
