@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7484 E. , 2013/111 K.
+
+"İçtihat Metni"
+1-Dava konusu muhdesatların üzerinde bulunduğu 119 parsel sayılı taşınmazın tapu kayıt maliki ..... oğlu ........'un tüm mirasçılarını gösterir nüfus kaydının ilgili Nüfus Müdürlüğünden veya adı geçene ait mirasçılık belgesinin taraflardan temini ile dosya içerisine konulması,
+2-....... Sulh Hukuk Mahkemesinin 2009/57 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması,
+3-Davalılardan ... ile ...'ya aleyhlerindeki mahkeme hükmünün tebliğ edildiğine ilişkin tebligat belgesi dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ evrakının dosyaya eklenmesi, aksi halde aleyhlerindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde adı geçenlere tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.01.2013 gününde oybirliği ile karar verildi.
