@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/1093 E. , 2013/359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 16/08/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/09/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektiricî nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince:
+Dava, kişilik haklarına saldırı nedeni ile uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece manevi tazminat isteminin kısmen kabulüne, kısmen reddine karar verilmiş; karar, davacı tarafından temyiz edilmiştir.
+Avukatlık Asgari Ücret Tarifesi'nin 10/2. maddesi uyarınca manevi tazminat isteğinin bir bölümünün reddedildiği durumlarda, karşı taraf yararına Tarife'nin üçüncü kısmına göre takdir olunacak vekalet ücreti, davacı yararına takdir olunan vekalet ücretini geçemez.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak davalı yan yararına fazla vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Yasası'na eklenen "Geçici Madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının vekalet ücreti takdirine ilişkin 9 nolu bendinde yer alan "1.100" biçimindeki rakamın silinerek yerine "240" rakamının yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/01/2013 gününde oybirliğiyle karar verildi.
