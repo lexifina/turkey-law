@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/13440 E. , 2013/764 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Resmi belgede sahtecilik suçunun yaptırımı 765 sayılı TCK'nun 342. maddesinin 1. fıkrasında 2 yıldan 8 yıla kadar hapis olarak öngörülmüş iken 5237 sayılı TCK'nun 204. maddesinin 1. fıkrasında 2 yıldan 5 yıla kadar hapis cezası şeklinde lehe düzenleme yapıldığı, 765 sayılı TCK'nun 29. maddesinde yer alan ölçütlerin 5237 sayılı TCK'nun 61. maddesinde bu suçla ilgili olarak değişmediği, mahkemece cezanın teşditen uygulanacağının belirtilmesi karşısında; 5237 sayılı Yasa ile üst sınırın daha aşağı olması nedeniyle yasa koyucunun lehe yaptığı düzenleme de nazara alınarak 5237 sayılı TCK'na göre yapılan uygulamada belirlenecek temel cezanın 765 sayılı Yasaya göre belirlenen cezadan daha az bir cezanın uygulanması gerekliliği nedeniyle teşdiden “2 yıl 6 ay hapis” olarak takdir ve tayin edilerek yapılan uygulama ve sonuç ceza miktarı itibariyle 5237 sayılı TCK.nun lehe olduğuna dair kabul ve uygulamada bir isabetsizlik görülmediğinden tebliğnamedeki düşünceye iştirak olunmamıştır.
+Hükmedilen ceza miktarı itibariyle 5728 sayılı Yasa ile değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.01.2013 gününde oybirliği ile karar verildi.
