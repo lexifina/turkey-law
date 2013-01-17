@@ -1,0 +1,16 @@
+6. Hukuk Dairesi 2012/16269 E. , 2013/383 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece davanın kabulü ile satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir. Bu nedenle davacının satış suretiyle paylaşma istemesi davalıların aynen paylaşma istemesine engel teşkil etmez.
+Paydaşlığın (ortaklığın) giderilmesi davalarında mahkemece malın aynen bölünerek paylaştırılmasına karar verilebilmesi için taşınmazın yüzölçümü, niteliği, pay ve paydaş sayısı ile imar mevzuatına göre aynen bölüşmenin mümkün olup olmadığının araştırılması gerekir. Taşınmazın önemli ölçüde bir değer kaybına uğraması söz konusu ise aynen bölünerek paylaştırılmasına karar verilemez. Keza paydaşlar rıza göstermedikleri takdirde taşınmazın bir bölümü paylı bırakılamaz.
+Aynen bölünerek paylaştırmanın (taksimin) mümkün olması durumunda bölünen parçaların değerlerinin birbirine denk düşmemesi halinde eksik değerdeki parçaya para (ivaz) eklenerek denkleştirme sağlanır. Davada paydaşlar arasında anlaşma olmadıkça hakim kendiliğinden bazı taşınmazların bir kısım paydaşlara, kalanın diğer paydaşlara verilmesi şeklinde aynen bölünerek paylaştırmaya karar veremez.
+Aynen bölünerek paylaştırma (taksim) halinde teknik bilirkişiye ifraz (taksim) projesi düzenlettirilerek bu projeye göre taşınmaz Belediye veya mücavir alan hudutları içerisinde ise Belediye Encümeninden karar alınmak suretiyle belediyeden, Belediye dışında ise İl İdare Kurulundan İmar Yasası ve Yönetmeliğine göre bölüşmenin (taksimin) mümkün olup olmadığı sorulur. İfraz projesinde kimlere nerelerin verileceği konusunda paydaşlar anlaşamazlar ise hakim huzurunda kura çekilerek belirlenir.
+Onay makamından olumsuz cevap gelmesi halinde paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi gerekir.
+Olayımıza gelince, davacı tarafından açılan ortaklığın giderilmesi davasında davalı vekili aynen taksim talebinde bulunmuş olup, alınan bilirkişi raporunda taşınmazın aynen
+taksiminin mümkün olduğu belirtilmiştir. Ortaklığın giderilmesi davalarında asıl olan aynen taksim olup, ancak mümkün olmaması halinde satış kararı verilebileceğinden mahkemece yukarıda belirtildiği üzere ilgili kurumdan aynen taksimin mümkün olup olmadığının sorularak sonucuna göre bir karar verilmesi gerekirken, yetersiz gerekçe ile neye göre değer kaybının oluşacağı yeterince açıklanmayan bilirkişi raporuna dayanılarak satış kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.01.2013 tarihinde oybirliğiyle karar verildi.
