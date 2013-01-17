@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3552 E. , 2013/149 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 17,220 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Dava, adi ortaklık ilişkisindeki muarazanın men'i istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere "ve" 818 Sayılı B.K.'nun 529. ve Yeni B.K. (6918 Sayılı)'nun 629.maddesindeki yönetim yetkisinin sınırlandırılmasına ilişkin düzenlemenin somut olay bakımından koşullarının oluştuğunun anlaşılmasına; fesih ve tasfiye yönünde açılmış karşı davanın bulunmamasına göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davacı ve davalıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ve davalılardan alınmasına, 17.01.2013 gününde oybirliği ile karar verildi.
