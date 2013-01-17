@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/6963 E. , 2013/1354 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 50/4, 53/6. maddelerigereğince; mahkûmiyet ve sürücü belgesinin gerialınması.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bir kişinin nitelikli, bir kişinin ise basit tıbbi müdahale ile iyileşebilecek şekilde yaralandığı olayda, asli kusurlu olduğu tespit edilen sanık hakkında temel ceza belirlenirken, 5237 sayılı TCK'nın 22/4 ve 61. maddelerine göre cezanın belirlenmesi ve bireyselleştirilmesi şartları gözetilmeden, asgari hadden ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurlu olmadığına, uzlaşma hakkı tanınmadığına, eylemin trafik güvenliğini tehlikeye sokma suçunu oluşturduğuna, kastı bulunmadığından beraat kararı verilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezasının TCK'nın 50/1a, 52/2. maddeleri uyarınca adli para cezasına çevrilmesi yerine, sadece 50/4. maddesine göre çevrilmesi ve taksitlendirme kararı verilirken uygulanan kanun ve maddenin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılama gerektirmeyen bu hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2. bendindeki paragrafındaki “TCK. 50/4 maddesi” ibaresinin “5237 sayılı TCK'nın 50/1a, 52/2. maddeleri” şeklinde değiştirilmesi ile 3. bendinin hemen başına gelecek şekilde “5237 sayılı TCK'nın 52/4. maddesi gereğince” ibaresinin eklenmesine, diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 17.01.2013 tarihinde oybirliğiyle karar verildi.
