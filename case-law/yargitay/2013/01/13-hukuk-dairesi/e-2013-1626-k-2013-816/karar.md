@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2013/1626 E. , 2013/816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dava, sigorta hukukundan kaynaklanan rücuen alacak isteğine ilişkindir. 9.2.2011 gün ve 6110 sayılı kanunun 8.maddesi ile 2797 sayılı Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca Yargıtay Büyük Genel Kurulunun 9.2.2012 günlü ve 2012/1 sayılı kararı ile bu tür davalara ilişkin hüküm ve kararların temyizen incelenmesi görevi 1.3.2012 tarihinden itibaren Yargıtay 17. Hukuk Dairesine verilmiştir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 17. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 17.1.2013 gününde oybirliğiyle karar verildi.
