@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/13701 E. , 2013/835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanığın, tutmak zorunda olduğu 2005 takvim yılına ait defterlerin kendisinden 08.02.2006 tarih ve 4188 sayılı yazı ise istenmesine rağmen herhangi bir gerekçe göstermeksizin incelemeye ibraz etmediğinin iddia olunması, sanığın savunmasında tarafına herhangi bir tebligat yapılmadığını, durumu sonradan ve haricen öğrendiğini beyan etmesi, iddianamenin konusunu tanık olarak dinlenen Azmi Şimşek'in aldığı kabul edilen ve özel usulsüzlük cezası ile defterleri ibraz için verilen ek sürenin belirtildiği 13.03.2006 tarihinde tebliğ edilen 09.03.2006 tarihli yazının değil, 08.02.2006 tarih ve 4188 sayılı defter ve belgeleri isteme yazısının olduğunun anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından defter ve belgelerin istenmesi için 08.02.2006 tarih ve 4188 sayılı yazının tebliğ edildiği 10.02.2006 tarihli tebligat parçasındaki imzanın kime ait olduğunun, bu tebligat ve içeriğinden sanığın haberdar olup olmadığının, sonradan öğrenmesine rağmen hangi neden ya da nedenlerden dolayı istenilen defterleri ibraz etmediğinin sorulması ve tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 17.01.2013 gününde oybirliğiyle karar verildi.
