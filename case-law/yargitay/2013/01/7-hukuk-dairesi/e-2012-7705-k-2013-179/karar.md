@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2012/7705 E. , 2013/179 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, su tüketim bedeli miktarınca borçlu olmadığının tespiti istemine ilişkindir. Mahkemece istemin kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Yargıtay Hukuk Genel Kurulu'nun 10.02.2010 gün ve 2010/13-26 E., 2010/73 K. sayılı kararında da aynen benimsendiği gibi delil tespitine itiraz süreye bağlı değildir. Hukuk Usulü Muhakemeleri Kanunu'nun 373. maddesinde yer alan delillerin tespitine itiraza ilişkin maddede itiraz için bir süre öngörülmediğine göre, asıl dava açıldığı sırada da davalı, dava açılmadan önce yapılmış olan delil tespitine itiraz edebilir. Davalıya bilirkişi raporu tebliğ edilmiş olsa bile itiraz etmemekle bu raporu kabul ettiği sonucuna varılamaz. Mahkemece çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi incelemesi yaptırılması, taraflarca öne sürülen itirazların da yine bilirkişi tarafından değerlendirilmesi gerekir.
+O halde, davalı tarafça açıkça veya örtülü olarak kabul edilmiş olmadıkça, çözümü özel veya teknik bir bilgiyi gerektiren konularda davacı tarafça tek taraflı olarak yaptırılan delil tespiti sonucu düzenlenen tespit bilirkişi raporu benimsenerek karar verilemez. Mahkemece ayrıca bilirkişi incelemesi yaptırılarak sonucuna göre karar verilmesi gerekirken, eksik incelemeye dayalı karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde davalı tarafa iadesine, 17.01.2013 gününde oybirliği ile karar verildi.
