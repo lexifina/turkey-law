@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/276 E. , 2013/908 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Sulh Hukuk Mahkemesi’nce verilen 23.02.2011 tarih ve 2010/390-2011/139 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya nakliye hizmeti verdiğini, faturaya dayalı olan 2.250,00 TL’nın davalı tarafından ödenmediğini, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40’dan aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı temsilcisi, davacının kurumlarında kesilmiş faturası bulunmadığını, davacının mükellef olmadığını savunarak davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına ve toplanan delillere göre, davacının davalı ile aralarında bulunduğunu iddia ettiği sözleşme ilişkisini ve alacağının varlığını ispat edemediği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve her ne kadar ... Asliye Ceza Mahkemesi'nin 2009/19-17 Esas-Karar sayılı dosyasında verilen kesinleşmiş mahkumiyet kararı nedeniyle, sözleşme yapılmadan davalı kuruma iş yapıldğı sabit ise de, icra takibinin dayanağı olan nakliye faturalarının davacı tarafından değil, dava dışı ... tarafından düzenlenmiş olması nedeniyle, davacının bu faturalara dayalı olarak alacak talep edemeyecek olmasına göre, davacı vekilinin temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile, kararın ONANMASINA, aşağıda yazılı bakiye 05,90 TL temyiz ilam harcının temyiz edenden alınmasına, 17.01.2013 tarihinde oybirliğiyle karar verildi.
