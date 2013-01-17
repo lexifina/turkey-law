@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/19353 E. , 2013/474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, Konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 02/10/2012 tarihli kenar yazısı ile Dairemize gönderilerek başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Tutuklu sanıklar hakkında konut dokunulmazlığını bozma ve hırsızlık suçlarından Mersin 6. Asliye Ceza Mahkemesince yapılan yargılama sonunda kurulan 26.10.2009 gün 2006 /740 Esas- 2009/880 Karar sayılı mahkumiyet hükmü, sanık ... ve sanıklar savunmanları tarafından temyiz edildiği, Dairemizin 18.04.2011 tarih, 2010/15446 esas, 2011/5452 karar sayılı ilamı ile, yokluğunda verilen hükme ilişkin gerekçeli kararın yakınan ...'e tebliğ edilmemesi nedeniyle dosyanın iadesine karar verildiği, söz konusu eksikliğin giderilmesinden sonra, dosya Yargıtay Cumhuriyet Başsavcılığının 05.01.2012 tarihli yazısı ile ek tebliğname düzenlenmeksizin incelenmek üzere Dairemize gönderildiği, yapılan temyiz incelemesi sonucunda Dairemizin 12.03.2012 gün ve 2012/1358-4356 esas, karar sayılı ilamı ile, sanık ... hakkında hırsızlık suçu yönünden verilen hüküm düzeltilerek onanıp, konut dokunulmazlığı suçu bakımından bozma kararı verildiği, sanık ... hakkında ise her iki suç yönünden kurulan hükmün bozulduğu, bozma üzerine mahkemece bu suç yönünden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 326/1-2. (5271 sayılı CMK’nın 307/1-2.) maddeleri gereği duruşma açılıp yeniden yargılama yapılarak hüküm kurulması gerekirken, anılan usulü işlemler yerine getirilmeksizin, Dairemizin 18.04.2011 günlü iade kararında sözü edilen tebligatın ikinci kez yapılarak dosyanın Dairemize gönderildiği anlaşıldığından, dosyanın tetkiksiz mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 17.01.2013 günü oybirliğiyle karar verildi.
