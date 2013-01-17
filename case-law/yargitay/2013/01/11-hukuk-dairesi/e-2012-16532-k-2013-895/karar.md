@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/16532 E. , 2013/895 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ ( ASLİYE TİCARET MAHKEMESİ )
+
+Taraflar arasında görülen davada ... (...) Asliye Ticaret Mahkemesi’nce verilen 12/07/2011 gün ve 2011/159-2011/217 sayılı kararı onayan Daire’nin 13/06/2012 gün ve 2011/13318-2012/10439 sayılı kararı aleyhinde davalı Tasfiye Memuru tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ... aleyhine müvekkilinin mali haklarına tecavüz eylemlerinin kaldırılması ve tazminat talepli olarak dava açtıklarını, dava devam ederken şirketin tasfiyesinin sonlandırıldığını, tasfiye işleminin kanuna aykırı olarak gerçekleştirildiğini ileri sürerek, şirketin ihtiyasına karar verilmesini talep ve dava etmiştir.
+Davalı Tasfiye Memuru, ... Fikri Sınai Haklar Hukuk Mahkemesi'nde dava konusu olan eserin davalı şirket tarafından kullanılmadığını, tasfiye edilmiş şirketin ihyası için kesinleşmiş bir alacağın gerektiğini savunarak davanın reddini istemiştir.
+Davalı ... Sicil Memurluğu davaya cevap vermemiştir.
+Mahkemece, ihyası talep edilen şirket aleyhine açılmış dava devam ederken tasfiye işlemleri sonuçlandığından bahisle şirketin ticaret sicil kaydının silinmesine karar verilmesinin TTK'nun 455. maddesine aykırılık teşkil edeceği gerekçesiyle davanın kabulü ile şirketin ihyasına dair verilen karar davalı tasfiye memuru tarafından temyizi üzerine Dairemizin 13/06/2012 tarihli kararı ile onanmıştır.
+Davalı Tasfiye Memuru karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Tasfiye Memuru HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Tasfiye Memuru karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 17/01/2013 tarihinde oybirliğiyle karar verildi.
