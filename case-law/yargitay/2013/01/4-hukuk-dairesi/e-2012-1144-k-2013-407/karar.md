@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/1144 E. , 2013/407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı... aleyhine 20/05/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 01/11/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dava, davalı İdarenin idari eyleminden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, istemin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı idareye bağlı Kamu Görevlileri Etik Kurulu'nun hakkında kınama cezası verdiğini ve bu cezanın Resmi Gazetede yayınlandığını, bu işleme dayanak olan 5176 sayılı Yasanın 5. maddesinin Anayasa Mahkemesi tarafından iptal edildiğini, bu şekilde idari bir kurulun kararının Resmi Gazetede yayınlanmasının kişilik haklarını ihlal ettiğini ileri sürerek dava açtığından, istemin hizmet kusuruna dayandığı sonucuna varılmakladır
+Hizmet kusurundan doğan zararlardan dolayı İdari Yargılama Usulü Yasası'nın 2/1-b maddesi gereğince idareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev konusu kamu düzenine ilişkin olup ileri sürülmese bile yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Yerel mahkemece açıklanan yönler gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken yerinde olmayan yazılı gerekçe ile işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 17/01/2013 gününde oybirliğiyle karar verildi.
