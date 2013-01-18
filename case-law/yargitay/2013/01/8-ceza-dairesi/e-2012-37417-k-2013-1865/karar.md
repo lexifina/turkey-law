@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/37417 E. , 2013/1865 K.
+
+"İçtihat Metni"
+Taksirle birden fazla kişinin ölümüne neden olma suçundan sanık ...'ün, 765 sayılı Türk Ceza Kanunu'nun 383/2-ikinci cümle ve 59/2. maddeleri uyarınca 2 yıl 11 ay hapis ve 285,83 Türk lirası adli para cezaları ile cezalandırılmasına dair Ermenek Ağır Ceza Mahkemesinin 05.10.2006 tarihli ve 2004/2 esas, 2006/34 sayılı kararının, Yargıtay 9. Ceza Dairesinin 03.06.2009 tarihli ve 2009/4165 esas, 2009/6765 karar sayılı ilamı ile bozulmasını müteakip, sanığın 765 sayılı Türk Ceza Kanunu'nun 383/2-2. cümle ve 59/2. maddeleri uyarınca 2 yıl 11 ay hapis ve 285,00 Türk lirası adli para cezaları ile cezalandırılmasına ilişkin (ERMENEK) Ağır Ceza Mahkemesinin 19.03.2010 tarihli ve 2009/26 esas, 2010/14 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Tüm dosya kapsamına göre, Yargıtay bozma ilamından önceki yargılamada sanığın müdafiiliğini yapan Avukat ... ... ...'un 22.06.2007 tarihinde baro levhasından kaydının silindiğinin 22.01.2010 tarihli talimat yoluyla alınan savunmasında ve tüm yargılama sürecinde sanığa bildirilmeden, sanığın savunma hakkının kısıtlanması sonucunu doğuracak şekilde yargılamaya devam edilerek yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 29.11.2012 gün ve 67457 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 14.12.2012 gün ve KYB-2012/303895 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Taksirle birden fazla kişinin ölümüne neden olmak suçundan sanık ...'ün cezalandırılmasına ilişkin Ermenek Ağır Ceza Mahkemesinin 05.10.2006 gün, 2/34 sayılı kararının temyizi üzerine, Yargıtay 9. Ceza Dairesince verilen 03.06.2009 gün, 4165/6765 sayılı bozma kararına vaki itiraz üzerine dosya Dairemize gönderilmiş ise de, Yargıtay C.Başsavcılığınca itiraz edilen karar Yüksek 9. Ceza Dairesine ait bulunduğundan dosyanın anılan Daireye gönderilmesine, 18.01.2013 gününde oybirliğiyle karar verildi.
