@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/618 E. , 2013/379 K.
+
+"İçtihat Metni"...
+İnceleme konusu karar, işe iade isteğine ilişkin olup, dosyanın Yargıtay 22. Hukuk Dairesine GÖNDERİLMESİNE, 18.01.2013 gününde oybirliğiyle karar verildi.
+
+...
