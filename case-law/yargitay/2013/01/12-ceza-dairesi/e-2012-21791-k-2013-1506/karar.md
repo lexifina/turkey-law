@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/21791 E. , 2013/1506 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 765 sayılı TCK'nın 102/4, 104/2 maddeleri uyarınca düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören Kültür ve Turizm Bakanlığı adına davaya katılma talebinde bulunulduğu ve anılan kurumun katılan olarak kabulüne karar verildiği halde, gerekçeli karar başlığında ...'nün müşteki olarak gösterilmesi ile suç tarihinin üçüncü yapı tatil tutanağının düzenlendiği 26.12.2001 tarihinden farklı şekilde yazılması, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu’nun 11.01.1991 gün 2759 sayılı kararı ve 16.01.1998 gün 9665 sayılı kararları ile tescil ve ilan edilen, Büyük ve Küçük Çamlıca Doğal ve Kentsel Sit alanı planında II. Derece doğal sit alanı, İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu’nun 01.06.2005 gün 603 sayılı kararı ile uygun bulunan karar eki derecelendirme paftalarında ise III. Derece doğal sit alanında kalan, İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu’nun 12.02.1990 gün 2092 sayılı kararı ile parseldeki yapısı tescilli olan ve tapuda iki ahşap ev, bir kargir ev ve kat mülkiyetli 2 katlı 4 daireli kargir apartman kaydı bulunan taşınmaz üzerindeki tescilli binanın yıkılarak, tescil harici ruhsatsız iki adet bina ve tek kat müştemilatın yapılması suretiyle sanığın üzerine atılı suçu işlediği anlaşılmakla;
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik incelemeye, zamanaşımının dolmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 18/01/2013 tarihinde oybirliğiyle karar verildi.
