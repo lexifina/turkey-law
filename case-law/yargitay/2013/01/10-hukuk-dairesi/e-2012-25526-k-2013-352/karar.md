@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/25526 E. , 2013/352 K.
+
+"İçtihat Metni"...
+
+İnceleme konusu karar, işçi-işveren ilişkisinden kaynaklanan itirazın iptali isteğine ilişkin olup, dosyanın Yargıtay 22. Hukuk Dairesine GÖNDERİLMESİNE, 18.01.2013 gününde oybirliğiyle karar verildi.
+...
