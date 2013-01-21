@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2012/9698 E. , 2013/518 K.
+ERKEN TAHLİYE NEDENİYLE KİRA ALACAĞI
+KİRALANANIN AYNI ŞARTLARDA YENİDEN KİRALANMASI İÇİN GEREKLİ SÜRENİN TAYİNİ İÇİN BİLİRKİŞİ İNCELEMESİ GEREKMESİ
+MECURU HOR KULLANMA TAZMİNATI
+
+HUKUK MUHAKEMELERİ KANUNU (HMK) (6100) Madde 266
+
+"İçtihat Metni"Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak-tazminat davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, erken tahliye nedeniyle kira alacağı ve hor kullanma tazminatının tahsili istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına toplanan delillere hükmün dayandığı gerekçelere göre aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2-Davalının kira alacağına ilişkin temyiz itirazına gelince:
+6100 sayılı HMK.nın 266.maddesinde "mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verilir." hükmüne yer vermiştir. Makul kira süresinin tespiti de özel ve teknik bilgiyi gerektirir bir haldir.
+Takibe dayanak yapılan ve hükme esas alınan 01.01.2001 başlangıç tarihli ve 1 yıl süreli sözleşme konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Taşınmazın 2005 yılı haziran ayı sonunda tahliye edildiği tarafların kabulündedir. Davalı kiracı kiralananı sözleşme süresi bitmeden önce tahliye etmiştir. Kiralananın kiracı tarafından erken tahliyesi halinde kural olarak kiracı kira süresinin sonuna kadarki kira bedelinden sorumludur. Kiralayanın ise tahliye edilen taşınmazın yeniden kiraya verilmesi hususunda gayret göstererek zararın artmasını önlemesi için kendine düşen yükümlülüğü yerine getirmesi gerekir. Bu halde davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye ilişkin kira bedelinden ibaret olup mahkeme kiralananın aynı şartlar altında ne kadar zamanda kiraya verilebileceğini araştırmalı ve sonucuna göre hüküm tesis etmelidir. Mahkemece, keşfe katılan bilirkişi kurulundan bu konuda ek rapor alınması veya gerekirse mahallinde uzman bilirkişi marifetiyle yeniden keşif yapılarak kiralanan taşınmazın aynı şartlarla ne kadar zamanda kiraya verilebileceği konusunda bilirkişi raporu aldırılmak suretiyle, makul sürenin belirlenmesi gerekirken, eksik inceleme ile bilirkişiye başvurulmaksızın yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.01.2013 tarihinde oybirliğiyle karar verildi.
