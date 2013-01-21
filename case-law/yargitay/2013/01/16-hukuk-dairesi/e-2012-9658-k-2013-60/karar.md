@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2012/9658 E. , 2013/60 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 141 ada 24 parsel sayılı 273.91 metrekare yüzölçümünde, bahçe vasıflı taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Bu taşınmaz bahçe ve üzerindeki bina 2003 yılından beri ...'nın zilyetliğindedir " şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerindeki zilyetliğin 1990 tarihinde başladığını, taşınmazın yüzölçümünün fazla yazıldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 141 ada 24 parsel sayılı taşınmazın kadastro tutanağının iptali ile taşınmazın yüzölçümünün fen bilirkişi rapor ve krokisinde gösterildiği üzere 208.24 m2 olarak düzeltilmesine, beyanlar hanesine "iş bu taşınmaz bahçe ve üzerindeki bina 1994 yılından beri ... evladı ...'nın fiili kullanımındadır. 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır" ibaresinin şerhine, taşınmazın diğer hususlar yönünden tutanakta gösterildiği üzere tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere göre, davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak; çekişmeli taşınmazın 208,24 m2 olarak belirlenen kısmının dışında kalan ve fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün yol olarak paftasında gösterilmemesi isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 14. satırından başlamak üzere “çekişmeli 141 ada 24 parsel sayılı taşınmazın fen bilikişisi ...'in rapor ve krokisinde (A) harfi ile gösterilen bölümünün yol olarak paftasında gösterilmesine” ibaresinin yazılması suretiyle ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 21.01.2013 gününde oybirliğiyle karar verildi.
