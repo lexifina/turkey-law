@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/5671 E. , 2013/284 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+TÜRK MİLLETİ ADINA
+1-Sanık ... hakkında genel güvenliği kasten tehlikeye sokmak suçu ile ilgili olarak CMK.nun 231/5 maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, CMK.nun 231/12 maddesine göre itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından ve itiraz mercii tarafından sanık müdafiinin itirazının reddine karar verilip, karar kesinleştiğinden bu sanık hakkındaki hüküm inceleme dışı bırakılmıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, sanıklar ..., ... ve ...'ın öldürme suçları ile ilgili olarak elde edilen delillerin mahkumiyetlerine yeter nitelik ve derecede bulunmadığından beraatlerine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, maktulün sanık ...'in eylemi sonucu öldüğüne, haksız tahrik hükmünün uygulanması gerektiğine vesaireye, Cumhuriyet Savcısının sanıklar ..., ... ve ...'ın kasten öldürmeye yardım suçundan cezalandırılmaları gerektiğine, delillerin takdirinde hata edildiğine yönelen, müdahil vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/01/2013 gününde oybirliğiyle karar verildi.
