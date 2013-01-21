@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2012/19418 E. , 2013/533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabülüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Davalı idarece dava konusu taşınmazların bulunduğu yere ilişkin kentsel dönüşüm projesi nedeniyle yapılan kamulaştırma işlemine dayanılarak davacı taraf ile davalı idare arasında Kamulaştırma Kanununun 8. maddesi gereğince tarafların uzlaşması nedeniyle yapılan .... Sözleşmesinin gereği davacılar tarafından ferağ verilerek taşınmazın tapusunun davalı idareye devredildiği, ancak davalı idarece sözleşmede belirtilen yükümlülüklerin yerine getirilmediği anlaşılmıştır.
+Bu sırada, ....uygulaması nedeniyle dava konusu taşınmazı da kapsayan bölgede fiilen çalışmaların başladığı, bu plan kapsamında kalıp da anlaşma sağlanan şahıslara ait tüm konutların ve dava konusu taşınmazların etrafındaki yapı ve muhtesatların da yıkıldığı, bu alan içinde inşaat ve hafriyat çalışmalarının devam ettiği, muhtelif yerlerde şantiyeler kurulduğu, yapılan yıkımlar nedeniyle yolların, telefon ve elektrik hatlarının tahrip edildiği, bölgenin topografik yapısının bozulduğu, dava konusu taşınmazlardan yararlanma ve kullanma olanağının ortadan kalktığı, bu nedenle dava konusu taşınmaza kamulaştırmasız el atma olgusunun gerçekleştiği tespit edilmiştir.
+Belirtilen nedenlerle, projenin bir bütün olduğu, davacılara ait davalı idareye devredilen taşınmazların da.... Dönüşüm alanı içerisinde kaldığı anlaşıldığından, mahallinde yapılan keşif sonucu, taşınmazın değerinin, bilirkişi kurulunca düzenlenen rapor ile tespit edilmesinde ve davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazı yerinde olmadığından, usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan harcın alınmasına, temyize başvurma harcının .... irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 21.01.2013 gününde oybirliğiyle karar verildi.
+
+....
