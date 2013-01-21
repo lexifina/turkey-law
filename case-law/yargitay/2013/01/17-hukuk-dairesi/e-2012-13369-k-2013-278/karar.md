@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2012/13369 E. , 2013/278 K.
+
+"İçtihat Metni"
+Davacı .... İle davalılar ..., ..., ... ve ... aralarındaki dava hakkında .......... Asliye ....Hukuk Mahkemesinden verilen 06.07.2009 gün ve 2005/632 E. ve 2009/829 K. Sayılı hükmün Dairenin ....05.2012 gün ve 2012/5968 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici ....maddesinin ....fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 219,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı ...,55 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına ........2013 tarihinde oybirliğiyle karar verildi.
+
+.
