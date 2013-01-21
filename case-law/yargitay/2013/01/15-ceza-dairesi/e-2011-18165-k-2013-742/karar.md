@@ -1,0 +1,18 @@
+(Kapatılan)15. Ceza Dairesi 2011/18165 E. , 2013/742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar ... ve ...’in daha önce kasıtlı bir suçtan mahkum oldukları anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK’un 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmamış bulunma” nesnel koşulunun bulunmaması nedeniyle, hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanıkların, sarı renkli değersiz saatleri altınmış gibi satmak amacıyla Adıyaman’a gittikleri, içlerinden birisinin orada karşılaştığı katılana yaklaşarak Azerbaycan’dan geldiğini yabancı olduğunu söyleyip ondan yardım istediği, katılanın da yardım maksadıyla onunla yürüdüğü, bu sırada esnaf ve öğretmen olduğunu söyleyen diğer iki sanığın da yanlarına geldikleri, sanıkların katılana birbirlerini tanımadıkları izlenimi verdikleri, Azerbaycan’lı olduğunu söyleyen sanığın katılana yapmış olduğu yardım karşılığında çok kıymetli olduğunu belirttiği iki saat hediye ettiği, o sırada diğer sanıkların, saatlerin değerli olduğu izlenimini uyandırmak amacıyla saatlere müşteri sıfatıyla yüksek değerler biçtikleri, ancak saatleri satan sanığın onlara değil katılana satmak istediğini söylemesi nedeniyle katılanda güven oluşturduğu, bunun üzerine katılanın, normalde piyasada tanesi 3,5 TL. den satılan saatler için 480 TL. para ödediği anlaşıldığından, eylemlerinin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+1-Sanıklar ... ve ... hakkındaki hükümlere ilişkin temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanıklar ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak
+Hükümden sonra 08.02.2008 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 21.01.2013 gününde oybirliğiyle karar verildi.
