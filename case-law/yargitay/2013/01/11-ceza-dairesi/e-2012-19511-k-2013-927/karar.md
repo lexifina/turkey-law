@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/19511 E. , 2013/927 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira, dolandırıcılık
+HÜKÜM : Beraat
+
+Sanıklara yüklenen suçlardan kamu davasına katılma hakkı bulunan ve aşamalarda alınan ifadelerinde şikayetçi olduklarını beyan eden ... ve ...'in CMK'nun 234. maddesindeki hakları hatırlatıldıktan sonra davaya katılmayı isteyip istemediği sorulmamış ise de; şikayetçiler vekilinin duruşmalara gelip giderek davayı takip etmesi ve hükmü temyiz etmesi hususları dikkate alındığında şikayetçilerin davayı takip etme ve katılma arzusunda oldukları, değerlendirilmekle, katılan sıfatını alabilecek olan şikayetçiler vekilinin 5271 sayılı CMK.nun 260/1. maddesi gereğince yasa yoluna başvurma hakkı bulunduğu kabul edilerek, tebliğnamedeki temyiz isteminin reddine karar verilmesi gerektiğine ilişen düşünceye iştirak edilmemiştir.
+Sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan şikayetçiler vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Dolandırıcılık ve İftira suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "iftira ve dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve şikayetçiler vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 21.01.2013 tarihinde oybirliği ile karar verildi.
