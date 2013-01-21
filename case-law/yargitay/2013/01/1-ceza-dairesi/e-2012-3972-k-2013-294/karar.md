@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/3972 E. , 2013/294 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+TÜRK MİLLETİ ADINA
+1) Sanık müdafiinin süresinden sonra gerçekleşen duruşma talebinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin TCK.nun 25, 27/2.maddelerinin sanık lehine uygulanması gerektiğine, sanığın öldürme kastının bulunmadığına, haksız tahrikte indirim oranına vesaireye yönelen, katılanlar vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, 5320 sayılı Yasanın 13/1. maddesi gereğince baro tarafından soruşturma aşamasında atanan müdafiiye ödenen ücretin sanığa yargılama gideri olarak yüklenmesi gerektiğinin gözetilmemesi yasaya aykırı ise de aykırılık yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının ilgili bölümüne “5320 sayılı Yasanın 13/1. maddesi gereğince baro tarafından soruşturma aşamasında sanığa atanan müdafiiye ödenen 160.TL ücretin sanıktan tahsil edilerek hazine adına irat kaydına” ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 21/01/2013 gününde oybirliği ile karar verildi.
