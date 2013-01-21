@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/1394 E. , 2013/281 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten yaralama
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme, kasten yaralamaya teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin suç vasfına vesaireye, müdahiller vekilinin haksız tahrik ve takdiri indirim hükmünün uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, mükerrir olan sanık hakkında 5237 sayılı TCK.nun 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi yanında ayrıca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının kararda gösterilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasında 5237 sayılı TCK.nun 58. maddesi ile yapılan uygulamanın bulunduğu bölümdeki "çektirilmesine" ibaresinden sonra gelmek üzere " ve cezasının infazından sonra hakkında denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZEL TİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 21/01/2013 gününde oybirliğiyle karar verildi.
