@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3130 E. , 2013/269 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 121 ada 33 parsel sayılı 66,82 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın aktif dava ehliyeti yönünden reddine, taşınmazın davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, davacının 17.01.2012 günlü oturumdaki imzalı beyanında taşınmazda halen sağ olan babasının zilyet olduğunu kabul etmiş bulunmasına göre mahkemece davanın reddine karar verilmiş olmasında bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ...'dan alınmasına, 21.01.2013 gününde oybirliği ile karar verildi.
