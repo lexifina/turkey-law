@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/11498 E. , 2013/427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ve ... ile ... ve müşterekleri aralarındaki dava hakkında ... Asliye Hukuk Mahkemesi'nden verilen 20.07.2011 tarih ve 21/176 sayılı hükmün Daire'nin 05.07.2012 gün ve 598/6734 sayılı ilamıyla onanmasına karar verilmişti. Davacılar vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve HUMK'nun 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanunun 442. maddesi uyarınca (6100 sayılı HMK'nun Geçici 3. maddesi gereğince 1086 sayılı HUMK'nun 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye irad kaydına ve aşağıda dökümü yazılı 43,90 TL peşin harcın red harcına mahsubu ile kalan 6,55 TL’nin karar düzeltme isteyen davacıdan alınmasına 21.01.2013 tarihinde oybirliğiyle karar verildi.
+
+.
