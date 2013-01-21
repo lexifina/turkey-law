@@ -1,0 +1,25 @@
+2. Ceza Dairesi 2012/27932 E. , 2013/574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, Mühür bozma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık hakkında, mühür bozma suçundan verilen karara yönelik temyiz incelemesinde;
+Katılan vekilinin, 03/03/2010 tarihli temyiz dilekçesi ile sanık hakkında 08/06/2009 tarihli elektrik enerjisi hırsızlığından verilen beraat hükmünü temyiz ettiği, mühür bozma suçundan verilen 08/06/2009 tarihli hükmün temyiz edilmediği için kesinleştiği, Yargıtay'a gönderilen dava dosyasının, "02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrasına göre işlem yapılması" için 13/07/2012 günlü iade kararının sadece elektrik hırsızlığı suçundan kurulan hükümle ilgili olup, Yargıtay Cumhuriyet Başsavcılığının iade kararından sonra 19/07/2012 günlü kararda mühür bozma suçundan kurulan hükmün hukuken geçersiz olduğu anlaşılmakla, katılan vekilinin hukuken geçersiz olan hükme yönelik konusu olmayan temyiz isteminin, 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II- Sanık hakkında, elektrik enerjisi hırsızlığı suçundan verilen karara yönelik temyiz incelenmesinde ise;
+Suç tarihinin 08.03.2003 olduğu belirlenerek yapılan incelemede;
+Sanığın kaçak elektrik kullanmak biçimindeki eylemine uyan 765 sayılı TCK.nun 491/ilk maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık genel dava zamanaşımının, suçun işlendiği 08.03.2003 gününden hüküm tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle
+./..
+
+-2-
+
+T.C.
+YARGITAY
+2. Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+Y A R G I T A Y İ L A M I
+
+BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK.nun 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 21.01.2013 tarihinde oybirliğiyle karar verildi.
