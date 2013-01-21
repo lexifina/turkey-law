@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2012/9580 E. , 2013/74 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Kasabası çalışma alanında bulunan 281 ada 21 parsel sayılı 12.724,43 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın sınırlarını göstereceği bölümün kadim yol olduğu iddiasıyla bu bölümün paftasında yol olarak gösterilmesi talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.01.2013 gününde oybirliği ile karar verildi.
