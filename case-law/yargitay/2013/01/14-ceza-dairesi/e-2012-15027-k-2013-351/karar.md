@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2012/15027 E. , 2013/351 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nin yapılan yargılaması sonunda, sanığın beraatine dair ... 3. Sulh Ceza Mahkemesinden verilen 10.02.2012 gün ve 2010/643 Esas, 2012/181 Karar sayılı hükme yönelik katılan vekilinin yaptığı itirazın kabulü ile sanık ... hakkında 5941 sayılı Kanunun 6273 sayılı Kanunla değişik 5/1. maddesi gereğince çek düzenleme ve çek hesabı açma yasağı uygulanmasına dair ... 12. Asliye Ceza Mahkemisinden verilen 15.08.2012 gün ve 2012/79 Değişik ... sayılı Kararının;
+5941 sayılı Çek Kanununun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, dosya kapsamına göre, çek hesabı sahibinin ... Tekstil San ve Tic. Ltd. Şirketi olduğu, bu sebeple çek hesabı sahibi olmayan sanık hakkında yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK.nın 309. maddesi gereğince bozulması lüzumu Yüksek ... Bakanlığı Ceza İşleri Genel Müdürlüğünün 01.11.2012 gün ve B.03.0.CİG.0.00.00.04-105-34-8344-2012/16404/61668 sayılı Kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Dairemize ihbar ve dava evrakı tevdii kılınmakla gereği düşünüldü:
+5941 sayılı Çek Kanununun 6273 sayılı Kanun ile değişik 5/1. maddesindeki kanuni düzenlemeye aykırı olarak çek hesabı sahibi olmayan sanık ... hakkında çek düzenleme ve çek hesabı açma yasağı uygulanmasına karar verilmesi,
+Kanuna aykırı olup, bu itibarla kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 12. Asliye Ceza Mahkemesinin 15.08.2012 gün ve 2012/79 Değişik ... sayılı Kararının CMK.nın 309. maddesi uyarınca sanık ... yönünden BOZULMASINA, bozma nedenine göre aynı Kanunun 309. maddesinin 4. fıkrasının (d) bendinin verdiği yetkiye dayanılarak;
+1- ... 12. Asliye Ceza Mahkemesinin 15.08.2012 gün ve 2012/72 Değişik ... sayılı Karar ile sanık ... hakkında verilen hükmün bütünüyle kaldırılmasına,
+2- Sanık ... hakkında yaptırım uygulanmasına yer olmadığına,
+Dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2013 tarihinde oybirliğiyle karar verildi.
