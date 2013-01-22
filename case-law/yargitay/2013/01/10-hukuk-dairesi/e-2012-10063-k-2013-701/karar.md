@@ -1,0 +1,42 @@
+10. Hukuk Dairesi 2012/10063 E. , 2013/701 K.
+
+"İçtihat Metni"
+Mahkemesi :...
+adına Av. ...
+
+Davacı, 2926 sayılı Kanun kapsamında ...olduğunun tespiti ile emeklilik tarihinin belirlenmesini istemiş, son celsede ise emeklilik tespitine yönelik talepten feragat etmiştir.
+Mahkemece, sigortalılık tespitine yönelik istemin kısmen kabulüne, tahsise yönelik talebin ise feragat nedeniyle reddine karar verilmiştir.
+Hükmün, davacı ve davalı Kurum avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum avukatının sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı, 5510 sayılı .... Kanununun geçici 7.maddesi delaletiyle mülga 2926 sayılı Kanunun 2,3,6,9 ve 10. Maddeleri ile 5510 sayılı yasanın 4. Maddesinin ilk fıkrasının (b) bendidir.
+2926 sayılı Kanunun 2.maddesinde, Kanunla veya kanunların verdiği yetkiye dayanılarak kurulan sosyal güvenlik kuruluşları kapsamı dışında kalan ve herhangi bir işverene hizmet akdiyle bağlı olmaksızın, 3.maddenin (b) bendinde tanımlanan tarımsal faaliyette bulunanların ... sigortalısı sayılacakları belirtilmiştir.
+Anılan Kanunun 3.maddesinin (b) bendinde "Tarımsal faaliyette bulunanlar: kendi mülkünde, ortaklık veya kiralamak suretiyle başkalarının mülkünde, kamuya mahsus mahallerde ekim dikim, bakım, üretim, yetiştirme ve ıslah yollarıyla veya doğrudan doğruya tabiattan istifade etmek suretiyle bitki, orman, hayvan ve su ürünlerinin üretimini, avlanmasını, avcılar ve yetiştiriciler tarafından muhafazasını, taşınmasını sağlayanlar veya bu ürünlerden sair bir şekilde faydalanmak suretiyle kendi adına ve hesabına faaliyette bulunanlar" olarak tanımlanmış, 5.maddesinde, sigortalı olmanın zorunlu olduğu, sigortalı olmak hak ve yükümlülüğünden vazgeçilemeyeceği ve kaçınılamayacağı, 6.maddesinde ise, diğer sosyal güvenlik
+./....
+
+-2-
+kuruluşları kapsamına tabi bir işte çalışanların, çalışmaya başladıkları tarihten bir gün önce, sigortalılıklarının sona ereceği hüküm altına alınmıştır. Ayrıca aynı Kanunun 9.maddesi Kuruma re'sen tescil yükümlülüğü yüklemiştir.
+Anılan Kanunun 10.maddesine göre ise, kayıt ve tescil işlemlerinde valilik, kaymakamlık, özel idare, belediye, muhtarlık ve nüfus idareleri kayıtları ile, diğer kamu kurum ve kuruluşlarının, kanunla kurulu meslek kuruluşlarının, tarım satış kooperatifleri ve birliklerinin....ve tarım kesimine yönelik faaliyette bulunan milli bankaların kayıtlarının esas alınacağı bildirilmiştir.
+Bilindiği gibi 01.01.2002 tarihinde yürürlüğe giren 4721 sayılı Türk Medeni Kanunu ile de, 743 sayılı mülga Medeni Kanunun 152. maddesinde düzenlenen aile reisliği kavramı kaldırılmış, 2926 sayılı Kanunun aile reisliği kavramını içeren 2. maddesi 24.07.2003 gün ile 4956 sayılı Kanunun 48. maddesi ile Medeni Kanundaki düzenlemeye paralel olarak değiştirilmiştir.
+Tarım ...sigortalılığının yasal dayanağını oluşturan 2926 sayılı Kanunda, bildirimsiz kalan sigortalılar için 506 sayılı Kanunun 79 ve 5510 sayılı Kanunun 86.maddesinde öngörülen "hizmet tespiti" davasına koşut bir düzenlemeye yer verilmemiştir. Anılan düzenlemede, kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takiben başlayacağının hükme bağlanmış olması karşısında, kayıt ve tescil, yada tescil yerine geçen iradi prim ödemesi veya prim tevkifatı öncesine isabet eden tarımsal faaliyet ve buna dayalı ".... sigortalılığının tespiti" söz konusu olamayacaktır.
+Yargıtay Hukuk Genel Kurulunun 18.05.2011 gün, ...Karar sayılı, 29.02.2012 gün ve ... karar sayılı ve 27.06.2012 gün... Karar kararlarında da açıkça belirtildiği üzere, davacının tarımsal faaliyetinin kesintisiz sürüp sürmediğinin tespiti için, Mahkemece;
+1-Çekişmeli dönemde davacının nerede oturduğu; .... kayıtları esas alınarak belirlenmeli,
+2-Dönem içinde .... aracılığıyla "Tarımsal Amaçlı Kredi" kullanıp kullanmadığı araştırılmalı,
+3-Dönem içinde ürün teslimatından dolayı prim kesintisi yapılıp yapılmadığı veya sigortalılık iradesini ortaya koyacak şekilde prim ödemesinin bulunup bulunmadığı araştırılmalı,
+4-25.04.2006 gün 26149 sayılı Resmi Gazetede yayımlanan 5488 sayılı ... 19. maddesi uyarınca ... dahil edilerek doğrudan gelir desteği alıp almadığı ve bu bağlamda davacının hangi ürünleri ekerek bunları nerelere sattığı, 193 sayılı ....Kanunun ".... kazanç, zirai faaliyet, zirai işletme, çiftçi ve mahsulün tarifi" başlıklı 52, "... vergileme" başlıklı 53, ve
+../....
+
+-3-
+"Vergi Tevkifatı" başlıklı 94 vd. maddeleri ile 213 Vergi Usul Kanununun " Vergi kesenlerin sorumluluğu" başlıklı 11. maddesi kapsamında zirai kazançlarından dolayı vergi ödeyip ödemedikleri araştırılmalıdır. Konu ile ilgili Yargıtay Hukuk Genel Kurulunun 08.12.2010 gün ve 2010/10-580-647 sayılı kararında da açıkça belirtildiği üzere " Tevkifat yapma ve kurum hesaplarına aktarma yükümü, 193 sayılı ... 94/11.maddesinde öngörülen çiftçilerden satın alınan zirai mahsuller için yapılan ödemelerden gelir vergisine mahsuben tevkifat yapma yükümüne paralel olarak getirilmiştir. Bakanlar Kurulu Kararı kapsamındaki gerçek ve tüzel kişiler, tarımsal faaliyette bulunan bu kişilerden satın aldıkları ürün bedellerinden tevkifat yapmakla yükümlüdürler." Tevkifat suretiyle vergilendirilen çiftçiler yaptıkları satış ve hizmetleri dolayısıyla müstahsil makbuzu almak ve saklamak zorundadırlar.
+5-....kapsamında ilaç, gübre ve sulama parası ödeyip ödemediği, varsa bunların fatura ve belgelerinin nelerden ibaret olduğu, ....üyeliği varsa bu kuruluşlara düzenli bir şekilde aidat ödeyip ödemediği araştırılmalı, tarımsal faaliyete elverişli tapulu taşınmazının bulunup bulunmadığı, tarımsal faaliyetin taşınmaz kiralanması yoluyla gerçekleştirildiğinin savunulması halinde; taşınmazların, kimden hangi yıllar için kiralandığı, kiracının; kiralama yoluyla faaliyetini yürütmeye elverişli alet ve edavatının bulunup bulunmadığı araştırılmalı, traktörünün bulunduğunun ileri sürülmesi halinde, traktörün hangi tarihte satın alınıp ilgilisi adına trafiğe tescil edildiğini gösteren fatura ve trafik tescil belgesinin celp edilmeli,
+6-Hayvan yetiştiriciliği bulunduğunun ileri sürüldüğü hallerde, Yargıtay Hukuk Genel Kurulunun 01.06.2011 gün ve .... sayılı kararında da belirtildiği üzere 16.05.1986 tarihinde yürürlüğe giren 3285 sayılı ...Kanununun 22.maddesi kapsamında hayvanlarına ilişkin menşe şehadetnamesinin bulunup bulunmadığı tespit edilerek, büyük ve küçükbaş hayvanlarına ilişkin istatistik bilgileri ve bu hayvanlara ilişkin yapılması zorunlu bulunan periyodik aşılara ilişkin bilgiler İlçe .... sorulmalı, köy muhtarı ve ihtiyar heyeti üyeleri gibi tarımsal faaliyetin varlığını yakından bilebilecek durumdaki tanıklar dinlenilerek sigortalılık olgusunun varlığı hiçbir duraksamaya yer vermeyecek şekilde açıklığa kavuşturulmalıdır.
+Ayrıca 2926 sayılı Kanunun 6.maddesinde belirtilen şekilde sigortalılığın sona erip ermediği araştırılmalı ve bu bağlamda çekişmeli dönemde 506 sayılı Kanun kapsamında ... sigortalılığı ya da 1479 sayılı Kanun kapsamında zorunlu .... sigortalılığı varsa ve bu sigortalılık süresi makul süreyi aşmışsa, ....nun 14.02.2007 gün, .... sayılı kararları göz önünde bulundurularak sigortalılığın sona erdiği olgusu da dikkate alınmalıdır.
+Eldeki davaya konu somut olayda; Mahkemece, tevkifatın bulunmadığı yıllara yönelik yapılan araştırma, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece,
+.../....
+
+-4-
+yukarıda açıklanan ilkeler çerçevesinde, 01.01.... ve 01.01.2003-23.12.2009 tarihleri arasında davacının 2926 sayılı Yasaya tabi sigortalılık iradesini ortaya koyacak herhangi bir başvurusu, prim ödemesi ürün satışı veya bu satışlardan yapılan prim tevkifatı bulunup bulunmadığı hususları ayrıntılı olarak araştırılarak, yapılacak değerlendirme sonucuna göre karar verilmelidir.
+Bu maddi ve hukuki olgular gözetilmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı ve davalı Kurum avukatlarının bu yönlerini amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 22.01.2013 gününde oy birliğiyle karar verildi.
+
+....
