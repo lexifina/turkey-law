@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2011/14921 E. , 2013/374 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 2. Asliye Ceza Mahkemesinden verilen 30.10.2007 gün ve 2005/1070 Esas, 2007/871 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... hakkında tayin edilen cezanın miktarına göre, bu sanık müdafiinin duruşma isteminin CMUK.nın 318. maddesi gereğince reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında hapis cezasına mahkûmiyetinin kanuni sonucu olarak 5237 sayılı TCK.nın 53/3. maddesine göre, 53/1-c madde ve bendinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeye kadar uygulanacağı, alt soyu haricindekiler yönünden ise bu hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan, 5237 sayılı TCK.nın 53/1-c maddesinin uygulanmasına ilişkin bölüm hükümden çıkartılarak, yerine “TCK.nın 53/1-c madde ve bendinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeye kadar, alt soyu haricindekiler yönünden ise bu hak
+yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22.01.2013 tarihinde oybirliğiyle karar verildi.
