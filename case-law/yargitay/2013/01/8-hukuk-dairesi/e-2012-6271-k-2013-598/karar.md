@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2012/6271 E. , 2013/598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ve müşterekleri ile ... ve müşterekleri aralarındaki tapu iptali ve tescil davasının kısmen kabulüne ve kısmen reddine dair ... Asliye Hukuk Mahkemesi'nden verilen 11.01.2011 gün ve 426/40 sayılı hükmün Yargıtay'ca incelenmesi davalılardan ..., ..., ..., ... vekili ile davacılar vekili taraflarından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Davacılar vekili dava dilekçesinde; parsel numaraları ve miktarları belirtilen toplam 20 parça taşınmaz hakkında muristen intikal ve mirasçılar arasında yapılan Taksim Sözleşmesi hukuksal nedenine dayanarak, tapu kayıtlarının iptali ile Taksim Sözleşmesi'nde belirtildiği hisseler oranında tapuya tesciline karar verilmesini istemişlerdir.
+Davalılar ..., ..., ..., ... vekili, davanın reddine karar verilmesini savunmuş; davalı ... ise cevap dilekçesi sunmamış, yargılama oturumlarına katılmamıştır.
+Mahkemece, Taksim Sözleşmesi geçerli kabul edilerek sözleşmede belirtilen hisseler oranında davanın kabulüne, dava konusu 3112 ve 3965 nolu parsellerin tapu kayıtlarının murislere ait olmadığı dava dışı 3.şahıslara ait olduğu gerekçesiyle bu parseller yönünden davanın reddine karar verilmesi üzerine; hüküm davacılar vekili ile davalılar ..., ..., ..., ... vekili tarafından temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre 3112 ve 3965 nolu parseller yönünden davacılar vekilinin yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün bu parseller bakımından ONANMASINA,
+Dava konusu diğer parseller bakımından yapılan temyiz itirazlarına gelince; dava konusu taşınmazların ortak muristen kaldığı konusunda uyuşmazlık bulunmamaktadır. 4721 sayılı TMK'nun 676. maddesi hükmü uyarınca yazılı olmak koşuluyla mirasın paylaşılması konusunda mirasçılar arasında yapılan sözleşmeler geçerlidir. Somut olayda, davacıların dayandığı Taksim Sözleşmesi'nde adı geçen mirasçılar ... ve ...'ın
+sözleşme altında parmak izleri bulunmakta olup 1086 sayılı HUMK'nun 297. maddesinde yazılı koşullara uygun olarak parmak izleri tasdik edilmediğinden sözleşme geçersiz olup davanın 3112 ve 3965 nolu parseller dışındaki taşınmazlar yönünden, davanın bu sebeple reddine karar verilmesi gerekirken Mahkemece Taksim Sözleşmesi'nin geçerli olduğu gerekçesiyle davanın kabulüne karar verilmesi doğru olmamıştır.
+Davalılar ..., ..., ..., ... vekilinin temyiz itirazları bu nedenlerle yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, aşağıda dökümü yazılı 40,00 TL peşin harcın onama harcına mahsubu ile kalan 15,70 TL'nin istek halinde temyiz eden davacılara ve 1.066.50 TL peşin harcın da istek halinde davalılar ... ve müştereklerine iadesine 22.01.2013 tarihinde oybirliğiyle karar verildi.
