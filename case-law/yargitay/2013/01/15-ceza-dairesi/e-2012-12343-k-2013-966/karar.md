@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/12343 E. , 2013/966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, basit yaralama
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında mala zarar verme ve basit yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında hükmolunan cezaların miktar ve türüne göre hükmün 21.07.2004 tarihinde yürürlüğe giren 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK’ un 305/1.maddesi gereğince hüküm tarihine göre,temyizi mümkün olmadığından katılanın bu suçtan kurulan hükme yönelik temyiz isteğinin aynı kanunun 317.maddesi gereğince REDDİNE,
+2-Diğer sanıklar hakkında mala zarar verme ve basit yaralama suçlarından verilen beraat kararına yönelik temyiz itirazlarının incelenmesinde;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; katılan ...'le, sanık ... ve çocukları olan ...,... ve ...'nın misafirlikte karşılaştıkları, aralarında çıkan tartışma sonucu katılan ...'in basit tıbbi müdahale ile giderilebilir şekilde yaralandığı ve aracının zarar gördüğü, sanık ...'ın çocukları olan sanıkları bu suçlara azmettirdiği iddiasını doğrulayan tanık anlatımı olmadığı gibi, hakkında mahkumiyet kararı verilen sanık ...'in de sadece kendisinin katılanla kavga ettiğini ve aracına da kendisinin zarar verdiğini beyan ettiği, sanıkların mahkumiyeterine yetecek derecede katılanın soyut iddialarından başka her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği anlaşılmakla, sanıkların beraatlerine dair kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 22/01/2013 gününde oybirliğiyle karar verildi.
