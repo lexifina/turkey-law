@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/16990 E. , 2013/633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/01/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 03/04/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dava, haksız haciz nedeniyle uğranılan maddi ve manevi zararların tazminine ilişkindir. Mahkemece zamanaşımı nedeniyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı, borca kaynaklık eden kredi sözleşmesindeki imzanın kendisine ait olmamasına rağmen davalı banka tarafından başlatılan haciz sonucunda 3 yıl süre ile aracını kullanamadığını belirterek bu süreçte meydana gelen maddi ve manevi zararların tazminini talep etmiştir.
+Davalı, tazminat alacağının zaman aşımına uğradığını söyleyerek davanın reddini savunmuştur.
+Mahkemece, Asliye Hukuk Mahkemesinin menfi tespit davasının kesinleşen ilama göre davacının iddiasının sübut bulduğu, haksız olarak haciz konulan aracın davacıya 29/11/2010 tarihinde teslim edildiği, davacının eldeki davayı 1 yıllık süre içerisinde açmadığı kabul edilerek davanın zamanaşımından reddine karar verilmiştir.
+Dosya kapsamına göre; davacıya aracı icra takip dosyasının takipsiz bırakılması nedeniyle 29/11/2010 tarihinde teslim edildiği anlaşılmakta ise de, zararın varlığı menfi tespit davasının kesinleşme tarihi olan 26/01/2011 tarihi ile anlaşılacağından, bu tarihe göre 1 yıllık dava açma süresi dolmadan 24/01/2012 'de dava açılmakla, dava süresinde açılmıştır. Zaman aşımından ret kararı verilmesi doğru olmamış, işin esasına girilerek sonuca göre karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 22/01/2013 gününde oybirliğiyle karar verildi.
