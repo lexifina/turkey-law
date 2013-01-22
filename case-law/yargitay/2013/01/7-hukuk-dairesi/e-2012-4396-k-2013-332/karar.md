@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4396 E. , 2013/332 K.
+
+"İçtihat Metni"
+Dosya içerisindeki belge ve bilgilerden davalı ... tarafından tarifelerin belirlenmesi ile ilgili olarak meclis kararı alındığı, ancak uyuşmazlık konusu dönemlere ilişkin olarak meclis kararları dosya içerisinde bulunmamaktadır. 2007 yılından itibaren tarifelerin belirlenmesine ilişkin olarak davalı ... tarafından alınan karar ve varsa hazırlanan yönetmelik benzeri yasal düzenlemeler davalı belediyeden getirtilerek, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22/01/2013 gününde oybirliği karar verildi.
