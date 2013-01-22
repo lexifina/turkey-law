@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/26084 E. , 2013/1444 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karaman İcra Hukuk Mahkemesi
+TARİHİ : 19/07/2012
+NUMARASI : 2012/104-2012/176
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 83. maddesi uyarınca; borçlunun maaş ve ücretinden, borçlunun ve ailesinin geçinmeleri için gerekli olan miktar haczedilemez, borçluya bırakılır. Bu madde uyarınca; maaşlar, ödenekler, her çeşit ücretler, emekli aylıkları, sigortalar veya emekli sandıkları tarafından tahsis edilen iratların bir kısmı haczedilemez.
+Maddedeki maaş ve ücret kavramında sınırlayıcı bir açıklama bulunmadığından geniş yorumlanmalı, ne şekilde adlandırılırsa adlandırılsın, borçlunun bedeni veya fikri çalışmasının karşılığı olan her türlü ücret ödemesi bu kavram içinde değerlendirilmelidir. Kanun koyucu ücretin kaynağı veya ödeyen yönünden bir ayrım yapmamış, borçlunun geçimini sağladığı bir ücret olup olmadığı hususunu değerlendirmiştir. Ücretin, borçlunun ve ailesinin geçinmeleri için gerekli miktarı, icra müdürü tarafından borçlunun ve ailesinin sosyal, sağlık ve tahsil durumlarına göre takdir edilir.
+Somut olayda; Türkiye Cumhuriyeti vatandaşı olan davacı borçluya yurtdışından bağlanan ve yurtdışı sigorta mercii tarafından ödenmekte olan emekli maaşının tamamının haczedildiği anlaşılmıştır. Borçlunun yurtdışı sigorta mercii tarafından ödenen aylığının haczedilemeyeceği yönünde İİK'nun 82. maddesinin aradığı şekilde özel bir kanun hükmü bulunmadığından, yurtdışından alınan aylığın haczi mümkündür.Yargıtay HGK.nun önüne gelen benzer bir konuda verdiği 2009/12-166 E. ve 10.6.2009 tarihli kararından sonra yurtdışından bağlanan emekli maaşları İİK.nun 83.maddesi kapsamında değerlendirilmeye başlanılmıştır. Ne var ki, icra müdürü tarafından borçlunun yurtdışı sigorta mercii tarafından ödenen emekli maaşının tamamı üzerine haciz konulmuştur.
+Mahkemece borçlunun şikayetinin İİK.nun 83.maddesi kapsamında değerlendirilip sonucuna göre bir karar verilmesi gerekirken, yurtdışı emekli maaşının haczinin mümkün olduğu gerekçesi ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının ksmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/01/2013 gününde oybirliğiyle karar verildi
