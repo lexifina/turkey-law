@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/26138 E. , 2013/1720 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 11. İcra Hukuk Mahkemesi
+TARİHİ : 03/02/2012
+NUMARASI : 2012/143-2012/102
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan kamulaştırmasız el atma nedeniyle tazminata ilişkin ilamlı takibe karşı borçlunun, 2942 Sayılı Kanunu'nun geçici 6.maddesi gereğince; uygulanan hacizlerin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, talebin reddine karar verildiği anlaşılmıştır.
+2942 Sayılı Kamulaştırma Kanunu'nun geçici altıncı maddesinde ve 6111 Sayılı Kanunun geçici ikinci maddesi ile getirilen değişiklikte, kamulaştırmasız el atma nedeniyle verilen tazminata ilişkin ilamların kesinleşmeden veya kesinleştikten sonra takibe konulmasına engel bir hüküm bulunmamaktadır. 2942 Sayılı Kamulaştırma Kanunu'nun geçici 6.maddesinin son fıkrasında yer alan haczedilmezliğe ilişkin düzenleme, anılan maddenin yürürlük tarihinden sonra ve bu maddeye göre uzlaşma prosedürü uygulanması sonucunda uzlaşma tutanağı ile ya da mahkeme ilamı ile tazminat ödenmesine karar verilmesi durumunda, anılan tazminatın tahsili için yapılacak icra takiplerine ilişkindir. Maddenin yürürlük tarihi olan 30.06.2010 tarihinden önce hüküm altına alınmış kamulaştırmasız el atma nedeniyle tazminat alacakları ise anılan madde kapsamında bulunmadığından, böyle bir alacağın tahsili amacıyla yapılan icra takipleri nedeniyle bu maddenin son fıkrasında yer alan haczedilmezliğe ilişkin hükmün uygulanması mümkün değildir.
+Somut olayda, alacaklının takibine dayanak yaptığı Gaziosmanpaşa 2. Asliye Hukuk Mahkemesi'nin kamulaştırmasız el atma nedeniyle tazminata ilişkin ilamının karar tarihi 24.05.2011 olup, 2942 Sayılı Kamulaştırma Kanunu'nun geçici 6. maddesinin yürürlüğe girdiği 30.06.2010 tarihinden sonrasına ilişkindir. Bu durumda anılan maddenin olayda uygulaması gerekeceğinden, kamulaştırmasız el atma nedeniyle tazminat alacağının tahsili amacıyla yapılan takipte borçlu belediyenin mal, hak ve alacaklarının haczi mümkün değildir.
+O halde mahkemece açıklanan nedenlerle şikayetin kabulüne karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi isabetsizdir
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/01/2013 gününde oybirliğiyle karar verildi.
