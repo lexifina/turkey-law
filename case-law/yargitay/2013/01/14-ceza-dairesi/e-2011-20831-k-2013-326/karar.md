@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/20831 E. , 2013/326 K.
+
+"İçtihat Metni"
+
+Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ... Durmuş’un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kulu Sulh Ceza Mahkemesinden verilen 22.06.2007 gün ve 2007/77 Esas, 2007/136 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle gereği düşünüldü:
+Sanığa atılı aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçunun 5237 sayılı TCK.nın 230/5. maddesi kapsamında kaldığı ve anılan maddede öngörülen cezanın üst sınırı itibarıyla aynı Kanunun 66/1-e ve 66/2. maddelerinde belirlenen 5 yıl 4 aylık asli zamanaşımına tâbi olduğu, 22.06.2007 olan karar tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 22.01.2013 tarihinde oybirliğiyle karar verildi.
