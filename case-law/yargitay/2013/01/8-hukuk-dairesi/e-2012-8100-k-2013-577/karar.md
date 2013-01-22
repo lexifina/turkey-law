@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2012/8100 E. , 2013/577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Davacının temyiz talebinin süresinde olmadığı gerekçesiyle temyiz talebinin reddine dair ek karar davacı tarafından temyiz edilmiş ise de, alınması gerekli olan temyiz karar harcı ve temyiz başvurma harcı alınmamıştır. Bu nedenle, ek kararın temyizi ile ilgili HMK'nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK'nun m.434/3.fıkrası) maddesi gereğince ve 25.01.1985 tarih, 5/1 sayılı Yargıtay İçtihadı Birleştirme Kararı da gözetilerek; "Temyiz karar harcını" ve "Temyiz başvuru harcını" diğer temyiz giderleriyle birlikte yatırması için davacı adına muhtıra çıkarılmasına, verilecek 7 günlük kesin süre içerisinde "Temyiz karar harcını" ve "Temyiz başvuru harcını" diğer temyiz giderlerini tamamlaması, aksi halde ek kararı temyiz isteğinden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen harç ve giderlerin tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 10.05.1965 tarih 1965/1 Esas, 1965/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı kapsamının gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın mahal mahkemesine İADESİNE, 22.01.2013 tarihinde oybirliğiyle karar verildi.
