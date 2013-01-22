@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2012/13452 E. , 2013/855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 02.02.2010 gününde verilen dilekçe ile yüklenicinin temlikine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 28.12.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar ... ve ... vekili ile davalı şirketler vekili tarafından istenilmekle, tayin olunan 22.01.2013 günü için yapılan tebligat üzerine temyiz eden davalı ... ve ... vekili Av. ... ve davalı şirketler vekili Av.... ve Av. ... ile karşı taraf davacı asil ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra tarafların sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, arsa sahibi ile yüklenici arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi gereği yükleniciden bağımsız bölüm temlik alınmasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece; davanın kabulüne karar verilmiştir.
+Hükmü, davalı şirketler vekili ile davalı ... ve ... vekili temyiz etmiştir.
+4822 sayılı Kanununla değişik 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 3. maddesi (c) bendi ile konut ve tatil amaçlı taşınmaz mallar da Tüketicinin Korunması Kanunun kapsamına alınmıştır. Dava konusu taşınmazlar konut niteliğindedir. Anılan yasanın (e) bendindeki tanıma göre tüketici: bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek veya tüzel kişiyi, (f) bendindeki tanıma göre de satıcı: kamu tüzel kişileri dahil olmak üzere ticari veya mesleki faaliyetler
+kapsamındaki tüketiciye mal sunan gerçek veya tüzel kişileri ifade eder. 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 23. maddesi hükmüne göre de, bu kanun uygulaması ile ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı, yüklenicilerin temlikine dayalı olarak tapu iptali ve tescil isteğinde bulunduğundan o yerde ayrı bir tüketici mahkemesi varsa çekişmenin tüketici mahkemesinde görülmesi aksi halde davaya tüketici mahkemesi sıfatıyla bakılması yasadan kaynaklanan zorunluluktur. Mahkemece kamu düzeninden olan görev hususu re’sen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması yerine çekişmenin esasının incelenip hükme bağlanması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin yatırılan temyiz harcının yatıranlara iadesine, 990’ar TL Yargıtay duruşma vekalet ücretinin davacıdan alınıp, davalı ... ve Erdoğan ile davalı şirketlere verilmesine, 22.01.2013 tarihinde oybirliği ile karar verildi.
