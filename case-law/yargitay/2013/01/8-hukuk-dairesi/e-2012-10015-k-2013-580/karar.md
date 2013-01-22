@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/10015 E. , 2013/580 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+... mirasçıları ile ... ve ... aralarındaki elatmanın önlenmesi davasının reddine dair...Sulh Hukuk Mahkemesi'nden verilen 10.04.2012 gün ve 436/705 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacı ... mirasçıları .... ve müşterekleri tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22.01.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacılar.... ve müşterekleri vekili Avukat ... ve karşı taraftan davalı ... vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, dava konusu yerin 6831 sayılı Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman niteliğini kaybetmiş yerlerden olması nedeniyle orman sınırları dışına çıkartılmış olduğuna, 3402 sayılı Kadastro Kanunu'nun 18.maddesi uyarınca bu tür taşınmazlar üzerinde sürdürülen zilyetliğin herhangi bir hak bahşetmeyeceğine, kaldı ki davacı tarafından taşınmaz üzerinde herhangi bir fiili zilyetliğinin bulunmadığı dosya kapsamıyla belirlendiğine göre yerinde olmayan davacılar vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, ve HUMK'nun 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 990,00 TL Avukatlık Ücreti'nin davacı taraftan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalı tarafa verilmesine ve
+aşağıda dökümü yazılı 21,15 TL peşin harcın onama harcına mahsubu ile kalan 3,15 TL'nin temyiz eden Adnan Bayram ve müştereklerinden alınmasına 22.01.2013 tarihinde oybirliğiyle karar verildi.
