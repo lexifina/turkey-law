@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8471 E. , 2013/303 K.
+
+"İçtihat Metni"
+1-Davacı ... ile mahkeme hükmünün imzasına tebliğ edildiği oğlu ....'ün açık ikamet adreslerinin belirlenmesi, ayrıca davacı ile oğlu ......'ün tebliğ tarihi olan 13.08.2012 tarihi itibari ile aynı konutta birlikte ikamet edip etmediklerinin açıkça ve tereddüte mahal bırakmaksızın bildirilmesi için İlçe Emniyet Müdürlüğü'ne yazı yazılması, alınacak karşılık cevabi yazının dosyaya konulması,
+2-Davacı ... ile oğlu ......'ün 13.08.2012 tarihi itibari ile açık yerleşim yeri adreslerin neresi olduğunun, davacı ile oğlu ......'ün 13.08.2012 tarihi itibari ile yerleşim yeri adreslerinin aynı olup olmadığının Nüfus Müdürlüğü'nden sorularak alınacak karşılık cevabi yazının dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.01.2013 gününde oybirliği ile karar verildi.
