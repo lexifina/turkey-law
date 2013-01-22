@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2012/9517 E. , 2013/162 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 114 ada 2 ve 3 parsel sayılı 17077,92 ve 2323,66 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adına tespit edilmiştir. Davacılar ..., ..., ..., ..., ... ve ... dava konusu taşınmazların yüzölçümü toplamının 17401,58 metrekarelik bölümünün 114 ada 1 sayılı mera parselinin ayrılmaz parçası olduğu iddiasıyla, dava konusu taşınmazların tespitinin iptali ile ... Köyü Tüzel Kişiliği adına mera vasfıyla tapuya tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın aktif husumet yokluğundan reddine, ... Köyü 114 ada 1 parsel sayılı taşınmaz ile ... Köyü 114 ada 2 ve 3 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak, dava, ... Köyü 114 ada 2 ve 3 parsellere ilişkin olup ... Köyü 114 ada 1 parsel hakkında açılmış bir dava bulunmadığı halde, bu parsel hakkında tescil hükmü kurulması isabetsiz olduğu gibi, dava ile ilgisi bulunmadığı halde dosya içine tutanak asılları getirtilen ... Köyü 114 ada 2 ve 3 parsel sayılı taşınmazlara ait tutanakların iadesine karar verilmemesi isabetsiz ise de bu yanlışlık ve eksikliklerin düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının 2 numaralı bendinin hükümden çıkarılarak yerine "dava konusu olmadığı anlaşılan ... Köyü 114 ada 1 parsel sayılı taşınmaz hakkında karar verilmesine yer olmadığına, tutanak aslının olağan usule göre kesinleştirilmesi için Kadastro Müdürlüğüne iadesine, dava konusu olmayan ... Köyü 114 ada 2 ve 3 parsel sayılı taşınmazlara ait tutanak asıllarının Tapu Müdürlüğüne iadesine" ibaresinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, 22.01.2013 gününde oybirliği ile karar verildi.
