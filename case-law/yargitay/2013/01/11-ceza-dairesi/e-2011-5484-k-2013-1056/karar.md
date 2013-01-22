@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/5484 E. , 2013/1056 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1. maddelerine göre 2 yıl hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK.nun 342/1. maddesinde 2 yıldan 8 yıla kadar hapis, 5237 sayılı TCK.nun 204/1 maddesinde ise 2 yıldan 5 yıla kadar hapis olduğu, 5237 sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanacak olan güvenlik tedbirlerinin, temel cezanın her iki yasaya göre de alt sınırdan tayin edilmesi halinde sanık aleyhine olacağı cihetle; 765 sayılı Yasanın 342/1 maddesine göre 2 yıl 6 ay hapis olarak takdir edilen temel cezanın, 5237 sayılı Yasanın 204/1. maddesine göre ne kadar takdir edileceği karar yerinde gösterilmemiş ise de, mahkemenin takdir gerekçelerine göre 5237 sayılı Yasanın 204/1. maddesinde öngörülen cezaların üst sınırına göre temel cezanın, 2 yıl 6 aydan daha az takdir edilmesi gerekeceği ve bu durumda 5237 sayılı TCK.nun sanık lehine olacağı gözetilmeden, 5237 sayılı Yasanın 53. maddesindeki hak yoksunluklarının aleyhine olduğundan bahisle 765 sayılı Yasanın 342/1. maddesinden alt sınırdan uzaklaşılmak suretiyle yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.01.2013 gününde oybirliğiyle karar verildi.
