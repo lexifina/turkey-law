@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2012/23946 E. , 2013/633 K.
+
+"İçtihat Metni"...
+
+Dava, 15.11.1... tarihleri arasında ... sayılı Yasa kapsamında tarım ....sigortalısı olduğunun tespiti istemine ilişkindir.
+
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın reddine kabulüne karar verilmiştir.
+
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 22.01.2013 gününde oybirliğiyle karar verildi.
+
+....
