@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/18636 E. , 2013/1351 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 29/04/2004 gün ve 2001/61-2004/156 sayılı kararı bozan Daire’nin 24/09/2012 gün ve 2011/7289-2012/14099 sayılı kararı aleyhinde davalı ... ve davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin ... ... Şubesi'nde uzun süre hesabı bulunduğunu, banka personelinin aldatması ve kasti yönlendirmesi ile parasını ... hesabına yatırdığını, müvekkili parasının hiçbir zaman ... hesabına gitmeyip, ....'nin uhdesinde kaldığını, banka tarafından şubelere gönderilen yazılarda hedef gösterilerek paraların ... hesaba yönlendirilmesinin istenildiğini, banka personelinin mudileri istedikleri irade beyanında bulunmaya zorlamak için hatalı fikrin doğumuna veya teyidine ya da devamına kasten sebebiyet verdiklerini, mudilerin banka personelinin prim usulü hileli yönlendirmesiyle akdin icrasına neden olunduğu için akdin geçerli olmadığını ileri sürerek, 3.233,01 TL'nin faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+... dışındaki davalılar vekilleri ayrı ayrı davanın reddini istemişlerdir.
+Davalı ...’ye tebligat yapılamamıştır.
+Mahkemece, davacının hesabının ...'de olması nedeniyle davacının öncelikle bu şirketten talepte bulunmasının gerektiği, davanın henüz erken açılan bir dava olduğu gerekçesiyle, davalı ... hakkındaki davanın atiye terk edilmesi nedeniyle karar verilmesine yer olmadığına, diğer davalılar hakkındaki davanın reddine ilişkin verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı ... ve davalı ... vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... ve davalı ... vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... ve davalı ... vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, karar düzeltme isteyen davalı ... ve davalı ... harç ve cezadan muaf olduğundan bu konuda karar verilmesine yer olmadığına, 22/01/2013 tarihinde oybirliğiyle karar verildi.
