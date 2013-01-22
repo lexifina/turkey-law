@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2012/6063 E. , 2013/302 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, kaçak su kullanımından kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş ise de, varılan sonuç dosya kapsamına ve yasal düzenlemelere uygun düşmemektedir.
+Öğretide ve uygulamada kararlılık kazanan görüşe göre, İİK.67.maddesi hükmü uyarınca itirazın iptali davasının, itirazın alacaklıya tebliğ edildiği günden itibaren başlayan 1 yıllık hak düşürücü süre içerisinde açılması gerekmektedir.
+Somut olaya gelince, davacı, davalı aleyhine kaçak su kullanımı nedeni ile başlattıkları icra takibine davalının haksız yere itiraz ederek takibin durmasına neden olduğunu öne sürerek davalının itirazının iptaline, takibin devamına karar verilmesi talep ve dava etmiştir. Mahkemece davanın hak düşürücü süre içerisinde açılmadığı gerekçesiyle davanın reddine karar verilmiştir. Davalı kendisine yapılan ödeme emrinin tebliği üzerine 05.08.2005 tarihli dilekçesi ile borca itiraz etmiş, itiraz dilekçesi alacaklı vekiline tebliğ edilmemiş, dava ise davacı alacaklı tarafından 24.12.2010 tarihinde açılmıştır. Alacaklı davacı tarafından başlatılan icra takibine karşı davalı borçlu tarafından itiraz edildiği, itiraz dilekçesinin alacaklı davacı tarafa tebliğ edilmediği, itiraz tebliğ edilmeden hak düşürücü sürenin işlemeye başlamayacağı kuşkusuzdur.
+Hal böyle olunca, mahkemece yukarıda açıklanan olgular dikkate alınarak, davanın süresinde açıldığının kabulü ile işin esasına yönelik hüküm kurulması gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, davacının temyiz itirazının kabulüne karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 22.01.2013 gününde oybirliği ile karar verildi.
