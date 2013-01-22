@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/19680 E. , 2013/1064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, İftira
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen karar 28.12.2008 tarihinde Tebligat Kanunun 35.maddesine göre tebliğ edilmiş ise de, Ankara 1 nolu F Tipi Yüksek Güvenlikli Ceza İnfaz Kurumunun 19.10.2009 gün 2292 sayılı yazısından sanığın tebligatın yapıldığı tarihte bir başka suç nedeniyle tutuklu olduğunun anlaşılması nedeniyle tebligatın usulüne uygun olmadığı, ayrıca Yüksek Yargıtay Ceza Genel Kurulu’nun 24.11.2009 gün ve 2009/11-164 Esas, 2009/275 sayılı kararında da belirtildiği üzere, hüküm fıkrasında kanun yollarının süresi, mercii ve şeklinin CMK.nun 232/6 madde ve fıkrasına uygun olarak ve tereddüte mahal vermeyecek biçimde gösterilmiş olması gerektiği, somut olayda hüküm fıkrasında temyizin mercii ve şeklinin açıkca gösterilmediği anlaşılmakla, temyizin öğrenme tarihine göre süresinde olduğunun kabulüyle yapılan incelemede gereği görüşüldü;
+Adli sicil kaydındaki mahkumiyetlerine ilişkin kararların kesinleşme ve infaz tarihlerini içeren onaylı örnekleri getirtilip incelenerek, TCK.nun 58. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “resmi belgede sahtecilik ve iftira” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirlen husus dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 22.01.2013 gününde oybirliğiyle karar verildi.
