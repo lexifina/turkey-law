@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/5139 E. , 2013/467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hakaret, kasten öldürmeye teşebbüs, kasten yaralama, konut dokunulmazlığını ihlal, mala zarar verme
+
+TÜRK MİLLETİ ADINA
+1) Sanık ...'in katılan ...'e karşı kasten yaralama ve işyeri dokunulmazlığını ihlal suçlarından açılan davalar ile ilgili olarak yapılan yargılama sonucunda "5271 sayılı CMK.nun 231/5 maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş olduğundan", 23.01.2008 gün ve 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK.nun 231/12 maddesi uyarınca, hükmün açıklanmasının geri bırakılmasına ilişkin kararların itiraza tabi olması nedeniyle, sanık ... müdafiinin temyiz talebi bu yönden inceleme dışı bırakılmıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık ...'in katılan ...'e yönelik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, haksız tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, sanık ...'in katılan ...'e yönelik mala zarar verme suçuyla ve sanık ...'in hakaret suçuyla ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığından beraat kararı verilmiş incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılan sanık ... müdafiinin sübuta,suç vasfına, haksız tahrike yönelen; katılan sanık ... müdafiinin teşdiden ceza tayini gerektiğine, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin, tebliğnamedeki düşünce gibi (ONANMASINA), 23/01/2013 gününde oybirliği ile karar verildi.
