@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8051 E. , 2013/374 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davaya konu muhdesatın taraflar arasında görülmekte olan ortaklığın giderilmesi davasında davacı ... tarafından kendisine ait olduğu ileri sürülmeden, hatta ortaklığın giderilmesi davasının ilk duruşması dahi yapılmadan davacının eldeki davayı açtığı, davalılara kabul etme olanağının dahi tanınmamış olması karşısında davalıların muhdesatın aidiyetinin tespiti davasının açılmasına sebebiyet vermiş sayılamayacaklarının anlaşılmasına göre mahkemece hukuki yarar yokluğundan davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ...'dan alınmasına, 23.01.2013 gününde oybirliği ile karar verildi.
