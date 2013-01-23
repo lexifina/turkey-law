@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32109 E. , 2013/2004 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/7 maddesi uyarınca kamu davasının reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İzmir İl Kültür ve Turizm Müdürlüğünün suç duyurusuna istinaden dava konusu Seferihisar ilçesi, Sığıcak mahallesi, 85 ada, 22 parsel sayılı, İzmir I Numaralı Kültür ve Tabiat varlıklarını Koruma Kurulunun 20/03/1997 tarih ve 6736 sayılı kararı ile belirlenen 1. derece arkeolojik sit alanında bulunan taşınmazda bina inşa etmek amacıyla beton temel attığı ve duvar ördüğü iddiasıyla söz konusu kamu davasının açıldığı, sanık hakkında ayrıca Seferihisar Kaymakamlığının suç duyurusuna istinaden soruşturma yapıldığı ve İzmir 1. Ağır Ceza Mahkemesine kamu davası açıldığı, anılan mahkemece yapılan yargılama sonucunda 14/12/2005 tarih ve 2005/89-526 esas karar sayılı karar ile sanığın 2863 sayılı Kanunun 65/b maddesi uyarınca cezalandırılmasına karar verildiği, kararın temyiz incelemesi neticesinde bozulduğu, bozma üzerine yeniden yapılan yargılama sonucunda 2010/34-117 sayılı karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 28/06/2010 tarihinde kesinleştiği, mahkemece hükme esas alınan mimar bilirkişi raporu ile her iki davaya konu taşınmaz ve eylemlerin aynı olduğunun belirlendiği anlaşılmakla,
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, aynı eylem nedeniyle önceden açılmış bir dava ve verilmiş bir karar bulunduğu gerekçe gösterilerek mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 23/01/2013 tarihinde oybirliğiyle karar verildi.
