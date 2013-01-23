@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/10241 E. , 2013/768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ..... vdl. vekili Avukat ... tarafından, davalı ... vdl. aleyhine 21/10/2008 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/12/2011 günlü kararın Yargıtay’ca incelenmesi davalı...... vekili Avukat ... tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından davalı ...'a duruşma davetiyesi “......./.....” adresine yapılmıştır. Aynı adrese gönderilen gerekçeli karar evrakının tebliğ edilemediği anlaşılmıştır. Daha sonra mahkemece kolluğa yaptırılan araştırma sonucu davalının adresi “....Mahallesi .... Sokak...Apt. No: 2/5...-.../...” olarak tespit edilmiştir. Mahkeme belirtilen bu adrese gerekçeli karar evrakının tebliği için göndermiş; ancak evrak tebliğ edilememiştir. Ardından mahkeme aynı adrese tebligat kanunu madde 35 uyarınca gerekçeli kararı tebliğ ettirmiştir. Bu tebligat Tebligat Kanunu Madde 35'de düzenlenen usule uygun değildir ve dolayısıyla geçersizdir. Şu halde davalının adresi mernis sisteminden tespit edilerek; bu adrese gerekçeli kararın tebliğ edilip, temyiz süresi beklendikten sonra dosyanın tekrar gönderilmesi gerekir.
+SONUÇ: Dosyanın gösterilen nedenlerle ve yukarıda bildirilen şekilde işlem yapılmak üzere geri çevrilmesine 23/01/2013 gününde oybirliğiyle karar verildi.
