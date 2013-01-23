@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/22292 E. , 2013/1196 K.
+
+"İçtihat Metni"
+
+Resmi belgenin düzenlenmesinde yalan beyanda bulunmak ve taksirle yaralamak suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Ankara 24. Asliye Ceza Mahkemesince verilen 22.02.2007 tarihli hükmün sanık tarafından temyizi üzerine; Dairemizin 20.02.2012 gün ve 2009/17463– 2012/1899 esas-karar sayılı ilamı ile resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçundan bozulmasına ilişkin kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 04.04.2012 gün ve 2007/160477 sayılı yazısı ile 6352 sayılı Kanun'un 99. maddesi ile değişik 308. maddesi uyarınca sanık aleyhine süresinde itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde olduğundan kabulü ile Dairemizin 20.02.2012 gün ve 2009/17463-2012/1899 esas-karar sayılı BOZMA İLAMININ KALDIRILMASINA,
+Sanığa yüklenen suçtan yapılan yargılamada duruşmalardan haberdar edilmeyen ve 5271 sayılı CMK’nun 260/1. maddesi gereğince temyiz yoluna başvurma hakkı bulunan mağdur ...’e gerekçeli kararın tebliğine ilişkin belgelere dosyada rastlanmadığından varsa eklenmesi aksi halde tebliği, verilmesi halinde temyiz dilekçelerinin eklenerek iadesi ve bu dilekçelerle ilgili olarak ek tebliğname düzenlenmesi, temyiz dilekçe verilmemesi halinde dosyanın Dairemizce incelenmek üzere gönderilmesinin temini için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2013 gününde oybirliği ile karar verildi.
