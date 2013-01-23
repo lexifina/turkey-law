@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/12469 E. , 2013/1100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek,
+HÜKÜM : Mahkumiyet
+
+I-Sanığın defter ve belgeleri gizlemek suçundan mahkümiyetine dair hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde:
+Uygulama maddesinin "359/a-2" yerine "359/a-1" olarak yazılması mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanığın, 2003 yılında muhasebe hilesi yapmak ve anılan yılda sahte fatura kullanmak suçlarından mahkümiyetine dair hükme yönelik müdafiinin temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, muhasebe hilesi yapmak suçunun işlendiği 31.12.2003 ve sahte fatura kullanmak suçunun işlendiği 16.04.2004 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında 2003 yılında muhasebe hilesi yapmak ve anılan yılda sahte fatura kullanmak suçlarından açılmış olan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 23.01.2013 gününde oybirliğiyle karar verildi.
