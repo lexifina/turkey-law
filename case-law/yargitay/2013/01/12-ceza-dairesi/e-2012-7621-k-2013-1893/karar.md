@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/7621 E. , 2013/1893 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 50/1-a, 52/4 maddeleri uyarıncamahkumiyet
+Tebliğname Düşünce : Bozma
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden, 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış bir kısım taktiri indirim nedenleri ise örnekseme yoluyla sayılmış, ancak bu hallerin sınırlı olmadığı tamamının sayılmasının da mümkün olmayacağı nazara alınarak benzer durumların da bu kapsamda değerlendirilebileceği "gibi" şeklinde ifade edilmiştir. 765 sayılı TCK'nın 59. maddesinden farklı olarak, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği maddenin 2. fıkrasında belirtilmiştir. Anılan hüküm uyarınca taktiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise taktirin bu yönde olduğu kabul edilerek, bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya taktirin uygulanan diğer müesseseler karşısında yada dosya kapsamı itibariyle açıkça hukuka hukuku aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. Mahkemece, olayda takdiri indirim nedenlerinin bulunmadığı kabul edilerek sanık hakkında TCK'nın 62. maddesinin uygulanmamasına karar verilmiş olup, bu takdirde dosya kapsamına bir uyumsuzluk veya açık bir hukuka aykırılık bulunmadığından, tebliğnamedeki bozma öneren görüşe iştirak olunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna ve lehe hükümlerin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23.01.2013 tarihinde oybirliğiyle karar verildi.
