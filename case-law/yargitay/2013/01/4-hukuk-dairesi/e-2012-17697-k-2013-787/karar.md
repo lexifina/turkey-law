@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2012/17697 E. , 2013/787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 17/01/2012 gününde verilen dilekçe ile hizmet kusuru nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın feragat nedeniyle reddine dair verilen 18/06/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın tazmini istemine ilişkindir. Mahkemece, davanın feragat nedeniyle reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamından, davalı ... kendini vekille temsil ettirmesine rağmen, hüküm bölümünün 4. bendinde; "Davalı taraf kendisini vekil ile temsil ettirdiğinden karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre tayin ve takdir edilen" şeklinde hüküm kurularak vekalet ücretine hükmedilmediği anlaşılmaktadır.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 6/1 maddesi; "Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur.” şeklinde düzenlenmiştir. Davacı, delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce davadan feragat ettiğinden, tarife hükümleri ile belirlenen ücretin yarısına hükmolunması gerekirken, davalı lehine vekalet ücreti takdir edilmemesi doğru değil ise de; bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden kararın HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle hüküm fıkrasının 4. bendinin sonuna gelmek üzere "600,00 TL vekalet ücretinin davacılardan alınarak davalıya verilmesine" sözcük dizisinin eklenerek kararın düzeltilmiş bu şekliyle ONANMASINA 23/01/2013 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.23/01/2013
