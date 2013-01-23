@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6 E. , 2013/1159 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin İstanbul 2. Ağır Ceza Mahkemesince verilen 31.12.2010 tarihli hükmün, Dairemizin 20.11.2012 gün ve 2012/8990 esas, 2012/19838 karar sayılı ilamı ile onanmasına ilişkin karara karşı Yargıtay Cumhuriyet Başsavcılığı'nın 05.01.2013 gün ve 2011/136515 sayılı yazısı ile itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra ancak, Dairemizin kararından önce 08.07.2012 tarihinde vefat ettiği anlaşıldığından bu hususa ilişen itirazın kabulüyle, Dairemizin 20.11.2012 gün ve 2012/8990 esas, 2012/19838 karar sayılı onama ilamının kaldırılmasına,
+Güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 08.07.2012 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanığın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nun 64 ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 23.01.2013 gününde oybirliğiyle karar verildi.
