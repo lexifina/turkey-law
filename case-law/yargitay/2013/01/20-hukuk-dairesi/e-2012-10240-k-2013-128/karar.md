@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/10240 E. , 2013/128 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Tapuda davalı adına kayıtlı olan eski...Köyü 101 ada 587 parsel sayılı 4500,00 m² yüzölçümündeki parsel, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22. madde 2. fıkra (a) bendi hükmüne göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde, 101 ada 587 parsel sayısı, 4358,93 m² yüzölçümü ve yeni haritası ile malik hanesi ''tapu kütüğünde olduğu gibi'' şeklinde tespit edilmiş, 3402 sayılı Kanunun 11. maddesine göre 23/09/2011 ile 24/10/2011 tarihleri arasında ilân edildiği tutanak arkasına yazılmıştır. Orman Yönetimi, dava konusu 101 ada 587 parsel sayılı taşınmazın orman vasfında olduğunu ileri sürerek, çekişmeli taşınmazın orman vasfında olduğunun tespiti ile bu şekilde tesciline karar verilmesini talep ederek dava açmıştır. Mahkemece, Orman Yönetiminin 3402 sayılı Kanunun 22/2-a maddesine göre yapılan çalışmaların iptali yönündeki talebinin reddi ile dava konusu parselin 3402 sayılı Kanunun 22/2-a maddesi ve kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılmasında uyulacak esaslara ilişkin yönetmeliğin 39. maddesine göre tapu siciline tesciline, davacı Orman Yönetiminin tescil istemine yönelik talebinin ise yenilemenin sadece teknik çalışmaları kapsayacağı, tapu siciline geçmiş ya da geçmemiş mülkiyet ve mülkiyete ilişkin hakların inceleme konusu yapılamayacağı gerekçesi ile davanın görevsizlik nedeni ile reddine karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun 22/a maddesi gereğince yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işlemine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/01/2013 gününde oy birliği ile karar verildi.
