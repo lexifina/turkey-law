@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/32481 E. , 2013/1992 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Zamanaşımı nedeniyle düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören Kültür ve Turizm Bakanlığı'nın davaya katılmasına karar verildiği halde, gerekçeli karar başlığında İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun katılan olarak yazılması, yine hükme esas alınan bilirkişi raporu doğrultusunda, suç tarihinin 12/10/2004 ve öncesi olduğu nazara alınmaksızın, gerekçeli karar başlığında, 04/09/2008 olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Sanıklar tarafından, Urla ilçesi, Torasan mahallesi, 92 pafta, 1465 ada, 12 parsel sayılı İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 17/10/1996 tarih ve 6442 sayılı kararı ile belirlenen 3. derece arkeolojik sit alanı içerisinde yer alan dava konusu taşınmazda tek katlı kargir bina ve önüne teras inşa edildiğinin, aynı yerde bulunan kargir dükkanın 4.50x5.50 metre ebatlarından, 6.70x5.50 metre ebatlarına çıkarılarak büyütüldüğünün tespit edildiği, hükme esas alınan bilirkişi raporu ile suça konu inşai müdahalelerin 05/06/1997 tarihinden sonra, 12/10/2004 tarihinden önce yapıldığının belirlendiği, bu itibarla suç tarihi olan 12/10/2004 tarihinden itibaren, sanıklar hakkında kamu davasının açıldığı 24/12/2009 tarihine kadar, lehe olan 765 sayılı TCK'nın 102/4 maddesinde öngörülen 5 yıllık olağan zamanaşımı süresinin dolduğu anlaşılmakla;
+Yapılan yargılama sonunda sanıklar hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin kararın usul ve kanuna aykırı olduğuna ilişkin yerinde görülmeyen sair temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 23/01/2013 tarihinde oybirliğiyle karar verildi.
