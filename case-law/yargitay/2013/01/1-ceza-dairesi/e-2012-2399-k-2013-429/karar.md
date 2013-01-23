@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2012/2399 E. , 2013/429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma, nitelikli öldürmeye teşebbüs ve bu suça yardım
+
+TÜRK MİLLETİ ADINA
+1-a) Sanık ...'in, diğer sanık ... ile olayın başından sonuç alınıncaya kadar dayanışma ve karar birliği içerisinde hareket edip, birlikte hareketleriyle savunmayı imkansız kılmaları göz önüne tutulduğunda, sanıkların öldürmeye teşebbüs eylemini TCK'nun 37/1. maddesi kapsamında asli fail olarak beraberce gerçekleştirdikleri halde sanık ... hakkında TCK.nun 39.maddesi uygulanarak eksik ceza tayini;
+b) Sanıkların mağdura yönelik gece vakti, birden fazla kişiyle ve silahla yağma suçunu işledikleri olayda; TCK.nun 149.maddesinin birden fazla bendinin ihlal edilmesi nedeniyle 10 yıldan 15 yıla kadar hapis öngören 149.maddesi uyarınca üst sınıra yakın ceza tayin edilmesi gerektiğinin düşünülmemesi;
+Karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'nin yağma ve yağma suçunu işlemek için insan öldürmeye teşebbüs, sanık ...'in yağma ve yağma suçunu işlemek için insan öldürmeye teşebbüse yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, suç vasfına, eksik incelemeye, vesaireye, sanık ... ve müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık ... hakkında tekerrüre esas alınan ilamda hükmolunan hapis cezası tedbire çevrildiğinden TCK.nun 58.maddesinin uygulanma koşulları oluşmadığının gözetilmemesi yasaya aykırıysa da bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, sanık ... hakkındaki hüküm fıkralarının ilgili bölümlerinden TCK.nun 58.maddesinin uygulanmasına ilişkin kısımların çıkartılmasına karar verilmek suretiyle DÜZELTİLEN hükümler ile sanık ... hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 23/01/2013 gününde oybirliği ile karar verildi.
