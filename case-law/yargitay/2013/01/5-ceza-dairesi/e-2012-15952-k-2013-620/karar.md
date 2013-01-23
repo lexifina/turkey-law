@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/15952 E. , 2013/620 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 5. Ağır Ceza Mahkemesinin 2012/310 Esas sayılı dava dosyası ile Ankara 6. Ağır Ceza Mahkemesinin 2011/129 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara 5. Ağır Ceza Mahkemesinin 18/09/2012 gün ve 2012/310 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/01/2013 tarihinde oybirliğiyle karar verildi.
