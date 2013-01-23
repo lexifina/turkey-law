@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/16746 E. , 2013/724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vdl. vekili Avukat ... tarafından, davalı ... vd. aleyhine 24/10/2005 gününde verilen dilekçe ile restorandan çıkan yangının bitişik parseldeki evlere sirayeti nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ... ve .... hakkındaki davanın kusur yokluğu nedeniyle reddine, davacıların maddi zararların sigorta şirketi tarafından karşılandığından reddine maddi tazminat talebinin kısmen kabulüne dair verilen 26/05/2009 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne tebligat gideri verilmediğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/01/2013 gününde oybirliğiyle karar verildi.
