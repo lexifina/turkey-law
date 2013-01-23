@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2012/3991 E. , 2013/420 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak töre saiki ile kardeşini öldürme, tasarlayarak töre saiki ile çocuğu öldürme, tasarlayarak töre saiki ile kızını öldürmeye azmettirme ve tasarlayarak töre saiki ile torununu öldürmeye azmettirme.
+
+TÜRK MİLLETİ ADINA
+1- Sanık vekilinin yasal süresinden sonra, katılan vekilinin yasal yetkisi bulunmaması nedeniyle, yapmış oldukları duruşmalı temyiz isteminin CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in maktule ...'e yönelik "tasarlayarak töre saiki ile kardeşini öldürme", maktul ...'a yönelik "tasarlayarak töre saiki ile çocuğu öldürme" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdiri indirim nedeninin bulunmadığı gerekçeleri ile takdir kılınmış, sanık ... hakkında maktule ...'e yönelik "tasarlayarak töre saiki ile kasten kızını öldürmeye azmettirme" ve maktul ...'a yönelik "tasarlayarak töre saiki ile kasten torununu öldürmeye azmettirme" suçlarından elde edilen delillerin her türlü kuşkudan uzak, mahkumiyete yeter nitelik ve derecede bulunmadığı gerekçeleri ile açıklanıp beraatine hükmolunmuş, incelenen dosyaya göre kurulan hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin maktul ... yönünden subüta, suç vasfına, takdiri indirimin uygulanması gerektiğine, katılan ... vekilinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 23.01.2013 gününde oybirliği ile karar verildi.
