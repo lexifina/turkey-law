@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/7792 E. , 2013/1926 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 22/3, 62, 53/6, 63 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 16:40 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, tek yönlü bölünmüş yol üzerinde, sanığın sevk ve idaresindeki kamyon ile seyri sırasında, kaza mahallinde bulunan ışık kontrollü kavşağa geldiğinde, kendisine kırmızı yanmasına rağmen, kavşağa girdiği, bu esnada sol taraftan gelen ölenin idaresindeki motosiklet ile çarpışması şeklinde meydana gelen olayda, mahkeme tarafından sanığın bilinçli taksirle hareket ettiğinin kabul edilmesinde herhangi bir isabetsizlik görülmemiş, sanığın asli kusurlu olarak sebebiyet verdiği olayda, meydana gelen zarar ve tehlikenin ağırlığı ile suçun işleniş şekli gözetilerek sanık hakkında daha fazla cezaya hükmedilmesi gerekirken, asgari hadden ceza tayin edilmesi ve sanık hakkında tayin edilen hapis cezası üzerinden TCK'nın 62. maddesi gereğince indirim yapılırken, 2 yıl 2 ay, 20 gün yerine, hesap hatası sonucu 1 yıl 14 ay 20 gün hapis cezası belirlenmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, eksik inceleme ile karar verildiğine, bilirkişi raporları arasında çelişki bulunduğuna, tayin edilen cezanın paraya çevrilmesi ya da hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 23/01/2013 tarihinde oybirliğiyle karar verildi.
