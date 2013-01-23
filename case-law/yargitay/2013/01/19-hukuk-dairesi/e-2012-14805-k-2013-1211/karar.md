@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2012/14805 E. , 2013/1211 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar: 1- ... Genel Müdürlüğüne İzafeten ... ... ... Şb. vek. Av. ... 2- ... aralarındaki menfi tespit davası hakkında ... Asliye Ticaret Mahkemesinden verilen 09.07.2012 gün ve 376-166 sayılı hükmün davalı ...'na izafeten ... Şubesi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+4603 Sayılı Kanunda ... Bankası, ... Bankası, Tasfiye Hâlinde ... Bankası aleyhine açılan davalar bakımından harç muafiyeti getirildiğine ilişkin bir düzenleme bulunmadığı, 4603 sayılı Kanunun 4684 Sayılı Kanunla değişik geçici 4. Maddesinin 2. Fıkrasında getirilen harç muafiyetinin adı geçen bankalarca kredi alacaklarının tahsili amacı ile yeniden yapılandırma süreci içerisinde açılmış ve açılacak dava veya takiplerle ilgili olup, somut olayda davalı durumundaki ... Bankası sözü geçen yasa hükmündeki muafiyetten yararlanamayacağından temyiz harcının yatırılması gerektiği dikkate alınarak mahkemece temyiz başvuru ve temyiz harcının yatırılması konusunda HUMK 434/3 maddesi uyarınca işlem yapıldıktan sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 23.01.2013 gününde oybirliğiyle karar verildi.
