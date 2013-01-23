@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/18625 E. , 2013/1118 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11/06/2012 gün ve 2010/10272/34729 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 27/06/2012 gün ve KYB. 2012/167984 sayılı ihbarnamesiyle;
+Memurun resmi evrakta sahteciliği ve görevi kötüye kullanmak suçlarından şüpheli ... hakkında yapılan soruşturma sonucunda Ankara Cumhuriyet Başsavcılığınca verilen 16/09/2009 tarihli ve 2009/93734 soruşturma, 2009/61952 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii Sincan 2. Ağır Ceza Mahkemesi Başkanlığının 23/02/2010 tarihli ve 2010/365 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Müştekinin suçtan zarar gördüğü veya açık bir hakkının zedelendiğine dair delil bulunmadığı halde itirazın bu yönden reddi yerine esastan inceleme yapılarak karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Ankara Cumhuriyet Başsavcılığınca verilen 16.09.2009 gün ve 2009/93734 soruşturma, 2009/61952 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin mercii Sincan 2. Ağır Ceza Mahkemesi Başkanlığının 23.02.2010 gün ve 2010/365 değişik iş sayılı kararının CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 23.01.2013 gününde oybirliğiyle karar verildi.
