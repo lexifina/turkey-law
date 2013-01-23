@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2010/9900 E. , 2013/3135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülüğe, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamından; sanıklar ... ve ... hakkında kaçakçılık suçunu işlediklerinden bahisle mahkumiyet kararının sanıkların gıyabında verildiği; sanık ...'ın kararı süresinde temyiz ettiği; diğer sanık ...'a gıyabi kararın gönderildiği ancak tebligat parçasının üzerinde duruşma gün ve saatinin bulunduğu, tebligat memuru tarafından "şahsın duruşma günü geçtiğinden tebliğ edilemedi" şerhi düşülerek tebligatın merciine iade edildiği, bunun üzerine 7201 sayılı Tebligat Kanunu'nun 35.maddesine göre yeniden tebligat yapıldığı anlaşılmıştır. Yargıtay C.Başsavcılığı tarafından tebligat parçasının dosyada bulunmaması nedeniyle mahalline noksan ikmale gönderilmişse de mahkemesince her iki tebligata ilişkin evrakın dosyada bulunduğundan iade edildiği görülmüştür. Tebligat Kanunu'nun 35.maddesine göre yapılan tebligatın usulsüz olduğu anlaşılmakla; gerekçeli kararın sanığa başvuru yolu, süresi, başlangıcı ve başvuru yönteminin tereddüde yer vermeyecek şekilde meşruhatlı olarak 6099 sayılı yasayla değişik 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak tebliğ edildikten sonra anılan karara yönelik temyiz talebinde bulunulması halinde temyiz dilekçesi de eklendikten ve ek iddianame de düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2013 günü oybirliğiyle karar verildi.
