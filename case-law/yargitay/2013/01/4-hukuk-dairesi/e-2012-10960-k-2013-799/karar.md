@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/10960 E. , 2013/799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 6570 sayılı kanunun 15. maddesine dayalı tazminat talebi davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 02/05/2012 gün ve 2011/5840 esas - 2012/7690 karar sayılı ilamıyla dilekçenin reddine karar verilmiştir. Süresi içinde davacı tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dava, haksız tahliye nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Davanın reddine dair verilen kararın davacı tarafından temyizi üzerine; Dairemizce, davacının temyiz istemi süre yönünden reddedilmiş, davacı kararın düzeltilmesini talep etmiştir.
+Mahkeme kararının davacıya 16/03/2011 tarihinde tebliğ edildiği, 29/03/2011 tarihinde kararın temyiz edildiği anlaşıldığından, davacının karar düzeltme itirazı yerinde görülerek Dairemizin, 02/05/2010 tarih, 2011/5840 esas, 2012/7690 karar sayılı kararının kaldırılmasına karar verilerek temyiz incelemesine geçildi.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanmasına karar verildi.
+SONUÇ: Dairemizin 02/05/2010 tarih, 2011/5840 esas, 2012/7690 karar sayılı kararının kaldırılarak, davacının temyiz talebinin yukarıda gösterilen nedenlerle reddi ile hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna, davacıdan peşin alınan tashihi karar harcının istek halinde geri verilmesine 23/01/2013 gününde oybirliğiyle karar verildi.
