@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/974 E. , 2013/731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vd. aleyhine 23/02/2007 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalı ... yönünden reddine, davalı ... yönünden ise kısmen kabulüne dair verilen 24/03/2011 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılar vekili ile duruşmasız olarak da davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 24,30 TL'sinin davacıya, 274,00 TL'sinin de temyiz eden davalılardan ...'a yükletilmesine, peşin alınan harçların bundan mahsubuna 23/01/2013 gününde oybirliğiyle karar verildi.
