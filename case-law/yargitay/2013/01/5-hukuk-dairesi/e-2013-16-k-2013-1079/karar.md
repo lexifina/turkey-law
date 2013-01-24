@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2013/16 E. , 2013/1079 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, kamulaştırma bedelinin tespit ve tescili istemine ilişkin olup, iş bölümü nedeniyle temyiz incelemesi Dairemizin görevi dışında bulunduğundan, dosyanın görevli 18. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 24.01.2013 tarihinde oybirliği ile karar verildi.
+
+....
