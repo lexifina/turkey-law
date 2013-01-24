@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/12110 E. , 2013/2124 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/1, 50/4-1a, 52/1-2-4,53/6. maddeleri gereğince; mahkûmiyet, sürücübelgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümden önce 08.02.2008 tarih ve 26781 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 23.01.2008 gün ve 5728 sayılı Kanun'un 562. maddesi ile değişik 5271 sayılı CMK'nın 231/5. maddesi hükmünün uygulanıp uygulanmayacağı mahkemece gerekçeleri açıkça gösterilerek değerlendirilmemiş ise de; dosya kapsamına göre katılan ve müştekinin zararlarının giderilmemiş olduğu ve taraflar arasında uzlaşmanın sağlanamadığı anlaşıldığından, bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kazanın oluşumunda tam kusurlu olmadığına, cezanın haksız olduğuna, TCK'daki lehe hükümlerin ve ertelemenin gerekçe gösterilmeden uygulanmadığına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" kıstasının uygulanamayacağı dikkate alınmaksızın, temel cezanın belirlenmesinde gerekçe olarak gösterilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının 1. bendinden “sanığın amaç ve saiki,” ibaresinin çıkarılmasına, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24.01.2013 tarihinde oybirliğiyle karar verildi.
