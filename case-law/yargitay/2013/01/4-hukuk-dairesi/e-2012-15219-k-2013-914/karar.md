@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/15219 E. , 2013/914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 03/07/2012 gün ve 2012/4339-2012/11526 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler ile Dairemizin 2010/13222 ve 2012/4339 sayılı esasları üzerinden yapılan temyiz incelemelerinin duruşmasız olarak yapılmış olması, Yargıtay 3. Hukuk Dairesi'nin 31/01/2013 tarih ve 2013/36 sayılı yazılarında da 2012/1459 esas sayılı dosyanın temyiz incelemesinin duruşmasız olarak yapıldığının bildirilmesi karşısında Hukuk Usulü Muhakemeleri Kanunu'nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme isteyene yükletilmesine 24/01/2013 gününde oybirliğiyle karar verildi.
