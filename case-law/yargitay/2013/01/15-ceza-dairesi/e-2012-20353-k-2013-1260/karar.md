@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/20353 E. , 2013/1260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeni İle Emniyeti Suistimal, 1086 Sayılı Yasanın 113/A maddesine aykırılık (İhtiyati Tedbir Kararına Muhalefet)
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+... 7.Asliye Ceza Mahkemesi'nin 15/06/2009 tarih 2005/28 esas, 2009/739 karar sayılı hükmü ile sanık ...'nın isnad olunan suçlardan beraatine ilişkin verilen hükümlerin temyiz edilmediği ve kesinleştiği, diğer sanıklar ..., ..., ..., ... ve ... haklarındaki hükümlerin temyiz edilmesi üzerine Yargıtay 11.Ceza Dairesi'nin 23/02/2011 tarih 2010/13032 Esas, 2011/1233 Karar sayılı ilamı ile temyizin konusunu oluşturan sanıklar ..., ...,...,... ve ... haklarındaki hükümlerin bozularak dosyanın mahkemesine iade edilmesi üzerine ... 7.Asliye Ceza Mahkemesi'nce bozma sonrası kaydedilen 2011/333 esas sayılı dosyada ...'nın da sehven sanık olarak gösterildiği ve gerçekte sanık sıfatını taşımayan ... hakkında da hüküm kurulmuş olduğu anlaşıldığından, ... 7.Asliye Ceza Mahkemesi'nin 30/09/2011 tarih 2011/333 esas,2011/719 karar sayılı hükmü ile sanık ... hakkında verilen hükmün hukuki değerden yoksun olduğu belirlenerek sanıklar ..., ..., ..., ..., ... hakkında kurulan hükümlere yönelik yapılan incelemede,
+“Hizmet Nedeniyle Emniyeti Suistimal” ve “1086 sayılı yasanın113/A maddesine aykırılık” suçlarının gerektirdiği cezaların miktar ve nev'i itibariyle tabi olduğu ve lehe olan 765 sayılı TCK'nın 102/4 ve 104/2.maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin suç tarihi olan 19/02/2004 ile karar tarihi arasında gerçekleştiği, 5271 sayılı CMK'nun 223/8.maddesi gereğince Düşme kararı verildiği anlaşılmakla; usul ve yasaya uygun olan hükmün ONANMASINA, 24/01/2013 tarihinde oybirliğiyle karar verildi.
