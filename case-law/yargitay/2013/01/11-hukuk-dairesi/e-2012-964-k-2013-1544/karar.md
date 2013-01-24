@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/964 E. , 2013/1544 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 13/09/2011 tarih ve 2010/14-2011/499 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirket nezdinde her biri ayrı nakliyat emtia sigorta poliçesi ile sigortalı gıda ürünlerinin ...'den, ... ve ... adreslerine TIR ile taşınması işini davalının üslendiğini, aynı tarihte aynı araca yükleme yapıldığını, malların alıcılara teslim edilmeyip çalındığının anlaşılması üzerine 10.10.2006 tarihinde 12.400,33 YTL, 18.10.2006 tarihinde 13.345,68 YTL, 30.10.2006 tarihinde 14.759.44 YTL tutarında olmak üzere müvekkilince sigorta ettiren firmalara ayrı ayrı ödeme yapıldığını ileri sürerek, toplam 40.505,45 TL'nın muhtelif ödeme tarihlerinden itibaren faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı, davaya yanıt vermemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, dava konusu emtiaların çalınması olayında sigortalı ürünleri taşıyan araç sürücüsünün %100 oranında kusurlu olduğu, emtiaların çalınma olayı davalı şirketin sorumluluğundayken meydana geldiğinden davalı şirketin kusursuz sorumlu olduğu gerekçesiyle davanın kabulü ile KDV dahil olmak üzere toplam 40.505,45 YTL'nin ödeme tarihlerinden itibaren faiziyle birlikte tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.748,60 TL temyiz ilam harcının temyiz edenden alınmasına, 24.01.2013 tarihinde oybirliğiyle karar verildi.
