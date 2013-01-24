@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/21093 E. , 2013/2894 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+
+Gereği görüşülüp düşünüldü:
+
+Olay günü üzerinde muşta taşırken yakalanan sanığın atılı suçtan mahkumiyetine karar verilmesi gerekirken, suçtan kurtulmaya yönelik olup aşamalarda çelişen savunmaya dayanılarak yerinde olmayan yazılı gerekçeyle beraat hükmü kurulması,
+
+Yasaya aykırı, C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uy- gulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 24.01.2013 gününde oybirliğiyle karar verildi.
