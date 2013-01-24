@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2012/24743 E. , 2013/1891 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 2. İcra Hukuk Mahkemesi
+TARİHİ : 18/04/2012
+NUMARASI : 2011/2406-2012/525
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından alınan ihtiyati haciz kararı ile birlikte borçlu aleyhine 21.10.2011 ve 27.10.2011 keşide tarihli çeklere dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takipte, borçlunun icra mahkemesine başvurusunda, İstanbul İcra Dairelerinin yetkisine itiraz ederek Isparta İcra Dairelerinin yetkili olduğundan bahisle yetki itirazı ile birlikte imza itirazında bulunduğu anlaşılmıştır.
+27.10.2011 keşide tarihli çek yönünden mahkemece yetki itirazının kabulüne karar verilmesi yerinde ise de, somut olayda, özel hüküm olması sebebiyle uygulanması gereken İİK.nun 261. maddesindeki "Alacaklı, ihtiyati haciz kararının verildiği tarihten itibaren on gün içinde kararı veren mahkemenin yargı çevresindeki icra dairesinden kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar" şeklindeki düzenlemeye uygun olarak, İstanbul 13. Asliye Ticaret Mahkemesi'nden 21.10.2011 keşide tarihli çek hakkında alınan ihtiyati haciz kararının aynı yer icra müdürlüğünde infaza konulmasında ve dolayısıyla 21.10.2011 keşide tarihli çek yönünden takibe başlanmasında yasaya aykırı bir yön bulunmamaktadır. Bu nedenle mahkemece yetki itirazının 21.10.2011 keşide tarihli çek yönünden reddi ile borçlunun söz konusu çeke ilişkin sair itirazlarının incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile 21.10.2011 keşide tarihli çek yönünden de yetki itirazının kabulüne dair hüküm tesisi isabetsizdir.
+Kabule göre de; takipte birden fazla borçlu olduğundan, kararın muteriz borçlu yönünden hüküm doğuracağının belirtilmesi gerekirken, itiraz etmeyen diğer borçluyu da kapsar şekilde talep halinde icra takip dosyasının Isparta İcra Müdürlüğü'ne gönderilmesine karar verilmesi de doğru değildir.
+Öte yandan HMK'nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde "gerekçeli kararın yazıldığı tarihin" yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/01/2013 gününde oybirliğiyle karar verildi.
