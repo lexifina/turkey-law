@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/17004 E. , 2013/1517 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 13.05.2010 gün ve 2009/265-2010/105 sayılı kararı bozan Daire’nin 03.07.2012 gün ve 2010/11782-2012/11778 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin ''...'' ibaresinin marka olarak tescili için TPE'ne yaptığı başvuruya, müvekkiline ait dünyaca tanınmış ''...'' esas unsurlu markalar gerekçe gösterilerek itiraz edilmiş ise de itirazın reddedildiğini, davalı marka başvurusunun müvekkili markaları ile ayırt edilemeyecek kadar benzer olup, iltibas tehlikesinin bulunduğunu, müvekkiline ait ''...'' markasının tanınmış marka olması dolayısıyla farklı mal ve hizmetlerde dahi tescilinin mümkün olmadığını, davalının kötü niyetli olduğunu ileri sürerek, YİDK kararının iptaline, davalı marka başvurusunun tescili halinde hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, taraf markalarının gerek okunuş gerekse görsel açıdan farklı olduğunu, iltibas tehlikesinin bulunmadığını, davacı markasının tanınmışlığının ayırt edicilik niteliğini güçlendirdiğini belirterek davanın reddini istemiştir.
+Diğer davalı vekili, her iki marka arasında benzerlik bulunmadığını belirterek davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı TPE. vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
