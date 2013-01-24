@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/1317 E. , 2013/1555 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 21/10/2010 tarih ve 2009/606-2010/620 sayılı kararın duruşmalı olarak incelenmesi davalı ... vekili tarafından istenmiş olup, duruşma için belirlenen 22/01/2013 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın ... şubesinde ticari mevduat hesabı olduğunu, 22.07.2009 tarihinde 3. kişiler tarafından hesaptan 22.000 TL’nın çekildiğini, şahısların yakalanması için şikayette bulunduğunu, davalı bankanın zarardan sorumlu olduğunu ileri sürerek 22.000 TL’nın faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin olayda kusurunun bulunmadığını, davacının tacir olup, internet bankacılığı şifresini koruyamadığını, şifrenin 3.kişilerin eline davacının kusuru ile geçtiğini savunarak davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının kusuru ile şifre ve parolanın üçüncü şahıslar tarafından kullanıldığının davalı Banka tarafından ispat edilemediği, bankanın tam kusurlu olduğu gerekçesiyle davanın kabulü ile 22.000 TL’nın dava tarihinden itibaren faizi ile davalıdan tahsiline karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.175,90 TL temyiz ilam harcının temyiz edenden alınmasına, 24/01/2013 tarihinde oybirliğiyle karar verildi.
