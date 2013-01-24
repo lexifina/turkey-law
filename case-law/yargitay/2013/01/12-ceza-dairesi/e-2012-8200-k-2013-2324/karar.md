@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/8200 E. , 2013/2324 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında; 5237 sayılı TCK'nın 85/1, 62, 51/1-3. maddeleri gereğince mahkumiyet,erteleme
+2-Sanık ... hakkında; 5237 sayılı TCK'nın 85/2, 62, 63. maddeleri gereğincemahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Her ne kadar sanık ... hakkında ek savunma hakkı verilmeden TCK'nın 85/1 maddesinden hüküm kurulmuş ise de; bir kişinin ölümü, iki kişinin de basit tıbbi müdahale ile giderilebilir şekilde yaralandığı trafik kazasında, yaralanan mağdur ... ile ...'nın hazırlık ve mahkeme ifadelerinde sanıktan şikayetçi olmadıklarını beyan etmeleri karşısında, sanığın üzerine atılı suçun TCK'nın 85/1 maddesi kapsamında kaldığı tali kusurlu sanığa alt sınırdan ceza verilmiş olması ve her iki maddede düzenlenen cezaların alt sınırlarının aynı olması karşısında TCK'nın 85/1. maddesi gereğince ek savunma hakkı verilmemesi sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin bir nedene dayanmayan, sanık ... müdafinin ise eksik inceleme ile hüküm kurulduğuna, hapis cezasının paraya çevrilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesine göre kendisini duruşmada vekille temsil ettiren katılan ... yararına 1.100 TL vekalet ücretinin sanıklardan eşit olarak alınarak katılana verilmesine, bendi eklenerek diğer hususların aynen bırakılması suretiyle, usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24/01/2013 tarihinde oybirliğiyle karar verildi.
