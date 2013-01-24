@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9317 E. , 2013/378 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 225 ada 4 parsel sayılı 708 m² yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde davalı olması nedeniyle malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ...'ün ... ve Belediye Başkanlığı aleyhine açtığı tescil davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davanın kabulüne, taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava konusu 225 ada 4 parsel sayılı taşınmazın Belediye sınırları içinde olup imar planı kapsamında kaldığı Belediye Meclisince verilen yetkiye dayanılarak 13.1.1971 tarih 13 sayılı Belediye Encümeni Kararı gereğince davacıya satıldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hüküm yerinde gösterilen gerekçelere göre davalı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.01.2013 gününde oybirliği ile karar verildi.
