@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/17546 E. , 2013/961 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, iki adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm bir kısım davalılar tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar.Ortaklığın giderilmesi davalarında ,aynen taksimi ya da satış suretiyle ortaklığın giderilmesi talep edilen taşınmazın tapu kaydındaki tüm paydaşların davada taraf olarak bulunması ve 6100 Sayılı HMK.nın 27. maddesi uyarınca kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını,açıklama ve ispat hakkını da içermektedir.Taraf teşkili kamu düzenine ilişkin olup yargılamanın her aşamasında re'sen dikkate alınmalıdır.
+Olayımıza gelince; Bir kısım davalılara Yargıtay bozma ilamı ile birlikte duruşma günü tebliğ edilmediği halde, yargılamaya yokluklarında devam edilerek karar verilmesi doğru değildir. Ayrıca, davalılardan ...'ın vefat ettiği anlaşıldığı halde, veraset belgesi temin edilip, mirasçılarının davaya dahil edilmesi ve taraf teşkili sağlandıktan sonra karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde işin esası hakkında karar verilmesi yerinde görülmemiştir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle bir kısım davalıların temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
