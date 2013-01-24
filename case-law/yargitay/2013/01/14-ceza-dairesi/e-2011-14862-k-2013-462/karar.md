@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/14862 E. , 2013/462 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçlarından (2'şer kez) sanıklar ..., ... ve ...'ün yapılan yargılamaları sonunda; atılı suçtan (zincirleme biçimde tek suçtan) mahkûmiyetlerine ve suçta kullanılan aracın müsaderesine dair ... 5. Asliye Ceza Mahkemesinden verilen 05.05.2008 gün ve 2007/437 Esas, 2008/335 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluş ve kabule göre sanıkların üzerlerine atılı kişiyi hürriyetinden yoksun kılma suçunu cinsel amaçla işledikleri anlaşıldığı halde verilen cezalarından TCK.nın 109/5. maddesi ile artırım yapılmaması ve bu suçun mağdur sayısınca oluşacağı gözetilmeden, TCK.nın 43. maddesinin tatbiki suretiyle zincirleme biçimde tek suçtan hüküm kurularak sanıklar hakkında eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar Murat ve Sezer müdafii ve sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.01.2013 tarihinde oybirliğiyle karar verildi.
