@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2012/22501 E. , 2013/1065 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde ....500 TL alacak için yapılan takibe vaki itirazın iptali, takibin devamı, %40 icra inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece görevsizlik nedeni ile dava dilekçesinin usulden reddi cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı; davalı ile başına saç ekilmesi, bunun başarısız olması durumunda saç ekimi karşılığında ödemiş olduğu ....500TL'nin kendisine iadesi konusunda anlaştıklarını, belirlenen süre sonunda başında saç çıkmadığını, daha sonra yaptırdığı tedavilerde kök ekiminin bölge itibari ile mümkün olmadığını öğrendiğini, ....500TL'nin tahsili için davalı hakkında icra takibi başlattığını, ödeme emrine itiraz ile takibin durduğunu belirterek takibe vaki itirazın iptali ile %40 icra inkar tazminatı talep ve dava etmiştir.
+Mahkemece, davanın, tüketicinin iade edilmesini istediği bedel için yapılan takibe itirazın iptali davası olduğu, bu tür davalara bakmakla Tüketici Mahkemelerinin görevli olduğu gerekçesi ile dava dilekçesinin usulden reddine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava; saç ekiminden kaynaklanmaktadır.Bir uyuşmazlığa Tüketici Mahkemesi'nde bakılabilmesi için uyuşmazlığın 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun uygulanmasıyla ilgili olarak çıkmış olması gerekir.
+Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı .... maddesinde yasanın amacı açıklanmış, kapsam başlıklı .... maddesinde kanunun birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsayacağı hükmüne yer verilmiştir.
+Anılan Kanunun .../e maddesinde tüketici; bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişi olarak tanımlanmıştır. Bu tanımlamaya göre yasa, hazır bir malı veya hizmeti satın alarak onu günlük yaşamında kullanan veya tüketen kişiyi korumaktadır. Yasada dar kapsamlı mal ve hizmet ilişkileri olağan tüketim işleri kapsama alınmıştır.
+O halde; bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda; davacı ile davalı arasındaki hukuki ilişki eser sözleşmesine dayanmakta olup, Tüketicinin Korunması Hakkındaki Kanun hükümlerinin eser sözleşmesinden kaynaklanan uyuşmazlıklarda uygulanması hukuken mümkün değildir. Davaya bakma genel mahkemelerin görevinde olup, bir yerdeki Tüketici Mahkemesi ile Asliye Hukuk Mahkemeleri arasındaki ilişki görev ilişkisi olduğu açıktır.
+4077 sayılı Tüketicinin Korunması Hakkında Kanunun uygulanmasıyla ilgili olarak çıkacak her türlü uyuşmazlıklara, Tüketici Mahkemelerinde bakılır. Tüketici davaları; Tüketicinin Korunması Hakkında Kanun'un Uygulanması ile ilgili olarak tüketiciler, tüketici örgütleri veya bu konu ile ilgili olarak açılan davalardır. (4077 sayılı Kanunun 23 md.) Taraflar arasındaki sözleşmenin şekil ve doğurduğu esaslar yönünden eser sözleşmesinin bulunduğu anlaşıldığından 4077 sayılı Kanunun 23.maddesi uygulanamaz.
+Bu durumda mahkemece işin esasına girilerek sonucuna göre hüküm tesisi gerekirken, görev yönünden dava dilekçesinin reddi usul ve yasaya uygun görülmemiş, hükmün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
