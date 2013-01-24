@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2012/17216 E. , 2013/838 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, süre bitimi sebebiyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesi ile müvekkili idareye ait sosyal tesisin, 2886 Sayılı Devlet İhale Kanunu'na göre davalıya devredildiğini sözleşmeye göre tesisin boşaltma tarihinin 19.03.2010 olmasına ve kira süresinin bitmiş bulunmasına, akdin yenilenmeyeceği ve uzatılmayacağı ihbarının 26.03.2010 tarih, 2059 sayılı yazı ile davalı kiracıya bildirilmesine rağmen, davalının taşınmazı kullanmaya devam ettiğinden bahisle, kiralananın tahliyesini istemiştir. Davalı davanın reddini savunmuş, mahkemece ihtarnamelerin usulüne uygun düzenlenmemesi ve hak düşürücü sürelerin geçirilmiş olması nedeniyle davanın reddine karar verilmiştir.
+Davada dayanılan ve hükme esas alınan 18.03.2003 başlangıç ve 18.03.2010 bitiş tarihli kira sözleşmesi konusunda, taraflar arasında bir uyuşmazlık bulunmamaktadır. Uyuşmazlık, Devlet İhale Kanunu hükümlerine göre kiraya verilen taşınmaz hakkında, aynı Yasanın 75.maddesinin uygulanıp uygulanmayacağı noktasında toplanmaktadır.
+Mahkemece uyulmasına karar verilen Dairemizin 25.10.2011 tarih, 2011/6257 – 11520 sayılı bozma ilamında da açıklandığı üzere davacı idarenin sıfatına göre olayda, 2886 Sayılı Yasanın 75.maddesinin uygulama olanağı bulunmamaktadır. Ne var ki, mahkemece bozma ilamına uyulmuş olmasına rağmen, bozma gerekleri yerine getirilmeden eksik inceleme ile karar verilmiştir. Dairemizin 25.10.2011 tarihli bozma ilamında da açıklandığı üzere, öncelikle mahallinde uzman bilirkişi refakati ile keşif yapılarak taşınmazın üstün vasfının belirlenmesi, buna göre uygulanacak yasa hükümlerinin tespit edilerek sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
