@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/16867 E. , 2013/863 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, istemin süreden reddine karar verilmesi üzerine karar davacı vekili tarafından temyiz edilmiştir.
+Alacaklı vekili tarafından, kiracı borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 24.12.2011 tarihinde tebliğ edilmesi üzerine, borçlu tarafından süresi içinde 28.12.2011 tarihinde ödeme emrine itiraz dilekçesi verildiği, bu itiraz dilekçesinin alacaklıya 9.1.2012 tarihinde tebliğ edildiği görülmüştür.
+Alacaklı kiralayan, borçlunun itirazı üzerine, yasal 30 günlük ödeme süresi geçtikten sonra borçlunun itiraz dilekçesinin kendisine tebliğinden itibaren hak düşürücü süre olan 6 ay içerisinde icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunabilir. Altı aylık hak düşürücü süre borçlunun itiraz dilekçesinin alacaklıya tebliğinden itibaren başlar. Her ne kadar mahkemece 6 aylık süreden sonra dava açıldığı gerekçesiyle istemin süreden reddine karar verilmiş ise de, borçlunun itiraz dilekçesi alacaklıya 9.1.2012 tarihinde tebliğ edilmiş olup, 5.7.2012 tarihinde açılmış olan davada 6 aylık hak düşürücü süre geçmemiştir. Bu nedenle, mahkemece işin esasına girilerek bir karar verilmesi gerekirken, yazılı gerekçe ile istemin süreden reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
