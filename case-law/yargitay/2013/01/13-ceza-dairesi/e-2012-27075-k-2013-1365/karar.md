@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2012/27075 E. , 2013/1365 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanıklar ... ve ... hakkında yapılan duruşma sonunda; mahkumiyetlerine ilişkin Edirne 4. Asliye Mahkemesince verilen 19.02.2007 tarih ve 2006/130 Esas, 2007/56Karar sayılı hükümlerin sanıklar müdafıinin temyizi üzerine Dairemizin 11.10.2012 tarih ve 2012/21351 sayılı ilamı ile Düzelterek Onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 20.12.2012 tarih ve 6-2007/172922 sayılı yazısı ile verilen kararın sanıklardan ... hakkında Düşürülmesi yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih 2012/330-968sayılı kararı ile 6352 sayılı Yasanın 99 ve 101. maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya 20.12.2012 gününde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay C.Başsavcılığının 20.12.2012 tarih ve 6-2007/172922 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 11.10.2012 tarih ve 2012/21351 sayılı sanıklardan ... hakkında verilen kararı kaldırılarak yeniden yapılan incelemede;
+Dosyada mevcut 05.12.2012 tarihli nüfus kayıt örneğine göre sanık ...'un hükümden sonra 04.05.2011 tarihinde öldüğünün anlaşılması,
+Bozmayı gerektirmiş, sanık ... müdafıinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle sanıklardan ... yönünden itiraz gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322.maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 64/1. maddesi gereği sanık hakkındaki kamu davasının DÜŞMESİNE, 24.01.2013 tarihinde oybirliğiyle karar verildi.
