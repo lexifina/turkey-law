@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2012/18656 E. , 2013/1568 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 26.01.2012 tarih ve 2012/12 D.İş 2012/41 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen vekili, müvekkilinin karşı taraftan alacağı karşılığında 25.000,00 TL bedelli çek aldığını, bu çekin karşılığının bulunmadığını ileri sürerek, karşı tarafın mal kaçırma ihtimaline binaen alacakları karşılığında borçluların taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucunda, ... Asliye Ticaret Mahkemesi’nin ödeme yasağı kararı nedeniyle ve çekin çalıntı olma ihtimaline binaen ihtiyati haciz talebinin reddine karar verilmiştir.
+Kararı, ihtiyati haciz isteyen vekili temyiz etmiştir.
+Talep, çeke dayalı ihtiyati haciz istemine ilişkin olup, mahkemece ... Asliye Ticaret Mahkemesi’nin ödeme yasağı kararı nedeniyle ve çekin çalıntı olma ihtimaline binaen ihtiyati haciz talebinin reddine karar verilmiştir. Ancak, ihtiyati haczin icra takip işlemi olmadığı, çekte ödeme yasağı bulunmasının ihtiyati haciz istemine engel oluşturmayacağı dikkate alınmaksızın ihtiyati haciz talebinin kabulüne karar verilmesi gerekirken, reddine karar verilmesi doğru görülmemiş, hükmün ihtiyati haciz isteyen yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulüyle, kararın ihtiyati haciz isteyen yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 24.01.2013 tarihinde oybirliğiyle karar verildi.
