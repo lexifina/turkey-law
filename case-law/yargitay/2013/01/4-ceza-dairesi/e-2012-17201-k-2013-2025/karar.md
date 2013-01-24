@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2012/17201 E. , 2013/2025 K.
+
+"İçtihat Metni"
+
+Hakaret suçundan sanık ...'nın 5237 sayılı TCK'nın 125/1-4, 62 ve 52.maddeleri gereğince 1.740,00 TL adli para cezası ile cezalandırılmasına ilişkin, Çal Asliye Ceza Mahkemesi'nin 04.01.2012 tarih ve 2011/106 esas, 2012/1 sayılı kararının, Adalet Bakanlığı tarafından yasa yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 23/05/2012 gün ve 119341 sayılı istem yazısıyla, Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; "Dosya kapsamına göre, hakarete uğrayan müşteki ...’ın, 02.11.2011 tarihli oturumda sanık ... hakkındaki şikayetinden vazgeçmesi sebebiyle, sanığın müştekiye yönelik hakaret biçimindeki eyleminden dolayı düşme kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde ceza tayin olunmasında isabet görülmemiştir."denilmektedir.
+Gereği görüşüldü:
+5237 sayılı TCK'nın 131/1. maddesinde "Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikâyetine bağlıdır."
+Aynı Kanunun 73. maddesinin 4. fıkrasında "Kovuşturma yapılabilmesi şikayete bağlı suçlarda kanunda aksi yazılı olmadıkça suçtan zarar gören kişinin vazgeçmesi davayı düşürür."
+5271 sayılı CMK'nın 223. maddesinin 8. fıkrasında ise "Türk Ceza Kanununda öngörülen düşme sebeplerinin varlığı ya da soruşturma veya kovuşturma şartının gerçekleşmeyeceğinin anlaşılması hallerinde, davanın düşmesine karar verilir." hükümleri yer almaktadır.
+İncelenen dosyada; mağdur ...'ın 02.11.2011 tarihli duruşmada sanık hakkındaki şikayetinden vazgeçtiği ve aynı duruşmada bulunan sanığın bu beyana karşı çıkmayarak kabul ettiği anlaşılmaktadır. Bu durumda sanık hakkında hakaret suçundan açılan kamu davasının TCK'nın 73/4 ve CMK'nın 223/8. maddeleri gereğince düşürülmesine karar verilmesi gerekirken, şikayetten vazgeçme beyanı dikkate alınmadan kurulan mahkumiyet hükmü hukuka aykırıdır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce, yapılan açıklamalara göre yerinde görüldüğünden, hakaret suçundan sanık ... hakkında, Çal Asliye Ceza Mahkemesince verilip kesinleşen 04.01.2012 tarih ve 2011/106 esas, 2012/1 sayılı kararın, 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, anılan Yasa Maddesinin 4/d fıkrası uyarınca karardaki hukuka aykırılık, hükmün Yargıtay tarafından düzeltilmesini gerektirmekle; sanık hakkında hakaret suçundan açılan kamu davasının, TCK'nın 73/4 ve CMK'nın 223/8. maddeleri gereğince DÜŞMESİNE, 24.01.2013 tarihinde oybirliğiyle karar verildi.
