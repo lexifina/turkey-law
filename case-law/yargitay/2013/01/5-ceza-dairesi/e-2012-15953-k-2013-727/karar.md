@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2012/15953 E. , 2013/727 K.
+
+"İçtihat Metni"
+Kaçakçılık suçundan sanık ... ve suç ortaklarının yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 1. Asliye Ceza Mahkemesi ile ... 15. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan ayrıca Yargıtay 7. Ceza Dairesinin 01/02/2012 tarihli bozma ilamına göre müteakip işlemlerin ... 14. Ağır Ceza Mahkemesi tarafından yerine getirilmesi gerektiği anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/01/2013 tarihinde oybirliğiyle karar verildi.
