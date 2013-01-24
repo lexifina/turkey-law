@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/79 E. , 2013/200 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 140 ada 4 parsel 1659,90 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, bahçe olarak 20 yıldan beri ... evlatları ..., ... ve ... kullanımında olduğu ve ... Orman İşletme Müdürlüğü'nün 9.8.2010 tarih ve 7310 sayılı yazısına istinaden eylemli orman olduğu şerhleri verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. Davacı idare vekili, çekişmeli parselin tamamının eylemli orman olduğu iddiasıyla dava açmış; çekişmeli taşınmazın niteliğinin “ağaçlık” olarak değiştirilmesini, beyanlar hanesinden kullanıcı adlarının çıkartılarak ... Orman İşletme Müdürlüğü'nün 9.8.2010 tarih ve 7310 sayılı yazılarına istinaden tamamının eylemli orman alanında kaldığının ve taşınmazın 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı hususlarının şerh edilmesini talep etmiştir. Mahkemece yapılan yargılama sonucunda davacı Orman İdaresinin davasının kabulü ile çekişmeli taşınmazın tespit gibi 2/B vasfı ile Hazine adına tapuya tespit ve tesciline, beyanlar hanesinde geçen "İş bu taşınmaz, bahçe olarak 20 yıldan beri ... evlatları ..., ... ve ... kullanımındadır.” ibaresinin kaldırılmasına, tutanağının niteliği kısmında geçen “...” sözcüğünün kaldırılmasına, yerine “ağaçlık” sözcüğünün eklenmesine, diğer hususların aynen bırakılmasına karar verilmiş; hüküm, davalı ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.01.2013 gününde oybirliği ile karar verildi.
