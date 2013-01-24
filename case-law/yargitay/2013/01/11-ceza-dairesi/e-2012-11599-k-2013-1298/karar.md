@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/11599 E. , 2013/1298 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödememek, sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememek
+HÜKÜM : Sanığın beraatine dair
+
+I -Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödememek suçundan kurulan hükme yönelik olarak yapılan temyiz itirazlarının incelenmesinde;
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan şikayetçi vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememek suçundan kurulan hükme yönelik olarak yapılan temyiz itirazlarının incelenmesine gelince;
+İİK'nun 345/a maddesindeki suçun oluşabilmesi için, aynı Yasanın 179 ve 6762 sayılı TTK’nun 324. maddelerinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; öncelikle borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde bilirkişi incelemesi yaptırılarak, 01.04.2011 havale tarihli bilirkişi raporunda belirtilen, takip dosyasında 23.12.2008 tarihli tutanaktaki 14 ayrı dosyadaki borcun da pasifler hanesine eklenerek, şikayet tarihi itibariyle şirketin iflasının istenmesinin gerekip gerekmediği saptanıp, sonucuna göre hukuki durumunun takdiri gerekirken, şirketin aktif ve pasif durumunu tam olarak belirlemeyen bilirkişi raporuna dayanılarak yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 24/01/2013 günü oybirliğiyle karar verildi.
