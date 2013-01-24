@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/8595 E. , 2013/406 K.
+
+"İçtihat Metni"
+
+1-Dava konusu 107 ada 10 parsel sayılı taşınmaza komşu 107 ada 7, 11, 12 ve 13 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden, dava konusu iseler dava dosyalarının mahkemesinden,
+2-Davalı ......nin tutunduğu 20.5.1992 tarih ve 4 sayılı tapu kaydının başka taşınmazlara revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden,
+3-Davacı adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanmalı, tespit edilen taşınmazlar varsa sözü edilen taşınmazların kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.1.2013 gününde oybirliği ile karar verildi.
