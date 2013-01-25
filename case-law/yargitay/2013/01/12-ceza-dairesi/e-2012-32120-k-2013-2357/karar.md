@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32120 E. , 2013/2357 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 765 sayılı TCK'nın 102/4, 104, 5271 sayılı CMK'nın 223/8 maddeleri uyarınca Düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 25/12/1991 gün ve 4047 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescilli, aynı Kurul'un 25/06/1992 gün ve 4832 sayılı kararı ile uygun bulunan kentsel sit alanı içerisinde yer alan binada izinsiz inşai ve fiziki müdahalede bulundukları iddiasıyla kamu davası açılmış ise de, 01/10/2002 tarihli kira sözleşmesi ile sözü edilen binayı sanık ...'nun başkanı olduğu Aya Dimitri Kilisesi Vakfı'ndan kiralayan sanık ...'un, suça konu imalatları, kiralama işleminin gerçekleştiği dönemde yaptırdığını beyan etmesi, dosya kapsamında mevcut 18/10/2010 tarihli bilirkişi raporunda da, binada mevcut inşai ve fiziki müdahalelerin 2002-2003 yılları arasında yapıldığının belirtilmesi karşısında, mahkemece suç tarihi 2003 yılı olarak kabul edilerek, zamanaşımının dolduğu gerekçesiyle davanın düşmesine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda sanıklar hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, zamanaşımının gerçekleşmediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 25/01/2013 tarihinde oybirliğiyle karar verildi.
