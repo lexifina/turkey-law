@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/6051 E. , 2013/593 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...’in yapılan yargılaması sonunda; kamu davasının dava zamanaşımı nedeniyle düşmesine dair Ilgın Sulh Ceza Mahkemesi'nden verilen 23.06.2010 gün ve 2008/202 Esas, 2010/337 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK.nın 421/2. maddesinde yaptırıma bağlanmış olup, anılan suç için öngörülen cezanın türü ve üst sınırına göre; dava aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen 5 yıllık asli zamanaşımına tâbi olduğu, suç tarihinin 14.01.2005 olduğu, dava zamanaşımı süresinin son olarak sanığın 22.06.2005 tarihinde mahkemede verdiği savunma ile kesildiği, bu tarihten karar tarihi olan 23.06.2010 tarihine kadar zamanaşımı süresinin dolduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin kararın usul ve kanuna aykırı olduğuna ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, 25.01.2013 tarihinde oybirliğiyle karar verildi.
