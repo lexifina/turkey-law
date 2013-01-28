@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/9369 E. , 2013/308 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 203 ada 36 parsel sayılı 342770.39 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı Hazine tarafından davalı ... mirasçıları aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil ile elatmanın önlenmesi davası, davaya konu olan taşınmaz hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli taşınmaz tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli 203 ada 36 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (B) harfi ile gösterilen bölümünün gerçek hak sahibi ... adına, geriye kalan bölümünün ise muris ... mirasçıları adlarına payları oranında tesciline karar verilmiş; hüküm, davacı Hazine vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.01.2013 gününde oybirliği ile karar verildi.
