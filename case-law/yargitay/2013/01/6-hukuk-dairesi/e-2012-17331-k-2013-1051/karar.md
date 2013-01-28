@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2012/17331 E. , 2013/1051 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Yasasının 12 ve 13 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 20 ve 21. maddeleri tüzel kişilere yapılacak tebligat hususunu düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin yetkili temsilcilerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir.
+Davalı ... ne hükmün tebliği için çıkarılan tebligat “tebliğ adresinde muhatabın çarşıya gittiğini beyan eden aynı konutta daimi ikamet eden ehil oğlu Mesut imzasına” tebliğ edilmiş olup, tebligatın tüzel kişi adına tebliğe çıkarılmasına rağmen tüzel kişinin yetkilisi belirtilmeden, kim olduğu belirlenemeyen bir kişinin aynı konutta oturan ve soyadı da yazılmayan oğlu imzasına tebliğ edilmiştir bu haliyle yapılan tebligat usulsüz olup mahkemece davalı tüzel kişinin adresinin ilgili ticaret sicil memurluğundan sorularak belirlenen bu adrese hükmün usulüne uygun bir şekilde tebliği ile temyiz süresinin beklenmesi, ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.01.2013 tarihinde oybirliğiyle karar verildi.
