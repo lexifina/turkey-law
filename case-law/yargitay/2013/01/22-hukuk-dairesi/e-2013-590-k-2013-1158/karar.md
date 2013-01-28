@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2013/590 E. , 2013/1158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... Tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin 08.02.1999-05.08.2011 tarihleri arasında davalı işyerinde çalıştığını, davacının performans değerlendirmesinin 2006-2010 yılları arasındaki değerlendirmeler olduğunu, müvekkilinin performansının sürekli düşük seyretmediğini, yapılan performans değerlendirmelerinin objektif olmadığını, müvekkilinin ceza almasına neden olan davranışları bir daha tekrarlamadığını, müvekkilinin 2011 yılında yaklaşık 30 gün rapor kullandığını, davalı işyerinin 2004 yılından bu yana yasal her türlü izni toplayıp fesih nedeni olarak göstermesinin hukuka ve ahlaka aykırı olduğunu, alınan raporların tüp bebek tedavisi için olduğunu, bu nedenlerle müvekkilinin işe iadesine ve kanuni haklarına karar verilmesini istemiştir.
+Davalı vekili, müvekkili şirketin performans değerlendirmesinin bilimsel usullerle ve objektif kriterlerle yapıldığını, davacı işçinin devamlı surette en düşük değerlendirme notu olan E aldığını, bölümünde kendisinden düşük verimde kimse bulunmadığını, davacının savunmadan imtina ettiğini, sürekli surette devamsızlık yaptığını, 2010 yılında toplam 113 gün, 2011 yılı Ağustos ayına kadar toplam 63,5 gün devamsızlığı bulunduğunu, davacının bölümünün değiştirilmesine rağmen bu davranışlarının devam ettiğini, bu nedenlerle davanın reddini talep etmiştir.
+Mahkemece, davalı iş yeri ile sendika arasında imzalanan 24. dönem TİS'in eki olan disiplin yönetmeliğine göre işten çıkarmayı gerektiren bir halin öğrenilmesi durumunda işten çıkarma cezası dahil disiplin cezalararının yönetmelik gereği oluşacak disiplin kurulu tarafından verilmesi gerektiği, davalı iş yerinin tek taraflı olarak disiplin kurulu kararı olmaksızın davacının iş akdini fesh ettiği, TİS ile getirilen fesih prosedörüne uymadığı gerekçesi ile davanın kabulüne karar verilmiştir.
+Hüküm, davalı vekili tarafından temyiz edilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli nedene dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı İş Kanunu’nun 18.maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+Yetersizlikten kaynaklanan nedenler; işçinin ortalama benzer işi görenlere göre daha az verimli çalışması, gösterdiği niteliklerden beklenenden daha düşük performansa sahip olması, işe yoğunlaşmasının giderek azalması, işe yatkın olmaması, öğrenme ve kendisini geliştirme konusunda yetersiz kalması, sık sık hastalanması, çalışamaz duruma getirmemekle birlikte işini gerektiği şekilde yapmasını devamlı olarak etkileyen hastalığa yakalanması ve uyum yeterliliğinin azalması gibi işyerinde işin görülmesini önemli ölçüde olumsuz etkileyen sebeplerdir.
+Objektif bir performans değerlendirmesi için, personelin görev tanımı ve performans değerlendirme kriterleri önceden saptanmalı ve işçiye tebliğ edilmelidir. Değerlendirme çalışanın görev tanımına, verimine, işverenin kurumsal ilkelerine, uyulması gereken işyeri kurallarına uygun olarak objektif ve somut olarak yapılmalı ve buna yönelik performans değerlendirme formları hazırlanmalıdır. İşyerine özgü çalışanların performanslarının değerlendirileceği, Performans Değerlendirme Sistemi geliştirilmeli ve uygulanmalıdır. Değerlendirmede işin gerektirdiği bilgi, beceri, deneyim gibi yetkinlikler, işyerine uygun davranışlar ve çalışandan gerçekleştirmesi beklenen iş ve kişisel gelişim hedefleri ile personelin bunları gerçekleştirme oranı esas alınmalıdır. Geçici nitelikte ve kısa süreli davranış ve sonuçlar değerlendirmede göz önünde bulundurulamaz.
+Dosya içeriğine göre, davacının 08/02/1999-05/08/2011 tarihleri arasında davalı işyerinde işçi olarak çalıştığı, iş akdinin performansının düşük olması, sık sık viziteye çıkması ve raporlar alarak işyerine gelmemesi nedeniyle geçerli nedenle feshedildiği anlaşılmaktadır.
+Somut olayda, davacının sık sık rapor aldığı anlaşılmaktadır. Dairemizin yerleşik uygulamasına göre sık sık rapor alınması halinin iş sözleşmesinin feshi için geçerli sebep olarak kabul edilmektedir. Davacının farklı rahatsızlıklar nedeniyle sık sık rapor almasından dolayı işyerinde işin akışının bozulacağı ve olumsuzluklara yol açacağı açıktır. Bu yönler dikkate alınarak işverence yapılan feshin geçerli sebebe dayandığının kabulü gerekirken yazılı şekilde karar verilmesi hatalıdır.
+Belirtilen nedenlerle, 4857 sayılı İş Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 50,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre 1.320,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine,
+6-Peşin alınan temyiz harcının isteği halinde davalıya iadesine, kesin olarak 28.01.2013 tarihinde oybirliği ile karar verildi.
