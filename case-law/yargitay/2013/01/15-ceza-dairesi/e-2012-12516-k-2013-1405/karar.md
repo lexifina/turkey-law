@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2012/12516 E. , 2013/1405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, hüküm tarihinden sonra vefat eden ... ile birlikte katılanın işlettiği restauranta gittikleri, yemek yiyip alkol aldıkları, ardından hesap yüzünden tartışmaları nedeniyle kurusıkı tabancayla iki el ateş ettiği ve işyerinin camlarını kırdığı anlaşıldığından, eyleminin mala zarar verme suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 Sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında aynı kanun ve maddenin 1. bendinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321.maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından 5237 sayılı TCK.nın 53. maddesinin uygulanmasıyla ilgili kısmın çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkındaki hükmün yapılan incelenmesinde;
+Sanık ...’ün hüküm tarihinden sonra 29.05.2012 tarihinde öldüğünün UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1.maddesi uyarınca düşürülmesine karar verilmesinde zorunluluk bulunması, bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun’un 8/1.maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322.maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK'nın 223/8.maddesi gereğince sanık hakkında açılan kamu davasının ölüm nedeniyle DÜŞMESİNE, 28.01.2013 gününde oybirliğiyle karar verildi.
