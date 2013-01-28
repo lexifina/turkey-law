@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/31277 E. , 2013/2467 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Trabzon İcra Hukuk Mahkemesi
+TARİHİ : 01/02/2012
+NUMARASI : 2012/49-2012/38
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27.09.2012 tarih, 2012/10220-28268 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında Trabzon İcra Hukuk Mahkemesi'nin 18.11.2011 tarih 2011/226 D.iş sayılı ihtiyati haciz kararına istinaden ilamsız icra takibi başlatılmış, borçlunun Devlet Su İşleri Genel Müdürlüğü 22. Bölge Müdürlüğündeki 181.968,20 TL alacağına haciz konularak bu miktar icra kasasına alınmıştır.
+İİK'nun 261. maddesine göre; “Alacaklı, ihtiyati haciz kararının verildiği tarihten itibaren on gün içinde kararı veren mahkemenin yargı çevresindeki icra dairesinden kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar.”
+Somut olayda, borçlu tarafından ödeme emrinin tebliğinden itibaren yasal süre içerisinde icra dosyasında borcun tümüne itiraz edildiği, borçlunun Trabzon İcra Hukuk Mahkemesi'nin 18.11.2011 tarih 2011/226 D.iş sayılı ihtiyati haciz kararına yönelik itirazının da aynı mahkemenin 27.12.2011 tarihli ek kararı ile kabulüne karar verilerek ihtiyati haciz kararının kaldırıldığı anlaşılmaktadır.
+İhtiyati haciz kararına itirazın kabulü ile ihtiyati haczin kaldırılmasına karar verilmesi üzerine, borçlunun malları üzerine konulmuş olan ihtiyati hacizler kalkar. Bu durumda borçlu hakkında henüz kesinleşmiş bir icra takibi bulunmadığı gibi ihtiyati haciz kararı da kaldırılmış olmakla bu karara dayalı hacizlerde kalkar açıklanan nedenlerle borçlunun şikayetinin kabulüne karar vermek gerekirken bu hususlar gözardı edilmek suretiyle istemin reddi yönüne hüküm tesisi isabetsiz olup mahkeme kararının bozulması gerekirken onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü yoluna gidilmiştir.
+SONUÇ : Borçluların karar düzeltme isteminin kabulü ile Dairemizin 27.09.2012 tarih, 2012/10220 E., 2012/28268 K. sayılı onama kararının kaldırılmasına, Trabzon İcra Hukuk Maahkemesi'nin 01.02.2012 tarih ve 2012/49 E, 2012/38 K. sayılı kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21,15 TL onama harcı alındığından mahsubuna bakiye, 3,15 TL harcın temyiz edenden alınmasına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/01/2013 gününde oybirliğiyle karar verildi.
