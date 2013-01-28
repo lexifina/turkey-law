@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/18684 E. , 2013/1069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kurum zararının tazmini davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 03/10/2012 gün ve 2011/9550-2012/14206 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili Avukat ... ve davalılar ..., ..., ..., ... vekili Avukat ... tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Temyiz ilamında bildirilen gerektirici nedenler karşısında, özellikle kısa karar ile gerekçeli karar arasındaki 3.00 TL'lik farkın maddi hata niteliğinde olup, temyiz aşamasında öne sürülmemesine göre Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan tarafların karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 219,00'ar TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme isteyen davalılara yükletilmesine 28/01/2013 gününde oybirliğiyle karar verildi.
