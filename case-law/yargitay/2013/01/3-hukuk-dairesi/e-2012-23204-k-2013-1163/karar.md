@@ -1,0 +1,22 @@
+3. Hukuk Dairesi 2012/23204 E. , 2013/1163 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... MAHKEMESİ
+.
+
+Dava dilekçesinde 35.000 TL alacağın dava tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili dava dilekçesinde, tarafların murisinden kalan ve harici taksim ile davacının yıllardır kullandığı 1365 ve 1612 nolu parsellerin davacı tarafından zeytinlik haline getirildiğini, daha sonra dava konusu taşınmazlarla birlikte babalarından kalan toplam ... adet taşınmazın dava dışı şirkete satıldığını, tarla vasfındaki taşınmazın dönümü ....000 TL'dan, zeytinlik olan yerin ise dönümü 25.000 TL'dan satıldığını, zeytin ağaçlarının davacı tarafından dikilmesi nedeniyle taşınmazların fazla miktara satılması sonucu davalıya miras payına göre ödenen bu fazlalık kadar davalının sebepsiz zenginleştiğini belirterek 35.000 TL alacağın davalıdan tahsilini talep etmiştir.
+Davalı vekili cevabında, taşınmazların satışı sırasında mirasçıların payına göre ödeme yapıldığını, davacının rızaları dışında ağaç diktiğini beyan etmiştir.
+Mahkemece, davanın kabulü ile 35.000 TL alacağın dava tarihi itibariyle yasal faizi ile tahsiline karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Anılan karar Dairemizin 2011/5870 E.-2011/10241 K.sayılı ve ....06.2011 tarihli ilamı ve yeniden keşif yapılarak dava konusu ağaçların taşınmazların satışına kattığı değer fazlalığının araştırılması ve verilen kararın HUMK'nun 388 ve devamı maddelerine uygun olması gerektiği gerekçeleri ile bozulmuştur.
+Mahkemece, Dairemiz tarafından bozulan kararda direnilmiş; direnme kararının davalı vekili tarafından temyiz edilmesi üzerine dava dosyası ... ... Genel Kurulu’na gönderilmiştir.
+.
+... ... Genel Kurulu 2012/...-444 E.-2012/638 K.sayılı ve 28.09.2012 tarihli ilamı ve “mahkemenin direnme olarak adlandırdığı temyize konu kararın usul hukuku anlamında gerçek bir direnme kararı olmadığı bozmadan esinlenilerek bozulan kararda tartışılıp değerlendirilmemiş yeni gerekçeye dayalı, yeni hüküm niteliğinde olduğu her türlü duraksamadan uzaktır” gerekçesi ile yeni hükme yönelik temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar verilmiştir.
+Dosya kapsamına ve davalının beyanlarına göre dava konusu taşınmazların tarafların murisinden intikal ettiği ve davacı tarafından zeytinlik haline getirildiği anlaşılmaktadır.
+Davada, davacının taşınmazlara diktiği zeytin ağaçları nedeniyle, taşınmazların satışı sonucunda oluşan fazla değerin BK 61-66 maddeleri gereğince tahsili talep edilmektedir.
+Mahkeme tarafından direnme kararının gerekçesinde ileri sürülen; “…ziraatçi bilirkişiler tarım arazilerinin değerini takdir ederken zirai gelir metoduna göre hesaplama yaparlar. Ancak, mülk bilirkişileri rayiç değer bildirirler…… bu yöntemle fiyat belirlenmesinde çok fazla değişken ve takdire etki eden unsur vardır. Taşınmazın cephesi, konumu, eğimi, toprak yapısı, engebesi, yola ve yerleşim yerine mesafesi yanında, son yıllarda yetişen tarım ürünlerinin değeri, piyasa rayiçleri, ürün girdi/maliyet hesapları gibi sonuca etki eden birçok değişken vardır. Tarım arazisi, rapor tarihine göre son yıllarda tarım faaliyetinin getirisi nazara alınarak fiyatlandırılır. Ancak, somut olayda; görüldüğü gibi bazı taşınmazlar piyasa rayiçlerinin de üzerinde alıcı bulabilir……… ortada fiili gerçeklik varken bunu gözardı ederek çok fazla değişkene bağlı takdire göre hüküm kurmak mümkün değildir. Artık ortada rapor almayı gerektirecek bir husus kalmamıştır…” açıklamaları da yasaya, ...’ın yerleşik içtihatlarına ve somut olaya uygun bulunmamıştır.
+Mahkemece yapılması gereken; taşınmazlar üzerinde yeniden keşif yapılarak dava konusu ağaçların taşınmazların satış bedeline katmış olduğu değer fazlalığının araştırılması, uzman bilirkişilerden alınacak rapor doğrultusunda bir karar vermek olmalıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 28.01.2013 tarihinde oybirliğiyle karar verildi.
