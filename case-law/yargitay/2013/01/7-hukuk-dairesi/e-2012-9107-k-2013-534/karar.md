@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/9107 E. , 2013/534 K.
+
+"İçtihat Metni"
+1-Dava konusu 155 ada 33 parsel sayılı taşınmaz ile komşu 155 ada 16, 17, 18, 19, 20, 21, 23, 25, 26, 27, 28, 29, 30 ve 31 parsel sayılı taşınmazları birlikte gösterir geniş kapsamlı birleşik haritanın Kadastro Müdürlüğü'nden
+2-Dava konusu 155 ada 33 parsel sayılı taşınmaza komşu 155 ada 16, 17, 18, 19, 20, 21, 23, 25, 26, 27, 28, 29, 30 ve 31 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.01.2013 gününde oybirliği ile karar verildi.
