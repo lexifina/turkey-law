@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2012/14921 E. , 2013/361 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)... Köyü 4541 ilâ 4546 orman sınır noktaları ve 2165 ilâ 2182 OTS noktaları arasında kalan tüm kadastro parselleri görünecek şekilde kadastro paftasının Kadastro Müdürlüğünden istenerek dosyaya konulması,
+2) ... Köyü 2165 ilâ 2182 OTS noktaları ile sınırlandırılan 2/B parseli P.XIX ait çalışma tutanaklarının ve askı ilân tutanaklarının orman işletme müdürlüğünden istenerek dosyaya konulması,
+3) Birinci ve ikinci bende cevap geldikten sonra; dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; 1945 yılında yapılıp kesinleşmiş orman kadastrosu, 1975 yılında yapılıp kesinleşen aplikasyon ve 2. madde haritaları, 31.10.1991 tarihinde ilân edilerek kesinleşen 2/B haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek, 4541 ilâ 4546 Orman Sınır noktaları ve bu alan içinde kalan tüm kadastro parselleri ve 2165 ilâ 2182 OTS noktaları ile çevrili 2/B'lik alanda kalan tüm parseller görünecek şekilde, dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve 2/B hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile 2/B haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+4)... Köyü arazi kadastrosunun hangi tarihte yapılıp kesileştiği ve 4541 ilâ 4546 OTS noktaları ile iç parsel olarak orman sınırı dışında bırakılan bölümde arazi kadastrosu yapılmış ise; buna ilişkin kadastro paftası ve kadastro tutanak örneklerinin Kadastro Müdürlüğünden istenerek dosyaya konulması, 210 ada 3 parsel ve geldisi, 128 ada 1 parsele arazi kadastrosu sırasında tutanak düzenlenip düzenlenmediği, düzenlenmiş ise tutanak örneği, düzenlenmemiş ise paftası üzerine ne yazılarak tapulama harici bırakıldığının kadastro müdürlüğünden sorularak alınarak cevabın dosyaya konulması gerekir (bu bölüme ait orijinal kadastro pafta örneğinin en yakın kadastro parseli ile bağlantılı dosyaya konulması).
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 28/01/2013 günü oy birliği ile karar verildi.
