@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2013/379 E. , 2013/473 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+KARAR
+
+Şikayet olunan ... A.Ş. vekilinin temyiz dilekçesi süresi içerisinde temyiz defterine kaydedilmiş ise de, temyiz harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır.
+Hüküm tarihi itibariyle yürürlükte bulunan 5230 sayılı... Şirketinin ...ne Devri ve Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun'un 11. maddesi uyarınca 4603 sayılı Kanun'a tâbi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalarda yargı harcından muafiyet getirilmiş olup, 4603 sayılı Kanun kapsamındaki bankalardan olan ...nın anılan yasa maddesi uyarınca mahkemeler nezdinde açtıkları veya açacakları davalarda harçtan muafiyeti bulunup, aleyhine açılmış veya açılacak davalarda yargı harçlarından muafiyeti bulunmamaktadır.
+4603 sayılı Kanun’un 2/2. maddesinde bu kanunun yürürlüğe girdiği 25.11.2000 tarihinde itibaren 10 yıl olarak öngörülen yeniden yapılandırma süresi, aynı maddenin yetki verdiği Bakanlar Kurulu'nca 06.11.2010 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren kararı ile 25.11.2010 tarihinde itibaren 5 yıl uzatılmıştır. 19.09.2012 temyiz tarihi itibariyle davalı ... A.Ş. bu nedenlerle temyiz harcına tabidir.
+Öte yandan, 492 Sayılı Harçlar Kanunu'nun 123/son maddesinde, 5766 sayılı kanun ile yapılan değişiklik uyarınca harç istisnası, yurt dışından alınacak kredilerin geri dönüşümü ile ilgili işlemlerle sınırlı olmak üzere uygulanmaktadır. Nitekim, Anayasa Mahkemesi'nin 14.01.2010 tarih ve 2008/81 E, 2010/8 K sayılı ve Yargıtay Hukuk Genel Kurulu'nun 06.10.2010 tarih ve 12-443 E, 471 K. sayılı ilamları da bu yöndedir. Uyuşmazlık, şikayet olunan banka tarafından verilmiş kredi sözleşmesinden kaynaklanmamaktadır.
+Temyiz dilekçesinin verilme usulü HUMK'nun 434.maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas,1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nun 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Hükmü temyiz eden şikayet olunan vekili tarafından verilen temyiz dilekçesi temyiz defterine kaydedilmiş ise de, temyiz harcının yatırıldığına dair bilgi ve belge bulunmadığından, temyiz harcı yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa yatırılması için HUMK`nun 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ya da HUMK’nun 432/4 maddesi uyarınca mahkemece bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2013 tarihinde oybirliğiyle karar verildi.
