@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/14788 E. , 2013/681 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 27.06.2007 gün ve 2006/417 Esas, 2007/400 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan hükmün incelenmesinde;
+Sanığın Ulusal Yargı Ağı Projesi (UYAP) aracılığıyla alınan nüfus kayıt örneğinden hükümden sonra 18.09.2011 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+Sanıklar Bahri, Ercan ve Yaşar hakkında kurulan hükümlerin incelenmesine gelince;
+Dosya içeriğine göre, sanık ...'nın mağdurun kafasına bıçak dayadıktan sonra mağduru diğer sanıkların da içinde bulunduğu araca zorla bindirmesinin ardından sanık ...'ın mağdura yumrukla vurması şeklinde sabit olan olayda sanık ...'ın eyleminin kişiyi hürriyetinden yoksun kılma suçuna asli iştirak niteliğinde olduğu halde yardım eden kabul edilmesi ve dosyada bulunan adli sicil kaydına göre mükerrir olan sanık ... hakkında tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.01.2013 tarihinde oybirliğiyle karar verildi.
