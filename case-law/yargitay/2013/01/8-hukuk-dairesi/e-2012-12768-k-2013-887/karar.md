@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/12768 E. , 2013/887 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+Borçlu ...'ın temyiz itirazları yerinde değil ise de;
+Şikayetçiler,... ve.... vekilinin temyiz itirazlarının incelenmesinde; İcra dosyasına, Tapu sicil Müdürlüğü'nden verilen cevaplardan takibe konu ipotekli ... Köyü 530 nolu parsel sayılı gayrimenkulün takipten önce 19.03.2007 tarihinde.... ve...'ne satıldığı ve yine ... Merkez 135 ada 15 parsel 20 nolu bağımsız bölümün 26.02.2009 tarihinde ...'a satıldığı anlaşılmaktadır.
+İİK’nun 149. maddesinde “İcra Müdürü, ibraz edilen akit tablosunun kayıtsız şartsız bir para borcu ikrarını ihtiva ettiğini ve alacağın muaccel olduğunu anlarsa, borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmiş ise ayrıca bunlara birer icra emri gönderileceği” düzenlenmiştir.
+İcra Müdürlüğünce yasanın emredici bu hükmüne rağmen taşınmazı takip tarihinden önce satın alan yeni maliklere icra emri gönderilmemesi ve dolayısı ile taşınmazın yeni malikine itiraz ve def’ilerini ileri sürme hakkı verilmemesi yasaya aykırıdır. İcra Mahkemesince şikayetin kamu düzenine ilişkin ve süresiz olduğu nazara alınarak kabulü ile şikayet ve itiraz sebepleri incelenerek sonuca gidilmesi gerekirken yazılı gerekçeyle reddine karar verilmesi isabetsizdir.
+Şikayetçi vekilinin temyiz isteminin kısmen kabulü ile Mahkeme kararının yukarıda açıklanan nedenlerle, İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. ve devamı maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 21,15 TL peşin harcın onama harcına mahsubu ile kalan 3,15 TL'nin temyiz edenden alınmasına 28.01.2013 tarihinde oybirliğiyle karar verildi.
