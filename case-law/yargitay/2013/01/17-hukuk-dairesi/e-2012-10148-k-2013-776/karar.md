@@ -1,0 +1,23 @@
+17. Hukuk Dairesi 2012/10148 E. , 2013/776 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sincan Asliye .... Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkilinin sürücüsü olduğu aracın davalıya ait büyük baş hayvana çarpması nedeniyle hasarlandığını belirterek ....000,00.-TL maddi tazminatın tahsilini talep etmiştir.
+Davalı ..., kazanın davacının kusuru ile oluştuğunu ve dava dışı işleten tarafından ibra edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davalı hayvan tutucusu ...’nın dava dışı işleten tarafından ibra edildiği gerekçesi ile davanın reddine karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
+...-Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, ........1990 gün ve .../... sayılı İçtihadı Birleştirme Kararı uyarınca ...'ca da temyiz isteminin reddine karar verilebilir. 6100 sayılı HMK'nin geçici .../II “Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun .../.../2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur” hükmünü içermekte olup, 1086 sayılı HUMK'nun 432. maddesi gereğince Asliye Hukuk Mahkemesi kararlarına karşı temyiz süresi tebliğ tarihinden itibaren ... gündür.
+
+Somut olayda davacı vekiline gerekçeli karar 07.06.2012 tarihinde tebliğ edilmiş, karar davacı vekili tarafından ....06.2012 tarihinde temyiz defterine kaydı yapılarak ve harcı yatırılmak suretiyle temyiz edilmiş olup, temyiz talebinin süresinde olmadığından sözedilemeyeceğinden davacı vekilinin ek kararı temyiz istemi yerinde görülerek mahkemenin ....06.2012 gün 2011/209-223 sayılı ek kararının ortadan kaldırılmasına karar verilerek davacı vekilinin ....06.2012 tarihli temyiz dilekçesine istinaden mahkemenin ....05.2012 tarih 2011/209-223 sayılı hükme yönelik temyiz itirazlarının (dosyanın esasının) incelenmesine geçildi:
+...-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+2918 sayılı ...'nın 111. maddesine göre bu kanunda öngörülen hukuki sorumluğu kaldıran veya daraltan anlaşmalar geçersizdir. Tazminat miktarına ilişkin olupta yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren ... yıl içinde iptal edilebilirler. Yasanın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca iptalinin istenmesine gerek olmayıp dava sırasında bu husus ileri sürülebileceği gibi yapıldığı tarihten itibaren ... yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir.
+Davalı, davacı aracının karayolunda çarparak hasarlanmasına neden olan hayvanın tutucusudur. Mahkemece davalı tarafın dayandığı tarihsiz "tutanaktır" başlıklı belgeye istinaden davacı tarafa ....500,00.-TL ödendiği, araç maliki tarafından davalının ibra edildiği, davalının ödediği miktar ile sorumluluktan kurtulduğu gerekçesiyle dava reddedilmiştir.
+Uyuşmazlık ödemeye ilişkin belgenin makbuz hükmünde sayılıp sayılamayacağı noktasında toplanmaktadır.
+Davacı vekili dava dışı araç işleteninin sürücü Orhan aleyhine aracının hasara uğraması nedeni ile açtığı davada tazminata mahkum olduklarını ve davalının kusuru ile meydana gelen kaza sonucu ödemek zorunda kaldıkları tazminat için ....000,00.-TL'nin tahsilini talep etmesine göre ...'nın 111. maddesinde düzenlenen haklardan yararlanması doğaldır.
+Dosyada mevcut 09.03.2012 tarihli bilirkişi kurulu raporunda davalı hayvan tutucusunun olayda %75 oranında kusurlu olduğu, davacının sürücüsü olduğu araçta ....100,58.-TL tutarında hasar ve değer kaybı meydana geldiği, davalının
+
+kusur oranına tekabül eden zararın ....075,44.-TL olduğu bildirilmiştir. Bu durumda mahkemece, davalı tarafından yapılan ....500,00.-TL ödemenin toplam hasar miktarına göre yetersiz olmasına göre ibranamenin kısmi ödeme ve makbuz hükmünde kabul edilmesi ve sonucuna göre bir hüküm kurulması gerekirken yazılı olduğu biçimde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacı vekilinin ek kararı temyiz itirazının kabulü ile mahkemenin ....06.2012 gün 2011/209-223 sayılı ek kararının ortadan kaldırılmasına, (...) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine ........2013 gününde oybirliğiyle karar verildi.
