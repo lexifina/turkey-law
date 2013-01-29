@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Hukuk Dairesi",
+  "chamber_as_listed": "12. Hukuk Dairesi",
+  "esas_no": "2012/32028",
+  "karar_no": "2013/2551",
+  "decision_date": "2013-01-29",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=54954700",
+  "source_id": "54954700",
+  "source_sha256": "18eaa2b174923a546afd8cc19b62b1d754f33be883d889686f5e7474d1b096fc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:54954700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
