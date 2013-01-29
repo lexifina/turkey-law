@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2012/8306 E. , 2013/924 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+... ile Hazine ve ... aralarındaki tapu iptali ve tescil davasının kabulüne dair .... Sulh Hukuk Mahkemesi'nden verilen 14.02.2012 gün ve 10/114 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı, kazanmayı sağlayan zilyetlik hukuksal nedenine dayanarak adına kayıtlı 101 ada 8 parsel sayılı taşınmaz içinde kalan ve kadastro çalışmaları sırasında yol olarak tescil harici bırakılan taşınmazın 101 ada 8 parsele eklenerek adına tapuya tesciline karar verilmesini istemiştir.
+Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece; davanın kabulüne, Teknik Bilirkişi'nin 19.04.2011 havale tarihli ölçekli kroki ve raporunda yol olarak ve A harfi ile gösterilen 118,80 m2'lik kısmın iptali ile 101 ada 8 parsele ilave yoluyla tesciline karar verilmiştir.
+Hüküm; davalı Hazine vekili tarafından temyiz edilmiştir.
+Bilindiği üzere ve kural olarak, tespit öncesi nedenlere dayalı olarak açılan tescil davalarında, tespit dışı bırakılma tarihinden itibaren makul süre içerisinde dava açılmış ise, tespit dışı bırakılma tarihinden önceki zilyetliğin, kazanma bakımından nazara alınacağı kuşkusuzdur. Hukuk Genel Kurulu'nun 27.02.2002 gün, 2002/8-141 Esas, 2002/132 Karar sayılı hükmünde de belirtildiği gibi, tespit dışı bırakma tarihi, bitişik ya da komşu parsellere ilişkin kadastro tutanağının düzenlendiği tarihtir. Buna göre; somut olayda dava konusu taşınmaz, davacıya ait 101 ada 8 parsel sayılı taşınmaza ait kadastro tutanağına göre 25.06.2007 tarihinde yapılan kadastro çalışmaları sırasında paftasında yol niteliği ile bırakılmış olup; 3402 sayılı Kadastro Kanunu'nun 7/4. maddesine göre kadastro tutanağı düzenlenmeyen bu yerle ilgili olarak kadastroya tabi olması yolunda herhangi bir iddia vaki olmamış ve dava tarihi olan 19.07.2010 tarihine kadar geçen süre içerisinde hak arama yoluna başvurulmamıştır. Bu durumda davanın, makul sürede açılmadığı ve dava konusu taşınmazın paftasında yol olarak gösterildiği tarihten dava tarihine kadar 20 yıl geçmediği de dikkate alınarak davanın reddine karar verilmesi gerekirken, yazılı gerekçe ile tescil davasının kabulüne karar verilmiş olması doğru olmamıştır.
+Davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle Usul ve Kanuna aykırı görülen Yerel Mahkeme hükmünün 6100 sayılı HMK'nun Geçici 3. maddesi uyarınca uygulanacak olan 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA, HUMK'nun 440/III-2 bendi gereğince ilama karşı karar düzeltme yolunun kapalı bulunduğuna, 29.01.2013 tarihinde oybirliğiyle karar verildi.
