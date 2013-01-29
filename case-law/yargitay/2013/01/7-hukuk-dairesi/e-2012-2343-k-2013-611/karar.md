@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/2343 E. , 2013/611 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 121 ada 22 parsel sayılı 10.892,10 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı ..., tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu 121 ada 22 parsel sayılı taşınmazın miras payları oranında, davacının miras bırakanı olan tapu kayıt malikleri ..., ... ve.........'ın mirasçıları adına, taşınmazın geriye kalan bölümünün ise diğer tapu kayıt malikleri tarafından açılmış bir dava olmadığından davalı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece yazılı şekilde karar verilmesinde bir isabetsizlik bulunmadığından davalı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.01.2013 gününde oybirliği ile karar verildi.
