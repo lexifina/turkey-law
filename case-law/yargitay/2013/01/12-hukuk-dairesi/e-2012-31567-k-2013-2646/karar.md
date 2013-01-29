@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/31567 E. , 2013/2646 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 3. İcra Hukuk Mahkemesi
+TARİHİ : 28/11/2011
+NUMARASI : 2011/619-2011/1320
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 16.10.2012 tarih ve 2012/10677-29858 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili mahkemeye başvurarak, borçlu H. S..'ın iflas ettiğinden dolayı hakkındaki takip durdurulmuşsa da borçlunun iflasından sonra doğan alacakları için masaya dahil olmayan malvarlığı hakkında takip yapılabileceğini belirterek durdurma işleminin kaldırılmasını istemiştir. Mahkeme, malların iflas masasına dahil olacağını belirterek mahcuz malların muhafazası, haczi ve yeterli mal bulunmazsa tamamlama haczine ilişkin istemin reddine karar vermiş, temyiz üzerine de karar Dairemizce 16.10.2012 tarihinde onanmıştır.
+İcra İflas Kanunu’nun 193.maddesine göre; İflasın açılması borçlu aleyhindeki haciz yolu ile yapılan takiplerle, teminat gösterilmesine ilişkin takipleri durdurur. İflas kararının kesinleşmesi ile takipler düşer. İflasın tasfiyesi müddetince müflise karşı yukarıda belirtilen takiplerden hiçbiri yapılamaz. Fakat iflasın açılmasından sonra doğan alacaklar için müflisin iflas masası dışında kalmış olan malvarlığına karşı yeni takipler yapılabilir.
+Somut olayda, borçlu H. hakkında Beyoğlu 2. Ticaret Mahkemesi'nin 23.02.2000 tarih ve 1999/567 E., 2000/56 K.sayılı ilamıyla iflasına karar verilmiş, takibe konu bononun ise 26.02.2009 tanzim ve 30.08.2009 vadeli olduğu görülmektedir. Bu durumda mahkemece, takip dayanağı bonodan kaynaklanan alacağın iflas masasına dahil alacaklardan olup olmadığı yöntemince araştırılarak sonucuna göre bir karar vermek gerekirken yazılı şekilde hüküm tesisi isabetsiz olup hükmün bu nedenle bozulması gerekirken onandığı anlaşıldığından alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Alacaklının karar düzeltme talebinin kabulü ile Dairemizin 16.10.2012 tarih ve 2012/10677-29858 sayılı onama kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 29/01/2013 gününde oybirliğiyle karar verildi.
