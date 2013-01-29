@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/450 E. , 2013/581 K.
+
+"İçtihat Metni"
+Dairemizin önceki günlü iade kararı üzerine Tapu Sicil Müdürlüğü tarafından dava konusu 227 ada 1 parsel sayılı taşınmazın Kadastro Mahkemesinin 2009/22 Esas sayılı dosyasında davalı olduğu bildirilmesine rağmen anılan dosya gönderilmemiştir. Dava konusu 227 ada 1 parsel sayılı taşınmaza ilişkin olduğu bildirilen Kadastro Mahkemesinin 2009/22 Esas sayılı dava dosyasının derdest ise mahkemesinden, kesinleşerek Tapu Sicil Müdürülüğü'ne devredilmiş ise Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.01.2013 gününde oybirliği ile karar verildi.
