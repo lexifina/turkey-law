@@ -1,0 +1,15 @@
+21. Hukuk Dairesi 2012/6269 E. , 2013/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 66.500,00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde davalı vekilince duruşmalı temyiz edilmesi üzerine, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 29/01/2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ... geldi.Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tespit edildi.
+K A R A R
+
+1- Dosyadaki yazılara toplanan delillere ve dayandığı yasal gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Davacının,18.10.2007 tarihinde geçirdiği iş kazası sonucu % 40.2 oranın da işgöremezliğe uğradığı,olayda davacının % 30 oranında , davalı işverenliğin % 70 oranında kusurlu olduğu anlaşılmaktadır.
+B.K'nun 47. Maddesinde hakimin bedensel bütünlüğün bozulması halinde olayın özelliklerini göz önünde tutularak zarar görene adalete uygun bir miktar paranın manevi tazminat olarak ödenmesine karar vereceği öngörülmüştür. Bedensel bütünlük eş deyişle vücut bütünlüğü kavramının fizik bütünlük yanında ruhsal bütünlüğü ve sağlığı da kapsadığı tartışmasızdır. Olayın özelliklerinin neler olduğu 22.6.1966, 7/7 sayılı İçtihadı Birleştirme Kararında açıklanmıştır. Bunlar her olayda değişebilir. Bu nedenle hakiminin kararında bu özellikleri objektif ölçülere göre göstermesi gerekir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde davacı yararına hükmedilen 50.000.00-TL manevi tazminatın fazla takdir edildiği ortadadır.
+Mahkemece bu maddi ve hukuki olgular dikkate alınmadan yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmektedir.
+O halde,davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, davalı yararına takdir edilen 990,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde davalıya iadesine, 29.01.2013 günü oybirliğiyle karar verildi.
