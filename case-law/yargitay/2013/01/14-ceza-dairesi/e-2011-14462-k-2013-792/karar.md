@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/14462 E. , 2013/792 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit ve 6136 sayılı Kanuna Muhalefet suçlarından sanık ...'ın bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Kanuna Muhalefet suçlarından mahkûmiyetine dair ... 3. Ağır Ceza Mahkemesinden verilen 23.07.2008 gün ve 2008/66 Esas, 2008/212 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen hükmün incelenmesinde;
+Oluş ve kabule göre, sanığın mağdurenin hürriyetini kısıtlama eylemi cinsel amaç da taşıdığı halde, sanık hakkında TCK.nın 109/5. maddesinin uygulanması gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ve müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık hakkında 6136 sayılı Kanuna muhalefet suçundan verilen hükmün incelenmesine gelince;
+Oluşa uygun olarak sanığın işlediği kabul olunan ruhsatsız silah taşıma suçunun 6136 sayılı Kanunun 13/1. maddesinde öngörülen cezasının üst sınırı itibarıyla, 765 sayılı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık aslî ve ilaveli zamanaşımına tâbi olduğu, suç tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 29.01.2013 tarihinde oybirliğiyle karar verildi.
