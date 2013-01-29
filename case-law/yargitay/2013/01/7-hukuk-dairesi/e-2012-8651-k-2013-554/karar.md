@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/8651 E. , 2013/554 K.
+
+"İçtihat Metni"
+Mahkemece verilen davacının temyiz isteminin reddine dair 07.09.2012 tarih 2006/285 E, 2007/325 K sayılı ek kararın davacı tarafa tebliğ edildiğini gösteren belgeler dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ belgelerinin getirtilerek dosyaya konulması, aksi halde adı geçene mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun biçimde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.01.2013 gününde oybirliği ile karar verildi.
