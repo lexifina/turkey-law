@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/12479 E. , 2013/1483 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hileli iflas
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Sanığa isnat edilen suça ilişkin, ... İkitelli 100. Yıl mahallesinde bulunan Tekstilkent A3 blok no:... Esenler adresinde ticari faaliyet gösteren ... Tekstil Ticaret Sanayi Limited Şirketinin ... 4. Asliye Ticaret Mahkemesinde görülen davasında, 11/05/2007 tarih 2006/519 esas sayılı kararı ile şirketin iflasına karar verildiği, şirket yöneticisi olan sanık ...'den şirkete ait 2004-2007 yıllarına ait ticari defterlerinin bilirkişi incelemesi yapılmak üzere İflas dairesince atanan bilirkişiye tevdii edilip bilirkişi incelemesi sonucunda tanzim edilen raporda şirketin İcra İflas kanunun 311 maddesi gereğince , sanığın hileli iflas halinin bulunduğunun belirtilerek, eyleminin 5237 sayılı TCK.nun 161/1 maddesindeki suçu oluşturduğu sonucuna varılarak hüküm kurulmuş ise de ;
+Gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması açısından, sanığa ait şirketin muhasebe kayıt ve defterleri ile gerekli belgeleri üzerinde Ticaret, İcra İflas ve Ceza Hukuku alanın da uzman üç kişilik bilirkişi kurulu aracılıyla inceleme yaptırılarak; TCK’nun 161,162 maddelerinde sayılan eylem ve işlemlerin bulunup bulunmadığı duraksamaya yer vermeyecek şekilde saptanmadan ,şirketin iflası ile ilgili ... 2. İflas Müdürlüğünün 2007/11 sayılı dosyasında mevcut bilirkişi rapora dayanılarak eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA,29.01.2013 gününde oybirliğiyle karar verildi.
