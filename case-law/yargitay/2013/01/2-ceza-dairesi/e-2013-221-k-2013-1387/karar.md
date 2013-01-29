@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2013/221 E. , 2013/1387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Danık Aziz ...’un hırsızlık suçundan mahkûmiyetine ilişkin Ankara Asliye Ceza Mahkemesinin 28.04.2009 tarih 2007/829 esas sayılı kararının, sanık tarafından temyizi üzerine, Dairemizce yapılan temyiz incelemesi sonunda; 20.11.2012 gün, 11071–46348 sayılı ilam ile hükmün onanmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 05.01.2012 gün, 2009/275160 sayılı, sanığın özel daire incelemesinden önce ölmüş olmasından dolayı hakkındaki davanın düşürülmesine karar verilmesi gerektiğine ilişkin itirazı üzerine, 05.07.2012 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6352 Sayılı Yasanın 99. maddesi ile 5271 Sayılı Ceza Muhakemesi Kanununun 308. maddesine eklenen 2. ve 3.fıkralar uyarınca yapılan incelemede;
+Sanık ...’un UYAP ortamından temin edilen nüfus kaydına göre hükümden sonra fakat dairemizin onama kararından önce 17.06.2011 tarihinde ölmüş olduğundan hakkındaki davanın düşürülmesine karar verilmemiş olması yasaya aykırı olduğundan; Yargıtay Cumhuriyet Başsavcılığının buna ilişkin itirazının KABULÜNE,
+UYAP ortamından temin edilen nüfus kaydına göre sanık ... ...'un hükümden sonra 17.06.2011 tarihinde öldüğü anlaşılmakla; sanık hakkında kamu davasının 5237 Sayılı TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması nedeniyle hükmün, 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden sanık ... ... hakkındaki kamu davasının 5237 sayılı TCK.nun 64. ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 29.01.2013 gününde oybirliğiyle karar verildi.
