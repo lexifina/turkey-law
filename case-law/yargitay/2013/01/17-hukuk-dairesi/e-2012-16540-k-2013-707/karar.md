@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2012/16540 E. , 2013/707 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+.
+
+Taraflar arasındaki ihtiyati haciz kararına itiraz davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde ihtiyati hacze itiraz eden davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalı borçlu ......Şti.'nin alacaklılarından mal kaçırmak amacıyla davalı ...'e ........2011 tanzim ........2012 vadeli 300.000,00 TL senetle muvazaalı olarak borçlandığını, davalı ...'ün muvazaalı borç senedine istinaden davalı borçlu hakkında ... ....... Müdürlüğünün 2012/3746 sayılı dosyasıyla; taraflar arasındaki protokol gereğince de ... ....... müdürlüğünün 2012/6176 sayılı dosyasıyla takip yaptığını ve alacaklarını tahsil ettiğini, davalıların ortak olduğunu belirterek davalılar arasındaki muvazaalı ... takiplerine ilişkin tasarrufların iptaline, tahsil edilen paradan müvekkilinin alacağının istirdatına, davalı ... tarafından tahsil edilen para .... Bankası ....Şubesinde bulunduğundan davalının bu banka hesapları üzerine ihtiyati tedbir konulmasına karar verilmesini talep etmiştir.
+Davalı ... vekili, müvekkili ile davalı borçlunun ........2011 tarihli protokol gereği ortaklık sözleşmesi yaptıklarını, borçlu hakkındaki ... takiplerinin bu sözleşmeden doğan alacaklarına ilişkin olup muvazaalı olmadığını, aciz belgesi sunulmadığını, ihtiyati tedbir kararını kabul etmediklerini, İİK 281/... madde gereğince teminat karşılığı ihtiyati haciz kararı verilebileceğini,
+.
+taraflara tebligat çıkarılmadan, teminat alınmadan ve talep dışına çıkılarak ihtiyati haciz kararı verilmiş olmasının yasaya aykırı olduğunu belirterek davanın reddini, ........2012 tarihli ara karar ile müvekkilinin ..... ..... hesabına konulan ihtiyati haciz kararının kaldırılmasını savunmuştur.
+Davalı borçlu savunma yapmamıştır.
+Mahkemece, dosya üzerinden yapılan incelemede; 2004 sayılı ... İflas Kanununun 281/.... maddesinde tasarrufun iptali davalarına özgü özel bir ihtiyati haciz düzenlemesinin yer aldığı, bu maddeye göre hakimin iptale tabi tasarrufun konusu olan mallar hakkında alacaklının talebi üzerine ihtiyati haciz kararı verebileceği, teminatın lüzum ve miktarının mahkemece takdir ve tayin olunacağı, davacının ihtiyati tedbir talebinden kastının bu dava türüne özgü ihtiyati haciz talebi olduğu, davada maddi vakıaları ileri sürmek taraflara; hukuki tavsifin hakime ait olduğu, teminata lüzum olup olmadığı serbestçe değerlendirilmesi mümkün bulunduğundan ve mahkemece de teminat alınmasına yerolmadığı takdir edildiğinden bu yöndeki itirazın da hukuki dayanaktan yoksun olduğu, muterizin ihtiyati hacze itiraz talebi usul ve yasaya uygun olmadığı gerekçesiyle ihtiyati haciz kararının kaldırılması isteminin reddine karar verilmiş; hüküm, ihtiyati hacze itiraz eden davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz eden davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı ...,... TL kalan onama harcının temyiz eden ihtiyati hacze itiraz eden davalı ...'den alınmasına ....01.2013 gününde oybirliğiyle karar verildi.
+.
