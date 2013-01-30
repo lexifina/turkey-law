@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/22371 E. , 2013/1555 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek düzenleme suçundan sanık ...'ın, 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair ... 2. Sulh Ceza Mahkemesinin 07/02/2012 tarihli ve 2010/501 esas, 2012/136 sayılı kararına yönelik itirazın reddine ilişkin ... 1. Asliye Ceza Mahkemesinin 21/03/2012 tarihli ve 2012/58 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 29/11/2012 gün ve 2012/17412/67458 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14/12/2012 gün ve 2012/303851 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, dosya kapsamına göre de, sanığın çek hesabı sahibi imaj ... Stüdyo Tanıtım Bilişim San. ve Tic. Ltd. Şti.'ni temsile yetkili kişi olduğu nazara alındığında, sanık hakkında değil, tüzel kişilik hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilmesi gerektiği gözetilmeden, itirazın bu yönden kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... 1. Asliye Ceza Mahkemesince itiraz üzerine verilen 21.03.2012 gün ve 2012/58 D. İş. sayılı kararın CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahkemesince yerine getirilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 30.01.2013 gününde oybirliğiyle karar verildi.
