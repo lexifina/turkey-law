@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14694 E. , 2013/851 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit ve mesken masuniyetini ihlal suçlarından sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 3. Asliye Ceza Mahkemesinden verilen 09.02.2007 gün ve 2004/743 Esas, 2007/55 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat edilen hürriyeti tahdit ve mesken masuniyetini ihlal suçlarının 765 sayılı TCK.nın 179/1 ve 193/2. maddelerinde öngörülen cezalarının üst sınırları itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi oldukları, suç tarihi olan 22.06.2004’den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 30.01.2013 tarihinde oybirliğiyle karar verildi.
