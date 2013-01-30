@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/2018 E. , 2013/727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : TCK.nun 86/1, 86/3-e, 87/1-d-son, 29, 62, 51/1-2-3, 58/6, 54 maddeleri uyarınca 2 yıl 1 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, yasal savunma koşullarının oluştuğuna, sair nedenlere yönelen, katılan vekilinin suç niteliğine, tahrik bulunmadığına, sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 83. maddesi ile elektrik hırsızlığı suçunun karşılıksız yararlanma suçu kapsamına alındığı, aynı Yasanın geçici 2. maddesi ile kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde zararın tamamen tahsil edilmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kalkacağının düzenlendiği, sanık hakkında elektrik hırsızlığı suçundan Sultanhisar Asliye Ceza Mahkemesinin 2003/51-245 sayılı kararı ile verilen ağır para cezasının TCK.nun 58. maddesinin uygulamasına esas alındığı, ilgili kararda sanığın soruşturma aşamasında zararı karşıladığının belirtildiği anlaşılmakla , tekerrüre ilişkin bendin hüküm fıkrasından çıkartılmasına karar verilmek suretiyle CMUK.nun 322. maddesi ile tanınan yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 30/01/2013 gününde oybirliği ile karar verildi.
