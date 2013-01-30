@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/6233 E. , 2013/815 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ..'un yapılan yargılaması sonunda; atılı suçtan beraatine dair ,,, Sulh Ceza Mahkemesinden verilen 09.05.2011 gün ve 2011/31 Esas, 2011/89 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriği ve oluşa göre, mağdurenin arkadaşı olan tanık Semanur ile birlikte barındıkları yetiştirme yurdundan ayrılarak Semanur'un annesi olan sanığın evine gelip bir gece kaldıklarının ve bu süre içinde sanık tarafından ilgili kurum haberdar edilmeden çocuk yaştaki mağdurenin alıkonulduğunun ileri sürülmesi karşısında iddia, savunma ve deliller ile tüm dosya kapsamı birlikte değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken dava konusu olmayan öz kızı Semanur'un alıkonulmasının suç olmayacağından bahisle dosya kapsamına uygun düşmeyen ve yeterli olmayan gerekçeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.01.2013 tarihinde oybirliğiyle karar verildi.
