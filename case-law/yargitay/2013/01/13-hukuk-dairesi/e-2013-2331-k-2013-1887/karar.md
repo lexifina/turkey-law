@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2013/2331 E. , 2013/1887 K.
+
+"İçtihat Metni"
+
+... vekili Avukat... ile 1-... vekili Avukat ... 2-... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 6.5.2011 gün ve 663-364 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Dosyanın incelenmesinde, davalılardan ... gerekçeli kararın tebliğ edildiğine dair herhangi bir bilgi ve belgenin bulunmadığı anlaşılmakta olup, gerekçeli karar adı geçen davalıya tebliğ edilmiş ise buna dair belgenin temin edilerek, tebliğ edilmemiş ise Tebligat Yasası hükümlerine uygun olarak tebliğ edildikten ve cevap süresi beklenildikten sonra iadesi için dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+Ayrıca dava konusu uyuşmazlık, konut finansmanı sistemi kredi sözleşmesinden kaynaklanan itirazın iptali davasıdır. 492 sayılı kanunun değişik 123/son maddesinde yargı harçlarından istisna olan işlemler açıklanmış olup, dava konusu uyuşmazlığın ödenmesi gereken yargı harçlarının istisna kapsamına girmediği açıktır. (Yargıtay Hukuk Genel Kurulu'nun 6.10.2010 gün, 2010/12-443 E, 2010/471 K sayılı kararı) 4603 sayılı kanunun 4. maddesindeki "bu kanun çerçevesinde yapılacak işlemler ve bu işlemlere ilişkin olarak düzenlenecek kağıtlar her türlü vergi, resim ve harçtan müstesnadır" düzenlemesi açıkça yargı işlemlerini kapsamamaktadır. Açıklanan nedenlerle, temyiz eden davacı banka tarafından peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmadığından, 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.I.B. kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarınca işlem yapılmak üzere dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle gereği gibi işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE,30.1.2013 gününde oybirliğiyle karar verildi.
