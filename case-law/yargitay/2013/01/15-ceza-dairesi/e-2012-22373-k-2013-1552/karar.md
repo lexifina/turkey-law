@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/22373 E. , 2013/1552 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62 ve 52.maddeleri uyarınca 2.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair ... 4.Asliye Ceza Mahkemesinin 15/02/2010 tarihli ve 2008/636 esas, 2010/58 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 03/12/2012 gün ve 2012/17647/68089 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14/12/2012 gün ve 2012/303871 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanığın annesi ...'ın 28/11/2008 tarihinde dosyaya sunmuş olduğu dilekçesinde, sanığın ... Ruh ve Sinir Hastalıkları Hastanesine tedavi gördüğünü beyan etmiş olması karşısında, 5237 sayılı Türk Ceza Kanunu'nun 32/1-2.maddesi kapsamında, işlediği fiilin hukuki anlam ve sonuçlarını algılama veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin (önemli derecede) azalmış olup olmadığı hususunda bir rapor alınmadan, eksik incelemeye dayalı karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... 4.Asliye Ceza Mahkemesinden verilen 15.02.2010 gün ve 2008/636 esas 2010/58 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 30.01.2013 gününde oybirliğiyle karar verildi.
