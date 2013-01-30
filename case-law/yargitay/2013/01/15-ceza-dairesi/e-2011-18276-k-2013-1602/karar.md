@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/18276 E. , 2013/1602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın olay tarihinde bul karoyu al parayı denilen oyunu oynattığı, müştekiyi ismi belirlenemeyen bir şahsın oyunun oynandığı yere yönlendirdiği, sanıkla işbirliği içerisinde olan kişilerin müştekiyi teşvik amacıyla belirli miktarlarda para koydukları ve karo kağıdını bularak para kazandıkları, bu şekilde müştekininde oyunu oynamasını sağladıkları ancak müştekinin oyunda sanığın hileli hareketleri sonucu 500 TL kaybettiği anlaşılmakla dolandırıcılık suçunun işlendiğine dair mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Diğer temyiz itirazlarının reddine ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan ''5237 sayılı TCK'nın 157/1, 62, 52/2 maddeleri gereğince sonuç olarak verilen 304 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere 6080 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine "5237 sayılı TCK'nın 157/1 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 62. maddesi gereğince cezasından 1/6 oranında indirim yapılarak sanığın 4 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2 maddeleri gereğince verilen 4 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere sonuç olarak 80.00 TL adli para cezası ile cezalandırılmasına", yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.01.2013 tarihinde oybirliğiyle karar verildi.
