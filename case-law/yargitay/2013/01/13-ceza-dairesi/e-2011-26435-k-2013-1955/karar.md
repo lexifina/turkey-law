@@ -1,0 +1,23 @@
+13. Ceza Dairesi 2011/26435 E. , 2013/1955 K.
+BİLİŞİM SİSTEMİ KULLANMAK SURETİYLE HIRSIZLIK
+KONTÖR HIRSIZLIĞI
+BİLGİ VE RIZA DIŞINDA KONTÖR TRANSFERİ
+
+TÜRK CEZA KANUNU (TCK) (5237) Madde 142
+
+TÜRK CEZA KANUNU (TCK) (5237) Madde 243
+
+TÜRK CEZA KANUNU (TCK) (5237) Madde 244
+
+"İçtihat Metni"Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suç tarihinde sanığın internet üzerinden girdiği şifre ile müştekinin GSM numarasından başka bir GSM numarasına, oradan da yine şifre vasıtasıyla kendi numarasına müştekinin bilgisi ve rızası dışında kontör transferi yapma şeklinde gerçekleşen eyleminin TCK'nın 244/4. maddesindeki suçu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık H.. Ç..'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 30.01.2013 gününde oy çokluğu ile karar verildi.
+
+MUHALEFET ŞERHİ:
+Yargıtay Ceza Genel Kurulu’nun 17.11.2009 tarih ve 2009/11-193 esas ve 2009/268 karar sayılı kararında ayrıntısı ile açıklandığı üzere; “Veri” Avrupa Konseyi Siber Suç Sözleşmesinin 1. maddesinde “bir bilgisayar sisteminin belli bir işlevi yerine getirmesini sağlayan yazılımlar da dahil olmak üzere, bir bilgisayar sisteminde işlenmeye uygun nitelikteki her türlü bilgiyi ifade eder”, 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanunun tanımlar başlıklı 2. maddesinde ise “bilgisayar tarafından üzerinde işlem yapılabilen her türlü değeri” ifade eder şeklinde tanımlanmıştır.
+Bilişim alanında suçlar bölümünde yer alan TCK'nın 243 ve 244. maddeler ile bilişim sistemi ve sistemin işleyişine yönelik saldırıların önlenmesi amaçlanmış olup, sistemin soyut unsurlarına karşı işlenen zarar verici fiiller yaptırım altına alınmıştır.
+TCK'nın 244. maddenin 4. fıkrasında yer alan; “Yukarıdaki fıkralarda tanımlanan fiillerin işlenmesi suretiyle kişinin kendisinin veya başkasının yararına haksız bir çıkar sağlamasının başka bir suç oluşturmaması halinde…” biçimdeki ifadeden bu fıkradaki düzenlemenin tali norm niteliğinde olduğu anlaşılmaktadır. Buna göre, bilişim sistemleri aracılığıyla haksız çıkar sağlanmış olması halinde öncelikle Yasada düzenlenmiş olan bilişim sistemlerinin kullanılması suretiyle işlenebilen diğer suçların oluşup oluşmadığı değerlendirilmeli, şayet gerçekleştirilen eylem bu suçlardan hiçbirisinin tanımına uygun değilse, o zaman 244. maddenin 4. fıkrası hükmü uyarınca uygulama yapılmalıdır.
+Somut olay değerlendirildiğinde; sanığın suç tarihi olan 04/09/2007 tarihinde satın aldığı 100'lük Turkcell kontörünü kendisine ait 0536 392 .. .. nolu telefonuna yüklediği, aynı gün bir internet kafeden şikayetçinin süper şifresini öğrenerek bu şifreyi girmek suretiyle şikayetçiye ait 100 kontörden 70 kontörü önce A.. Ç.. adına kayıtlı 0536 367 .. .. nolu telefona gönderdiği, A.. Ç..'in haberi olmaksızın aldığı süper şifreyi kullanarak O’na gönderdiği 70 kontörü bu kez de kendi adına kayıtlı ve kendisinin kullandığı 0536 975 .. .. nolu hatta gönderdiği, bu işlem sırasında 2 kontör transfer ücreti kesilerek 68 kontörün kendi hattına transfer olduğu, şikayetçiye ait telefon hattına Turkcell tarafından 0536 367 .. .. numaralı telefona kontör transferi yapıldığına dair mesaj gelmesi üzerine kontör transferi yapılan telefonun kime ait olduğunu 2222 nolu servisten mesaj ile öğrendiği şeklinde gerçekleşen eylemdeki sanığın kastı; mağdura ait bulunan, ekonomik değeri ve doğrudan parasal karşılığı olan kontörü bilişim sistemini kullanmak suretiyle kendi telefon numarasına geçirmek suretiyle katılanın rızasına aykırı olarak malvarlığında azalmaya neden olmaya; başka bir anlatımla varolan veriyi başka bir yere göndermekten ziyade, bu verinin temsil ettiği ve parasal değer ifade eden 70 adet kontörü alarak mal edinmeye yönelik olduğu açıktır.
+Yukarıda açıklanan nedenlerle somut olayda 5237 sayılı TCY'nın 142/2-e maddesinde düzenlenmiş bulunan “bilişim sistemi kullanılmak suretiyle hırsızlık” suçunun gerçekleşmesi nedeniyle yerel mahkemenin uygulamasının usul ve yasaya uygun olduğundan hükmün onanmasına karar verilmesi gerektiği görüşünde olduğumuzdan sayın çoğunluk görüşüne katılmıyoruz. 30.01.2013
