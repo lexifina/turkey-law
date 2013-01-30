@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2012/9581 E. , 2013/1334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı ve davacı tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde 01.08.2005 başlangıç tarihli kira sözleşmesine istinaden kira alacağı talebinde bulunmuştur. Davalı yasal süresi içerisinde verdiği cevap dilekçesinde, taraflar arasında geçerli olan sözleşmenin davacının dayandığı sözleşme değil, 01.10.2005 tarihli kira sözleşmesi olduğunu, kira borcunun bulunmadığını, ayrıca kira sözleşmesinde, Ticaret odasının hakemliğinin kararlaştırıldığını, davacının bu hususu nazara almadığını belirterek davanın reddini savunmuştur.
+Gerek davacının dayandığı 01.08.2005 tarihli sözleşmenin 11. maddesinde, gerekse de davalının dayandığı 01.10.2005 başlangıç tarihli kira sözleşmesinin 7. maddesinde ihtilaf halinde Ticaret Odasından ve Esnaf Odasından 2 şer kişinin hakemliğine başvurulacağı kararlaştırılmıştır. Davalı tarafından yasal süresi içerisinde verilen cevap dilekçesinde, taraflar arasındaki ihtilaflarda hakeme başvurulacağı hususunu bildirerek itirazda bulunmuştur. Öncelikle Kira sözleşmesindeki tahkime ilişkin hüküm ve davalının bu yöndeki itirazının 1086 Sayılı HMUK'un 516 vd. maddeleri ve 6100 Sayılı HMK'nun 412 v.d maddeleri çerçevesinde değerlendirilmesi gerekirken, davalının bu yöndeki ilk itirazları değerlendirilmeden davanın esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda yazılı nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davacı ve davalının sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 30.01.2013 tarihinde oybirliğiyle karar verildi.
