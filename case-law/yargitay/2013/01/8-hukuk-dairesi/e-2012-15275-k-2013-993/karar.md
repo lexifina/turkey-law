@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/15275 E. , 2013/993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Davacılar tarafından davalı Hazine aleyhine açılan tapu iptali ve tescil davası sonunda ... Asliye Hukuk Mahkemesi'nin 23.06.1998 tarih 1983/142 Esas, 1998/66 Karar sayılı kararıyla HUMK'nun 409. madesine göre davanın açılmamış sayılmasına karar verilmiştir.
+1-Mahkemenin 25.12.1984 tarihinden sonra 05.03.1985 ile 11.06.1985 tarihleri arasındaki (5. Sayfa olarak numaralandığı anlaşılan), 10.05.1988 tarihini takip eden 16.06.1988 ile 12.09.1989 tarihleri arasındaki (13 ve 14. sayfalar olarak numaralandığı tespit edilen) ve 20.05.1997 tarihli yargılama tutanağı sonrasında yapılan yargılama ile ilgili yargılama tutanakları, davacılar vekilinin 23.01.1989 tarihli dosyanın yenilenmesi talebini içerir dilekçesi ile Mahkeme kararının taraflara tebliğine ilişkin tebligat parçaları dosya arasında bulunmamaktadır. Anılan tarihlere ilişkin yargılama tutanaklarının, yenileme dilekçesinin (varsa diğer yenileme dilekçeleri) ve kararın taraflara tebliğine ilişkin tebligat parçalarının bulundukları yerlerden getirtilerek, bulunamadıkları taktirde mümkün olduğunca taraflardan temin edilerek (bu hususta 4473 sayılı Yasa'nın gözönünde tutulması) dosya arasına konulması, söz konusu oturumlara ilişkin resmi belge niteliğindeki Mahkeme tutanaklarının dosyasında bulunmama sebebinin açıklanması ve gerekirse ilgililer hakkında Cumhuriyet Savcılığı'na suç duyurusunda bulunulması,
+2-Hükmün, davalı Hazine'ye tebliğine ilişkin tebligat parçasının temin edilememesi halinde, 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi,
+3-... vekili Av. ...'e ait vekaletname dosya arasında bulunmadığından anılan vekile ait vekaletnamenin temin edilerek dosya arasına konulması, tüm bu noksanlıkların Hakim nezaretinde ikmalinin sağlanmasına, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 31.01.2013 tarihinde oybirliğiyle karar verildi.
