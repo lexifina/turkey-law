@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2011/14834 E. , 2013/960 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bilecik Asliye Ceza Mahkemesinden verilen 07.02.2008 gün ve 2007/251 Esas, 2008/59 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Resmi bir kurumda doğup doğmadığı dosya kapsamından anlaşılmayan mağdurenin kayden 30.11.1991 doğumlu olup suç tarihi itibarıyla 14 yıl 10 ay 26 günlük olup soruşturma evresinde kimseden şikâyetçi olmadığını beyan etmesi ve dosya içeriği karşısında, suçun oluşumuna etkisi nazara alınarak öncelikle resmi bir kurumda doğup doğmadığının araştırılıp doğmadığının tespit edilmesi halinde yaş tespitine esas olacak şekilde kemik grafileri çektirilip tam teşekküllü bir hastaneden içinde radyoloji uzmanının da bulunduğu sağlık kurulundan rapor alınması, duraksama halinde Adli Tıp Kurumundan görüş alınarak mağdurenin gerçek yaşının bilimsel şekilde saptanmasından sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 31.01.2013 tarihinde oybirliğiyle karar verildi.
