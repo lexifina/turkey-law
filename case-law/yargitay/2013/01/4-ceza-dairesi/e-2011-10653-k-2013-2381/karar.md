@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2011/10653 E. , 2013/2381 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Ticari sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre; sanıklar ... ve ...'in, çalıştıkları firmanın zaman içinde oluşturduğu müşteri bilgi ve bağlantılarını rakip firmaya verme, firmanın müşterilerine yaptığı fiyat tekliflerini eş zamanlı olarak rakip firmaya bildirip aynı müşterilere rakip firmanın aynı ürüne ilişkin daha düşük fiyat teklifinde bulunmalarına olanak sağlama ve ücretli olarak üçüncü kişi veya firma yetkililerinin eğitiminde kullandığı özel kitapçığın rakip firmaya verilmesi eylemlerinin, TCK'nın 239/1. maddesi kapsamında ticari sır veya müşteri sırrı niteliğindeki bilgi ve belgelerin açıklanması suçunu oluşturduğuna ilişkin yerel mahkemenin kabulü yerinde görülerek yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Dairemizce de benimsenen YCGK'nın 03.02.2009 gün ve 08/250-09/13 sayılı kararında belirtildiği üzere, 5271 sayılı CMK'nın 231/6-c maddesindeki zarar kavramının yalnız basit bir araştırma ile belirlenebilecek maddi, somut ve belirlenebilir nitelikteki zararı kapsaması ve sanıklara yükletilen ticari sır niteliğindeki bilgi ve belgelerin açıklanması suçundan dolayı dosyaya yansımış ve kanıtlanmış maddi nitelikte bir zararın oluşmaması karşısında, CMK’nın 231/6. maddesi uyarınca, sanıkların kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyecekleri hususunda bir değerlendirme yapılıp, sonucuna göre hükmün açıklanmasının geri bırakılmasıyla ilgili bir karar verilmesi gerektiği gözetilmeden, "sanığın suçtan kaynaklanan katılanın zararını tamamen gidermediği" biçiminde yasal ve yeterli olmayan gerekçeyle, CMK’nın 231/5. maddesinin uygulanmamasına karar verilmesi,
+Yasaya aykırı, sanıklar ... ve ... müdafilerinin ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 31.01.2013 tarihinde oybirliğiyle karar verildi.
