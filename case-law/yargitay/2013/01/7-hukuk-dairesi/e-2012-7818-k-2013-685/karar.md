@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7818 E. , 2013/685 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 915 parsel sayılı 307.750 m2 yüzölçümündeki taşınmaz tapu kaydına, vergi kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ....... ve paydaşları adına tespit edilmiştir. Davacı ... tapu kaydı miktar fazlasının adına tescili istemiyle dava açmış, yargılama sırasında ayrı tapu kaydına da dayanmıştır. Mahkemece davanın reddine, dava konusu 915 parsel sayılı taşınmazın tespit gibi davalı ..... ve paydaşları adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.01.2013 gününde oybirliği ile karar verildi.
