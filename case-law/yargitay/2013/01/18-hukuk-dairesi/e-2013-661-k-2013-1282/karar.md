@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2013/661 E. , 2013/1282 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+
+Y A R G I T A Y K A R A R I
+
+Dava, kira sözleşmesinin feshinin haklı olduğunun tespiti istemine ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay ....Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek ....Hukuk Dairesine gönderilmesine, 31.01.2013 gününde oybirliğiyle karar verildi.
