@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/6851 E. , 2013/698 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 22.01.2013 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosyadaki belgeler incelendi. Gereği görüşüldü;
+Dava, davalılar tarafından yapılan ağaçlandırma ve yeşil alan çalışmaları sırasında davacının tesislerine hasar verildiği iddiasına dayalı tazminat istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; kararı, davalılar temyiz etmişlerdir.
+Davacı vekili tarafından dosya temyiz aşamasında iken sunulan 17.01.2013 tarihli dilekçede, dava konusu alacak hakkında davalı ................ ile davacı arasında protokol imzalanarak sulh olunduğu ve ekte sunulan porotokol ve dekont gereği davalılardan .................. tarafından ödeme yapıldığı belirtilmiştir. Şu durumda davacı vekilinin sunduğu 17.01.2013 tarihli dilekçe ile ekindeki sulh protokolü ve dekont uyarınca mahkemenin değerlendirme yapıp sonucuna göre karar vermesi gerekmektedir. Bu bağlamda kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA, bozma nedenine göre davalıların sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, duruşmaya gelen olmadığından vekalet ücreti takdirine yer olmadığına, peşin alınan temyiz harçlarının istek halinde davalılara iadesine, 31.01.2013 gününde oybirliği ile karar verildi.
