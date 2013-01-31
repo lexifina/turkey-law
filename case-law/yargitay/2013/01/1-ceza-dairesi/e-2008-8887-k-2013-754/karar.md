@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2008/8887 E. , 2013/754 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten Yaralama, 6136 Sayılı Kanuna Muhalefet
+
+TÜRK MİLLETİ ADINA
+1) Sanık hakkında 6136 sayılı yasaya muhalefet suçu yönünden, 5237 sayılı TCK.nun 53. maddesinin uygulanmasına karar verilmemiş ise de, bu husus mahkumiyetin yasal sonucu olup infaz aşamasında dikkate alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, bozma sebebi saklı kalmak kaydıyla oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve bozma nedenleri dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin 6136 sayılı yasaya muhalefet suçu yönünden sübuta, kasten yaralama suçu yönünden suçun unsurlarının oluşmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+A-) Sanık hakkında 6136 sayılı yasaya muhalefet suçundan verilen hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B-) Sanık hakkında mağdura yönelik kasten yaralama suçundan verilen hükme yönelik yapılan incelemede; oluşa ve dosya kapsamına göre, olay günü sanık ile mağdurun birlikte alkol aldıkları sırada sanığın mağdurdan borç para istediği, mağdurun da "kızını ver çalıştırayım" demesi üzerine, sanığın sinirlenerek üzerinde bulunan kurusıkıdan çevrilme tabancası ile yakın mesafeden iki kere ateş etmesi üzerine mağdurda, sol köprücük kemiği üzerinden girip çıkış deliği oluşturmayan ateşli silah mermi çekirdeği isabeti ile göğüs içi kanamaya, akciğer yaralanmasına, köprücük kemiğinde 3. derece kırığa ve hemopnömotoraksa neden olan yaralanma meydana getirildiği, mağdurun yaralanması nedeniyle hayati tehlike geçirdiği olayda; kullanılan silahın niteliği, hedef alınan vücut bölgesi ve meydana gelen harabiyetler dikkate alındığında, sanığın ortaya çıkan kastının öldürmeye yönelik olduğu ve bu nedenle öldürmeye teşebbüs suçundan cezalandırılmasına karar verilmesi gerekirken yazılı şekilde suç niteliğinde hataya düşülerek yaralama suçundan hüküm kurulması,
+Kabule göre de;
+Kasten yaralama suçundan kurulan hükümde, ceza tertip sırasına göre, 5237 sayılı TCK.nun 86/3-e maddesinden sonra 87/1-d maddesi gereğince bir kat artırım yapılmadan, 87/l-son uyarınca doğrudan doğruya artırım yapılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), CMUK.nun 326/son maddesi uyarınca sanığın ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına 31.01.2013 gününde oybirliği ile karar verildi.
