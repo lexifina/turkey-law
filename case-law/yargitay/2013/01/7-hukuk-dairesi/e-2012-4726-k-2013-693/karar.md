@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/4726 E. , 2013/693 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 22.01.2013 günü belirlenen saatte temyiz eden davalı asil ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, adi ortaklıktan kaynaklanan alacak istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı davacı ve davalı temyiz etmişlerdir.
+iddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, 13.Hukuk Dairesinin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan, peşin alınan harcın mahsubu ile geriye kalan 3.715,29 TL harcın davalıdan alınmasına, Yargıtay duruşmasına vekiller gelmediğinden duruşma vekalet ücreti takdirine yer olmadığına, 31.01.2013 gününde oybirliği ile karar verildi.
