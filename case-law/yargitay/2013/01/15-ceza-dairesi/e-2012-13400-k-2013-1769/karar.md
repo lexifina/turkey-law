@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2012/13400 E. , 2013/1769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, basit yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur.Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın trafikte kızdığı katılanın aracını durdurduktan sonra sol ön camını yumruk ile kırıp sanığın sol yanağına yumruk ile vurmak şeklinde gerçekleşen eylemlerinde mala zarar verme ve kasten yaralama suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Sanık hakkında mala zarar verme suçuna yönelik kurulan hükmün temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+Hükmedilen gün adli para cezasının adli para cezasına çevrilmesi sırasında uygulama maddesinin karar yerinde gösterilmemesi suretiyle CMK'nın 232/6.maddesine muhalefet edilmesi ile sanık hakkında mala zarar verme suçundan hüküm kurulurken uygulama maddesi olarak TCK'nun 151/1 maddesi yerine sehven TCK'nun 86/2 yazılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 Sayılı CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın CMUK’nın 322.maddesine göre düzeltilmesi mümkün bulunduğundan, hükümdeki "günlüğü" ibaresinden önce gelmek üzere "TCK'nın 52/2. maddesi gereğince" ve mala zarar verme suçundan sabit olan eylemine uyan cümlesinden sonra gelen “TCK'nın 86/2” ibaresinin çıkarılarak yerine “TCK'nın 151/1” ibaresi eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık hakkında kasten yaralama suçuna ilişkin kurulan hükmün temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve katılanın dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilmeden, katılanın zararını gidermediği şeklindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, 31.01.2013 gününde oybirliğiyle karar verildi.
