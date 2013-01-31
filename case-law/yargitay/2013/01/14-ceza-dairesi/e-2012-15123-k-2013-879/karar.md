@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15123 E. , 2013/879 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 6. Sulh Ceza Mahkemesinden verilen 28.09.2010 gün ve 2010/1206 Esas, 2010/1378 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hüküm O Yer Cumhuriyet Savcısı tarafından temyiz edilmiş ise de temyiz dilekçesinde hakim havalesi ve Yazı İşleri Müdürünün de imzasının bulunmaması karşısında, temyiz kayıtlarının tetkiki ile söz konusu temyize ilişkin bir kaydın olup olmadığı hususunun bir tutanakla belirlenmesinden sonra iade edilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 31.01.2013 tarihinde oybirliğiyle karar verildi.
