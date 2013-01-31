@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2012/22675 E. , 2013/1969 K.
+
+"İçtihat Metni"
+
+... vekili Avukat ... ile ...vekili Avukat ... aralarındaki alacak davası hakkında... 6.Tüketici Mahkemesinden verilen 20.6.2012 gün ve 43-802 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, davalı tarafından kendisi aleyhine başlatılan icra takibinden dolayı davalıya borçlu olmadığının tespiti ile fazla tahsil miktarın şimdilik 5.000TL’sinin faiziyle birlikte tahsili için istemde bulunmuş, davalı, takip dosyasının infaz edildiğini, davacının halen 467,51TL borcunun bulunduğunu savunmuş, mahkemece 20.6.2012 tarihli kararla davanın kısmen kabulüne, davacının takip dosyasındaki borçtan dolayı borçlu olmadığının tespitine, fazla tahsil edilen 131,81TL’nin davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2012 tarihinden itibaren 1.690 TL’ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.690 TL’yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalı tarafın temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 31.1.2013 gününde oybirliğiyle karar verildi.
