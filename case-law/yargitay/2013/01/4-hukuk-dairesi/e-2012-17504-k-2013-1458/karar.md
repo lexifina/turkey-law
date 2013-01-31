@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/17504 E. , 2013/1458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/11/2011 gününde verilen dilekçe ile haksız eyleme dayalı maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; dava şartı yokluğu nedeniyle davanın usulden reddine dair verilen 12/04/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+
+Dava, haksız eyleme dayalı maddi tazminat istemine ilişkindir. Mahkemece, dava şartı yokluğu nedeniyle davanın reddine karar verilmiş, hüküm; davacı tarafından temyiz edilmiştir.
+Davalı ... bir kamu tüzel kişiliği olup kural olarak, işlem ve eylemleri kamusal nitelik taşır. Dava konusu olayda, davalı ...'ne husumet yöneltilerek, yasa ile verilmiş kamu görevini yerine getirmediği ileri sürülmüştür. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdarenin hizmet kusurundan doğan zararlardan dolayı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince ilgili idareye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Yerel mahkemece açıklanan olgular gözetilerek, davalı ... yönünden yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 31/01/2013 gününde oybirliğiyle karar verildi.
