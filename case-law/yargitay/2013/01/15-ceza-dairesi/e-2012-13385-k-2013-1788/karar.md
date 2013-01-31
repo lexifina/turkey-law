@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2012/13385 E. , 2013/1788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü; Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların olay gecesi ...'nun kız arkadaşına laf attıkları iddiasıyla başlayan kavgada ... Adli Tıp Şube Müdürlüğünden alınan adli muayene raporundan anlaşıldığı üzere ...'nu basit tıbbi müdahale ile giderilebilir şekilde yaralayıp, kiraladığı araca taş ve elleri ile vurmak suretiyle zarar verdikleri olayda kasten yaralama ve mala zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+1-Sanıklar hakkında mala zarar verme ve sanık ... hakkında ayrıca kasten yaralama suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Tekerrüre esas mahkumiyeti bulunan, sanık ... hakkında TCK'nın 58/3.maddesi uyarınca seçimlik cezalardan hapis cezasına hükmedilmesi gerekirken adli para cezası ile uygulama yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanık ... hakkında kasten yaralama suçundan kurulan hükmün incelenmesinde;
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve katılanın dosyaya yansıyan maddi bir zararının bulunup bulunmadığı araştırılarak hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 31.01.2013 tarihinde oybirliği ile karar verildi.
