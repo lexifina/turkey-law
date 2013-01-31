@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8535 E. , 2013/665 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 421 ada 34 parsel sayılı 662,38 m2 yüzölçümündeki taşınmaz bağışlamaya, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve paylaşmaya dayanarak dava konusu taşınmazın 1/2 payının adına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu 421 ada 34 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...’un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın hükmü temyiz eden davacı ...'dan alınmasına, 31.01.2013 gününde oybirliği ile karar verildi.
