@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2012/90 E. , 2013/403 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmazların niteliklerini belirlemek yönünden dosyaya sunulan uzman bilirkişi raporları ile bilgilerine başvurulan yerel bilirkişi ve tanık sözleri arasındaki aykırılıkları giderecek şekilde yeniden yöntemince keşif yapılarak, sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 186 ada 6, 7, 8 ve 28 parsel sayılı taşınmazların bilirkişi raporunda (A) ve (C) olarak gösterilen kısımlarının tespit gibi, (B) harfi ile gösterilen bölümlerinin ise ham toprak vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine temsilcisinin sair temyiz itirazları yerinde değildir. Ancak, kadastro hakimi, çekişmeli taşınmazların tüm bölümleri hakkında doğru, anlaşılır ve infazı kabil hüküm kurmak zorundadır. Mahkemece, kararda atıf yapılan fen bilirkişi raporunda çekişmeli 6 parsel sayılı taşınmazın (A) ile, 8 parsel sayılı taşınmazın ise (A), (.B) ve (C) ile gösterilen bölümleri bulunmadığı halde kararda bu izlenimi verecek şekilde hüküm kurulması infazda tereddüt oluşturacak nitelikte olup bozma nedeni ise de; yapılan bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının 1 numaralı bendinin son paragrafının hükümden çıkarılarak yerine "dava konusu ... Köyü 186 ada 6 parsel sayılı taşınmazın (C) bölümü, 7 ve 28 parsel sayılı taşınmazların (A) ve (C) bölümleri ile 8 parsel sayılı taşınmazın tamamının tespit gibi tapuya tescillerine" sözcüklerinin yazılarak hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 31.01.2013 gününde oybirliği ile karar verildi.
