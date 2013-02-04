@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2011/16048 E. , 2013/1177 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya yapılan sosyal sigorta yardımlarından oluşan Kurum zararının rücuen tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı avukatları tarafından temyizi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına göre, aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava,27.04.2005 tarihinde meydana gelen iş kazası sonucu sürekli iş göremez hale gelen sigortalıya yapılan sosyal sigorta yardımlarının fazlası saklı kalmak kaydıyla davalı işverenden 506 sayılı Yasa’nın 26.maddesine göre rücuan tahsili istemine ilişkindir.
+Davacı Kurum,17.11.2008 tarihli dava dilekçesi ile aynı kazadan dolayı sigortalıya sonradan yapılan tedavi giderlerine ilişkin olarak fazlayı saklı tutarak 2440,19 TL’nin daha davalı işverenden rücuan tahsili istemli ek dava açmış, Mahkemece bu dava, 17.03.2009 tarihli karar ile birleştirilmiş ve fakat ana davadaki talep kabul edildikten sonra,birleşen dava hakkında olumlu veya olumsuz karar verilmemiştir.
+Hukuk Muhakemesi Kanunu'nun 297. maddesinde hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği düzenlenmiş olup, birleşen dava hakkında bir karar verilmemesi isabetsiz görülmüştür.
+3-506 sayılı Yasanın 92. maddesi, “malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir.” düzenlemesini içermektedir.
+Eldeki davada, İş kazası sonucu sigortalıya bağlanan gelirin peşin sermaye değerini gösteren tabloya göre, 01.01.2007 tarihinde 506 sayılı Yasanın 92. maddesi gözetilerek bir mahsup işleminin yapılmış olduğu görülmektedir.
+Mahsubu yapılan bu gelirlerin içerisinde artışlar da bulunduğundan; anılan madde gereği ilk peşin değerli gelirden bu maddeye göre düşülen miktarlar da gözetilmek suretiyle, gelirin başladığı tarih itibariyle 506 sayılı Yasanın 92. maddesi uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelirin belirlenerek, varılacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve araştırmayla yazılı şekilde karar tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+Bu maddi ve hukuki olgular gözetilmeksizin, eksik inceleme yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı ve davalı ... San. Tic. Ltd. Şti. avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 04.02.2013 gününde oybirliğiyle karar verildi.
