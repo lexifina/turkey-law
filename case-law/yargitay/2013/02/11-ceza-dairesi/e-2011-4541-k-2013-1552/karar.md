@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/4541 E. , 2013/1552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : -... adına düzenlenmiş sahte nüfus cüzdanı hakkında; TCK.nun 204/1, 62, 53/1, 63. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, suça konu belgenin delil olarak dosyada saklanmasına, mahsuba ve hak yoksunluğuna ilişkin.
+-... adına düzenlenmiş sahte sürücü belgesi hakkında; TCK'nun 204/1, 62, 53/1, 63. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, suça konu belgenin delil olarak dosyada saklanmasına, mahsuba ve hak yoksunluğuna ilişkin.
+-... adına düzenlenmiş sahte pasaport hakkında; TCK'nun 204/1, 62, 53/1, 63. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, suça konu belgenin delil olarak dosyada saklanmasına, mahsuba ve hak yoksunluğuna ilişkin.
+
+Sanığın başka bir suç nedeniyle yakalandığında ...adına düzenlenmiş suça konu sahte olarak tanzim edilmiş nüfus cüzdanı ve sürücü belgesi ile ... adına düzenlenmiş ve üzerinde fotoğraf değişikliği suretiyle tahrifat yapılmış sahte pasaportu arka arkaya ibraz ettiği, adına belge düzenlenen kişilerin nüfusa kayıtlı gerçek kişiler olup olmadığının araştırılmadığı, ancak sanığın nüfus cüzdanı ve sürücü belgesini 2008 Mayıs ayında tanımadığı bir kişiye para karşılığı düzenlettiği, pasaportta ise 2008 Mart ayında fotoğraf değişikliği yaptığını savunduğu cihetle, öncelikle ...ve ...'nin nüfusa kayıtlı gerçek kişiler olup olmadığı araştırılarak, kayıtlı olmaları halinde sanığın iki kez resmi evrakta sahtecilik suçundan cezalandırılması gerektiği aksi halde belgelerin farklı tarihlerde düzenlenmesi nedeniyle zincirleme şekilde resmi evrakta sahtecilik suçundan bir kez cezalandırılması gerektiği gözetilmeden her belge için ayrı ayrı mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 04.02.2013 gününde oybirliği ile karar verildi.
