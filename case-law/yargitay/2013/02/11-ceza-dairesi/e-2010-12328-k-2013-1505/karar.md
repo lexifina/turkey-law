@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2010/12328 E. , 2013/1505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek, Sahte fatura düzenlemek
+HÜKÜM : Defter ve belgeleri ibraz etmemek suçundan; Beraat
+Sahte fatura düzenlemek suçundan; Mahkumiyet
+1-Katılan vekilinin defter ve belgeleri ibraz etmemek suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+Defter, kayıt ve belgelerin gizlenmesi suçunun oluşabilmesi için ilk koşulun, vergi incelemesi sırasında yetkililer tarafından ibrazı istenen defter ve belgelerin varlıklarının noter tasdik kayıtları veya sair suretlerle sabit olması gerekmesine, diğer bir anlatımla, yetkililerin, ancak varlıkları noter kayıtları veya sair suretlerle sabit olan defter, kayıt ve belgelerin ibrazını isteyebilecekleri, aksi halde isteme hak ve yetkisinin mevcut olmadığı, 12.10.2005 tarih ve VDENR-2005-1207/46 sayılı vergi suçu ve ekinde yer olan vergi inceleme raporuna göre 2005 takvim yılında kullanılmak üzere tasdik ettirilmesi gereken defterlere ilişkin tasdik bilgi formunun bulunmadığının belirtilmesi karşısında tebliğnamedeki düşünceye iştirak edilmemiştir.
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık müdafiinin 2005 takvim yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 10.03.2005 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.02.2013 gününde oybirliği ile karar verildi.
+
+ÇY
