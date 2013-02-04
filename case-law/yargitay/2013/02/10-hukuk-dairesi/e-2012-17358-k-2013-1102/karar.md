@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/17358 E. , 2013/1102 K.
+
+"İçtihat Metni"... ile ... adına Av. ... arasındaki dava hakkında, ... 14. İş Mahkemesi tarafından verilen 13.06.2012 günlü ve 464/579 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün, davacı asile tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, ayrıca, davacının hizmet cetvelini de içerir sigorta sicil dosyasının Kurumdan celp edilerek iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.02.2013 gününde oybirliğiyle karar verildi.
