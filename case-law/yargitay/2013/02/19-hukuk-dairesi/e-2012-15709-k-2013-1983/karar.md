@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15709 E. , 2013/1983 K.
+
+"İçtihat Metni"Davacı ... Bey. Eşya Mob. Turz. İnş. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalı ... Otomotiv Tic. ve San. A.Ş. vek. Av. ... İhbar olunan: ... Oto. Servis ve Tic. A.Ş vek. Av. ... arasında görülen dava hakkında İzmir 4. Asliye Ticaret Mahkemesinden verilen 17.03.2011 gün ve 358/94 sayılı hükmün bozulmasına ilişkin Dairemizin 30.04.2012 gün ve 13612/7234 sayılı ilamına karşı davalı ve ihbar olunan vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ve ihbar olunan vekillerinin karar düzeltme istemlerinin REDDİNE, takdiren 219.00. TL.para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine aşağıda yazılı fazla yatırılan peşin harcın karar düzeltme isteyenlere payları oranında iadesine, 04.02.2013 gününde oybirliğiyle karar verildi.
