@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/15106 E. , 2013/664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+DAVALILAR : ... ve Ark.
+
+Taraflar arasında görülen geçit hakkı davası sırasında bir kısım davalılar vekilince Hâkim .... hakkında reddi hâkim yoluna başvurulmuştur.
+Red talebini inceleyen merci tarafından verilen hâkimin reddi talebinin reddine ve red talebinde bulunan tarafın 500.-TL idari para cezası ile cezalandırılmasına ilişkin verilen kararın Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+
+H.M.K.nun 394. maddesine göre, ihtiyati tedbir kararına karşı itiraz yasa yolu açık olup, itiraz üzerine verilecek kararlara karşı temyiz yasa yolu da açık olduğundan, tedbir talebinin red veya kabul sebeplerinin kararda açıkça gösterilmesi gerekmektedir. Somut olayda, mahkeme hâkimi tarafından davalılar aleyhine verilen ihtiyati tedbir kararının gerekçeli olarak kabul edildiğine göre, yasal zorunluluk nedeniyle tedbir talebinin kabul gerekçelerinin asıl dava ile ilgili olarak görüşünü açıkladığı ve ihsası reyde bulunduğu şeklinde değerlendirilemeyeceğinden reddi hakim talebinin reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak; ret talebinin, kötüniyetli yapılması ve esas yönünden kabul edilmemesi halinde, talepte bulunanlar hakkında verilecek para cezasının nevi disiplin para cezası olduğu H.U.M.K.'nun 42/4. maddesinde düzenlenmiş olmasına rağmen mahkemece idari para cezasına hükmedilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılanmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının ikinci bendinin birinci satırında “500.- TL” den sonra yer alan “idari” kelimesinin hükümden çıkartılarak, bunun yerine “disiplin” kelimesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi atfıyla H.U.M.K.'nun bu düzeltilmiş şekliyle ONANMASINA, 04/02/2013 günü oy birliği ile karar verildi
