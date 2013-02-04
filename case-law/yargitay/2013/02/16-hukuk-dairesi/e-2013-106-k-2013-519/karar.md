@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/106 E. , 2013/519 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Cumaköy Köyü çalışma alanında bulunan temyiz konusu 114 ada 2 parsel sayılı 1630.26 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, işgalcisinin ... olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendisinin kullanımında olduğunu ileri sürerek ... mirasçılarına karşı dava açmış, yargılama sırasında tespit malikleri Hazine de davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki şerhin “2008 yılından bu yana ...'un fiili kullanımındadır” şeklinde düzeltilmesine karar verilmiş; hüküm, davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmadığına göre sair temyiz itirazları yerinde değildir. Ancak dava açılmakla 114 ada 2 parsel sayılı taşınmazın tutanağı itirazlı hale geldiği ve Kadastro Mahkemesince 3402 sayılı Kadastro Kanunu'nun 1. maddesi gereğince sicil oluşturulması zorunlu olduğu halde hükümde çekişmeli taşınmazın tescili konusunda karar verilmemesi isabetsiz ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. bendinin ilk satırının sonunda yer alan "taşınmazın kadastro tutanağının" sözlerinin çıkartılarak yerine "taşınmaz hakkındaki davanın kabulüne, bu taşınmazın Hazine adına tapuya tesciline" sözlerinin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 04.02.2013 gününde oybirliği ile karar verildi.
