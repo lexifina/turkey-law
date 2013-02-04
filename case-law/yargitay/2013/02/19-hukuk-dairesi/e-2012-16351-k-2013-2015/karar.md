@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/16351 E. , 2013/2015 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... vek. Av. ... arasında görülen dava hakkında Malatya 3. Asliye Hukuk Mahkemesinden verilen 24.11.2011 gün ve 270-748 sayılı hükmün onanmasına ilişkin Dairemizin 12.06.2012 gün ve 2909-10009 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davcı vekilinin karar düzeltme isteminin REDDİNE, 6,55.-TL harç ve takdiren 219,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 04.02.2013 gününde oybirliğiyle karar verildi.
