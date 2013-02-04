@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2013/4047 E. , 2013/4193 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı vekili, vekili, davacı işçinin iş sözleşmesinin haksız feshedildiğini, tazminat ve işçilik alacaklarının ödenmediğini belirterek, kıdem tazminatı ile ücret, yıllık ücretli izin, fazla mesai, hafta ve bayram genel tatil çalışmaları karşılığı ücret alacaklarının davalı işverenden tahsiline karar verilmesini talep etmiştir.
+Mahkemece, kıdem ve yıllık ücretli izin alacağı talebi yönünden birleştirilmiş hali ile kabulüne, sair hususlarda davanın 21.03.2012 günlü bilirkişi raporu göz önüne alınarak kısmen kabulüne, kısmen reddine dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 05.09.2012 gün ve 2012/27003 Esas, 2012/27688 Karar sayılı kararı ile “tefhim edilen kısa kararla verilen hükümde taraflara tanınan hak ve yüklenen yükümlülüklerin açık, şüphe ve tereddüt uyandırmayacak şekilde belirlenmediği, duruşmada açıklanan hüküm ile gerekçeli kararın hüküm sonucunun aynı olmadığı, HMK.297,298/2 ve 321. Maddelerine aykırı davranıldığı” gerekçesi ile bozulmasına karar verilmiştir.
+Mahkemece bozma sonrası yapılan yargılama sonunda, kısa kararın tefhiminin yasaya uygun olduğu, kısa kararda yargılama giderleri ve vekalet ücretinin yer almasının gerekmediği, müphem ve açık olduğu” gerekçesi ile bozmaya karşı direnilmiştir.
+Direnme kararının süresi içinde davalı vekili tarafından temyiz edilmiş olup, Dairemizin 6352 sayılı kanunun 40. maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin “tefhim edilen kısa kararla verilen hükümde taraflara tanınan hak ve yüklenen yükümlülüklerin açık, şüphe ve tereddüt uyandırmayacak şekilde belirlenmediği, duruşmada açıklanan hüküm ile gerekçeli kararın hüküm sonucunun aynı olmadığı, HMK.297, 298/2 ve 321. Maddelerine aykırı davranıldığı” gerekçesi ile verdiği bozma kararı usul ve yasaya uygun olup kısa kararda talep edilen her tazminat ve alacağın tek tek ve miktar olarak hüküm altına alınmadığı, bu nedenle direnmenin yerinde olmadığı anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 04.02.2013 tarihinde oy birliği ile karar verildi.
