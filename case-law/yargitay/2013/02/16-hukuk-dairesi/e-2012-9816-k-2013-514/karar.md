@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2012/9816 E. , 2013/514 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+1- Davacıların dayandığı 24.10.1953 tarih ve 93 numaralı tapu kaydının revizyon gördüğü 68 parsel sayılı taşınmazın doğusunda kalan taşınmazlar ile kuzeyinde Hasankeyf arazileri içinde kalan taşınmazların ada ve parsel numaralarının belirlenmesi, bu taşınmazların kadastro tutanaklarının onaylı örnekleri ile uygulanan kayıtlar varsa tesislerinden itibaren bu kayıtların tüm tedavüllerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının ve davalı veya hükmen kesinleşmiş iseler dava dosyalarının onaylı örneklerinin,
+2- Dava konusu taşınmaza komşu 55, 63, 66 ve 69 parsel sayılı taşınmazların kadastro tutanaklarının onaylı örnekleri ile uygulanan kayıtlar varsa tesisinden itibaren bu kayıtlarının tüm tedavüllerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı veya hükmen kesinleşmiş iseler dava dosyalarının onaylı örneklerinin getirtilerek,
+3- Müdahiller vekilinin temyiz başvuru dilekçesinin aslı dosyada bulunmadığından, temyiz dilekçesi aslı ile temyiz harcı yatırılmış ise buna ilişkin makbuz örneğinin ve temyiz dilekçesinin Uyap'a kayıt tarihine ilişkin belgenin de eklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.02.2013 gününde oybirliği ile karar verildi.
