@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/1956 E. , 2013/537 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Yasa'nın 41. maddesine göre 379 sayılı parsel maliklerinin yaptığı başvuru üzerine yapılan düzeltme işlemi sonucu verilen kararla Ocaklı Köyü çalışma alanında ve ... adına tapuda kayıtlı bulunan 381 parsel sayılı 3345.29 metrekare yüzölçümündeki taşınmazın yüzölçümü 3345.88 metrekare olarak düzeltilmiştir. Davacı ..., her ne kadar taşınmazının yüzölçümü eski yüzölçümü ile aynı tespit edilmiş ise de; 381 sayılı parselden bir kısım yer alınarak davalı ... ve ... adına kayıtlı 379 sayılı parsele katılması ve 381 sayılı parselden alınan kısmın daha önce yola bırakılan karayolundan tamamlanması nedeniyle sınırların değiştiğini, yolun kullanılması mümkün bulunmadığından arazinin fiilen küçültüldüğünü ileri sürerek hatalı yapılan düzeltme işleminin iptali istemi ile yasal süresinde dava açmıştır. Mahkemece yapılan yargılama sonunda davacının Kadastro Müdürlüğü ve ...'ne karşı açtığı davanın reddine; diğer davalılar yönünden kabulüne, davaya konu 381 sayılı parsel hakkında ... tarafından 3402 sayılı Kadastro Kanunu'nun 41.maddesine göre yapılan 28.05.2009 tarihli düzeltme işleminin iptaline karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.02.2013 gününde oybirliği ile karar verildi.
