@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2013/3511 E. , 2013/3972 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Dairemizce 17.09.2012 tarih ve 2010/19980 E., 2012/29697 K., sayılı kararı ile temyize konu dosya içerisinde yer alan 16.12.2008 tarihli iş müfettişi tarafından tanzim edilmiş olan tutanak nedeniyle davacının davalı işveren aleyhine Bölge Çalışma Müdürlüğüne müracaatı olup olmadığı ve varsa iş müfettişi raporu, şikayet dilekçesi ve tüm eklerinin ilgili yerden temini ile eklenerek gönderilmesi istenmiş ise de;
+Mahkemece dava dilekçesi eklenerek Çalışma ve Sosyal Güvenlik Bakanlığı İş Teftiş Kurulu Başkanlığı'na müzekkere yazılmış, müzekkere uyarınca anılan kurumun 25.12.2012 tarihli yazısında " ...bakanlığın iş müfettişleri tarafından düzenlenen teftiş raporlarının işyerlerinin İl müdürlüklerinde bulunan dosyalarında yer alması nedeniyle, işyeri dosyasının tetkiki ve varsa kararda istenilen belgelerin mahkemeye gönderilmesi ...." hususu belirtilerek söz konusu yazının gereği için Çalışma ve İş Kurumu ... İl Müdürlüğüne, bilgi için ise mahkemeye gönderildiği görülmüştür.
+Yani mahkemece yazılan müzekkere gereği henüz yerine getirilmemiş iken söz konusu yazının mahkemeye ulaşması ile yetinilerek dosyanın tekrar Dairemize gönderildiği anlaşılmış olup incelenmesinde Bölge Çalışma Müdürlüğü iş müfettişi tarafından tanzim edilen tutanağa dayanak rapor ve eklerinin henüz dosyaya celp edilmediği görülmüştür.
+Bu nedenle, mahkemece dosyada yer alan 16.12.2008 tarihli iş müfettişi tarafından tanzim edilmiş olan tutanak da eklenerek İş Teftiş Kurulu Başkanlığının yazısı da ilgi tutularak varsa başvuruya ait tüm evrakların ( tutanak, ifadeler, şikayet dilekçesi, rapor vs) Çalışma ve Sosyal Güvenlik Bakanlığı ... İl Müdürlüğünden sorulmak suretiyle temini ile başkaca gecikmeye mahal verilmeksizin ve geri çevirme kararının titizlikle yerine getirilerek gönderilmesi için dosyanın İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 04.02.2013 tarihinde oybirliği ile karar verildi.
