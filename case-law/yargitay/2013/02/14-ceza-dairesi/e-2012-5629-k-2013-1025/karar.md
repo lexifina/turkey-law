@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5629 E. , 2013/1025 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... (...) Sulh Ceza Mahkemesinden verilen 03.03.2010 gün ve 2009/200 Esas, 2010/66 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın ikrarı, tanıklar ... ile ...'un beyanlarına göre sanığın suç tarihinde eşi ve beş çocuğunun yaşadığı evin içinde lastik yakmak suretiyle ev içine zararlı dumanın yayılmasına neden olması suretiyle kötü muamele suçunu işlediği sabit olduğu halde bu suçtan mahkûmiyet yerine beraat kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.02.2013 tarihinde oybirliğiyle karar verildi.
