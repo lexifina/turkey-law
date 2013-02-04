@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2012/23783 E. , 2013/2260 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... Seramik Tic. A.Ş vekili avukat ..., 2-... aralarındaki alacak davası hakkında İzmir 8. Sulh Hukuk Mahkemesinden verilen 3.5.2012 gün ve 769-587 sayılı hükmün davalı .... A.Ş avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, davalı ... Ticaret A.Ş'nin üretmiş olduğu graniti, idğer davalı ...'den satın aldığını, aldığı ürünün üzerindeki çizikleri sonradan fark ettiğini, bir süre sonra da lekeler oluştuğunu, bunun üzerine İzmir 1. Sulh Hukuk Mahkemesinin 201//346 d.iş sayılı dosyası ile tespit yaptırdığını belirterek zararın tahsili amacı ile başlattığı takibe davalıların yaptığı haksız itirazın iptalini ve davalıların %40tan az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı .... A.Ş davanın reddini dilemiş, davalı ... davaya cevap vermemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı .... A.Ş tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2012 tarihinden itibaren 1.690,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.690,00 YTL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 34.80 TL temyiz harcın istek halinde iadesine, 4.2.2013 gününde oybirliğiyle karar verildi.
