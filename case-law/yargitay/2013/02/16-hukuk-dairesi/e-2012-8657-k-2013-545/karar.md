@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/8657 E. , 2013/545 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Tepeyurt (Germeyik) Köyü çalışma alanında ve Ömer; Soner ve Hacı Uğurlu adına tapuda kayıtlı bulunan eski 546 parsel sayılı 8500 metrekare yüzölçümündeki taşınmaz, 116420 ada 1 parsel numarasıyla ve 2871.44 metrekare; köy alanı vasfıyla Köy Tüzel Kişiliği adına tapuda kayıtlı bulunan eski 410 parsel sayılı 5600 metrekare yüzölçümündeki taşınmaz, 116420 ada 2 parsel numarasıyla ve 6897.58 metrekare olarak tespit edilmiştir. Davacı ... ve müşterekleri, 116420 ada 1 sayılı parselin miktarında meydana gelen eksikliğin, komşu 116420 ada 2 parsel sayılı taşınmazın yüzölçümünün artışından kaynaklandığı iddiasıyla dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu eski 546 (yeni 116420 ada 1) ve eski 410 (yeni 116420 ada 2) sayılı parsellerin yenileme tespitleri gibi tescillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.02.2013 gününde oybirliği ile karar verildi.
