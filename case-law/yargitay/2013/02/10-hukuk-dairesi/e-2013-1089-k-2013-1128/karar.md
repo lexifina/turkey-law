@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/1089 E. , 2013/1128 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında, ... İş Mahkemesi tarafından verilen 24.04.2012 ve 2011/430-2012/685 sayılı hükmün temyizen incelenmesi tarafların vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davacının yargılama aşamasında Kurumca kabul edilen sigortalılık süreleri ile Kurumca kabul edilip 1479 sayılı Yasanın Ek 19 veya 5510 sayılı Yasanın Geçici 17. maddeleri gereği durdurulan ve bu kapsamda davacı tarafından ihya edilebilecek sigortalılık süreleri Kurumdan sorularak, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, celp edilecek evrakın, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.02.2013 gününde oybirliğiyle karar verildi.
