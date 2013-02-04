@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/24198 E. , 2013/1082 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-A'dan Z'ye Uluslararası Tanıtım Film Yapım Hab.Hiz.A.Ş. 3-...TV Video ve Sinema Filmleri Yap....Hiz.Tic.A.Ş. adlarına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 04.05.2011 günlü ve 2005/205-2011/267 sayılı hükmün, Dairemizin 21.09.2012 tarih ve 2011/9359-2012/15732 sayılı ilamı ile onanmasına karar verilmiştir. Davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre, İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan, davalının karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı sebeplerden ötürü karar düzeltme talebinin REDDİNE, Hukuk Muhakemeleri Usülü Kanunun 305/1 maddesi uyarınca hükmün icrası tamamlanıncaya kadar mahallinde hükmün tavzihinin mümkün bulunmasına, 14.01.2013 gününde oybirliğiyle karar verildi.
