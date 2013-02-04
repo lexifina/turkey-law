@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/5632 E. , 2013/1024 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... (...) 3. Sulh Ceza Mahkemesinden verilen 07.02.2009 gün ve 2009/1100 Esas, 2010/278 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicili kaydında yer alan mahkûmiyetlerinin tümü adli para cezasına ilişkin olup hapis cezasından mahkûmiyeti olmadığı, dolayısıyla TCK.nın 50. maddesindeki seçenek yaptırımlardan birine çevrilmesine yasal engel bulunmadığı gözetilmeden, yazılı şekilde hapis cezasına hükmedilmesi suretiyle TCK.nın 50/3. maddesine aykırılık yapılması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.02.2013 tarihinde oybirliğiyle karar verildi.
