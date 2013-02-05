@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/8951 E. , 2013/742 K.
+
+"İçtihat Metni"
+1-Davacı-davalı ...'ye aleyhindeki hüküm, aralarında menfaat çatışması olan davalı kardeşi ...'ye yapıldığı anlaşılmakla yapılan tebligat usulüne uygun değildir. Davacı-davalı ...'ye aleyhindeki mahkeme hükmünün tebligat zarfının üzerine "aralarında menfaat çatışmasının bulunması nedeniyle tebligatın adı geçenin kardeşlerine yapılmaması" şerhi eklenerek 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi,
+2-Taraflar arasında görülmekte olan Sulh Hukuk Mahkemesinin 2011/442 Esas sayılı ortaklığın giderilmesi dava dosyasının mahkemesinden getirtilerek dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.02.2013 gününde oybirliği ile karar verildi.
