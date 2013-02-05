@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/22789 E. , 2013/1216 K.
+
+"İçtihat Metni"... ile ... adına Av. ... ... arasındaki dava hakkında ... 8. İş Mahkemesinden verilen 01.08.2011 günlü ve 2010/1050-2011/478 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabî hükmün, aleyhine hüküm kurulan davacıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, davalı Kurum'un temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.02.2013 gününde oybirliğiyle karar verildi.
