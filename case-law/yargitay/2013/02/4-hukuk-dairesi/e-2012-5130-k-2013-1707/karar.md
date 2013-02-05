@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/5130 E. , 2013/1707 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl. vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 15/08/2000 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 29/11/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar ile davalılar ... vekilleri tarafından süresi içinde istenilmekle, daha önceden belirlenen 05/02/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi, karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacılar yararına takdir olunan 990.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 3.520,00 TL'sinin temyiz eden davalı ...'e, 24.30 TL'sinin de davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 05/02/2013 gününde oybirliğiyle karar verildi.
