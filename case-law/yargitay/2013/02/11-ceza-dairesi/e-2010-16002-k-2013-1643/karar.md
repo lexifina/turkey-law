@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16002 E. , 2013/1643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 43/1, 53/1. maddeleri uyarınca 3 yıl hp, hak yoksunluğu.
+
+İzmir Kriminal Polis Laboratuarınca yapılan inceleme sonucu düzenlenen 17.02.2006 tarihli ekspertiz raporunda; bilgi haneleri tamamen boş durumda bulunan 47 adet, verildiği il/ilçe bölümünde İzmir/Çınarlı kaşesi basılı üzerinde hologram yapışık vaziyette 4 adet ve 6520373 numaralı bir adet motorlu taşıt egzoz emisyon ruhsatının, T.C Çevre ve Orman Bakanlığına ait gözüken 33 adet egzoz emisyon pulunun ve 'EGM' ibarelerini içeren 8 adet , 'TCK 00 59350' ibarelerini içeren 6 adet ve 'TCK 00 351' ibarelerini içeren 10 adet hologramın, bilgi haneleri boş durumda olan motorlu araç trafik belgesinin tümden sahte olarak oluşturulduklarının ve muhtevalarının doldurulup kullanılmaları veya belgeler üzerine tatbik edilmeleri halinde iğfal kabiliyetini haiz olacaklarının belirtildiği; adli emanette bulunan suça konu boş egzoz emisyon ruhsatları, motorlu araç trafik belgesi,egzoz emisyon pulları ve hologramların mevcut halleri itibariyle hukuki sonuç doğurmaya elverişli belge niteliğinde olmadıkları cihetle suç unsurlarının oluşmadığı gözetilerek iddianamedeki anlatıma göre ele geçen egzoz emisyon pulları ve hologramları yönünden sanığın eyleminin TCK'nun 199. maddesindeki suçu oluşturup oluşturmadığının tartışılması gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 05.02.2013 gününde oybirliğiyle karar verildi.
