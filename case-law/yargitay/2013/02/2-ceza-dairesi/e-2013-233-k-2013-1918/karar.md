@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2013/233 E. , 2013/1918 K.
+
+"İçtihat Metni"
+
+Elektrik enerjisi hırsızılığı suçundan sanık ...'nin beraatine ilişkin İzmir 14. Asliye Ceza Mahkemesinin 19.07.2012 tarih 279-16 sayılı kararının, katılan vekili tarafından temyizi üzerine, Dairemizce yapılan temyiz incelemesi sonunda; 04.12.2012 gün, 26120-47458 sayılı ilam ile “sanık hakkında 16.01.2012 tarihli karar ile verilen beraat hükmünün katılan vekili tarafından temyizi üzerine Yargıtay'a gönderilen dava dosyasının Yargıtay Cumhuriyet Başsavcılığı'nca, 05.07.2012 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6352 sayılı Yasının Geçici 2/2. maddesi uyarınca işlem yapılmak üzere mahkemesine gönderilmesi nedeniyle, duruşma yapılarak karar verilmesi gerekirken evrak üzerinden yazılı şekilde karar verilmesi” gerekçesiyle hükmün bozulmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının 07.01.2013 gün, 2-2012/251488 sayılı itirazı üzerine dosya dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308. maddesinin, 6352 sayılı Yasanın 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+Duruşma açılmamasının sonuca etkili olmadığına ilişkin Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 04.12.2012 gün, 26120-47458 sayılı bozma kararının KALDIRILMASINA karar verilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 05/02/2013 gününde oybirliğiyle karar verildi.
