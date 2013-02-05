@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2012/16863 E. , 2013/2127 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av.... ile davalı ... vek.Av.... arasında görülen dava hakkında Bakırköy 2.Asliye Hukuk Mahkemesinden verilen 07.09.2010 gün ve 2/245 sayılı hükmün onanmasına ilişkin Dairemizin 13.02.2012 gün ve 7598/1976 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 6.55.-YTL harç ve takdiren 219.00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 05.02.2013 gününde oybirliğiyle karar verildi.
