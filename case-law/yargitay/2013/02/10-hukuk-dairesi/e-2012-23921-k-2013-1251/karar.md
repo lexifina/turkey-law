@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/23921 E. , 2013/1251 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No :2012/931-2012/329
+
+İşkazası sonucu sürekli işgöremezlik durumuna giren sigortalıya yapılan sosyal sigorta yardımlarının 506 sayılı Yasanın 26.maddesi uyarınca tazmini davasının yapılan yargılaması sonunda; ilamında yazılı nedenlerle gerçekleşen davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 05.02.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davalı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlandı. Hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdir edilen 990,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının davalıdan alınmasına, 05.02.2013 gününde oybirliğiyle karar verildi.
