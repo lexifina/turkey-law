@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/112 E. , 2013/1646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 53/1. maddeleri gereğince 2 yıl hapis cezası, güvenlik tedbiri, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar.
+
+1-Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdir ve tayini mahkemeye ait olup, suça konu sahte lise diplomasının getirtilip incelenmek suretiyle özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan ve gerekirse bilirkişi incelemesi yaptırıldıktan sonra belgenin aldatma yeteneğinin ne şekilde gerçekleştiği belirlenerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+2-Kabule göre de; ayrıntıları Ceza Genel Kurulu’nun 02.03.2010 gün ve 2010/9-47 esas, 2010/45 karar sayılı ilamı ile Dairemizin benzer nitelikteki yerleşik kararlarında belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için objektif ve subjektif koşulların bir arada bulunmasının gerektiği, sanığın daha önce kasıtlı başka suçtan sabıkasının bulunmadığı böylece yasanın aradığı objektif unsurun somut olayda bulunduğunun anlaşıldığı, bu durumda dava konusu edilen suç nedeniyle oluşmuş somut kamu zararı bulunup bulunmadığı araştırılıp, sonucuna göre hüküm kurulması gerektiği gözetilmeden, objektif ve subjektif şartlar irdelenmeden, “adli sicil kaydındaki suç tarihinden sonra kesinleşen mahkumiyet ilamı nedeniyle şartları oluşmadığından CMK 231. maddesinin uygulanmasına takdiren yer olmadığına” şeklinde yasal olmayan gerekçe ile karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, 05.02.2013 gününde oybirliğiyle karar verildi.
