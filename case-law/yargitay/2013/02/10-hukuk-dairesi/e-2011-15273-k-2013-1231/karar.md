@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2011/15273 E. , 2013/1231 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucunda sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirin ve diğer ödemelerin 506 sayılı 26. maddesi gereği rücuen tahsili istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde, davanın kabulüne karar vermiştir.
+Hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Yapılan yargılama sonunda, davacı Kurum zararının miktarı ve tazmin sorumlularına dair mahkeme kabulünde bir isabetsizlik yoksa da;
+Rücu davalarında faiz başlangıcının, gelirler yönünden onay, diğer giderler yönünden sarf ve ödeme tarihi olduğunun gözetilmemesi;
+2- 2-Avukatlık Asgari Ücret Tarifesinin 12. Maddesinde “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. Belirlenen bu ücret Tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamaz.” kuralı öngörülmüş olup, tarifedeki kuralın “Belirlenen bu ücret Tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamaz.” kısmının, Danıştay İdari Dava Daireleri Kurulunun 30.06.2011 tarih, YD İtiraz No:2011/321 sayılı Kararı ile yürütmesinin durdurulmasına karar verilmiştir.
+Avukatlık ücretinin takdirinde, 1136 sayılı Avukatlık Kanunu’nun 168. maddesinde yer alan “hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.” şeklindeki açık yasal düzenleme uyarınca, karar tarihindeki tarife hükümleri gereği, reddedilen alacak miktarı esas alınarak, nispi vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde maktu vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: 1-Hüküm fıkrasında, 32,01 TL’lik geçici işgöremezlik ödeneğinin ödeme tarihi olarak yer alan “14.5.2007” tarihinin silinmesine, yerine, “27.6.2001” yazılmasına;
+2- Kurum lehine vekalet ücreti olarak hükmedilen “1.100TLé’nin silinerek, yerine, ”403,20 TL” yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 05.02.2013 gününde oybirliği ile karar verildi.
