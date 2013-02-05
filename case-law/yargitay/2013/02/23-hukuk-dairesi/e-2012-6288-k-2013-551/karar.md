@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2012/6288 E. , 2013/551 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- KARAR -
+Dosyanın tetkikinden, UYAP kayıtlarında mahkeme hakimi tarafından elektronik imza ile imzalanmış "davacı tarafın temyiz isteminden vazgeçmiş sayılmasına "ilişkin ....07.2012 tarihli karara rastlandığı, ancak Dairemize temyiz incelemesi için gönderilen dosya içerisinde bu karar ve kararda bahsi geçen davacı tarafa gönderilen muhtıra ile bunun tebliğine ilişkin belge bulunmadığından; muhtıra ile bunun tebliğine ilişkin belgenin ve anılan kararın mahkeme kaleminde kalmış olması ihtimaline binaen, davacılar vekiline ....07.2012 tarihli kararda bahsi geçen eksik harç ve masraf ikmali için muhtıra gönderilip gönderilmediği, gönderilmiş ise tebliğ edilip edilmediği, ayrıca davacı tarafın temyiz tarihinin ....07.2012 ve temyiz isteminden vazgeçmiş sayılmaya ilişkin kararın da ....07.2012 tarihi olduğu nazara alınarak; Mahkemece, davacı tarafın kararı temyiz isteminden vazgeçmiş sayılmasına ilişkin karar verilip verilmediği araştırılarak, varsa muhtıra ve bunun tebliğine ilişkin belge ile ....07.2012 tarihli kararın ıslak imzalı suretinin dosya içerisine konulması, yok ise bu hususun mahkeme hakimi ve kalem personeli tarafından tutulacak tutanakla tespiti için dosyanın yerel mahkemesine çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05.02.2013 tarihinde oybirliğiyle karar verildi.
