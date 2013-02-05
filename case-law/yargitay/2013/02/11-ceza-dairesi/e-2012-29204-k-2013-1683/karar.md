@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/29204 E. , 2013/1683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Düşme
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, sahte senedin düzenlenme tarihi olan 24.08.2000 olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 204/1. maddesindeki ceza miktarına göre tabi olduğu aynı Kanunun 66/1-e maddesinde öngörülen asli dava zamanaşımının, son kesici işlem olan 14.11.2006 tarihli mahkumiyet kararından hüküm tarihine kadar dolmadığı gözetilmeden, kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak; “resmi belgede sahtecilik” suçu için 5237 sayılı TCK.nun 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının suçun işlendiği 24.08.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılıp, yeniden yargılama yapılmasını gerektirmeyen bu hususun düzeltilmesi olanaklı olduğundan, 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 05.02.2013 gününde oybirliği ile karar verildi.
