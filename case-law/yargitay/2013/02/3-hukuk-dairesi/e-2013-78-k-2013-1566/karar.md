@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2013/78 E. , 2013/1566 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 5.744.28 TL itirazın iptali ile %40 icra inkar tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili dilekçesinde; kayyım olarak atandığı 1 nolu parsele davalı kurum tarafından yapılan haksız işgalin bedeli olan 5.744,28 TL'nin tahsili amacıyla yapılan takibe vaki itirazın iptalini talep ve dava etmiştir.
+Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Önemle vurgulamakta yarar vardır ki, mahkeme kararıyla kayyım olarak atanan ve gaip kişiler adına yaptığı bu iş ve işlemler nedeniyle, 3561 Sayılı Kanun kapsamında bir yönetim kayyımı olan Defterdar; burada hazineyi temsilen hareket etmemekte; aksine kayyımlık görevi gereği gaip kişilerin anılan taşınmazdaki hak ve menfaatlerini korumak için işlem yapmaktadır. Hazine avukatını vekil tayin etmiş olması da hazine adına hareket ettiğini kabul için yeterli değildir.
+Öte yandan, Defterdarın taşıdığı kayyımlık sıfatı ile açtığı eldeki dava yönünden 492 sayılı Harçlar Kanunu kapsamında harçtan muafiyeti olmadığı gibi, işlemi de harçtan müstesna kılınmamıştır.
+Diğer taraftan, İstanbul Defterdarının kayyım olarak atanmasına dayanak teşkil eden 3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanunun 2/son maddesinde de “Kayyımlıkla ilgili işlemler, her türlü vergi, resim, harç, katkı payı gibi mali yükümlülüklerden müstesnadır.” hükmüne yer verilmiş ise de, burada yargı harçlarından bağışıklığa ilişkin özel bir düzenleme bulunmamaktadır (HGK.'nun 12.10.2011 gün ve 2011/3 – 629 E. 2011/613 K. sayılı ilamı).
+492 sayılı Harçlar Kanunun “Harcı Ödenmeyen İşlemler” başlığını taşıyan 32. maddesinde ise, “Yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılmaz. Ancak ilgilisi tarafından ödenmeyen harçları diğer taraf öderse işleme devam olunmakla beraber bu para muhakeme neticesinde ayrıca bir isteğe hacet kalmaksızın hükümde nazara alınır.” hükmü getirilmiştir.
+Yukarıda belirtilen madde hükmünden de anlaşılacağı üzere, karar ve ilam harcının peşin olarak yatırılması gereken miktarı ile maktu başvuru harcı ödenmedikçe, davaya devam edilmesi olanağı bulunmamaktadır.
+Mahkemece, yukarıda açıklanan yasal düzenlemeler ve ortaya konulan ilkeler göz ardı edilerek, dava açılırken usulünce yatırılmış yargı harcı olmadan yargılamaya devamla hüküm kurulmuş olması doğru değildir.
+Buna göre mahkemece yapılacak iş; davacı kayyıma anılan yargı harçlarını ödemesi konusunda usulünce önel verilerek, sonucuna göre bir karar vermek olmalıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.02.2013 tarihinde oybirliğiyle karar verildi.
