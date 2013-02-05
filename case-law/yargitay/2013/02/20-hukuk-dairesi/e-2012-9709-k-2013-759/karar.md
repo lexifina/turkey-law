@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/9709 E. , 2013/759 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, dava dilekçesi ile ... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, ... Köyü sınırları içinde bulunan, dilekçelere ekli paftada (D13) nolu işaretli bölümlerin orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını ileri sürerek, bu bölümlerin orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmazlar, kadastro müdürlüğünce davalı olarak tesbit edilerek tutanakları mahkemeye gönderilmiştir. Mahkemece çekişmeli 366 ada 4 nolu parselin tamamı ile 366 ada 3 nolu parselin (3B) ve 366 ada 5 nolu parselin (5B) ile gösterilen bölümlerinin orman sayılan yerlerden olduğu gerekçesiyle orman vasfıyla Hazine adına tesciline, 366 ada 3 nolu parselin (3A) ile gösterilen bölümünün ... adına, 366 ada 5 nolu parselin (5A) ile gösterilen bölümünün ... adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından taşınmazların davaya konu edilmeyen (A) bölümlerine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taleple bağlı kalınarak hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/02/2013 gününde oy birliği ile karar verildi.
