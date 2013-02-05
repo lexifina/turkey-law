@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2012/5823 E. , 2013/532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki akdin feshi, alacak, tapu iptali ve tescil davalarının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün asıl davada davalı-birleşen davada davacı ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl davada davalı-birleşen davada davacı vekili Av. ... gelmiş, davacılar tarafından gelen olmadığından onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, müvekkili ve davalı yüklenici arasında ....02.1998 tarihinde düzenlenen arsa payı karşılığı inşaat sözleşmesi ve ekleri uyarınca müvekkiline teslimi gereken bir adet depolu dükkan ile ... adet büronun sözleşmede belirtilen tarihte bitirilerek teslim edilmediğini ileri sürerek, sözleşmenin feshi ile ....09.2000 tarihinden dava tarihine kadar 38 aylık süre için 60.800,00 TL kira alacağının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamı ve dosya kapsamına göre; davacı arsa maliki ile davalı yüklenici arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi uyarınca davacıya isabet eden bağımsız bölümlerin ....01.2001 tarihinde teslimi gerekirken teslim edilmediğinden davacının 34 aylık gecikme nedeniyle kira tazminatı isteminde bulunabileceği, sözleşmenin ifa edilerek yapı kullanım izin belgesinin yargılama sırasında alınması nedeniyle sözleşmenin feshi isteminin yerinde olmadığı gerekçesiyle sözleşmenin feshi isteminin reddine, kira isteminin kısmen kabulü ile 35.520,00 TL'sının dava tarihinden itibaren yasal faiziyle birlikte davalı yükleniciden alınarak davacıya verilmesine fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, asıl davada davalı-birleşen davada davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın
+kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, asıl davada davalı-birleşen davada davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-birleşen davada davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 05.02.2013 tarihinde oybirliğiyle karar verildi.
