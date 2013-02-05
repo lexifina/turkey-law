@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/17184 E. , 2013/2134 K.
+
+"İçtihat Metni"Davacı ... Enerji San. ve Tic. Ltd. Şti. vek. Av. ... ile davalılar 1- ... Otomotiv Tic. Ltd. Şti. vek. Av. ... 2- ... Müsavirlik İnş. Tur. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında Ankara 1. Asliye Ticaret Mahkemesinden verilen 11.11.2010 gün ve 424-780 sayılı hükmün onanmasına ilişkin Dairemizin 07.06.2012 gün ve 1740-9708 sayılı ilamına karşı davalılardan ... Otomotiv Tic. Ltd. Şti. Vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılardan ... Otomotiv Tic. Ltd. Şti. Vekili vekilinin karar düzeltme isteminin REDDİNE,6,55 TL harç ve takdiren 219.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 05.02.2013 gününde oybirliğiyle karar verildi.
