@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/11044 E. , 2013/1167 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ile ... ve müşterekleri aralarındaki tapu iptali ve tescil davasının kabulüne dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 29.03.2012 gün ve 494/297 sayılı hükmün Yargıtay'ca incelenmesi davalılar tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı vekili, kadastrodan önceki hukuki nedene dayanarak dava konusu taşınmazın tapu kaydının iptali ile adına tapuya tesciline karar verilmesini istemiştir. Mahkemece, kazanma koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir. Dava konusu 6836 sayılı parsele ait tutanak 31.12.1987 tarihinde kesinleşmiştir. İncelenmekte olan bu dava ise 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde belirtilen 10 yıllık hak düşürücü sürenin kaçırılmasından sonra 18.11.2011 tarihinde açılmıştır. Anılan maddedeki 10 yıllık süre hak düşürücü nitelikte olup, olumsuz dava koşuludur. Hak düşürücü sürenin gerçekleşmesi, işin esasının incelenmesini önler. Hak düşürücü süre tüm def’i ve itirazlardan önce nazara alınır. Bu nedenle; yargılama bitinceye dek hak düşürücü sürenin geçtiği taraflarca ileri sürülebileceği gibi, görevden ötürü Hakim tarafından kendiliğinden de gözönünde tutulur. Davanın hak düşürücü sürenin geçmiş olması nedeniyle reddine karar verilmesi gerekirken işin esasına girilerek yazılı şekilde hüküm kurulmuş olması Kanuna aykırıdır.
+Davalılar-davacı ... tarafından eldeki davanın davacısı Mümine’ye karşı ... 1.Asliye Hukuk Mahkemesi'nin 05.03.2012 tarih ve 2011/444 Esas, 2012/177 Karar sayılı dava dosyası ile açtığı elatmanın önlenmesi davasının eldeki davayla birleştirilmesine karşın, Mahkemece bu konuda olumlu veya olumsuz bir karar verilmemiş olması da doğru değildir.
+Davalıların temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile hükmün HUMK'nun 429. maddesi hükmü uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine 84,00 TL peşin harcın istek halinde temyiz eden davalılara iadesine 05.02.2013 tarihinde oybirliğiyle karar verildi.
