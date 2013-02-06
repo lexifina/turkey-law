@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/13327 E. , 2013/1802 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Cürüm işlemek için teşekkül oluşturmak ile pasaport ve sürücü belgesinde sahtecilik ve basit hırsızlık, nitelikli hırsızlık
+HÜKÜM : ..., ..., ..., ..., ..., ..., ..., ... hakkında şikayetçiler ..., ... ve ...'e yönelik hırsızlık suçundan beraatlerine,
+
+I-Cürüm işlemek için teşekkül oluşturmak ile pasaport ve sürücü belgesinde sahtecilik ve basit hırsızlık suçlarından verilen ortadan kaldırma kararlarına yönelen temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçların yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürülmesine karar
+
+verilmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün istem gibi ONANMASINA,
+II- Sanıklar hakkında nitelikli hırsızlık suçundan verilen beraat kararına yönelen temyiz itirazlarının incelenmesine gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen ''nitelikli hırsızlık' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/3. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların savunmalarının alındığı 11.04.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 06.02.2013 gününde oybirliği ile karar verildi.
