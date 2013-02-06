@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2012/22310 E. , 2013/1801 K.
+
+"İçtihat Metni"
+
+Resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçundan sanık ... hakkında yapılan yargılama sonunda; mahkumiyetine ilişkin İzmir 27. Asliye Ceza Mahkemesince verilen 07.10.2008 tarihli hükmün sanık tarafından temyizi üzerine; Dairemizin 14.03.2012 gün ve 2011/12179– 2012/3465 esas-karar sayılı ilamı ile ''resmi belgede sahtecilik'' suçundan düşürülmesine, ''resmi belgenin düzenlenmesinde yalan beyanda bulunmak'' suçu yönünden ise bozulmasına karar verildiği ve 2 nolu bentteki bozmaya ilişkin karara karşı Yargıtay Cumhuriyet Başsavcılığı'nın 02.05.2012 gün ve 2009/196970 sayılı yazısı ile 6352 sayılı Kanun'un 99. maddesi ile değişik 308. maddesi uyarınca sanık lehine itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 06.02.2013 gününde oybirliği ile karar verildi.
