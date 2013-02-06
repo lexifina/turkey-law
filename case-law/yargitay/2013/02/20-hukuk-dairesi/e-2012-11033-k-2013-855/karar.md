@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/11033 E. , 2013/855 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+6831 sayılı Kanunun 3302 sayılı Kanun ile değişik 2/B maddesi uygulaması sonucunda ... Köyü 101 ada 1 orman parseli içinde bulunan (P1) numaralı 101 ada 2 parsel sayılı 1676,55 m2 yüzölçümündeki taşınmaz, fındık bahçesi niteliği ile Hazine adına orman sınırları dışına çıkarılmıştır. Davacı ... Yönetimi, (P1) parsel sayılı taşınmazın 2/B vasıflarını taşımadığı, halen ağaçlık olduğu ve uygulamanın hatalı olduğu iddiasıyla, parselin orman olarak Hazine adına tesciline karar verilmesi için dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından taşınmazın 1959 tarihli harita ve hava fotoğraflarında orman olarak gösterildiği ve öncesi orman olan bir yerin özel mülke konu olamayacağı gerekçesi ile temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava; 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkarılan yere itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, 5304 sayılı Kanun ile değişik 3402 sayılı Kanuna 4. maddesine göre yapılan ve 02/01/2008 tarihinde kesinleşen orman kadastro çalışmaları ile 01/09/2010 tarihinde ilân edilen 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, çekişmeli taşınmazın eylemli orman olmadığı, 31/12/1981 tarihinde orman niteliğini kaybettiği, 30 - 35 yaşlı fındık ağaçları ile kaplı olduğu ve orman ağacı ve emvali içermediği belirlenerek karar verildiğine göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/02/2013 gününde oy birliği ile karar verildi.
