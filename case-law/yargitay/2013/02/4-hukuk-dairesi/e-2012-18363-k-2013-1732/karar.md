@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/18363 E. , 2013/1732 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/07/2011 gününde verilen dilekçe ile doktora karşı kişisel kusura ilişkin zararın tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumet yönünden reddine dair verilen 09/05/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazına gelince;
+Dava, doktorun kişisel kusuru nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın husumet yönünden reddine karar verilmiş, hüküm; davalı tarafından temyiz edilmiştir.
+Dosya kapsamından, davalı kendini vekille temsil ettirmesine rağmen vekalet ücretine hükmedilmediği anlaşılmaktadır.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 7/2 maddesi; "Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur.” şeklinde düzenlenmiştir. Mahkemece davanın husumetten reddine karar verilmesine rağmen, tarife hükümleri ile belirlenen miktarda davalı lehine vekalet ücreti takdir edilmemesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenlerle hüküm fıkrasının 2. bendinden sonra gelmek üzere; " 3-Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre belirlenen 1.200,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" bendinin eklenmesine, davalının diğer temyiz itirazlarının (1) no'lu bentte belirtilen nedenle reddiyle, kararın düzeltilmiş bu şekliyle ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 06/02/2013 gününde oybirliğiyle karar verildi.
