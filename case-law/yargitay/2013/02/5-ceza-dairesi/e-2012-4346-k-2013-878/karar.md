@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/4346 E. , 2013/878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehdit, hakaret, ihaleye fesat karıştırmak
+HÜKÜM : Tehdit ve hakaret suçlarından mahkümiyet, ihaleye fesat karıştırmak suçundan beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Katılan ...'in 19/11/2012 havale tarihli temyiz davasından vazgeçme dilekçesi gözetilerek incelemenin sanık müdafiin ve O Yer Cumhuriyet Savcısının temyiz talepleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın isminin karar başlığına hatalı yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanık ...'ın borcu nedeniyle başlatılan icra işlemleri sonucunda satışa çıkarılan taşınmazlarının icra dairesinde açık artırma yoluyla satışı sırasında alacaklı vekili olarak orada bulunan ve pey süren katılan avukata yönelik olarak “ihaleye katılırsan seni Kırıkhana yetiştirmem, buradan çıkamazsın, bunun faturası ağır olur, sen mafya avukatısın, zaten sen mafya avukatlığı yaptın, terbiyesiz” şeklinde sözler söylemesi ancak daha sonra polis marifetiyle sanığın oradan uzaklaştırılması, katılanın da ihaleye girmesi şeklinde gelişen olayda eylemin TCK'nın 235/5. maddesi yollamasıyla aynı maddenin 2/c fıkrasında düzenlenen “cebir veya tehdit kullanmak suretiyle ya da hukuka aykırı diğer davranışlarla, ihaleye katılma yeterliğine veya koşullarına sahip olan kişilerin ihaleye, ihale sürecindeki işlemlere katılmalarını engellemek” suçuna teşebbüs fiilini oluşturacağı, tehdit içeren sözlerinde bu suçun unsuru niteliğinde olduğu gözetilmeden, dosya kapsamına uygun düşmeyen gerekçelerle ihaleye fesat karıştırmak suçundan beraetine, tehdit suçundan ise mahkümiyetine karar verilmesi,
+Kabule göre de;
+Hükümden sonra 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK'nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK'nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de nazara alınarak sanık hakkında mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin ve O Yer C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/02/2013 tarihinde oybirliğiyle karar verildi.
