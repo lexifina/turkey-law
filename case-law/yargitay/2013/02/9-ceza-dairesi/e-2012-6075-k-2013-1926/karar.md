@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2012/6075 E. , 2013/1926 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : İnsan ticareti
+Hüküm : Sanıklar hakkında: TCK'nın 80/1, 62, 52/2, 53/1 . maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Oluşa ve tüm dosya kapsamına göre İstanbul'da yaşamakta olan katılanın bir gazetede yayınlanan elaman ihtiyacına ilişkin ilanı görüp ilgili ajansı aradığı ve yaptığı görüşme sonucu çalışmak üzere İzmir'e gittiği, İzmir ilinde ajans çalışanı ... aracılığıyla sanıklarla buluştuğu ve sanık ... ...'ye ait birahanede çalıştırılmak üzere Burdur'a götürüldüğü, sanığa ait birahanede bir gün çalıştıktan sonra burada çalışmak istemediğini bildirmesi üzerine sanıklarca Eskişehir iline getirildiği, geceleyin Eskişehir'de bulunan başka bir eğlence mekanına götürülüp çalıştırılmak üzere bırakılmak istenmiş ise de; bu işyeri çalışanın Jandarmaya haber vermek gerektiğini ve geceleyin böyle bir iş görüşmesinin yapılamayacağını bildirmesi üzerine katılanı bir sonraki günü beklemeden ve rızası hilafına neresi olduğunu bildirmedikleri bir yere doğru götürmek üzere yola çıktıkları, katılanın yol üzerindeki bir petrol istasyonunda verilen mola sırasında gizlice ve istasyon çalışanlarının görmesini sağlayacak şekilde "kaçırıldığını ve zorla satılmak istendiğini" belirtir bir notu bıraktığı, istasyon çalışanının bu not üzerine aramış olduğu polisin olay yerine gelmesiyle sanıkların yakalandığı,
+Sanıkların katılanın çalıştırılması karşılığında ajans görevlisi ...'a ödediklerini iddia ettikleri bedel tutarındaki zararlarını, katılanı zorla bir yerde çalıştırmak suretiyle gidermek amacında oldukları, katılanla İzmir'de buluşup Burdur üzerinden Eskişehir'e kadar geldikleri süreçte katılanın rızasına aykırı bir durum bulunduğuna dair yeterli delil elde edilemediği,
+
+Eskişehir'de ki eğlence mekanında yapılan görüşmeden sonraki aşama itibariyle; sanıkların katılanı zorla çalıştırmak maksadıyla, üzerindeki işveren konumunun sağladığı denetim olanaklarından yararlanarak rızasını elde edip başka bir yere götürdükleri sırada polisçe yapılan müdahale üzerine eylemlerini tamamlayamadan yakalandıkları, Burdur'dan İzmir'e gidecek olduklarını iddia eden sanıkların Eskişehir'de yakalandıkları mevkii, katılanın istasyon görevlisine bıraktığı not, Eskişehir'de geceleyin yaptıkları iş görüşmesini takip eden günü beklemeden yola çıkmaları ve tüm dosya kapsamına göre, sanıkların katılanın gönüllü olarak kendileri ile birlikte geldiğine ilişkin savunmalarının doğrulanmadığı anlaşılmakla; sübut bulan insan ticaretine teşebbüs suçundan cezalandırılmaları gerekirken suçun tamamlandığı kabul edilip değerlendirmede yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, 06.02.2013 tarihinde oybirliği ile karar verildi.
