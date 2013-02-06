@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/15742 E. , 2013/867 K.
+
+"İçtihat Metni"
+
+Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; ... 6. Asliye Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayların anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, ... 6. Asliye Ceza Mahkemesinin 2008/1051 Esas sayılı dava dosyası ile ... 5. Ağır Ceza Mahkemesinin 2009/70 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 6. Asliye Ceza Mahkemesinin 01/06/2010 gün ve 2008/1051 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/02/2013 tarihinde oybirliğiyle karar verildi.
