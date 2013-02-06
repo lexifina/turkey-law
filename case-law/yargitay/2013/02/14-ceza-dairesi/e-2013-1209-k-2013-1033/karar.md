@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/1209 E. , 2013/1033 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 04.10.2011 gün ve 2011/380 Esas, 2011/934 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, yüzüne karşı verilen 04.10.2011 günlü hükmü CMUK.nın 310/1. maddesinde öngörülen kanuni bir haftalık süre geçtikten sonra 12.10.2011 tarihinde temyiz ettiği anlaşıldığından, vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE 06.02.2013 tarihinde oybirliğiyle karar verildi.
