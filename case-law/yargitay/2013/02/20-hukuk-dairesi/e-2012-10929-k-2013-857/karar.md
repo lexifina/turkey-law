@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/10929 E. , 2013/857 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü, ... Mevkii, 112 ada 1 parsel sayılı 3.619.952,02 m², ... Mevkii 114 ada 1 parsel sayılı 163,499,42 m² ve ... Mevkii 1.964.362,62 m² yüzölçümündeki taşınmazlar, orman vasfıyla Hazine adına tesbit edilmiştir. Davacı Hazine, 112 ada 1, 114 ada 1 ve 115 ada 1 parsel sayılı orman olarak sınırlandırılan taşınmazların büyük bir kısmının kadimden beri mera olarak kullanıldığı iddiasıyla bu kısımların tespitinin iptali ile mera olarak tesbit ve tescili istemiyle dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı Hazine vekili tarafından, bilirkişi raporlarının çelişkili olduğu, dava konusu taşınmazların kadimden beri kullanılan mera ve yaylak olduğu ve köy halkı tarafından kullanıldığı gerekçesi ile temyiz edilmiştir.
+Dava, orman kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yörede orman kadastrosu, 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, 05/12/2008 - 05/01/2009 tarihleri arasında ilân edilmiş ve çekişmeli taşınmazlar orman sınırları içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 06/01/2013 gününde oy birliği ile karar verildi.
