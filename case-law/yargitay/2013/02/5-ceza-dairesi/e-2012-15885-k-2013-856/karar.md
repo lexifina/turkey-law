@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2012/15885 E. , 2013/856 K.
+
+"İçtihat Metni"
+
+Sahtecilik, dolandırıcılık ve suç işlemek amacıyla örgüt kurmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 4. Ağır Ceza Mahkemesinin 2010/47 Esas sayılı dava dosyası ile ... 7. Ağır Ceza Mahkemesinin 2012/318 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... 7. Ağır Ceza Mahkemesinin 19/07/2012 gün ve 2012/318 Esas sayılı birleştirme kararının kaldırılmasına, davanın ... 7. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/02/2013 tarihinde oybirliğiyle karar verildi.
