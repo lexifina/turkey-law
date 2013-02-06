@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15398 E. , 2013/2307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili tarafından davalıya satılıp teslim edilen mallar karşılığı düzenlenen fatura bedellerinin ödenmediğini, alacağın tahsili için başlatılan icra takibinin itiraz sonucu durduğunu ileri sürerek davalının takibe vaki itirazının şimdilik 14.000,00 TL'lik kısmıın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, tarafların tacir olup ticaret mahkemelerinin görevli olduğunu, davaya konu faturalar içeriği emtianın müvekkiline tesliminin kanıtlanması gerektiğini belirterek davanın reddine ve icra inkar tazminatına karar verilmesini istemiştir.
+Mahkemece toplanan deliller doğrultusunda, dava konusu faturaların davalının ticari defterlerinde kayıtlı olmadığı, davacı yanca sunulan faturalardaki malın cinsi ve miktarı ile örtüşen 27.12.2006 ve 12.10.2006 tarihli mal teslim fişlerindeki teslim alan imzası yönünden davalı şirket yetkilisine çıkartılan isticvaba icabet edilmediği, dolayısıyla mal tesliminin kanıtlandığı gerekçeleriyle davanın kabulüne davalının takibe vaki itirazının kısmen iptali ile takibin 14.000,00 TL asıl alacak üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi uygulanmasına ve icra inkar tazminatına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki Yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.02.2013 gününde oybirliğiyle karar verildi.
