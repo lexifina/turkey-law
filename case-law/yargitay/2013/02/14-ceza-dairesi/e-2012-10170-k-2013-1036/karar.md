@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/10170 E. , 2013/1036 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Diyarbakır 2. Asliye Ceza Mahkemesinden verilen 21.10.2010 gün ve 2009/973 Esas, 2010/728 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kayıt örneğine göre, sanık İdris Turşak'ın hükümden sonra 09.02.2012 tarihinde öldüğü anlaşıldığından, TCK.nın 64. maddesi uyarınca bir karar verilmesi lûzumu, bozmayı gerektirmiş temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın karar verilmesi mümkün olduğundan, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının sanığın ölmesi nedeniyle TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 06.02.2013 tarihinde oybirliğiyle karar verildi.
