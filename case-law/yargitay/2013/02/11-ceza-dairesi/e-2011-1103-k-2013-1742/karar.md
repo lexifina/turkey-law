@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1103 E. , 2013/1742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Her iki sanık için; Beraat
+
+Vergi İnceleme Raporu ekindeki 08.05.2006 tarihli tutanakta, defter ve belgelerin kaybedilmesi nedeniyle ibraz edilemediğinin yazılı olmasına, duruşmada ise sonradan bulunduğu savunulmasına göre, defter ve belgelerin ibrazı sağlanarak kaybolup kaybolmadıklarının kesin olarak belirlenmesi, kaybolduklarının tespiti halinde 213 sayılı VUK.nun 139/2 madde ve fıkrasında belirtilen incelemenin dairede yapılmasına imkan veren istisnalardan birisi gerçekleştiğinden yüklenen suçun tüm unsurları itibariyle oluştuğunun kabulü gerekeceği ayrıca dosyada bulunan 08.09.2003 gün ve 14701 yevmiye sayılı imza sirkülerinden, sanık ...'ın 3 yıllığına münferiden şirket müdürü olarak atandığı yazılı olmasına rağmen, diğer sanık ... savunmasında, şirket temsilcisi olduğunu belirttiğinden, Denizli Ticaret Sicil Memurluğundan, suç tarihi olan 20.04.2006 tarihinde şirket temsilcisinin kim ya da kimler olduğu sorulmak suretiyle, suç ve suçlu arasındaki illiyet bağı ile temsil yetkisinin bölüşümündeki ağırlık ve sınırlar araştırılarak, sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, eksik soruşturmayla yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.02.2013 gününde oybirliğiyle karar verildi.
