@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/991 E. , 2013/632 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Topağacı Köyü çalışma alanında bulunan 143 ada 29 parsel sayılı 73.39 metrekare yüzölçümünde bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz ve üzerindeki 3 katlı bina 16 yıldan beri ... evladı ...'ın fiili kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmaz üzerinde bulunan binanın 2 numaralı dairesinin kullanıcısı olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda HUMK'nun 179. maddesi uyarınca davacının dava dilekçesinde tebligata yarar açık adresinin doğru eksiksiz bir şekilde bildirmemesi ve dava dilekçesinin zorunlu şartlarını taşımaması nedeniyle dava dilekçesinin reddine ve 2329 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.02.2013 gününde oybirliği ile karar verildi.
