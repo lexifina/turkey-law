@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/15173 E. , 2013/901 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü Çifte ... mevkisinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zaman aşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece yapılan yargılama sonucunda davanın kabulüne; fen bilirkişi krokisinde (A) harfi ile gösterilen 11860 m2 yüzölçümündeki taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Taşınmazın bulunduğu yerde genel arazi kadastrosu işlemi 1964 yılında yapılmış ve 06/04/1965 tarihinde kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Yörede orman kadastrosu ilk kez 1965 yılında yapılarak kesinleşmiştir. Daha sonra 1979 yılında yapılıp kesinleşen aplikasyon ve 1744 sayılı Yasa ile değişik 2. madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman tahdidi dışında orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 07/02/2013 gününde oy birliği ile karar verildi.
