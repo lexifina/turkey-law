@@ -1,0 +1,19 @@
+(Kapatılan)15. Ceza Dairesi 2012/15131 E. , 2013/2282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kasten Yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların trafikte kavga ettikleri, şikayetçinin kullandığı resmi aracın camını kırıp, kaputuna zarar verdikleri ve şikayetçiyi yaraladıklarının iddia edildiği olayda;
+1-Sanıklar hakkında kamu malına zarar verme suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+Hüküm fıkrasında kamu malına zarar verme suçunun uygulama maddesinin 152/1-a yerine 152/1 olarak gösterilmesi ile kısa süreli hürriyeti bağlayıcı cezanın adli para cezasına çevrilmesi sırasında uygulama maddesinin karar yerinde gösterilmemesi suretiyle CMK'nın 232/6.maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, “152/1” ibaresi çıkartılıp yerine, "152/1-a" ve sanıkların sosoyal ve ekonomik durumlarına göre cümlesinden sonra gelmek üzere “TCK'nın 52/2.maddesi gereği 1 gün karşılığı 20 TL'den hesaplanarak” denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Hükmolunan adli para cezası tayininde 5237 sayılı TCK'nın 61/8 maddesi hükmü karşısında adli para cezası hesaplanırken bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik arttırma ve indirimlerin gün üzerinden yapılması ve cezanın, sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması sonucu belirlenmesi gerektiği halde temel cezanın belirlenmesinden sonra gün para cezasının paraya çevrilip indirimin bu miktar üzerinden yapılmasındaki isabetsizlik, sonuç cezanın değişmemesi karşısında bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+3-Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükümünün temyiz incelemesinde;
+Şikayetçi ...'in 09.10.2009 tarihli celsede kendisine ...'in vurduğunu beyan etmesi, sanık ...'in de aşamalardaki şikayetçiyi yakasından tuttuğuna ilişkin beyanları ile tanık anlatımları kapsamına göre sanık ...'in kasten yaralama suçunu işlemediği gözetilmeden beraati yerine yazılı şekilde mahkumiyetine karar verilmesi
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, 07.02.2013 gününde oybirliği ile karar verildi.
