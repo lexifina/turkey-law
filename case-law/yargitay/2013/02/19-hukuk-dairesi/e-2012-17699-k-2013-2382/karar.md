@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/17699 E. , 2013/2382 K.
+
+"İçtihat Metni"Davacı ... Mot.Araç.İnş.Taah.Nakl.San.Ltd.Şti.vek.Av.... ile davalılar 1-... Faktoring Hizm.A.Ş.vek.Av.... 2-... Finans ve Faktoring Hizm.A.Ş.vek.Av. ... 3-... Faktoring Hizm.A.Ş.vek. Av. ... ve birleşen davanın davalısı ... Mak.San.A.Ş.vek.Av. ... Işıldak aralarında görülen dava hakkında İstanbul 11. Asliye Ticaret Mahkemesinden verilen 12.05.2011 gün ve 287-268 sayılı hükmün bozulmasına ilişkin Dairemizin 03.05.2012 gün ve 15134-7449 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 6.55 TL harç ve takdiren 219.00 TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 07.02.2013 gününde oybirliğiyle karar verildi.
