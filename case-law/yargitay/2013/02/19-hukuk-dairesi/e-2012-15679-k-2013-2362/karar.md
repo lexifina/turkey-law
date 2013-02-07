@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15679 E. , 2013/2362 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... Davacı yanında ... Müdahil Petrol Ofisi A.Ş vek. Av. ... ile davalılar 1- ... Tic. Türk A.Ş Ankara Şb. 2- ... Tic. Türk A.Ş vek. Av. ... Davalı Yanında Fer'i Müdahil 1- ... Türk A.Ş vek. Av. ... 2- ... San. ve Tic. A.Ş vek. Av. ... arasında görülen dava hakkında Ankara 9. Asliye Ticaret Mahkemesinden verilen 17.03.2011 gün ve 265-82 sayılı hükmün onanmasına ilişkin Dairemizin 14.05.2012 gün ve 14703-7914 sayılı ilamına karşı davalılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekilinin karar düzeltme isteminin REDDİNE, 6,55 TL harç ve takdiren 219.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 07.02.2013 gününde oybirliğiyle karar verildi.
