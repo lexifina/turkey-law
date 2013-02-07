@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8797 E. , 2013/909 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 3402 sayılı Kanunun 4. maddesini değiştiren 5304 sayılı Kanunun 3. maddesi hükmü gereğince ... ... ... Köyünde yapılan ve kısmî olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli (1) numaralı krokide ( a ve b) harfi ile gösterilen taşınmazın bir bölümünün orman sınırları dışında bırakıldığı, oysa bu yerin orman sayılan yerlerden olduğu iddiasıyla Hazineyi hasım göstererek tesbitin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece, dava konusu taşınmazın 106 ada 41 parsel altında, tarla niteliği ile temyize konu dava nedeniyle yüzölçümü hanesi boş bırakılmak suretiyle davalı gerçek kişi adına tesbit tutanağının düzenlendiği belirlenmiş, bu kişi davaya dahil edilmiştir.
+Yapılan yargılama sonucunda Orman Yönetiminin davasının kabulüne, çekişmeli taşınmazın bilirkişi krokisinde (A) harfi ile gösterilen 52.09 m2 bölümünün orman niteliğinde Hazine; (B) harfi ile gösterilen 9013 m2'lik bölümünün davalı adına tesciline, 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına ve davacı vekili lehine vekalet ücreti takdirine yer olmadığına karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına, Hazinenin bu tür davalarda yasal hasım durumunda olduğuna ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 07/02/2013 gününde oy birliği ile karar verildi.
