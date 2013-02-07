@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/17610 E. , 2013/1500 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... İl Özel İdaresi Müdürlüğü adına Av. ... ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 12.09.2011 günlü ve 2010/730 Esas ve 2011/1032 Karar sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının 20.11.2008 tarihinde vefatı nedeniyle bağlanan gelir nedeniyle filen ödenen tutar ile sigortalının ölümünün iş kazası sonucu olduğuna ilişkin Kurum tespiti olup olmadığı ve varsa hak sahiplerine bağlanan gelirin ilk peşin sermaye değerlerini gösterir cetvel Kurumdan dosya içine konulduktan sonra gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 07.02.2013 gününde oybirliğiyle karar verildi.
