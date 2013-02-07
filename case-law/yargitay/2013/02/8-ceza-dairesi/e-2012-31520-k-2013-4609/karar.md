@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2012/31520 E. , 2013/4609 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan hükümlü ... hakkında 30.01.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak önceki hükmün aynen infazına dair; (İSTANBUL) 13. Asliye Ceza Mahkemesi 19.10.2011 gün, 2011/335 esas, 2011/252 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+İstanbul 13. Asliye Ceza Mahkemesi'nin 24.09.2007 tarih ve 2007/578 esas, 2007/831 sayılı kararı ile 6136 sayılı Yasaya muhalefet etmek suçundan verilen erteli hapis cezasının temyiz edilmeksizin kesinleştiği, infaz aşamasında 30.01.2009 tarihli ek kararla hükümlü hakkında CMK.nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği ve bu kararın da itiraz edilmeksizin kesinleştiği, hükümlünün denetim süresi içerisinde suç işlemesi nedeniyle hükmün aynen infazına karar verildiği anlaşılmakla, bu kararın 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca (REDDİNE), CMK.nun 264. maddesine göre yasa yolunda hata yapıl- ması sonuca etkili olmadığından hükümlünün temyiz dilekçesi itiraz niteliğinde kabul edilerek mahallinde gereğinin takdir ve ifasına 07.02.2013 gününde oybirliğiyle karar verildi.
