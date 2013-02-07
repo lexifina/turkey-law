@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/18920 E. , 2013/1495 K.
+
+"İçtihat Metni"Davacı ... adına Av. ... ile Davalı ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesince verilen 21.09.2011 günlü ve 2011/212 Esas ve 2011/392 Karar sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının 5510 sayılı Yasa'nın geçici 8. maddesinde öngörülen sürede (01.04.2009) tarihine kadar 1479 sayılı Yasa mevzuatına göre tescil talebi bulunup bulunmadığı varsa buna ilişkin tüm belgelerin ve 2926 sayılı Yasa kapsamında sigortalılık dosyasının Kurumdan celbedilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.02.2013 gününde oybirliğiyle karar verildi.
