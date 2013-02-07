@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/8443 E. , 2013/920 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında Ilıca Köyü 105 ada 18 parsel sayılı 4361,56 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ...; 105 ada 19 parsel sayılı 5515,61 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ...; 105 ada 20 parsel sayılı 3410,27 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüyle 105 ada 18,19 ve 20 parsel sayılı taşınmazların orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yörede orman kadastrosu, 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi gereğince yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve yasaya uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Yasanın 16. maddesi ile 3402 sayılı Yasaya eklenen 36/A maddesi gereğince davalılardan onama harcı alınmasına yer olmadığına ve yatırdıkları temyiz harcının istek halinde iadesine 07/02/2013 günü oy birliği ile karar verildi.
