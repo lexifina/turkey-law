@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/1304 E. , 2013/2017 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... ... Fikrî ve Sınaî Haklar Hukuk (... Fikrî ve Sınaî Haklar Hukuk Mahkemesi) Mahkemesi’nce verilen 22.09.2011 gün ve 2009/31-2011/78 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar taraf vekillerince temyiz edilmişse de dosyanın yapılan ilk incelemesinde davacı vekilinin talebi üzerine verilen ....11.2011 tarihli tavzih kararı ile davacı lehine hükmedilen vekalet ücreti arttırılmış, davalı lehine hükmedilen vekalet ücreti ise azaltılmıştır. İşbu tavzih kararı ile aleyhine hüküm kurulan davalı şirkete tavzih kararının tebliğ edilmediği anlaşılmıştır. Bu durumda dosyanın temyizen incelenebilmesi için öncelikle aleyhine hüküm kurulan davalı şirkete tavzih kararının Tebligat Yasası hükümlerine uygun olarak tebliği ile buna ilişkin tebligat parçasının dosyaya konulması ve yasal temyiz süresinin dolmasının beklenmesi, bundan sonra dosyanın temyiz incelmesi için gönderilmesi gerektiğinden anılan eksikliğin giderilmesini teminen dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 07.02.2013 tarihinde oybirliğiyle karar verildi.
