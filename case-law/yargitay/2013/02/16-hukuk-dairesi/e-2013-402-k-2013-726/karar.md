@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/402 E. , 2013/726 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında Eskiağaçlı Köyü çalışma alanında bulunan 174 ada 11 parsel sayılı 12.889.737,68 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle Hazine adına tespit edilmiştir. Davacılar ..., ve arkadaşları, ... ve ... ve arkadaşları taşınmazın farklı bölümlerine kazandırıcı zamanaşımı zilyetliği nedeniyle ayrı ayrı dava açmışlardır Mahkemece davalar birleştirilerek yapılan yargılama sonunda davanın harç ikmal edilmediği için açılmamış sayılmasına ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, çekişmeli taşınmazın farklı farklı bölümlerine yöneliktir. Mahkemece bu bölümlerin değeri belirlenerek, bu değere göre eksik harcın tamamlanması için kesin mehil verilmesi gerekirken bu durum göz ardı edilerek çekişmeli taşınmazın tamamı üzerinden harç hesabı yapılmak suretiyle yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, 07.02.2013 gününde oybirliğiyle gününde oybirliğiyle karar verildi.
