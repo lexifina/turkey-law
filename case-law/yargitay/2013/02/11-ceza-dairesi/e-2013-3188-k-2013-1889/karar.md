@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/3188 E. , 2013/1889 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin İstanbul 25. Asliye Ceza Mahkemesince (Şişli 2. ASCM) verilen 03.07.2008 tarihli hükmün, Dairemizin 27.12.2012 gün ve 2010-14279 esas-2012/22513 sayılı ilamı ile düzeltilerek onanmasına ilişkin karara karşı Yargıtay Cumhuriyet Başsavcılığı'nın 23.01.2013 gün ve 11-2009/10949 sayılı yazısı ile UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra ancak, Dairemizin kararından önce 25.05.2012 tarihinde vefat ettiği gerekçesiyle itirazda bulunulması üzerine itirazın kabulüyle, Dairemizin 27.12.2012 gün ve 2010-14279 esas-2012/22513 sayılı ilamı kaldırılarak yapılan incelemede gereği görülşüldü:
+Güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 25.05.2012 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanığın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nun 64. maddesi uyarınca DÜŞÜRÜLMESİNE, 07.02.2013 gününde oybirliğiyle karar verildi.
