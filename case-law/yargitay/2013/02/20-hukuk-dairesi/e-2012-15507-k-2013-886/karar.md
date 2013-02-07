@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/15507 E. , 2013/886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde bulunan 2 parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece; davanın kısmen kabulüne ve 03.05.2010 günlü fen bilirkişi krokisinde (B) harfi ile gösterilen 401,48 m²'lik alan ve (A1) harfi ile gösterilen 638,03 m² yüzölçümündeki taşınmazların davacı adına tapuya tesciline, (A2) harfi ile gösterilen 1977,96 m²'lik bölümün ise orman tahdit haritası içerisinde kaldığı anlaşılmakla, bu kısma yönelik davanın reddine karar verilmiş, hüküm davalı Hazine tarafından kabul edilen bölümler yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmüne göre taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 6831 sayılı Kanuna göre yapılan orman kadastrosu ve 2/B madde uygulamaları 15.09.2003 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 07/02/2013 gününde oy birliği ile karar verildi.
