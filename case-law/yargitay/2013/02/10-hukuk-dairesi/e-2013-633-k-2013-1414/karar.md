@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/633 E. , 2013/1414 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, kayıt düzeltilmesi ve aidiyet istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı SGK Başkanlığı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) 20.05.2006 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36’ncı maddesi hükmüne göre; ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilâmların harçlardan bağışık olduğu göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu davalı Kurumun harç tutarından sorumluluğu yönünde karar verilmesi; davacının ismi "Memet" olduğu halde, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün; (1) numaralı bendinde yer alan "..." sözcüğünün silinerek, yerine "Memet" sözcüğünün yazılmasına, (5) numaralı bendinde yer alan sözcüklerin çıkartılarak yerine, “Yargılamada harcanan 12 TL tebligat gideri ile 150 TL bilirkişi ücreti olmak üzere toplam 162,00 TL'nin davalı Kurumdan alınarak davacıya verilmesine, davalı Kurum harçtan bağışık olduğundan, dava açılırken yatırılan 37,05 TL harç tutarının ise karar kesinleştiğinde ve isteği durumunda davacıya geri verilmesine,” sözcüklerinin yazılmasına, (4) numaralı bendin olduğu gibi hükümden çıkartılmasına, gerekçenin de bu esasa göre düzeltilmesine ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 07.02.2013 gününde oybirliğiyle karar verildi.
