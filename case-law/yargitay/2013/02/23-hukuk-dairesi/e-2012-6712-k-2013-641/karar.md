@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2012/6712 E. , 2013/641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dosyada bulunan 03.....2010 tarihli Ticaret Sicili Gazetesi örneğinden davalı ... Konut Yapı Kooperatifi'nin ........2010 tarihli tasfiye kurulu kararı üzerine Ticaret Sicil kayıtlarından terkin edildiği anlaşıldığından gerekçeli kararın davalı kooperatif vekiline tebliği usulsüz olmuştur. Bu itibarla mahkemece, davacı vekiline adı geçen kooperatif hakkında ihya davası açmak üzere yetki verilmesi, açılmış bir dava varsa bunun sonucunun beklenerek şirketin ihyasının sağlanması, ihyanın sağlanması halinde tasfiye haline dönen kooperatifi 1163 sayılı Kooperatifler Kanunu'nun 98. ve 450. maddeleri yollamasıyla aynı Kanun'un 219/.... maddesi uyarınca davalarda temsil yetkisi tasfiye memurlarına ait olduğundan kooperatifin en son görevde olan tasfiye kurulu üyelerinin belirlenerek, bunların gerekçeli kararı tebliğ alan davalı vekiline vekaletname veren yöneticiler olmadığının anlaşılması halinde, anılan tasfiye kurulu üyelerinden alınmış vekaletname varsa ibrazının sağlanması, ibrazı halinde dosyaya eklenmesi, bu mümkün olmaz ise gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin anılan tasfiye kurulu üyelerine tebliği ile temyiz ve temyize cevap süresinin beklenmesi, kararı temyiz etmeleri halinde temyiz dilekçesinin, Vekilin temyiz dilekçesini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin eklenmesi için Dairemize gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.02.2013 tarihinde oybirliğiyle karar verildi.
