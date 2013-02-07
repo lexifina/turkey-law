@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23570 E. , 2013/1898 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 28/06/2012 gün ve 2012/11093/39382 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 19/17/2012 gün ve KYB.2012/186607 sayılı ihbarnamesiyle;
+Ödeme şartını ihlal suçundan sanık ... hakkında, 2004 sayılı İcra ve İflas Kanunun'nun 340. maddesi uyarınca verilen 3 aya kadar tazyikhapsi ile cezalandırılmasına ilişkin Çanakkale İcra Ceza Mahkemesinin 13/09/2011 tarihli ve 2011/1478-2729 sayılı kararına karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına dair Çanakkale 2. Asliye Ceza Mahkemesinin 27/12/2011 tarihli ve 2011/622 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Çanakkale İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerekitği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Çanakkale 2. Asliye Ceza Mahkemesinin 27/12/2011 tarihli ve 2011/622 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.02.2013 gününde oybirliğiyle karar verildi.
