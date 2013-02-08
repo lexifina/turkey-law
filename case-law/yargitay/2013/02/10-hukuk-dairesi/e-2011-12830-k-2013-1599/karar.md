@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2011/12830 E. , 2013/1599 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali, menfi tespit istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, fark işçilik nedeniyle tahakkuk ettirilen 2001/11. aya ait prim, eğitime katı payı, özel işlem vergisi ve idari para cezasına ilişkin olarak tahakkuk ettirilen 894,61 TL asıl alacak, 2.261,59 TL gecikme faizi, toplam 3.156,20 TL tutarındaki borca ilişkin ödeme emrinin zamanaşı nedeniyle iptali istemine ilişkindir.
+Mahkemece, aynı olay nedeniyle 2010/233 Esasına kayıtlı dava dosyasında idari para cezasının iptali ile ilgili davada idari para cezasına itiraz edilmeyerek idari para cezasının idari aşamada kesinleştiği belirtilerek, aynı borca dayalı prim alacağına ilişkin ödeme emrinin iptali talep edilemeyeceği belirtilerek, davanın reddine karar verilmişse de, verilen hüküm eksik inceleme ve araştırmaya dayalıdır.
+Kurum tarafından çıkarılan prim borcu ile idari para cezaları için, Kurum komisyonuna yapılan itirazın reddedilmesi üzerine; idari para cezalarının iptali için idari yargıda, bunun dışındakiler için adli yargıda dava açılabilir. Kurum komisyonuna itiraz edilmeyen veya yapılan itiraz reddedilip de idari yargıda açılacak dava ile iptali istenilmeyen, veyahut da, idare mahkemesinde açılan ve reddine karar verilen davanın kesinleşmesi durumunda, artık idare para cezaları kesinleşmiş ve idari aşama böylece tamamlanmış olur.
+Kurum’un, idari aşamada kesinleşen veya henüz kesinleşmemiş olan idari para cezalarının tahsili için 6183 sayılı Yasaya göre düzenleyeceği ödeme emirlerinin iptali, ödeme emrinin tebliğinden itibaren 7 günlük sürede adli yargıda (iş mahkemesinde) açılacak dava ile istenilebilir. Bu durumda, mahkemenin (iş mahkemesinin), idari para cezalarının idari aşamada kesinleşip-kesinleşmediğini araştırması; idari aşamada kesinleşmeyenler yönünden, kesinleşmesini bekledikten sonra, ve ayrıca idari aşamada kesinleşmiş olanlarla ilgili olarak, işin esasına girilmeli; bu durumda, 6183 sayılı Yasa’nın 58. maddesi gereği, sadece, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığının ileri sürülebileceği gözetilerek, tarafların buna yönelik iddialarıyla sınırlı araştırma yapılıp, sonucuna göre karar verilir.
+Mahkemece, yukarıda belirtilen hukuki ve fiili durumlar incelenmeksizin eksik inceleme ve yanılgılı değerlendirme neticesi hüküm kurulması usul ve yasaya aykırı olup, bozma sebebidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08.02.2013 gününde oybirliğiyle karar verildi.
