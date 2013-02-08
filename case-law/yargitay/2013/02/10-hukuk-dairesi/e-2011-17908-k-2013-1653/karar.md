@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2011/17908 E. , 2013/1653 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-...Tic. Ltd. Şti. 2-... 3-... arasındaki dava hakkında ... 10. İş Mahkemesinden verilen 24.12.2009 günlü ve 2007/476-2009/762 sayılı hükmün, davacı avukatı ile davalı ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılar ... ve ... haklarında yağma ve adam öldürme suçlarından kesinleşmiş mahkumiyet ilamı bulunduğu anlaşılmakla; adlarına çıkarılan ve cezaevinde kendilerine yapılan tebliğin usulsüz olduğu, kendilerine vasi tayinine ilişkin karar olmaması nedeniyle kararın cezaevinde bizzat davalılara tebliğ edildiği, vasiye yapılmayan tebliğin usulsüz olduğu anlaşılmıştır.
+Davalıların hükümlülük süresi, şartla ve bihakkın tahliye tarihleri belirlenip, Türk Medeni Kanunun 407. maddesi gereği bir yıl ve daha fazla hürriyeti bağlayıcı bir cezaya mahkum olan her ergine vasi tayini gerektiğinden, davalılara vasi tayin edilip edilmediğinin belirlenmesi, vasi tayin edilmediği taktirde vasi tayin edilerek, gerekçeli kararın adı geçenlerin vasilerine yöntemince tebliğ edilerek, temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.02.2013 gününde oybirliğiyle karar verildi.
