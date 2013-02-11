@@ -1,0 +1,16 @@
+(Kapatılan)14. Ceza Dairesi 2011/14751 E. , 2013/1112 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığının ihlali suçlarından sanıklar ... ve ..., ..., ... ile kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...' in yapılan yargılamaları sonunda; atılı suçtan ... ve ...'ın beraati ile diğer sanıkların mahkûmiyetlerine dair...Asliye Ceza Mahkemesinden verilen 08.03.2007 gün ve 2006/166 Esas, 2007/84 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+O Yer Cumhuriyet Savcısının temyiz isteminden sanığın lehine olarak vazgeçmesi nedeniyle, incelemenin sanıklar müdafiin sanıklar ...haklarında verilen hükümlere yönelik temyizleri ile sınırlı olarak yapılmasına karar verilerek gereği düşünüldü:
+Sanıklar ...hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlerin temyiz incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklarla ilgili olarak TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin 53/1-c madde ve bendinde sayılan velâyet hakkı, vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun sadece kendi altsoyu yönünden koşullu salıverilme tarihine kadar süreceği, altsoyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi, kanuna aykırı olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın -2-
+
+53. maddesinin uygulanması ile ilgili bölüm hükümden çıkartılarak, yerine “sanık hakkında TCK.nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+Sanıklar...haklarında konut dokunulmazlığının ihlali suçundan verilen hükümlerin temyiz incelenmesinde;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde öngörülen sınırın 2 yıla çıkarılması ve anılan kanunun 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece 6008 sayılı Kanunun 7. maddesi gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Sanıklar...haklarında tayin edilen ve ertelenen hapis cezaları kısa süreli olduğu halde TCK.nın 53. maddesinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.02.2013 tarihinde oybirliğiyle karar verildi.
