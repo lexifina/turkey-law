@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14566 E. , 2013/1114 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 07.06.2007 gün ve 2005/16 Esas, 2006/57 Karar sayılı Ek Kararı süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 26/2. maddesinin "kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez" hükmü karşısında dosya içeriğine göre, suç tarihinde 17 yaşı içinde olan mağdurenin aşamalarda rızası ile sanıkla gittiğini beyan etmesi karşısında sanığın beraati yerine yazılı şekilde mahkûmiyet hükmü kurulması,
+Kanuna aykırı, Üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.02.2013 tarihinde oybirliğiyle karar verildi.
