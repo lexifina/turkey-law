@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/18635 E. , 2013/2252 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece, davanın kabulüne, paydaşlığın satılarak giderilmesine karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Davacı vekili, 173 ada 4 nolu parsel sayılı taşınmazın taraflar arasında aynen taksimi mümkün olmadığından taşınmazın satılarak ortaklığın giderilmesini istemiş, mahkemece taşınmazın satılarak ortaklığının giderilmesine karar verilmiştir.
+Dosya içerisinde bulunan tapu kaydına göre dava konusu edilen 173 ada 4 nolu taşınmaz davacı ve davalıların murisi adına paylı mülkiyet hükümleri gereğince kayıtlıdır. Tapunun beyanlar hanesinde 17.06.1985 tarih 5031 yevmiye nolu olarak 2942 Sayılı Kanunun 31/b maddesi gereğince kamulaştırma şerhi bulunmaktadır. Bununla birlikte tapuda kamulaştıran idare gösterilmediği gibi dosya arasında kamulaştırma evrakları da yer almamaktadır. Öte yandan taşınmaz halen tapuda davanın tarafları adına kayıtlıdır. Bu durumda mahkemece öncelikle kamulaştırılma evrakları getirtilerek kamulaştırma işleminin kesinleşip kesinleşmediğinin araştırılması, kamulaştırmanın kesinleşmesi halinde bu kısmın ifraz edilerek taşınmazın kalan bölümü üzerinden paydaşlığın giderilmesine karar verilmesi gerekirken, eksik inceleme sonucu yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428. maddesi uyarınca hükmün BOZULMASINA ve bozma sebebine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.02.2013 tarihinde oybirliğiyle karar verildi.
