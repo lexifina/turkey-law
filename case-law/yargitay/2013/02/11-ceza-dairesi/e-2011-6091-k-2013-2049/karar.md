@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/6091 E. , 2013/2049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Başka suçtan Denizli D Tipi Kapalı Ceza İnfaz Kurumunda tutuklu olarak bulunan sanığın talimat mahkemesi tarafından alınan 19.06.2008 tarihli savunmasında duruşmadan bağışık tutulmak istediğini beyan ettiği anlaşıldığından, 5271 sayılı CMK.nun 196. maddesine muhalefet edildiğine ilişkin tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan Karşıyaka 2. Asliye Ceza Mahkemesinin 25.12.2002 tarih ve 2002/467 esas ve 2002/837 karar sayılı ilamı suç tarihinden önce 03.02.2005 tarihinde kesinleşmiş ise de aynı mahkemenin 30.06.2005 tarihli ek kararı ile uyarlama kararı verildiği, kararın Yargıtay 8. Ceza Dairesinin 16.02.2011 tarih 2009/4646 esas ve 2011/1345 karar sayılı ilamı ile bozulduğu, bozma üzerine mahkemenin 27.12.2011 tarih 2011/147 esas ve 2011/460 karar sayılı ilamı ile sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmakla anılan hükmün tekerrüre esas alınamayacağının, bununla birlikte sanığın adli sicil kaydında yer alan İzmir 2. Asliye Ceza Mahkemesi'nin 08.04.2003 tarih, 2002/322 esas, 2003/207 karar sayılı ilamının tekerrüre esas olduğunun gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün tekerrüre ilişkin kısımdan "Karşıyaka 2. Asliye Ceza Mahkemesinin 2002/467-837" ibarelerinin çıkartılarak yerine "İzmir 2.Asliye Ceza Mahkemesi'nin 08.04.2003 tarih, 2002/322 esas, 2003/207 karar " ibarelerinin eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.02.2013 gününde oy birliğiyle karar verildi.
