@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2012/18204 E. , 2013/1679 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın, 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın zamanaşımı nedeniyle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın, 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacıya ait 1171 parsel sayılı taşınmazın 9315,23 m²'lik; 143 ada 34 parsel sayılı taşınmazın ise 28912,82 m²'lik kısımlarının,... Gölü Kıyı Kenar Çizgisi içersinde kalması nedeniyle,... Asliye Hukuk Mahkemesinin 27.10.2008 tarihinde kesinleşen 2006/97- 2007/302 sayılı kararı ile tapu kayıtlarının iptaline karar verilmesi üzerine, davacının 31.03.2011 tarihli dilekçe ile iş bu davayı açtığı anlaşılmıştır.
+4721 sayılı TMK'nun sorumluluk kenar başlığını taşıyan 1007. maddesinde "Tapu sicilinin tutulmasından doğan bütün zararlardan Devlet sorumludur. Devlet zararın doğmasında kusuru bulunan görevlilere rücu eder." hükmü yer almakta olup, burada Devletin sorumluluğu kusursuz sorumluluktur. Kusursuz sorumluluk; tapu siciline bağlı çıkarların ve ayni hakların yanlış tescili sonucu değişmesi ya da yitirilmesi ile bu haklardan yoksun kalınması temeline dayanır. Çünkü, sicillerin doğru tutulmasını üstlenen ve taahhüt eden Devlet, gerçeğe aykırı ve dayanaksız kayıtlardan doğan zararları da ödemekle yükümlüdür. Kusurun varlığı ya da yokluğu, Devletin sorumluluğu için önem taşımayıp, sadece Devletin, memuruna rücuu sırasındaki iç ilişkide önemlidir.
+
+Açıklanan nedenlerle, TMK'nun 1007. maddesinde düzenlenen objektif (kusursuz) sorumluluk halinin 818 sayılı Borçlar Kanununun 41. ve devamı maddelerinde düzenlenen haksız fiil sorumluluğu ile ilgisi bulunmadığından, aynı Kanununun 60. maddesindeki zamanaşımı kurallarının uygulanma imkanı olmadığı gibi, TMK'nun 1007. maddesine dayanılarak açılan davalar için de; ayrıca zamanaşımı süresi belirlenmemiştir.
+Bu itibarla 818 sayılı Borçlar Kanununun 125. (6098 sayılı Türk Borçlar Kanununun 146.) maddesindeki 10 yıllık genel zamanaşımı süresinin uygulanması esastır. Bu durumda;
+Mahkemece, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın TMK'nun 1007. maddesi uyarınca tazmini istemi ile açılan davada, zamanaşımı süresinin dolmadığı gözetilip, davacının gerçek zararının tespiti için öncelikle dava konusu taşınmazların, arsa mı, yoksa arazi mi olduğu belirlenip, bu konuda taraflara delillerini ibraz etmek üzere süre verildikten sonra, mahallinde yapılacak keşif sonucunda, taşınmaz arsa vasfında ise emsal karşılaştırması yapılarak; arazi vasfında ise gelir metodu esas alınarak, dava tarihindeki değerinin tespiti için alınacak bilirkişi kurulu raporuna göre hüküm kurulması gerekirken, yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 11.02.2013 gününde oybirliğiyle karar verildi.
