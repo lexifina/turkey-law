@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/2209 E. , 2013/3639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+HÜKÜM : Sanık hakkında açılan kamu davasının TCK.nun 102/4 ve 104/2. maddeleri gereğince zamanaşımı nedeniyle düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Daha önce incelenen dosyalarda mevcut olan Iğdır Cumhuriyet Başsavcılığının 2003/1829 sayılı Hazırlık dosyası üzerinden verilen 21.02.2003 tarihli Yetkisizlik kararına göre Iğdır'da bulunan ... Petrol'ün de içinde bulunduğu şirketlerin, gerçekte Türkiye'nin diğer bölgelerinden yurda sokulan kaçak akaryakıtın sınır ticareti kapsamında Nahçıvan'dan Iğdır'a getirilen akaryakıtmış gibi gösterilerek yasal statü kazandırılması amacıyla sahte fatura, irsaliye ve TSE uygunluk belgeleri düzenledikleri, bu şirketlerin bir kısmının Iğdır Valiliğince verilen Mazot Alım Satım Belgesinin bulunmadığı, suç yerinin motorinin satıldığı veya tüketildiği yer olması, ayrıca sahte olarak düzenlenen fatura ve evrakın kullanılmasında da suçun bu belgelerin kullanılmasıyla tamamlanacağı gerekçesiyle anılan şirketlerin Türkiye'nin 80 İlinde bulunan şirket ve kişilere düzenledikleri belge ve akaryakıt kaçakçılığı yönünden 80 İl Cumhuriyet Başsavcılığına Yetkisizlik kararları verildiği belirtilmektedir.
+Buna göre sanığa akaryakıt satan Medpa Gıda Akaryakıt Ltd Şirketi yetkilileri hakkında başkaca açılan dava veya davaların araştırılıp gerekirse birleştirilmeleri, suçun sübutu halinde teşekkül halinde kaçakçılık suçunun oluşup oluşmayacağı da düşünülerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.02.2013 günü oybirliğiyle karar verildi.
