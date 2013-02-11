@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17821 E. , 2013/1074 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 05.06.2008 gün ve 2006/755 Esas, 2008/667 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, ... 1. Aile Mahkemesinin 25.04.2004 tarih ve 2003/308 Esas, 2004/832 Karar sayılı ilamı ile şikâyetçi anneye teslimine karar verilen 9 yaşındaki çocukları Melis Ümmühan'ı kaçırarak ilamın yerine getirilmesini engelleme eylemi ile 2004 sayılı İİK.nın 341. maddesindeki hükmü ihlal ettiği ve TCK.nın 234/1-2. maddesinde öngörülen suçun çocuğun anneye teslim edilmemesi nedeniyle unsurlarının oluşmadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.02.2013 tarihinde oybirliğiyle karar verildi.
