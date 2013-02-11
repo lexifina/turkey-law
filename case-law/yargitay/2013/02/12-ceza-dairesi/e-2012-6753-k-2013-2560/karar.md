@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/6753 E. , 2013/2560 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/1, 89/2-b, 52/2, 53/6. maddeleri gereğincemahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa ait sürücü belgesi bilgileri Uyap ortamından alınarak dosya içerisine konulduğundan (1) nolu, 5271 sayılı CMK'nın 226/2. maddesi uyarınca cezaya ek olarak güvenlik tedbirlerinin uygulanabileceği haller ilk defa duruşmada ortaya çıkarsa ek savunma verilmesi gerektiği, somut olayda ise sürücü belgesinin geri alınmasının yargılamanın başından beri verilen cezaya ek olarak uygulanabilir nitelikte olup ek savunma gerektirmediği anlaşılmakla (2) nolu, dosya kapsamına ve bilirkişi raporuna göre, kazanın oluşumunda asli ve tam kusurlu sanık hakkında sürücü belgesinin 1 yıl süre ile geri alınmasında isabetsizlik bulunmadığından (3) nolu bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme yapıldığına, fazla ceza verildiğine, cezanın tecil edilmesi gerektiğine, sürücü belgesinin geri alınmasına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezasının, 5083 sayılı Kanunun 1. maddesi ile hükümden önce 01.01.2009 tarihinde yürürlüğe giren Bakanlar Kurulunun 04.04.2007 tarih ve 2007/11963 sayılı kararının 1. maddesi uyarınca Türk Lirası (TL) olarak belirlenmesinde zorunluluk bulunması karşısında “YTL” olarak belirlenmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükümdeki “YTL” ibarelerinin “TL” olarak değiştirilmesi suretiyle suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 11.02.2013 tarihinde oybirliğiyle karar verildi.
