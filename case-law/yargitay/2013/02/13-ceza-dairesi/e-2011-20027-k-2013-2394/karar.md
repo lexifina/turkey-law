@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2011/20027 E. , 2013/2394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, kimliği hakkında yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 22.01.2013 tarih ve 2012/1431 esas 2013/18 karar sayılı içtihadında belirtildiği üzere, “Sanık hakkında hükmolunan cezanın TCK'nın 58/6-7 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine” denilmiş olması ve 5275 sayılı kanunun 108/2. maddesinde, “Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca tekerrüre esas alınacak ilamın infaz aşamasında belirlenebilecek olması karşısında, hükümde tekerrüre esas alınacak ilamın gösterilmemesi nedeniyle tebliğnamede bozma isteyen düşünce benimsenmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Mahkumiyet hükmünde, mükerrir olan sanık hakkında TCK’nın 58/6-7. maddesi gereğince “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi ile yetinilmesi gerekirken, infazdan sonra 2 yıl denetim süresi belirlenmesi,
+2-Sanık hakkında tekerrür nedeniyle belirlenen denetim süresi içinde uygulama yeri olmayan ve infazda karışıklığa yol açacak şekilde 5237 sayılı TCK'nın ertelemeye ilişkin 51. maddenin 5. ve 8. bentlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 Sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hükümde tekerrür ile ilgili kısımda “cezanın infazından sonra 2 yıl denetim süresi belirlenmesine, 51/5 gereğince uzman kişi tarafından öğütte bulunularak rapor düzenlemesinin istenmesine, denetim süresi yükümlülüklere uygun geçirildiği takdirde 51/8 gereği cezanın infaz edilmiş sayılmasına” ilişkin 9,10,11. fıkraların çıkarılarak yerine “cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 11.02.2013 tarihinde oy birliği ile karar verildi.
