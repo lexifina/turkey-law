@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/14782 E. , 2013/1068 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 14.12.2007 gün ve 2007/72 Esas, 2007/398 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar ... ve ... ile ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ...'in diğer sanıklarla irade birliği içinde haraket ederek kaçırma sırasında katılanın bindirildiği aracı kullanma eyleminin asli faillik niteliği taşıdığının anlaşılması karşısında, tebliğnamedeki bu hususta bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar ... ve ... hakkında ... Sulh Ceza Mahkemesince verilen görevsizlik kararı ile sanık ... hakkında ... Cumhuriyet Başsavcılığınca düzenlenen 12.11.2007 tarihli ek iddianamede yer alan 5237 sayılı TCK.nın 110. maddesindeki etkin pişmanlık hükmünün uygulanmama ihtimaline binaen sanıklara CMK.nın 226. maddesi uyarınca ek savunma hakkı verilmeksizin savunma hakkının kısıtlanması suretiyle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanıklar hakkında, TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin, 53/1-c madde ve bendinde sayılan velâyet hakkı, vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun sadece kendi altsoyu yönünden koşullu salıverilme tarihine kadar süreceği, altsoyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden, yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanıklar ... ve ... ile ... müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.02.2013 tarihinde oybirliğiyle karar verildi.
