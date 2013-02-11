@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2012/6959 E. , 2013/720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- KARAR -
+...)Yargılama sırasında dava dilekçesi ekli duruşma gününü bildirir tebligat davalı ...'a tebliğ edildikten sonra bilirkişi raporunu içerir tebligatın adreste tanınmaması ve kaydının bulunmaması sebebiyle iade edilmesi üzerine Tebligat Kanunu'nun 35. Maddesine göre tebliğ yapılmış, gerekçeli karar ve davacı vekilinin temyiz dilekçesi de anılan madde hükmüne göre tebliğ edilmiştir.
+Mahkemece, koşulları oluşmadığı halde gerekçeli karar ve davacı vekilinin temyiz dilekçesinin 7201 sayılı Tebligat Kanunu'nun 35. maddesi gereğince tebliği usulsüz olup, anılan Kanun'un ....01.2011 tarihinde 6099 sayılı Kanun'un .... Maddesi ile değişik 35/.... maddesinde yer alan "adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır” hükmü uyarınca ilgili Nüfus Müdürlüğü'nden anılan davalının adres kayıt sisteminde kayıtlı adresi sorulup, adres kayıt sisteminde bulunan yerleşim yeri adresinin bildirilmesi ve bildirilen adresin önceki veya yeni bir adres olması halinde bu adrese gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin Tebligat Kanunu'nun .../.... ve .../.... maddelerine ve Yönetmeliğin ilgili hükümlerine uygun olarak tebliğ edilmesi; adres kayıt sisteminde yerleşim yeri adresi bulunmadığının bildirilmesi halinde ise anılan Kanun'un 35/.... maddesine göre şimdiki gibi önceki adrese tebliğinin sağlanması, temyiz süresinin geçmesi beklendikten, hükmü temyiz etmesi halinde temyiz dilekçesinin,
+...)Davalılar hakkında ... Ağır Ceza Mahkemesi'nin 2009/239 Esas sayılı dosyanın sonuçlanıp sonuçlanmadığı sorulup, sonuçlanmış ise karar örneğinin,
+Eklenmesinden sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....02.2013 tarihinde oybirliğiyle karar verildi.
