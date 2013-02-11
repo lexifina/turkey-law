@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/13885 E. , 2013/1505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Hükme esas alınan bilirkişi kurulu raporunun incelenmesinden, pilon yerinin zemin metrekare değeri ile çarpımı sonucunun 1.650,00 TL olması gerekirken maddi hata sonucu 2.650,00 TL olarak belirlenmesi suretiyle toplam kamulaştırma bedelinin fazla hesaplanmış olması, mahkemece de rapora göre hüküm kurulması ve idarece davalı adına bankaya yatırılan bedel ile hüküm altına alınan bedel arasındaki farkın mahsubu ile geriye kalan paranın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerektiğinin düşünülmemesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 1.bendinde yer alan "8.842 TL”nin metinden çıkartılarak yerine "7.842 TL” yazılması ve hüküm fıkrasının 1. bendinin son satırında yer alan "bakiye kalan kısmın kararın kesinleşmesi ile birlikte davacı tarafa iadesine" ibaresinin metinden çıkartılarak yerine " idarece fazla yatırılmış olan miktarın davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faizi ile birlikte davacı idareye ödenmesine" ibaresinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 11.02.2013 gününde oybirliğiyle karar verildi.
