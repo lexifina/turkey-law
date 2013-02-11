@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4693 E. , 2013/767 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sonucunda Cumhuriyet Mahallesi çalışma alanında bulunan 505 ada 4 ve 509 ada 2 parsel sayılı 19515.92 ve 9396.28 metrekare yüzölçümündeki taşınmazlar, tapu kaydı ve harici satın alma nedeniyle payları oranında ... mirasçıları adlarına tespit ve tescil edilmiştir. Kadastrodan sonra yapılan pay devri nedeniyle taşınmazlar ... mirasçılarından davalı ... ... ve ...'a kayden intikal etmiştir. Davacılar ... ve ..., tapu kaydına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı taraf yararına Kadastro Kanunu'nun tespit günü yürürlükte bulunan 13/B-c maddesinde öngörülen şartlarının gerçekleştiğinin belirlenmesine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.02.2013 gününde oybirliği ile karar verildi.
