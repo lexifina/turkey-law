@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13287 E. , 2013/2063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : TCK. nun 206, 43/1. maddeleri uyarınca 3 ay 22 gün hapis cezasına hükmedilmesine dair.
+
+5237 sayılı TCK.nun 206. maddesinde düzenlenen "resmi belgenin düzenlenmesinde yalan beyan” suçunun oluşumu için madde gerekçesinde de açıklandığı üzere, kişinin açıklamaları üzerine düzenlenen resmi belgenin bu beyanın doğruluğunu ispat edici bir güce sahip olması gerekli olup, beyanı alan memurun bu beyanın doğruluğunu araştırıp, bu beyanın doğruluğuna tam olarak kanaat getirdikten sonra bu belgeyi düzenlemek durumunda ise, diğer bir deyişle belge sadece beyan esas alınarak değil yapacağı/yapması gerektiği inceleme ve araştırmalar sonucunda meydana getirilmekte ise bu suç oluşmayacaktır. Somut olayımızda ise; sanığın trafik görevlilerinin yaptıkları denetimler sırasında suça konu şikayetçi ...’e ait gerçek sürücü belgesini ibraz ederek şikayetçi hakkında birden fazla kez cezai işlemler uygulanmasına neden olması şeklinde gerçekleşen eyleminde, trafik görevlilerinin ibraz edilen sürücü belgesinin ibraz eden şahsa ait olup olmadığını denetleme görev ve yetkilerinin bulunması karşısında; atılı suçun unsurları itibariyle oluşmadığı gözetilmeden, yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.02.2013 gününde oybirliğiyle karar verildi.
