@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/13604 E. , 2013/2518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkilinin davalı ... Şirketi'nin işletmiş olduğu ... akaryakıt istasyonundan mazot aldığını, alınan mazot nedeniyle aynı gün aracın arıza yaptığını, yapılan tamirata rağmen arızanın tam olarak giderilemediğini, aracın bir süre yetkili serviste kaldığını, araç yetkili serviste iken mahkeme aracılığıyla tespit yapıldığını, tespit raporu ile arızanın yakıttaki su ve pislikten kaynaklandığının tespit edildiğini, müvekkilinin arızanın giderilmesi için 3.977,28 TL masraf yaptığını belirterek müvekkilinin araç için yaptığı masraf ve aracı belirli bir süre kullanamamaktan kaynaklanan zarar toplamı 8.107,28 TL'nin şimdilik 4.000,00 TL'sinin davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri; davacı tarafın iddialarının doğru olmadığını savunarak davanın reddini istemişlerdir.
+Mahkemece toplanan delillere göre; 22.12.2011 tarihli duruşmada davacı vekiline bilirkişi ücreti ve talimat masraflarından oluşan gider avansını yatırması için iki haftalık kesin süre verildiği, ancak kesin süre içinde masrafın yatırılmadığı, böylece davanın ispatı için gerekli olan delilin de toplanamadığı, davacı iddialarının soyut olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle taraf şirketlerinin ünvanlarının karar başlığında eksik yazılmasının her zaman düzeltilebilecek maddi hata niteliğinde olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.02.2013 gününde oybirliğiyle karar verildi.
