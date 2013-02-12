@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/10579 E. , 2013/2202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanığın TCK.nun 204/1, 53. maddeleri gereği 1 yıl hapis cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.
+
+1- Hükmün aslını oluşturan kısa kararın tefhim edildiği 31.12.2008 günlü oturuma ilişkin duruşma tutanağının 1 ve 2. sayfasının zabıt katibi tarafından imzalanmaması suretiyle 5271 sayılı CMK'nun 219. maddesine aykırı davranılması,
+2- 5237 sayılı TCK’nun 204/1. maddesinde, öngörülen hapis cezasının alt sınırının 2 yıl hapis cezası olduğu gözetilmeden sanık hakkında 1 yıl hapis cezasına hükmolunmak suretiyle eksik ceza tayini yasaya aykırı,
+3- Sanığın gerçekte alması gereken ceza miktarı itibari ile 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231/5. maddesinden yararlanabileceği anlaşılmasına göre; adli sicil kaydında yer alan 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetine ilişkin eylemin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı çek kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü cihetle sanık hakkında 5237 sayılı Yasanın 51. maddesinin uygulanıp uygulanmayacağınının karar yerinde tartışılmasında ve 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceği hususunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz bulunmadığından ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 12.02.2013 gününde oybirliği ile karar verildi.
