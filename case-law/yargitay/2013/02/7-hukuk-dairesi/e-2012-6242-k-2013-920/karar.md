@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/6242 E. , 2013/920 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve davalı Türkiye Elektrik Dağıtım A.Ş. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, abonelik sözleşmesinden kaynaklanan menfi tespit istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı taraf vekilleri temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve karara dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin kararda gösterilen gerekçelere göre davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ...'tan alınmasına, peşin alınan harcın mahsubu ile geriye kalan 242,98 TL harcın davalı Türkiye Elektrik Dağıtım A.Ş.'den alınmasına, 12.02.2013 gününde oybirliği ile karar verildi.
