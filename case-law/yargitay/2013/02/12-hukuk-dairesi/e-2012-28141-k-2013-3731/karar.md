@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2012/28141 E. , 2013/3731 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bakırköy 4. İcra Hukuk Mahkemesi
+TARİHİ : 20/09/2012
+NUMARASI : 2012/529-2012/865
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimitarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan kamulaştırmasız el atma nedeniyle tazminata ilişkin ilamlı takibe karşı borçlunun, 2942 Sayılı Yasanın geçici 6.maddesi gereğince uygulanan hacizlerin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece; idarenin 6111 Sayılı Kanunun geçici 2.maddesinde belirtilen hususların yerine getirildiğine ilişkin dosyaya hukuken geçerli bir yazılı belge sunmadan haciz işlemlerinin iptal taleplerinin TMK'nun 2.maddesinde belirtilen hakkın kötüye kullanılması yasağı kapsamında kaldığı, bununda hukuk tarafından korunmayacağı belirtilerek şikayetin reddine karar verilmiştir.
+2942 Sayılı Kamulaştırma Kanunu'nun geçici 6.maddesinin son fıkrasında yer alan haczedilmezliğe ilişkin düzenleme, anılan maddenin yürürlük tarihinden sonra ve bu maddeye göre uzlaşma prosedürü uygulanması sonucunda uzlaşma tutanağı ile ya da mahkeme ilamı ile tazminat ödenmesine karar verilmesi durumunda, anılan tazminatın tahsili için yapılacak icra takiplerine ilişkindir. Maddenin yürürlük tarihi olan 30.06.2010 tarihinden önce hüküm altına alınmış kamulaştırmasız el atma nedeniyle tazminat alacakları ise anılan madde kapsamında bulunmadığından, böyle bir alacağın tahsili amacıyla yapılan icra takipleri nedeniyle bu maddenin son fıkrasında yer alan haczedilmezliğe ilişkin hükmün uygulanması mümkün değildir.
+Somut olayda alacaklının takibine dayanak yaptığı Bakırköy 3.Asliye Hukuk Mahkemesi'nin kamulaştırmasız el atma nedeniyle tazminata ilişkin ilamlarının karar tarihi 19.04.2012 olup, 2942 Sayılı Kamulaştırma Kanunu'nun geçici 6.maddesinin yürürlüğe girdiği 30.06.2010 tarihinden sonrasına ilişkindir. Bu durumda anılan maddenin olayda uygulama yeri bulunduğundan, borçlu idarenin bu maddeye dayalı olarak haczedilmezlik şikayetinde bulunması yasaya uygundur.
+O halde mahkemece açıklanan nedenlerle şikayetin kabulü ile hacizlerin kaldırılmasına karar verilmesi gerekirken yasada öngörülmediği halde takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/02/2013 gününde oybirliğiyle karar verildi.
