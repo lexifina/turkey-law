@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/18630 E. , 2013/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır.Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi,mağdurun durumu,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanıkların, ... petrol istasyonuna geldikleri burada pompacı olarak görev yapan şikayetçi ...'e 15,00 TL'lik mazot doldurması istedikleri, sanık ...'ın 100,00 TL parasının olduğunu ve bozuk parasının olmadığını söylediği ve şikayetçi ...'in 100,00 TL bozuk para getirdiği, ...'ın 100,00 TLyi şikayetçiden aldığı ve içerisinden 15,00 TL'sini alarak şikayetçiye mazot bedeli olarak verdiği ancak kendisinde bulunan 100,00 TL yi vermediği, şikayetçi ile paranın verildiği konusun da tartıştığı esnada önceden verdikleri suçu işlemeye yönelik fikir birliği içerisinde olay yerinde kasaya giderek etrafı kontrol eden sanık ...'in şikayetçi ile sanık ... tartıştıkları yere gelerek olayda yanlışlık olduğunu, şikayetçinin parayı aldığını, biz dolandırıcı değiliz şeklinde sözler söyleyerek olaya müdahale ettiği, tartışma sırasında sanıkların aniden araca binerek olay yerinden kaçarak gittikleri, şikayetçinin olayı jandarmaya haber ederek sanıkları araçla takip ettiği, bu şekilde sanıklar ... ve ...'ın üzerine atılı dolandırıcılık suçunu işledikleri,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Sanıkların, şikayetçiye karşı işledikleri kabul edilen dolandırıcılık suçuna konu 100 TL'yi, sikayetçinin kendilerini takibi sonucunda kolluk kuvvetleri tarafından yakalanmadan önce kendilerinin rızası ile şikayetçiye tamamen ödemeleri karşısında, sanıklar hakkında TCK’nun 168/1.maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayııl CMUK.nun 321.maddesi uyarınca BOZULMASINA, 12.02.2013 gününde oybirliğiyle karar verildi.
