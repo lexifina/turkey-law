@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/8291 E. , 2013/1162 K.
+
+"İçtihat Metni"Taksirle yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nun yapılan yargılaması sonunda; değişen suç vasfına göre kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 14.11.2008 gün ve 2008/239 Esas, 2008/203 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.02.2013 tarihinde oybirliğiyle karar verildi.
