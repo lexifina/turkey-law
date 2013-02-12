@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/15990 E. , 2013/2561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dikili Ağaç, Fidan veya Bağ Çubuğuna Zarar Verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sera yapımı için ağaç ihtiyacı olan sanık ...'nin, kayın pederi olan diğer sanık ...'a ait tarlanın sınırında bulunan akasya ağaçlarını keserken, sınırda bulunan ve katılana ait tarla içerisinde kalan 3 adet akasya ve 1 adet söğüt ağacını kestiğinin iddia olunduğu somut olayda; sınırda bulunan çitlerin zamanla çürümesi nedeniyle sınırın belli olmaması ve sınırın ancak keşif sırasında fen bilirkişisi tarafından net olarak tespit edilebilmesi karşısında, suça konu ağaçların mülkiyetinin kime ait olduğu hususunda ihtilafın bulunması ve sanıkların ağaçları mala zarar verme kastıyla kestiği konusunda şikayetçinin iddiasından başkaca kanıt elde edilmemesi nedeniyle "kuşkudan sanık yararlanır" (in dubio pro reo) ilkesi gereğince sanıkların beraatlerine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/02/2013 gününde oybirliğiyle karar verildi.
