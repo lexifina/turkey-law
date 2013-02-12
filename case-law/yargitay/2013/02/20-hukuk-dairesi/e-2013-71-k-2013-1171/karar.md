@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2013/71 E. , 2013/1171 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 182 ada 8 sayılı parsel, çamlık niteliği ile Hazine adına tesbit edilmiştir. Davacı, taşınmazın babasından kendisine intikal ettiğini iddia ederek, tespitin iptali ile adına tapuya kayıt ve tesciline karar verilmesini talep etmiştir. Mahkemece davanın kısmen kabulü ile 182 ada 8 parsel sayılı taşınmazın fen bilirkişi ...ın 20.02.2010 tarihli krokili raporundaki gibi ifraz edilerek (A) ve kırmızı renkle işaretli 648 m2'lik kısmının en son parsel numarası verilmek suretiyle tarla olarak ... ... 21.12.1977 doğumlu ... adına, (B) harfi ve yeşil renkli işaretli 8 parselin kalan kısmının 1296.62 m2 yüzölçümü ile orman olarak ... adına kayıt ve tesciline karar verilmiş, hüküm davalı Hazine tarafından (A) harfi ile gösterilen kısma ilişkin olarak temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1949 yılında yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/02/2013 gününde oy birliği ile karar verildi.
