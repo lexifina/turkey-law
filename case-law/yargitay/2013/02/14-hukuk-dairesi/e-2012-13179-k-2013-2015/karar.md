@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2012/13179 E. , 2013/2015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 04.07.2007 gününde verilen dilekçe ile satış vaadi sözleşmesine dayalı tapu iptali ve tescil, 17.12.2007 ve 26.12.2007 tarihli dilekçeler ile satış vaadi sözleşmesinin iptali istenmesi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, birleştirilen davanın reddine dair verilen 07.06.2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-davacı ... vekili ile davacı ... vekili tarafından istenilmekle, tayin olunan 12.02.2013 günü için yapılan tebligat üzerine temyiz eden davalı-davacı ... vekili Av. ..., birleştirilen dava davacısı ... vekili Av. ... ile karşı taraf davacı-davalı ... vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece uyulan Dairemizin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 990,00 TL'şer Yargıtay duruşma vekalet ücretinin birleştirilen dava davacıları ... ve ...'dan ayrı ayrı alınarak davacı-davalı Hüseyin ...'e verilmesine 12.02.2013 tarihinde oybirliği ile karar verildi.
