@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/1194 E. , 2013/2302 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... .vekili Avukat Ö... tarafından, davalı ... aleyhine 07/09/2007 gününde verilen dilekçe ile kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 20/10/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/02/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalı vekili Avukat .....geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunaların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 990,00 TL duruşma avuktalık ücreti ile aşağıda yazılı onama harcının temyiz eden davacılara yükletilmesine, peşin alınan harcın bundan mahsubuna 12/02/2013 gününde oybirliğiyle karar verildi.
