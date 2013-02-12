@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/14361 E. , 2013/1125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili 04/07/2008 tarihli dava dilekçesinde sınırlarını bildirdikleri Ulukapı Köyünde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Yasanın 713. maddesi hükmüne göre davacılar adlarına tescilini istemiştir. Mahkemece, 17/11/2008 tarihli krokide (B) harfi ile gösterilen 2759 m2, (D) harfi ile gösterilen 250 m2, (E) harfi ile gösterilen 3675 m2 ve 26/08/2009 tarihli krokide (T) harfi ile gösterilen 877 m2 ile işaretli taşınmazların davacılar adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu 06/07/1972 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 13/11/1992 tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 1963 yılında yapılmış ve kesinleşmiştir. Çekişmeli taşınmazlar bu çalışmada taşlık ve çalılık niteliği ile tesbit harici bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacılar yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/02/2013
+gününde oy birliği ile karar verildi.
