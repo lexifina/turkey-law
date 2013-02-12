@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/232 E. , 2013/2148 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK.nun 7/2 maddesi hükmüne göre, “suçun işlendiği zaman yürürlükte bulunan kanun hükmü ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.” Aynı maddenin üçüncü fıkrasına göre ise, “hapis cezasının ertelenmesi, koşullu salıverme ve tekerrürle ilgili olanlar hariç, infaz rejimine ilişkin hükümler derhal uygulanır”. Bu kurallara aykırı olarak sanık hakkında suç tarihinde yürürlükte olmayan, infaz rejimi ile ilgili bulunan ve sanık aleyhine sonuç doğuran 5237 sayılı TCK.nun 58/6 madde ve fıkrası gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirlmesine ve CGİK.nun 108/4 maddesinin uygulanmasına karar verilmesi yasaya aykırı ise de; yeniden yargılanmasını gerektirmeyen bu hususlarda 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasının 1-a bendinin yedi ve sekizinci parağraflarında yer alan TCK.nun 58/6 ve CGİK.nun 108/4 maddelerinin uygulandığı bölümlerin karardan çıkartılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 12.02.2013 gününde oybirliğiyle karar verildi.
