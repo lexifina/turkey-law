@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2012/10879 E. , 2013/3148 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 16.2.2009 tarihli vekaletname ile davalı şirketin, Siirt Belediyesinden olan alacaklarının tahsili için toplam 1.625.567,55 TL asıl alacak üzerinden takipler başlattığını, ne var ki söz konusu takipler devam etmekte iken 9.10.2009 tarihinde azledildiğini, haksız azil nedeniyle Avukatlık Asgari Ücret Tarifesi üzerinden hesaplanan 117.232,37 TL akdi ve aynı miktar karşı taraf vekalet ücretine hak kazandığını, oysa ki 8.000,00 TL ödeme yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, toplam 226.464,74 TL ücret alacağının, azil tarihinden itibaren işletilecek faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, taraflar arasında, iş bu dava açıldıktan sonra, 18.5.2010 tarihli protokol ile anlaşmaya varıldığını, söz konusu protokole göre, davacının toplam bakiye alacağının 68.500,00 TL olduğu kabul edilip, makbuzlarla ödendiğini, davacıya hiçbir borçları kalmadığını savunarak, davanın reddini dilemiştir.
+Mahkemece alınan bilirkişi raporu gereğince, azlin haksız olduğu kabul edilerek, davanın kısmen kabulüne, 139.556,92 TL alacağın dava tarihinden itibaren işleyecek temerrüt faizi ile birlikte ve daha önce yapılan toplam 93.500,00 TL’lik ödemenin, alacaktan mahsup edilmek suretiyle davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı, haksız azil nedeniyle vekalet ücreti alacağının tahsilini istemiş, davalı ise, açılan iş bu davadan sonra tarafların sulh olduklarını savunarak, 18.5.2010 tarihli protokolü ibraz etmiştir. Her iki tarafın da imzasını taşıyan ve aslı ibraz edilen söz konusu protokole karşı mahkemece, 20.9.2011 tarihli celsede davacı vekiline beyanlarını sunması için süre verilmiş olmasına, takip eden celsede de talep üzerine, bu hususta verilen sürenin gelecek celseye kadar uzatılmış olmasına rağmen, davacı tarafın protokole karşı diyecekleri sorulmadan ve mahkemece söz konusu protokol değerlendirilmeden yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, (2) no’lu bent gereğince davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.02.2013 gününde oybirliğiyle karar verildi.
