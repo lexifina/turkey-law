@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/18609 E. , 2013/2553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Eskişehir Posta İşletme Merkezi Müdürlüğünde dağıtıcı ve araç şoförü olarak çalışan sanıkların, Eskişehir Cumhuriyet Başsavcılığı'ndan İstanbul Darphane ve Damga Genel Müdürlüğü'ne incelenmek üzere gönderilen 119 adet 1 TL'lik madeni paraların içinde bulunduğu değerli koliyi merkez postaneden aldıkları, sanayide bulunan posta işletme merkezine teslim etmeleri gerektiği halde teslim etmedikleri iddia olunan somut olayda; kolilerin posta işletme merkezine teslimi sırasında açıkça bir tespit yapılmadığı gibi, kolilerin koli odasına konulduğu sırada da görevli bulunmaması nedeniyle ne kadar koli indirildiğinin tespitinin yapılamadığı, koli odasının kapısının açık olduğu ve görevlinin ancak saat 18.00'de gelerek kolileri saydığında eksikliğin tespit edildiği, bu durumda suça konu değerli kolinin nasıl ve ne şekilde kaybolduğunun tespit edilemediği anlaşıldıldığından, sanıkların mahkumiyetine yeter nitelik ve derecede suçun sübutuna ilişkin kesin ve inandırıcı deliller elde edilemediğine dair beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.02.2013 gününde oybirliğiyle karar verildi.
