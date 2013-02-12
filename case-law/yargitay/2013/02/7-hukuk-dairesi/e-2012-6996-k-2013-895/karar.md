@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/6996 E. , 2013/895 K.
+
+"İçtihat Metni"
+Dava konusu 122 ada 41 parsel sayılı taşınmaz ile aynı adada bulunan 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 parsel sayılı taşınmazlara ait kesinleşme şerhini gösterir kadastro tutanaklarının onaylı örnekleri ile kadastroca oluşturulan tapu kayıtlarının Tapu Müdürlüğünden, hükmen kesinleşenler varsa onaylı mahkeme kararı ile varsa Yargıtay ilamlarının ilgili mahkemesinden getirtilerek, davası derdest olan taşınmazlar varsa dosya inceleme tutanaklarının düzenlenerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.02.2013 gününde oybirliği ile karar verildi.
