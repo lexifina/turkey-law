@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5986 E. , 2013/840 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Gümüldür Cumhuriyet Mahallesi çalışma alanında bulunan 2731 ada 1 parsel sayılı 13905,87 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmazın dört hisse itibari ile ..., ..., ... ve ...kullanımında olduğu, taşınmaz üzerindeki zeytin ağaçlarının da adı geçenlere ait olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ... vekili, çekişmeli parselin yalnızca müvekkili zilyetliğinde olduğunu belirterek, lehine zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabülüne, beyanlar hanesindeki mevcut zilyetlik şerhinin iptali ile yerine taşınmazın davacı ... tarafından kullanıldığının ve üzerindeki zeytin ağaçlarının kendisine ait olduğunun şerh edilmesine, taşınmazın tarla niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.02.2013 gününde oybirliği ile karar verildi.
