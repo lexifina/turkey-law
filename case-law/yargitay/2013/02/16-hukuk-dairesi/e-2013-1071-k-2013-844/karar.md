@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1071 E. , 2013/844 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Hasanpaşa Mahallesi çalışma alanında bulunan 131 ada 3 parsel sayılı 271,33 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı, çekişmeli taşınmazın kendi zilyetliğinde olduğu iddiasıyla dava açmış, lehine zilyetlik şerhi verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda taşınmazın tespit gibi tesciline, beyanlar hanesine "iş bu taşınmaz bahçe ve üzerinde bir katlı ev olarak 1985 yılından beri ...'ten olma ...'nün fiili kullanımındadır." şeklinde şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın 3402 sayılı Yasa'nın 12/3. maddesinde öngörülen sürede açılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.02.2013 gününde oybirliğiyle karar verildi.
