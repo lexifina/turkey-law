@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10560 E. , 2013/2241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK nun 204/1, 62, 53/1. maddeleri uyarınca 1 yıl 8 ay hp, hak yoksunluğu.
+
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nun 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yargılama aşamasında sanığın savunmalarında aynı olayla ilgili Karşıyaka 4 ve 5. Asliye Ceza mahkemelerinde de yargılandığını ve ceza aldığını belirtmesi, UYAP ortamında yapılan araştırmada Karşıyaka 5. Asliye Ceza mahkemesinin 19.11.2007 gün ve 2006/1110 esas, 2007/857 sayılı kararında sanık hakkında dava konusu 35 AE 2405 plaka sayılı aracın muayene işleminde ve belirtilen diğer 15 adet başka plakalı araç muayene işlemlerinde sahtecilik suçlarından zincirleme şekilde resmi belgede sahtecilik suçundan mahkumiyet hükmü verildiğinin anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılama yapılmaması açısından; sanık hakkında araç muayene işleminde sahtecilik suçlarından açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması ve muvafakat verilmesi halinde davaların birleştirilmesi, aksi takdirde ilgili dosyanın bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre, diğer sahtecilik suçlarının tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.02.2013 gününde oybirliği ile karar verildi.
