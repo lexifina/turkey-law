@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2011/20075 E. , 2013/2716 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Beraat
+
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; kamuoyu tarafından tanınan, özellikle magazin basını tarafından zaman zaman haberleri yapılan katılan ...'ın, Zeki Tanyeri isimli kişiyle, kamuya açık alanda, yan yana oturdukları sırada çekilmiş fotoğrafının, Sabah Gazetesinin Günaydın ekinde, magazin haberleri içerikli köşeyi hazırlayan gazeteci sanık tarafından, “İşte aşkın kanıtı” başlıklı haberde yayınlandığı olayda; haber içeriğinin ve haberle beraber yayınlanan fotoğrafın görünür gerçeğe uygun olması, kamuya mal olmuş katılanın haberinin yapılmasında kamu yararı ve toplumsal ilginin bulunması, haberi yapılan konunun güncel olması, haberde kullanılan ifadelerin, habere konu olayla fikri bağlantısının bulunması, haberin verilişinde abartılı, saldırgan ve tahkir edici bir dil kullanılmayıp, ölçülülük ilkesinin ihlal edilmemiş olması karşısında, yayınlanan haber ve okuyucunun görgüsüne sunulan fotoğrafın, basının haber verme hakkı sınırları içerisinde kalması sebebiyle, katılanın özel hayatının gizliliğinin ihlal edildiğinin kabulünün mümkün olmadığı anlaşılmakla, yapılan yargılama sonucunda, sanığa yüklenen suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığa atılı suçun sabit olduğuna ilişkin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, 5271 sayılı CMK’nın 223/9. maddesi de gözetilerek, hükmün isteme uygun olarak ONANMASINA, 12.02.2013 tarihinde oybirliğiyle karar verildi.
