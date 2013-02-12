@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/791 E. , 2013/1206 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Sulh Ceza Mahkemesinden verilen 26.04.2011 gün ve 2010/1736 Esas, 2011/704 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki Maliye Hazinesi vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hazine vekilinin 26.04.2011 tarihli duruşmada sanıktan şikâyetçi olduğu ve davaya katılma talep ettiği, mahkemenin ise hazinenin suçtan zazar gören sıfatının bulunmadığından bu talebi reddettiğinin anlaşılması karşısında, suçtan doğrudan zarar görmeyen ve hükmü temyize hakkı bulunmayan hazine vekilinin temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 12.02.2013 tarihinde oybirliğiyle karar verildi.
