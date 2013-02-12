@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/98 E. , 2013/1995 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, Kurum zararının rücuen tahsili istemine ilişkindir.
+Davacı SGK Başkanlığı vekili hükmü temyiz etmiş ise de, hükmün Hukuk Usulü Muhakemeleri Kanununun 427. maddesi uyarınca kesin nitelikte olması nedeniyle, temyiz isteminin Mahkemece reddine karar verilmiştir.
+Temyiz isteminin Mahkemece reddine ilişkin iş bu hükmün davacı SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine, isteğin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla, dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+İşin esasına ilişkin kararın, Hukuk Usulü Muhakemeleri Kanununun 427. maddesi kapsamına uygun olarak miktar itibarîyle kesin nitelikte bulunması nedeniyle temyizinin kabil olmadığı dosya içeriğinden anlaşılmakla, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan 25.11.2011 tarihli ek kararın ONANMASINA, 12.02.2012 gününde oybirliğiyle karar verildi.
