@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/4737 E. , 2013/929 K.
+
+"İçtihat Metni"
+Dosyanın incelenmesinde davalının temyiz harçlarını yatırdığına dair sayman alındısına rastlanılmamıştır. 492 Sayılı Harçlar Kanunu gereğince ödenmesi gerekli harçlar ödenmedikçe müteakip usulü işlemler yapılamaz. Harç yatırılmış ise ilgili makbuzun dosya içerisine konulması, yatırılmadığının tespiti halinde ise harçların yatırılması için kararı temyiz eden davalı tarafa açıklamalı davetiye çıkarılması, çıkartılacak davetiyede harç yatırılmadığı takdirde temyizden vazgeçmiş sayılacağının hatırlatılması, bu konuda kesin süre verilmesi, bundan sonra dosyanın bizzat Mahkeme Hakimi tarafından titizlikle incelenmesi, harçların kontrol edilmesi, gereksiz yazışma ve masraf kaybına neden olunmaması, daha sonra temyiz incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın yerel mahkemesine, İADESİNE, 12.02.2013 gününde oybirliği ile karar verildi.
