@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/206 E. , 2013/1177 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ilişkin kurulan hükme karşı sanık müdafiin vâki temyiz talebinin reddine dair ... Asliye Ceza Mahkemesinden verilen 15.10.2012 gün ve 2010/252 Esas, 2012/72 Karar sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 12.02.2013 tarihinde oybirliğiyle karar verildi.
