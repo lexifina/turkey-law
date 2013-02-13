@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2011/1433 E. , 2013/4053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanıkların beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+19.01.2001 tarihinde sanık ...'de 21.000 paket kaçak sigara ele geçirilmesi üzerine, olay nedeni ile bu sanık hakkında 18.02.2008 tarihli iddianame ile kamu davası açıldığı ve 31.01.2008 tarihinde sanık ...'da 299 şişe gümrük kaçağı viski ele geçirilmesi üzerine de adı geçen sanık hakkında 28.02.2008 tarihli iddianame ile kamu davası açılmış olup, adı geçen sanıklar hakkında, önceki olaylardan da bahsedilmek suretiyle örgüt kurarak kaçakçılık suçunu işledikleri iddiası ile inceleme konumuz olan kamu davasının açıldığı cihetle, iddianamedeki anlatımdan sanıkların eyleminin 5607 sayılı Yasa'nın 4/1.maddesinde belirtilen teşekkül halinde kaçakçılık suçunu oluşturacağı gözetilerek, sanıklar ..., ve ... haklarında Adana 1. Asliye Ceza Mahkemesinde açılmış bulunan kamu davalarının sonuçlanıp sonuçlanmadığı araştırılıp, davalardan kesinleşen var ise dosyanın, bu dosya içerisine konulması ve devam eden davaların ise, inceleme konumuz olan bu dosyanın birleştirilip, tespit tutanakları ve dosya içerisindeki diğer delillerin birlikte değerlendirilmesi suretiyle, sanıkların olaydaki fonksiyonlarına göre hukuki durumlarının tayin ve takdir edilerek, sonucuna göre bir hüküm kurulması gerekirken, eksik araştırma ve incelemeye dayalı olarak yazılı şekilde karar verilmesi,
+Yasaya aykırı olup, müdahil idare vekili ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 13.02.2013 gününde oybirliğiyle karar verildi.
