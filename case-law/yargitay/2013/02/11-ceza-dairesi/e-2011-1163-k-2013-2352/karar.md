@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1163 E. , 2013/2352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 43, 62, 53/1-3. maddeleri gereğince 2 yıl 1 ay hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk
+
+Ekspertiz raporunda suça konu fotokopi (faks) olan belgelerin verdiği imkan doğrultusunda yapılan karşılaştırma sonucu imzaların sanığın eli ürünü olduğuna dair bir saptama yapılamadığının belirtilmiş olması karşısında; sahtecilik suçlarında belgenin aldatma yeteneğinin bulunup bulunmadığını belirlemek görevi mahkemeye ait olduğundan, suç konusu belgelere dayanak olan emniyet amirliği yazısı, sevk, reçete, doktor raporları gibi belgelerin menşeinin araştırılıp, dava konusu belgeler de getirtilip incelenerek denetime imkan verecek şekilde özelliklerinin duruşma tutanağına yazılması ve ne surette aldatma yeteneğine haiz olduğu da kararda açıklanıp gösterilmesi gerektiğinin gözetilmemesi, ayrıca sanığın temyiz dilekçesi ekinde sunup aynı tür belgelerle ilgili olduğu anlaşılan davalar bulunduğunu bildirilmesi karşısında; mükerrer dava olup olmadığı yönünden dosyalar getirtilip incelenerek bu dosyayı ilgilendiren delillerin onaylı örneklerinin dosyaya konulmasından sonra hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayanarak yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.02.2013 gününde oybirliği ile karar verildi.
