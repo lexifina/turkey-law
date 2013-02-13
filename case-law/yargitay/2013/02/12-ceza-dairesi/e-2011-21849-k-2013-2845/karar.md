@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2011/21849 E. , 2013/2845 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 1- ... hakkında; 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 43/1, 62, 53/1, 63, 54 maddeleri gereğince mahkumiyet, 2- Sanıklar ... ve ... hakkında, 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 62, 53/1, 63. maddeleri gereğince mahkumiyet,
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile sanıklar ... ve ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Başka bir suçtan yürütülen soruşturma kapsamında, sanık ...'a ait iletişimin tespiti çalışması çerçevesinde, sanığın bir kısım şahıslarla birlikte kazı yaptığına dair kuvvetli deliller elde edilmesi üzerine, Malkara Sulh Ceza Mahkemesi'nin, 29.08.2006 gün ve 2006/258 sayılı iletişimin tespiti çalışması doğrultusunda, sanık ...'ın, sanıklar ..., ... ve temyize gelmeyen sanıklarla birlikte, Edirne Kültür ve Tabiat Varlıkları Koruma Kurulu'nun 10.01.1997 gün ve 3654 sayılı kararıyla, 1. derece arkeolojik sit alanı olarak tescil edilerek koruma altına alınan Deveci Köyü Kartaltepe tümülüsünde, Edirne Kültür ve Tabiat Varlıkları Koruma Kurulu'nun 05.04.1991 tarih ve 871 sayılı kararıyla tescil edilerek koruma altına alınan Kavakçeşme Köyü Kartaltepe tümülüsünde ve Vakfıdemir köyü tümülüsünün çeşitli yerlerinde ve Emine Kaya'ya ait tarlada kültür varlığı bulmaya elverişli nitelikte kazı yaptıkları anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafii ile sanıklar ... ve ... müdafinin, sanıkların beraat etmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.02.2013 tarihinde oybirliğiyle karar verildi.
