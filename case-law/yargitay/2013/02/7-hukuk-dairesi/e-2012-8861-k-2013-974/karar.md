@@ -1,0 +1,9 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/8861 E. , 2013/974 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhdesatın aidiyetinin tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de; varılan sonuç dosya kapsamına uygun düşmemiştir.
+Türk Hukuk Sisteminde aidiyet tespiti diye bir dava türü bulunmamaktadır. Bu tür davanın doktrinde ve Yargıtay uygulamalarında hangi hallerde açılacağı açıklanmış, ancak taraflar arasında görülmekte olan ortaklığın giderilmesi davasının varlığı ya da kamulaştırma işlemine tabi tutulan taşınmaz üzerindeki muhdesatlar hakkında görülebileceği benimsenmiştir. Bu husus dava şartı olup bulunmaması halinde, hukuki yararın varlığından söz edilemez.
+Somut olaya gelince, taraflar arasında ortaklığın giderilmesi davasına konu .... Sulh Hukuk Mahkemesinin 2004/.... Esas- Karar sayılı dava dosyasının, eldeki iş bu davanın açılmasından evvel kabulüne karar verilerek sonuçlandığı, taraflarca temyiz edilmeksizin 30.06.2011 tarihinde kesinleştiği dikkate alındığında, davacının aidiyet tespiti davası açmakta hukuki yararının bulunmadığı, bir başka deyişle dava şartının gerçekleşmediği dosyaya yansıyan bilgi ve belgelerle anlaşılmıştır.
+Hal böyle olunca davacının aidiyet tespiti davası açmakta hukuki yararının bulunmadığı gerekçe gösterilerek davanın reddine karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davalı ...'ın temyiz itirazları bunedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde davalı ...'a iadesine, 13.02.2013 gününde oybirliği ile karar verildi.
