@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/25722 E. , 2013/5140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Ceza Genel Kurulu'nun 06.11.2007 gün, 2007/3-167 esas, 2007/222 sayılı kararında belirtildiği üzere, Cumhuriyet Savcılarının 6217 sayılı Yasa uyarınca duruşmasına katılmadıkları o yerde bulunan Asliye Ceza Mahkemesinin kararlarına yönelik temyiz süresi; 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun kıyasen uygulanan 310/3. maddesine göre tefhimden itibaren bir ay olup, Cumhuriyet Savcısının 12.05.2011 günü verilen hükme yasal süre geçtikten sonra vaki 18.07.2011 tarihli temyiz isteminin CMUK.nun 317. maddesi gereğince (REDDİNE), 13.02.2013 gününde oybirliğiyle karar verildi.
