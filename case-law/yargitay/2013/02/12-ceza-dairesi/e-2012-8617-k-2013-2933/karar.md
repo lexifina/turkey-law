@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/8617 E. , 2013/2933 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/2-b, 62/1, 51, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tam kusurlu olarak kazaya sebebiyet veren sanık hakkında temel ceza tayin edilirken asgari hadden uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından; katılan hakkında Başkent Üniversitesi Hastanesince düzenlenen 10.03.2009 tarihli adli raporda, mağdurun mevcut yaralanma nedeniyle hayati tehlike geçirdiğinin belirtilmesine karşın sanık hakkında tayin olunan temel cezada TCK'nın 89/2. maddesi uyarınca artırım yapılırken aynı maddenin (e) bendinin gösterilmemesi, sonuca etkili görülmediğinden bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın herhangi bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükmolunan hapis cezası ertelenen ve 1 yıl denetim süresine tabi tutulan sanık hakkında denetim süresine, denetim süresi içinde kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına karar verileceğine ve denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağına ilişkin uygulama maddelerinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup hükmün belirtilen nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, belirtilen hususların yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 6. bendinin başına “TCK'nın 51/3. maddesi gereğince” ibaresinin eklenmesine, aynı bentte yer alan “Uygulanmasına” ibaresinden sonra gelmek üzere “TCK'nın 51/7-8 maddesi gereğince” ibarelerinin eklenerek, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.02.2013 tarihinde oybirliğiyle karar verildi.
