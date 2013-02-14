@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/1411 E. , 2013/2469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : TCK'nun 245/1, 62. maddeleri uyarınca 2 yıl 6 ay hapis cezasına ve anılan Yasanın 53/1. maddesinde belirtilen haklardan yoksunluğa hükmedilmesine dair.
+
+Sanık müdafiinin duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra, incelenerek gereği görüşüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Üst Cumhuriyet savcısı ve sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Eyleme uyan 5237 sayılı TCK’nun 245/1. maddesine göre, hapis cezasının yanında para cezası da uygulanması gerekirken, yalnız hapis cezasına hükmedilmesi,
+2-Sanığın haksız şekilde elde ettiği, mağdura ait kredi kartı ile değişik zamanlarda birden fazla kez para çektiğinin anlaşılması karşısında; yüklenen “banka veya kredi kartlarının kötüye kullanılması” suçundan verilen cezanın zincirleme suç hükümleri gereğince arttırılması gerektiği gözetilmeden yazılı şekilde hüküm kurulması suretiyle eksik ceza tayini,
+3-Müştekinin 14.04.2008 günü Cumhuriyet savcısı tarafından alınan beyanında; haksız ele geçirilen kredi kartı ile çekilen paranın sanık tarafından tamamen kendisine ödendiğini belirtmesi karşısında, kovuşturma evresi başlamadan zararın tamamen giderildiği de gözetilerek, hüküm tarihinden önce 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Yasanın 11. maddesi ile değişik TCK'nun 245/5. maddesi uyarınca etkin pişmanlık hükümlerinin sanık hakkında uygulanması gerektiği gözetilmeyerek, TCK'nun 245/1. maddesinde düzenlenen suçun aynı Yasanın 168. maddesinde belirtilen etkin pişmanlık hükümlerinin uygulanmasını gerektiren suçlar arasında sayılmadığı şeklinde yasal olmayan gerekçe ile yazılı şekilde fazla ceza tayini suretiyle hüküm kurulması,
+Yasaya aykırı, üst Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, sonuç ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 14.02.2013 gününde oybirliğiyle karar verildi
