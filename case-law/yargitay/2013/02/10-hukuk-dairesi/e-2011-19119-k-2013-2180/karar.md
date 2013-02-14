@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/19119 E. , 2013/2180 K.
+
+"İçtihat Metni"..., ..., ... adlarına Av. ... ile ... Başkanlığı adına Av. ... ve ...Tic. Ltd. Şti. adına iflas idaresini temsilen Av. ... aralarındaki dava hakkında ... 9. İş Mahkemesi'nce verilen 20.10.2011 tarih ve 2010/764-2011/1261 sayılı hükmün, temyizen incelenmesi davalı Kurum ve davalı iflas idaresi avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı limited şirket hakkında verilen iflas kararı ve bu kararın kesinleşip kesinleşmediği, iflas idaresi memuru olarak görevlendirme kararı ile Avukata verilmiş vekaletname varsa gönderilmesi için iflas idaresine ve ticaret sicil memurluğuna müzekkere yazılarak, bu konuda gelen cevabı yazılar dosya içine konulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sorna incelenmesine, 14.02.2013 gününde oybirliğiyle karar verildi.
