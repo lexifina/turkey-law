@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/15385 E. , 2013/2510 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Mahalli mahkemece kararda davanın, .. 2. İcra Müdürlüğü'nün 2010/23195 nolu icra dosyasındaki takibe yapılan itirazın kaldırılması olarak kabul edilmiş ise de, davacının dava dilekçesindeki talebi, noterde düzenlenen tahliye taahhüdünde kararlaştırılan, günlüğü 500 dolardan 18.05.2010 tarihinden itibaren dokuz günlük toplam 4.500 dolar cezai şartın TL karşılığının tahsili için 26.05.2010 gününde başlatılan .... 5. İcra Müdürlüğü'nün 2010/22205 takip sayılı dosyasına vaki davalı tarafça yapılan itirazın kaldırılması ve takibin devamı istemine ilişkin olup, cezai şart alacağının tahsili tazminat hukuku ile ilgili bulunduğundan, uyuşmazlığın yargılama yapılarak çözümlenmesi gerekir. Dar yetkili icra mahkemesinde bu uyuşmazlık incelenemeyeceğinden, mahkemece uyuşmazlık yargılamayı gerektirdiğinden bahisle talebin reddine karar verilmesi gerekirken mahkemece yargılama yapılarak ve işin esasına girilerek yazılı gerekçe ile davanın reddine karar verilmesi doğru değil ise de, karar sonucu itibariyle doğru olduğundan, kararın değiştirilmiş bu gerekçe ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 14.02.2013 tarihinde oybirliğiyle karar verildi.
