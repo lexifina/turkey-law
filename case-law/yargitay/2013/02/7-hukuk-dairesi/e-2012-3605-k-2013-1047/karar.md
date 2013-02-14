@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/3605 E. , 2013/1047 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün DÜZELTİLEREK ONANMASINA ilişkin olarak daireden verilen 23.02.2012 gün ve 2011/7...-2012/... E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... ve paydaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yargıtay ilamında davacı taraf yararına hükmedilen 12204,99 TL vekalet ücretinin nispi tarifeye göre "12073,00" olarak düzeltilmesine, davalı ... ve arkadaşları tarafından karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, karar düzeltme isteğinde bulunan davalı ... ve paydaşlarından para cezası alınmasına yer olmadığına, peşin alınan red harcının istek halinde karar düzeltme isteğinde bulunan davalı ... ve paydaşlarına iadesine, 14.02.2013 gününde oybirliği ile karar verildi.
