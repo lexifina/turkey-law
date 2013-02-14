@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/33064 E. , 2013/3195 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 765 sayılı TCK'nın 102/4-2 maddesi uyarınca Düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Gayrı Menkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 12/06/1982 tarih ve A-3630 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescil edilen, İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 06/08/1992 tarih ve 3895 sayılı kararı ile tescili devam eden, aynı Kurul'un 08/04/1993 tarih ve 4383 sayılı kararı ile belirlenen kentsel sit alanı içerisindeki taşınmazında ruhsat ve eklerine aykırı olarak tadilat yaptırdığı ve taşınmazın yanına iki katlı ruhsatsız bir bina inşa ettirdiği iddiasıyla dava açılmış ise de; dosya kapsamında mevcut 08/02/2011 ve 10/03/2011 tarihli bilirkişi raporlarında, tescilli yapıya bitişik durumdaki ruhsatsız binanın, sit kararının ilan olunduğu 25/11/1983 tarihinden önce inşa edildiğinin, tescilli yapıdaki “dış sıva yenilenmesi ve dış cephe doğramalarının değiştirilmesi” işlemlerinin ise anılan tarihten sonra, 2002 yılında yapıldığının belirtilmesi karşısında, 2002 yılı suç tarihi olarak kabul edilmiş olup, sözü edilen tarihten, sanık hakkında kamu davasının açıldığı 01/07/2010 tarihine kadar, lehe olan 765 sayılı TCK'nın 102/4 maddesinde öngörülen 5 yıllık olağan zamanaşımı süresinin dolduğu anlaşılmakla;
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 14/02/2013 tarihinde oybirliğiyle karar verildi.
