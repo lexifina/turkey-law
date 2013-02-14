@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15862 E. , 2013/1351 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 2. Sulh Ceza Mahkemesinden verilen 10.02.2011 gün ve 2010/14 Esas, 2011/129 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.02.2013 tarihinde oybirliğiyle karar verildi.
