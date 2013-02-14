@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/13959 E. , 2013/1820 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davada Mardin 2. Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 08.02.2011 günlü ve 2011/443-32 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 10.06.2011 gün ve 2011/192292 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Kanun yararına temyize konu edilen, "aynı konuya ilişkin olarak nüfus kaydının düzeltilmesi davası ancak bir kere açılabilir" hükmüne karşın davacı adının ikinci kez değiştirilmesine karar verilmiş olması; bu hususu düzenleyen 25.04.2006 gün 5490 sayılı Nüfus Hizmetleri Kanunu'nun 36. maddesinin (1) numaralı fıkrasının (b) bendinin "Aynı konuya ilişkin olarak nüfus kaydının düzeltilmesi davası ancak bir kere açılabilir" biçimindeki birinci cümlesinin Anayasa'ya aykırılığı nedeni ile Anayasa Mahkemesi'nin 30.03.2012 gün 2011/34-2012/48 sayılı kararı ile iptal edilip kararın 6 Ekim 2012 tarihinde Resmi Gazete'de yayımlandığından ve yazılı emir istemine konu edilen diğer hususlarda doğrudan doğruya uygulamaya yön verecek nitelikte yasa muhalefeti olmaması nedeni ile Cumhuriyet Başsavcılığının tebliğnamesinin REDDİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14.02.2013 gününde oybirliğiyle karar verildi.
