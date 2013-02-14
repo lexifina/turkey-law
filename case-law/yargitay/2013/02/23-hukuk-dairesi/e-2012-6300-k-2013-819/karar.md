@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2012/6300 E. , 2013/819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren ....05.1985 gün ve 1984/... Esas, 1985/... Karar sayılı ... İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/.... maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu durumda hakkındaki davadan feragat edilen davalı... dışında kalan davalılar vekilinin 08.....2012 tarihli temyiz dilekçesinin temyiz defterine kaydedildiğine ve temyiz harcının yatırıldığına dair bilgi ve belge bulunmadığından, temyiz dilekçesinin 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin .... ve 48. madde hükümleri uyarınca süresinde temyiz kaydının yapılıp yapılmadığı ve temyiz harcının yatırılıp yatırılmadığı araştırılarak, dilekçenin süresinde kaydı yapılmış ve temyiz harcı yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa yatırılması için HUMK`nın 434/.... maddesi uyarınca anılan davalılar vekiline muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ya da aynı hüküm uyarınca mahkemece bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, ....02.2013 tarihinde oybirliğiyle karar verildi.
