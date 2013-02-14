@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2013/529 E. , 2013/1545 K.
+
+"İçtihat Metni"Davacı ... Uluslararası Nakl. Gıda İnş. Tar. Hayv. Tur. San. Tic. Ltd. Şti ile davalı ...aralarındaki itirazın iptali davası hakkında Mersin 1. Asliye Ticaret Mahkemesinden verilen 13.10.2011 gün ve 2011/163-323 sayılı hükmün Dairenin 13.9.2012 gün ve 2012/1543-9241 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin 27.9.2011 tarihli oturumda icra takip dosyasında talep ettikleri faiz ve icra masrafı ile ilgili taleplerinden vazgeçtiklerini beyan etmesine, icra dosyasında yapılan takip nedeniyle davacı taraf lehine hükmedilecek icra vekalet ücretininde icra masrafları kapsamında bulunmasına göre alacak miktarının tesbiti yargılama yapılmasını gerektirdiğinden icra inkar tazminatı şartlarının bulunmamasına göre 6100 sayılı HMK.nin geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 219,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine aşağıda dökümü yazılı 6,55 TL karar düzeltme harcının davacıdan alınmasına 14.2.2013 tarihinde oybirliğiyle karar verildi.
