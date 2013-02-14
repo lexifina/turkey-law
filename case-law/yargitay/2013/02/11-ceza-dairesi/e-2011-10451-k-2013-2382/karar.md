@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10451 E. , 2013/2382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, temyiz isteminin reddine
+
+5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan aynı mahkemenin 11.03.2011 gün ve 2008/45- 2009/245 E.K. sayılı temyiz talebinin reddine ilişkin kararı kaldırılarak yapılan incelemede gereği görüşüldü:
+Yargıtay Ceza Genel Kurulu’nun 13.03.2012 gün ve 2011/6-386 esas, 2012/99 sayılı kararında belirtildiği gibi, yoklukta verilen hükme ilişkin olarak temyiz süresinin, sanığın bu hükmü usulüne uygun olarak öğrenmesi yani tebliğle işlemeye başlayacağı açık olduğundan, bildirimde ayrıca “sürenin başlangıcının” belirtilmemesinin, sanık açısından yasa yolu süresinin tebliğ ile işlemeye başlayacağı gerçeğini değiştirmeyeceği, diğer taraftan, belirtilen sürede yanlış mercie, yanlış şekilde bir başvuruda bulunulması halinde yanılmanın CMK’nın 264. maddesi kapsamında değerlendirileceği hususu da göz önüne alındığında ve mahkemenin 12.03.2009 tarihli asıl kararında başvuru süresi, şekli, mercii açıkça gösterildiğinden tebliğnamedeki temyizin süresinde kabul edilmesine ilişen düşünceye iştirak edilmemiştir.
+Sanığa yokluğunda verilip 07.04.2009 tarihinde usulüne uygun tebliğ edilen hükmü 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen yasal süre geçtikten sonra, müdafiin 11.03.2011 havale tarihli dilekçesi ile temyiz ettiği anlaşıldığından, eski hale getirme talebi ve buna bağlı olarak vaki temyiz isteminin aynı Yasanın 317. maddesi uyarınca REDDİNE, 14.02.2013 gününde oybirliğiyle karar verildi.
