@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/23578 E. , 2013/2405 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 05.07.2012 gün ve 2012/11625/40682 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 20.07.2012 gün ve KYB.2012/189527 sayılı ihbarnamesiyle;
+Ödeme şartını ihlal suçundan sanıklar ... ve ...'nun 2004 sayılı İcra ve İflas Kanunu'nun 340. maddesi uyarınca 3 aya kadar tazyik hapsi cezası ile cezalandırılmalarına dair Düzce İcra Ceza Mahkemesinin 23.02.2012 tarihli ve 2011/1611 esas, 2012/182 sayılı kararına yapılan itirazın reddine ilişkin Düzce 1. Asliye Ceza Mahkemesinin 18.05.2012 tarihli ve 2012/143 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Düzce İcra Müdürlüğünün 2010/85 esas sayılı icra dosyasında borcunu taksitler halinde ödemeyi kabul eden ve 25.08.2011 ve 25.09.2011 tarihlerindeki taksitlerin ödenmemesi sebebiyle haklarında şikayette bulunulan sanıkların cezalandırılmalarına karar verilmiş ise de, anılan taksitleri Vakıflar Bankası aracılığıyla 18.04.2012 tarihinde ödedikleri anlaşılan sanıklar hakkındaki verilen cezaların, 2004 sayılı Kanunun 354. maddesi gereğince düşmesi gerektiği, sonraki taksitlerin ödenmemesinin ayrı suç konusu olabileceği gözetilmeden itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istemiyle dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Düzce 1. Asliye Ceza Mahkemesinin 18/05/2012 tarihli ve 2012/143 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, bu konuda CMK'nun 309/4-d maddesi gereğince karar verilmesi mümkün olduğundan, borçlular ... ve ... haklarında ödeme şartını ihlal eyleminden dolayı hükmolunan tazyik hapsi cezalarının çektirilmemesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.02.2013 gününde oybirliğiyle karar verildi.
+
+#####
