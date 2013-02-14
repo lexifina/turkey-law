@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15759 E. , 2013/2784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin yedi emin deposu işlettiğini, davalı bankanın haczetmiş olduğu eşyaların müvekkilinin deposuna getirildiğini, mahcuz malların teslim edilmeden ücretinin ödenmesi gerekirken ödenmediğini, bunun üzerine başlatılan icra takibine davalı tarafça haksız olarak itiraz edildiğini belirterek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, öncelikle davanın icra dosyasının alacaklısı olan ... A.Ş. ye ihbar edilmesi gerektiğini, zira müvekkilinin alacağı bu şirketten temlik aldığını, davacının yediemin ücreti talep etmesi için öncelikle muhtıra tebliğ edilmesi gerektiğini, davacının talebinin oldukça fahiş olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davalı tarafından temlik alınan alacağın icra takibinin yapıldığı icra dosyasındaki mahcuz malların değerinin 167.011.TL olduğu, yedi eminlik ücretinin 17.02.2006 tarihli Resmi Gazete'de yayınlanan Tebliğe göre hesaplanması gerektiği, bu durumda yedi eminlik ücretinin 26.313,25.TL olması gerektiği , davalının itirazında haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, davacının fazla yatırdığı peşin harcın istek halinde iadesine, 14.02.2013 gününde oybirliğiyle karar verildi.
