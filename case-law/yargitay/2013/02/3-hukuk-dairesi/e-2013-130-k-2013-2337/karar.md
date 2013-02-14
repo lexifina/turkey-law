@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2013/130 E. , 2013/2337 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, davacı ile davalılar arasında devremülk satışına ilişkin olarak düzenlenen 31.12.1997 tarihli sözleşmesine dayanılarak, sözleşmenin ifa imkanı kalmadığı gerekçesiyle tazminat istemine ilişkin olup, farklı davacılar tarafından aynı davalılar aleyhine açılan benzer davalarla ilgili olarak verilen kararların ise Yargıtay Yüksek 13.Hukuk Dairesi tarafından temyizi incelemesinin yapıldığı (2012/14702 E, 2012/14703, 2012/14707) anlaşılmaktadır.
+14.02.2011 gün ve 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 09.02.2011 gün ve 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair Kanunun 8.maddesiyle Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca 01.03.2012 tarihinden itibaren uygulanmaya başlanan iş bölümü kararının Yüksek 13.Hukuk Dairesi için Borçlar Kanunun ikinci kısmında yer alan sözleşmelerden (istisna akdi hariç akdin muhtelif nevilerinden) kaynaklanan davalar bakımından Sulh ve Asliye ayrımının yapılmadığı ve incelemenin bu nedenlerle Yüksek 13.Hukuk Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Daireleri Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanını Yargıtay Birinci Başkanlığına gönderilmesine, 14.02.2013 tarihinde oybirliğiyle karar verildi.
