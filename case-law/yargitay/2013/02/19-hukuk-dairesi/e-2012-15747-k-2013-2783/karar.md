@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15747 E. , 2013/2783 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin davalı banka tarafından ihale edilen taşınır malları satın almak için başvurduğu ve ihale bedelinin %5 'i kadar teminat olan 62.500.TL'yi yatırdığını, davalı bankanın önce müvekkili şirketin teklifini kabul ettiğini, ancak daha sonra tek taraflı olarak sözleşmeyi feshettiğini, buna rağmen teminat bedelini yatırmadığını belirterek müvekkilince ödenen 62.500.TL'nin davalıdan alınarak davacıya ödenmesini talep ve dava etmiştir.
+Davalı vekili, müvekkiline verilen iş teklifinin "... Ltd.Şti." tarafından verildiğini, bu nedenle davanın davacı şirketle birlikte ... tarafından da açılması gerektiğini, sözleşmenin feshine davacının kusurunun yol açtığını,delil olarak sunulan dekontta herhangi bir ibarenin olmadığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap ve toplanan deliller doğrultusunda her ne kadar davacı tarafça geçici teminat bedeli olarak 62.500.TL yatırılmışsa da taraflar arasında bir sözleşme yapılmadığı, bu nedenle davalı bankanın teminatın iade edilmemesi ve ihalenin gerçekleşmemesi nedeniyle uğradığı zarardan mahsup edilmesi hükümlerinin uygulanamayacağı, yine davalı bankanın bir takım eşyaların rıza dışı davacı şirket yetkililerince alındığı iddia edilse de bizzat davalı tarafın bu eşyaların geri getirildiğini kabul ettiği,dolayısıyla davacı tarafça ödenen teminatın iadesinin gerekeceği gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.02.2013 gününde oybirliğiyle karar verildi.
