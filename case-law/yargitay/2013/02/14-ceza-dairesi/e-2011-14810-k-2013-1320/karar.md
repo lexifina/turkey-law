@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/14810 E. , 2013/1320 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'un yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 03.10.2007 gün ve 2006/162 Esas, 2007/417 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.02.2013 tarihinde oybirliğiyle karar verildi.
