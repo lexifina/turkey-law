@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2012/4164 E. , 2013/1515 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, davalı ...’nun müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcunu karşılayacak haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacıyla borçlunun annesi ... ’nın kendisine ait taşınmazı ölümünden 1 ay önce diğer davalıya devrettiğini öne sürerek yapılan tasarrufun iptalini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece borçlu tarafından yapılan bir tasarruf bulunmaması, muvazaanın kanıtlanamaması ve aciz belgesi ibraz edilmemesi nedeniyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, ...’nun alacaklılardan mal kaçırmak amacı ile kendisine kalması gereken miras payının murisi annesi tarafından borçlunun kardeşi olan diğer mirasçı ... ’a yapılan taşınmaz devrine ilişkin işlemin iptali istemine ilişkindir.
+Davacı, alacağının tahsili amacı ile davalı ... hakkında İzmir 14. İcra Müdürlüğünün 2010/11955 sayılı takip dosyası ile icra takibinde bulunmuş, 18.10.2010
+tarihinde borçlunun adresinde yapılan haciz işlemi sırasında borcuna yetecek haczi kabil malının bulunmadığına ilişkin tutanak tutulmuş, tutulan bu tutanağın İİK.nın 105. maddesi uyarınca geçici aciz belgesi niteliğinde olduğu anlaşılmıştır. Medeni Kanunun 562. maddesi uyarınca miras bırakan tasarruf edebileceği kısmı aştığında payı zedelenen mirasçı veya mirasın geçtiği tarihte elinde ödemeden aciz belgesi bulunan alacaklılar, alacaklarını elde edebilmek için mirasçıya tanınan süre içerisinde tenkis davası açabilirler. Başka bir anlatımla aslında kendisine kalması gereken miras payının başka bir mirasçıya devredilmesi nedeniyle borçlunun mal varlığında oluşan eksikliğin mirasçı adına alacaklıları tarafından ve borçlu adına icra müdürlüğünden alınacak yetki belgesi ile dava açmaları mümkündür. Bu durumda mahkemece davacı tarafa İİK.nın 94. maddesi uyarınca icra müdürlüğünden yetki alması için süre verilmesi, yetki belgesi alındıktan sonra davanın MK.nın 562. maddesi uyarınca değerlendirilmesi, taraf delillerinin toplanması, ondan sonra toplanan ve toplanacak tüm delillerin birlikte değerlendirilerek hasıl olacak sonuca göre bir karar verilmesi gerekirken yazılı olduğu üzere davanın reddine karar verilmesi doğru bulunmamıştır.
+SONUÇ : Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14.2.2013 gününde oybirliğiyle karar verildi.
