@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/18737 E. , 2013/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 02/03/2011 gün ve 2008/94-2011/116 sayılı kararı onayan Daire’nin .../.../2012 gün ve 2011/7973-2012/16052 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin, davalı banka nezdinde bulunan hesabından 09.01.2008 tarihinde, on adet işlem ile, müvekkilinin bilgisi ve talimatı dışında toplam ....100 TL paranın çekildiğini, 9.700,75 TL dışında davalı tarafça ödeme yapılmadığını ileri sürerek, toplam 16.399,... TL'nın, olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, dava konusu olayda müvekkili bankanın kusurunun bulunmadığını, zararın davacının kendi kusurundan kaynaklandığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının hesabını internet üzerinden, şifresinin kırılarak girilmesinde asli kusurlu olduğu, şifre kırılmasına engel olacak program kullanmadığı, gerekli güvenlik tedbirlerini almadığı gerekçesiyle davanın kabulü ile 16.399,... TL alacağın 09.01.2008 tarihinden itibaren faizi ile birlikte davalıdan tahsiline dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin .../.../2012 tarihli kararı ile onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/.... maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 14/02/2013 tarihinde oybirliğiyle karar verildi.
