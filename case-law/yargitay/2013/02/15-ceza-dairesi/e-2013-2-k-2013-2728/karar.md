@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2013/2 E. , 2013/2728 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'nın beraatlerine dair Elbistan Ağır Ceza Mahkemesi'nin 29/11/2007 tarihli ve 2007/111 esas, 2007/196 sayılı karar aleyhine vaki temyiz istemi üzerine onama-bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/02/2010 gün ve 2008/68220 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 13/12/2012 gün ve 2011/17674 Esas 2012/45524 sayılı kararıyla hükmün Onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 13.12.2012 gün ve 2011/17674 esas 2012/45524 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 14.02.2013 tarihinde oybirliğiyle karar verildi.
