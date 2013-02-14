@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/14012 E. , 2013/3111 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 4250 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Eylemin satış belgesi almadan içki satışı yapmak fiilini oluşturduğu ve 09.01.2002 gün ve 24635 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 4733 sayılı Kanunun 8.maddesinin ikinci fıkrası "Satış belgesi almadan satış yapanlar, ellerindeki mamulata el konulmakla birlikte ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır" hükmü izinsiz alkollü içki satışına ilişkin olarak adli yaptırımı öngörmekte olup, maddenin yürürlüğe girmesiyle aynı fiili düzenleyen 4250 sayılı Kanunun 28.maddesini de örtülü olarak yürürlükten kaldırdığı ve buna göre ruhsatsız içki satışı yapmaktan sanık hakkında 4250 sayılı Kanunun 28.maddesi uyarınca uygulama yapma olanağı bulunmadığı, ayrıca, Anayasa Mahkemesinin 20.07.2006 gün ve 26234 sayılı Resmi Gazetede yayımlanan 19.01.2006 gün ve 2005/99-2006/8 sayılı kararı ile 4733 sayılı Yasanın 8.maddesinin 2.fıkrasının "ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır." bölümünün iptal edildiği, iptal hükmünün kararın Resmi Gazetede yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine karar verildiği ve karar tarihinde anılan Anayasa Mahkemesi iptal kararının yürürlüğe girmiş olduğu ve anılan madde fıkrasındaki eylem için iptal kararının yürürlüğe girdiği tarihe kadar yeniden bir düzenleme yapılamaması sonucu eylemin müeyyidesiz kaldığı gözetilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün ONANMASINA, 14.02.2013 günü oybirliğiyle karar verildi.
