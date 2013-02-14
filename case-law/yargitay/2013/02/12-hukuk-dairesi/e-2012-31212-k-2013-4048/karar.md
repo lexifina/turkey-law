@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/31212 E. , 2013/4048 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 10. İcra Hukuk Mahkemesi
+TARİHİ : 20/10/2011
+NUMARASI : 2011/162-2011/1086
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24.09.2012 tarih, 10807/27594 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi borçlu ihale edilen taşınmazın üzerinde başka hacizlerde bulunduğu halde, icra müdürlüğünce alacaklıya alacağa mahsuben ihale yapıldığını, ihale bedelinin dosyaya yatırılmaması nedeniyle İİK 133. maddeye göre işlem yapılması gerektiğini ileri sürmüş, mahkemece şikayet kabul edilmiştir.
+İcra İflas Kanunun 140. maddesi; "Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar" şeklinde düzenlenmiştir. Şikayetçinin de haczi bulunan taşınmazın 11.02.2011 tarihli arttırmada alacaklıya ihale edildiği görülmektedir. İcra müdürlüğünce öncelikle İİK 140. maddesi uyarınca sıra cetveli yapılarak alacaklının ihale bedelini yatırması gerekip gerekmediği belirlenmeli, gerektiğinde de İİK 133. maddesine göre işlem yapılmalıdır.
+O halde, mahkemece, birden fazla alacaklı bulunması ve ihale bedelinin bütün alacaklılar alacağını karşılamaması nedeniyle İİK.nun 140.maddesi gereğince icra müdürlüğünce sıra cetveli yapılarak ve sonucuna göre İİK.nun 133.maddesinin uygulanıp uygulanmayacağına karar verilmesi yönünde işlem yapılması gerektiğine karar verilmesi gerekirken; doğrudan alacaklının ihale bedelini yatırması gerektiği düşüncesiyle ihalenin düşürülmesi yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenlerle bozulması gerekirken; maddi hataya dayalı olarak Dairemizce onandığı anlaşıldığından, karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ :Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 24.09.2012 tarih ve 2012/10807-27594 karar sayılı onama kararının kaldırılmasına, Ümraniye 1.İcra Mahkemesi'nin 20.10.2011 tarih ve 2011/162-1086 karar sayılı mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA), 14/02/2013 günündeoybirliğiyle karar verildi.
