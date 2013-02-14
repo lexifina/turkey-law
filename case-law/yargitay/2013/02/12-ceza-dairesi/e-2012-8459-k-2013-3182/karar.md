@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/8459 E. , 2013/3182 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine göre; sanık ...'in suç tarihi olan 24.08.2008 tarihinde yönetimindeki, arkasına su tankeri bağlı römorksuz traktörü ile, Çatalan Beldesi istikametinden Karaisalı ilçesine doğru seyir halinde iken, olay yeri üçlü kavşağa geldiğinde, ana yoldaki araçların geçiş önceliğine ilişkin tabelanın varlığına rağmen, kavşaklarda geçiş önceliğine uymadan, aniden yola çıkması nedeniyle ana yoldan gelen ölenlerin üzerinde olduğu motosikletin, etkin fren tedbirine başvurmasına rağmen, sanığın traktörüne çarpması nedeniyle meydana gelen kazada motosiklette bulunan 2 kişinin öldüğü, sanığın Savcılıkta ve keşif mahallinde verdiği ifadesinde, kavşağa geldiğinde, ana yoldan gelen motosikleti gördüğünü, ancak uzakta oldukları için fren yapmadan yola çıktığını söyleyerek ana yola çıkmadan önce aracını durdurmadığını ve ana yoldan gelen araçların geçiş önceliğine uymadığını beyan ettiği, kazadan hemen sonra düzenlenen trafik kazası tespit tutanağında ve soruşturma aşamasında aldırılan keşfe dayalı bilirkişi raporuna göre sanığın asli kusurlu olduğu anlaşılarak yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafiinin, eksik inceleme yapıldığına, kazaya ölen motosiklet sürücüsünün neden olduğuna, savunma hakkının kısıtlandığına, cezanın paraya çevrilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 14.02.2013 tarihinde oybirliğiyle karar verildi.
