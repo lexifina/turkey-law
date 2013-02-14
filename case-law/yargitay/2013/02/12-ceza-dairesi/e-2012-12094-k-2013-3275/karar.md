@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/12094 E. , 2013/3275 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62/1, 52/2-4. maddelerigereğince; mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 23.40 sıralarında, sanığın sevk ve idaresindeki otomobiliyle seyir halindeyken, olay mahalli olan ışık kontrollü üç yönlü T kavşağa geldiğinde, kendisine kırmızı trafik ışığı yanmasına rağmen kavşağa girmesi üzerine yeşil ışıkta normal geçişini yapmakta olan ...'in sevk ve idaresindeki otomobile çarpması sonucunda, diğer araçta yolcu olarak bulunan müşteki ...'ın basit tıbbi müdahale ile giderilebilecek biçimde yaralanmasına neden olduğu olayda; bilinçli taksir hükmünün uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan ve yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" kıstası uygulanamayacağından ve taksirli suçta kastın yoğunluğundan söz edilemeyeceğinden, temel cezanın belirlenmesinde “suçu işlemesindeki sebep ve saikler” gerekçelerinin gösterilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının 1. bendinden “suçu işlemesindeki sebep ve saikler,” ibaresinin çıkarılmasına, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14.02.2013 tarihinde oybirliğiyle karar verildi.
