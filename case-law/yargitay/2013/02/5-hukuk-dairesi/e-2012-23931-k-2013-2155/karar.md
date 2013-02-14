@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2012/23931 E. , 2013/2155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın idari yargı görevli olduğundan bahisle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, idari yargının görevli olduğundan bahisle dava dilekçesinin reddine kararı verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Yapılan incelemede; dava konusu taşınmazın 31.10.2003 tasdik tarihli 1/1000 ölçekli İmar Planı kapsamında "Yol ve Enerji Nakil Hattı Koruma Kuşağı Alanında" kaldığı, ancak fiilen el atılmadığı anlaşılmış ise de; Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek, imar planında "Yol ve Enerji Nakil Hattı Koruma Kuşağı Alanı" olarak ayrılan taşınmaza fiilen el atılmamış olsa dahi, 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde ilgili idarece ayrılma amacına uygun olarak sorumlu idare tarafından kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedeli ödenmelidir. 16.05.1956 tarihli İçtihatı Birleştirme kararı ile Hukuk Genel Kurulunun 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek, taşınmazın aynına ilişkin bu dava, adli yargıda görüleceğinden, işin esasına girilip, sorumlu idareler belirlendikten sonra, sonucuna göre hüküm kurmak gerektiği gözetilmeden, mahkemenin görevsizliğine karar verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, karar düzeltme yolu kapalı olmak üzere 14.02.2013 gününde oybirliğiyle karar verildi.
