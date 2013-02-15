@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/368 E. , 2013/992 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Davacı tarafça genel kadastro ile oluşan tapu kaydının iptali ve tescil istemi ile tapu kaydına dayanılarak açılan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında Avdancık Köyü çalışma alanında bulunan 3279 parsel sayılı 2031,00 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ...'ın kullanımında olmakla birlikte davalı olduğundan söz edilerek malik hanesi boş bırakılmak suretiyle tespit edilmiştir. Davacılar tarafından davalılar aleyhine Sulh Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek ve usule ilişkin Yargıtay bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davacı ... ve ... adlarına tesciline karar verilmiş; hüküm, davalı Hazine tarafından tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.02.2013 gününde oybirliği ile karar verildi.
