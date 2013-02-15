@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/16507 E. , 2013/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Ortadan Kaldırma
+
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, kamu davasının açıldığı sahte fatura düzenlemek fiili hakkında 4811 sayılı Yasanın 14. maddesinin uygulanamayacağı gözetilmeden, yazılı şekilde hüküm kurulması yasaya aykırı ise de, sanığa yüklenen "2002 takvim yılında sahte fatura düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırları itibariyle tabi olduğu ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 10.06.2004 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yazılı şekilde karar verilmesi yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.02.2013 gününde oybirliği ile karar verildi.
