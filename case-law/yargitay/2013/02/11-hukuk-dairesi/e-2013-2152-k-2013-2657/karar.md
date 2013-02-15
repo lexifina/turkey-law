@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/2152 E. , 2013/2657 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 7. Asliye Ticaret Mahkemesi’nce verilen ....11.2009 gün ve 2007/526 - 2009/769 sayılı kararı bozan Daire’nin 20...2012 gün ve 2010/4412 – 2012/4238 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olup Dairemizin ....2012 tarih ve 2012/10910-16681 sayılı kararında belirtilen davalı ...’a ait vekaletnamenin ikmal edilerek dosyanın Dairemize gönderildiği gözlenmiş, ancak karar düzeltme talebinde bulunan davalılar vekili Av. ...’un yerel mahkemenin ....1.2013 tarihli yazısı ekindeki dilekçesi ile karar düzeltme isteminden vazgeçtiklerini bildirdiği görülmüş olmakla dosya içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK’nun 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Davalılar vekilinin ....1.2013 tarihli dilekçesi karar düzeltme talebinden vazgeçme mahiyetinde ve sonuç doğurucu niteliktedir. Bu itibarla, davalılar vekilinin karar düzeltme dilekçesinin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekili Av. ...’un karar düzeltme dilekçesinin HUMK’nun 307. maddesi uyarınca feragat nedeniyle REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalılara iadesine, ....02.2013 tarihinde oybirliğiyle karar verildi.
