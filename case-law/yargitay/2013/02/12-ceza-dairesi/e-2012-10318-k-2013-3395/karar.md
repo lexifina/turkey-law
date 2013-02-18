@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/10318 E. , 2013/3395 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 51/1-3, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması, erteleme.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın saat 15.15 sıralarında kamyonu ile 91. sokaktan Dr. Sıtkı Göral caddesine çıkıp, sola manevra yaparak döndüğünde, el arabası ile yolun sağından soluna geçmek istediğini anladığı yaya Mehmet Adıgüzel’e çarparak asli kusurla ölümüne neden olduğunun anlaşılması karşısında; iki sınır arasında temel ceza belirlenirken hakkaniyet kurallarına bağlı kalınması, takdirde yanılgıya düşülmemesi, adalet, hakkaniyet ve nasafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, aşağı hadden ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, ölenin yaşamını yitirmesi sebebiyle meydana gelmiş bulunan belirlenebilir ve hesaplanabilir bir maddi zararın dosyaya yansımamış olmasına karşın, bir zarar doğduğunda şüphe bulunmaması, doğan bu zararın da sanık tarafından karşılanmaması nedeni ile sanık hakkında CMK’nın 231. maddesi hükmünün uygulanmamasında bir isabetsizlik görülmemiş; sanık hakkında taktiri indirim hükmünün uygulanmamasında dosya kapsamı itibariyle bir usulsüzlük ve açık hukuka aykırılık bulunmadığından tebliğnamede bozma öneren görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin, sanığın asli kusurlu olmadığına ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 18/02/2013 tarihinde oybirliğiyle karar verildi.
