@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2013/1232 E. , 2013/2835 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ..., ve...,'ın TCK'nın 158/1-a, 62, 52/2-3, 53/1 maddeleri uyarınca 2 yıl 1 ay hapis ve 5.000 TL adli para cezası ile cezalandırılmalarına dair Kayseri 1.Ağır Ceza Mahkemesinin 06/08/2008 tarihli ve 2008/178 esas, 20108/223 sayılı karar aleyhine sanıklar müdafilerinin vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 08/02/2010 gün ve 2009/8013 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 03/12/2012 gün ve 2011/17496 Esas 2012/44583 sayılı kararıyla hükmün Onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 03/12/2012 gün ve 2011/17496 Esas 2012/44583 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 18/02/2013 tarihinde oybirliğiyle karar verildi.
