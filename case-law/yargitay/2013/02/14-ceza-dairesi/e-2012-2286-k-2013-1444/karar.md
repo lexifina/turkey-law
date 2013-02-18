@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2286 E. , 2013/1444 K.
+
+"İçtihat Metni"Evlenme olmaksızın dinsel törenle evlenme suçundan sanıklar ... ve ...'nin yapılan yargılamaları sonunda; sanık ...'in atılı suçtan mahkûmiyetine, sanık ...'nin ise atılı suçtan beraatine dair ... 2. Sulh Ceza Mahkemesinden verilen 22.10.2009 gün ve 2009/687 Esas, 2009/875 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısı, 22.10.2009 tarihli hükümleri CMUK.nın 310. maddesinin 3. fıkrasında öngörülen ve tefhimden başlayan bir aylık süreden sonra 09.12.2009 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 18.02.2013 tarihinde oybirliğiyle karar verildi.
