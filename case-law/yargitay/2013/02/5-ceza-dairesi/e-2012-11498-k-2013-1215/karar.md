@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2012/11498 E. , 2013/1215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İrtikap, görevi kötüye kullanmak, 2238 sayılı Yasaya muhalefet
+HÜKÜM : Zamanaşımı nedeniyle ortadan kaldırma, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Katılma talebi hususunda olumlu veya olumsuz bir karar verilmeyen suçtan zarar gören Sosyal Güvenlik Kurumunun CMK'nın 237/2 ve 260. maddelerinin verdiği yetkiye dayanılarak davaya katılan olarak kabulü ile sanıklar ... ... ve ... haklarında irtikap eylemlerinin görevi kötüye kullanma niteliğinde görülerek verilen mahkümiyet hükümlerinin açıklanmasının geri bırakılmasına dair kararlar, itiraza tabi olup temyizi mümkün bulunmadığından ve bunlara yönelik itirazların merciince değerlendirilip bir karar verildiği anlaşıldığından katılan vekilinin bunlara ilişkin temyiz dilekçesinin CMK'nın 264. maddesi hükmü de gözetilerek itiraz mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar verilmek üzere, incelemenin haklarında zamanaşımı nedeniyle ortadan kaldırma hükmü kurulan sanıklarla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına göre oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar ..., ... ve ... haklarında 2238 sayılı Kanuna muhalefet, ..., ... ... ve ... haklarında görevi kötüye kullanmak suçlarına ilişkin açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle düşmesine karar verilmesi gerekirken, ortadan kaldırılmalarına karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi de gözetilerek hükümlerin CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın düzeltilmesi mümkün bulunduğundan CMUK'nın 322. maddede verilen yetkiye dayanılarak; hüküm fıkrasındaki sanıklar haklarındaki kamu davalarının "... zamanaşımı nedeniyle ortadan kaldırılmasına" ibarelerinin çıkartılıp, yerine "... CMK'nın 223/8. maddesi uyarınca kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE" denilmek suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 18/02/2013 tarihinde oybirliğiyle karar verildi.
