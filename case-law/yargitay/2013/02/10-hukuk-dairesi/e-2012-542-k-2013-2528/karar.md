@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/542 E. , 2013/2528 K.
+
+"İçtihat Metni" ... adına avukat ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında, ... 2.İş Mahkemesi tarafından verilen 27.10.2011 günlü ve 2010/538-2011/553 karar sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davacı hakkında 6183 sayılı Kanun gereğince yapılmakta olan 2009/21736, 21737 ve 21738 sayılı takip dosyalarında davacı borçluya takip emri gönderildiğine dair tebligat parçalarının dosyada bulunmadığı görüldüğünden ilgili tebligat parçalarının dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 18.02.2013 gününde oybirliğiyle karar verildi.
