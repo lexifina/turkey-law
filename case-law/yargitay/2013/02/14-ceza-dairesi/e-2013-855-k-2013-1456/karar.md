@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/855 E. , 2013/1456 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ilişkin ... Sulh Ceza Mahkemesinden verilen 25.06.2010 gün ve 2010/84 Esas, 2010/337 Karar sayılı hükme karşı sanığın vâki temyiz talebinin “hükmün kesin olduğu” gerekçesiyle reddine dair aynı Mahkemenin 13.09.2010 tarihli Ek Kararının Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 18.02.2013 tarihinde oybirliğiyle karar verildi.
