@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2011/18787 E. , 2013/2438 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, murisinin 01.06.1965 –01.08.1968 tarihleri arasında 5434 sayılı Kanun kapsamında çalıştığının tespitini istemiştir.
+Mahkeme, davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı ile davalıların vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5434 sayılı Emekli Sandığı Kanunu'nun 1. maddesiyle; Maliye Bakanlığı’na bağlı olmak ve bu Kanunda yazılı emeklilik işlerini görmek üzere ...’da, tüzel kişiliğe sahip Türkiye Cumhuriyeti Emekli Sandığı kurulmuş ise de, 20.05.2006 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 43. maddesiyle, 5434 sayılı Kanunun bazı maddeleri yürürlükten kaldırılmış, devredilen kurumlar ve devre ilişkin hükümler içeren geçici 1. maddesiyle de, Türkiye Cumhuriyeti Emekli Sandığı, hiç bir işleme gerek kalmaksızın, bu Kanunun yürürlük tarihi itibarıyla, görevleri ile birlikte, 1. maddeye dayanılarak kurulan kamu tüzel kişiliğine sahip Sosyal Güvenlik Kurumu’na devredilmiştir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 01.10.2008 günü yürürlüğe giren 101. maddesinde, bu Kanunda aksine hüküm bulunmayan durumlarda, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği hüküm altına alınmıştır.
+Davalı ... (devredilen Türkiye Cumhuriyeti Emekli Sandığı)’na yönelik açılan ve görülen inceleme konusu davada; taraflar arasındaki hukuki uyuşmazlığın çözümünde 5510 sayılı Kanunun uygulama yeri bulunmadığından, sözü edilen 101. madde hükümlerine göre sınırlı yetki ile donatılmış iş mahkemesi görevli olmayıp, idari yargının görevli olduğunun belirgin bulunmasına göre, "yargı yolu yanlışlığı nedeniyle dava dilekçesinin reddine," karar verilmesi gerekirken, yanılgılı değerlendirme sonucu işin esasına girilerek yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı ve davalıların vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 18.02.2013 gününde oybirliğiyle karar verildi.
