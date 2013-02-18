@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/12316 E. , 2013/1392 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...'nün yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 1. Sulh Ceza Mahkemesinden verilen 07.10.2010 gün ve 2010/680 Esas, 2010/1049 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının CMUK.nın 310. maddesine göre yasal bir aylık süreden sonra 11.11.2010 havale tarihli dilekçeyle hükmü temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 18.02.2013 tarihinde oybirliğiyle karar verildi.
