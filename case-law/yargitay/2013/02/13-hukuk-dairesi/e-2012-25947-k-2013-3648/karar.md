@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2012/25947 E. , 2013/3648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle nisbi vekalet ücretine hükmedilmesi gerekirken, zuhulen maktu ibaresi kullanıldığı, bu yanlışlığın her zaman düzeltilmesi mümkün olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 127.35 TL kalan harcın temyiz edenden alınmasına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 18.2.2013 gününde oybirliğiyle karar verildi.
