@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/18920 E. , 2013/2644 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, dört adet taşınmazın ve bir adet taşınır malın ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazların satışı suretiyle ortaklığın giderilmesine karar verilmiş, dava konusu araç yönünden ise olumlu yada olumsuz karar verilmemiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1. Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, göre temyiz eden davalı vekilinin davaya konu taşınmazlara yönelik temyiz itirazları yerinde değildir.
+2. Davalı vekilinin davaya konu taşınır mala yönelik temyiz itirazlarına gelince; davacı vekilinin davaya konu... plaka sayılı aracın ortaklığının giderilmesi talebinden 12/09/2012 tarihli celsede feragat etmiş ise de paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardan olduğundan öncelikle feragat konusunda davalıların da görüşleri alındıktan sonra dava konusu araç yönünden karar verilmesi gerekirken, mahkemece bu konuda olumlu yada olumsuz bir karar verilmemiş olması doğru değildir.
+Hüküm bu nedenle bozulması gerekmiştir.
+SONUÇ : Yukarıda, (1) No’lu bentte açıklanan nedenlerle dava konusu dört adet taşınmaza ilişkin hüküm kısmının ONANMASINA, (2) No’lu bentte açıklanan nedenlerle dava konusu ... plaka sayılı aracın ortaklığının giderilmesine ilişkin hüküm kısmının 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA, onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 18.02.2013 tarihinde oybirliğiyle karar verildi.
