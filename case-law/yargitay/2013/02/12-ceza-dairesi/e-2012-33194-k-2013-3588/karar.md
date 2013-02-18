@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/33194 E. , 2013/3588 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat
+Hüküm : Davanın kısmen kabulü ile 1.800 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının maddi tazminat talebinin reddi ile, manevi tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay 9. Ceza Dairesinin 04/05/2010 gün ve 2009/20061 esas, 2010/4798 karar sayılı bozma ilamından sonra, dairemizce benimsenen görüşe göre; tutuklandığı tarihte öğrenci olan davacının maddi kaybı ile ilgili itibar edilecek belge ibraz edilmesi halinde bu husus nazara alınarak maddi zararının belirlenmesi, belge ibraz edilmemesi halinde de tazminat istemine konu işlem tarihindeki yaş durumu dikkate alınarak, bu yaş grubu için belirlenen net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak verilmesi gerektiği ve asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ile nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacıya bu ölçütlere uymayacak miktarda az manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 18.02.2013 tarihinde oybirliğiyle karar verildi.
