@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/29308 E. , 2013/4489 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Niğde İcra Hukuk Mahkemesi
+TARİHİ : 17/09/2012
+NUMARASI : 2012/19-2012/170
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK. nun 170/4.maddesinde; icra mahkemesince imzaya itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı ve alacağın %10'u oranında para cezasına mahkum edileceği hüküm altına alınmıştır.
+Somut olayda, icra takibi, çeki ciro ile eline geçiren yetkili hamil ...... tarafından keşideci hakkında yapılmaktadır. Bu durumda hamiline düzenlenmiş çekin ilk cirantası ile imzaya itirazı kabul edilen çek keşidecisi arasında doğrudan bir ilişki bulunduğu somut olarak belirlenemediğinden, ilk ciranta olan alacaklının, imzanın keşideci borçluya ait olup olmadığını bilebilecek durumda olduğunun kabulü mümkün değildir. Borçlu tarafından, alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu da kanıtlanamadığına göre, mahkemece alacaklının tazminat ve para cezası ile sorumlu tutulması isabetsizdir. Mahkeme kararının yukarıda açıklanan nedenlerle bozulması gerekir ise de anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Niğde İcra Hukuk Mahkemesi'nin 17.09.2012 tarih ve 2012/19 E., 2012/170 K. sayılı kararının hüküm bölümünün tazminata ilişkin 1 numaralı bendindeki “Asıl alacağın % 20' si oranında tazminatın davalıdan tahsili ile davacıya verilmesine” cümlesinin ve para cezasına ilişkin 2 numaralı bendinde yer alan “ Asıl alacağın % 10' u oranında para cezasının davalıdan alınarak hazineye gelir kaydına” cümlesinin tümünün silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/02/2013 gününde oybirliğiyle karar verildi.
