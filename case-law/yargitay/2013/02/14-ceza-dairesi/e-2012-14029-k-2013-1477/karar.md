@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14029 E. , 2013/1477 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 2. Sulh Ceza Mahkemesinden verilen 17.02.2011 gün ve 2008/1130 Esas, 2011/63 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikâyetinin olmadığına ilişkin beyanının alındığı tarihte 10 yaşında olan mağdurun zorunlu vekilinin duruşmada katılma talebinde bulunması üzerine, mahkemece verilen katılma kararı hukuka uygun olduğundan tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 18.02.2013 tarihinde oybirliğiyle karar verildi.
