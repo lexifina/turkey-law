@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2013/1109 E. , 2013/3102 K.
+
+"İçtihat Metni"Davacılar 1- ... Yem. San. Tic. A.Ş. 2- ... vek. Av. ... ile davalılar 1- ... vek. Av. ... 2- ... aralarındaki menfi tespit davası hakkında Amasya 2. Asliye Hukuk Mahkemesinden verilen 26.10.2011 gün ve 422-518 sayılı hükmün davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 19.11.2012 tarihli 2012/9272 E., 2012/17196 K. sayılı kararı ile, Amasya 1.İcra Müdürlüğü'nün 2009/3914 Esas sayılı dosyasının ve takibin dayanağı olan bononun önlü-arkalı onaylı ve okunaklı bir suretinin eklenerek gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesine karar verildiği, ancak mahkemece eksiklikler giderilmeden senet aslının bulunmadığından bahisle dosyanın Dairemize geri gönderildiği anlaşılmakla, Dairemizin söz konusu kararındaki eksiklikler giderildikten sonra gönderilmesi için dosyanın yerel mahkemesine yeniden GERİ ÇEVRİLMESİNE, 18.02.2013 gününde oybirliğiyle karar verildi.
