@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15754 E. , 2013/1394 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçdan beraatine dair ... 1. Sulh Ceza Mahkemesinden verilen 14.10.2010 gün ve 2009/962 Esas, 2010/848 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+22.07.2009 tarihli kolluk beyanında 17 yaşında olan mağdurenin sanıktan şikâyetçi olmadığını belitmesi karşısında, 22.12.2009 günlü oturumda talebi üzerine katılmasına karar verilmiş ise de, katılma kararı usule uygun olmadığından, mağdure zorunlu vekilinin temyize hakkı olmadığı gözetilmekle temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 18.02.2013 tarihinde oybirliğiyle karar verildi.
