@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20792 E. , 2013/1454 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 13.07.2010 gün ve 2008/163 Esas, 2010/176 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın iki mağdura yönelik gerçekleştirdiği eyleminin ayrı ayrı kişiyi hürriyetinden yoksun kılma suçunu oluşturacağı gözetilmeden zincirleme suç hükümlerinin uygulanması suretiyle eksik ceza tayini, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.02.2013 tarihinde oybirliğiyle karar verildi.
