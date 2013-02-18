@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/660 E. , 2013/2556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+İnceleme konusu motorlu araç trafik belgelerinin arka yüzünde “1. aracın muayenesi” kısmındaki mühür izlerinin orijinal olmayıp sahte olarak oluşturulduğu, bu bölümlerdeki bilgilerinde sahte düzenlendiği, sahteciliğin ilk nazarda ve kolayca anlaşılamayacağının Adana Kriminal Polis Laboratuvarı Müdürlüğünün ekspertiz raporunda belirtilip, kararın gerekçe kısmında bu konuya atıfla, belgenin aldatma yeteneğinin bulunduğuna ilişkin mahkemenin kabulünde bir isabetsizlik bulunmadığından tebliğnamedeki aksi düşünceye iştirak edilmemiştir.
+Suç tarihinden önce kasıtlı suçtan kesinleşmiş mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK'nun 231. maddesi ile TCK'nun 51. maddelerinin uygulanması olanağı bulunmayan sanık hakkında, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nun 43. maddesinde "değişik zamanlarda" denilmesi, sanığın iki aracın muayenesini birlikte yaptırdığını savunup belgeleri aynı anda görevlilere verdiğinin anlaşılması karşısında; suçun teselsül ettiğinden söz edilemeyeceği gözetilmeden hüküm kurulması suretiyle fazla ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 43. maddenin çıkarılarak hükmolunan 2 yıl hapis cezasından 5237 sayılı Yasanın 62. maddesi uyarınca 1/6 oranında indirim yapılıp sanığın sonuç olarak 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.02.2013 gününde oybirliğiyle karar verildi.
