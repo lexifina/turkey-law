@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2012/5527 E. , 2013/1200 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 241 parsel sayılı 7311 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak ölü oldukları tutanağın beyanlar hanesinde gösterilmek suretiyle ... ... ve ...ile davalılar ... ve ... adlarına tespit edilmiştir. Davacı ... vergi kaydına, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, dava konusu 101 ada 241 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacı ...'nin tutunduğu tarihi belirtilmeyen 231 tahrir sayılı vergi kaydına ilişkin uygulama yetersiz ise de vergi kaydının mülkiyet belgesi olmadığı, zilyetlikle birleşmeyen vergi kaydına değer verilemeyeceği gibi kayıtlarda geçen tepe, dere, yol gibi hudutların, her tarafta bulunabilen sınırlar niteliğinde olduğu, taşınmaz üzerinde davacı yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme koşullarının gerçekleştiğinin ispatlanamadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’nin yerinde görülmeyen ./.
+2012/5527-2013/1200 S.2
+temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı taraftan alınmasına, 18.02.2013 gününde oybirliği ile karar verildi.
