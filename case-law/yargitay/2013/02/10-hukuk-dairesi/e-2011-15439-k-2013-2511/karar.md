@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/15439 E. , 2013/2511 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adlarına Av. ... arasındaki dava hakkında, ... 8. İş Mahkemesi tarafından verilen 07.04.2011 günlü ve 2007/836 Esas 2011/206 Karar sayılı hükmün temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Hükmün davalı ... vekiline tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 18.02.2013 gününde oybirliğiyle karar verildi.
