@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/25095 E. , 2013/2424 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, bozma ilamına uyduktan sonra yaptığı yargılama sonucu feragat nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+Hükmü, tarafların avukatlarının temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davacının avukatının tüm, davalının avukatının sair temyiz itirazlarının reddine;
+Çekişmeli yargıda kural olarak “tasarruf ilkesi” geçerlidir ve taraflar dava konusu üzerinde serbestçe tasarrufta bulunabilirler. Bu suretle davaya son verilebilmesinin bir yöntemi davadan feragattir ve anılan kurum 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307 ila 312. maddelerinde (mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 91 ila 94. maddelerinde) düzenlenmiştir. Buna göre davanın açıldığı tarihten itibaren hüküm kesinleşinceye kadar kullanılabilen bir hak niteliğindeki feragat, davacının istem sonucundan vazgeçmesi olup, kesin hükmün hukuki sonuçlarını doğurmaktadır. Geçerliliği için davalının rızasına veya mahkemenin kabulüne gerek olmayıp, bu konudaki tek taraflı irade beyanının mahkemeye ulaşması yeterlidir. Mahkemece, yalnızca, feragatin gerçekten anılan anlamı içerip içermediğinin ve yasal yönteme uygun yapılıp yapılmadığının araştırılması ve koşullar gerçekleşmişse feragat nedeniyle davanın reddi yönünde hüküm kurulması gerekir.
+Açıklanan yasal düzenlemeler çerçevesinde somut olayda, davacı tarafın yöntemine uygun feragati nedeniyle davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme sonucu konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Kanunun geçici 3. maddesi dikkate alınarak 1086 sayılı Kanunun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükümdeki "konusu kalmayan dava hakkında karar verilmesine yer olmadığına" ibaresi silinerek yerine "davanın reddine" ibaresi yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağda yazılı temyiz harcının temyiz eden davacıdan alınmasına, 18.02.2013 gününde oybirliğiyle karar verildi.
