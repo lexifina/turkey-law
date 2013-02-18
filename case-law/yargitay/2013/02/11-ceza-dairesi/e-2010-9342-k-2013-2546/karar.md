@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/9342 E. , 2013/2546 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 43/1, 62, 53/1. maddeleri gereğince 2 yıl 1 ay hapis cezası, güvenlik tedbiri.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, Kütahya Dumlupınar Üniversitesi Fen Bilimler Enstitüsünde orta öğretim alan öğretmen yüksek lisans eğitimine başlayan sanığın bu eğitimin gereği olarak belirlenen liselerde derslere girerek staj yapması gerektiği halde Atatürk Lisesi ve Anadolu Öğretmen Lisesinde derslere girmemesine rağmen ilgili öğretmenler Hande Ersoy, ... ile okul müdürü ...'a ait imzaları taklit ederek onların yerine suça konu devam çizelgelerini imzaladığının ve enstitü yetkilisi ...'e vererek kullandığının iddia ve kabul edilmesi, sahte belgelerin sanık tarafından farklı tarihlerde düzenlendiğine veya kullanıldığına dair kesin delil bulunmayıp, fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında; zincirleme suç hükümlerinin uygulanamayacağı ancak, sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın belirlenmesi sırasında alt sınırdan uzaklaşılabileceği hususu gözetilerek ceza tayini yerine suçun zincirleme olarak işlendiğinin kabulü ile yazılı şekilde karar verilmesi,
+2-Adli emanetin 2007/799 sırasında kayıtlı suça konu belgelerin akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına 18.02.2013 gününde oybirliğiyle karar verildi.
