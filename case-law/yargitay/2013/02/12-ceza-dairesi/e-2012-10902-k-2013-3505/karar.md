@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/10902 E. , 2013/3505 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 62/1, 51/1-3, 53/6. maddeleri gereğince
+mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olayda tam kusurlu olan ve katılanın sol fibulada çatlak oluşacak şekilde yaralanmasına neden olan sanık hakkında asgari hadden uzaklaşılarak ceza tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurunun bulunmadığına ve lehe hükümlerin uygulanmamasına ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanunan uygun olan hükmün isteme uygun olarak ONANMASINA, 18/02/2013 tarihinde oybirliğiyle karar verildi.
