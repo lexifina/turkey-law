@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/17716 E. , 2013/3661 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığı adına katılma talebinde bulunulduğu ve katılma kararı bu yöndeki dilekçeye istinaden verildiği halde, gerekçeli karar başlığında İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun katılan olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Sanığın yöneticisi bulunduğu 75. yıl Cumhuriyet Sitesinin yer aldığı, Çeşme ilçesi, Ovacık köyü, 7561 ada, 1 parsel sayılı, İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 18/02/2006 tarih ve 1182 sayılı kararı ile belirlenen 3. derece arkeolojik sit alanı sınırlarında bulunan taşınmazda izinsiz olarak bekçi evi, su deposu ve hidrofor deposu inşa edildiğinin tespit edildiği, sanığın savunmasında suça konu yapıların 8-9 yıl önce yapıldığını, hidrofor deposunu yıktıklarını ve su deposunu yan yatırarak yüksekliğini düşürdüklerini beyan ettiği, sanığın savunması alındıktan sonra mahkemece icra edilen keşifte dava konusu yerde su deposu, hidrofor deposu ve bekçi evinin halen mevcut olduğunun belirlendiği, hükme esas alınan bilirkişi kurulu raporu ile suça konu bekçi evinin 1995-2000 yılları arasında yapıldığının tespit edildiği, ancak su deposu ve hidrofor deposunun yapılış tarihine ilişkin bir saptama yapılmadığı anlaşılmış olup, bilirkişi kurulundan ek rapor alınarak sözü edilen yapıların inşa edilme tarihleri tereddüte yer vermeyecek şekilde belirlenerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin eksik kovuşturmaya dayalı olarak yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 19/02/2013 tarihinde oybirliğiyle karar verildi.
