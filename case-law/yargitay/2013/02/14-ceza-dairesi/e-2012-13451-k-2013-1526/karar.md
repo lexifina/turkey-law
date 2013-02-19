@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13451 E. , 2013/1526 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak ... 1. Ağır Mahkemesinden bozma üzerine verilen 25.04.2012 gün ve 2011/360 Esas, 2012/136 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle 765 sayılı Kanuna göre verilip kesinleşen hükmün lehe olması nedeniyle uyarlama talebinin reddine dair karar usul ve kanuna uygun olduğundan, hükümlü müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.02.2013 tarihinde oybirliğiyle karar verildi.
