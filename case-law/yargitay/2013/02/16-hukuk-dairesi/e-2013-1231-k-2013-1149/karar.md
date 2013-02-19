@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1231 E. , 2013/1149 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Aşağıtorunoba Köyü çalışma alanında bulunan 107 ada 1 parsel sayılı 7498,40 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Madencilik Anonim Şirketi adına tespit edilmiştir. Davacı Türabi İnce, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazın fen bilirkişisinin 18.07.2011 tarihli raporuna ekli krokide (B) harfi ile gösterilen 754,00 m2'lik bölümünün kadastro tespitinin iptali ile arsa niteliği ile aynı ada son parsel numarası verilerek 1 payının davacı Türabi İnce adına, 2 payının Bilfer Madencilik Turizm Anonim Şirketi adına; kalan 6744,40 m2'lik bölümünün ev ve bahçe vasfı ile 107 ada 1 parsel numarası ile davalı ... Madencilik Turizm Anonim Şirketi adına tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.02.2013 gününde oybirliği ile karar verildi.
