@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/191 E. , 2013/2698 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulhahkemesi
+DAVAOrtaklığınmesi
+
+Mahallisindenşaeıortaklığınmesiarar,ımardaniçindeedilmiş,kiağıtlargereğiüpdü.
+Dosyana,nre,delillerceedilerekerilmişairdeisabetsizlikmasınarindeyenitirazlarınınleuygunkmünINAnmazatışdendüşecekanacakarcındanlınanTL’nıniyesininedenlerdenına,013değiyleerildi.
