@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/13370 E. , 2013/3688 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62/1, 52/2-4, 51/1-3, 53/1-3 maddeleri gereğince mahkumiyet, hapis cezasının ertelenmesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Adana Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 21.03.1991 tarih ve 805 sayılı kararıyla 1. derece arkeolojik sit alanı olarak tescil ve ilan edilen yerde bulunan, Hatay İli, Reyhanlı İlçesi, Varışlı Köyü'nde, Açana Örenyeri görevlisi tarafından, sanığın 1 adet hayvan barınağı inşaatı yaptığına dair tespit yapıldığı, dosya içerisinde mevcut, 25.06.2009 tarihli arkeolog bilirkişinin raporuna göre, 1. derece arkeolojik sit alanı olarak tescil edilen yerde, Açana Höyüğü'nün bitişiğinde bulunan, suça konu yapının, tek katlı olduğu, duvarının briketle örüldüğü, ahır olarak kullanıldığı, söz konusu yerde yapılan inşai ve fiziki müdahalenin sit alanını geri dönüşümsüz olarak tahrip ettiğinin bildirildiği, yine dosya içerisinde mevcut, 25.06.2009 tarihli inşaat mühendisi bilirkişinin raporuna göre, suça konu yapının, tek katlı, 22 metrekare, yığma, briket duvarlı, sıvasız, üstü ahşapçatılı samanlık olarak yapıldığı, köy yerleşim yeri içinde olup, 1A yapı sınıfında bulunduğu, yaklaşık 2 yaşında olduğunun belirtildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, beraat etmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19.02.2013 tarihinde oybirliğiyle karar verildi.
