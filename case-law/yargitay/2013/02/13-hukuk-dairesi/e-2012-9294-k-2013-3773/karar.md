@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2012/9294 E. , 2013/3773 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı ...Ş. avukatınca duruşmalı davacı avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı vekili avukat ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... şirketinden 2.3.2010 tarihinde ... marka bir araç satın aldığını, aracın satıştan itibaren 1 yıl içinde farklı tarihlerde arızalanarak servise götürüldüğünü her defasında araçtaki bir parçanın değiştirildiğini, aracın bu haliyle ayıplı olup satış bedelinin avans faizi ile birlikte davalılardan tahsilini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 17.525,20 TL'nin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine ayıplı aracın davalılara iadesine karar verilmiş, verilen karar taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm, davacının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalıdan satın aldığı ayıplı araç nedeniyle satış bedelinin iadesini istemiş, mahkemece, davanın kısmen kabulü ile satış bedelinin davacıya ödenmesine karar vermiştir. Davalı tacir olup, dava konusu alacak ticari işletmesi ile ilgili olduğundan davacı alacağın avans faizi ile tahsilini isteyebilir. Bu durumda mahkemece hükmedilen alacağa avans faizi yürütülecek şekilde karar verilmesi gerekirken faize hükmedilmeden tahsiline karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HMK' nun 438/7.maddesi gereğidir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının tüm,davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının ikinci bendinde '17.525,20 TL nin (KDV dahil)' kelimesinden sonra 'aracın iade tarihinden itibaren işleyecek avans faizi ile birlikte' kelimelerinin yazılmasına, hükmün değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, 990,00 TL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, aşağıda dökümü yazılan 936,00 TL kalan harcın temyiz edenden alınmasına, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 19.02.2013 gününde oybirliğiyle karar verildi.
