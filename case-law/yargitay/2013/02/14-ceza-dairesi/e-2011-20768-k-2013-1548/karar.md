@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20768 E. , 2013/1548 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dini törenini yapma, yaptırma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 29.05.2009 gün ve 2008/130 Esas, 2009/31 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'in dini nikah kıymadığına, sanık ...'in ölen eşi için dua okuduğuna dair aşamalarda değişmeyen savunmaları ve tanık Arif'in de görgüye dayalı bilgisi bulunmaması karşısında, sanıkların atılı suçu işlediklerine dair şüpheden uzak yeterli delil bulunmadığı halde, beraatleri yerine yazılı şekilde mahkûmiyetlerine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.02.2013 tarihinde oybirliğiyle karar verildi.
