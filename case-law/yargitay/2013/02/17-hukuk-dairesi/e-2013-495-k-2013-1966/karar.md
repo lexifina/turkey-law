@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/495 E. , 2013/1966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan Dairemizin bozma ilamında özetle; borçlunun evinde yapılan hacizlerde haczi kabil malın tespit edilemediği belirtilmiş ise de ,borçluya babasından intikal eden ve üzerinde haciz bulunan taşınmazların kıymet takdirinin yapılmadığı, alacakları karşılayıp karşılamadığının tespit edilmediğinden aciz halinin varlığının kabulü ve dava şartlarının oluştuğundan söz edilemeyeceği,bu durumda aciz halinin tespiti bakımından borçluya babasından intikal eden taşınmazların kıymet takdirinin yapılarak aciz halinin kesin olarak tespit edilmesi ve ondan sonra davanın esası hakkında karar verilmesi gereğine değinilmiştir.
+Mahkemece, iddia,savunma,toplanan deliller ve bozma ilamı doğrultusunda ;davalı borçluya babasından intikal eden taşınmaz hisselerinin borcu karşılamaya yetmediği,borçlunun evinde yapılan hacizlerde haczi kabil malının bulunmadığının belirlenmesi karşısında borçlunun aciz halinde olduğunun kabulü gerekeceği, dava konusu taşınmazın tapudaki satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu,dava konusu taşınmazda halen borçlunun oğlu ve gelinin oturduğu bu durumda davalı borçlunun mal kaçırma amacıyla hareket ettiği gerekçesiyle davanın kabulüne davalılar arasındaki tasarrufun iptaline karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalılar ... ve ... 'ın yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 308,60 TL kalan onama harcının temyiz eden davalılar ... ve ...'dan alınmasına 19.2.2013 gününde oybirliğiyle karar verildi.
