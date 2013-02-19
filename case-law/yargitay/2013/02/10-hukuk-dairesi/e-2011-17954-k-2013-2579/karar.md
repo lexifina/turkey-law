@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/17954 E. , 2013/2579 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 11.10.2011 günlü ve 2010/147-2011/542 sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 321/2. maddesindeki unsurları içerir biçimde yapılmadığı gibi, davacı vekiline tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı vekiline tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 19.02.2013 gününde oybirliğiyle karar verildi.
